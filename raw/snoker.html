@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snóker &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Snóker
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Snóker</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Snóker</h1>
+                                                                <span class="info_label">Languages</span>
+                        <span class="flex gap-3">
+                            <span class="bubble-container">
+                                                                    <a class="bubble" href="/problems/snoker/en" title="English">en</a>
+                                                                    <a class="bubble" href="/problems/snoker/is" title="Íslenska">is</a>
+                                                            </span>
+                        </span>
+                                                                
+  <div class="problembody">
+    <div style="width:30.00%" class="illustration">
+      <img src="/problems/snoker/file/statement/en/img-0001.jpg"
+      alt="/problems/snoker/file/statement/en/img-0001.jpg" class=
+      "illustration">
+      <div class="description">
+        Photo from <a href=
+        "https://www.flickr.com/photos/192927703@N08/51223529455">flickr.com</a>
+      </div>
+    </div>
+    <p>Arnar has been watching snooker recently. Snooker is played
+    on a large rectangular table and the players use a cue, which
+    is just a custom made stick. The play area on the table is
+    <span class="tex2jax_process">$140.5$</span> inches long and
+    <span class="tex2jax_process">$70$</span> inches wide. There
+    are six pockets on the table, one in each corner and then two
+    others, located on the center of each of the longer sides.</p>
+    <p>There are also balls on the table in multiple colours and
+    each colour has purpose. The radius of each ball is
+    <span class="tex2jax_process">$1$</span> inch. The colours are
+    red, yellow, green, brown, blue, pink and black. Additionally,
+    there is a white ball on the table which is the only ball
+    players can hit with their cue. Players then poke one end of
+    the cue into the white ball so that it rolls on the table. It
+    can hit the sides of the table and bounce off of them as well
+    as collide with the other balls. The goal of the game is to hit
+    the white ball into the coloured balls so that they roll into
+    the pockets on the table, known as pocketing balls. Hitting a
+    ball into a pocket grants points, based on the colour, as can
+    be seen in the following table.</p>
+    <center>
+      <table class="tabular" cellspacing="0">
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Colour</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p>Points</p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Red</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$1$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Yellow</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$2$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Green</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$3$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Brown</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$4$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Blue</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$5$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+            <p>Pink</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+            <p><span class="tex2jax_process">$6$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+            <p>Black</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+            <p><span class="tex2jax_process">$7$</span></p>
+          </td>
+        </tr>
+      </table>
+    </center>
+    <p>Each time the white ball is hit, a certain colour is
+    designated as the first colour to hit with the white ball,
+    known as the on colour. Each time the correct colour is
+    pocketed by a player, the player gets to hit the white ball
+    again. If there is a red ball on the table when a player starts
+    their turn, then red is the on colour. If the player pockets a
+    red, then they can choose the on colour, except for red, for
+    their next shot. If the player pockets a coloured ball on that
+    shot, then the coloured ball is placed on the table again after
+    points have been awarded. After that shot, the on colour is set
+    to red again.</p>
+    <p>If the white ball hits the right colour first, then the shot
+    is a <tt class="ttfamily">HIT</tt>. If the white ball hits the
+    wrong colour first, then the shot is a <tt class=
+    "ttfamily">FOUL</tt>. If the white ball does not hit any ball,
+    then the shot is a <tt class="ttfamily">MISS</tt>. Note that
+    the white ball can hit the sides of the table as many times as
+    possible, both before hitting a ball, and after.</p>
+    <p>One of the goals of the game is to <em>snooker</em> the
+    opponent, by hitting the white ball so it is poorly placed for
+    the opponent. At that point it can prove difficult to hit a
+    correct ball, and a direct shot may not be possible. The white
+    ball is then usually shot so that it bounces off the sides of
+    the table before hitting a ball. Since it can be difficult to
+    visualize the bounces, Arnar wants you to tell him whether the
+    white ball hits a correct ball.</p>
+    <p>You are given the current state of the table, the on colour
+    and a description of how the white ball will travel after being
+    hit with the cue. Determine whether the shot is a <tt class=
+    "ttfamily">HIT</tt>, a <tt class="ttfamily">FOUL</tt>, or a
+    <tt class="ttfamily">MISS</tt>. To simplify the task, you may
+    assume there are no pockets on the table, so the white ball
+    cannot be pocketed, but rather always bounces off the sides
+    upon hitting them.</p>
+    <h2>Input</h2>
+    <p>The first line of input contains a single integer
+    <span class="tex2jax_process">$n$</span>, where <span class=
+    "tex2jax_process">$2 \leq n \leq 22$</span>, representing the
+    number of balls on the table. Then <span class=
+    "tex2jax_process">$n$</span> lines follow. Each line consists
+    of the colour of the ball and two real numbers <span class=
+    "tex2jax_process">$x_ i$</span>, where <span class=
+    "tex2jax_process">$1 \leq x_ i \leq 69$</span>, and
+    <span class="tex2jax_process">$y_ i$</span>, where <span class=
+    "tex2jax_process">$1 \leq y_ i \leq 139.5$</span>, which
+    represent the position of <span class=
+    "tex2jax_process">$i$</span>-th ball. Then a line with the on
+    colour follows. Finally, the input ends with a line consisting
+    of two space separated real numbers <span class=
+    "tex2jax_process">$v_ x$</span> and <span class=
+    "tex2jax_process">$v_ y$</span>, where <span class=
+    "tex2jax_process">$-1\, 000 \leq v_ x, v_ y \leq 1\,
+    000$</span>, which represent the distance the white ball will
+    travel on each axis.</p>
+    <p>The colours of the balls are described by the strings
+    <tt class="ttfamily">white</tt>, <tt class="ttfamily">red</tt>,
+    <tt class="ttfamily">yellow</tt>, <tt class=
+    "ttfamily">green</tt>, <tt class="ttfamily">brown</tt>,
+    <tt class="ttfamily">blue</tt>, <tt class="ttfamily">pink</tt>
+    and <tt class="ttfamily">black</tt>. There can be up to
+    <span class="tex2jax_process">$15$</span> red balls on the
+    table, but at most <span class="tex2jax_process">$1$</span> of
+    each of the other colours. The white ball will always be on the
+    table, as well as at least one ball with the same colour as the
+    on colour. The position of each ball is given as the distance
+    from the top left corner of the table and the center of the
+    ball, in inches. The top left corner is therefore at the
+    position <span class="tex2jax_process">$(0, 0)$</span> and the
+    bottom right is at <span class="tex2jax_process">$(70,
+    140.5)$</span>. You may assume the balls do not intersect, but
+    they may touch. The white ball however will not touch any ball
+    initially. All real numbers are given with exactly three digits
+    after the decimal point.</p>
+    <h2>Output</h2>
+    <p>Output <tt class="ttfamily">HIT</tt> if the white ball hits
+    the correct colour first, <tt class="ttfamily">FOUL</tt> if the
+    white ball hits the wrong colour first, or <tt class=
+    "ttfamily">MISS</tt> if the white ball does not hit any ball.
+    You may assume the answer will not change if the positions of
+    the balls change by less than <span class=
+    "tex2jax_process">$10^{-3}$</span> inches and therefore the
+    answer is never ambiguous.</p>
+    <h2>Scoring</h2>
+    <table class="tabular" cellspacing="0">
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+          <p>Group</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>Points</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>Constraints</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+          <p>1</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>30</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>The white ball does not travel far enough to reach a
+          side of the table. Either <span class=
+          "tex2jax_process">$v_ x = 0$</span> or <span class=
+          "tex2jax_process">$v_ y = 0$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+          <p>2</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>20</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>Either <span class="tex2jax_process">$v_ x = 0$</span>
+          or <span class="tex2jax_process">$v_ y = 0$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+          <p>3</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>25</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p>The white ball does not travel far enough to reach a
+          side of the table.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+          <p>4</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+          <p>25</p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+          <p>No further constraints.</p>
+        </td>
+      </tr>
+    </table>
+    <h2>Explanation of samples</h2>
+    <p>The first sample belongs to group <span class=
+    "tex2jax_process">$1$</span>. The answer is <tt class=
+    "ttfamily">HIT</tt> because the white ball hits the black ball
+    first.</p>
+    <div id="a0000000022" class="figure">
+      <center>
+        <img src="/problems/snoker/file/statement/en/img-0002.png"
+        alt="\includegraphics[width=0.7\textwidth ]{sample1}"
+        style="width:70.00%">
+        <div class="caption">
+          <b>Figure 1</b>: Sample 1
+        </div>
+      </center>
+    </div>
+    <p>The second sample belongs to group <span class=
+    "tex2jax_process">$2$</span>. The white ball bounces of the
+    bottom side and then travels up the table. The answer is
+    <tt class="ttfamily">FOUL</tt> because the white ball hits the
+    pink ball first.</p>
+    <div id="a0000000023" class="figure">
+      <center>
+        <img src="/problems/snoker/file/statement/en/img-0003.png"
+        alt="\includegraphics[width=0.7\textwidth ]{sample2}"
+        style="width:70.00%">
+        <div class="caption">
+          <b>Figure 2</b>: Sample 2
+        </div>
+      </center>
+    </div>
+    <p>The third sample belongs to group <span class=
+    "tex2jax_process">$3$</span>. The white ball goes between the
+    green ball and the brown ball. The answer is <tt class=
+    "ttfamily">FOUL</tt> because the white ball hits the blue ball
+    first.</p>
+    <div id="a0000000024" class="figure">
+      <center>
+        <img src="/problems/snoker/file/statement/en/img-0004.png"
+        alt="\includegraphics[width=0.7\textwidth ]{sample3}"
+        style="width:70.00%">
+        <div class="caption">
+          <b>Figure 3</b>: Sample 3
+        </div>
+      </center>
+    </div>
+    <p>The fourth sample belongs to group <span class=
+    "tex2jax_process">$4$</span>. The white ball first travels
+    between the brown ball and the yellow ball, bounces off the
+    bottom side and then the left side. Then the white ball travels
+    past the green ball, bounces off the top side and then travels
+    between the green ball and the brown ball. Finally the white
+    ball bounces off the bottom side and then comes to a stop near
+    the right side. The answer is <tt class="ttfamily">MISS</tt>
+    because the white ball did not hit any ball before coming to a
+    stop.</p>
+    <div id="a0000000025" class="figure">
+      <center>
+        <img src="/problems/snoker/file/statement/en/img-0005.png"
+        alt="\includegraphics[width=0.7\textwidth ]{sample4}"
+        style="width:70.00%">
+        <div class="caption">
+          <b>Figure 4</b>: Sample 4
+        </div>
+      </center>
+    </div>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+white 35.000 1.000
+black 35.000 29.000
+black
+0.000 50.000
+</pre>
+        </td>
+        <td>
+          <pre>HIT
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>3
+white 35.000 80.000
+black 35.000 29.000
+pink 34.000 40.000
+black
+0.000 1000.000
+</pre>
+        </td>
+        <td>
+          <pre>FOUL
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 3</th>
+        <th>Sample Output 3</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>7
+white 30.000 28.000
+green 23.500 29.000
+brown 35.000 29.000
+yellow 46.500 29.000
+blue 35.000 70.250
+pink 35.000 105.500
+black 35.000 127.750
+yellow
+10.000 100.000
+</pre>
+        </td>
+        <td>
+          <pre>FOUL
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 4</th>
+        <th>Sample Output 4</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>22
+black 35.000 127.727
+pink 35.000 105.375
+blue 35.000 70.250
+brown 35.000 28.100
+green 23.333 28.100
+yellow 46.667 28.100
+red 35.000 107.625
+red 33.998 109.362
+red 36.002 109.362
+red 32.995 111.099
+red 35.000 111.099
+red 37.005 111.099
+red 31.992 112.836
+red 33.998 112.836
+red 36.002 112.836
+red 38.008 112.836
+red 30.990 114.573
+red 32.995 114.573
+red 35.000 114.573
+red 37.005 114.573
+red 39.010 114.573
+white 39.550 24.440
+red
+-104.181 431.898
+</pre>
+        </td>
+        <td>
+          <pre>MISS
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="snoker"
+                                                                                        data-submit-url="/problems/snoker/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="8954844055293005809516694308275426437025"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">2 seconds</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">5.1 - 6.8</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/snoker/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/snoker/file/statement/samples.zip" class="flex gap-3" download="snoker.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Arnar%20Bjarni%20Arnarson">Arnar Bjarni Arnarson</a></span><span class="flex gap-3"><a href="/problem-sources/Forritunarkeppni%20Framhaldssk%C3%B3lanna%202023">Forritunarkeppni Framhaldsskólanna 2023</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="6e52e5659a5786d825525d87304d6bf45c9464d4fc3abd204966aa0d9ec1202f" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

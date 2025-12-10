@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sequential Yahtzee &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Sequential Yahtzee
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Sequential Yahtzee</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Sequential Yahtzee</h1>
+                                                                                    
+  <div class="problembody">
+    <p>Danny has a hand-held game of Yahtzee that he likes to play
+    (how 90’s!). The object of Yahztee is to score points by
+    placing the result of rolls of <span class=
+    "tex2jax_process">$5$</span> dice into one of <span class=
+    "tex2jax_process">$13$</span> categories. The categories are
+    listed below, along with how you score points for each
+    category:</p>
+    <center>
+      <table cellspacing="0" class="tabular">
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p>Category</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Scoring</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Category</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Scoring</p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$1$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$1$</span> point for
+            each <span class="tex2jax_process">$1$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class=
+            "tex2jax_process">$3$</span>-of-a-Kind</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>total of all <span class=
+            "tex2jax_process">$5$</span> dice</p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$2$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$2$</span> points for
+            each <span class="tex2jax_process">$2$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class=
+            "tex2jax_process">$4$</span>-of-a-Kind</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>total of all <span class=
+            "tex2jax_process">$5$</span> dice</p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$3$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$3$</span> points for
+            each <span class="tex2jax_process">$3$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Full House</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$25$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$4$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$4$</span> points for
+            each <span class="tex2jax_process">$4$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Small Straight</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$30$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$5$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$5$</span> points for
+            each <span class="tex2jax_process">$5$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Long Straight</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$40$</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$6$</span>’s</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p><span class="tex2jax_process">$6$</span> points for
+            each <span class="tex2jax_process">$6$</span></p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>Chance</p>
+          </td>
+          <td style=
+          "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+            <p>total of all <span class=
+            "tex2jax_process">$5$</span> dice</p>
+          </td>
+        </tr>
+        <tr>
+          <td style=
+          "border-top-style:solid; border-bottom-style:solid; border-bottom-width:1px; border-left:1px solid black; border-right:1px solid black; border-top-color:black; border-top-width:1px; border-bottom-color:black; text-align:left">
+          &nbsp;</td>
+          <td style=
+          "border-top-style:solid; border-bottom-style:solid; border-bottom-width:1px; border-bottom-color:black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+          &nbsp;</td>
+          <td style=
+          "border-top-style:solid; border-bottom-style:solid; border-bottom-width:1px; border-bottom-color:black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p>Yahtzee</p>
+          </td>
+          <td style=
+          "border-top-style:solid; border-bottom-style:solid; border-bottom-width:1px; border-bottom-color:black; border-right:1px solid black; border-top-color:black; border-top-width:1px; text-align:left">
+            <p><span class="tex2jax_process">$50$</span></p>
+          </td>
+        </tr>
+      </table>
+    </center>
+    <p>A <span class="tex2jax_process">$3$</span>(or <span class=
+    "tex2jax_process">$4$</span>)-of-a-Kind is any <span class=
+    "tex2jax_process">$5$</span> dice where at least three (or
+    four) show the same value. A Full House consists of
+    <span class="tex2jax_process">$3$</span> dice with the same
+    value and the other two with the same value (different from the
+    first value); a Small Straight is four consecutive values on
+    any of four of the dice, a Long Straight is five consecutive
+    values, and a Yahtzee is all five dice showing the same value.
+    Finally the Chance category can be used for any set of five
+    dice. For example, if the five dice showed four <span class=
+    "tex2jax_process">$2$</span>’s and one <span class=
+    "tex2jax_process">$5$</span>, you would score <span class=
+    "tex2jax_process">$8$</span> points if you put it in the
+    <span class="tex2jax_process">$2$</span>’s category,
+    <span class="tex2jax_process">$5$</span> points if you put it
+    in the <span class="tex2jax_process">$5$</span>’s category, and
+    <span class="tex2jax_process">$13$</span> points if you put it
+    in either the <span class="tex2jax_process">$3$</span>-of-Kind,
+    <span class="tex2jax_process">$4$</span>-of-a-Kind or Chance
+    categories. If you put it in any other category you would get
+    <span class="tex2jax_process">$0$</span> points.</p>
+    <p>A game consists of <span class="tex2jax_process">$13$</span>
+    rounds. At the start of each round, you roll all <span class=
+    "tex2jax_process">$5$</span> dice. You can either assign the
+    <span class="tex2jax_process">$5$</span> dice to any of the
+    unused categories or (more likely) re-roll any number of the
+    dice (even all <span class="tex2jax_process">$5$</span> if you
+    like). You get to do this one more time and after (at most) the
+    third roll you must place the dice in an unused category. After
+    <span class="tex2jax_process">$13$</span> rounds, all the
+    categories have been used and you total up the points you got
+    for each category.</p>
+    <p>In regular Yahtzee you have your choice of which of the
+    scoring categories to use after every round – in fact, the
+    decision on which category to use is one of the challenges of
+    Yahtzee. Danny normally plays this way, but as we said he plays
+    A LOT of Yahtzee, so sometimes he like to switch things up a
+    bit. One of his favorite variations is something he calls
+    <em>sequential yahtzee</em>. In this version, the only category
+    you can use after the first set of rolls is the <span class=
+    "tex2jax_process">$1$</span>’s (the first category on his
+    hand-held game); after this, you must use the <span class=
+    "tex2jax_process">$2$</span>’s for your second category, and so
+    on (in the order the categories are given in the table above)
+    until you reach the Yahtzee category.</p>
+    <p>For example, suppose there’s a glitch in Danny’s game and
+    the dice only roll <span class="tex2jax_process">$1$</span>’s
+    (it is a pretty old game). After the first round Danny has
+    (what else) a set of five <span class=
+    "tex2jax_process">$1$</span>’s. In regular Yahtzee he could
+    score <span class="tex2jax_process">$50$</span> points for a
+    Yahtzee, but in sequential yahtzee he must put it in the
+    <span class="tex2jax_process">$1$</span>’s category and scores
+    <span class="tex2jax_process">$5$</span> points. After he rolls
+    five <span class="tex2jax_process">$1$</span>’s again, he must
+    put it in the <span class="tex2jax_process">$2$</span>’s
+    category and scores <span class="tex2jax_process">$0$</span>.
+    He scores <span class="tex2jax_process">$0$</span> for the next
+    <span class="tex2jax_process">$4$</span> rounds, putting his
+    five <span class="tex2jax_process">$1$</span>’s in the
+    <span class="tex2jax_process">$3$</span>’s, <span class=
+    "tex2jax_process">$4$</span>’s, <span class=
+    "tex2jax_process">$5$</span>’s and <span class=
+    "tex2jax_process">$6$</span>’s category. He gets <span class=
+    "tex2jax_process">$5$</span> points for each of the next two
+    rounds, placing his five <span class=
+    "tex2jax_process">$1$</span>’s first in the <span class=
+    "tex2jax_process">$3$</span>-of-a-Kind and then in the
+    <span class="tex2jax_process">$4$</span>-Of-A-Kind. He gets
+    nothing in the next two rounds, scores <span class=
+    "tex2jax_process">$5$</span> points for the Chance category and
+    then FINALLY gets <span class="tex2jax_process">$50$</span>
+    points for a Yahtzee in the <span class=
+    "tex2jax_process">$13$</span>th round. All together he scores
+    <span class="tex2jax_process">$70$</span> points</p>
+    <p>Danny keeps track of all the dice rolls in the game and
+    often wonders if he could have done better than he did in a
+    game of sequential yahtzee, assuming that the same overall
+    sequence of dice appears regardless of the way he chooses to
+    re-roll dice in any given round. Another example should make
+    things clear. Suppose the sequence of dice is that of the
+    second sample input. If Danny assigns the first five dice to
+    the “<span class="tex2jax_process">$1$</span>’s” category he
+    will get a score of <span class="tex2jax_process">$4$</span>,
+    but if he re-rolls the <span class=
+    "tex2jax_process">$3$</span>, obtaining another <span class=
+    "tex2jax_process">$1$</span>, his score will improve to
+    <span class="tex2jax_process">$5$</span>. In round <span class=
+    "tex2jax_process">$2$</span>, if he assigns the next
+    <span class="tex2jax_process">$5$</span> dice his score for the
+    “<span class="tex2jax_process">$2$</span>’s” category will be
+    <span class="tex2jax_process">$4$</span>, but if he re-rolls
+    the <span class="tex2jax_process">$4$</span>, <span class=
+    "tex2jax_process">$5$</span>, and <span class=
+    "tex2jax_process">$6$</span> (obtaining <span class=
+    "tex2jax_process">$1$</span>, <span class=
+    "tex2jax_process">$2$</span>, and <span class=
+    "tex2jax_process">$3$</span>), and then re-rolls these three
+    new dice again, he obtains three more <span class=
+    "tex2jax_process">$2$</span>s for an improved score of
+    <span class="tex2jax_process">$10$</span> in the second
+    category. At the end of the game, the sequence of five
+    <span class="tex2jax_process">$1$</span>s yields a yahtzee; the
+    final <span class="tex2jax_process">$4$</span> is not used. The
+    best score obtainable for this sequence of dice is <span class=
+    "tex2jax_process">$340$</span>.</p>
+    <p>Your job is simple: given a sequence of consecutive dice
+    rolls, what’s the maximum score possible in a game of
+    sequential yahtzee? Well, maybe it’s just the description of
+    the problem that’s simple.</p>
+    <h2>Input</h2>
+    <p>Input starts with a line containing an integer <span class=
+    "tex2jax_process">$n$</span> (<span class="tex2jax_process">$65
+    \leq n \leq 195$</span>) indicating the number of dice rolls.
+    Following this, on one or more lines, are the <span class=
+    "tex2jax_process">$n$</span> dice rolls, all values between
+    <span class="tex2jax_process">$1$</span> and <span class=
+    "tex2jax_process">$6$</span> inclusive.</p>
+    <h2>Output</h2>
+    <p>Display the maximum possible sequential yahtzee score using
+    the given dice rolls, filling in all <span class=
+    "tex2jax_process">$13$</span> categories. Not all the dice
+    rolls need to be used, but those that are must be consecutive
+    starting with the first roll.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>65
+1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1
+</pre>
+        </td>
+        <td>
+          <pre>70
+
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>76
+3 1 1 1 1 1 4 2 5 2 6 1 3 5 2 2 2
+3 3 3 3 3 4 4 4 4 4 5 5 5 5 5 6 6 6 6 6
+6 6 6 6 6 6 6 6 6 6 1 1 1 2 2 1 2 3 4 5
+1 2 3 4 5 1 1 6 1 6 6 6 6 1 1 1 1 1 4
+</pre>
+        </td>
+        <td>
+          <pre>340
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="sequentialyahtzee"
+                                                                                        data-submit-url="/problems/sequentialyahtzee/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="9998531227960186306915979715239986691202"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">6.9</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/sequentialyahtzee/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/sequentialyahtzee/file/statement/samples.zip" class="flex gap-3" download="sequentialyahtzee.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Sean%20McCulloch">Sean McCulloch</a></span><span class="flex gap-3"><a href="/problem-sources/2018%20ICPC%20East-Central%20NA%20Regional%20Contest">2018 ICPC East-Central NA Regional Contest</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/about/cc0" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc0)" src="https://licensebuttons.net/p/zero/1.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="d065d830a14c4934633fe0432bd0264c71fbd182f7e92a519ed236ac102c1584" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

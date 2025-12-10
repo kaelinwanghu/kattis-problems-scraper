@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Woozle Breeding &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Woozle Breeding
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Woozle Breeding</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Woozle Breeding</h1>
+                                                                                    
+  <div class="problembody">
+    <div style="width:41.00%" class="illustration">
+      <img src=
+      "/problems/woozlebreeding/file/statement/en/img-0001.png"
+      alt=
+      "/problems/woozlebreeding/file/statement/en/img-0001.png"
+      class="illustration">
+      <div class="description">
+        Image by aukipa <a href=
+        "https://www.openclipart.org/detail/301507/leering-mr-weasel-animation">
+        OpenClipArt.org</a>, Public domain
+      </div>
+    </div>
+    <p>The latest trend in pandemic pets is the woozle fad. As we
+    all know, woozles are small, cute, but sneaky and sharp-toothed
+    creatures. Woozles breed only in early May. A given female
+    woozle will mate with a single male woozle, but a given male
+    woozle may mate with several females. Four months later, each
+    bred female woozle gives birth to one baby woozle. By Christmas
+    time, each young woozle has grown to its eventual size and is
+    ready to be sold to its new home. A young woozle’s size is the
+    average of the sizes of its parents.</p>
+    <p>Because woozles are in such demand, breeders like you are
+    getting orders from customers already. Customers are fussy, and
+    they specify the only acceptable size for the young woozle they
+    want. As a breeder, you want to choose which of your males and
+    females should be bred together, to meet the needs of as many
+    of your customers as possible.</p>
+    <p>Your breeding stock consists of two male woozles and
+    <span class="tex2jax_process">$10$</span> female woozles.</p>
+    <h2>Input</h2>
+    <p>The first line of the input contains the size of
+    Male#<span class="tex2jax_process">$1$</span>, the size of
+    Male#<span class="tex2jax_process">$2$</span>, and the number
+    <span class="tex2jax_process">$K$</span> of customer size
+    requests. Each number is a positive integer, and a space
+    separates numbers. Furthermore, both males’ sizes are even
+    numbers no larger than <span class=
+    "tex2jax_process">$100$</span>, and <span class=
+    "tex2jax_process">$K$</span> is at most <span class=
+    "tex2jax_process">$20$</span>.</p>
+    <p>Next, we have a line with ten positive integers separated
+    from each other by single spaces. The first number gives the
+    size of Female#<span class="tex2jax_process">$1$</span> in your
+    breeding stock; the second gives the size of
+    Female#<span class="tex2jax_process">$2$</span> in your
+    breeding stock, and so forth. The females’ sizes are all even
+    numbers and are at most <span class=
+    "tex2jax_process">$100$</span>.</p>
+    <p>Finally, we have a line with <span class=
+    "tex2jax_process">$K$</span> positive integers separated from
+    each other by single spaces. Each number gives the requested
+    size of a young woozle, and each of these requested sizes is at
+    most <span class="tex2jax_process">$100$</span>.</p>
+    <h2>Output</h2>
+    <p>The output contains a single integer, which is the number of
+    young woozles we can sell to the customers who have requested
+    them. Remember, if a customer requests a particular size of
+    woozle, the customer will only buy a young woozle of that
+    size.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2 10 3
+4 4 4 4 4 4 4 4 8 8
+2 3 5
+</pre>
+        </td>
+        <td>
+          <pre>2
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2 10 3
+10 4 4 4 4 4 4 4 4 4
+6 10 6
+</pre>
+        </td>
+        <td>
+          <pre>1
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="woozlebreeding"
+                                                                                        data-submit-url="/problems/woozlebreeding/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="8832169021063329649164329068197807480699"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_medium">5.3</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Medium</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/woozlebreeding/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/woozlebreeding/file/statement/samples.zip" class="flex gap-3" download="woozlebreeding.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Owen%20Kaser">Owen Kaser</a></span><span class="flex gap-3"><a href="/problem-sources/NB%20High%20School%20Programming%20Competition%202022">NB High School Programming Competition 2022</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="cb343035c7849d8933af1ad5f62cc8a210f6170a7958539e1f71eb876023c454" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

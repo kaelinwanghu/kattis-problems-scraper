@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/hailstone",
+  "ProblemTitle": "Watch Out For Those Hailstones!",
+  "ProblemSlug": "hailstone",
+  "ProblemDescription": "An interesting theory in mathematics is that there is a sequence generator that, given any positive integer as the starting point, always ends with the number 1. Although this theory has never been proven, the conjecture is known as the Collatz Conjecture (named after Lothar Collatz, who posed the idea in 1937). Given an integer, $n>=slant 1$, this conjecture pertains to the sequence h(n), which we recursively define as follows: If n=1, the sequence is composed of a single integer: 1 If n is even, the sequence is composed of n followed by sequence h(n/2) If n is odd, the sequence is composed of n followed by sequence h(3* n + 1) For example, the following are the sequences for the numbers 5 and 7: $h(5) = (5, 16, 8, 4, 2, 1)$ $h(7) = (7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1)$ The h(n) sequence is commonly known as the hailstone sequence, because of its nature of going up and down like a hailstone in a cloud before eventually falling to Earth. In this problem, you will calculate the sum of all the values in a hailstone sequence. Using the sequences above, the sum of h(5) is 36 and the sum of h(7) is 288. Your solution must use a RECURSIVE function, based on the recursive definition of h(n) presented above. On the exam, any other type of solution will receive zero points! EVEN IF KATTIS JUDGES IT AS CORRECT! Note: You are allowed to add up the numbers iteratively, as long as the h(n) sequence is computed recursively. Input The input contains a single positive integer, n ($0 < n <=slant 2^{32}-1$). Output The output contains a single integer: the sum of all the values in h(n). You may assume that this sum will fit in an unsigned 64-bit integer.",
+  "ProblemDescriptionHtml": "<p>An interesting theory in mathematics is that there is asequence generator that, given any positive integer as thestarting point, always ends with the number <span class=\"tex2jax_process\">$1$</span>. Although this theory has neverbeen proven, the conjecture is known as the Collatz Conjecture(named after Lothar Collatz, who posed the idea in 1937). Givenan integer, <span class=\"tex2jax_process\">$n\\geqslant1$</span>, this conjecture pertains to the sequence<span class=\"tex2jax_process\">$h(n)$</span>, which werecursively define as follows:</p><ul class=\"itemize\"><li><p>If <span class=\"tex2jax_process\">$n=1$</span>, thesequence is composed of a single integer: <span class=\"tex2jax_process\">$1$</span></p></li><li><p>If <span class=\"tex2jax_process\">$n$</span> is even, thesequence is composed of <span class=\"tex2jax_process\">$n$</span> followed by sequence<span class=\"tex2jax_process\">$h(n/2)$</span></p></li><li><p>If <span class=\"tex2jax_process\">$n$</span> is odd, thesequence is composed of <span class=\"tex2jax_process\">$n$</span> followed by sequence<span class=\"tex2jax_process\">$h(3\\cdot n + 1)$</span></p></li></ul><p>For example, the following are the sequences for the numbers<span class=\"tex2jax_process\">$5$</span> and <span class=\"tex2jax_process\">$7$</span>:</p><blockquote class=\"quote\"><p><span class=\"tex2jax_process\">$h(5) = (5, 16, 8, 4, 2,1)$</span></p><p><span class=\"tex2jax_process\">$h(7) = (7, 22, 11, 34, 17,52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1)$</span></p></blockquote><p>The <span class=\"tex2jax_process\">$h(n)$</span> sequence iscommonly known as the <em>hailstone sequence</em>, because ofits nature of going up and down like a hailstone in a cloudbefore eventually falling to Earth. In this problem, you willcalculate the <em>sum</em> of all the values in a hailstonesequence. Using the sequences above, the sum of <span class=\"tex2jax_process\">$h(5)$</span> is <span class=\"tex2jax_process\">$36$</span> and the sum of <span class=\"tex2jax_process\">$h(7)$</span> is <span class=\"tex2jax_process\">$288$</span>.</p><center><p><b class=\"bfseries\">Your solution must use a<em>RECURSIVE</em> function,<br>based on the recursive definition of <span class=\"tex2jax_process\">$h(n)$</span> presented above.</b></p><p><b class=\"bfseries\">On the exam, any other type ofsolution will receive zero points!</b></p><p><b class=\"bfseries\">EVEN IF KATTIS JUDGES IT ASCORRECT!</b></p></center><p>Note: You <em>are</em> allowed to add up the numbersiteratively, as long as the <span class=\"tex2jax_process\">$h(n)$</span> sequence is computedrecursively.</p><h2>Input</h2><p>The input contains a single positive integer, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0&lt; n \\leqslant 2^{32}-1$</span>).</p><h2>Output</h2><p>The output contains a single integer: the sum of all thevalues in <span class=\"tex2jax_process\">$h(n)$</span>. You mayassume that this sum will fit in an unsigned 64-bitinteger.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a single positive integer, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0&lt; n \\leqslant 2^{32}-1$</span>).</p>",
+    "text": "The input contains a single positive integer, n ($0 < n <=slant 2^{32}-1$)."
+  },
+  "OutputSection": {
+    "html": "<p>The output contains a single integer: the sum of all thevalues in <span class=\"tex2jax_process\">$h(n)$</span>. You mayassume that this sum will fit in an unsigned 64-bitinteger.</p>",
+    "text": "The output contains a single integer: the sum of all the values in h(n). You may assume that this sum will fit in an unsigned 64-bit integer."
+  },
+  "SampleIO": [
+    {
+      "input": "5",
+      "output": "36"
+    },
+    {
+      "input": "7",
+      "output": "288"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.0",
+    "difficultyLabel": "Easy",
+    "source": "University of Chicago - Department of Computer Science",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "48",
+    "fullSolves": "1290",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "1504"
+    ]
+  }
+}

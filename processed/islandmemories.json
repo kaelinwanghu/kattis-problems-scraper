@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/islandmemories",
+  "ProblemTitle": "Island Memories",
+  "ProblemSlug": "islandmemories",
+  "ProblemDescription": "There is an island country that has n islands numbered 1 to n. The islands are connected by n - 1 bidirectional drawbridges, such that it is possible travel from each island to every other island. Every drawbridge can be lifted to provide clearance for boat traffic. Sometimes a drawbridge can be lifted for a prolonged period of time, during which the country operates as two zones of road traffic. Each zone is a maximal set of islands connected by the un-lifted drawbridges. It is impossible to travel by road from one zone to the other zone. The country never lifts more than one drawbridge at any time in order to mitigate the inconvenience of road travel. You are writing a tourist guide for people who would like to visit this island country. You found that the country does not yet have a map that describes how their islands are connected by drawbridges. You thus interviewed m islanders who live in this country to gain some information. Each islander told you a memory that describes which islands were in their zone sometime in the past when there was a drawbridge lifted. However, some islanders might have remembered things wrong. You would like to check if all the islanders’ memories are consistent, which means that there exists a way to connect the islands by drawbridges so that all the zones described by the m islanders can actually be formed after lifting exactly one drawbridge at a time. Input The first line has two integers n, m (2 <= n, m <= 1\\, 000), the number of islands in the country and the number of islanders you interviewed. This is followed by m islanders’ memories. Each islander’s memory starts with a single integer k (1 <= k < n) on the first line, the number of islands that are in this islander’s zone. The next line has k integers in increasing order giving those islands in the zone. You may assume that the islanders never left out any islands in their zone when describing their memories (i.e. each set of islands in a memory is maximal as connected by the un-lifted drawbridges). Output Output 1 if all the islanders’ memories are consistent, or 0 otherwise.",
+  "ProblemDescriptionHtml": "<p>There is an island country that has <span class=\"tex2jax_process\">$n$</span> islands numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>. The islands are connected by<span class=\"tex2jax_process\">$n - 1$</span> bidirectionaldrawbridges, such that it is possible travel from each islandto every other island. Every drawbridge can be lifted toprovide clearance for boat traffic. Sometimes a drawbridge canbe lifted for a prolonged period of time, during which thecountry operates as two <i class=\"it\">zones</i> of roadtraffic. Each zone is a maximal set of islands connected by theun-lifted drawbridges. It is impossible to travel by road fromone zone to the other zone. The country never lifts more thanone drawbridge at any time in order to mitigate theinconvenience of road travel.</p><p>You are writing a tourist guide for people who would like tovisit this island country. You found that the country does notyet have a map that describes how their islands are connectedby drawbridges. You thus interviewed <span class=\"tex2jax_process\">$m$</span> islanders who live in this countryto gain some information. Each islander told you a memory thatdescribes which islands were in their zone sometime in the pastwhen there was a drawbridge lifted. However, some islandersmight have remembered things wrong. You would like to check ifall the islanders’ memories are consistent, which means thatthere exists a way to connect the islands by drawbridges sothat all the zones described by the <span class=\"tex2jax_process\">$m$</span> islanders can actually be formedafter lifting exactly one drawbridge at a time.</p><h2>Input</h2><p>The first line has two integers <span class=\"tex2jax_process\">$n, m$</span> (<span class=\"tex2jax_process\">$2 \\leq n, m \\leq 1\\, 000$</span>), thenumber of islands in the country and the number of islandersyou interviewed.</p><p>This is followed by <span class=\"tex2jax_process\">$m$</span>islanders’ memories. Each islander’s memory starts with asingle integer <span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\leq k &lt; n$</span>) on thefirst line, the number of islands that are in this islander’szone. The next line has <span class=\"tex2jax_process\">$k$</span> integers in increasing ordergiving those islands in the zone. You may assume that theislanders never left out any islands in their zone whendescribing their memories (i.e. each set of islands in a memoryis maximal as connected by the un-lifted drawbridges).</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$1$</span> if all theislanders’ memories are consistent, or <span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line has two integers <span class=\"tex2jax_process\">$n, m$</span> (<span class=\"tex2jax_process\">$2 \\leq n, m \\leq 1\\, 000$</span>), thenumber of islands in the country and the number of islandersyou interviewed.</p><p>This is followed by <span class=\"tex2jax_process\">$m$</span>islanders’ memories. Each islander’s memory starts with asingle integer <span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\leq k &lt; n$</span>) on thefirst line, the number of islands that are in this islander’szone. The next line has <span class=\"tex2jax_process\">$k$</span> integers in increasing ordergiving those islands in the zone. You may assume that theislanders never left out any islands in their zone whendescribing their memories (i.e. each set of islands in a memoryis maximal as connected by the un-lifted drawbridges).</p>",
+    "text": "The first line has two integers n, m (2 <= n, m <= 1\\, 000), the number of islands in the country and the number of islanders you interviewed. This is followed by m islanders’ memories. Each islander’s memory starts with a single integer k (1 <= k < n) on the first line, the number of islands that are in this islander’s zone. The next line has k integers in increasing order giving those islands in the zone. You may assume that the islanders never left out any islands in their zone when describing their memories (i.e. each set of islands in a memory is maximal as connected by the un-lifted drawbridges)."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$1$</span> if all theislanders’ memories are consistent, or <span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+    "text": "Output 1 if all the islanders’ memories are consistent, or 0 otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2\n2\n1 2\n3\n1 2 3",
+      "output": "1"
+    },
+    {
+      "input": "5 2\n2\n1 4\n3\n1 2 4",
+      "output": "1"
+    },
+    {
+      "input": "5 2\n2\n1 2\n2\n1 3",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Yingying Wu"
+    ],
+    "source": "2024 ICPC South Central, South East and Mid Atlantic Regional (November 16, 2024)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "686",
+    "fullSolves": "53",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "URL": "https://open.kattis.com/problems/nizovi",
+  "ProblemTitle": "Nizovi",
+  "ProblemSlug": "nizovi",
+  "ProblemDescription": "An array in a certain programming language is defined in the following way: The beginning and the end of an array is denoted by an open and closed curly bracket, respectively. Inside the curly braces, there are 0 or more values separated by commas (there is no comma after the last value in the array). Each value can be a word (a sequence of lowercase letters of the English alphabet) or another array. Examples of correctly defined arrays are: “{}”, “{a,b,c}”, and “{abc,znj,{novi,niz},pozz}”. Recently, you’ve noticed that the programming language does not throw an error if you do not place the appropriate number of spaces and new lines before or after the curly braces or the commas. Given the fact that you do not like the values being so “squished” together, you’ve decided to get to work and modify the shape of the array in the following way: Each value that is not an array or denotes the beginning or the end of the array (curly braces) will be in its own line. The commas are “connected” with the value located directly before them and there is a new line after each comma. After the curly bracket denoting the beginning of an array, the indentation of the content increases (shifting the output to the right) by 2 spaces. Before the curly bracket denoting the end of an array ’}’, the indentation of the content decreases (shifting the output to the left) by 2 spaces. The final line with the last curly bracket ends in a new line. Input The first line of input contains an array of characters S (2 <= |S| <= 1\\, 500), representing the array from the task. The array is well-formed according to the array definition given at the beginning of the problem description. Output The output must consist of the modified version of the array from the task. Judging for this problem is sensitive to changes in spaces and newlines.",
+  "ProblemDescriptionHtml": "<p>An array in a certain programming language is defined in thefollowing way:</p><ul class=\"itemize\"><li><p>The beginning and the end of an array is denoted by anopen and closed curly bracket, respectively.</p></li><li><p>Inside the curly braces, there are <span class=\"tex2jax_process\">$0$</span> or more values separated bycommas (there is no comma after the last value in thearray).</p></li><li><p>Each value can be a word (a sequence of lowercaseletters of the English alphabet) or another array.</p></li><li><p>Examples of correctly defined arrays are: “<tt class=\"ttfamily\">{}</tt>”, “<tt class=\"ttfamily\">{a,b,c}</tt>”,and “<tt class=\"ttfamily\">{abc,znj,{novi,niz},pozz}</tt>”.</p></li></ul><p>Recently, you’ve noticed that the programming language doesnot throw an error if you do not place the appropriate numberof spaces and new lines before or after the curly braces or thecommas. Given the fact that you do not like the values being so“squished” together, you’ve decided to get to work and modifythe shape of the array in the following way:</p><ul class=\"itemize\"><li><p>Each value that is not an array or denotes the beginningor the end of the array (curly braces) will be in its ownline.</p></li><li><p>The commas are “connected” with the value locateddirectly before them and there is a new line after eachcomma.</p></li><li><p>After the curly bracket denoting the beginning of anarray, the indentation of the content increases (shiftingthe output to the right) by <span class=\"tex2jax_process\">$2$</span> spaces.</p></li><li><p>Before the curly bracket denoting the end of an array’<tt class=\"ttfamily\">}</tt>’, the indentation of thecontent decreases (shifting the output to the left) by<span class=\"tex2jax_process\">$2$</span> spaces.</p></li><li><p>The final line with the last curly bracket ends in a newline.</p></li></ul><h2>Input</h2><p>The first line of input contains an array of characters<span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$2 \\leq |S| \\leq 1\\, 500$</span>),representing the array from the task. The array is well-formedaccording to the array definition given at the beginning of theproblem description.</p><h2>Output</h2><p>The output must consist of the modified version of the arrayfrom the task. Judging for this problem is sensitive to changesin spaces and newlines.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an array of characters<span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$2 \\leq |S| \\leq 1\\, 500$</span>),representing the array from the task. The array is well-formedaccording to the array definition given at the beginning of theproblem description.</p>",
+    "text": "The first line of input contains an array of characters S (2 <= |S| <= 1\\, 500), representing the array from the task. The array is well-formed according to the array definition given at the beginning of the problem description."
+  },
+  "OutputSection": {
+    "html": "<p>The output must consist of the modified version of the arrayfrom the task. Judging for this problem is sensitive to changesin spaces and newlines.</p>",
+    "text": "The output must consist of the modified version of the array from the task. Judging for this problem is sensitive to changes in spaces and newlines."
+  },
+  "SampleIO": [
+    {
+      "input": "{abc,ono,sto}",
+      "output": "{\n  abc,\n  ono,\n  sto\n}"
+    },
+    {
+      "input": "{}",
+      "output": "{\n}"
+    },
+    {
+      "input": "{znakovi}",
+      "output": "{\n  znakovi\n}"
+    },
+    {
+      "input": "{a,b,{c,d},e,{}}",
+      "output": "{\n  a,\n  b,\n  {\n    c,\n    d\n  },\n  e,\n  {\n  }\n}"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Tonko Sabolčec"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #7",
+    "fastest": "0.00",
+    "shortest": "70",
+    "fullSolves": "439",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

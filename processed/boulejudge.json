@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/boulejudge",
+  "ProblemTitle": "Boule Judge",
+  "ProblemSlug": "boulejudge",
+  "ProblemDescription": "A round of boule played. By Arne Nordmann, CC BY-SA 3.0. Jonna recently retired, and nowadays does nothing but drink coffee and play a game Swedes call boule – and she’s all out of coffee. Boule1 is played by two teams throwing 6 heavy metal balls called boules as close to a small wooden ball, the jack, as possible. Scoring a round of boule is quite simple. The team with the closest boule to the jack wins round, and receives one point for each boule of theirs that is closer to the jack than the closest boule of the opposing team. If neither team was closest, the round is tied. For example, consider the boule field in Figure 1, illustrating the first sample case. Jonna’s closest boule at coordinates (22, 80) is \\sqrt{29} length units away from the jack. The opponents’ closest boule at (27, 70), is \\sqrt{74} length units away, so Jonna’s team won the round. Jonna has an additional boule closer to the jack: her fifth boule at (12, 75) is \\sqrt{64} length units away. Since Jonna’s team has two boules closer to the jack than the opponents’ closest boule, her team scores two points. Figure 1: An illustration of the first sample. Jonna’s boules are colored black, and the opponents’ boules are white. The jack is marked in red. A circle is drawn around the jack showing what balls are closer than the opponents’ closest ball. After losing badly in the last weekend tournament Jonna participated in, she’s become convinced that the judge of the tournament isn’t as impartial as he claims. Many times he ruled that the opposing team had a boule closer to the jack than Jonna’s team, even though this was clearly not the case. Jonna therefore wants a mobile app she can pull up whenever she doubts the judge’s decision to determine the score of a round. Being a computer vision expert, it was trivial for Jonna to write a program that identifies the positions of the jack and all the boules on the playing field. However, actually computing the score of the round was a way too algorithmic task for her. Can you help her? Input The first line contains two integers – the coordinates of the jack on the playing field. The next 6 lines each contains two integers – the coordinates of a boule that Jonna’s team threw. The next and final 6 lines each contains two integers – the coordinates of a boule that the opposing team threw. The coordinates $(x, y) of the jack and the boules satisfy 0 \\le x \\le 40 and 0 \\le y \\le 150$. No boule occupies the same coordinates as another boule or the jack. Output If Jonna’s team won the round, first output a line with JONNA. If the opponent’s team won the round, instead output OPPONENTS. If the team tied, output TIE. If the round was not tied, then output a line with the score of the team that won the round.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/boulejudge/file/statement/en/img-0001.jpg\" alt=\"/problems/boulejudge/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A round of boule played.<br>By Arne Nordmann, CC BY-SA 3.0.</div></div><p>Jonna recently retired, and nowadays does nothing but drinkcoffee and play a game Swedes call <em>boule</em> – and she’sall out of coffee. Boule<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> is played bytwo teams throwing <span class=\"tex2jax_process\">$6$</span>heavy metal balls called boules as close to a small woodenball, the <em>jack</em>, as possible. Scoring a round of bouleis quite simple. The team with the closest boule to the jackwins round, and receives one point for each boule of theirsthat is closer to the jack than the closest boule of theopposing team. If neither team was closest, the round istied.</p><p>For example, consider the boule field in Figure&nbsp;1,illustrating the first sample case. Jonna’s closest boule atcoordinates <span class=\"tex2jax_process\">$(22, 80)$</span> is<span class=\"tex2jax_process\">$\\sqrt{29}$</span> length unitsaway from the jack. The opponents’ closest boule at<span class=\"tex2jax_process\">$(27, 70)$</span>, is<span class=\"tex2jax_process\">$\\sqrt{74}$</span> length unitsaway, so Jonna’s team won the round. Jonna has an additionalboule closer to the jack: her fifth boule at <span class=\"tex2jax_process\">$(12, 75)$</span> is <span class=\"tex2jax_process\">$\\sqrt{64}$</span> length units away. SinceJonna’s team has two boules closer to the jack than theopponents’ closest boule, her team scores two points.</p><div id=\"sample\" class=\"figure\"><center><img src=\"/problems/boulejudge/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=1\\textwidth ]{sample1}\" style=\"width:100.00%\"><div class=\"caption\"><b>Figure 1</b>: An illustration of the first sample.Jonna’s boules are colored black, and the opponents’boules are white. The jack is marked in red. A circle isdrawn around the jack showing what balls are closer thanthe opponents’ closest ball.</div></center></div><p>After losing badly in the last weekend tournament Jonnaparticipated in, she’s become convinced that the judge of thetournament isn’t as impartial as he claims. Many times he ruledthat the opposing team had a boule closer to the jack thanJonna’s team, even though this was clearly not the case. Jonnatherefore wants a mobile app she can pull up whenever shedoubts the judge’s decision to determine the score of around.</p><p>Being a computer vision expert, it was trivial for Jonna towrite a program that identifies the positions of the jack andall the boules on the playing field. However, actuallycomputing the score of the round was a way too algorithmic taskfor her. Can you help her?</p><h2>Input</h2><p>The first line contains two integers – the coordinates ofthe jack on the playing field.</p><p>The next <span class=\"tex2jax_process\">$6$</span> lines eachcontains two integers – the coordinates of a boule that Jonna’steam threw.</p><p>The next and final <span class=\"tex2jax_process\">$6$</span>lines each contains two integers – the coordinates of a boulethat the opposing team threw.</p><p>The coordinates <span class=\"tex2jax_process\">$(x,y)$</span> of the jack and the boules satisfy <span class=\"tex2jax_process\">$0 \\le x \\le 40$</span> and <span class=\"tex2jax_process\">$0 \\le y \\le 150$</span>. No boule occupiesthe same coordinates as another boule or the jack.</p><h2>Output</h2><p>If Jonna’s team won the round, first output a line with<tt class=\"ttfamily\">JONNA</tt>. If the opponent’s team won theround, instead output <tt class=\"ttfamily\">OPPONENTS</tt>. Ifthe team tied, output <tt class=\"ttfamily\">TIE</tt>.</p><p>If the round was not tied, then output a line with the scoreof the team that won the round.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers – the coordinates ofthe jack on the playing field.</p><p>The next <span class=\"tex2jax_process\">$6$</span> lines eachcontains two integers – the coordinates of a boule that Jonna’steam threw.</p><p>The next and final <span class=\"tex2jax_process\">$6$</span>lines each contains two integers – the coordinates of a boulethat the opposing team threw.</p><p>The coordinates <span class=\"tex2jax_process\">$(x,y)$</span> of the jack and the boules satisfy <span class=\"tex2jax_process\">$0 \\le x \\le 40$</span> and <span class=\"tex2jax_process\">$0 \\le y \\le 150$</span>. No boule occupiesthe same coordinates as another boule or the jack.</p>",
+    "text": "The first line contains two integers – the coordinates of the jack on the playing field. The next 6 lines each contains two integers – the coordinates of a boule that Jonna’s team threw. The next and final 6 lines each contains two integers – the coordinates of a boule that the opposing team threw. The coordinates $(x, y) of the jack and the boules satisfy 0 \\le x \\le 40 and 0 \\le y \\le 150$. No boule occupies the same coordinates as another boule or the jack."
+  },
+  "OutputSection": {
+    "html": "<p>If Jonna’s team won the round, first output a line with<tt class=\"ttfamily\">JONNA</tt>. If the opponent’s team won theround, instead output <tt class=\"ttfamily\">OPPONENTS</tt>. Ifthe team tied, output <tt class=\"ttfamily\">TIE</tt>.</p><p>If the round was not tied, then output a line with the scoreof the team that won the round.</p>",
+    "text": "If Jonna’s team won the round, first output a line with JONNA. If the opponent’s team won the round, instead output OPPONENTS. If the team tied, output TIE. If the round was not tied, then output a line with the score of the team that won the round."
+  },
+  "SampleIO": [
+    {
+      "input": "20 75\n22 80\n30 73\n39 149\n32 10\n12 75\n22 91\n27 70\n25 91\n35 100\n15 30\n30 80\n17 87",
+      "output": "JONNA\n2"
+    },
+    {
+      "input": "2 128\n14 92\n4 114\n22 36\n14 83\n5 132\n2 12\n20 105\n29 42\n30 106\n18 21\n18 91\n2 125",
+      "output": "OPPONENTS\n1"
+    },
+    {
+      "input": "16 74\n39 7\n27 145\n5 2\n34 143\n18 149\n34 5\n39 141\n16 149\n33 147\n24 2\n24 3\n12 0",
+      "output": "TIE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Accenture Coding Challenge 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "149",
+    "fullSolves": "101",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

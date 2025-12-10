@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/memorymatch",
+  "ProblemTitle": "Memory Match",
+  "ProblemSlug": "memorymatch",
+  "ProblemDescription": "You are playing the game “Memory Match”. This game revolves around a set of N picture cards. The cards are organized in pairs: there are N/2 different pictures, each picture occurring on exactly two cards. At the beginning of the game, the cards are shuffled and laid face down on the table. Players then take turns in guessing a pair of cards with the same picture. Each turn consists of picking a face-down card and turning it over to reveal its picture, then picking another face-down card and turning that card over as well. If the pictures on the two turned cards are identical, the cards remain face-up, the player scores a point and may take another turn. If the pictures are different, both cards are turned face-down again and the turn goes to the next player. It is now your turn! Given a description of all previous actions in the game, pick as many matching pairs as possible. Figure 1: Illustration of the first example input. Only cards 3 and 6 have been matched correctly, all other cards are face-down. How many pairs can you score? Input The first line contains an even integer N, the number of cards on the table ($2 <= N <= 1000$). The second line contains an integer K, the number of turns played thus far in the game ($0 <= K <= 1000$). The following K lines each describe a turn. A turn is described by integers C_1 and C_2 followed by words P_1 and P_2. The numbers C_1 and C_2 refer to card positions on the table ($1 <= C_1, C_2 <= N and C_1 != C_2$). The words describe the pictures on the two selected cards. Each word consists of between 1 and 20 lowercase letters in range ‘a’ …‘z’. If P_1 = P_2, the two cards stay face-up and the corresponding positions C_1 and C_2 may not be chosen again. The input is such that at least two cards are still in face-down position. Output Output one line with an integer S, the number of matching pairs you can score with certainty.",
+  "ProblemDescriptionHtml": "<p>You are playing the game “Memory Match”.</p><p>This game revolves around a set of <span class=\"tex2jax_process\">$N$</span> picture cards. The cards areorganized in pairs: there are <span class=\"tex2jax_process\">$N/2$</span> different pictures, each pictureoccurring on exactly two cards.</p><p>At the beginning of the game, the cards are shuffled andlaid face down on the table. Players then take turns inguessing a pair of cards with the same picture. Each turnconsists of picking a face-down card and turning it over toreveal its picture, then picking another face-down card andturning that card over as well. If the pictures on the twoturned cards are identical, the cards remain face-up, theplayer scores a point and may take another turn. If thepictures are different, both cards are turned face-down againand the turn goes to the next player.</p><p>It is now your turn! Given a description of all previousactions in the game, pick as many matching pairs aspossible.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/memorymatch/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{figure.pdf}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the first example input.Only cards <span class=\"tex2jax_process\">$3$</span> and<span class=\"tex2jax_process\">$6$</span> have beenmatched correctly, all other cards are face-down. Howmany pairs can you score?</div></center></div><h2>Input</h2><p>The first line contains an even integer <span class=\"tex2jax_process\">$N$</span>, the number of cards on the table(<span class=\"tex2jax_process\">$2 \\leq N \\leq1000$</span>).</p><p>The second line contains an integer <span class=\"tex2jax_process\">$K$</span>, the number of turns played thusfar in the game (<span class=\"tex2jax_process\">$0 \\leq K \\leq1000$</span>).</p><p>The following <span class=\"tex2jax_process\">$K$</span> lineseach describe a turn. A turn is described by integers<span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> followed by words <span class=\"tex2jax_process\">$P_1$</span> and <span class=\"tex2jax_process\">$P_2$</span>. The numbers <span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> refer to card positions on thetable (<span class=\"tex2jax_process\">$1 \\leq C_1, C_2 \\leqN$</span> and <span class=\"tex2jax_process\">$C_1 \\neqC_2$</span>). The words describe the pictures on the twoselected cards. Each word consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> lowercase letters in range‘<tt class=\"ttfamily\">a</tt>’ …‘<tt class=\"ttfamily\">z</tt>’.If <span class=\"tex2jax_process\">$P_1 = P_2$</span>, the twocards stay face-up and the corresponding positions <span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> may not be chosen again.</p><p>The input is such that at least two cards are still inface-down position.</p><h2>Output</h2><p>Output one line with an integer <span class=\"tex2jax_process\">$S$</span>, the number of matching pairs youcan score with certainty.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an even integer <span class=\"tex2jax_process\">$N$</span>, the number of cards on the table(<span class=\"tex2jax_process\">$2 \\leq N \\leq1000$</span>).</p><p>The second line contains an integer <span class=\"tex2jax_process\">$K$</span>, the number of turns played thusfar in the game (<span class=\"tex2jax_process\">$0 \\leq K \\leq1000$</span>).</p><p>The following <span class=\"tex2jax_process\">$K$</span> lineseach describe a turn. A turn is described by integers<span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> followed by words <span class=\"tex2jax_process\">$P_1$</span> and <span class=\"tex2jax_process\">$P_2$</span>. The numbers <span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> refer to card positions on thetable (<span class=\"tex2jax_process\">$1 \\leq C_1, C_2 \\leqN$</span> and <span class=\"tex2jax_process\">$C_1 \\neqC_2$</span>). The words describe the pictures on the twoselected cards. Each word consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> lowercase letters in range‘<tt class=\"ttfamily\">a</tt>’ …‘<tt class=\"ttfamily\">z</tt>’.If <span class=\"tex2jax_process\">$P_1 = P_2$</span>, the twocards stay face-up and the corresponding positions <span class=\"tex2jax_process\">$C_1$</span> and <span class=\"tex2jax_process\">$C_2$</span> may not be chosen again.</p><p>The input is such that at least two cards are still inface-down position.</p>",
+    "text": "The first line contains an even integer N, the number of cards on the table ($2 <= N <= 1000). The second line contains an integer K$, the number of turns played thus far in the game ($0 <= K <= 1000). The following K$ lines each describe a turn. A turn is described by integers C_1 and C_2 followed by words P_1 and P_2. The numbers C_1 and C_2 refer to card positions on the table ($1 <= C_1, C_2 <= N and C_1 != C_2$). The words describe the pictures on the two selected cards. Each word consists of between 1 and 20 lowercase letters in range ‘a’ …‘z’. If P_1 = P_2, the two cards stay face-up and the corresponding positions C_1 and C_2 may not be chosen again. The input is such that at least two cards are still in face-down position."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line with an integer <span class=\"tex2jax_process\">$S$</span>, the number of matching pairs youcan score with certainty.</p>",
+    "text": "Output one line with an integer S, the number of matching pairs you can score with certainty."
+  },
+  "SampleIO": [
+    {
+      "input": "8\n5\n1 3 earth sun\n2 6 mars sun\n6 3 sun sun\n7 5 earth moon\n2 7 mars earth",
+      "output": "3"
+    },
+    {
+      "input": "10\n6\n1 2 moon earth\n9 10 venus sun\n8 7 moon venus\n1 8 moon moon\n4 10 sun sun\n9 6 venus mars",
+      "output": "3"
+    },
+    {
+      "input": "8\n2\n1 3 moon earth\n2 6 sun earth",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Joris van Rantwijk"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "406",
+    "fullSolves": "849",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

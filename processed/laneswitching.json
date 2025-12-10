@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/laneswitching",
+  "ProblemTitle": "Lane Switching",
+  "ProblemSlug": "laneswitching",
+  "ProblemDescription": "The Autonomous Car Manufacturer (ACM) needs to design algorithms to control their cars. One particular problem is lane switching—if the car needs to switch lanes, it wants to do so in the safest manner. Initially the car is in the leftmost lane, and the car needs to switch to the rightmost lane. The car has a variety of sensors and can obtain the locations of all cars in a section of the highway. When the car needs to switch lanes, it takes a snapshot of the sensor readings and design a plan to switch lanes based on the snapshot. The sensors have limited range. All sensor readings will be distances from the start of the sensor range. For safety reason, the areas outside of the sensor range are assumed to be occupied by cars. You may assume that all other cars are travelling at exactly the speed limit. However, the ACM would like to set itself apart by producing cars that may drive at any speed regardless of the speed limit, as long as it does not hit any other car. For safety reasons, a lane switch is always done while driving at the speed limit. When a lane switch occurs, the destination must have unoccupied space for the car to move into (a perfect fit is allowed). We define the safety factor of the plan as the closest distance to any car while executing the plan. We are only concerned about cars in the same lane, and will ignore distances between cars in different lanes. Obviously, the ACM wants its cars to choose a plan that has the highest safety factor. The first sample input is illustrated below. Input The first line of input contains three integers N ($2 <= N <= 100), M (M >= 1), R$ ($1 <= R <= 1\\, 000\\, 000$) indicating the number of lanes, the number of cars on the road, and the sensor range. The next M lines describe each car with three integers: the lane number (between 0 and N-1, inclusive), the length of the car (positive), and the distance from the start of the sensor range to the back of the car. The distance is non-negative and at most R. The first car given is the ACM car. Lane 0 is the leftmost lane, and lane N-1 is the rightmost lane. There are at most 100 cars in each lane. No two cars will overlap although they may touch bumper-to-bumper. Output If the ACM car can switch from lane 0 to lane N-1, print a single number indicating the maximum achievable safety factor. Otherwise, print Impossible. Your answer will be considered correct if its absolute error does not exceed 10^{-5}.",
+  "ProblemDescriptionHtml": "<p>The Autonomous Car Manufacturer (ACM) needs to designalgorithms to control their cars. One particular problem islane switching—if the car needs to switch lanes, it wants to doso in the safest manner.</p><p>Initially the car is in the leftmost lane, and the car needsto switch to the rightmost lane. The car has a variety ofsensors and can obtain the locations of all cars in a sectionof the highway. When the car needs to switch lanes, it takes asnapshot of the sensor readings and design a plan to switchlanes based on the snapshot. The sensors have limited range.All sensor readings will be distances from the start of thesensor range. For safety reason, the areas outside of thesensor range are assumed to be occupied by cars.</p><p>You may assume that all other cars are travelling at exactlythe speed limit. However, the ACM would like to set itselfapart by producing cars that may drive at any speed regardlessof the speed limit, as long as it does not hit any other car.For safety reasons, a lane switch is always done while drivingat the speed limit.</p><p>When a lane switch occurs, the destination must haveunoccupied space for the car to move into (a perfect fit isallowed). We define the safety factor of the plan as theclosest distance to any car while executing the plan. We areonly concerned about cars in the same lane, and will ignoredistances between cars in different lanes. Obviously, the ACMwants its cars to choose a plan that has the highest safetyfactor.</p><p>The first sample input is illustrated below.</p><center><img src=\"/problems/laneswitching/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{figure.pdf}\" style=\"width:75.00%\"></center><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 100$</span>), <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$M\\geq 1$</span>), <span class=\"tex2jax_process\">$R$</span>(<span class=\"tex2jax_process\">$1 \\leq R \\leq 1\\, 000\\,000$</span>) indicating the number of lanes, the number of carson the road, and the sensor range. The next <span class=\"tex2jax_process\">$M$</span> lines describe each car with threeintegers: the lane number (between 0 and <span class=\"tex2jax_process\">$N-1$</span>, inclusive), the length of thecar (positive), and the distance from the start of the sensorrange to the back of the car. The distance is non-negative andat most <span class=\"tex2jax_process\">$R$</span>. The first cargiven is the ACM car. Lane 0 is the leftmost lane, and lane<span class=\"tex2jax_process\">$N-1$</span> is the rightmostlane.</p><p>There are at most 100 cars in each lane. No two cars willoverlap although they may touch bumper-to-bumper.</p><h2>Output</h2><p>If the ACM car can switch from lane 0 to lane <span class=\"tex2jax_process\">$N-1$</span>, print a single numberindicating the maximum achievable safety factor. Otherwise,print <tt class=\"ttfamily\">Impossible</tt>. Your answer will beconsidered correct if its absolute error does not exceed<span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 100$</span>), <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$M\\geq 1$</span>), <span class=\"tex2jax_process\">$R$</span>(<span class=\"tex2jax_process\">$1 \\leq R \\leq 1\\, 000\\,000$</span>) indicating the number of lanes, the number of carson the road, and the sensor range. The next <span class=\"tex2jax_process\">$M$</span> lines describe each car with threeintegers: the lane number (between 0 and <span class=\"tex2jax_process\">$N-1$</span>, inclusive), the length of thecar (positive), and the distance from the start of the sensorrange to the back of the car. The distance is non-negative andat most <span class=\"tex2jax_process\">$R$</span>. The first cargiven is the ACM car. Lane 0 is the leftmost lane, and lane<span class=\"tex2jax_process\">$N-1$</span> is the rightmostlane.</p><p>There are at most 100 cars in each lane. No two cars willoverlap although they may touch bumper-to-bumper.</p>",
+    "text": "The first line of input contains three integers N ($2 <= N <= 100), M (M >= 1), R$ ($1 <= R <= 1\\, 000\\, 000$) indicating the number of lanes, the number of cars on the road, and the sensor range. The next M lines describe each car with three integers: the lane number (between 0 and N-1, inclusive), the length of the car (positive), and the distance from the start of the sensor range to the back of the car. The distance is non-negative and at most R. The first car given is the ACM car. Lane 0 is the leftmost lane, and lane N-1 is the rightmost lane. There are at most 100 cars in each lane. No two cars will overlap although they may touch bumper-to-bumper."
+  },
+  "OutputSection": {
+    "html": "<p>If the ACM car can switch from lane 0 to lane <span class=\"tex2jax_process\">$N-1$</span>, print a single numberindicating the maximum achievable safety factor. Otherwise,print <tt class=\"ttfamily\">Impossible</tt>. Your answer will beconsidered correct if its absolute error does not exceed<span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+    "text": "If the ACM car can switch from lane 0 to lane N-1, print a single number indicating the maximum achievable safety factor. Otherwise, print Impossible. Your answer will be considered correct if its absolute error does not exceed 10^{-5}."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5 100\n0 10 10\n1 10 5\n1 20 35\n2 2 18\n2 40 50",
+      "output": "2.500000"
+    },
+    {
+      "input": "4 5 100\n0 30 10\n1 10 5\n1 20 35\n2 2 18\n2 40 50",
+      "output": "Impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Brandon Fuller"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1417",
+    "fullSolves": "134",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

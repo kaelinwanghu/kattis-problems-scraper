@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/junglejob",
+  "ProblemTitle": "Jungle Job",
+  "ProblemSlug": "junglejob",
+  "ProblemDescription": "Your local jungle is being taken over by monkeys! Trees are quickly being colonized by them! As a Brave Ape Pictures Collector, this is your chance of taking sooo many pictures of primates that for sure will amaze your colleagues. In particular, each day, one new monkey discovers your favourite tree containing n branches. From your long experience observing primates, you know two things. First, each branch of the tree only has room for a single monkey. Second, monkeys are very social animals and always stick together in groups, that is, the branches they occupy form a single connected component. This particular invasive species of monkeys happens to be new to you and you have not yet learned to distinguish them from each other. Still you wonder: how many different pictures of the monkey colony could you take on each day, until the tree is full of monkeys? As an example, consider the first sample case, visualized in Figure 1. On the third day, there are four different pictures you can take of the monkey colony. Figure 1: Visualization of the first sample case on the third day. Branches are connected if they overlap (note the small gap between branches 1 and 2, and between branches 3 and 4). Monkey image from freevector.com Given the exact structure of your favourite tree, determine for each day from 1 to n the number of different sets of branches the monkeys could occupy on that day, modulo 10^9+7. Input The input consists of: One line with an integer n (1<= n<= 1000), the number of branches in the tree. n-1 lines, the ith of which (1<= i<= n-1) contains an integer p_i (0<= p_i<i), indicating that branch i is connected to the upper end of branch p_i. The branches are numbered from 0 to n-1, inclusive. Branch 0 is connected to the roots of the tree and can also host a single monkey. Output Output n integers. The kth integer should be the number of connected subtrees that consist of exactly k branches, modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<p>Your local jungle is being taken over by monkeys! Trees arequickly being colonized by them! As a Brave Ape PicturesCollector, this is your chance of taking sooo many pictures ofprimates that for sure will amaze your colleagues.</p><p>In particular, each day, one new monkey discovers yourfavourite tree containing <span class=\"tex2jax_process\">$n$</span> branches. From your longexperience observing primates, you know two things. First, eachbranch of the tree only has room for a single monkey. Second,monkeys are very social animals and always stick together ingroups, that is, the branches they occupy form a singleconnected component.</p><p>This particular invasive species of monkeys happens to benew to you and you have not yet learned to distinguish themfrom each other. Still you wonder: how many different picturesof the monkey colony could you take on each day, until the treeis full of monkeys?</p><p>As an example, consider the first sample case, visualized inFigure&nbsp;1. On the third day, there are four differentpictures you can take of the monkey colony.</p><div id=\"fig:monkeys\" class=\"figure\"><center><img src=\"/problems/junglejob/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{monkeys.drawio.pdf}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualization of the first sample caseon the third day. Branches are connected if they overlap(note the small gap between branches <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2$</span>, and between branches<span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$4$</span>).</div><small class=\"footnotesize\">Monkey image from<a href=\"https://www.freevector.com/flat-brown-monkey-25484\">freevector.com</a></small></center></div><p>Given the exact structure of your favourite tree, determinefor each day from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span> the number ofdifferent sets of branches the monkeys could occupy on thatday, modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>), the number ofbranches in the tree.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of which(<span class=\"tex2jax_process\">$1\\leq i\\leq n-1$</span>)contains an integer <span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0\\leq p_i&lt;i$</span>), indicating thatbranch <span class=\"tex2jax_process\">$i$</span> isconnected to the upper end of branch <span class=\"tex2jax_process\">$p_i$</span>.</p></li></ul><p>The branches are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>, inclusive. Branch <span class=\"tex2jax_process\">$0$</span> is connected to the roots of thetree and can also host a single monkey.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> integers.The <span class=\"tex2jax_process\">$k$</span>th integer shouldbe the number of connected subtrees that consist of exactly<span class=\"tex2jax_process\">$k$</span> branches, modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>), the number ofbranches in the tree.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of which(<span class=\"tex2jax_process\">$1\\leq i\\leq n-1$</span>)contains an integer <span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0\\leq p_i&lt;i$</span>), indicating thatbranch <span class=\"tex2jax_process\">$i$</span> isconnected to the upper end of branch <span class=\"tex2jax_process\">$p_i$</span>.</p></li></ul><p>The branches are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>, inclusive. Branch <span class=\"tex2jax_process\">$0$</span> is connected to the roots of thetree and can also host a single monkey.</p>",
+    "text": "The input consists of: One line with an integer n (1<= n<= 1000), the number of branches in the tree. n-1 lines, the ith of which (1<= i<= n-1) contains an integer p_i (0<= p_i<i), indicating that branch i is connected to the upper end of branch p_i. The branches are numbered from 0 to n-1, inclusive. Branch 0 is connected to the roots of the tree and can also host a single monkey."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> integers.The <span class=\"tex2jax_process\">$k$</span>th integer shouldbe the number of connected subtrees that consist of exactly<span class=\"tex2jax_process\">$k$</span> branches, modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Output n integers. The kth integer should be the number of connected subtrees that consist of exactly k branches, modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0\n0\n1\n1",
+      "output": "5\n4\n4\n3\n1"
+    },
+    {
+      "input": "3\n0\n1",
+      "output": "3\n2\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jorke de Vlas",
+      "Mike de Vries"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "976",
+    "fullSolves": "13",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

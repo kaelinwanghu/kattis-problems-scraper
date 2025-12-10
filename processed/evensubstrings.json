@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/evensubstrings",
+  "ProblemTitle": "Even Substrings",
+  "ProblemSlug": "evensubstrings",
+  "ProblemDescription": "Image from theconversation.com You are given a string s[1..n] consisting of the first 6 lowercase English letters between a and f. A substring is called even if every distinct letter in it appears an even number of times. For example, in abbacac there are 4 even substrings: abba, bb, acac, bbacac. If a same substring appears at different locations, they shall be counted multiple times, e.g. the string aaa has 2 even substrings aa. You are to process q queries of the following two types: Given a range specified by two integers l and r, count the number of even substrings in s[l..r], the substring of s starting at s[l] and ending at s[r] (both ends are inclusive). Given an index i and a letter x between a and f, change s[i] to x. Input The first line of input has a single string s[1..n] (1 <= n <= 2 * 10^5) consisting of letters between a and f. The second line of input has a single integer q ($1 <= q <= 2 * 10^5$), the number of queries. Each of the next q lines gives one query: Type 1 query has 1~ l~ r ($1 <= l <= r <= n$). Type 2 query has 2~ i~ x (1 <= i <= n), where x is a letter between a and f. There is at least one query of type 1. Output For each type 1 query output the number of even substrings on a single line.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/evensubstrings/file/statement/en/img-0001.jpg\" alt=\"/problems/evensubstrings/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image from <a href=\"https://theconversation.com/testing-times-making-the-case-for-new-school-assessment-13076\">theconversation.com</a></div></div><p>You are given a string <span class=\"tex2jax_process\">$s[1..n]$</span> consisting of the first<span class=\"tex2jax_process\">$6$</span> lowercase Englishletters between <tt class=\"tt\">a</tt> and <tt class=\"tt\">f</tt>. A substring is called <i class=\"it\">even</i> ifevery distinct letter in it appears an even number of times.For example, in <tt class=\"tt\">abbacac</tt> there are<span class=\"tex2jax_process\">$4$</span> even substrings:<tt class=\"tt\">abba</tt>, <tt class=\"tt\">bb</tt>, <tt class=\"tt\">acac</tt>, <tt class=\"tt\">bbacac</tt>. If a same substringappears at different locations, they shall be counted multipletimes, e.g. the string <tt class=\"tt\">aaa</tt> has <span class=\"tex2jax_process\">$2$</span> even substrings <tt class=\"tt\">aa</tt>.</p><p>You are to process <span class=\"tex2jax_process\">$q$</span>queries of the following two types:</p><ol class=\"enumerate\"><li><p>Given a range specified by two integers <span class=\"tex2jax_process\">$l$</span> and <span class=\"tex2jax_process\">$r$</span>, count the number of evensubstrings in <span class=\"tex2jax_process\">$s[l..r]$</span>, the substring of<span class=\"tex2jax_process\">$s$</span> starting at<span class=\"tex2jax_process\">$s[l]$</span> and ending at<span class=\"tex2jax_process\">$s[r]$</span> (both ends areinclusive).</p></li><li><p>Given an index <span class=\"tex2jax_process\">$i$</span>and a letter <span class=\"tex2jax_process\">$x$</span>between <tt class=\"tt\">a</tt> and <tt class=\"tt\">f</tt>,change <span class=\"tex2jax_process\">$s[i]$</span> to<span class=\"tex2jax_process\">$x$</span>.</p></li></ol><h2>Input</h2><p>The first line of input has a single string <span class=\"tex2jax_process\">$s[1..n]$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^5$</span>)consisting of letters between <tt class=\"tt\">a</tt> and<tt class=\"tt\">f</tt>.</p><p>The second line of input has a single integer <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^5$</span>), the number of queries. Eachof the next <span class=\"tex2jax_process\">$q$</span> linesgives one query:</p><ul class=\"itemize\"><li><p>Type <span class=\"tex2jax_process\">$1$</span> query has<span class=\"tex2jax_process\">$1~ l~ r$</span>(<span class=\"tex2jax_process\">$1 \\leq l \\leq r \\leqn$</span>).</p></li><li><p>Type <span class=\"tex2jax_process\">$2$</span> query has<span class=\"tex2jax_process\">$2~ i~ x$</span>(<span class=\"tex2jax_process\">$1 \\leq i \\leq n$</span>),where <span class=\"tex2jax_process\">$x$</span> is a letterbetween <tt class=\"tt\">a</tt> and <tt class=\"tt\">f</tt>.</p></li></ul><p>There is at least one query of type <span class=\"tex2jax_process\">$1$</span>.</p><h2>Output</h2><p>For each type <span class=\"tex2jax_process\">$1$</span> queryoutput the number of even substrings on a single line.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input has a single string <span class=\"tex2jax_process\">$s[1..n]$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^5$</span>)consisting of letters between <tt class=\"tt\">a</tt> and<tt class=\"tt\">f</tt>.</p><p>The second line of input has a single integer <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^5$</span>), the number of queries. Eachof the next <span class=\"tex2jax_process\">$q$</span> linesgives one query:</p><ul class=\"itemize\"><li><p>Type <span class=\"tex2jax_process\">$1$</span> query has<span class=\"tex2jax_process\">$1~ l~ r$</span>(<span class=\"tex2jax_process\">$1 \\leq l \\leq r \\leqn$</span>).</p></li><li><p>Type <span class=\"tex2jax_process\">$2$</span> query has<span class=\"tex2jax_process\">$2~ i~ x$</span>(<span class=\"tex2jax_process\">$1 \\leq i \\leq n$</span>),where <span class=\"tex2jax_process\">$x$</span> is a letterbetween <tt class=\"tt\">a</tt> and <tt class=\"tt\">f</tt>.</p></li></ul><p>There is at least one query of type <span class=\"tex2jax_process\">$1$</span>.</p>",
+    "text": "The first line of input has a single string s[1..n] (1 <= n <= 2 * 10^5) consisting of letters between a and f. The second line of input has a single integer q ($1 <= q <= 2 * 10^5$), the number of queries. Each of the next q lines gives one query: Type 1 query has 1~ l~ r ($1 <= l <= r <= n$). Type 2 query has 2~ i~ x (1 <= i <= n), where x is a letter between a and f. There is at least one query of type 1."
+  },
+  "OutputSection": {
+    "html": "<p>For each type <span class=\"tex2jax_process\">$1$</span> queryoutput the number of even substrings on a single line.</p>",
+    "text": "For each type 1 query output the number of even substrings on a single line."
+  },
+  "SampleIO": [
+    {
+      "input": "abbacac\n8\n1 1 7\n2 5 a\n1 4 6\n1 1 7\n2 6 b\n1 2 6\n1 5 7\n1 1 1",
+      "output": "4\n2\n6\n4\n0\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "2021 ICPC North America Regionals (February 26 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.56",
+    "shortest": "977",
+    "fullSolves": "69",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

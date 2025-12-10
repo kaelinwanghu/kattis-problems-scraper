@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mushroommisery",
+  "ProblemTitle": "Mushroom Misery",
+  "ProblemSlug": "mushroommisery",
+  "ProblemDescription": "The Institute of Ubiquitousness in Lichtenstein, LIU, conducts a project where the effect of a special type of fungi, sphera carnelevarium, are studied. This fungus is very special, since it grows in a circular fashion from its centre, without interference from other objects or other individuals. Until now, the impact of this forest-living creature has been measured by examining a grid consisting of n * n squares of size 1 m^2. A grid square is considered affected if fungi are present in the square, otherwise it is considered clean. Grid squares where the fungus merely touches the border of the square are not considered affected. Of course, the task of examining grids is tedious and now unnecessary, since Prof. Müggel discovered that the grow rate is exactly 2.718281828 m/day. Now, counting the number of affected squares should be like a stroll in the park, right? Since there are a lot of old data which will be compared to the new data, the rules of counting the squares must be the same. Figure 1: Illustrations of the two sample cases. Input Input starts with a line containing two integers s and n such that 1 \\le s \\le 100\\, 000 and 0 \\le n \\le 100, where s is the size of the grid in meters and n is the number of individuals in the test grid. After this line, n lines follows, each line consisting of three real numbers, 0 \\le x \\le s, 0 \\le y \\le s and 0 < r \\le s , where x and y are the zero-based coordinates of the centre of the individual and r is the (estimated) radius in meters. All real values are given with at most 10 digits after the decimal point. Output For every test case, output one line containing the number of affected squares (a number between 0 and s^2). You may assume that the input is such that increasing the radius of any mushroom by 10^{-6} meters would not change the answer.",
+  "ProblemDescriptionHtml": "<p>The Institute of Ubiquitousness in Lichtenstein, LIU,conducts a project where the effect of a special type of fungi,sphera carnelevarium, are studied. This fungus is very special,since it grows in a circular fashion from its centre, withoutinterference from other objects or other individuals.</p><p>Until now, the impact of this forest-living creature hasbeen measured by examining a grid consisting of <span class=\"tex2jax_process\">$n \\times n$</span> squares of size<span class=\"tex2jax_process\">$1$</span> m<span class=\"tex2jax_process\">$^2$</span>. A grid square is consideredaffected if fungi are present in the square, otherwise it isconsidered clean. Grid squares where the fungus merely touchesthe border of the square are not considered affected.</p><p>Of course, the task of examining grids is tedious and nowunnecessary, since Prof.&nbsp;Müggel discovered that the growrate is exactly <span class=\"tex2jax_process\">$2.718281828$</span> m/day. Now, counting thenumber of affected squares should be like a stroll in the park,right? Since there are a lot of old data which will be comparedto the new data, the rules of counting the squares must be thesame.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/mushroommisery/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{fig1}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustrations of the two sample cases.</div></center></div><h2>Input</h2><p>Input starts with a line containing two integers<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$n$</span> such that <span class=\"tex2jax_process\">$1 \\le s \\le 100\\, 000$</span> and<span class=\"tex2jax_process\">$0 \\le n \\le 100$</span>, where<span class=\"tex2jax_process\">$s$</span> is the size of thegrid in meters and <span class=\"tex2jax_process\">$n$</span> isthe number of individuals in the test grid. After this line,<span class=\"tex2jax_process\">$n$</span> lines follows, eachline consisting of three real numbers, <span class=\"tex2jax_process\">$0 \\le x \\le s$</span>, <span class=\"tex2jax_process\">$0 \\le y \\le s$</span> and <span class=\"tex2jax_process\">$0 &lt; r \\le s$</span> , where <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are the zero-based coordinates ofthe centre of the individual and <span class=\"tex2jax_process\">$r$</span> is the (estimated) radius inmeters.</p><p>All real values are given with at most <span class=\"tex2jax_process\">$10$</span> digits after the decimalpoint.</p><h2>Output</h2><p>For every test case, output one line containing the numberof affected squares (a number between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$s^2$</span>).</p><p>You may assume that the input is such that increasing theradius of any mushroom by <span class=\"tex2jax_process\">$10^{-6}$</span> meters would not change theanswer.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing two integers<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$n$</span> such that <span class=\"tex2jax_process\">$1 \\le s \\le 100\\, 000$</span> and<span class=\"tex2jax_process\">$0 \\le n \\le 100$</span>, where<span class=\"tex2jax_process\">$s$</span> is the size of thegrid in meters and <span class=\"tex2jax_process\">$n$</span> isthe number of individuals in the test grid. After this line,<span class=\"tex2jax_process\">$n$</span> lines follows, eachline consisting of three real numbers, <span class=\"tex2jax_process\">$0 \\le x \\le s$</span>, <span class=\"tex2jax_process\">$0 \\le y \\le s$</span> and <span class=\"tex2jax_process\">$0 &lt; r \\le s$</span> , where <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are the zero-based coordinates ofthe centre of the individual and <span class=\"tex2jax_process\">$r$</span> is the (estimated) radius inmeters.</p><p>All real values are given with at most <span class=\"tex2jax_process\">$10$</span> digits after the decimalpoint.</p>",
+    "text": "Input starts with a line containing two integers s and n such that 1 \\le s \\le 100\\, 000 and 0 \\le n \\le 100, where s is the size of the grid in meters and n is the number of individuals in the test grid. After this line, n lines follows, each line consisting of three real numbers, 0 \\le x \\le s, 0 \\le y \\le s and 0 < r \\le s , where x and y are the zero-based coordinates of the centre of the individual and r is the (estimated) radius in meters. All real values are given with at most 10 digits after the decimal point."
+  },
+  "OutputSection": {
+    "html": "<p>For every test case, output one line containing the numberof affected squares (a number between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$s^2$</span>).</p><p>You may assume that the input is such that increasing theradius of any mushroom by <span class=\"tex2jax_process\">$10^{-6}$</span> meters would not change theanswer.</p>",
+    "text": "For every test case, output one line containing the number of affected squares (a number between 0 and s^2). You may assume that the input is such that increasing the radius of any mushroom by 10^{-6} meters would not change the answer."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1\n1.5 1.5 0.44",
+      "output": "1"
+    },
+    {
+      "input": "5 3\n2 3 1.31\n1.5 2.5 0.5\n3 2 0.94",
+      "output": "13"
+    },
+    {
+      "input": "10 1\n4.42 0.23 0.5",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "source": "Swedish Championships 2000",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "1045",
+    "fullSolves": "17",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "27"
+    ]
+  }
+}

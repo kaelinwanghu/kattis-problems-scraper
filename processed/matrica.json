@@ -1,0 +1,53 @@
+{
+  "URL": "https://open.kattis.com/problems/matrica",
+  "ProblemTitle": "Matrica",
+  "ProblemSlug": "matrica",
+  "ProblemDescription": "A matrix is a rectangular table of letters. A square matrix is a matrix with an equal number of rows and columns. A square matrix M is called symmetric if its letters are symmetric with respect to the main diagonal ($M_{ij} = M_{ji} for all pairs of i and j$). The following figure shows two symmetric matrices and two which are not symmetric: AAB AAA ABCD AAB ACC ABA ABCD ACA BCC AAA ABCD DAA ABCD Figure 1: Two symmetric and two non-symmetric matrices. Given a collection of available letters, you are to output a subset of columns in the lexicographically smallest symmetric matrix which can be composed using all the letters. If no such matrix exists, output “IMPOSSIBLE”. To determine if matrix A is lexicographically smaller than matrix B, consider their elements in row-major order (as if you concatenated all rows to form a long string). If the first element in which the matrices differ is smaller in A, then A is lexicographically smaller than B. Input The first line of input contains two integers N $(1 <= N <= 30\\, 000) and K (1 <= K <= 26). N$ is the dimension of the matrix, while K is the number of distinct letters that will appear. Each of the following K lines contains an uppercase letter and a positive integer, separated by a space. The integer denotes how many corresponding letters are to be used. For example, if a line says “A 3”, then the letter A must appear three times in the output matrix. The total number of letters will be exactly N^2. No letter will appear more than once in the input. The next line contains an integer P (1 <= P <= 50), the number of columns that must be output. The last line contains P integers, the indices of columns that must be output. The indices will be between 1 and N inclusive, given in increasing order and without duplicates. Output If it is possible to compose a symmetric matrix from the given collection of letters, output the required columns on N lines, each containing P character, without spaces. Otherwise, output “IMPOSSIBLE” (quotes for clarity).",
+  "ProblemDescriptionHtml": "<p>A matrix is a rectangular table of letters. A square matrixis a matrix with an equal number of rows and columns. A squarematrix <span class=\"tex2jax_process\">$M$</span> is calledsymmetric if its letters are symmetric with respect to the maindiagonal (<span class=\"tex2jax_process\">$M_{ij} =M_{ji}$</span> for all pairs of <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span>).</p><p>The following figure shows two symmetric matrices and twowhich are not symmetric:</p><div id=\"a0000000004\" class=\"figure\"><center><div style=\"width:240.0pt\" class=\"minipage\"><pre>    AAB    AAA    ABCD    AABACC    ABA    ABCD    ACABCC    AAA    ABCD    DAAABCD       </pre></div><div class=\"caption\"><b>Figure 1</b>: Two symmetric and two non-symmetricmatrices.</div></center></div><p>Given a collection of available letters, you are to output asubset of columns in the lexicographically smallest symmetricmatrix which can be composed using all the letters. If no suchmatrix exists, output “<tt class=\"ttfamily\">IMPOSSIBLE</tt>”.</p><p>To determine if matrix <span class=\"tex2jax_process\">$A$</span> is lexicographically smaller thanmatrix <span class=\"tex2jax_process\">$B$</span>, consider theirelements in row-major order (as if you concatenated all rows toform a long string). If the first element in which the matricesdiffer is smaller in <span class=\"tex2jax_process\">$A$</span>,then <span class=\"tex2jax_process\">$A$</span> islexicographically smaller than <span class=\"tex2jax_process\">$B$</span>.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\leq N \\leq 30\\, 000)$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq 26)$</span>. <span class=\"tex2jax_process\">$N$</span> is the dimension of the matrix,while <span class=\"tex2jax_process\">$K$</span> is the number ofdistinct letters that will appear.</p><p>Each of the following <span class=\"tex2jax_process\">$K$</span> lines contains an uppercase letterand a positive integer, separated by a space. The integerdenotes how many corresponding letters are to be used. Forexample, if a line says “<tt class=\"ttfamily\">A 3</tt>”, thenthe letter <span class=\"tex2jax_process\">$A$</span> must appearthree times in the output matrix.</p><p>The total number of letters will be exactly <span class=\"tex2jax_process\">$N^2$</span>. No letter will appear more thanonce in the input. The next line contains an integer<span class=\"tex2jax_process\">$P$</span> <span class=\"tex2jax_process\">$(1 \\leq P \\leq 50)$</span>, the number ofcolumns that must be output. The last line contains<span class=\"tex2jax_process\">$P$</span> integers, the indicesof columns that must be output. The indices will be between 1and <span class=\"tex2jax_process\">$N$</span> inclusive, givenin increasing order and without duplicates.</p><h2>Output</h2><p>If it is possible to compose a symmetric matrix from thegiven collection of letters, output the required columns on<span class=\"tex2jax_process\">$N$</span> lines, each containing<span class=\"tex2jax_process\">$P$</span> character, withoutspaces. Otherwise, output “<tt class=\"ttfamily\">IMPOSSIBLE</tt>” (quotes for clarity).</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\leq N \\leq 30\\, 000)$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq 26)$</span>. <span class=\"tex2jax_process\">$N$</span> is the dimension of the matrix,while <span class=\"tex2jax_process\">$K$</span> is the number ofdistinct letters that will appear.</p><p>Each of the following <span class=\"tex2jax_process\">$K$</span> lines contains an uppercase letterand a positive integer, separated by a space. The integerdenotes how many corresponding letters are to be used. Forexample, if a line says “<tt class=\"ttfamily\">A 3</tt>”, thenthe letter <span class=\"tex2jax_process\">$A$</span> must appearthree times in the output matrix.</p><p>The total number of letters will be exactly <span class=\"tex2jax_process\">$N^2$</span>. No letter will appear more thanonce in the input. The next line contains an integer<span class=\"tex2jax_process\">$P$</span> <span class=\"tex2jax_process\">$(1 \\leq P \\leq 50)$</span>, the number ofcolumns that must be output. The last line contains<span class=\"tex2jax_process\">$P$</span> integers, the indicesof columns that must be output. The indices will be between 1and <span class=\"tex2jax_process\">$N$</span> inclusive, givenin increasing order and without duplicates.</p>",
+    "text": "The first line of input contains two integers N $(1 <= N <= 30\\, 000) and K (1 <= K <= 26). N$ is the dimension of the matrix, while K is the number of distinct letters that will appear. Each of the following K lines contains an uppercase letter and a positive integer, separated by a space. The integer denotes how many corresponding letters are to be used. For example, if a line says “A 3”, then the letter A must appear three times in the output matrix. The total number of letters will be exactly N^2. No letter will appear more than once in the input. The next line contains an integer P (1 <= P <= 50), the number of columns that must be output. The last line contains P integers, the indices of columns that must be output. The indices will be between 1 and N inclusive, given in increasing order and without duplicates."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to compose a symmetric matrix from thegiven collection of letters, output the required columns on<span class=\"tex2jax_process\">$N$</span> lines, each containing<span class=\"tex2jax_process\">$P$</span> character, withoutspaces. Otherwise, output “<tt class=\"ttfamily\">IMPOSSIBLE</tt>” (quotes for clarity).</p>",
+    "text": "If it is possible to compose a symmetric matrix from the given collection of letters, output the required columns on N lines, each containing P character, without spaces. Otherwise, output “IMPOSSIBLE” (quotes for clarity)."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\nA 3\nB 2\nC 4\n3\n1 2 3",
+      "output": "AAB\nACC\nBCC"
+    },
+    {
+      "input": "4 4\nA 4\nB 4\nC 4\nD 4\n4\n1 2 3 4",
+      "output": "AABB\nAACC\nBCDD\nBCDD"
+    },
+    {
+      "input": "4 5\nE 4\nA 3\nB 3\nC 3\nD 3\n2\n2 4",
+      "output": "AC\nBE\nDE\nED"
+    },
+    {
+      "input": "4 6\nF 1\nE 3\nA 3\nB 3\nC 3\nD 3\n4\n1 2 3 4",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "source": "Croatian Open Competition in Informatics 2008/2009, contest #3",
+    "fastest": "0.01",
+    "shortest": "1210",
+    "fullSolves": "24",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "36"
+    ]
+  }
+}

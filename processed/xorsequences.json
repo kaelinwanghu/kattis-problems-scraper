@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/xorsequences",
+  "ProblemTitle": "XOR Sequences",
+  "ProblemSlug": "xorsequences",
+  "ProblemDescription": "Suppose you are given two integers, m and n. You are also given a list of n distinct integers x_1, x_2, \\ldots , x_ n, with $0\\! \\le \\! x_ i\\! \\le \\! 2^ m{-}1. For each number y from 0 to 2^ m{-}1$, you’ve found the number p_ y such that x_{p_ y} has a maximum bitwise-$\\operatorname {XOR} with y$. That is, $y\\! \\oplus \\! x_{p_ y}\\! >\\! y\\! \\oplus \\! x_ i for all i\\! =\\! 1..n, i\\! != \\! p_ y$ (\\oplus means bitwise-$\\operatorname {XOR}$). Now, consider the reverse problem. Given m, n, and the sequence p_0, p_1, \\ldots , p_{2^ m{-}1}, count the number of sequences of distinct integers x_1, x_2, \\ldots , x_ n that could have generated that p sequence from the above algorithm. Two x sequences are different if there is some i such that x_ i in one sequence is different from x_ i in the other sequence. Output this count modulo 10^9{+}7. Input Each test case will begin with a line with two space-separated integers m (0\\! \\le \\! m\\! \\le \\! 16) and n (1\\! \\le \\! n\\! \\le \\! 2^ m), where 2^ m is the length of the p sequence, and n is the length of the x sequences. Each of the next 2^ m lines will contain a single integer p (1\\! \\le \\! p\\! \\le \\! n). These are the values of the sequence $p_0, p_1, \\ldots , p_{2^ m{-}1}$, in order. Every value from 1 to n inclusive will appear at least once. Output Output a single integer, which is the number of sequences x_1, x_2, \\ldots , x_ n which could have generated the sequence p_0, p_1, \\ldots , p_{2^ m{-}1} from the above algorithm, modulo 10^9{+}7.",
+  "ProblemDescriptionHtml": "<p>Suppose you are given two integers, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$n$</span>. You are also given a list of<span class=\"tex2jax_process\">$n$</span> distinct integers<span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span>,with <span class=\"tex2jax_process\">$0\\! \\le \\! x_ i\\! \\le \\! 2^m{-}1$</span>. For each number <span class=\"tex2jax_process\">$y$</span> from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$2^ m{-}1$</span>, you’ve found the number<span class=\"tex2jax_process\">$p_ y$</span> such that<span class=\"tex2jax_process\">$x_{p_ y}$</span> has a maximumbitwise-<span class=\"tex2jax_process\">$\\operatorname{XOR}$</span> with <span class=\"tex2jax_process\">$y$</span>.That is, <span class=\"tex2jax_process\">$y\\! \\oplus \\! x_{p_y}\\! &gt;\\! y\\! \\oplus \\! x_ i$</span> for all <span class=\"tex2jax_process\">$i\\! =\\! 1..n, i\\! \\neq \\! p_ y$</span>(<span class=\"tex2jax_process\">$\\oplus $</span> meansbitwise-<span class=\"tex2jax_process\">$\\operatorname{XOR}$</span>).</p><p>Now, consider the reverse problem. Given <span class=\"tex2jax_process\">$m$</span>, <span class=\"tex2jax_process\">$n$</span>, and the sequence <span class=\"tex2jax_process\">$p_0, p_1, \\ldots , p_{2^ m{-}1}$</span>,count the number of sequences of distinct integers <span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span> that couldhave generated that <span class=\"tex2jax_process\">$p$</span>sequence from the above algorithm. Two <span class=\"tex2jax_process\">$x$</span> sequences are different if thereis some <span class=\"tex2jax_process\">$i$</span> such that<span class=\"tex2jax_process\">$x_ i$</span> in one sequence isdifferent from <span class=\"tex2jax_process\">$x_ i$</span> inthe other sequence. Output this count modulo <span class=\"tex2jax_process\">$10^9{+}7$</span>.</p><h2>Input</h2><p>Each test case will begin with a line with twospace-separated integers <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\! \\le \\! m\\! \\le \\! 16$</span>) and<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! n\\! \\le \\! 2^ m$</span>), where<span class=\"tex2jax_process\">$2^ m$</span> is the length ofthe <span class=\"tex2jax_process\">$p$</span> sequence, and<span class=\"tex2jax_process\">$n$</span> is the length of the<span class=\"tex2jax_process\">$x$</span> sequences.</p><p>Each of the next <span class=\"tex2jax_process\">$2^ m$</span>lines will contain a single integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! p\\! \\le \\! n$</span>). These arethe values of the sequence <span class=\"tex2jax_process\">$p_0,p_1, \\ldots , p_{2^ m{-}1}$</span>, in order. Every value from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> inclusive will appear at leastonce.</p><h2>Output</h2><p>Output a single integer, which is the number of sequences<span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span>which could have generated the sequence <span class=\"tex2jax_process\">$p_0, p_1, \\ldots , p_{2^ m{-}1}$</span> fromthe above algorithm, modulo <span class=\"tex2jax_process\">$10^9{+}7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each test case will begin with a line with twospace-separated integers <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\! \\le \\! m\\! \\le \\! 16$</span>) and<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! n\\! \\le \\! 2^ m$</span>), where<span class=\"tex2jax_process\">$2^ m$</span> is the length ofthe <span class=\"tex2jax_process\">$p$</span> sequence, and<span class=\"tex2jax_process\">$n$</span> is the length of the<span class=\"tex2jax_process\">$x$</span> sequences.</p><p>Each of the next <span class=\"tex2jax_process\">$2^ m$</span>lines will contain a single integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! p\\! \\le \\! n$</span>). These arethe values of the sequence <span class=\"tex2jax_process\">$p_0,p_1, \\ldots , p_{2^ m{-}1}$</span>, in order. Every value from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> inclusive will appear at leastonce.</p>",
+    "text": "Each test case will begin with a line with two space-separated integers m (0\\! \\le \\! m\\! \\le \\! 16) and n (1\\! \\le \\! n\\! \\le \\! 2^ m), where 2^ m is the length of the p sequence, and n is the length of the x sequences. Each of the next 2^ m lines will contain a single integer p (1\\! \\le \\! p\\! \\le \\! n). These are the values of the sequence $p_0, p_1, \\ldots , p_{2^ m{-}1}$, in order. Every value from 1 to n inclusive will appear at least once."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the number of sequences<span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span>which could have generated the sequence <span class=\"tex2jax_process\">$p_0, p_1, \\ldots , p_{2^ m{-}1}$</span> fromthe above algorithm, modulo <span class=\"tex2jax_process\">$10^9{+}7$</span>.</p>",
+    "text": "Output a single integer, which is the number of sequences x_1, x_2, \\ldots , x_ n which could have generated the sequence p_0, p_1, \\ldots , p_{2^ m{-}1} from the above algorithm, modulo 10^9{+}7."
+  },
+  "SampleIO": [
+    {
+      "input": "3 6\n1\n1\n2\n2\n3\n4\n5\n6",
+      "output": "4"
+    },
+    {
+      "input": "2 3\n1\n2\n1\n3",
+      "output": "0"
+    },
+    {
+      "input": "3 8\n1\n2\n3\n4\n5\n6\n7\n8",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "629",
+    "fullSolves": "103",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "130"
+    ]
+  }
+}

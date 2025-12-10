@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/intertwined",
+  "ProblemTitle": "Intertwined",
+  "ProblemSlug": "intertwined",
+  "ProblemDescription": "NCPC (Nordic Cargo Plane Control) are testing a new engine for their cargo planes. To this end they have bound a strong and sturdy infinitely thin rope to the centre of their testing platform, and to the engine. We will place a coordinate system onto this testing platform such that the rope is bound at the origin and lays along the positive x-axis to (d, 0). On this testing platform there are also a number of infinitely thin pillars that can stop the rope, but ignore the engine. As the engine is started it starts rotating the rope counter-clockwise around the origin until it hits a pillar, at which point it is caught and starts rotating around that pillar counter-clockwise instead. The engine is then rotating at a smaller radius as some of the rope is caught between the origin and this pillar. This keeps going until the rope is too short to reach any other pillars. Running these tests, buying all this infinitely thin rope and setting up these infinitely thin pillars, is expensive. Besides, the workers keep getting these nasty paper-like cuts from all these infinitely thin objects. It would be much more economical to just simulate the behaviour. Input The first line contains an integer n, the number of pillars, and an integer d, the length of the rope ($1 <= n <= 10^5, 1 <= d <= 10^9$). The following n lines each contain two integers $x_ i, y_ i$, the coordinates of the ith pillar ($-10^9 <= x_ i, y_ i <= 10^9) for i \\in 1, 2, \\ldots , n$. None of these pillars will lie on the rope. Output Print one line with an integer i, meaning that the rope will end up spinning around the ith pillar in the input. Note that this index is 1-indexed. If the rope doesn’t collide with any pillars $i = -1$. It is guaranteed that changing the input d by at most \\pm 10^{-6} will not change i.",
+  "ProblemDescriptionHtml": "<p>NCPC (Nordic Cargo Plane Control) are testing a new enginefor their cargo planes. To this end they have bound a strongand sturdy infinitely thin rope to the centre of their testingplatform, and to the engine. We will place a coordinate systemonto this testing platform such that the rope is bound at theorigin and lays along the positive <span class=\"tex2jax_process\">$x$</span>-axis to <span class=\"tex2jax_process\">$(d, 0)$</span>. On this testing platformthere are also a number of infinitely thin pillars that canstop the rope, but ignore the engine. As the engine is startedit starts rotating the rope counter-clockwise around the originuntil it hits a pillar, at which point it is caught and startsrotating around that pillar counter-clockwise instead. Theengine is then rotating at a smaller radius as some of the ropeis caught between the origin and this pillar. This keeps goinguntil the rope is too short to reach any other pillars.</p><p>Running these tests, buying all this infinitely thin ropeand setting up these infinitely thin pillars, is expensive.Besides, the workers keep getting these nasty paper-like cutsfrom all these infinitely thin objects. It would be much moreeconomical to just simulate the behaviour.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span>, the number of pillars, and aninteger <span class=\"tex2jax_process\">$d$</span>, the length ofthe rope (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq d \\leq10^9$</span>).</p><p>The following <span class=\"tex2jax_process\">$n$</span> lineseach contain two integers <span class=\"tex2jax_process\">$x_i$</span>, <span class=\"tex2jax_process\">$y_ i$</span>, thecoordinates of the <span class=\"tex2jax_process\">$i$</span>thpillar (<span class=\"tex2jax_process\">$-10^9 \\leq x_ i, y_ i\\leq 10^9$</span>) for <span class=\"tex2jax_process\">$i \\in 1,2, \\ldots , n$</span>. None of these pillars will lie on therope.</p><h2>Output</h2><p>Print one line with an integer <span class=\"tex2jax_process\">$i$</span>, meaning that the rope will end upspinning around the <span class=\"tex2jax_process\">$i$</span>thpillar in the input. Note that this index is <span class=\"tex2jax_process\">$1$</span>-indexed. If the rope doesn’tcollide with any pillars <span class=\"tex2jax_process\">$i =-1$</span>. It is guaranteed that changing the input<span class=\"tex2jax_process\">$d$</span> by at most<span class=\"tex2jax_process\">$\\pm 10^{-6}$</span> will notchange <span class=\"tex2jax_process\">$i$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span>, the number of pillars, and aninteger <span class=\"tex2jax_process\">$d$</span>, the length ofthe rope (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq d \\leq10^9$</span>).</p><p>The following <span class=\"tex2jax_process\">$n$</span> lineseach contain two integers <span class=\"tex2jax_process\">$x_i$</span>, <span class=\"tex2jax_process\">$y_ i$</span>, thecoordinates of the <span class=\"tex2jax_process\">$i$</span>thpillar (<span class=\"tex2jax_process\">$-10^9 \\leq x_ i, y_ i\\leq 10^9$</span>) for <span class=\"tex2jax_process\">$i \\in 1,2, \\ldots , n$</span>. None of these pillars will lie on therope.</p>",
+    "text": "The first line contains an integer n, the number of pillars, and an integer d, the length of the rope ($1 <= n <= 10^5, 1 <= d <= 10^9). The following n$ lines each contain two integers $x_ i, y_ i$, the coordinates of the ith pillar ($-10^9 <= x_ i, y_ i <= 10^9) for i \\in 1, 2, \\ldots , n$. None of these pillars will lie on the rope."
+  },
+  "OutputSection": {
+    "html": "<p>Print one line with an integer <span class=\"tex2jax_process\">$i$</span>, meaning that the rope will end upspinning around the <span class=\"tex2jax_process\">$i$</span>thpillar in the input. Note that this index is <span class=\"tex2jax_process\">$1$</span>-indexed. If the rope doesn’tcollide with any pillars <span class=\"tex2jax_process\">$i =-1$</span>. It is guaranteed that changing the input<span class=\"tex2jax_process\">$d$</span> by at most<span class=\"tex2jax_process\">$\\pm 10^{-6}$</span> will notchange <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "Print one line with an integer i, meaning that the rope will end up spinning around the ith pillar in the input. Note that this index is 1-indexed. If the rope doesn’t collide with any pillars $i = -1$. It is guaranteed that changing the input d by at most \\pm 10^{-6} will not change i."
+  },
+  "SampleIO": [
+    {
+      "input": "5 200\n4 4\n4 -4\n3 1\n-4 4\n-4 -4",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.11",
+    "shortest": "4058",
+    "fullSolves": "10",
+    "ratio": "23%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

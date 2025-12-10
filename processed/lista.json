@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/lista",
+  "ProblemTitle": "Lista",
+  "ProblemSlug": "lista",
+  "ProblemDescription": "Mirko received a birthday present from his aunt in the US – a brand-new doubly-linked list (an example of which is shown in the figure below). The list contains N nodes numbered 1 through N. Two types of moves can be done on the list: Move node X in front of node Y. Move node X after node Y. Mirko played with his new toy for hours, writing down each move on a piece of paper so that he can reconstruct the list’s initial state (nodes 1 through N in order from left to right). When he decided to reconstruct the list, Mirko was astonished to find that there is no easy way to invert the moves and restore the list’s initial state. Mirko cannot know where node X was prior to each move, only where it ended up. Seeing how Mirko is still recovering from the shock, write a program that finds a shortest sequence of moves that restores the list to its initial state from Mirko’s logs. Input The first line of input contains two integers N and M ($2 \\le N \\le 500\\, 000, 0 \\le M \\le 100\\, 000$), the number of nodes and the number of moves made by Mirko. Each of the next M rows contains a description of a single move made by Mirko – the type of move(‘A’ or ‘B’) and two integers X and Y. Output Output the minimum number of moves (call this number K) on the first line. Each of the next K lines should contain a description of a single move in the same format as in the input. Note: The sequence need not be unique.",
+  "ProblemDescriptionHtml": "<p>Mirko received a birthday present from his aunt in the US –a brand-new doubly-linked list (an example of which is shown inthe figure below). The list contains <span class=\"tex2jax_process\">$N$</span> nodes numbered <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$N$</span>. Two types of moves can be done onthe list:</p><ol class=\"enumerate\"><li><p>Move node <span class=\"tex2jax_process\">$X$</span> infront of node <span class=\"tex2jax_process\">$Y$</span>.</p></li><li><p>Move node <span class=\"tex2jax_process\">$X$</span> afternode <span class=\"tex2jax_process\">$Y$</span>.</p></li></ol><div class=\"figure\"><center><img src=\"/problems/lista/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{lista}\" style=\"width:75.00%\"></center></div><p>Mirko played with his new toy for hours, writing down eachmove on a piece of paper so that he can reconstruct the list’sinitial state (nodes <span class=\"tex2jax_process\">$1$</span>through <span class=\"tex2jax_process\">$N$</span> in order fromleft to right).</p><p>When he decided to reconstruct the list, Mirko wasastonished to find that there is no easy way to invert themoves and restore the list’s initial state. Mirko cannot knowwhere node <span class=\"tex2jax_process\">$X$</span> was priorto each move, only where it ended up.</p><p>Seeing how Mirko is still recovering from the shock, write aprogram that finds a shortest sequence of moves that restoresthe list to its initial state from Mirko’s logs.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 500\\, 000$</span>, <span class=\"tex2jax_process\">$0\\le M \\le 100\\, 000$</span>), the number of nodes and thenumber of moves made by Mirko.</p><p>Each of the next <span class=\"tex2jax_process\">$M$</span>rows contains a description of a single move made by Mirko –the type of move(‘<tt class=\"ttfamily\">A</tt>’ or ‘<tt class=\"ttfamily\">B</tt>’) and two integers <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>.</p><h2>Output</h2><p>Output the minimum number of moves (call this number<span class=\"tex2jax_process\">$K$</span>) on the first line.Each of the next <span class=\"tex2jax_process\">$K$</span> linesshould contain a description of a single move in the sameformat as in the input.</p><p><em>Note:</em> The sequence need not be unique.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 500\\, 000$</span>, <span class=\"tex2jax_process\">$0\\le M \\le 100\\, 000$</span>), the number of nodes and thenumber of moves made by Mirko.</p><p>Each of the next <span class=\"tex2jax_process\">$M$</span>rows contains a description of a single move made by Mirko –the type of move(‘<tt class=\"ttfamily\">A</tt>’ or ‘<tt class=\"ttfamily\">B</tt>’) and two integers <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>.</p>",
+    "text": "The first line of input contains two integers N and M ($2 \\le N \\le 500\\, 000, 0 \\le M \\le 100\\, 000$), the number of nodes and the number of moves made by Mirko. Each of the next M rows contains a description of a single move made by Mirko – the type of move(‘A’ or ‘B’) and two integers X and Y."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of moves (call this number<span class=\"tex2jax_process\">$K$</span>) on the first line.Each of the next <span class=\"tex2jax_process\">$K$</span> linesshould contain a description of a single move in the sameformat as in the input.</p><p><em>Note:</em> The sequence need not be unique.</p>",
+    "text": "Output the minimum number of moves (call this number K) on the first line. Each of the next K lines should contain a description of a single move in the same format as in the input. Note: The sequence need not be unique."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1\nA 2 1",
+      "output": "1\nA 1 2"
+    },
+    {
+      "input": "4 3\nB 1 2\nA 4 3\nB 1 4",
+      "output": "2\nA 1 2\nB 4 3"
+    },
+    {
+      "input": "6 5\nA 1 4\nB 2 5\nB 4 2\nB 6 3\nA 3 5",
+      "output": "3\nA 4 5\nB 6 5\nA 2 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "source": "Croatian Open Competition in Informatics 2006/2007, contest #3",
+    "fastest": "0.06",
+    "shortest": "866",
+    "fullSolves": "44",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "59"
+    ]
+  }
+}

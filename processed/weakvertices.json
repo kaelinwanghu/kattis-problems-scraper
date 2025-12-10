@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/weakvertices",
+  "ProblemTitle": "Weak Vertices",
+  "ProblemSlug": "weakvertices",
+  "ProblemDescription": "Engineers like to use triangles. It probably has something to do with how a triangle can provide a lot of structural strength. We can describe the physical structure of some designs using an undirected graph. We’ll say vertex i is part of a triangle if i has two different neighbors j and k such that j and k are neighbors of each other. For this problem, find weak vertices in graphs – those vertices that is not part of any triangle. Figure 1: An illustration of the weak vertices (which are shaded) from the sample input graph. Input Input consists of up to 100 graphs. Each starts with an integer, 1 \\le n \\le 20, giving the number of vertices in the graph. Next come n lines with n integers on each line, which describe an $n * n$ adjacency matrix for the graph. Vertices are numbered from 0 to n - 1. If the adjacency matrix contains a one at row r, column c (where 0 \\le r, c \\le n-1), it means that there is an edge from vertex r to vertex c. Since the graph is undirected, the adjacency matrix is symmetric. The end of input is marked by a value of -1 for n. Output For each graph, produce a line listing the weak vertices ordered from least to greatest.",
+  "ProblemDescriptionHtml": "<p>Engineers like to use triangles. It probably has somethingto do with how a triangle can provide a lot of structuralstrength. We can describe the physical structure of somedesigns using an undirected graph. We’ll say vertex<span class=\"tex2jax_process\">$i$</span> is part of a triangleif <span class=\"tex2jax_process\">$i$</span> has two differentneighbors <span class=\"tex2jax_process\">$j$</span> and<span class=\"tex2jax_process\">$k$</span> such that <span class=\"tex2jax_process\">$j$</span> and <span class=\"tex2jax_process\">$k$</span> are neighbors of each other. Forthis problem, find <em>weak vertices</em> in graphs – thosevertices that is not part of any triangle.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/weakvertices/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{sample}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: An illustration of the weak vertices(which are shaded) from the sample input graph.</div></center></div><h2>Input</h2><p>Input consists of up to <span class=\"tex2jax_process\">$100$</span> graphs. Each starts with aninteger, <span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>,giving the number of vertices in the graph. Next come<span class=\"tex2jax_process\">$n$</span> lines with<span class=\"tex2jax_process\">$n$</span> integers on each line,which describe an <span class=\"tex2jax_process\">$n \\timesn$</span> adjacency matrix for the graph. Vertices are numberedfrom <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>. If the adjacency matrixcontains a one at row <span class=\"tex2jax_process\">$r$</span>,column <span class=\"tex2jax_process\">$c$</span> (where<span class=\"tex2jax_process\">$0 \\le r, c \\le n-1$</span>), itmeans that there is an edge from vertex <span class=\"tex2jax_process\">$r$</span> to vertex <span class=\"tex2jax_process\">$c$</span>. Since the graph is undirected,the adjacency matrix is symmetric. The end of input is markedby a value of <span class=\"tex2jax_process\">$-1$</span> for<span class=\"tex2jax_process\">$n$</span>.</p><h2>Output</h2><p>For each graph, produce a line listing the weak verticesordered from least to greatest.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of up to <span class=\"tex2jax_process\">$100$</span> graphs. Each starts with aninteger, <span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>,giving the number of vertices in the graph. Next come<span class=\"tex2jax_process\">$n$</span> lines with<span class=\"tex2jax_process\">$n$</span> integers on each line,which describe an <span class=\"tex2jax_process\">$n \\timesn$</span> adjacency matrix for the graph. Vertices are numberedfrom <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>. If the adjacency matrixcontains a one at row <span class=\"tex2jax_process\">$r$</span>,column <span class=\"tex2jax_process\">$c$</span> (where<span class=\"tex2jax_process\">$0 \\le r, c \\le n-1$</span>), itmeans that there is an edge from vertex <span class=\"tex2jax_process\">$r$</span> to vertex <span class=\"tex2jax_process\">$c$</span>. Since the graph is undirected,the adjacency matrix is symmetric. The end of input is markedby a value of <span class=\"tex2jax_process\">$-1$</span> for<span class=\"tex2jax_process\">$n$</span>.</p>",
+    "text": "Input consists of up to 100 graphs. Each starts with an integer, 1 \\le n \\le 20, giving the number of vertices in the graph. Next come n lines with n integers on each line, which describe an $n * n$ adjacency matrix for the graph. Vertices are numbered from 0 to n - 1. If the adjacency matrix contains a one at row r, column c (where 0 \\le r, c \\le n-1), it means that there is an edge from vertex r to vertex c. Since the graph is undirected, the adjacency matrix is symmetric. The end of input is marked by a value of -1 for n."
+  },
+  "OutputSection": {
+    "html": "<p>For each graph, produce a line listing the weak verticesordered from least to greatest.</p>",
+    "text": "For each graph, produce a line listing the weak vertices ordered from least to greatest."
+  },
+  "SampleIO": [
+    {
+      "input": "9\n0 1 1 1 0 0 0 0 0\n1 0 0 0 0 0 1 0 0\n1 0 0 1 0 1 0 0 0\n1 0 1 0 0 1 1 0 0\n0 0 0 0 0 0 1 1 0\n0 0 1 1 0 0 0 0 0\n0 1 0 1 1 0 0 1 0\n0 0 0 0 1 0 1 0 1\n0 0 0 0 0 0 0 1 0\n1\n0\n-1",
+      "output": "1 8\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "David Sturgill"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "136",
+    "fullSolves": "6917",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

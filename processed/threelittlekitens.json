@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/threelittlekitens",
+  "ProblemTitle": "Three Little Kittens",
+  "ProblemSlug": "threelittlekitens",
+  "ProblemDescription": "The three little kittens, they lost their mittens, And they began to cry, \"Oh, mother dear, we sadly fear, That we have lost our mittens.\" \"What! Lost your mittens, you naughty kittens! Then you shall have no pie.\" \"Meow, meow, meow.\" \"Then you shall have no pie.\" The three little kittens, they found their mittens, And they began to cry, \"Oh, mother dear, see here, see here, For we have found our mittens.\" \"Put on your mittens, you silly kittens, And you shall have some pie.\" \"Purr, purr, purr, Oh, let us have some pie.\" The three little kittens put on their mittens, And soon ate up the pie, \"Oh, mother dear, we greatly fear, That we have soiled our mittens.\" \"What, soiled your mittens, you naughty kittens!\" Then they began to sigh, \"Meow, meow, meow,\" Then they began to sigh. The three little kittens, they washed their mittens, And hung them out to dry, \"Oh, mother dear, do you not hear, That we have washed our mittens?\" \"What, washed your mittens, then you’re good kittens, But I smell a rat close by.\" \"Meow, meow, meow, We smell a rat close by.\" For this problem we want you to help the kittens find their mittens. Here is what we know: The kittens were playing in the snow. They were wearing little hoodies and had little booties on their hind paws and little mittens on the front paws. The mittens were attached by ribbons strung through the arms of the hoodies. The first kitten had red mittens; the second had green mittens, and the third had blue mittens, all with matching ribbons. But the mittens had gotten wet so the kittens pulled them off and out of their hoodies. You should be able to find them still attached by their ribbons strewn on the white snow. You will be provided with a picture (array) of a rectangular yard with ’W’ marking snow, ’R’ marking the red mittens and ribbon, ’G’ for the green ones, and ’B’ for the blue ones. You will know you have found a red mitten if you find an ’R’ with only one other ’R’ among the (at most 8) neighboring cells of the array. You will know you have found part of the red ribbon if you find an ’R’ with two neighboring cells containing an ’R’. You may assume that there will never be more than 3 mutually adjacent bits of ribbon (a triangle). This means that if you trace a length of ribbon as though it were a path in a maze, you never have to choose among branches. There will always be at least one length of ribbon attaching a pair of mittens. The same idea applies for the green and blue mittens. Input There will be multiple lines of input, the first indicating the number of rows (1-20), the second indicating the number of columns (1-20), and the remaining lines presenting the picture of the yard, row by row, each row consisting of a string of ’W’, ’R’, ’G’, and ’B’ letters representing the color of each cell, column by column. Output Print three lines, one for the red mittens, one for the green, and one for the blue. Each line should have three row - column sets of coordinates representing the leftmost top occurrence of a ribbon/mitten, the leftmost top location of a mitten, and the location of the remaining mitten.",
+  "ProblemDescriptionHtml": "<blockquote class=\"verse\"><p>The three little kittens, they lost their mittens,<br>And they began to cry,<br>\"Oh, mother dear, we sadly fear,<br>That we have lost our mittens.\"<br>\"What! Lost your mittens, you naughty kittens!<br>Then you shall have no pie.\"<br>\"Meow, meow, meow.\"<br>\"Then you shall have no pie.\"<br></p><p>The three little kittens, they found their mittens,<br>And they began to cry,<br>\"Oh, mother dear, see here, see here,<br>For we have found our mittens.\"<br>\"Put on your mittens, you silly kittens,<br>And you shall have some pie.\"<br>\"Purr, purr, purr,<br>Oh, let us have some pie.\"<br></p><p>The three little kittens put on their mittens,<br>And soon ate up the pie,<br>\"Oh, mother dear, we greatly fear,<br>That we have soiled our mittens.\"<br>\"What, soiled your mittens, you naughty kittens!\"<br>Then they began to sigh,<br>\"Meow, meow, meow,\"<br>Then they began to sigh.<br></p><p>The three little kittens, they washed their mittens,<br>And hung them out to dry,<br>\"Oh, mother dear, do you not hear,<br>That we have washed our mittens?\"<br>\"What, washed your mittens, then you’re good kittens,<br>But I smell a rat close by.\"<br>\"Meow, meow, meow,<br>We smell a rat close by.\"<br></p></blockquote><p>For this problem we want you to help the kittens find theirmittens. Here is what we know: The kittens were playing in thesnow. They were wearing little hoodies and had little bootieson their hind paws and little mittens on the front paws. Themittens were attached by ribbons strung through the arms of thehoodies. The first kitten had red mittens; the second had greenmittens, and the third had blue mittens, all with matchingribbons. But the mittens had gotten wet so the kittens pulledthem off and out of their hoodies. You should be able to findthem still attached by their ribbons strewn on the whitesnow.</p><p>You will be provided with a picture (array) of a rectangularyard with ’W’ marking snow, ’R’ marking the red mittens andribbon, ’G’ for the green ones, and ’B’ for the blue ones. Youwill know you have found a red mitten if you find an ’R’ withonly one other ’R’ among the (at most 8) neighboring cells ofthe array. You will know you have found part of the red ribbonif you find an ’R’ with two neighboring cells containing an’R’. You may assume that there will never be more than 3mutually adjacent bits of ribbon (a triangle). This means thatif you trace a length of ribbon as though it were a path in amaze, you never have to choose among branches. There willalways be at least one length of ribbon attaching a pair ofmittens. The same idea applies for the green and bluemittens.</p><h2>Input</h2><p>There will be multiple lines of input, the first indicatingthe number of rows (1-20), the second indicating the number ofcolumns (1-20), and the remaining lines presenting the pictureof the yard, row by row, each row consisting of a string of’W’, ’R’, ’G’, and ’B’ letters representing the color of eachcell, column by column.</p><h2>Output</h2><p>Print three lines, one for the red mittens, one for thegreen, and one for the blue. Each line should have three row -column sets of coordinates representing the leftmost topoccurrence of a ribbon/mitten, the leftmost top location of amitten, and the location of the remaining mitten.</p>",
+  "InputSection": {
+    "html": "<p>There will be multiple lines of input, the first indicatingthe number of rows (1-20), the second indicating the number ofcolumns (1-20), and the remaining lines presenting the pictureof the yard, row by row, each row consisting of a string of’W’, ’R’, ’G’, and ’B’ letters representing the color of eachcell, column by column.</p>",
+    "text": "There will be multiple lines of input, the first indicating the number of rows (1-20), the second indicating the number of columns (1-20), and the remaining lines presenting the picture of the yard, row by row, each row consisting of a string of ’W’, ’R’, ’G’, and ’B’ letters representing the color of each cell, column by column."
+  },
+  "OutputSection": {
+    "html": "<p>Print three lines, one for the red mittens, one for thegreen, and one for the blue. Each line should have three row -column sets of coordinates representing the leftmost topoccurrence of a ribbon/mitten, the leftmost top location of amitten, and the location of the remaining mitten.</p>",
+    "text": "Print three lines, one for the red mittens, one for the green, and one for the blue. Each line should have three row - column sets of coordinates representing the leftmost top occurrence of a ribbon/mitten, the leftmost top location of a mitten, and the location of the remaining mitten."
+  },
+  "SampleIO": [
+    {
+      "input": "11\n10\nWWWWWWWWWW\nWWWWWRWWWW\nWWWWRWRRWW\nWWWRWWWWRW\nWWWWWWWRWW\nWWBBWWRWWW\nWBGGBRWWWW\nRGBWRBWWWW\nGWBWRWBBBW\nGWBRWWWWWB\nWGWWWWWWWB",
+      "output": "2 6 4 4 10 4\n7 3 7 4 11 2\n6 3 10 3 11 10"
+    },
+    {
+      "input": "10\n11\nWWWWWWWWWBB\nWWWRWWWWBWW\nWWRWRWWWBWW\nWWRWWRWWBWW\nWRWWWWRBWWW\nWWRWWWBRRWW\nWWWRWBGWWRW\nWWWWWBGBBBW\nWWWWWWBGWWG\nWWWWWWWRGGW",
+      "output": "2 4 7 4 7 10\n7 7 7 7 9 11\n1 10 1 11 8 10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Chuck Riedesel",
+      "Jeff Ifland"
+    ],
+    "source": "NCNA HSC 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "498",
+    "fullSolves": "7",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

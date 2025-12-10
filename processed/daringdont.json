@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/daringdont",
+  "ProblemTitle": "Daring Don't",
+  "ProblemSlug": "daringdont",
+  "ProblemDescription": "Rainbow Dash and Daring Do have rushed into the Fortress of Talacon, and they need to solve an ancient puzzle to open the doorway to the treasure of the fortress, a large golden ring. The puzzle consists of a large grid on the floor, having R rows and C columns. Each cell in the grid contains either an x or an o. Rainbow and Daring need to make exactly two moves, such that after those two moves, the number of x’s and o’s in the grid are equal. (It is possible that the number of x’s and o’s in the grid are already equal—however, they still need to make two moves.) In each move, Rainbow and Daring must step on two different cells. If Rainbow steps on the cell at row r_1 and column c_1, and Daring steps on the cell at row r_2 and column c_2, then, for every cell, if we denote its row by r and its column by c, the symbol on the cell flips from x to o (and vice-versa) if and only if $\\min (r_1, r_2) <= r <= \\max (r_1, r_2) and \\min (c_1, c_2) <= c <= \\max (c_1, c_2)$ both hold. Note that they can step on the same pair of cells for their first and second move; there is no restriction in this regard. Figure 1: Illustration of Sample Input 1. If Rainbow and Daring fail to solve this puzzle, they will not be able to retrieve the treasure of the fortress and the evil Dr. Caballeron will reign unchecked. Please, help them! Input The first line of input contains two integers, R and C ($1 <= R, C; 2 <= R* C <= 4* 10^6$), the number of rows and the number of columns of the grid, respectively. The next R lines each contain a string of C characters. In particular, the j^\\text {th} character on the i^\\text {th} of these lines contains either x or o, denoting the character at the i^\\text {th} row and j^\\text {th} column of the grid. Output Output: two lines, where the i^\\text {th} of these lines contains four integers, r_1, c_1, r_2 and c_2 (1 <= r_1, r_2 <= R; $1 <= c_1, c_2 <= C; either r_1 != r_2 or c_1 != c_2$), describing the cells Rainbow and Daring should step on, for the i^\\text {th} move, respectively, if a solution exists, or a single line containing the string IMPOSSIBLE, otherwise. If there are multiple correct answers, you can output any of them.",
+  "ProblemDescriptionHtml": "<p>Rainbow Dash and Daring Do have rushed into the Fortress ofTalacon, and they need to solve an ancient puzzle to open thedoorway to the treasure of the fortress, a large goldenring.</p><p>The puzzle consists of a large grid on the floor, having<span class=\"tex2jax_process\">$R$</span> rows and <span class=\"tex2jax_process\">$C$</span> columns. Each cell in the gridcontains either an <tt class=\"ttfamily\">x</tt> or an <tt class=\"ttfamily\">o</tt>.</p><p>Rainbow and Daring need to make <i class=\"itshape\">exactly</i> two moves, such that after those twomoves, the number of <tt class=\"ttfamily\">x</tt>’s and<tt class=\"ttfamily\">o</tt>’s in the grid are equal. (It ispossible that the number of <tt class=\"ttfamily\">x</tt>’s and<tt class=\"ttfamily\">o</tt>’s in the grid are alreadyequal—however, they still need to make two moves.)</p><p>In each move, Rainbow and Daring must step on two <i class=\"itshape\">different</i> cells. If Rainbow steps on the cell atrow <span class=\"tex2jax_process\">$r_1$</span> and column<span class=\"tex2jax_process\">$c_1$</span>, and Daring steps onthe cell at row <span class=\"tex2jax_process\">$r_2$</span> andcolumn <span class=\"tex2jax_process\">$c_2$</span>, then, forevery cell, if we denote its row by <span class=\"tex2jax_process\">$r$</span> and its column by <span class=\"tex2jax_process\">$c$</span>, the symbol on the cell flips from<tt class=\"ttfamily\">x</tt> to <tt class=\"ttfamily\">o</tt> (andvice-versa) if and only if <span class=\"tex2jax_process\">$\\min(r_1, r_2) \\leq r \\leq \\max (r_1, r_2)$</span> and <span class=\"tex2jax_process\">$\\min (c_1, c_2) \\leq c \\leq \\max (c_1,c_2)$</span> both hold. Note that they can step on the samepair of cells for their first and second move; there is norestriction in this regard.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/daringdont/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{daring.png}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1.</div></center></div><p>If Rainbow and Daring fail to solve this puzzle, they willnot be able to retrieve the treasure of the fortress and theevil Dr. Caballeron will reign unchecked. Please, helpthem!</p><h2>Input</h2><p>The first line of input contains two integers, <span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq R, C$</span>; <span class=\"tex2jax_process\">$2 \\leq R\\cdotC \\leq 4\\cdot 10^6$</span>), the number of rows and the numberof columns of the grid, respectively.</p><p>The next <span class=\"tex2jax_process\">$R$</span> lines eachcontain a string of <span class=\"tex2jax_process\">$C$</span>characters. In particular, the <span class=\"tex2jax_process\">$j^\\text {th}$</span> character on the<span class=\"tex2jax_process\">$i^\\text {th}$</span> of theselines contains either <tt class=\"ttfamily\">x</tt> or <tt class=\"ttfamily\">o</tt>, denoting the character at the <span class=\"tex2jax_process\">$i^\\text {th}$</span> row and <span class=\"tex2jax_process\">$j^\\text {th}$</span> column of the grid.</p><h2>Output</h2><p>Output:</p><ul class=\"itemize\"><li><p>two lines, where the <span class=\"tex2jax_process\">$i^\\text {th}$</span> of these linescontains four integers, <span class=\"tex2jax_process\">$r_1$</span>, <span class=\"tex2jax_process\">$c_1$</span>, <span class=\"tex2jax_process\">$r_2$</span> and <span class=\"tex2jax_process\">$c_2$</span> (<span class=\"tex2jax_process\">$1 \\leq r_1, r_2 \\leq R$</span>;<span class=\"tex2jax_process\">$1 \\leq c_1, c_2 \\leqC$</span>; either <span class=\"tex2jax_process\">$r_1 \\neqr_2$</span> or <span class=\"tex2jax_process\">$c_1 \\neqc_2$</span>), describing the cells Rainbow and Daringshould step on, for the <span class=\"tex2jax_process\">$i^\\text {th}$</span> move, respectively,if a solution exists, or</p></li><li><p>a single line containing the string <tt class=\"ttfamily\">IMPOSSIBLE</tt>, otherwise.</p></li></ul><p>If there are multiple correct answers, you can output any ofthem.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers, <span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq R, C$</span>; <span class=\"tex2jax_process\">$2 \\leq R\\cdotC \\leq 4\\cdot 10^6$</span>), the number of rows and the numberof columns of the grid, respectively.</p><p>The next <span class=\"tex2jax_process\">$R$</span> lines eachcontain a string of <span class=\"tex2jax_process\">$C$</span>characters. In particular, the <span class=\"tex2jax_process\">$j^\\text {th}$</span> character on the<span class=\"tex2jax_process\">$i^\\text {th}$</span> of theselines contains either <tt class=\"ttfamily\">x</tt> or <tt class=\"ttfamily\">o</tt>, denoting the character at the <span class=\"tex2jax_process\">$i^\\text {th}$</span> row and <span class=\"tex2jax_process\">$j^\\text {th}$</span> column of the grid.</p>",
+    "text": "The first line of input contains two integers, R and C ($1 <= R, C; 2 <= R* C <= 4* 10^6$), the number of rows and the number of columns of the grid, respectively. The next R lines each contain a string of C characters. In particular, the j^\\text {th} character on the i^\\text {th} of these lines contains either x or o, denoting the character at the i^\\text {th} row and j^\\text {th} column of the grid."
+  },
+  "OutputSection": {
+    "html": "<p>Output:</p><ul class=\"itemize\"><li><p>two lines, where the <span class=\"tex2jax_process\">$i^\\text {th}$</span> of these linescontains four integers, <span class=\"tex2jax_process\">$r_1$</span>, <span class=\"tex2jax_process\">$c_1$</span>, <span class=\"tex2jax_process\">$r_2$</span> and <span class=\"tex2jax_process\">$c_2$</span> (<span class=\"tex2jax_process\">$1 \\leq r_1, r_2 \\leq R$</span>;<span class=\"tex2jax_process\">$1 \\leq c_1, c_2 \\leqC$</span>; either <span class=\"tex2jax_process\">$r_1 \\neqr_2$</span> or <span class=\"tex2jax_process\">$c_1 \\neqc_2$</span>), describing the cells Rainbow and Daringshould step on, for the <span class=\"tex2jax_process\">$i^\\text {th}$</span> move, respectively,if a solution exists, or</p></li><li><p>a single line containing the string <tt class=\"ttfamily\">IMPOSSIBLE</tt>, otherwise.</p></li></ul><p>If there are multiple correct answers, you can output any ofthem.</p>",
+    "text": "Output: two lines, where the i^\\text {th} of these lines contains four integers, r_1, c_1, r_2 and c_2 (1 <= r_1, r_2 <= R; $1 <= c_1, c_2 <= C; either r_1 != r_2 or c_1 != c_2$), describing the cells Rainbow and Daring should step on, for the i^\\text {th} move, respectively, if a solution exists, or a single line containing the string IMPOSSIBLE, otherwise. If there are multiple correct answers, you can output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5\noooxx\nxxoxx\nxxoxx\noooxx",
+      "output": "1 1 4 3\n2 3 3 5"
+    },
+    {
+      "input": "4 5\nxxxxx\nxxxxx\nooooo\noooox",
+      "output": "1 5 4 5\n1 5 3 5"
+    },
+    {
+      "input": "3 5\nooooo\nooooo\nooooo",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Christopher Yu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.18",
+    "shortest": "2175",
+    "fullSolves": "14",
+    "ratio": "58%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

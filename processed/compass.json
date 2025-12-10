@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/compass",
+  "ProblemTitle": "Jumbled Compass",
+  "ProblemSlug": "compass",
+  "ProblemDescription": "cc-by NCPC 2016 Jonas is developing the JUxtaPhone and is tasked with animating the compass needle. The API is simple: the compass needle is currently in some direction (between 0 and 359 degrees, with north being 0, east being 90), and is being animated by giving the degrees to spin it. If the needle is pointing north, and you give the compass an input of 90, it will spin clockwise (positive numbers mean clockwise direction) to stop at east, whereas an input of -45 would spin it counterclockwise to stop at north west. The compass gives the current direction the phone is pointing and Jonas’ task is to animate the needle taking the shortest path from the current needle direction to the correct direction. Many ifs, moduli, and even an arctan later, he is still not convinced his minimumDistance function is correct; he calls you on the phone. Input The first line of input contains an integer n_1 (0 \\le n_1 \\le 359), the current direction of the needle. The second line of input contains an integer n_2 (0 \\le n_2 \\le 359), the correct direction of the needle. Output Output the change in direction that would make the needle spin the shortest distance from n_1 to n_2. A positive change indicates spinning the needle clockwise, and a negative change indicates spinning the needle counter-clockwise. If the two input numbers are diametrically opposed, the needle should travel clockwise. I.e., in this case, output 180 rather than -180.",
+  "ProblemDescriptionHtml": "<div style=\"width:44.50%\" class=\"illustration\"><img src=\"/problems/compass/file/statement/en/img-0001.jpg\" alt=\"/problems/compass/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">cc-by NCPC&nbsp;2016</div></div>Jonas is developing the JUxtaPhone and is tasked withanimating the compass needle. The API is simple: the compassneedle is currently in some direction(between&nbsp;<span class=\"tex2jax_process\">$0$</span>and&nbsp;<span class=\"tex2jax_process\">$359$</span> degrees,with north being&nbsp;<span class=\"tex2jax_process\">$0$</span>,east being&nbsp;<span class=\"tex2jax_process\">$90$</span>), andis being animated by giving the degrees to spin it. If theneedle is pointing north, and you give the compass an inputof&nbsp;<span class=\"tex2jax_process\">$90$</span>, it will spinclockwise (positive numbers mean clockwise direction) to stopat east, whereas an input of&nbsp;<span class=\"tex2jax_process\">$-45$</span> would spin it counterclockwiseto stop at north west.<p>The compass gives the current direction the phone ispointing and Jonas’ task is to animate the needle taking the<em>shortest path</em> from the current needle direction to thecorrect direction. Many <tt class=\"ttfamily\">if</tt>s, moduli,and even an arctan later, he is still not convinced his<tt class=\"ttfamily\">minimumDistance</tt> function is correct;he calls you on the phone.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n_1$</span> (<span class=\"tex2jax_process\">$0 \\le n_1 \\le 359$</span>), the currentdirection of the needle. The second line of input contains aninteger <span class=\"tex2jax_process\">$n_2$</span>(<span class=\"tex2jax_process\">$0 \\le n_2 \\le 359$</span>), thecorrect direction of the needle.</p><h2>Output</h2><p>Output the change in direction that would make the needlespin the shortest distance from&nbsp;<span class=\"tex2jax_process\">$n_1$</span> to&nbsp;<span class=\"tex2jax_process\">$n_2$</span>. A positive change indicatesspinning the needle clockwise, and a negative change indicatesspinning the needle counter-clockwise. If the two input numbersare diametrically opposed, the needle should travel clockwise.I.e., in this case, output&nbsp;<span class=\"tex2jax_process\">$180$</span> rather than&nbsp;<span class=\"tex2jax_process\">$-180$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n_1$</span> (<span class=\"tex2jax_process\">$0 \\le n_1 \\le 359$</span>), the currentdirection of the needle. The second line of input contains aninteger <span class=\"tex2jax_process\">$n_2$</span>(<span class=\"tex2jax_process\">$0 \\le n_2 \\le 359$</span>), thecorrect direction of the needle.</p>",
+    "text": "The first line of input contains an integer n_1 (0 \\le n_1 \\le 359), the current direction of the needle. The second line of input contains an integer n_2 (0 \\le n_2 \\le 359), the correct direction of the needle."
+  },
+  "OutputSection": {
+    "html": "<p>Output the change in direction that would make the needlespin the shortest distance from&nbsp;<span class=\"tex2jax_process\">$n_1$</span> to&nbsp;<span class=\"tex2jax_process\">$n_2$</span>. A positive change indicatesspinning the needle clockwise, and a negative change indicatesspinning the needle counter-clockwise. If the two input numbersare diametrically opposed, the needle should travel clockwise.I.e., in this case, output&nbsp;<span class=\"tex2jax_process\">$180$</span> rather than&nbsp;<span class=\"tex2jax_process\">$-180$</span>.</p>",
+    "text": "Output the change in direction that would make the needle spin the shortest distance from n_1 to n_2. A positive change indicates spinning the needle clockwise, and a negative change indicates spinning the needle counter-clockwise. If the two input numbers are diametrically opposed, the needle should travel clockwise. I.e., in this case, output 180 rather than -180."
+  },
+  "SampleIO": [
+    {
+      "input": "315\n45",
+      "output": "90"
+    },
+    {
+      "input": "180\n270",
+      "output": "90"
+    },
+    {
+      "input": "45\n270",
+      "output": "-135"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Pål Grønås Drange"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "25",
+    "fullSolves": "3398",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

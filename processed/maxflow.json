@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/maxflow",
+  "ProblemTitle": "Maximum Flow",
+  "ProblemSlug": "maxflow",
+  "ProblemDescription": "Input The first line of input contains a line with four non-negative integers, $2 \\le n \\le 500, 0 \\le m \\le 10\\, 000, 0 \\le s \\le n-1 and 0 \\le t \\le n-1, separated by single spaces, where n$ is the numbers of nodes in the graph, m is the number of edges, s is the source and t is the sink (s \\ne t). Nodes are numbered from 0 to n-1. Then follow m lines, each line consisting of three (space-separated) integers u, v and c indicating that there is an edge from u to v in the graph with capacity 1 \\le c \\le 10^{8}. Output The output should begin with a line containing three integers n, f, and m’. n is the number of nodes in the flow graph (same as in input), f is the size of a maximum flow from node s to node t in the flow graph, and m’ is the number of edges used in the solution. You may assume that f < 2^{31}. Then there should be m’ lines, each containing three integers u, v and x, indicating that x units of flow are transported from u to v. x must be greater than 0 and at most as big as the capacity from u to v. Each pair of vertices (u, v) should be given at most once in the output.",
+  "ProblemDescriptionHtml": "<h2>Input</h2><p>The first line of input contains a line with fournon-negative integers, <span class=\"tex2jax_process\">$2 \\le n\\le 500$</span>, <span class=\"tex2jax_process\">$0 \\le m \\le10\\, 000$</span>, <span class=\"tex2jax_process\">$0 \\le s \\len-1$</span> and <span class=\"tex2jax_process\">$0 \\le t \\len-1$</span>, separated by single spaces, where <span class=\"tex2jax_process\">$n$</span> is the numbers of nodes in thegraph, <span class=\"tex2jax_process\">$m$</span> is the numberof edges, <span class=\"tex2jax_process\">$s$</span> is thesource and <span class=\"tex2jax_process\">$t$</span> is the sink(<span class=\"tex2jax_process\">$s \\ne t$</span>). Nodes arenumbered from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$n-1$</span>. Then follow<span class=\"tex2jax_process\">$m$</span> lines, each lineconsisting of three (space-separated) integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$c$</span> indicating that there is an edgefrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> in the graph with capacity<span class=\"tex2jax_process\">$1 \\le c \\le 10^{8}$</span>.</p><h2>Output</h2><p>The output should begin with a line containing threeintegers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$f$</span>, and <span class=\"tex2jax_process\">$m’$</span>. <span class=\"tex2jax_process\">$n$</span> is the number of nodes in the flowgraph (same as in input), <span class=\"tex2jax_process\">$f$</span> is the size of a maximum flow fromnode <span class=\"tex2jax_process\">$s$</span> to node<span class=\"tex2jax_process\">$t$</span> in the flow graph, and<span class=\"tex2jax_process\">$m’$</span> is the number ofedges used in the solution. You may assume that <span class=\"tex2jax_process\">$f &lt; 2^{31}$</span>.</p><p>Then there should be <span class=\"tex2jax_process\">$m’$</span> lines, each containing threeintegers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$x$</span>, indicating that <span class=\"tex2jax_process\">$x$</span> units of flow are transported from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. <span class=\"tex2jax_process\">$x$</span> must be greater than <span class=\"tex2jax_process\">$0$</span> and at most as big as the capacityfrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. Each pair of vertices<span class=\"tex2jax_process\">$(u, v)$</span> should be givenat most once in the output.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a line with fournon-negative integers, <span class=\"tex2jax_process\">$2 \\le n\\le 500$</span>, <span class=\"tex2jax_process\">$0 \\le m \\le10\\, 000$</span>, <span class=\"tex2jax_process\">$0 \\le s \\len-1$</span> and <span class=\"tex2jax_process\">$0 \\le t \\len-1$</span>, separated by single spaces, where <span class=\"tex2jax_process\">$n$</span> is the numbers of nodes in thegraph, <span class=\"tex2jax_process\">$m$</span> is the numberof edges, <span class=\"tex2jax_process\">$s$</span> is thesource and <span class=\"tex2jax_process\">$t$</span> is the sink(<span class=\"tex2jax_process\">$s \\ne t$</span>). Nodes arenumbered from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$n-1$</span>. Then follow<span class=\"tex2jax_process\">$m$</span> lines, each lineconsisting of three (space-separated) integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$c$</span> indicating that there is an edgefrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> in the graph with capacity<span class=\"tex2jax_process\">$1 \\le c \\le 10^{8}$</span>.</p>",
+    "text": "The first line of input contains a line with four non-negative integers, $2 \\le n \\le 500, 0 \\le m \\le 10\\, 000, 0 \\le s \\le n-1 and 0 \\le t \\le n-1, separated by single spaces, where n$ is the numbers of nodes in the graph, m is the number of edges, s is the source and t is the sink (s \\ne t). Nodes are numbered from 0 to n-1. Then follow m lines, each line consisting of three (space-separated) integers u, v and c indicating that there is an edge from u to v in the graph with capacity 1 \\le c \\le 10^{8}."
+  },
+  "OutputSection": {
+    "html": "<p>The output should begin with a line containing threeintegers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$f$</span>, and <span class=\"tex2jax_process\">$m’$</span>. <span class=\"tex2jax_process\">$n$</span> is the number of nodes in the flowgraph (same as in input), <span class=\"tex2jax_process\">$f$</span> is the size of a maximum flow fromnode <span class=\"tex2jax_process\">$s$</span> to node<span class=\"tex2jax_process\">$t$</span> in the flow graph, and<span class=\"tex2jax_process\">$m’$</span> is the number ofedges used in the solution. You may assume that <span class=\"tex2jax_process\">$f &lt; 2^{31}$</span>.</p><p>Then there should be <span class=\"tex2jax_process\">$m’$</span> lines, each containing threeintegers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$x$</span>, indicating that <span class=\"tex2jax_process\">$x$</span> units of flow are transported from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. <span class=\"tex2jax_process\">$x$</span> must be greater than <span class=\"tex2jax_process\">$0$</span> and at most as big as the capacityfrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. Each pair of vertices<span class=\"tex2jax_process\">$(u, v)$</span> should be givenat most once in the output.</p>",
+    "text": "The output should begin with a line containing three integers n, f, and m’. n is the number of nodes in the flow graph (same as in input), f is the size of a maximum flow from node s to node t in the flow graph, and m’ is the number of edges used in the solution. You may assume that f < 2^{31}. Then there should be m’ lines, each containing three integers u, v and x, indicating that x units of flow are transported from u to v. x must be greater than 0 and at most as big as the capacity from u to v. Each pair of vertices (u, v) should be given at most once in the output."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5 0 3\n0 1 10\n1 2 1\n1 3 1\n0 2 1\n2 3 10",
+      "output": "4 3 5\n0 1 2\n0 2 1\n1 2 1\n1 3 1\n2 3 2"
+    },
+    {
+      "input": "2 1 0 1\n0 1 100000",
+      "output": "2 100000 1\n0 1 100000"
+    },
+    {
+      "input": "2 1 1 0\n0 1 100000",
+      "output": "2 0 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "KTH CSC Popup 2005",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.01",
+    "shortest": "402",
+    "fullSolves": "1531",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/officehours2",
+  "ProblemTitle": "Office Hours 2",
+  "ProblemSlug": "officehours2",
+  "ProblemDescription": "Photo by Ginny. Retrieved from flickr.com CC BY-SA 2.0 Source It’s the start of a very busy semester, and your professor wants to determine when to schedule office hours so that they can be attended by as many students as possible. They have schedules for every student, but there are a lot of students! Can you write an algorithm to determine which two hours in the week will maximize the number of students who can attend at least one office hour? Input The first line is an integer 2 <= N <= 10\\, 000, the number of lines that specify the student schedules. The following N lines specify the availability of a single student on a single day. Each line contains a series of space-separated fields. The first field consists of between 1 and 10 alphabetical characters, specifying the student’s name. The second field is the day of the week for which the student is reporting availability (e.g. “Monday”), including weekends. The third field is an integer 1 <= P <= 24, the number of unique, non-overlapping time ranges for which the student has reported availability. The final P fields on the line are time ranges, in the format x-y, where x < y and x and y are both integers between 0 and 24, inclusive, specifying the hour that marks the beginning and end of their availability, respectively. Note that the combination of student name and day is unique. That is, a student will not report their availability for the same day on multiple lines. Note also that the input will be such that there is a unique combination of two hours for which the maximum number of students are available. Output Two lines specifying the two days and times that maximize the number of students that can attend at least one office hour. The first line should represent a time occurring earlier in the week than the second line, assuming that Sunday at hour 0 represents the beginning of the week.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/officehours2/file/statement/en/img-0001.jpg\" alt=\"/problems/officehours2/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by Ginny. Retrieved from flickr.com <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA2.0</a> <a href=\"https://www.flickr.com/photos/78011127@N00/5423565794\">Source</a></div></div><p>It’s the start of a very busy semester, and your professorwants to determine when to schedule office hours so that theycan be attended by as many students as possible. They haveschedules for every student, but there are a lot of students!Can you write an algorithm to determine which two hours in theweek will maximize the number of students who can attend atleast one office hour?</p><h2>Input</h2><p>The first line is an integer <span class=\"tex2jax_process\">$2 \\leq N \\leq 10\\, 000$</span>, the numberof lines that specify the student schedules.</p><p>The following <span class=\"tex2jax_process\">$N$</span> linesspecify the availability of a single student on a single day.Each line contains a series of space-separated fields. Thefirst field consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10$</span> alphabetical characters,specifying the student’s name. The second field is the day ofthe week for which the student is reporting availability (e.g.“Monday”), including weekends. The third field is an integer<span class=\"tex2jax_process\">$1 \\leq P \\leq 24$</span>, thenumber of unique, non-overlapping time ranges for which thestudent has reported availability. The final <span class=\"tex2jax_process\">$P$</span> fields on the line are timeranges, in the format <tt class=\"ttfamily\">x-y</tt>, where<span class=\"tex2jax_process\">$x &lt; y$</span> and<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are both integers between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$24$</span>, inclusive, specifying the hourthat marks the beginning and end of their availability,respectively.</p><p>Note that the combination of student name and day is unique.That is, a student will not report their availability for thesame day on multiple lines.</p><p>Note also that the input will be such that there is a uniquecombination of two hours for which the maximum number ofstudents are available.</p><h2>Output</h2><p>Two lines specifying the two days and times that maximizethe number of students that can attend at least one officehour. The first line should represent a time occurring earlierin the week than the second line, assuming that Sunday at hour<span class=\"tex2jax_process\">$0$</span> represents thebeginning of the week.</p>",
+  "InputSection": {
+    "html": "<p>The first line is an integer <span class=\"tex2jax_process\">$2 \\leq N \\leq 10\\, 000$</span>, the numberof lines that specify the student schedules.</p><p>The following <span class=\"tex2jax_process\">$N$</span> linesspecify the availability of a single student on a single day.Each line contains a series of space-separated fields. Thefirst field consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10$</span> alphabetical characters,specifying the student’s name. The second field is the day ofthe week for which the student is reporting availability (e.g.“Monday”), including weekends. The third field is an integer<span class=\"tex2jax_process\">$1 \\leq P \\leq 24$</span>, thenumber of unique, non-overlapping time ranges for which thestudent has reported availability. The final <span class=\"tex2jax_process\">$P$</span> fields on the line are timeranges, in the format <tt class=\"ttfamily\">x-y</tt>, where<span class=\"tex2jax_process\">$x &lt; y$</span> and<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are both integers between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$24$</span>, inclusive, specifying the hourthat marks the beginning and end of their availability,respectively.</p><p>Note that the combination of student name and day is unique.That is, a student will not report their availability for thesame day on multiple lines.</p><p>Note also that the input will be such that there is a uniquecombination of two hours for which the maximum number ofstudents are available.</p>",
+    "text": "The first line is an integer 2 <= N <= 10\\, 000, the number of lines that specify the student schedules. The following N lines specify the availability of a single student on a single day. Each line contains a series of space-separated fields. The first field consists of between 1 and 10 alphabetical characters, specifying the student’s name. The second field is the day of the week for which the student is reporting availability (e.g. “Monday”), including weekends. The third field is an integer 1 <= P <= 24, the number of unique, non-overlapping time ranges for which the student has reported availability. The final P fields on the line are time ranges, in the format x-y, where x < y and x and y are both integers between 0 and 24, inclusive, specifying the hour that marks the beginning and end of their availability, respectively. Note that the combination of student name and day is unique. That is, a student will not report their availability for the same day on multiple lines. Note also that the input will be such that there is a unique combination of two hours for which the maximum number of students are available."
+  },
+  "OutputSection": {
+    "html": "<p>Two lines specifying the two days and times that maximizethe number of students that can attend at least one officehour. The first line should represent a time occurring earlierin the week than the second line, assuming that Sunday at hour<span class=\"tex2jax_process\">$0$</span> represents thebeginning of the week.</p>",
+    "text": "Two lines specifying the two days and times that maximize the number of students that can attend at least one office hour. The first line should represent a time occurring earlier in the week than the second line, assuming that Sunday at hour 0 represents the beginning of the week."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nEmily Monday 2 9-13 14-15\nJohn Monday 1 12-14\nSarah Monday 1 15-16",
+      "output": "Monday 12\nMonday 15"
+    },
+    {
+      "input": "7\nJuan Tuesday 2 1-7 15-17\nJuan Thursday 3 8-10 12-14 16-18\nHannah Monday 2 9-12 14-17\nBob Monday 1 12-14\nBob Thursday 2 5-6 14-17\nDarnell Monday 1 16-24\nKaty Sunday 1 12-13",
+      "output": "Monday 16\nThursday 16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Colin Siles"
+    ],
+    "source": "CS@Mines High School Programming Competition 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "170",
+    "fullSolves": "14",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

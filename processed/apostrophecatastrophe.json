@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/apostrophecatastrophe",
+  "ProblemTitle": "Apostrophe Catastrophe",
+  "ProblemSlug": "apostrophecatastrophe",
+  "ProblemDescription": "Apostrophes and double quotes tend to get badly encoded by systems, causing them to print back things like &#x27; or \\\". As a QA tester, Nova has seen lots of these issues. Today, she overheard that the Tweeper messaging app may have an issue with these symbols as well, and may encode them in strange ways. This was interesting, so she has written a Tweep to see if this is the case. Based on this Tweep, can you find out if Tweeper has an encoding issue, and if so, what the symbols are encoded into? Input The input is two strings separated by a line. The first string I represents the input characters that was sent in, and the second string O is how Tweeper presents the string. To avoid encoding troubles, apostrophes and double quotes have been replaced with + and -, respectively. Output The output should have n lines of output, one for each possible encoding + and - may have. Each line must have two strings a^{+}_i and a^{-}_i, representing what a + and a - can be encoded as, respectively. If the string is empty, print instead <empty>, and if the string can be anything, print <any>. If there are multiple answers, you can output them in any order. If there is no valid answer, write corrupted instead. Limits $1 <= |I|, |O| <= 280$ I and O contain only the lowercase letters a-z, 0-9, + and -",
+  "ProblemDescriptionHtml": "<p>Apostrophes and double quotes tend to get badly encoded bysystems, causing them to print back things like<tt>&amp;#x27;</tt> or <tt>\\\"</tt>. As a QA tester, Nova hasseen lots of these issues. Today, she overheard that theTweeper messaging app may have an issue with these symbols aswell, and may encode them in strange ways. This wasinteresting, so she has written a Tweep to see if this is thecase. Based on this Tweep, can you find out if Tweeper has anencoding issue, and if so, what the symbols are encodedinto?</p><h2>Input</h2><p>The input is two strings separated by a line. The firststring <span class=\"tex2jax_process\">$I$</span> represents theinput characters that was sent in, and the second string<span class=\"tex2jax_process\">$O$</span> is how Tweeperpresents the string. To avoid encoding troubles, apostrophesand double quotes have been replaced with <tt>+</tt> and<tt>-</tt>, respectively.</p><h2>Output</h2><p>The output should have <span class=\"tex2jax_process\">$n$</span> lines of output, one for eachpossible encoding <tt>+</tt> and <tt>-</tt> may have. Each linemust have two strings <span class=\"tex2jax_process\">$a^{+}_i$</span> and <span class=\"tex2jax_process\">$a^{-}_i$</span>, representing what a<tt>+</tt> and a <tt>-</tt> can be encoded as,respectively.</p><p>If the string is empty, print instead<tt>&lt;empty&gt;</tt>, and if the string can be anything,print <tt>&lt;any&gt;</tt>. If there are multiple answers, youcan output them in any order.</p><p>If there is no valid answer, write <tt>corrupted</tt>instead.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq |I|, |O| \\leq280$</span></p></li><li><p><span class=\"tex2jax_process\">$I$</span> and<span class=\"tex2jax_process\">$O$</span> contain only thelowercase letters <tt class=\"ttfamily\">a-z</tt>, <tt class=\"ttfamily\">0-9</tt>, <tt>+</tt> and <tt>-</tt></p></li></ul>",
+  "InputSection": {
+    "html": "<p>The input is two strings separated by a line. The firststring <span class=\"tex2jax_process\">$I$</span> represents theinput characters that was sent in, and the second string<span class=\"tex2jax_process\">$O$</span> is how Tweeperpresents the string. To avoid encoding troubles, apostrophesand double quotes have been replaced with <tt>+</tt> and<tt>-</tt>, respectively.</p>",
+    "text": "The input is two strings separated by a line. The first string I represents the input characters that was sent in, and the second string O is how Tweeper presents the string. To avoid encoding troubles, apostrophes and double quotes have been replaced with + and -, respectively."
+  },
+  "OutputSection": {
+    "html": "<p>The output should have <span class=\"tex2jax_process\">$n$</span> lines of output, one for eachpossible encoding <tt>+</tt> and <tt>-</tt> may have. Each linemust have two strings <span class=\"tex2jax_process\">$a^{+}_i$</span> and <span class=\"tex2jax_process\">$a^{-}_i$</span>, representing what a<tt>+</tt> and a <tt>-</tt> can be encoded as,respectively.</p><p>If the string is empty, print instead<tt>&lt;empty&gt;</tt>, and if the string can be anything,print <tt>&lt;any&gt;</tt>. If there are multiple answers, youcan output them in any order.</p><p>If there is no valid answer, write <tt>corrupted</tt>instead.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq |I|, |O| \\leq280$</span></p></li><li><p><span class=\"tex2jax_process\">$I$</span> and<span class=\"tex2jax_process\">$O$</span> contain only thelowercase letters <tt class=\"ttfamily\">a-z</tt>, <tt class=\"ttfamily\">0-9</tt>, <tt>+</tt> and <tt>-</tt></p></li></ul>",
+    "text": "The output should have n lines of output, one for each possible encoding + and - may have. Each line must have two strings a^{+}_i and a^{-}_i, representing what a + and a - can be encoded as, respectively. If the string is empty, print instead <empty>, and if the string can be anything, print <any>. If there are multiple answers, you can output them in any order. If there is no valid answer, write corrupted instead. Limits $1 <= |I|, |O| <= 280$ I and O contain only the lowercase letters a-z, 0-9, + and -"
+  },
+  "SampleIO": [
+    {
+      "input": "a+b-c\na-b+d-c",
+      "output": "- +d-"
+    },
+    {
+      "input": "knuth-morris-pratt\nknuthmorrispratt",
+      "output": "<any> <empty>"
+    },
+    {
+      "input": "d+-trouble\ndoubletrouble",
+      "output": "<empty> ouble\no uble\nou ble\noub le\noubl e\nouble <empty>"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "978",
+    "fullSolves": "42",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

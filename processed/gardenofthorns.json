@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/gardenofthorns",
+  "ProblemTitle": "Garden of Thorns",
+  "ProblemSlug": "gardenofthorns",
+  "ProblemDescription": "Eddy owns a rectangular garden and has noticed some trespassers stomping through his garden. There are some plants that he wants to protect. He hires an assistant, Zyra, to patrol and protect his garden. Zyra cannot be bothered to monitor his garden, so she plants a circle of thorns centered at a randomly chosen location within the boundaries of his garden. A plant is considered protected if it is strictly inside the circle of thorns - that is, the distance from the plant to the center of the circle of thorns is less than the circle’s radius. The circle of thorns may extend outside of the boundary of the rectangular garden, though all plants will be inside or on the boundary of the garden. Given the random nature of the placement of Zyra’s circle of thorns, compute the expected value of the plants that will be protected. Note that Zyra’s circle of thorns does not have to be centered at integer coordinates. Input The first line of input contains four integers n ($1 \\le n \\le 10), r$ (1 \\le r \\le 2\\, 000), w and h ($1 \\le w,h \\le 1\\, 000), where n$ is the number of plants in Eddy’s garden, r is the radius of Zyra’s circle of thorns, w is the width of Eddy’s garden and h is the height of the garden. Each of the next n lines contains three integers x ($0 \\le x \\le w), y$ (0 \\le y \\le h) and v (1 \\le v \\le 1\\, 000), where (x,y) denotes the position of a plant from the lower left corner of Eddy’s garden, and v is the value of that plant. No two plants will be at the same position. Output Output a single real number, which is the expected value of plants which will be protected by Zyra’s circle of thorns. Any answer within an absolute or relative error of 10^{-9} will be accepted.",
+  "ProblemDescriptionHtml": "<p>Eddy owns a rectangular garden and has noticed sometrespassers stomping through his garden. There are some plantsthat he wants to protect. He hires an assistant, Zyra, topatrol and protect his garden.</p><p>Zyra cannot be bothered to monitor his garden, so she plantsa circle of thorns centered at a randomly chosen locationwithin the boundaries of his garden. A plant is consideredprotected if it is strictly inside the circle of thorns - thatis, the distance from the plant to the center of the circle ofthorns is less than the circle’s radius. The circle of thornsmay extend outside of the boundary of the rectangular garden,though all plants will be inside or on the boundary of thegarden.</p><p>Given the random nature of the placement of Zyra’s circle ofthorns, compute the expected value of the plants that will beprotected. Note that Zyra’s circle of thorns does not have tobe centered at integer coordinates.</p><h2>Input</h2><p>The first line of input contains four integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10$</span>), <span class=\"tex2jax_process\">$r$</span>(<span class=\"tex2jax_process\">$1 \\le r \\le 2\\, 000$</span>),<span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le w,h \\le 1\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of plants in Eddy’sgarden, <span class=\"tex2jax_process\">$r$</span> is the radiusof Zyra’s circle of thorns, <span class=\"tex2jax_process\">$w$</span> is the width of Eddy’s garden and<span class=\"tex2jax_process\">$h$</span> is the height of thegarden.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\le x \\le w$</span>), <span class=\"tex2jax_process\">$y$</span>(<span class=\"tex2jax_process\">$0 \\le y \\le h$</span>) and<span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\le v \\le 1\\, 000$</span>), where<span class=\"tex2jax_process\">$(x,y)$</span> denotes theposition of a plant from the lower left corner of Eddy’sgarden, and <span class=\"tex2jax_process\">$v$</span> is thevalue of that plant. No two plants will be at the sameposition.</p><h2>Output</h2><p>Output a single real number, which is the expected value ofplants which will be protected by Zyra’s circle of thorns. Anyanswer within an absolute or relative error of <span class=\"tex2jax_process\">$10^{-9}$</span> will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains four integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10$</span>), <span class=\"tex2jax_process\">$r$</span>(<span class=\"tex2jax_process\">$1 \\le r \\le 2\\, 000$</span>),<span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le w,h \\le 1\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of plants in Eddy’sgarden, <span class=\"tex2jax_process\">$r$</span> is the radiusof Zyra’s circle of thorns, <span class=\"tex2jax_process\">$w$</span> is the width of Eddy’s garden and<span class=\"tex2jax_process\">$h$</span> is the height of thegarden.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\le x \\le w$</span>), <span class=\"tex2jax_process\">$y$</span>(<span class=\"tex2jax_process\">$0 \\le y \\le h$</span>) and<span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\le v \\le 1\\, 000$</span>), where<span class=\"tex2jax_process\">$(x,y)$</span> denotes theposition of a plant from the lower left corner of Eddy’sgarden, and <span class=\"tex2jax_process\">$v$</span> is thevalue of that plant. No two plants will be at the sameposition.</p>",
+    "text": "The first line of input contains four integers n ($1 \\le n \\le 10), r$ (1 \\le r \\le 2\\, 000), w and h ($1 \\le w,h \\le 1\\, 000), where n$ is the number of plants in Eddy’s garden, r is the radius of Zyra’s circle of thorns, w is the width of Eddy’s garden and h is the height of the garden. Each of the next n lines contains three integers x ($0 \\le x \\le w), y$ (0 \\le y \\le h) and v (1 \\le v \\le 1\\, 000), where (x,y) denotes the position of a plant from the lower left corner of Eddy’s garden, and v is the value of that plant. No two plants will be at the same position."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single real number, which is the expected value ofplants which will be protected by Zyra’s circle of thorns. Anyanswer within an absolute or relative error of <span class=\"tex2jax_process\">$10^{-9}$</span> will be accepted.</p>",
+    "text": "Output a single real number, which is the expected value of plants which will be protected by Zyra’s circle of thorns. Any answer within an absolute or relative error of 10^{-9} will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "3 50 100 100\n30 10 3\n40 10 7\n50 90 8",
+      "output": "8.41906486932450803806204930879"
+    },
+    {
+      "input": "2 5 3 4\n0 0 10\n3 4 15",
+      "output": "25.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nick Wu"
+    ],
+    "source": "2023 ICPC North America Qualifier 30 September",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "316",
+    "fullSolves": "214",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

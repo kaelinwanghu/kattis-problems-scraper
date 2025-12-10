@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/filmcritics",
+  "ProblemTitle": "Film Critics",
+  "ProblemSlug": "filmcritics",
+  "ProblemDescription": "Picture by Mattias Ek, cc by The premier of the anticipated action film No Thyme to Fry is right around the corner, and it is time to give early screenings to film critics so that they can review it. A small cinema has been selected to show these early screenings. There are n critics numbered from 1 to n scheduled to watch the movie early, and each of them will watch it separately. After watching it, they will immediately give it a score from 0 to m. Susan, the cinema owner, has carefully looked at every critic’s social media and already knows that the ith critic thinks the movie is worth a score of a_ i. However, the ith critic will not simply give the movie a score of a_ i like you would expect, because they also take into account the scores that the other critics gave. Here is how they behave: The first critic to arrive will be so happy that they are the first to review the movie that they will give it a score of m regardless of their initial opinion. Every subsequent critic will look at the average score given by the previous critics. If this number is smaller than or equal to the initial opinion a_ i then the critic will give it a score of m, otherwise they will give it a 0. Susan thinks the critics’ behaviour is ridiculous. She has watched the movie, and it is clearly worth a score of exactly k/n and nothing else! But Susan is the owner of the cinema, so she gets to decide in what order to invite the critics. Your task is to find a permutation of $1,2, \\dots , n$ so that if the critics arrive in this order the average score will be exactly k/n. Input The first line of input contains three integers n, m and k ($1 <= n <= 2 * 10^5, 1 <= m <= 10^4, 0 <= k <= n * m$). The second line contains the n integers $a_1, a_2, \\ldots , a_ n (0 \\le a_ i \\le m for each i$), the n critic scores as described above. Output If the critics can be ordered in such a way that the resulting average score is exactly k/n, then output n integers p_1, \\ldots , p_ n (1 \\le p_ i \\le n), where p_ i indicates that the ith critic to visit the cinema is the critic numbered $p_ i$. This list of integers should be a permutation such that the average score given by the critics is k/n. If there are multiple solutions any one will be accepted. Otherwise, if there is no such way to order the critics, output “impossible”.",
+  "ProblemDescriptionHtml": "<div style=\"width:51.00%\" class=\"illustration\"><img src=\"/problems/filmcritics/file/statement/en/img-0001.jpg\" alt=\"/problems/filmcritics/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:Biograf_Park_Salongen_fr%C3%A5n_balkongen.jpg\">Picture</a> by Mattias Ek, cc by</div></div>The premier of the anticipated action film <i class=\"itshape\">No Thyme to Fry</i> is right around the corner, andit is time to give early screenings to film critics so thatthey can review it. A small cinema has been selected to showthese early screenings.<p>There are <span class=\"tex2jax_process\">$n$</span> criticsnumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span> scheduled to watch themovie early, and each of them will watch it separately. Afterwatching it, they will immediately give it a score from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$m$</span>. Susan, the cinema owner, hascarefully looked at every critic’s social media and alreadyknows that the <span class=\"tex2jax_process\">$i$</span>thcritic thinks the movie is worth a score of <span class=\"tex2jax_process\">$a_ i$</span>. However, the <span class=\"tex2jax_process\">$i$</span>th critic will not simply give themovie a score of <span class=\"tex2jax_process\">$a_ i$</span>like you would expect, because they also take into account thescores that the other critics gave. Here is how theybehave:</p><ol class=\"enumerate\"><li><p>The first critic to arrive will be so happy that theyare the first to review the movie that they will give it ascore of <span class=\"tex2jax_process\">$m$</span>regardless of their initial opinion.</p></li><li><p>Every subsequent critic will look at the average scoregiven by the previous critics. If this number is smallerthan or equal to the initial opinion <span class=\"tex2jax_process\">$a_ i$</span> then the critic will giveit a score of <span class=\"tex2jax_process\">$m$</span>,otherwise they will give it a <span class=\"tex2jax_process\">$0$</span>.</p></li></ol><p>Susan thinks the critics’ behaviour is ridiculous. She haswatched the movie, and it is clearly worth a score of exactly<span class=\"tex2jax_process\">$k/n$</span> and nothing else!But Susan is the owner of the cinema, so she gets to decide inwhat order to invite the critics. Your task is to find apermutation of <span class=\"tex2jax_process\">$1,2, \\dots ,n$</span> so that if the critics arrive in this order theaverage score will be exactly <span class=\"tex2jax_process\">$k/n$</span>.</p><h3>Input</h3><p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 10^4$</span>, <span class=\"tex2jax_process\">$0 \\leq k \\leq n \\cdot m$</span>). The secondline contains the <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\le a_ i \\lem$</span> for each <span class=\"tex2jax_process\">$i$</span>),the <span class=\"tex2jax_process\">$n$</span> critic scores asdescribed above.</p><h3>Output</h3><p>If the critics can be ordered in such a way that theresulting average score is exactly <span class=\"tex2jax_process\">$k/n$</span>, then output <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$p_1, \\ldots , p_ n$</span> (<span class=\"tex2jax_process\">$1 \\le p_ i \\le n$</span>), where<span class=\"tex2jax_process\">$p_ i$</span> indicates that the<span class=\"tex2jax_process\">$i$</span>th critic to visit thecinema is the critic numbered <span class=\"tex2jax_process\">$p_i$</span>. This list of integers should be a permutation suchthat the average score given by the critics is <span class=\"tex2jax_process\">$k/n$</span>. If there are multiple solutionsany one will be accepted.</p><p>Otherwise, if there is no such way to order the critics,output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "5 10 30\n10 5 3 1 3",
+      "output": "3 5 2 1 4"
+    },
+    {
+      "input": "5 5 20\n5 3 3 3 3",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "517",
+    "fullSolves": "185",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

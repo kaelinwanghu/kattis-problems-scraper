@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/seti",
+  "ProblemTitle": "SETI",
+  "ProblemSlug": "seti",
+  "ProblemDescription": "For some years, quite a lot of work has been put into listening to electromagnetic radio signals received from space, in order to understand what civilizations in distant galaxies might be trying to tell us. One signal source that has been of particular interest to the scientists at Université de Technologie Spatiale is the Nebula Stupidicus. Recently, it was discovered that if each message is assumed to be transmitted as a sequence of integers a_0,a_1,...a_{n-1}, the function $f(k)=(\\sum _{i=0}^{n-1}{a_ i k^ i})\\bmod {p} always evaluates to values 0 \\le f(k) \\le 26 for 1 \\le k \\le n$, provided that the correct value of p is used. n is of course the length of the transmitted message, and the integers a_ i satisfy 0 \\le a_ i < p. p is a prime number that is guaranteed to be larger than n as well as larger than 26. It is, however, known to never exceed $30\\, 000$. These relationships altogether have been considered too peculiar for being pure coincidences, so this calls for further investigation. The linguists at the faculty of Langues et Cultures Extraterrestres transcribe these messages to strings in the English alphabet to make the messages easier to handle while trying to interpret their meanings. The transcription procedure simply assigns the letters a \\ldots z to the values 1 \\ldots 26 that f(k) might evaluate to, such that 1=a, 2=b etc. The value 0 is transcribed to ‘*’ (an asterisk). While transcribing messages, the linguists simply loop from k=1 to n, and append the character corresponding to the value of f(k) at the end of the string. The backward transcription procedure, has however, turned out to be too complex for the linguists to handle by themselves. You are therefore assigned the task of writing a program that converts strings created in this way back to the original number sequence $a_0, \\ldots , a_{n-1}$. Input On the first line of the input there is a single positive integer N, telling the number of test cases to follow. Each case consists of one line containing the value of p to use during the transcription of the string, followed by the actual string to be transcribed. The only allowed characters in the string are the lower case letters ‘a’-‘z’ and ’*’ (asterisk). No string will be longer than 70 characters. Output For each transcribed string, output a line with the corresponding list of integers a_0, \\dots , a_{n-1}, separated by space.",
+  "ProblemDescriptionHtml": "<p>For some years, quite a lot of work has been put intolistening to electromagnetic radio signals received from space,in order to understand what civilizations in distant galaxiesmight be trying to tell us. One signal source that has been ofparticular interest to the scientists at <em>Université deTechnologie Spatiale</em> is the Nebula Stupidicus.</p><p>Recently, it was discovered that if each message is assumedto be transmitted as a sequence of integers <span class=\"tex2jax_process\">$a_0,a_1,...a_{n-1}$</span>, the function<span class=\"tex2jax_process\">$f(k)=(\\sum _{i=0}^{n-1}{a_ i k^i})\\bmod {p}$</span> always evaluates to values <span class=\"tex2jax_process\">$0 \\le f(k) \\le 26$</span> for <span class=\"tex2jax_process\">$1 \\le k \\le n$</span>, provided that thecorrect value of <span class=\"tex2jax_process\">$p$</span> isused. <span class=\"tex2jax_process\">$n$</span> is of course thelength of the transmitted message, and the integers<span class=\"tex2jax_process\">$a_ i$</span> satisfy<span class=\"tex2jax_process\">$0 \\le a_ i &lt; p$</span>.<span class=\"tex2jax_process\">$p$</span> is a prime number thatis guaranteed to be larger than <span class=\"tex2jax_process\">$n$</span> as well as larger than<span class=\"tex2jax_process\">$26$</span>. It is, however,known to never exceed <span class=\"tex2jax_process\">$30\\,000$</span>.</p><p>These relationships altogether have been considered toopeculiar for being pure coincidences, so this calls for furtherinvestigation.</p><p>The linguists at the faculty of <em>Langues et CulturesExtraterrestres</em> transcribe these messages to strings inthe English alphabet to make the messages easier to handlewhile trying to interpret their meanings. The transcriptionprocedure simply assigns the letters <span class=\"tex2jax_process\">$a \\ldots z$</span> to the values<span class=\"tex2jax_process\">$1 \\ldots 26$</span> that<span class=\"tex2jax_process\">$f(k)$</span> might evaluate to,such that <span class=\"tex2jax_process\">$1=a$</span>,<span class=\"tex2jax_process\">$2=b$</span> etc. The value<span class=\"tex2jax_process\">$0$</span> is transcribed to ‘*’(an asterisk). While transcribing messages, the linguistssimply loop from <span class=\"tex2jax_process\">$k=1$</span> to<span class=\"tex2jax_process\">$n$</span>, and append thecharacter corresponding to the value of <span class=\"tex2jax_process\">$f(k)$</span> at the end of the string.</p><p>The backward transcription procedure, has however, turnedout to be too complex for the linguists to handle bythemselves. You are therefore assigned the task of writing aprogram that converts strings created in this way back to theoriginal number sequence <span class=\"tex2jax_process\">$a_0,\\ldots , a_{n-1}$</span>.</p><h2>Input</h2><p>On the first line of the input there is a single positiveinteger <span class=\"tex2jax_process\">$N$</span>, telling thenumber of test cases to follow. Each case consists of one linecontaining the value of <span class=\"tex2jax_process\">$p$</span> to use during the transcription ofthe string, followed by the actual string to be transcribed.The only allowed characters in the string are the lower caseletters ‘a’-‘z’ and ’*’ (asterisk). No string will be longerthan 70 characters.</p><h2>Output</h2><p>For each transcribed string, output a line with thecorresponding list of integers <span class=\"tex2jax_process\">$a_0, \\dots , a_{n-1}$</span>, separated byspace.</p>",
+  "InputSection": {
+    "html": "<p>On the first line of the input there is a single positiveinteger <span class=\"tex2jax_process\">$N$</span>, telling thenumber of test cases to follow. Each case consists of one linecontaining the value of <span class=\"tex2jax_process\">$p$</span> to use during the transcription ofthe string, followed by the actual string to be transcribed.The only allowed characters in the string are the lower caseletters ‘a’-‘z’ and ’*’ (asterisk). No string will be longerthan 70 characters.</p>",
+    "text": "On the first line of the input there is a single positive integer N, telling the number of test cases to follow. Each case consists of one line containing the value of p to use during the transcription of the string, followed by the actual string to be transcribed. The only allowed characters in the string are the lower case letters ‘a’-‘z’ and ’*’ (asterisk). No string will be longer than 70 characters."
+  },
+  "OutputSection": {
+    "html": "<p>For each transcribed string, output a line with thecorresponding list of integers <span class=\"tex2jax_process\">$a_0, \\dots , a_{n-1}$</span>, separated byspace.</p>",
+    "text": "For each transcribed string, output a line with the corresponding list of integers a_0, \\dots , a_{n-1}, separated by space."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n31 aaa\n37 abc\n29 hello*earth",
+      "output": "1 0 0\n0 1 0\n8 13 9 13 4 27 18 10 12 24 15"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Stein Norheim"
+    ],
+    "source": "Northwestern Europe Programming Contest (NWERC) 2004",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "391",
+    "fullSolves": "129",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/trimmingpolygons",
+  "ProblemTitle": "Trimming Convex Polygons",
+  "ProblemSlug": "trimmingpolygons",
+  "ProblemDescription": "You are the proud owner of a beautiful convex polygon! But university is expensive, so you decide to sell your polygon to support your studies. The market value, in dollars, for a polygon is exactly twice its area. But there is an illegal black market for individual vertices. In this problem, you are given a convex polygon with vertices P. Each vertex p_ i \\in P has a value v_ i. You can form a new polygon using a subset of points Q \\subseteq P. You can then legally sell the polygon formed by vertices Q and also sell the points P-Q on the black market. The amount of money you would earn this way is $2 * {\\rm area}(Q) + \\sum _{p_ i \\in P-Q} v_ i where {\\rm area}(Q)$ is the area of the unique convex polygon having vertices Q. Figure 1: Left: Illustration of first sample input. Right: Solution for the first sample. Discard just the point at (6, 6). You are guaranteed no three vertices of P are collinear, and you also have {\\rm area}(Q) = 0 for each set Q with at most two points. Note that it is valid for the polygon from Q to be degenerate (i.e. have an area of 0). Input The first line of input consists of a single integer 3 <= n <= 200 indicating the number of points on your convex polygon. Then n lines follow. The i’th such line contains three integers $x_ i, y_ i, v_ i describing the coordinates (x_ i, y_ i) and value v_ i of the i$’ vertex on the polygon. You are guaranteed $|x_ i|, |y_ i| <= 10^6 and 0<= v_ i<= 10^9$. The points are given in counterclockwise order around P. You are guaranteed no three points are collinear, and the polygon P is convex. Output A single line with a single integer indicating the maximum amount of money that can be obtained by selling a subset of P on the black market and legally selling the polygon defined by the remaining points.",
+  "ProblemDescriptionHtml": "<p>You are the proud owner of a beautiful convex polygon! Butuniversity is expensive, so you decide to sell your polygon tosupport your studies. The market value, in dollars, for apolygon is exactly twice its area. But there is an illegalblack market for individual vertices.</p><p>In this problem, you are given a convex polygon withvertices <span class=\"tex2jax_process\">$P$</span>. Each vertex<span class=\"tex2jax_process\">$p_ i \\in P$</span> has a value<span class=\"tex2jax_process\">$v_ i$</span>. You can form a newpolygon using a subset of points <span class=\"tex2jax_process\">$Q \\subseteq P$</span>. You can then legallysell the polygon formed by vertices <span class=\"tex2jax_process\">$Q$</span> and also sell the points<span class=\"tex2jax_process\">$P-Q$</span> on the black market.The amount of money you would earn this way is <span class=\"tex2jax_process\">$2 \\cdot {\\rm area}(Q) + \\sum _{p_ i \\in P-Q}v_ i$</span> where <span class=\"tex2jax_process\">${\\rmarea}(Q)$</span> is the area of the unique convex polygonhaving vertices <span class=\"tex2jax_process\">$Q$</span>.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/trimmingpolygons/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{trimming}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: <b class=\"bf\">Left</b>: Illustration offirst sample input. <b class=\"bf\">Right</b>: Solution forthe first sample. Discard just the point at <span class=\"tex2jax_process\">$(6, 6)$</span>.</div></center></div><p>You are guaranteed no three vertices of <span class=\"tex2jax_process\">$P$</span> are collinear, and you also have<span class=\"tex2jax_process\">${\\rm area}(Q) = 0$</span> foreach set <span class=\"tex2jax_process\">$Q$</span> with at mosttwo points. Note that it is valid for the polygon from<span class=\"tex2jax_process\">$Q$</span> to be degenerate (i.e.have an area of <span class=\"tex2jax_process\">$0$</span>).</p><h2>Input</h2><p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$3 \\leq n \\leq 200$</span>indicating the number of points on your convex polygon.</p><p>Then <span class=\"tex2jax_process\">$n$</span> lines follow.The <span class=\"tex2jax_process\">$i$</span>’th such linecontains three integers <span class=\"tex2jax_process\">$x_ i, y_i, v_ i$</span> describing the coordinates <span class=\"tex2jax_process\">$(x_ i, y_ i)$</span> and value <span class=\"tex2jax_process\">$v_ i$</span> of the <span class=\"tex2jax_process\">$i$</span>’ vertex on the polygon. You areguaranteed <span class=\"tex2jax_process\">$|x_ i|, |y_ i| \\leq10^6$</span> and <span class=\"tex2jax_process\">$0\\leq v_ i\\leq10^9$</span>.</p><p>The points are given in counterclockwise order around<span class=\"tex2jax_process\">$P$</span>. You are guaranteed nothree points are collinear, and the polygon <span class=\"tex2jax_process\">$P$</span> is convex.</p><h2>Output</h2><p>A single line with a single integer indicating the maximumamount of money that can be obtained by selling a subset of<span class=\"tex2jax_process\">$P$</span> on the black marketand legally selling the polygon defined by the remainingpoints.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$3 \\leq n \\leq 200$</span>indicating the number of points on your convex polygon.</p><p>Then <span class=\"tex2jax_process\">$n$</span> lines follow.The <span class=\"tex2jax_process\">$i$</span>’th such linecontains three integers <span class=\"tex2jax_process\">$x_ i, y_i, v_ i$</span> describing the coordinates <span class=\"tex2jax_process\">$(x_ i, y_ i)$</span> and value <span class=\"tex2jax_process\">$v_ i$</span> of the <span class=\"tex2jax_process\">$i$</span>’ vertex on the polygon. You areguaranteed <span class=\"tex2jax_process\">$|x_ i|, |y_ i| \\leq10^6$</span> and <span class=\"tex2jax_process\">$0\\leq v_ i\\leq10^9$</span>.</p><p>The points are given in counterclockwise order around<span class=\"tex2jax_process\">$P$</span>. You are guaranteed nothree points are collinear, and the polygon <span class=\"tex2jax_process\">$P$</span> is convex.</p>",
+    "text": "The first line of input consists of a single integer 3 <= n <= 200 indicating the number of points on your convex polygon. Then n lines follow. The i’th such line contains three integers $x_ i, y_ i, v_ i describing the coordinates (x_ i, y_ i) and value v_ i of the i$’ vertex on the polygon. You are guaranteed $|x_ i|, |y_ i| <= 10^6 and 0<= v_ i<= 10^9$. The points are given in counterclockwise order around P. You are guaranteed no three points are collinear, and the polygon P is convex."
+  },
+  "OutputSection": {
+    "html": "<p>A single line with a single integer indicating the maximumamount of money that can be obtained by selling a subset of<span class=\"tex2jax_process\">$P$</span> on the black marketand legally selling the polygon defined by the remainingpoints.</p>",
+    "text": "A single line with a single integer indicating the maximum amount of money that can be obtained by selling a subset of P on the black market and legally selling the polygon defined by the remaining points."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n0 0 1\n4 0 3\n6 6 100\n0 5 4",
+      "output": "120"
+    },
+    {
+      "input": "3\n0 0 5\n1 0 6\n0 1 7",
+      "output": "18"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "813",
+    "fullSolves": "58",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

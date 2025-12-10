@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/highqualitytree",
+  "ProblemTitle": "High-quality Tree",
+  "ProblemSlug": "highqualitytree",
+  "ProblemDescription": "The binary search tree is one of the most useful data structures in computer science. Many methods exist to keep them balanced, such as using tree rotations (like in AVL-trees) or randomness (like in treaps). One thing that these methods have in common is that they are all somewhat slow and complicated. But this is all about to change! Rob the computer scientist has invented a new method to keep rooted binary trees balanced, that is much better than the current state-of-the-art. The main idea is to repeatedly perform an operation Rob calls a robbery. One robbery is to take a leaf from the tree, and remove it. By applying robberies at the right times, Rob is able to keep a tree balanced in \\mathcal{O}(1) amortized time. Some people have criticised Rob’s revolutionary discovery, saying that removing elements from the tree makes the algorithm incorrect. Rob does not agree that this is a big problem; if you plan to store $2 * 10^5$ numbers, you probably do not need all of them. But Rob accepts the criticism and decides to find a way to minimise the number of robberies. Figure 1: Illustration of Sample Input 2. The tree becomes strongly balanced after removing the three vertices marked in red (4, 5, and 10); the minimum number of vertices that need to be removed to make the tree strongly balanced. You are given a rooted binary tree with n vertices. The vertices are numbered from 1 to n, and vertex 1 is the root. Your task is to find the minimum number of robberies to make the tree strongly balanced, meaning that all of its subtrees are balanced. A rooted binary tree is called balanced if the depth of its left and right subtrees differ by at most one. Recall that a robbery is simply to take a leaf and remove it, and doing so may turn its parent vertex into a leaf. See Figure 1 for an example. Input The input consists of: One line with an integer n (1 <= n <= 2 * 10^5), the number of vertices in the tree. n-1 lines, each with two integers u and v (1 <= u, v <= n, u!= v), indicating an edge between vertices u and v. It is guaranteed that the given edges form a valid binary tree with vertex 1 as the root. However, the edges can appear in any order and are not directed: u can be the parent of v or the other way around. Output Output the minimum number of leaves you need to remove to make the tree strongly balanced.",
+  "ProblemDescriptionHtml": "<p>The binary search tree is one of the most useful datastructures in computer science. Many <span style=\"width:\" class=\"mbox\">methods</span> exist to keep them balanced, suchas using tree rotations (like in AVL-trees) or randomness (likein treaps). One thing that these methods have in common is thatthey are all somewhat slow and complicated.</p><p>But this is all about to change! Rob the computer scientisthas invented a new method to keep rooted binary trees balanced,that is much better than the current state-of-the-art. The mainidea is to repeatedly perform an operation Rob calls a<i class=\"itshape\">robbery</i>. One robbery is to take a leaffrom the tree, and remove it. By applying robberies at theright times, Rob is able to keep a tree balanced in<span class=\"tex2jax_process\">$\\mathcal{O}(1)$</span> amortizedtime.</p><p>Some people have criticised Rob’s revolutionary discovery,saying that removing elements from the tree makes the algorithmincorrect. Rob does not agree that this is a big problem; ifyou plan to store <span class=\"tex2jax_process\">$2 \\cdot10^5$</span> numbers, you probably do not need all of them. ButRob accepts the criticism and decides to find a way to minimisethe number of robberies.</p><div id=\"fig:h\" class=\"figure\"><center><img src=\"/problems/highqualitytree/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{sample}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 2. The treebecomes strongly balanced after removing the threevertices marked in red (<span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, and <span class=\"tex2jax_process\">$10$</span>); the minimum number ofvertices that need to be removed to make the treestrongly balanced.</div></center></div><p>You are given a rooted binary tree with <span class=\"tex2jax_process\">$n$</span> vertices. The vertices arenumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>, and vertex<span class=\"tex2jax_process\">$1$</span> is the root. Your taskis to find the minimum number of robberies to make the tree<i class=\"itshape\">strongly balanced</i>, meaning that all ofits subtrees are balanced. A rooted binary tree is calledbalanced if the depth of its left and right subtrees differ byat most one. Recall that a robbery is simply to take a leaf andremove it, and doing so may turn its parent vertex into a leaf.See Figure&nbsp;1 for an example.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^5$</span>), thenumber of vertices in the tree.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u, v \\leq n$</span>, <span class=\"tex2jax_process\">$u\\neq v$</span>), indicating an edgebetween vertices <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span>.</p></li></ul><p>It is guaranteed that the given edges form a valid binarytree with vertex <span class=\"tex2jax_process\">$1$</span> asthe root. However, the edges can appear in any order and arenot directed: <span class=\"tex2jax_process\">$u$</span> can bethe parent of <span class=\"tex2jax_process\">$v$</span> or theother way around.</p><h2>Output</h2><p>Output the minimum number of leaves you need to remove tomake the tree strongly balanced.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^5$</span>), thenumber of vertices in the tree.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u, v \\leq n$</span>, <span class=\"tex2jax_process\">$u\\neq v$</span>), indicating an edgebetween vertices <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span>.</p></li></ul><p>It is guaranteed that the given edges form a valid binarytree with vertex <span class=\"tex2jax_process\">$1$</span> asthe root. However, the edges can appear in any order and arenot directed: <span class=\"tex2jax_process\">$u$</span> can bethe parent of <span class=\"tex2jax_process\">$v$</span> or theother way around.</p>",
+    "text": "The input consists of: One line with an integer n (1 <= n <= 2 * 10^5), the number of vertices in the tree. n-1 lines, each with two integers u and v (1 <= u, v <= n, u!= v), indicating an edge between vertices u and v. It is guaranteed that the given edges form a valid binary tree with vertex 1 as the root. However, the edges can appear in any order and are not directed: u can be the parent of v or the other way around."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of leaves you need to remove tomake the tree strongly balanced.</p>",
+    "text": "Output the minimum number of leaves you need to remove to make the tree strongly balanced."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n1 2\n1 3\n3 4\n3 5\n5 6",
+      "output": "1"
+    },
+    {
+      "input": "12\n1 2\n2 3\n3 4\n3 5\n1 6\n6 7\n7 8\n7 9\n9 10\n6 11\n11 12",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Michael Zündorf"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "467",
+    "fullSolves": "103",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

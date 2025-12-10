@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/timebomb",
+  "ProblemTitle": "Timebomb",
+  "ProblemSlug": "timebomb",
+  "ProblemDescription": "Photo by Chris Welch You and your teammates from the anti-bomb squad of the local police have been called to defuse a bomb found in the only pub in town. Fearing the tragic consequences this might produce, you go to the scene as quickly as possible. After some research, you learn that the bad guys have created a tricky way to allow them to defuse the bomb at will. You find a remote control with a button that you can take to a safe place. You also find that it is possible to connect to the bomb through a wireless connection and retrieve an ASCII representation of a code every 2 seconds. The bomb then gets defused if the button is pressed when the code is a number divisible by 6. But you have to be careful. If you press the button when the ASCII representation of the code is not a number divisible by 6 or has an invalid representation for any digit, the bomb will explode instead. You have to rely on your programming skills to write a program able to tell you if it is safe to press the button, before it blows out the pub (and the beer). Input The input consists of an ASCII representation of a code. This code may have between 2 and 8 digits. Each digit is represented by 5 rows and 3 columns of characters, which can be either a space or a star character ’*’. No other type of character (except for the new line character) will ever appear in the input. There is also one column of spaces (and only spaces) to separate each digit. After the last digit you will find a column of new line characters. Note that although every digit will always be of size 5* 3, there is no guarantee it will represent a valid digit between 0 and 9 inclusive. The valid $5* 3$ representations for each digit are given below in Figure 1. ### ### ### ### ### ### ### ### ### ### *** * *** *** * * *** *** *** *** *** * * * * * * * * * * * * * * * * * *** *** *** *** *** * *** *** * * * * * * * * * * * * * *** * *** *** * *** *** * *** *** Figure 1: The hash ’#’ characters on the top are there only to mark the 3 columns used for a digit and are not part of the digits’ representation. The code can have leading zeros, hence an ASCII representation of, for example, 00000076 represents the number 76. You may also safely assume that every valid code will correspond to a strictly positive number. Output Print one line with “BEER!!” if it is safe to press the button and defuse the bomb, and “BOOM!!” otherwise.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/timebomb/file/statement/en/img-0001.jpg\" alt=\"/problems/timebomb/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://2.bp.blogspot.com/_pXlgfIyoeR0/TOOAykjGuAI/AAAAAAAABhA/r2BE16F7p8Y/s400/bomb%2Bdefuse5.jpg\">Chris Welch</a></div></div><p>You and your teammates from the anti-bomb squad of the localpolice have been called to defuse a bomb found in the only pubin town. Fearing the tragic consequences this might produce,you go to the scene as quickly as possible. After someresearch, you learn that the bad guys have created a tricky wayto allow them to defuse the bomb at will. You find a remotecontrol with a button that you can take to a safe place. Youalso find that it is possible to connect to the bomb through awireless connection and retrieve an ASCII representation of acode every 2 seconds. The bomb then gets defused if the buttonis pressed when the code is a number divisible by 6. But youhave to be careful. If you press the button when the ASCIIrepresentation of the code is not a number divisible by 6 orhas an invalid representation for any digit, the bomb willexplode instead. You have to rely on your programming skills towrite a program able to tell you if it is safe to press thebutton, before it blows out the pub (and the beer).</p><h2>Input</h2><p>The input consists of an ASCII representation of a code.This code may have between 2 and 8 digits. Each digit isrepresented by 5 rows and 3 columns of characters, which can beeither a space or a star character ’<tt class=\"ttfamily\">*</tt>’. No other type of character (except for thenew line character) will ever appear in the input. There isalso one column of spaces (and only spaces) to separate eachdigit. After the last digit you will find a column of new linecharacters. Note that although every digit will always be ofsize <span class=\"tex2jax_process\">$5\\times 3$</span>, there isno guarantee it will represent a valid digit between 0 and 9inclusive. The valid <span class=\"tex2jax_process\">$5\\times3$</span> representations for each digit are given below inFigure&nbsp;1.</p><div id=\"fig:digits\" class=\"figure\"><center><div style=\"width:300.0pt\" class=\"minipage\"><pre>### ### ### ### ### ### ### ### ### ###***   * *** *** * * *** *** *** *** **** *   *   *   * * * *   *     * * * * ** *   * *** *** *** *** ***   * *** **** *   * *     *   *   * * *   * * *   ****   * *** ***   * *** ***   * *** ***</pre></div><div class=\"caption\"><b>Figure 1</b>: The hash ’<tt class=\"tt\">#</tt>’characters on the top are there only to mark the 3columns used for a digit and are not part of the digits’representation.</div></center></div><p>The code can have leading zeros, hence an ASCIIrepresentation of, for example, 00000076 represents the number76. You may also safely assume that every valid code willcorrespond to a strictly positive number.</p><h2>Output</h2><p>Print one line with “<tt class=\"tt\">BEER!!</tt>” if it issafe to press the button and defuse the bomb, and “<tt class=\"tt\">BOOM!!</tt>” otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of an ASCII representation of a code.This code may have between 2 and 8 digits. Each digit isrepresented by 5 rows and 3 columns of characters, which can beeither a space or a star character ’<tt class=\"ttfamily\">*</tt>’. No other type of character (except for thenew line character) will ever appear in the input. There isalso one column of spaces (and only spaces) to separate eachdigit. After the last digit you will find a column of new linecharacters. Note that although every digit will always be ofsize <span class=\"tex2jax_process\">$5\\times 3$</span>, there isno guarantee it will represent a valid digit between 0 and 9inclusive. The valid <span class=\"tex2jax_process\">$5\\times3$</span> representations for each digit are given below inFigure&nbsp;1.</p><div id=\"fig:digits\" class=\"figure\"><center><div style=\"width:300.0pt\" class=\"minipage\"><pre>### ### ### ### ### ### ### ### ### ###***   * *** *** * * *** *** *** *** **** *   *   *   * * * *   *     * * * * ** *   * *** *** *** *** ***   * *** **** *   * *     *   *   * * *   * * *   ****   * *** ***   * *** ***   * *** ***</pre></div><div class=\"caption\"><b>Figure 1</b>: The hash ’<tt class=\"tt\">#</tt>’characters on the top are there only to mark the 3columns used for a digit and are not part of the digits’representation.</div></center></div><p>The code can have leading zeros, hence an ASCIIrepresentation of, for example, 00000076 represents the number76. You may also safely assume that every valid code willcorrespond to a strictly positive number.</p>",
+    "text": "The input consists of an ASCII representation of a code. This code may have between 2 and 8 digits. Each digit is represented by 5 rows and 3 columns of characters, which can be either a space or a star character ’*’. No other type of character (except for the new line character) will ever appear in the input. There is also one column of spaces (and only spaces) to separate each digit. After the last digit you will find a column of new line characters. Note that although every digit will always be of size 5* 3, there is no guarantee it will represent a valid digit between 0 and 9 inclusive. The valid $5* 3$ representations for each digit are given below in Figure 1. ### ### ### ### ### ### ### ### ### ### *** * *** *** * * *** *** *** *** *** * * * * * * * * * * * * * * * * * *** *** *** *** *** * *** *** * * * * * * * * * * * * * *** * *** *** * *** *** * *** *** Figure 1: The hash ’#’ characters on the top are there only to mark the 3 columns used for a digit and are not part of the digits’ representation. The code can have leading zeros, hence an ASCII representation of, for example, 00000076 represents the number 76. You may also safely assume that every valid code will correspond to a strictly positive number."
+  },
+  "OutputSection": {
+    "html": "<p>Print one line with “<tt class=\"tt\">BEER!!</tt>” if it issafe to press the button and defuse the bomb, and “<tt class=\"tt\">BOOM!!</tt>” otherwise.</p>",
+    "text": "Print one line with “BEER!!” if it is safe to press the button and defuse the bomb, and “BOOM!!” otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "***   * * * *** *** *** ***\n* *   * * *   *   *   * *  \n* *   * *** *** *** *** ***\n* *   *   * *     * *   * *\n***   *   * *** *** *** ***",
+      "output": "BEER!!"
+    },
+    {
+      "input": "*   * *** *** *** * *\n  *   * **    * * * * *\n  *   * *** *** *** ***\n  *   * *   *   * *   *\n  *   * *** *** ***   *",
+      "output": "BOOM!!"
+    },
+    {
+      "input": "*** ***   * *** ***   *\n*   * *   * * *   *   *\n*** * *   * *** ***   *\n  * * *   *   * *     *\n*** ***   * *** ***   *",
+      "output": "BOOM!!"
+    },
+    {
+      "input": "*** *** *** * * ***\n  *   *   * * * * *\n***   * *** *** ***\n*     *   *   * * *\n***   * ***   * ***",
+      "output": "BEER!!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Stefan Pszczolkowski"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "286",
+    "fullSolves": "2032",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

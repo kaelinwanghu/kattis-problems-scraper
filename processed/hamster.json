@@ -1,0 +1,60 @@
+{
+  "URL": "https://open.kattis.com/problems/hamster",
+  "ProblemTitle": "Harry the Hamster",
+  "ProblemSlug": "hamster",
+  "ProblemDescription": "Image by Bill McChesney. Harry the Hamster lives in a giant hamster cage. Inside the cage there is a set of n plastic balls connected by unidirectional hamster tubes of varying lengths. Harry is currently in ball s and his bed is in ball t. Being a simple hamster, the hemispheres of Harry’s brain are not so great at communicating with each other and have a mind of their own. Harry’s left hemisphere, usually being active when Harry is in the hamster wheel, likes running for as long as possible. Harry’s right hemisphere, rarely active at all, would like to go to sleep as soon as possible. Together, Harry’s hemispheres will be navigating Harry through the maze of tubes, in each ball deciding which of the outgoing tubes to follow. Harry’s hemispheres get really tired after making a decision and then need to rest a bit, so they cannot make two decisions in a row. Thus, they make decisions on which tube to take in alternating turns, with the left hemisphere going first. So starting in ball s, Harry’s left hemisphere will decide on a tube to follow, ending in some ball u, where Harry’s left hemisphere will rest and Harry’s right hemisphere will pick an outgoing tube, et cetera. Counterintuitively, the hemispheres are familiar with the entire hamster cage and can plan arbitrarily far ahead. Assuming both hemispheres make optimal decisions, how long will it take for Harry to reach his bed? It is guaranteed that each ball has at least one outgoing tube, except the ball containing Harry’s bed which has none (there Harry will rest easily). There are no tubes connecting a ball to itself, but there may be multiple tubes going from one ball to another. Input On the first line are four space-separated integers: the number of plastic balls $1 <= n <= 10^5, the number of tubes 0 <= m <= 2 * 10^5$, and the locations of Harry and his bed 0 <= s, t < n. Then m lines follow, each containing three space-separated integers describing a single tube: the ball in which the tube starts 0 <= a_ i < n, in which it ends $0 <= b_ i < n$ and the time it takes to traverse $1 <= w_ i <= 10^4$. Note that each tube can only be traversed in one direction. Output Print the time it takes for Harry to reach his bed, or the string infinity if Harry is doomed to roam the tubes forever.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/hamster/file/statement/en/img-0001.jpg\" alt=\"/problems/hamster/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.flickr.com/photos/bsabarnowl/4509526038/\">BillMcChesney</a>.</div></div><p>Harry the Hamster lives in a giant hamster cage. Inside thecage there is a set of <span class=\"tex2jax_process\">$n$</span>plastic balls connected by unidirectional hamster tubes ofvarying lengths. Harry is currently in ball <span class=\"tex2jax_process\">$s$</span> and his bed is in ball<span class=\"tex2jax_process\">$t$</span>.</p><p>Being a simple hamster, the hemispheres of Harry’s brain arenot so great at communicating with each other and have a mindof their own. Harry’s left hemisphere, usually being activewhen Harry is in the hamster wheel, likes running for as longas possible. Harry’s right hemisphere, rarely active at all,would like to go to sleep as soon as possible. Together,Harry’s hemispheres will be navigating Harry through the mazeof tubes, in each ball deciding which of the outgoing tubes tofollow.</p><p>Harry’s hemispheres get really tired after making a decisionand then need to rest a bit, so they cannot make two decisionsin a row. Thus, they make decisions on which tube to take inalternating turns, with the left hemisphere going first. Sostarting in ball <span class=\"tex2jax_process\">$s$</span>,Harry’s left hemisphere will decide on a tube to follow, endingin some ball <span class=\"tex2jax_process\">$u$</span>, whereHarry’s left hemisphere will rest and Harry’s right hemispherewill pick an outgoing tube, et cetera.</p><p>Counterintuitively, the hemispheres are familiar with theentire hamster cage and can plan arbitrarily far ahead.Assuming both hemispheres make optimal decisions, how long willit take for Harry to reach his bed? It is guaranteed that eachball has at least one outgoing tube, except the ball containingHarry’s bed which has none (there Harry will rest easily).There are no tubes connecting a ball to itself, but there maybe multiple tubes going from one ball to another.</p><h2>Input</h2><ul class=\"itemize\"><li><p>On the first line are four space-separated integers: thenumber of plastic balls <span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>, the number of tubes <span class=\"tex2jax_process\">$0 \\leq m \\leq 2 \\cdot 10^5$</span>, andthe locations of Harry and his bed <span class=\"tex2jax_process\">$0 \\leq s, t &lt; n$</span>.</p></li><li><p>Then <span class=\"tex2jax_process\">$m$</span> linesfollow, each containing three space-separated integersdescribing a single tube: the ball in which the tube starts<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; n$</span>,in which it ends <span class=\"tex2jax_process\">$0 \\leq b_ i&lt; n$</span> and the time it takes to traverse<span class=\"tex2jax_process\">$1 \\leq w_ i \\leq10^4$</span>. Note that each tube can only be traversed inone direction.</p></li></ul><h2>Output</h2><p>Print the time it takes for Harry to reach his bed, or thestring <tt class=\"ttfamily\">infinity</tt> if Harry is doomed toroam the tubes forever.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>On the first line are four space-separated integers: thenumber of plastic balls <span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>, the number of tubes <span class=\"tex2jax_process\">$0 \\leq m \\leq 2 \\cdot 10^5$</span>, andthe locations of Harry and his bed <span class=\"tex2jax_process\">$0 \\leq s, t &lt; n$</span>.</p></li><li><p>Then <span class=\"tex2jax_process\">$m$</span> linesfollow, each containing three space-separated integersdescribing a single tube: the ball in which the tube starts<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; n$</span>,in which it ends <span class=\"tex2jax_process\">$0 \\leq b_ i&lt; n$</span> and the time it takes to traverse<span class=\"tex2jax_process\">$1 \\leq w_ i \\leq10^4$</span>. Note that each tube can only be traversed inone direction.</p></li></ul>",
+    "text": "On the first line are four space-separated integers: the number of plastic balls $1 <= n <= 10^5, the number of tubes 0 <= m <= 2 * 10^5$, and the locations of Harry and his bed 0 <= s, t < n. Then m lines follow, each containing three space-separated integers describing a single tube: the ball in which the tube starts 0 <= a_ i < n, in which it ends $0 <= b_ i < n$ and the time it takes to traverse $1 <= w_ i <= 10^4$. Note that each tube can only be traversed in one direction."
+  },
+  "OutputSection": {
+    "html": "<p>Print the time it takes for Harry to reach his bed, or thestring <tt class=\"ttfamily\">infinity</tt> if Harry is doomed toroam the tubes forever.</p>",
+    "text": "Print the time it takes for Harry to reach his bed, or the string infinity if Harry is doomed to roam the tubes forever."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5 0 3\n0 1 1\n1 2 2\n2 0 4\n2 3 1\n2 3 3",
+      "output": "11"
+    },
+    {
+      "input": "5 5 0 4\n0 1 1\n1 2 1\n2 3 1\n3 0 1\n2 4 1",
+      "output": "infinity"
+    },
+    {
+      "input": "2 1 0 1\n0 1 2",
+      "output": "2"
+    },
+    {
+      "input": "3 3 1 2\n0 1 1\n1 0 1\n1 2 1",
+      "output": "infinity"
+    },
+    {
+      "input": "3 2 0 1\n0 2 3\n2 0 3",
+      "output": "infinity"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mees de Vries",
+      "Timon Knigge",
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "872",
+    "fullSolves": "44",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/telescope",
+  "ProblemTitle": "Telescope",
+  "ProblemSlug": "telescope",
+  "ProblemDescription": "Photography is a deceptively simple subject to the naïve outsider. In truth, viewing angles, saturation levels, contrast, proper lighting and focusing all play a part. Today, we are most concerned with the problem of focus. The proudest space telescope of all, Inquisition IV, launched into space over a decade ago and is starting to show its age in the pictures sent back. Not only is the resolution low by modern standards, all images are painfully blurry! Each pixel in the camera viewport is reported as the average of all those around it in an $N * N$ box, rounded downwards into an integer. To secure more funding for future research (and, if budget allows it, some lens wipes for the next telescope) you need to prove you know what’s out there, specifically the number of stellar bodies visible to the telescope. As is well-known by now, stellar bodies are very bright: in fact it is guaranteed that each registers as a region of horizontally and vertically connected pixels of total brightness to the sensor, while everything else registers as fully black. Handily the telescope has framed the entire “scene”, including capturing all of the surrounding blurriness on camera. This means that any pixels outside the capture region can also be considered as totally black. Input One line containing three integers N, R and C (1\\le N \\le 99 \\le R, C \\le 1000; N\\equiv 1\\mod 2) indicating the blur box width and rows and columns registered by the camera respectively. Another R lines, each containing C space-separated hexadecimal integers L_{r,c} ($\\mathtt{0x0000} \\le L_{r,c} \\le \\mathtt{0xFFFF}) where a value of \\mathtt{0x0000}$ is total blackness and a value of \\mathtt{0xFFFF} is total whiteness. Output A single integer: the number of stellar bodies visible in the snapshot.",
+  "ProblemDescriptionHtml": "<p>Photography is a deceptively simple subject to the naïveoutsider.</p><p>In truth, viewing angles, saturation levels, contrast,proper lighting and focusing all play a part. Today, we aremost concerned with the problem of focus.</p><p>The proudest space telescope of all, Inquisition IV,launched into space over a decade ago and is starting to showits age in the pictures sent back. Not only is the resolutionlow by modern standards, all images are painfully blurry! Eachpixel in the camera viewport is reported as the average of allthose around it in an <span class=\"tex2jax_process\">$N \\timesN$</span> box, rounded downwards into an integer.</p><p>To secure more funding for future research (and, if budgetallows it, some lens wipes for the next telescope) you need toprove you know what’s out there, specifically the number ofstellar bodies visible to the telescope. As is well-known bynow, stellar bodies are very bright: in fact it is guaranteedthat each registers as a region of horizontally and verticallyconnected pixels of total brightness to the sensor, whileeverything else registers as fully black.</p><p>Handily the telescope has framed the entire “scene”,including capturing all of the surrounding blurriness oncamera. This means that any pixels outside the capture regioncan also be considered as totally black.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 99 \\le R, C \\le 1000$</span>;<span class=\"tex2jax_process\">$N\\equiv 1\\mod 2$</span>)indicating the blur box width and rows and columnsregistered by the camera respectively.</p></li><li><p>Another <span class=\"tex2jax_process\">$R$</span> lines,each containing <span class=\"tex2jax_process\">$C$</span>space-separated hexadecimal integers <span class=\"tex2jax_process\">$L_{r,c}$</span> (<span class=\"tex2jax_process\">$\\mathtt{0x0000} \\le L_{r,c} \\le\\mathtt{0xFFFF}$</span>) where a value of <span class=\"tex2jax_process\">$\\mathtt{0x0000}$</span> is totalblackness and a value of <span class=\"tex2jax_process\">$\\mathtt{0xFFFF}$</span> is totalwhiteness.</p></li></ul><h2>Output</h2><p>A single integer: the number of stellar bodies visible inthe snapshot.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 99 \\le R, C \\le 1000$</span>;<span class=\"tex2jax_process\">$N\\equiv 1\\mod 2$</span>)indicating the blur box width and rows and columnsregistered by the camera respectively.</p></li><li><p>Another <span class=\"tex2jax_process\">$R$</span> lines,each containing <span class=\"tex2jax_process\">$C$</span>space-separated hexadecimal integers <span class=\"tex2jax_process\">$L_{r,c}$</span> (<span class=\"tex2jax_process\">$\\mathtt{0x0000} \\le L_{r,c} \\le\\mathtt{0xFFFF}$</span>) where a value of <span class=\"tex2jax_process\">$\\mathtt{0x0000}$</span> is totalblackness and a value of <span class=\"tex2jax_process\">$\\mathtt{0xFFFF}$</span> is totalwhiteness.</p></li></ul>",
+    "text": "One line containing three integers N, R and C (1\\le N \\le 99 \\le R, C \\le 1000; N\\equiv 1\\mod 2) indicating the blur box width and rows and columns registered by the camera respectively. Another R lines, each containing C space-separated hexadecimal integers L_{r,c} ($\\mathtt{0x0000} \\le L_{r,c} \\le \\mathtt{0xFFFF}) where a value of \\mathtt{0x0000}$ is total blackness and a value of \\mathtt{0xFFFF} is total whiteness."
+  },
+  "OutputSection": {
+    "html": "<p>A single integer: the number of stellar bodies visible inthe snapshot.</p>",
+    "text": "A single integer: the number of stellar bodies visible in the snapshot."
+  },
+  "SampleIO": [
+    {
+      "input": "1 5 6\n0000 FFFF 0000 0000 0000 0000\nFFFF FFFF 0000 FFFF FFFF 0000\n0000 0000 0000 FFFF 0000 0000\n0000 FFFF FFFF FFFF FFFF 0000\n0000 0000 0000 0000 0000 0000",
+      "output": "2"
+    },
+    {
+      "input": "3 5 6\n1C71 1C71 1C71 0000 0000 0000\n1C71 1C71 1C71 0000 0000 0000\n1C71 1C71 1C71 1C71 1C71 1C71\n0000 0000 0000 1C71 1C71 1C71\n0000 0000 0000 1C71 1C71 1C71",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Lee"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1304",
+    "fullSolves": "20",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

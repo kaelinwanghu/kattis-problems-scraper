@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/comma",
+  "ProblemTitle": "Comma Sprinkler",
+  "ProblemSlug": "comma",
+  "ProblemDescription": "Photo by Tanya Hart. Yarn pattern by Morgen Dämmerung. As practice will tell you, the English rules for comma placement are complex, frustrating, and often ambiguous. Many people, even the English, will, in practice, ignore them, and, apply custom rules, or, no rules, at all. Doctor Comma Sprinkler solved this issue by developing a set of rules that sprinkles commas in a sentence with no ambiguity and little simplicity. In this problem you will help Dr. Sprinkler by producing an algorithm to automatically apply her rules. Dr. Sprinkler’s rules for adding commas to an existing piece of text are as follows: If a word anywhere in the text is preceded by a comma, find all occurrences of that word in the text, and put a comma before each of those occurrences, except in the case where such an occurrence is the first word of a sentence or already preceded by a comma. If a word anywhere in the text is succeeded by a comma, find all occurrences of that word in the text, and put a comma after each of those occurrences, except in the case where such an occurrence is the last word of a sentence or already succeeded by a comma. Apply rules 1 and 2 repeatedly until no new commas can be added using either of them. As an example, consider the text please sit spot. sit spot, sit. spot here now here. Because there is a comma after spot in the second sentence, a comma should be added after spot in the third sentence as well (but not the first sentence, since it is the last word of that sentence). Also, because there is a comma before the word sit in the second sentence, one should be added before that word in the first sentence (but no comma is added before the word sit beginning the second sentence because it is the first word of that sentence). Finally, notice that once a comma is added after spot in the third sentence, there exists a comma before the first occurrence of the word here. Therefore, a comma is also added before the other occurrence of the word here. There are no more commas to be added so the final result is please, sit spot. sit spot, sit. spot, here now, here. Input The input contains one line of text, containing at least 2 characters and at most 1\\, 000\\, 000 characters. Each character is either a lowercase letter, a comma, a period, or a space. We define a word to be a maximal sequence of letters within the text. The text adheres to the following constraints: The text begins with a word. Between every two words in the text, there is either a single space, a comma followed by a space, or a period followed by a space (denoting the end of a sentence and the beginning of a new one). The last word of the text is followed by a period with no trailing space. Output Display the result after applying Dr. Sprinkler’s algorithm to the original text.",
+  "ProblemDescriptionHtml": "<div style=\"width:17.50%\" class=\"illustration\"><span style=\"width:600.0pt\" class=\"parbox\"><img src=\"/problems/comma/file/statement/en/img-0001.jpg\" alt=\"/problems/comma/file/statement/en/img-0001.jpg\" class=\"illustration\"></span><div class=\"description\"><span style=\"width:600.0pt\" class=\"parbox\">Photo by TanyaHart. Yarn pattern by Morgen Dämmerung.</span></div></div><span style=\"width:600.0pt\" class=\"parbox\">As practicewill tell you, the English rules for comma placement arecomplex, frustrating, and often ambiguous. Many people, eventhe English, will, in practice, ignore them, and, apply customrules, or, no rules, at all. Doctor Comma Sprinkler solved thisissue by developing a set of rules that sprinkles commas in asentence with no ambiguity and little simplicity. In thisproblem you will help Dr.&nbsp;Sprinkler by producing analgorithm to automatically apply her rules.</span><p>Dr.&nbsp;Sprinkler’s rules for adding commas to an existingpiece of text are as follows:</p><ol class=\"enumerate\"><li><p>If a word anywhere in the text is preceded by a comma,find all occurrences of that word in the text, and put acomma before each of those occurrences, except in the casewhere such an occurrence is the first word of a sentence oralready preceded by a comma.</p></li><li><p>If a word anywhere in the text is succeeded by a comma,find all occurrences of that word in the text, and put acomma after each of those occurrences, except in the casewhere such an occurrence is the last word of a sentence oralready succeeded by a comma.</p></li><li><p>Apply rules&nbsp;<span class=\"tex2jax_process\">$1$</span> and&nbsp;<span class=\"tex2jax_process\">$2$</span> repeatedly until no new commascan be added using either of them.</p></li></ol><p>As an example, consider the text</p><pre>please sit spot. sit spot, sit. spot here now here.</pre><p>Because there is a comma after <tt class=\"tt\">spot</tt> inthe second sentence, a comma should be added after <tt class=\"tt\">spot</tt> in the third sentence as well (but not the firstsentence, since it is the last word of that sentence). Also,because there is a comma before the word <tt class=\"tt\">sit</tt> in the second sentence, one should be addedbefore that word in the first sentence (but no comma is addedbefore the word <tt class=\"tt\">sit</tt> beginning the secondsentence because it is the first word of that sentence).Finally, notice that once a comma is added after <tt class=\"tt\">spot</tt> in the third sentence, there exists a commabefore the first occurrence of the word <tt class=\"tt\">here</tt>. Therefore, a comma is also added before theother occurrence of the word <tt class=\"tt\">here</tt>. Thereare no more commas to be added so the final result is</p><pre>please, sit spot. sit spot, sit. spot, here now, here.</pre><h2>Input</h2><p>The input contains one line of text, containing at least<span class=\"tex2jax_process\">$2$</span> characters and at most<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>characters. Each character is either a lowercase letter, acomma, a period, or a space. We define a <em>word</em> to be amaximal sequence of letters within the text. The text adheresto the following constraints:</p><ul class=\"itemize\"><li><p>The text begins with a word.</p></li><li><p>Between every two words in the text, there is either asingle space, a comma followed by a space, or a periodfollowed by a space (denoting the end of a sentence and thebeginning of a new one).</p></li><li><p>The last word of the text is followed by a period withno trailing space.</p></li></ul><h2>Output</h2><p>Display the result after applying Dr.&nbsp;Sprinkler’salgorithm to the original text.</p>",
+  "InputSection": {
+    "html": "<p>The input contains one line of text, containing at least<span class=\"tex2jax_process\">$2$</span> characters and at most<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>characters. Each character is either a lowercase letter, acomma, a period, or a space. We define a <em>word</em> to be amaximal sequence of letters within the text. The text adheresto the following constraints:</p><ul class=\"itemize\"><li><p>The text begins with a word.</p></li><li><p>Between every two words in the text, there is either asingle space, a comma followed by a space, or a periodfollowed by a space (denoting the end of a sentence and thebeginning of a new one).</p></li><li><p>The last word of the text is followed by a period withno trailing space.</p></li></ul>",
+    "text": "The input contains one line of text, containing at least 2 characters and at most 1\\, 000\\, 000 characters. Each character is either a lowercase letter, a comma, a period, or a space. We define a word to be a maximal sequence of letters within the text. The text adheres to the following constraints: The text begins with a word. Between every two words in the text, there is either a single space, a comma followed by a space, or a period followed by a space (denoting the end of a sentence and the beginning of a new one). The last word of the text is followed by a period with no trailing space."
+  },
+  "OutputSection": {
+    "html": "<p>Display the result after applying Dr.&nbsp;Sprinkler’salgorithm to the original text.</p>",
+    "text": "Display the result after applying Dr. Sprinkler’s algorithm to the original text."
+  },
+  "SampleIO": [
+    {
+      "input": "please sit spot. sit spot, sit. spot here now here.",
+      "output": "please, sit spot. sit spot, sit. spot, here now, here."
+    },
+    {
+      "input": "one, two. one tree. four tree. four four. five four. six five.",
+      "output": "one, two. one, tree. four, tree. four, four. five, four. six five."
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2018",
+    "fastest": "0.06",
+    "shortest": "874",
+    "fullSolves": "424",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "509"
+    ]
+  }
+}

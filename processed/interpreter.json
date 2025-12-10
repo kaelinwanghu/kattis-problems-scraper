@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/interpreter",
+  "ProblemTitle": "Interpreter",
+  "ProblemSlug": "interpreter",
+  "ProblemDescription": "A certain computer has 10 registers and 1000 words of RAM. Each register or RAM location holds a 3-digit integer between 0 and 999. Instructions are encoded as 3-digit integers and stored in RAM. The encodings are as follows: 1xy means halt (regardless of the values of x and y) 2dn means set register d to n (between 0 and 9) 3dn means add n to register d 4dn means multiply register d by n 5ds means set register d to the value of register s 6ds means add the value of register s to register d 7ds means multiply register d by the value of register s 8da means set register d to the value in RAM whose address is in register a 9sa means set the value in RAM whose address is in register a to the value of register s 0ds means goto the location in register d unless register s contains 0 All registers initially contain 000. The first instruction to be executed is at RAM address 0. All results of add/multiply instructions are reduced modulo 1000. Input The initial content of the RAM is read from standard input. The input to your program consists of up to 1000 3-digit unsigned integers, representing the contents of consecutive RAM locations starting at 0. Unspecified RAM locations are initialized to 000. Output The output from your program is a single integer: the number of instructions executed up to and including the halt instruction. You may assume that the program does halt and takes at most 10\\, 000 steps.",
+  "ProblemDescriptionHtml": "<p>A certain computer has <span class=\"tex2jax_process\">$10$</span> registers and <span class=\"tex2jax_process\">$1000$</span> words of RAM. Each register orRAM location holds a <span class=\"tex2jax_process\">$3$</span>-digit integer between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$999$</span>. Instructions are encoded as<span class=\"tex2jax_process\">$3$</span>-digit integers andstored in RAM. The encodings are as follows:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1xy$</span> means halt(regardless of the values of <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span>)</p></li><li><p><span class=\"tex2jax_process\">$2dn$</span> means setregister <span class=\"tex2jax_process\">$d$</span> to<span class=\"tex2jax_process\">$n$</span> (between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$9$</span>)</p></li><li><p><span class=\"tex2jax_process\">$3dn$</span> means add<span class=\"tex2jax_process\">$n$</span> to register<span class=\"tex2jax_process\">$d$</span></p></li><li><p><span class=\"tex2jax_process\">$4dn$</span> meansmultiply register <span class=\"tex2jax_process\">$d$</span>by <span class=\"tex2jax_process\">$n$</span></p></li><li><p><span class=\"tex2jax_process\">$5ds$</span> means setregister <span class=\"tex2jax_process\">$d$</span> to thevalue of register <span class=\"tex2jax_process\">$s$</span></p></li><li><p><span class=\"tex2jax_process\">$6ds$</span> means add thevalue of register <span class=\"tex2jax_process\">$s$</span>to register <span class=\"tex2jax_process\">$d$</span></p></li><li><p><span class=\"tex2jax_process\">$7ds$</span> meansmultiply register <span class=\"tex2jax_process\">$d$</span>by the value of register <span class=\"tex2jax_process\">$s$</span></p></li><li><p><span class=\"tex2jax_process\">$8da$</span> means setregister <span class=\"tex2jax_process\">$d$</span> to thevalue in RAM whose address is in register <span class=\"tex2jax_process\">$a$</span></p></li><li><p><span class=\"tex2jax_process\">$9sa$</span> means set thevalue in RAM whose address is in register <span class=\"tex2jax_process\">$a$</span> to the value of register<span class=\"tex2jax_process\">$s$</span></p></li><li><p><span class=\"tex2jax_process\">$0ds$</span> means gotothe location in register <span class=\"tex2jax_process\">$d$</span> unless register <span class=\"tex2jax_process\">$s$</span> contains <span class=\"tex2jax_process\">$0$</span></p></li></ul><p>All registers initially contain <span class=\"tex2jax_process\">$000$</span>. The first instruction to beexecuted is at RAM address <span class=\"tex2jax_process\">$0$</span>. All results of add/multiplyinstructions are reduced modulo <span class=\"tex2jax_process\">$1000$</span>.</p><h2>Input</h2><p>The initial content of the RAM is read from standard input.The input to your program consists of up to <span class=\"tex2jax_process\">$1000$</span> <span class=\"tex2jax_process\">$3$</span>-digit unsigned integers,representing the contents of consecutive RAM locations startingat <span class=\"tex2jax_process\">$0$</span>. Unspecified RAMlocations are initialized to <span class=\"tex2jax_process\">$000$</span>.</p><h2>Output</h2><p>The output from your program is a single integer: the numberof instructions executed up to and including the haltinstruction. You may assume that the program does halt andtakes at most <span class=\"tex2jax_process\">$10\\, 000$</span>steps.</p>",
+  "InputSection": {
+    "html": "<p>The initial content of the RAM is read from standard input.The input to your program consists of up to <span class=\"tex2jax_process\">$1000$</span> <span class=\"tex2jax_process\">$3$</span>-digit unsigned integers,representing the contents of consecutive RAM locations startingat <span class=\"tex2jax_process\">$0$</span>. Unspecified RAMlocations are initialized to <span class=\"tex2jax_process\">$000$</span>.</p>",
+    "text": "The initial content of the RAM is read from standard input. The input to your program consists of up to 1000 3-digit unsigned integers, representing the contents of consecutive RAM locations starting at 0. Unspecified RAM locations are initialized to 000."
+  },
+  "OutputSection": {
+    "html": "<p>The output from your program is a single integer: the numberof instructions executed up to and including the haltinstruction. You may assume that the program does halt andtakes at most <span class=\"tex2jax_process\">$10\\, 000$</span>steps.</p>",
+    "text": "The output from your program is a single integer: the number of instructions executed up to and including the halt instruction. You may assume that the program does halt and takes at most 10\\, 000 steps."
+  },
+  "SampleIO": [
+    {
+      "input": "299\n492\n495\n399\n492\n495\n399\n283\n279\n689\n078\n100\n000\n000\n000",
+      "output": "16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "source": "Waterloo Programming Contest 2000-09-30",
+    "fastest": "0.00",
+    "shortest": "262",
+    "fullSolves": "428",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "507"
+    ]
+  }
+}

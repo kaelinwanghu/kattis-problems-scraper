@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/timeessence",
+  "ProblemTitle": "Time is of the Essence",
+  "ProblemSlug": "timeessence",
+  "ProblemDescription": "Do you know how long one million seconds is? How about one billion seconds? Well, the answer to the first one is 11 days, 13 hours, 46 minutes and 40 seconds Accurate, but a little over-precise. A more reasonable answer might be “11 days, 14 hours\" or just “12 days\" (after rounding). As another example, if I asked how long three million inches were, you could approximate it by saying either “47 miles\" or “47 miles, 613 yards\". This sort of imprecision is what we’re looking for in this problem! Input Input consists of two lines. The first line has the form n name_1 c_1 name_2 c_2 \\ldots name_{n-1} c_{n-1} name_ n Each name_ i is a unit of measurement and each $c_ i$ is a conversion rate, telling you how many units of type name_{i+1} are in a unit of type name_ i. For example, in the first sample input, this line tells you that there are 24 hours in one day, 60 minutes in each hour and 60 seconds in each minute. The value n indicates the total number of unit names and satisfies $2 <= n <= 10$. All names are alphabetic strings with no blanks and always specify the plural form of the unit (which you should use for output no matter the value is associated with the unit). All conversion values are positive integers. Following this line is a single positive integer m <= 2,000,000,000 indicating an amount of the last unit (i.e., name_ n). Output Display two lines. The first line should give the closest conversion of the input amount to units specified by name_1, rounded to the nearest integer. The second line should do the same, but be a bit more precise using the two largest units – name_1 and name_2. When rounding, always round up when the fraction is $>= 0.5$. Note that there are no commas in the output.",
+  "ProblemDescriptionHtml": "<p>Do you know how long one million seconds is? How about onebillion seconds? Well, the answer to the first one is</p><center>11 days, 13 hours, 46 minutes and 40 seconds</center><p>Accurate, but a little over-precise. A more reasonableanswer might be “11 days, 14 hours\" or just “12 days\" (afterrounding). As another example, if I asked how long threemillion inches were, you could approximate it by saying either“47 miles\" or “47 miles, 613 yards\". This sort of imprecisionis what we’re looking for in this problem!</p><h2>Input</h2><p>Input consists of two lines. The first line has the form</p><blockquote class=\"quote\"><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$name_1$</span> <span class=\"tex2jax_process\">$c_1$</span> <span class=\"tex2jax_process\">$name_2$</span> <span class=\"tex2jax_process\">$c_2$</span> <span class=\"tex2jax_process\">$\\ldots $</span> <span class=\"tex2jax_process\">$name_{n-1}$</span> <span class=\"tex2jax_process\">$c_{n-1}$</span> <span class=\"tex2jax_process\">$name_ n$</span></blockquote><p>Each <span class=\"tex2jax_process\">$name_ i$</span> is aunit of measurement and each <span class=\"tex2jax_process\">$c_i$</span> is a conversion rate, telling you how many units oftype <span class=\"tex2jax_process\">$name_{i+1}$</span> are in aunit of type <span class=\"tex2jax_process\">$name_ i$</span>.For example, in the first sample input, this line tells youthat there are 24 hours in one day, 60 minutes in each hour and60 seconds in each minute. The value <span class=\"tex2jax_process\">$n$</span> indicates the total number of unitnames and satisfies <span class=\"tex2jax_process\">$2 \\leq n\\leq 10$</span>. All names are alphabetic strings with noblanks and always specify the plural form of the unit (whichyou should use for output no matter the value is associatedwith the unit). All conversion values are positive integers.Following this line is a single positive integer <span class=\"tex2jax_process\">$m \\leq 2,000,000,000$</span> indicating anamount of the last unit (i.e., <span class=\"tex2jax_process\">$name_ n$</span>).</p><h2>Output</h2><p>Display two lines. The first line should give the closestconversion of the input amount to units specified by<span class=\"tex2jax_process\">$name_1$</span>, rounded to thenearest integer. The second line should do the same, but be abit more precise using the two largest units – <span class=\"tex2jax_process\">$name_1$</span> and <span class=\"tex2jax_process\">$name_2$</span>. When rounding, always roundup when the fraction is <span class=\"tex2jax_process\">$\\geq0.5$</span>. Note that there are no commas in the output.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two lines. The first line has the form</p><blockquote class=\"quote\"><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$name_1$</span> <span class=\"tex2jax_process\">$c_1$</span> <span class=\"tex2jax_process\">$name_2$</span> <span class=\"tex2jax_process\">$c_2$</span> <span class=\"tex2jax_process\">$\\ldots $</span> <span class=\"tex2jax_process\">$name_{n-1}$</span> <span class=\"tex2jax_process\">$c_{n-1}$</span> <span class=\"tex2jax_process\">$name_ n$</span></blockquote><p>Each <span class=\"tex2jax_process\">$name_ i$</span> is aunit of measurement and each <span class=\"tex2jax_process\">$c_i$</span> is a conversion rate, telling you how many units oftype <span class=\"tex2jax_process\">$name_{i+1}$</span> are in aunit of type <span class=\"tex2jax_process\">$name_ i$</span>.For example, in the first sample input, this line tells youthat there are 24 hours in one day, 60 minutes in each hour and60 seconds in each minute. The value <span class=\"tex2jax_process\">$n$</span> indicates the total number of unitnames and satisfies <span class=\"tex2jax_process\">$2 \\leq n\\leq 10$</span>. All names are alphabetic strings with noblanks and always specify the plural form of the unit (whichyou should use for output no matter the value is associatedwith the unit). All conversion values are positive integers.Following this line is a single positive integer <span class=\"tex2jax_process\">$m \\leq 2,000,000,000$</span> indicating anamount of the last unit (i.e., <span class=\"tex2jax_process\">$name_ n$</span>).</p>",
+    "text": "Input consists of two lines. The first line has the form n name_1 c_1 name_2 c_2 \\ldots name_{n-1} c_{n-1} name_ n Each name_ i is a unit of measurement and each $c_ i$ is a conversion rate, telling you how many units of type name_{i+1} are in a unit of type name_ i. For example, in the first sample input, this line tells you that there are 24 hours in one day, 60 minutes in each hour and 60 seconds in each minute. The value n indicates the total number of unit names and satisfies $2 <= n <= 10$. All names are alphabetic strings with no blanks and always specify the plural form of the unit (which you should use for output no matter the value is associated with the unit). All conversion values are positive integers. Following this line is a single positive integer m <= 2,000,000,000 indicating an amount of the last unit (i.e., name_ n)."
+  },
+  "OutputSection": {
+    "html": "<p>Display two lines. The first line should give the closestconversion of the input amount to units specified by<span class=\"tex2jax_process\">$name_1$</span>, rounded to thenearest integer. The second line should do the same, but be abit more precise using the two largest units – <span class=\"tex2jax_process\">$name_1$</span> and <span class=\"tex2jax_process\">$name_2$</span>. When rounding, always roundup when the fraction is <span class=\"tex2jax_process\">$\\geq0.5$</span>. Note that there are no commas in the output.</p>",
+    "text": "Display two lines. The first line should give the closest conversion of the input amount to units specified by name_1, rounded to the nearest integer. The second line should do the same, but be a bit more precise using the two largest units – name_1 and name_2. When rounding, always round up when the fraction is $>= 0.5$. Note that there are no commas in the output."
+  },
+  "SampleIO": [
+    {
+      "input": "4 days 24 hours 60 minutes 60 seconds\n1000000",
+      "output": "12 days\n11 days 14 hours"
+    },
+    {
+      "input": "5 years 365 days 24 hours 60 minutes 60 seconds\n1000000000",
+      "output": "32 years\n31 years 259 days"
+    },
+    {
+      "input": "2 feet 12 inches\n11",
+      "output": "1 feet\n0 feet 11 inches"
+    },
+    {
+      "input": "4 jiffys 2 lambtailshakes 11 flashes 3 twinklings\n20902",
+      "output": "317 jiffys\n316 jiffys 1 lambtailshakes"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2016 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "273",
+    "fullSolves": "11",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

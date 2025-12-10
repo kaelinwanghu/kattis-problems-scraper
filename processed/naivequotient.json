@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/naivequotient",
+  "ProblemTitle": "Naïve Quotient",
+  "ProblemSlug": "naivequotient",
+  "ProblemDescription": "The input will give you two polynomials P and Q. Division with remainder can be performed on polynomials to get P(x) = Q(x) * D(x) + R(x) where the degree of R is strictly less than the degree of Q. You should simply find these polynomials D, R. Input The first line of input contains two positive integers n, m, the number of given coefficients in each polynomial. More specifically, P as n coefficients and Q has m coefficients. The next two lines each contain a polynomial, P on the first line and Q on the second. Each polynomial is given as its coefficient in increasing order. That is to say, if the input is a0 a1 a2 a3 then you are being given the polynomial a_0 + a_1 x + a_2 x^2 + a_3 x^3. You may assume that $n, m <= 1\\, 000 and that all coefficients a_i satisfy -1\\, 000 <= a_i <= 1\\, 000$. To ensure the output has integer coefficients Q will always be monic, that is, have a leading coefficient 1. Output Print the polynomials $D, R$ as described above, in the same format as the polynomials in the input. Omit any trailing zeroes at the end, that is to say if the last coefficient is zero it should be omitted unless it is the only coefficient. Print D on the first line and R on the second one. As the coefficients may become very large, print them modulo 10^9 + 7. Trailing zeroes should be omitted even if they are only zero due to the modulo operation.",
+  "ProblemDescriptionHtml": "<p>The input will give you two polynomials <span class=\"tex2jax_process\">$P$</span> and <span class=\"tex2jax_process\">$Q$</span>. Division with remainder can beperformed on polynomials to get <span class=\"tex2jax_process\">$P(x) = Q(x) \\cdot D(x) + R(x)$</span> wherethe degree of <span class=\"tex2jax_process\">$R$</span> isstrictly less than the degree of <span class=\"tex2jax_process\">$Q$</span>. You should simply find thesepolynomials <span class=\"tex2jax_process\">$D, R$</span>.</p><h2>Input</h2><p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$n, m$</span>, the number ofgiven coefficients in each polynomial. More specifically,<span class=\"tex2jax_process\">$P$</span> as <span class=\"tex2jax_process\">$n$</span> coefficients and <span class=\"tex2jax_process\">$Q$</span> has <span class=\"tex2jax_process\">$m$</span> coefficients. The next two lineseach contain a polynomial, <span class=\"tex2jax_process\">$P$</span> on the first line and <span class=\"tex2jax_process\">$Q$</span> on the second. Each polynomial isgiven as its coefficient in increasing order. That is to say,if the input is <tt class=\"ttfamily\">a0 a1 a2 a3</tt> then youare being given the polynomial <span class=\"tex2jax_process\">$a_0 + a_1 x + a_2 x^2 + a_3 x^3$</span>. Youmay assume that <span class=\"tex2jax_process\">$n, m \\leq 1\\,000$</span> and that all coefficients <span class=\"tex2jax_process\">$a_i$</span> satisfy <span class=\"tex2jax_process\">$-1\\, 000 \\leq a_i \\leq 1\\, 000$</span>. Toensure the output has integer coefficients <span class=\"tex2jax_process\">$Q$</span> will always be monic, that is,have a leading coefficient <span class=\"tex2jax_process\">$1$</span>.</p><h2>Output</h2><p>Print the polynomials <span class=\"tex2jax_process\">$D,R$</span> as described above, in the same format as thepolynomials in the input. Omit any trailing zeroes at the end,that is to say if the last coefficient is zero it should beomitted unless it is the only coefficient. Print <span class=\"tex2jax_process\">$D$</span> on the first line and <span class=\"tex2jax_process\">$R$</span> on the second one. As thecoefficients may become very large, print them modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>. Trailingzeroes should be omitted even if they are only zero due to themodulo operation.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$n, m$</span>, the number ofgiven coefficients in each polynomial. More specifically,<span class=\"tex2jax_process\">$P$</span> as <span class=\"tex2jax_process\">$n$</span> coefficients and <span class=\"tex2jax_process\">$Q$</span> has <span class=\"tex2jax_process\">$m$</span> coefficients. The next two lineseach contain a polynomial, <span class=\"tex2jax_process\">$P$</span> on the first line and <span class=\"tex2jax_process\">$Q$</span> on the second. Each polynomial isgiven as its coefficient in increasing order. That is to say,if the input is <tt class=\"ttfamily\">a0 a1 a2 a3</tt> then youare being given the polynomial <span class=\"tex2jax_process\">$a_0 + a_1 x + a_2 x^2 + a_3 x^3$</span>. Youmay assume that <span class=\"tex2jax_process\">$n, m \\leq 1\\,000$</span> and that all coefficients <span class=\"tex2jax_process\">$a_i$</span> satisfy <span class=\"tex2jax_process\">$-1\\, 000 \\leq a_i \\leq 1\\, 000$</span>. Toensure the output has integer coefficients <span class=\"tex2jax_process\">$Q$</span> will always be monic, that is,have a leading coefficient <span class=\"tex2jax_process\">$1$</span>.</p>",
+    "text": "The first line of input contains two positive integers n, m, the number of given coefficients in each polynomial. More specifically, P as n coefficients and Q has m coefficients. The next two lines each contain a polynomial, P on the first line and Q on the second. Each polynomial is given as its coefficient in increasing order. That is to say, if the input is a0 a1 a2 a3 then you are being given the polynomial a_0 + a_1 x + a_2 x^2 + a_3 x^3. You may assume that $n, m <= 1\\, 000 and that all coefficients a_i satisfy -1\\, 000 <= a_i <= 1\\, 000$. To ensure the output has integer coefficients Q will always be monic, that is, have a leading coefficient 1."
+  },
+  "OutputSection": {
+    "html": "<p>Print the polynomials <span class=\"tex2jax_process\">$D,R$</span> as described above, in the same format as thepolynomials in the input. Omit any trailing zeroes at the end,that is to say if the last coefficient is zero it should beomitted unless it is the only coefficient. Print <span class=\"tex2jax_process\">$D$</span> on the first line and <span class=\"tex2jax_process\">$R$</span> on the second one. As thecoefficients may become very large, print them modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>. Trailingzeroes should be omitted even if they are only zero due to themodulo operation.</p>",
+    "text": "Print the polynomials $D, R$ as described above, in the same format as the polynomials in the input. Omit any trailing zeroes at the end, that is to say if the last coefficient is zero it should be omitted unless it is the only coefficient. Print D on the first line and R on the second one. As the coefficients may become very large, print them modulo 10^9 + 7. Trailing zeroes should be omitted even if they are only zero due to the modulo operation."
+  },
+  "SampleIO": [
+    {
+      "input": "8 5\n12 4 2 7 9 0 0 3\n1 0 -7 0 1",
+      "output": "9 21 0 3\n3 999999990 65 151"
+    },
+    {
+      "input": "6 3\n0 39 -50 44 -18 5\n3 -2 1",
+      "output": "0 13 999999999 5\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "E-402-STFO 2025 Module 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "641",
+    "fullSolves": "7",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

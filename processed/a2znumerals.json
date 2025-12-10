@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/a2znumerals",
+  "ProblemTitle": "A to Z Numerals",
+  "ProblemSlug": "a2znumerals",
+  "ProblemDescription": "Roman numerals use symbols I, V, X, L, C, D, and M with values 1, 5, 10, 50, 100, 500, and 1000 respectively. There is an easy evaluation rule for them: Rule \\Delta : Add together the values for each symbol that is either the rightmost or has a symbol of no greater value directly to its right. Subtract the values of all the other symbols. For example: MMCDLXIX = 1000 + 1000 - 100 + 500 + 50 + 10 - 1 + 10 = 2469. Further rules are needed to uniquely specify a Roman numeral corresponding to a positive integer less than 4000: The numeral has as few characters as possible. (IV not IIII) All the symbols that make positive contributions form a non-increasing subsequence. (XIV, not VIX) All subtracted symbols appear as far to the right as possible. (MMCDLXIX, not MCMDLIXX) Subtracted symbols are always for a power of 10, and always appear directly to the left of a symbol 5 or 10 times as large that is added. No subtracted symbol can appear more than once in a numeral. Rule 4 can be removed to allow shorter numerals while still using the same evaluation rule. For example: IM = $-1 + 1000 = 999, ICIC = -1 + 100 + -1 + 100 = 198$, IVC = -1 -5 + 100 = 94. This would not make the numerals unique, however. Two choices for 297 would be CCVCII and ICICIC. To eliminate the second choice, Rule 4 can be replaced by: Rule 4’. With a choice of numeral representations of the same length, use one with the fewest subtracted symbols. Finally, replace the Roman numeral symbols with a more regular system that allows larger numbers. Assign the English letters a, A, b, B, …, z, Z to values:\\[ \\texttt{a} = 1,\\ \\texttt{A} = 5,\\ \\texttt{b} = 10,\\ \\texttt{B} = 50,\\ \\texttt{c} = 100,\\ \\texttt{C} = 500, \\ldots , \\texttt{Z} = (5)10^{25} \\] Though using the full alphabet makes logical sense, this problem only uses symbols from a to R, where R = (5)10^{17}. With the new symbols a-Z, and the same formation rules (1–3), the alternate Rule 4’, and the evaluation rule \\Delta , numerals can be created—called A to Z numerals. Examples: ad = -1 + 1000 = 999, aAc = $-1 - 5 + 100 = 94$. Note: For this problem, an A to Z Numeral cannot include the same uppercase literal more than once. Input The input starts with a sequence of one or more positive integers less than $ 7 * 10^{17} $, one per line. The end of the input is indicated by a line containing only 0. Output For each positive integer in the input, output a line containing only an A to Z numeral representing the integer. Do not choose a solution method whose time is exponential in the number of digits!",
+  "ProblemDescriptionHtml": "<p>Roman numerals use symbols <tt class=\"ttfamily\">I</tt>,<tt class=\"ttfamily\">V</tt>, <tt class=\"ttfamily\">X</tt>,<tt class=\"ttfamily\">L</tt>, <tt class=\"ttfamily\">C</tt>,<tt class=\"ttfamily\">D</tt>, and <tt class=\"ttfamily\">M</tt>with values 1, 5, 10, 50, 100, 500, and 1000 respectively.There is an easy evaluation rule for them:</p><h5>Rule <span class=\"tex2jax_process\">$\\Delta $</span>:</h5><p>Add together the values for each symbol that is either therightmost or has a symbol of no greater value directly to itsright. Subtract the values of all the other symbols.</p><p>For example: <tt class=\"ttfamily\">MMCDLXIX</tt> = 1000 +1000 - 100 + 500 + 50 + 10 - 1 + 10 = 2469.</p><p>Further rules are needed to uniquely specify a Roman numeralcorresponding to a positive integer less than 4000:</p><ol class=\"enumerate\"><li><p>The numeral has as few characters as possible.(<tt class=\"ttfamily\">IV</tt> not <tt class=\"ttfamily\">IIII</tt>)</p></li><li><p>All the symbols that make positive contributions form anon-increasing subsequence. (<tt class=\"ttfamily\">XIV</tt>,not <tt class=\"ttfamily\">VIX</tt>)</p></li><li><p>All subtracted symbols appear as far to the right aspossible. (<tt class=\"ttfamily\">MMCDLXIX</tt>, not<tt class=\"ttfamily\">MCMDLIXX</tt>)</p></li><li><p>Subtracted symbols are always for a power of 10, andalways appear directly to the left of a symbol 5 or 10times as large that is added. No subtracted symbol canappear more than once in a numeral.</p></li></ol><p>Rule 4 can be removed to allow shorter numerals while stillusing the same evaluation rule. For example: <tt class=\"ttfamily\">IM</tt> = <span class=\"tex2jax_process\">$-1 + 1000 =999$</span>, <tt class=\"ttfamily\">ICIC</tt> = <span class=\"tex2jax_process\">$-1 + 100 + -1 + 100 = 198$</span>,<tt class=\"ttfamily\">IVC</tt> = <span class=\"tex2jax_process\">$-1 -5 + 100 = 94$</span>.</p><p>This would not make the numerals unique, however. Twochoices for 297 would be <tt class=\"ttfamily\">CCVCII</tt> and<tt class=\"ttfamily\">ICICIC</tt>. To eliminate the secondchoice, Rule 4 can be replaced by:</p><blockquote class=\"quote\"><b class=\"bfseries\">Rule 4’.</b> With a choice of numeralrepresentations of the same length, use one with the fewestsubtracted symbols.</blockquote><p>Finally, replace the Roman numeral symbols with a moreregular system that allows larger numbers. Assign the Englishletters <tt class=\"ttfamily\">a</tt>, <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">b</tt>, <tt class=\"ttfamily\">B</tt>, …, <tt class=\"ttfamily\">z</tt>, <tt class=\"ttfamily\">Z</tt> to values:</p><span class=\"tex2jax_process\">\\[ \\texttt{a} = 1,\\ \\texttt{A} = 5,\\\\texttt{b} = 10,\\ \\texttt{B} = 50,\\ \\texttt{c} = 100,\\\\texttt{C} = 500, \\ldots , \\texttt{Z} = (5)10^{25} \\]</span><p>Though using the full alphabet makes logical sense, thisproblem only uses symbols from <tt class=\"ttfamily\">a</tt> to<tt class=\"ttfamily\">R</tt>, where <tt class=\"ttfamily\">R</tt>= <span class=\"tex2jax_process\">$(5)10^{17}$</span>.</p><p>With the new symbols <tt class=\"ttfamily\">a</tt>-<tt class=\"ttfamily\">Z</tt>, and the same formation rules (1–3), thealternate Rule 4’, and the evaluation rule <span class=\"tex2jax_process\">$\\Delta $</span>, numerals can becreated—called <b class=\"bfseries\">A to Z numerals</b>.Examples: <tt class=\"ttfamily\">ad</tt> = <span class=\"tex2jax_process\">$-1 + 1000 = 999$</span>, <tt class=\"ttfamily\">aAc</tt> = <span class=\"tex2jax_process\">$-1 - 5 +100 = 94$</span>.</p><p>Note: For this problem, an A to Z Numeral cannot include thesame uppercase literal more than once.</p><h2>Input</h2><p>The input starts with a sequence of one or more positiveintegers less than <span class=\"tex2jax_process\">$ 7 \\times10^{17} $</span>, one per line. The end of the input isindicated by a line containing only <tt class=\"ttfamily\">0</tt>.</p><h2>Output</h2><p>For each positive integer in the input, output a linecontaining only an A to Z numeral representing the integer.</p><p>Do not choose a solution method whose time is exponential inthe number of digits!</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a sequence of one or more positiveintegers less than <span class=\"tex2jax_process\">$ 7 \\times10^{17} $</span>, one per line. The end of the input isindicated by a line containing only <tt class=\"ttfamily\">0</tt>.</p>",
+    "text": "The input starts with a sequence of one or more positive integers less than $ 7 * 10^{17} $, one per line. The end of the input is indicated by a line containing only 0."
+  },
+  "OutputSection": {
+    "html": "<p>For each positive integer in the input, output a linecontaining only an A to Z numeral representing the integer.</p><p>Do not choose a solution method whose time is exponential inthe number of digits!</p>",
+    "text": "For each positive integer in the input, output a line containing only an A to Z numeral representing the integer. Do not choose a solution method whose time is exponential in the number of digits!"
+  },
+  "SampleIO": [
+    {
+      "input": "999\n0",
+      "output": "ad"
+    },
+    {
+      "input": "198\n0",
+      "output": "acac"
+    },
+    {
+      "input": "98\n0",
+      "output": "Acaaa"
+    },
+    {
+      "input": "297\n0",
+      "output": "ccAcaa"
+    },
+    {
+      "input": "94\n0",
+      "output": "aAc"
+    },
+    {
+      "input": "666666666666666666\n0",
+      "output": "RrQqPpOoNnMmLlKkJjIiHhGgFfEeDdCcBbAa"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Harrington"
+    ],
+    "source": "2009 ACM Mid-Central USA Regional Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "5309",
+    "fullSolves": "2",
+    "ratio": "33%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

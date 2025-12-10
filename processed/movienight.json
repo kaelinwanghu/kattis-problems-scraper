@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/movienight",
+  "ProblemTitle": "Movie Night",
+  "ProblemSlug": "movienight",
+  "ProblemDescription": "You’re trying to organize an outing to a movie with a group of friends. This is made complicated by the fact that your friends will decide whether to come based on who else is coming. If you give one of your friends a call, you know you’re going to have a conversation like this: You: “Hi Fred, want to come with us to the 7:30 showing of Coding Horror from the Accidentally Quadratic Lagoon?” Fred: “Well, I dunno... is Francine coming?” In fact, for each one of your friends X, there is exactly one other friend Y such that X will come only if Y also comes. Of course, you must invite a subset of your friends such that everyone invited knows who else is invited and will be willing to come, and no one uninvited will need to come. The question is, how many such subsets of your friends are there? You don’t want to go to the movies alone, so every set must have at least one friend. Input The first line of input contains an integer n ($2 \\le n \\le 10^5$). This is the number of friends you might invite to the movie. You identify your friends by a number from 1 to n. Each of the next n lines contains a single integer y ($1 \\le y \\le n). This indicates that friend x$ will only go to the movie if friend y also goes to the movie, where x is 1 for the first y value, 2 for the second y value, and so on. No one will be their own friend! (i.e., $x \\ne y$) Output Output a single integer, which is the number of distinct nonempty subsets of your friends you could invite such that everyone you invite will be willing to come. Since this number may be quite large, output it modulo 10^9 + 7.",
+  "ProblemDescriptionHtml": "<p>You’re trying to organize an outing to a movie with a groupof friends. This is made complicated by the fact that yourfriends will decide whether to come based on who else iscoming. If you give one of your friends a call, you know you’regoing to have a conversation like this:</p><blockquote class=\"quote\"><b class=\"bf\">You</b>: “Hi Fred, want to come with us to the7:30 showing of Coding Horror from the Accidentally QuadraticLagoon?”</blockquote><blockquote class=\"quote\"><b class=\"bf\">Fred</b>: “Well, I dunno... is Francinecoming?”</blockquote><p>In fact, for each one of your friends <em>X</em>, there isexactly one other friend <em>Y</em> such that <em>X</em> willcome only if <em>Y</em> also comes. Of course, you must invitea subset of your friends such that everyone invited knows whoelse is invited and will be willing to come, and no oneuninvited will need to come.</p><p>The question is, how many such subsets of your friends arethere? You don’t want to go to the movies alone, so every setmust have at least one friend.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 10^5$</span>). This is the number of friends youmight invite to the movie. You identify your friends by anumber from 1 to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single integer <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1\\le y \\le n$</span>). This indicates that friend <span class=\"tex2jax_process\">$x$</span> will only go to the movie iffriend <span class=\"tex2jax_process\">$y$</span> also goes tothe movie, where <span class=\"tex2jax_process\">$x$</span> is<span class=\"tex2jax_process\">$1$</span> for the first<span class=\"tex2jax_process\">$y$</span> value, <span class=\"tex2jax_process\">$2$</span> for the second <span class=\"tex2jax_process\">$y$</span> value, and so on. No one will betheir own friend! (i.e., <span class=\"tex2jax_process\">$x \\ney$</span>)</p><h2>Output</h2><p>Output a single integer, which is the number of distinctnonempty subsets of your friends you could invite such thateveryone you invite will be willing to come. Since this numbermay be quite large, output it modulo <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 10^5$</span>). This is the number of friends youmight invite to the movie. You identify your friends by anumber from 1 to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single integer <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1\\le y \\le n$</span>). This indicates that friend <span class=\"tex2jax_process\">$x$</span> will only go to the movie iffriend <span class=\"tex2jax_process\">$y$</span> also goes tothe movie, where <span class=\"tex2jax_process\">$x$</span> is<span class=\"tex2jax_process\">$1$</span> for the first<span class=\"tex2jax_process\">$y$</span> value, <span class=\"tex2jax_process\">$2$</span> for the second <span class=\"tex2jax_process\">$y$</span> value, and so on. No one will betheir own friend! (i.e., <span class=\"tex2jax_process\">$x \\ney$</span>)</p>",
+    "text": "The first line of input contains an integer n ($2 \\le n \\le 10^5$). This is the number of friends you might invite to the movie. You identify your friends by a number from 1 to n. Each of the next n lines contains a single integer y ($1 \\le y \\le n). This indicates that friend x$ will only go to the movie if friend y also goes to the movie, where x is 1 for the first y value, 2 for the second y value, and so on. No one will be their own friend! (i.e., $x \\ne y$)"
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the number of distinctnonempty subsets of your friends you could invite such thateveryone you invite will be willing to come. Since this numbermay be quite large, output it modulo <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+    "text": "Output a single integer, which is the number of distinct nonempty subsets of your friends you could invite such that everyone you invite will be willing to come. Since this number may be quite large, output it modulo 10^9 + 7."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n2\n3\n4\n3",
+      "output": "3"
+    },
+    {
+      "input": "5\n2\n3\n1\n5\n4",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "2022 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "767",
+    "fullSolves": "289",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

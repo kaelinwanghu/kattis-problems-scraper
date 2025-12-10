@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/relativnost",
+  "ProblemTitle": "Relativnost",
+  "ProblemSlug": "relativnost",
+  "ProblemDescription": "Young Luka is an art dealer. He has N clients and sells artistic paintings to each client. Each client can purchase either colored paintings or black and white paintings, but not both. The client denoted with i wants to purchase at most a_ i colored paintings and at most b_ i black and white paintings. The client will always purchase at least one paintings. Luka has an almost unlimited amount of paintings, so the number of paintings required from the clients is never a problem. Luka doesn’t like selling black and white paintings and knows that if less than C people get colored paintings, it will make him feel sad. His clients constantly keep changing their requests or, in other words, the number of paintings they want to purchase. Because of this, Luka is often troubled by the question: “How many different purchases are there, so that at least C clients get at least one colored painting?” Help Luka and save him from his worries. Input The first line of input contains two integers N, C ($1 <= N <= 100\\ 000, 1 <= C <= 20$). The second line of input contains N integers a_ i (1 <= a_ i <= 1\\ 000\\ 000\\ 000). The third line of input contains N integers b_ i ($1 <= b_ i <= 1\\ 000\\ 000\\ 000$). The fourth line of input contains the number of requirement changes Q (1 <= Q <= 100\\ 000). Each of the following Q lines contains three integers, the label of the person changing the requirements P (1 <= P <= N), the maximal number of colored paintings they want to purchase a_ P (1 <= a_ P <= 1\\ 000\\ 000\\ 000) and the maximal number of black and white paintings they want to purchase b_ P ($1 <= b_ P <= 1\\ 000\\ 000\\ 000$). Output The output must consist of Q lines where each line contains the number of different purchases modulo 10\\ 007.",
+  "ProblemDescriptionHtml": "<p>Young Luka is an art dealer. He has <span class=\"tex2jax_process\">$N$</span> clients and sells artisticpaintings to each client. Each client can purchase eithercolored paintings or black and white paintings, but not both.The client denoted with <span class=\"tex2jax_process\">$i$</span> wants to purchase at most<span class=\"tex2jax_process\">$a_ i$</span> colored paintingsand at most <span class=\"tex2jax_process\">$b_ i$</span> blackand white paintings. The client will always purchase at leastone paintings. Luka has an almost unlimited amount ofpaintings, so the number of paintings required from the clientsis never a problem. Luka doesn’t like selling black and whitepaintings and knows that if less than <span class=\"tex2jax_process\">$C$</span> people get colored paintings, itwill make him feel sad.</p><p>His clients constantly keep changing their requests or, inother words, the number of paintings they want to purchase.Because of this, Luka is often troubled by the question: “Howmany different purchases are there, so that at least<span class=\"tex2jax_process\">$C$</span> clients get at leastone colored painting?” Help Luka and save him from hisworries.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\ 000$</span>, <span class=\"tex2jax_process\">$1\\leq C \\leq 20$</span>). The second line of input contains<span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq 1\\ 000\\ 000\\ 000$</span>).The third line of input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq b_ i \\leq 1\\ 000\\ 000\\000$</span>).</p><p>The fourth line of input contains the number of requirementchanges <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1 \\leq Q \\leq 100\\ 000$</span>). Each of thefollowing <span class=\"tex2jax_process\">$Q$</span> linescontains three integers, the label of the person changing therequirements <span class=\"tex2jax_process\">$P$</span>(<span class=\"tex2jax_process\">$1 \\leq P \\leq N$</span>), themaximal number of colored paintings they want to purchase<span class=\"tex2jax_process\">$a_ P$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ P \\leq 1\\ 000\\ 000\\ 000$</span>)and the maximal number of black and white paintings they wantto purchase <span class=\"tex2jax_process\">$b_ P$</span>(<span class=\"tex2jax_process\">$1 \\leq b_ P \\leq 1\\ 000\\ 000\\000$</span>).</p><h2>Output</h2><p>The output must consist of <span class=\"tex2jax_process\">$Q$</span> lines where each line contains thenumber of different purchases modulo <span class=\"tex2jax_process\">$10\\ 007$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\ 000$</span>, <span class=\"tex2jax_process\">$1\\leq C \\leq 20$</span>). The second line of input contains<span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq 1\\ 000\\ 000\\ 000$</span>).The third line of input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq b_ i \\leq 1\\ 000\\ 000\\000$</span>).</p><p>The fourth line of input contains the number of requirementchanges <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1 \\leq Q \\leq 100\\ 000$</span>). Each of thefollowing <span class=\"tex2jax_process\">$Q$</span> linescontains three integers, the label of the person changing therequirements <span class=\"tex2jax_process\">$P$</span>(<span class=\"tex2jax_process\">$1 \\leq P \\leq N$</span>), themaximal number of colored paintings they want to purchase<span class=\"tex2jax_process\">$a_ P$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ P \\leq 1\\ 000\\ 000\\ 000$</span>)and the maximal number of black and white paintings they wantto purchase <span class=\"tex2jax_process\">$b_ P$</span>(<span class=\"tex2jax_process\">$1 \\leq b_ P \\leq 1\\ 000\\ 000\\000$</span>).</p>",
+    "text": "The first line of input contains two integers N, C ($1 <= N <= 100\\ 000, 1 <= C <= 20$). The second line of input contains N integers a_ i (1 <= a_ i <= 1\\ 000\\ 000\\ 000). The third line of input contains N integers b_ i ($1 <= b_ i <= 1\\ 000\\ 000\\ 000$). The fourth line of input contains the number of requirement changes Q (1 <= Q <= 100\\ 000). Each of the following Q lines contains three integers, the label of the person changing the requirements P (1 <= P <= N), the maximal number of colored paintings they want to purchase a_ P (1 <= a_ P <= 1\\ 000\\ 000\\ 000) and the maximal number of black and white paintings they want to purchase b_ P ($1 <= b_ P <= 1\\ 000\\ 000\\ 000$)."
+  },
+  "OutputSection": {
+    "html": "<p>The output must consist of <span class=\"tex2jax_process\">$Q$</span> lines where each line contains thenumber of different purchases modulo <span class=\"tex2jax_process\">$10\\ 007$</span>.</p>",
+    "text": "The output must consist of Q lines where each line contains the number of different purchases modulo 10\\ 007."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n1 1\n1 1\n1\n1 1 1",
+      "output": "1"
+    },
+    {
+      "input": "2 2\n1 2\n2 3\n2\n1 2 2\n2 2 2",
+      "output": "4\n4"
+    },
+    {
+      "input": "4 2\n1 2 3 4\n1 2 3 4\n1\n4 1 1",
+      "output": "66"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dominik Gleich"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #1",
+    "fastest": "0.07",
+    "shortest": "1023",
+    "fullSolves": "38",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

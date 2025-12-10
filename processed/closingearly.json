@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/closingearly",
+  "ProblemTitle": "Closing Early",
+  "ProblemSlug": "closingearly",
+  "ProblemDescription": "Byron, the owner of a popular pizza shop renowned for its exclusive Hawaiian pizza, faces a unique challenge today. His shop operates on a strict policy: no pizza slices are wasted at the end of the day. Byron, an avid gamer, is eager to wrap up his day to play his favorite game, Hyper Space Pixel Conquerors (HSPC). However, he needs to ensure that he doesn’t have any leftover pizza slices before he leaves. At the start of the day, Byron’s shop has exactly R slices of Hawaiian pizza ready. Each whole pizza has exact S slices of pizza. Throughout the day, N customers will visit his shop in a sequential order. The i^{\\text {th}} customer will order A_ i slices of pizza. Byron, will prepare pizzas as necessary. That is, he will prepare an additional pizza only if he does not have enough slices of pizza ready to serve the current customer. Byron’s goal is to find the smallest number k such that, after serving the first k customers, he can close the shop without any pizza going to waste. The rest of the customers will be turned away. This occurs when the total number of pizza slices served, minus the initial R slices, is exactly divisible by S. Formally, he wants to find the smallest number k such that:\\[ A_1 + A_2 + \\ldots + A_ k \\equiv R \\pmod{S}. \\] Note that k may be 0 if R = 0 and no customers should be served. Input The first line containing three space-separated integers R,S,N (0 <= R < S <= 10^9, 1 <= N <= 10^5) — the remaining slices at the start of the day, the number of slices in a single pizza, and the number of customers, respectively. The second line contains N integers, where the i^{\\text {th}} integer is A_ i (0 < A_ i <= 10^9) — the number of slices of pizza the $i^{\\text {th}}$ customer will order. Output A single integer k, the smallest number such that, after serving k customers, Byron will have no pizza left over. Note that it may be the case that k=N. If Byron cannot close the shop without leftovers, then output -1.",
+  "ProblemDescriptionHtml": "<p>Byron, the owner of a popular pizza shop renowned for itsexclusive Hawaiian pizza, faces a unique challenge today. Hisshop operates on a strict policy: no pizza slices are wasted atthe end of the day. Byron, an avid gamer, is eager to wrap uphis day to play his favorite game, Hyper Space Pixel Conquerors(HSPC). However, he needs to ensure that he doesn’t have anyleftover pizza slices before he leaves.</p><p>At the start of the day, Byron’s shop has exactly<span class=\"tex2jax_process\">$R$</span> slices of Hawaiianpizza ready. Each whole pizza has exact <span class=\"tex2jax_process\">$S$</span> slices of pizza. Throughout theday, <span class=\"tex2jax_process\">$N$</span> customers willvisit his shop in a sequential order. The <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> customer will order<span class=\"tex2jax_process\">$A_ i$</span> slices of pizza.Byron, will prepare pizzas as necessary. That is, he willprepare an additional pizza only if he does not have enoughslices of pizza ready to serve the current customer.</p><p>Byron’s goal is to find the smallest number <span class=\"tex2jax_process\">$k$</span> such that, after serving the first<span class=\"tex2jax_process\">$k$</span> customers, he canclose the shop without any pizza going to waste. The rest ofthe customers will be turned away. This occurs when the totalnumber of pizza slices served, minus the initial <span class=\"tex2jax_process\">$R$</span> slices, is exactly divisible by<span class=\"tex2jax_process\">$S$</span>. Formally, he wants tofind the smallest number <span class=\"tex2jax_process\">$k$</span> such that:</p><span class=\"tex2jax_process\">\\[ A_1 + A_2 + \\ldots + A_ k \\equiv R\\pmod{S}. \\]</span><p>Note that <span class=\"tex2jax_process\">$k$</span> may be<span class=\"tex2jax_process\">$0$</span> if <span class=\"tex2jax_process\">$R = 0$</span> and no customers should beserved.</p><h2>Input</h2><p>The first line containing three space-separated integers<span class=\"tex2jax_process\">$R,S,N$</span> (<span class=\"tex2jax_process\">$0 \\leq R &lt; S \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>) —the remaining slices at the start of the day, the number ofslices in a single pizza, and the number of customers,respectively.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers, where the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> integer is<span class=\"tex2jax_process\">$A_ i$</span> (<span class=\"tex2jax_process\">$0 &lt; A_ i \\leq 10^9$</span>) — the numberof slices of pizza the <span class=\"tex2jax_process\">$i^{\\text{th}}$</span> customer will order.</p><h2>Output</h2><p>A single integer <span class=\"tex2jax_process\">$k$</span>,the smallest number such that, after serving <span class=\"tex2jax_process\">$k$</span> customers, Byron will have nopizza left over. Note that it may be the case that <span class=\"tex2jax_process\">$k=N$</span>. If Byron cannot close the shopwithout leftovers, then output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line containing three space-separated integers<span class=\"tex2jax_process\">$R,S,N$</span> (<span class=\"tex2jax_process\">$0 \\leq R &lt; S \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>) —the remaining slices at the start of the day, the number ofslices in a single pizza, and the number of customers,respectively.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers, where the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> integer is<span class=\"tex2jax_process\">$A_ i$</span> (<span class=\"tex2jax_process\">$0 &lt; A_ i \\leq 10^9$</span>) — the numberof slices of pizza the <span class=\"tex2jax_process\">$i^{\\text{th}}$</span> customer will order.</p>",
+    "text": "The first line containing three space-separated integers R,S,N (0 <= R < S <= 10^9, 1 <= N <= 10^5) — the remaining slices at the start of the day, the number of slices in a single pizza, and the number of customers, respectively. The second line contains N integers, where the i^{\\text {th}} integer is A_ i (0 < A_ i <= 10^9) — the number of slices of pizza the $i^{\\text {th}}$ customer will order."
+  },
+  "OutputSection": {
+    "html": "<p>A single integer <span class=\"tex2jax_process\">$k$</span>,the smallest number such that, after serving <span class=\"tex2jax_process\">$k$</span> customers, Byron will have nopizza left over. Note that it may be the case that <span class=\"tex2jax_process\">$k=N$</span>. If Byron cannot close the shopwithout leftovers, then output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+    "text": "A single integer k, the smallest number such that, after serving k customers, Byron will have no pizza left over. Note that it may be the case that k=N. If Byron cannot close the shop without leftovers, then output -1."
+  },
+  "SampleIO": [
+    {
+      "input": "7 10 5\n2 1 4 12 6",
+      "output": "3"
+    },
+    {
+      "input": "0 7 3\n1 2 3",
+      "output": "0"
+    },
+    {
+      "input": "5 9 7\n4 2 1 3 3 6 3",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Kelly Dance"
+    ],
+    "source": "CS@Mines High School Programming Competition 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "71",
+    "fullSolves": "37",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/matchfindingindnasequences",
+  "ProblemTitle": "Match-Finding in DNA Sequences",
+  "ProblemSlug": "matchfindingindnasequences",
+  "ProblemDescription": "The bases that comprise a strand of deoxyribonucleic acid (DNA) are commonly represented by the symbols A, C, G and T, and the strand itself by a string like TACTGATCACGTGATCGAG A researcher from the startup GeniFreeze has hired you to write code that will solve a particular problem that the team believes may lead to a cure for hypothermia. They will provide you with a strand (in the form of a sequence like that shown above) and a list of markers (each of which is a genetic subsequence). Your program should report if there are non-empty substrings between the markers (and maintaining the given order provided by the list) that are all equal. For example, if they send the strand shown above, and the list of markers AC ACG GA then your program should report that yes, the strand contains those markers emboldened and separated by spaces here: T AC TGATC ACG TGATC GA G and the substrings between those emboldened markers all equal TGATC. A particular input may lead to multiple successful outputs, and each success should be reported. Input The first line gives the subsequences that act as markers. Every input file has at least three markers. The second line gives the strand, which will have length at least three. Output If the program fails to find equal substrings between the markers, then the program should print: Failed to find equal substrings between the markers. If the program successfully finds equal substrings between the markers, then, for each successful outcome, the program should print: Equal substrings found: <substring>",
+  "ProblemDescriptionHtml": "<p>The bases that comprise a strand of deoxyribonucleic acid(DNA) are commonly represented by the symbols A, C, G and T,and the strand itself by a string like</p><center>TACTGATCACGTGATCGAG</center><p>A researcher from the startup GeniFreeze has hired you towrite code that will solve a particular problem that the teambelieves may lead to a cure for hypothermia.</p><p>They will provide you with a strand (in the form of asequence like that shown above) and a list of markers (each ofwhich is a genetic subsequence). Your program should report ifthere are non-empty substrings between the markers (andmaintaining the given order provided by the list) that are allequal.</p><p>For example, if they send the strand shown above, and thelist of markers</p><center>AC ACG GA</center><p>then your program should report that yes, the strandcontains those markers emboldened and separated by spaceshere:</p><center>T <big class=\"large\"><b class=\"bfseries\">AC</b></big> TGATC<big class=\"large\"><b class=\"bfseries\">ACG</b></big> TGATC<big class=\"large\"><b class=\"bfseries\">GA</b></big> G</center><p>and the substrings between those emboldened markers allequal TGATC. A particular input may lead to multiple successfuloutputs, and each success should be reported.</p><h2>Input</h2><p>The first line gives the subsequences that act as markers.Every input file has at least three markers. The second linegives the strand, which will have length at least three.</p><h2>Output</h2><p>If the program fails to find equal substrings between themarkers, then the program should print:</p><p>Failed to find equal substrings between the markers.</p><p>If the program successfully finds equal substrings betweenthe markers, then, for each successful outcome, the programshould print:</p><p><tt>Equal substrings found: &lt;substring&gt;</tt></p>",
+  "InputSection": {
+    "html": "<p>The first line gives the subsequences that act as markers.Every input file has at least three markers. The second linegives the strand, which will have length at least three.</p>",
+    "text": "The first line gives the subsequences that act as markers. Every input file has at least three markers. The second line gives the strand, which will have length at least three."
+  },
+  "OutputSection": {
+    "html": "<p>If the program fails to find equal substrings between themarkers, then the program should print:</p><p>Failed to find equal substrings between the markers.</p><p>If the program successfully finds equal substrings betweenthe markers, then, for each successful outcome, the programshould print:</p><p><tt>Equal substrings found: &lt;substring&gt;</tt></p>",
+    "text": "If the program fails to find equal substrings between the markers, then the program should print: Failed to find equal substrings between the markers. If the program successfully finds equal substrings between the markers, then, for each successful outcome, the program should print: Equal substrings found: <substring>"
+  },
+  "SampleIO": [
+    {
+      "input": "AC ACG GA\nTACTGATCACGTGATCGAG",
+      "output": "Equal substrings found: TGATC"
+    },
+    {
+      "input": "TTT AAA CCC G\nACGTACGTACGTACGTACGTACGT",
+      "output": "Failed to find equal substrings between the markers."
+    },
+    {
+      "input": "AAG GGT TTG\nTAAGAGGTATTGGTAGGTATTTTGC",
+      "output": "Equal substrings found: A\nEqual substrings found: AGGTATT"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "10 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dave Perkins"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2142",
+    "fullSolves": "3",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

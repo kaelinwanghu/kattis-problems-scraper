@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/goldbandits",
+  "ProblemTitle": "Gold Bandits",
+  "ProblemSlug": "goldbandits",
+  "ProblemDescription": "In the hills of a distant land there is a valley with many villages. The villages are all ruled by a cruel king who demands that each village pay him tribute in gold each year. The villages are required to bring gold to the king as quickly as possible when he demands it. There is a bandit village in the kingdom. The bandit village has saved no gold for the king, because they spent every bit of gold that they had! What are they going to do? Well, since they’re bandits, when they travel through other villages to get to the castle, they may (or may not) choose to steal the gold from any of those villages on their path to the castle, and present it to the king as their own. The bandits travel through as few villages as possible to reach the castle. They also have one other consideration-after delivering the gold to the king the bandits must be able to return home. They consider it unsafe to return home traveling through a village from whom they stole gold. The bandits do not otherwise care how long it takes to return home. Determine the maximum amount of gold the bandits can steal on their way to the king’s castle and still be able to return home safely. Input There will be a single test case in the input. This test case will begin with a line with two integers, n ($3 \\le n \\le 36) and m (n-1 \\le m \\le n(n-1)/2$), where n is the number of villages, and m is the number of roads. The villages are numbered 1 \\ldots n. Village 1 is the bandit’s home, and village 2 holds the king’s castle. On the next line will be n-2 space-separated integers g (1 \\le g \\le 5\\, 000), which are the amount of gold in each village 3, 4, \\ldots , n, skipping the bandit’s home and the king’s castle. On each of the following m lines will be two integers, a and b (1 \\le a < b \\le n) indicating that there is a road between villages a and b. All roads are two-way. All m (a,b) pairs will be unique. There will be a path, direct or indirect, from every village to every other village. Output Output a single integer, indicating the maximum amount of gold that the bandits can purloin and still get safely home.",
+  "ProblemDescriptionHtml": "<p>In the hills of a distant land there is a valley with manyvillages. The villages are all ruled by a cruel king whodemands that each village pay him tribute in gold each year.The villages are required to bring gold to the king as quicklyas possible when he demands it.</p><p>There is a bandit village in the kingdom. The bandit villagehas saved no gold for the king, because they spent every bit ofgold that they had! What are they going to do? Well, sincethey’re bandits, when they travel through other villages to getto the castle, they may (or may not) choose to steal the goldfrom any of those villages on their path to the castle, andpresent it to the king as their own.</p><p>The bandits travel through as few villages as possible toreach the castle. They also have one other consideration-afterdelivering the gold to the king the bandits must be able toreturn home. They consider it unsafe to return home travelingthrough a village from whom they stole gold. The bandits do nototherwise care how long it takes to return home.</p><p>Determine the maximum amount of gold the bandits can stealon their way to the king’s castle and still be able to returnhome safely.</p><h2>Input</h2><p>There will be a single test case in the input. This testcase will begin with a line with two integers, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 36$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\le m \\le n(n-1)/2$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number ofvillages, and <span class=\"tex2jax_process\">$m$</span> is thenumber of roads. The villages are numbered <span class=\"tex2jax_process\">$1 \\ldots n$</span>. Village <span class=\"tex2jax_process\">$1$</span> is the bandit’s home, and village<span class=\"tex2jax_process\">$2$</span> holds the king’scastle. On the next line will be <span class=\"tex2jax_process\">$n-2$</span> space-separated integers<span class=\"tex2jax_process\">$g$</span> (<span class=\"tex2jax_process\">$1 \\le g \\le 5\\, 000$</span>), which are theamount of gold in each village <span class=\"tex2jax_process\">$3, 4, \\ldots , n$</span>, skipping thebandit’s home and the king’s castle. On each of the following<span class=\"tex2jax_process\">$m$</span> lines will be twointegers, <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>) indicatingthat there is a road between villages <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>. All roads are two-way. All<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(a,b)$</span> pairs will be unique. Therewill be a path, direct or indirect, from every village to everyother village.</p><h2>Output</h2><p>Output a single integer, indicating the maximum amount ofgold that the bandits can purloin and still get safelyhome.</p>",
+  "InputSection": {
+    "html": "<p>There will be a single test case in the input. This testcase will begin with a line with two integers, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 36$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\le m \\le n(n-1)/2$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number ofvillages, and <span class=\"tex2jax_process\">$m$</span> is thenumber of roads. The villages are numbered <span class=\"tex2jax_process\">$1 \\ldots n$</span>. Village <span class=\"tex2jax_process\">$1$</span> is the bandit’s home, and village<span class=\"tex2jax_process\">$2$</span> holds the king’scastle. On the next line will be <span class=\"tex2jax_process\">$n-2$</span> space-separated integers<span class=\"tex2jax_process\">$g$</span> (<span class=\"tex2jax_process\">$1 \\le g \\le 5\\, 000$</span>), which are theamount of gold in each village <span class=\"tex2jax_process\">$3, 4, \\ldots , n$</span>, skipping thebandit’s home and the king’s castle. On each of the following<span class=\"tex2jax_process\">$m$</span> lines will be twointegers, <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>) indicatingthat there is a road between villages <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>. All roads are two-way. All<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(a,b)$</span> pairs will be unique. Therewill be a path, direct or indirect, from every village to everyother village.</p>",
+    "text": "There will be a single test case in the input. This test case will begin with a line with two integers, n ($3 \\le n \\le 36) and m (n-1 \\le m \\le n(n-1)/2$), where n is the number of villages, and m is the number of roads. The villages are numbered 1 \\ldots n. Village 1 is the bandit’s home, and village 2 holds the king’s castle. On the next line will be n-2 space-separated integers g (1 \\le g \\le 5\\, 000), which are the amount of gold in each village 3, 4, \\ldots , n, skipping the bandit’s home and the king’s castle. On each of the following m lines will be two integers, a and b (1 \\le a < b \\le n) indicating that there is a road between villages a and b. All roads are two-way. All m (a,b) pairs will be unique. There will be a path, direct or indirect, from every village to every other village."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, indicating the maximum amount ofgold that the bandits can purloin and still get safelyhome.</p>",
+    "text": "Output a single integer, indicating the maximum amount of gold that the bandits can purloin and still get safely home."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1\n1 2\n2 3\n1 3",
+      "output": "0"
+    },
+    {
+      "input": "4 4\n24 10\n1 3\n2 3\n2 4\n1 4",
+      "output": "24"
+    },
+    {
+      "input": "6 8\n100 500 300 75\n1 3\n1 4\n3 6\n4 5\n3 5\n4 6\n2 5\n2 6",
+      "output": "800"
+    },
+    {
+      "input": "7 7\n90 1000 700 2000 800\n1 3\n1 4\n1 5\n3 7\n5 6\n2 6\n3 6",
+      "output": "700"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1299",
+    "fullSolves": "53",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "84"
+    ]
+  }
+}

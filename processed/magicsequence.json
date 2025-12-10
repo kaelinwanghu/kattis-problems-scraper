@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/magicsequence",
+  "ProblemTitle": "Magic Sequence",
+  "ProblemSlug": "magicsequence",
+  "ProblemDescription": "One day, Bob discovers a magic sequence \\textbf{S} of \\textbf{N} integers. The sequence is generated from 3 positive integers A, B, and C as follows: S[0] = A S[i] = (S[i - 1] * B + A) % C (1 <= i < N) Bob is really thrilled to share his invention with his crush, Alice. However, he knows that Alice does not like numbers without any specific ordering. Hence, he wants to sort the sequence before giving it to her. Please help Bob to make a progress in his relationship with Alice! Suppose that \\textbf{R} is the sorted version of \\textbf{S}. For simplicity, you don’t need to output \\textbf{R}. Instead, you just need to output hash value of \\textbf{R}. The hash value \\textbf{V} is generated using the following code: V = 0 for i from 0 to N - 1: V = (V * X + R[i]) % Y; Input The first line of input contains an integer TC, denoting the number of test cases (1 \\le TC \\le 30). Each test case consists of three lines: The first line contains one integer N (1 \\le N \\le 10^{6}). The second line contains three integers A, B, and C (1 \\le A, B, C \\le 10^{9}). The third line contains two integers X and Y (1 \\le X, Y \\le 10^{9}). Output For each test case, output the hash value of \\textbf{R}. Subtasks $\\textbf{(22 points)}: 1 \\le N \\le 500, 1 \\le A, B, C, X, Y \\le 10\\, 000$ $\\textbf{(36 points)}: 1 \\le N \\le 100\\, 000, 1 \\le A, B, C \\le 1\\, 000\\, 000$ $\\textbf{(21 points)}: 1 \\le A, B, C \\le 1\\, 000\\, 000$ $\\textbf{(21 points)}$: No additional constraint.",
+  "ProblemDescriptionHtml": "<p>One day, Bob discovers a magic sequence <span class=\"tex2jax_process\">$\\textbf{S}$</span> of <span class=\"tex2jax_process\">$\\textbf{N}$</span> integers. The sequence isgenerated from <span class=\"tex2jax_process\">$3$</span>positive integers <b class=\"bfseries\"><span class=\"tex2jax_process\">$A$</span></b>, <b class=\"bfseries\"><span class=\"tex2jax_process\">$B$</span></b>, and<b class=\"bfseries\"><span class=\"tex2jax_process\">$C$</span></b> as follows:</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$S[0]$</span> =<span class=\"tex2jax_process\">$A$</span></p></li><li><p><span class=\"tex2jax_process\">$S[i]$</span> =(<span class=\"tex2jax_process\">$S[i - 1]$</span> *<span class=\"tex2jax_process\">$B$</span> + <span class=\"tex2jax_process\">$A$</span>) % <span class=\"tex2jax_process\">$C$</span> <span class=\"tex2jax_process\">$(1 \\leq i &lt; N)$</span></p></li></ol><p>Bob is really thrilled to share his invention with hiscrush, Alice. However, he knows that Alice does not likenumbers without any specific ordering. Hence, he wants to sortthe sequence before giving it to her. Please help Bob to make aprogress in his relationship with Alice!</p><p>Suppose that <span class=\"tex2jax_process\">$\\textbf{R}$</span> is the sorted version of<span class=\"tex2jax_process\">$\\textbf{S}$</span>. Forsimplicity, you don’t need to output <span class=\"tex2jax_process\">$\\textbf{R}$</span>. Instead, you just needto output hash value of <span class=\"tex2jax_process\">$\\textbf{R}$</span>. The hash value<span class=\"tex2jax_process\">$\\textbf{V}$</span> is generatedusing the following code:</p><pre>    V = 0for i from 0 to N - 1:V = (V * X + R[i]) % Y;</pre><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$TC$</span>, denoting the number of testcases <span class=\"tex2jax_process\">$(1 \\le TC \\le 30)$</span>.Each test case consists of three lines:</p><ul class=\"itemize\"><li><p>The first line contains one integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\le N \\le 10^{6})$</span>.</p></li><li><p>The second line contains three integers <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$C$</span> <span class=\"tex2jax_process\">$(1 \\le A, B, C \\le 10^{9})$</span>.</p></li><li><p>The third line contains two integers <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span> <span class=\"tex2jax_process\">$(1 \\le X, Y \\le 10^{9})$</span>.</p></li></ul><h2>Output</h2><p>For each test case, output the hash value of <span class=\"tex2jax_process\">$\\textbf{R}$</span>.</p><h2>Subtasks</h2><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$\\textbf{(22points)}$</span>: <span class=\"tex2jax_process\">$1 \\le N\\le 500$</span>, <span class=\"tex2jax_process\">$1 \\le A, B,C, X, Y \\le 10\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(36points)}$</span>: <span class=\"tex2jax_process\">$1 \\le N\\le 100\\, 000, 1 \\le A, B, C \\le 1\\, 000\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(21points)}$</span>: <span class=\"tex2jax_process\">$1 \\le A,B, C \\le 1\\, 000\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(21points)}$</span>: No additional constraint.</p></li></ol>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$TC$</span>, denoting the number of testcases <span class=\"tex2jax_process\">$(1 \\le TC \\le 30)$</span>.Each test case consists of three lines:</p><ul class=\"itemize\"><li><p>The first line contains one integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\le N \\le 10^{6})$</span>.</p></li><li><p>The second line contains three integers <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$C$</span> <span class=\"tex2jax_process\">$(1 \\le A, B, C \\le 10^{9})$</span>.</p></li><li><p>The third line contains two integers <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span> <span class=\"tex2jax_process\">$(1 \\le X, Y \\le 10^{9})$</span>.</p></li></ul>",
+    "text": "The first line of input contains an integer TC, denoting the number of test cases (1 \\le TC \\le 30). Each test case consists of three lines: The first line contains one integer N (1 \\le N \\le 10^{6}). The second line contains three integers A, B, and C (1 \\le A, B, C \\le 10^{9}). The third line contains two integers X and Y (1 \\le X, Y \\le 10^{9})."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output the hash value of <span class=\"tex2jax_process\">$\\textbf{R}$</span>.</p><h2>Subtasks</h2><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$\\textbf{(22points)}$</span>: <span class=\"tex2jax_process\">$1 \\le N\\le 500$</span>, <span class=\"tex2jax_process\">$1 \\le A, B,C, X, Y \\le 10\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(36points)}$</span>: <span class=\"tex2jax_process\">$1 \\le N\\le 100\\, 000, 1 \\le A, B, C \\le 1\\, 000\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(21points)}$</span>: <span class=\"tex2jax_process\">$1 \\le A,B, C \\le 1\\, 000\\, 000$</span></p></li><li><p><span class=\"tex2jax_process\">$\\textbf{(21points)}$</span>: No additional constraint.</p></li></ol>",
+    "text": "For each test case, output the hash value of \\textbf{R}. Subtasks $\\textbf{(22 points)}: 1 \\le N \\le 500, 1 \\le A, B, C, X, Y \\le 10\\, 000$ $\\textbf{(36 points)}: 1 \\le N \\le 100\\, 000, 1 \\le A, B, C \\le 1\\, 000\\, 000$ $\\textbf{(21 points)}: 1 \\le A, B, C \\le 1\\, 000\\, 000$ $\\textbf{(21 points)}$: No additional constraint."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n7\n7 7 12\n1 20\n7\n16 1 15\n1 14\n7\n2 5 6\n1 19",
+      "output": "0\n1\n8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Steven Wijaya"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.57",
+    "shortest": "392",
+    "fullSolves": "301",
+    "ratio": "34%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

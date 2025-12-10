@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/samthjappanleglykilord",
+  "ProblemTitle": "Compressible Passwords",
+  "ProblemSlug": "samthjappanleglykilord",
+  "ProblemDescription": "Commonly used compression software. Your boss just got a great idea for a new type of password. Because substrings of larger strings are very compressible, wouldn’t it be easier if all passwords were just substrings of some very large string that would be kept centrally? Then all passwords could be stored as a single number. No time to discuss, this idea is so great that it has to be implemented straight away. As only one number can be stored per password according to your boss, all of these substrings must have the same length K. Suppose the large string is ABBCD. Then if K = 1 the available passwords are A, B, B, C and D. This clearly does not work as there are repeated passwords. But if K = 2 then the passwords are AB, BB, BC, CD which works great. But as K gets larger there are fewer passwords available, so we want K as small as possible. What is the smallest K that lets this work for a given string? That is to say, the smallest K >= 1 such that all substrings of length K are unique. Input The first and only line contains a single string. This string will contain only printable ASCII characters and no whitespace. It has length at least 1 and at most 10^5. Output Print the smallest K that lets your boss’s password idea work. Explanation of samples In the first sample it does not suffice to take all substrings of length 1 since we get the substring B twice. But as soon as we take length 2 it suffices, as we get the substrings AB, BB, BC, CD. If we look at length 1 substrings in the second sample we get both A and B several times. Similarly for length 2 we get AB repeating, among other issues. For 3 the substring ABB appears twice and for 4 the substring ABBA appears twice. It’s not until length 5 where we get all substrings different. We get ABBAA, BBAAB, BAABB, AABBA which are all different.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/samthjappanleglykilord/file/statement/en/img-0001.png\" alt=\"/problems/samthjappanleglykilord/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Commonly used compression software.</div></div><p>Your boss just got a great idea for a new type of password.Because substrings of larger strings are very compressible,wouldn’t it be easier if all passwords were just substrings ofsome very large string that would be kept centrally? Then allpasswords could be stored as a single number. No time todiscuss, this idea is so great that it has to be implementedstraight away.</p><p>As only one number can be stored per password according toyour boss, all of these substrings must have the same length<span class=\"tex2jax_process\">$K$</span>. Suppose the largestring is <tt class=\"ttfamily\">ABBCD</tt>. Then if <span class=\"tex2jax_process\">$K = 1$</span> the available passwords are<tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>,<tt class=\"ttfamily\">B</tt>, <tt class=\"ttfamily\">C</tt> and<tt class=\"ttfamily\">D</tt>. This clearly does not work asthere are repeated passwords. But if <span class=\"tex2jax_process\">$K = 2$</span> then the passwords are<tt class=\"ttfamily\">AB</tt>, <tt class=\"ttfamily\">BB</tt>,<tt class=\"ttfamily\">BC</tt>, <tt class=\"ttfamily\">CD</tt>which works great. But as <span class=\"tex2jax_process\">$K$</span> gets larger there are fewerpasswords available, so we want <span class=\"tex2jax_process\">$K$</span> as small as possible.</p><p>What is the smallest <span class=\"tex2jax_process\">$K$</span> that lets this work for a givenstring? That is to say, the smallest <span class=\"tex2jax_process\">$K \\geq 1$</span> such that all substrings oflength <span class=\"tex2jax_process\">$K$</span> are unique.</p><h2>Input</h2><p>The first and only line contains a single string. Thisstring will contain only printable ASCII characters and nowhitespace. It has length at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>Output</h2><p>Print the smallest <span class=\"tex2jax_process\">$K$</span>that lets your boss’s password idea work.</p><h2>Explanation of samples</h2><p>In the first sample it does not suffice to take allsubstrings of length <span class=\"tex2jax_process\">$1$</span>since we get the substring <tt class=\"ttfamily\">B</tt> twice.But as soon as we take length <span class=\"tex2jax_process\">$2$</span> it suffices, as we get thesubstrings <tt class=\"ttfamily\">AB</tt>, <tt class=\"ttfamily\">BB</tt>, <tt class=\"ttfamily\">BC</tt>, <tt class=\"ttfamily\">CD</tt>.<br></p><p>If we look at length <span class=\"tex2jax_process\">$1$</span> substrings in the second sample weget both <tt class=\"ttfamily\">A</tt> and <tt class=\"ttfamily\">B</tt> several times. Similarly for length<span class=\"tex2jax_process\">$2$</span> we get <tt class=\"ttfamily\">AB</tt> repeating, among other issues. For<span class=\"tex2jax_process\">$3$</span> the substring<tt class=\"ttfamily\">ABB</tt> appears twice and for<span class=\"tex2jax_process\">$4$</span> the substring<tt class=\"ttfamily\">ABBA</tt> appears twice. It’s not untillength <span class=\"tex2jax_process\">$5$</span> where we getall substrings different. We get <tt class=\"ttfamily\">ABBAA</tt>, <tt class=\"ttfamily\">BBAAB</tt>,<tt class=\"ttfamily\">BAABB</tt>, <tt class=\"ttfamily\">AABBA</tt> which are all different.</p>",
+  "InputSection": {
+    "html": "<p>The first and only line contains a single string. Thisstring will contain only printable ASCII characters and nowhitespace. It has length at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$10^5$</span>.</p>",
+    "text": "The first and only line contains a single string. This string will contain only printable ASCII characters and no whitespace. It has length at least 1 and at most 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>Print the smallest <span class=\"tex2jax_process\">$K$</span>that lets your boss’s password idea work.</p><h2>Explanation of samples</h2><p>In the first sample it does not suffice to take allsubstrings of length <span class=\"tex2jax_process\">$1$</span>since we get the substring <tt class=\"ttfamily\">B</tt> twice.But as soon as we take length <span class=\"tex2jax_process\">$2$</span> it suffices, as we get thesubstrings <tt class=\"ttfamily\">AB</tt>, <tt class=\"ttfamily\">BB</tt>, <tt class=\"ttfamily\">BC</tt>, <tt class=\"ttfamily\">CD</tt>.<br></p><p>If we look at length <span class=\"tex2jax_process\">$1$</span> substrings in the second sample weget both <tt class=\"ttfamily\">A</tt> and <tt class=\"ttfamily\">B</tt> several times. Similarly for length<span class=\"tex2jax_process\">$2$</span> we get <tt class=\"ttfamily\">AB</tt> repeating, among other issues. For<span class=\"tex2jax_process\">$3$</span> the substring<tt class=\"ttfamily\">ABB</tt> appears twice and for<span class=\"tex2jax_process\">$4$</span> the substring<tt class=\"ttfamily\">ABBA</tt> appears twice. It’s not untillength <span class=\"tex2jax_process\">$5$</span> where we getall substrings different. We get <tt class=\"ttfamily\">ABBAA</tt>, <tt class=\"ttfamily\">BBAAB</tt>,<tt class=\"ttfamily\">BAABB</tt>, <tt class=\"ttfamily\">AABBA</tt> which are all different.</p>",
+    "text": "Print the smallest K that lets your boss’s password idea work. Explanation of samples In the first sample it does not suffice to take all substrings of length 1 since we get the substring B twice. But as soon as we take length 2 it suffices, as we get the substrings AB, BB, BC, CD. If we look at length 1 substrings in the second sample we get both A and B several times. Similarly for length 2 we get AB repeating, among other issues. For 3 the substring ABB appears twice and for 4 the substring ABBA appears twice. It’s not until length 5 where we get all substrings different. We get ABBAA, BBAAB, BAABB, AABBA which are all different."
+  },
+  "SampleIO": [
+    {
+      "input": "ABBCD",
+      "output": "2"
+    },
+    {
+      "input": "ABBAABBA",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Forritunarkeppni Háskólanna á Íslandi 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "724",
+    "fullSolves": "13",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

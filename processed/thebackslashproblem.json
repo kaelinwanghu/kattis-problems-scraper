@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/thebackslashproblem",
+  "ProblemTitle": "The Backslash Problem",
+  "ProblemSlug": "thebackslashproblem",
+  "ProblemDescription": "Image from xkcd.com/1638 When you are writing programs for a scripting language, you often have to worry about how special characters are handled. If you want to suppress special interpretation and have a special character handled literally, you can escape it by putting a backslash in front of it. In fact, since backslash is, itself, a special character, you also have to escape backslashes if you want them interpreted literally. For example, to get a shell program to print out *\\, you might have to type something like: echo \\*\\\\ Of course, script programmers can’t stop at just one level of interpretation. We can write Perl code that outputs shell script, which, itself, might output instructions for something like sed. Each level of interpretation will think that backslashes escape only the character immediately after them. If we want a special character to make it through several levels of interpretation, we may have to place more backslashes in front of it. For example, we could get the shell to print out a single backslash with: echo `echo \\\\\\\\` Write a program to determine how backslashes should be inserted in order to produce some desired literal string after multiple levels of interpretation. We’ll assume that all ASCII characters from ! up to and including * are special. Also, characters from [ up to and including ] are considered special. If string s needs to be output after one level of interpretation, we have to start with a string s’ where s’ is just like s, but with every special character in s escaped. If we want to produce s after two levels of interpretation, we have to start with a string s’{}’ that is just like s’, but with every special character in s’ escaped. Input Input consists of up to 100 test cases. Each test case has two lines. The first line contains an integer 0 \\le n \\le 8, the number of levels of interpretation that should be applied. The second line contains a string s using only printable ASCII characters, of length 1 to 100. Test cases will end with the end of file. Output For each test case, output a string s’ containing appropriate backslashes to produce the given string s after n levels of interpretation.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/thebackslashproblem/file/statement/en/img-0001.png\" alt=\"/problems/thebackslashproblem/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image from <a href=\"https://xkcd.com/1638/\">xkcd.com/1638</a></div></div><p>When you are writing programs for a scripting language, youoften have to worry about how special characters are handled.If you want to suppress special interpretation and have aspecial character handled literally, you can escape it byputting a backslash in front of it. In fact, since backslashis, itself, a special character, you also have to escapebackslashes if you want them interpreted literally. Forexample, to get a shell program to print out <tt>*\\</tt>, youmight have to type something like: <tt>echo \\*\\\\</tt></p><p>Of course, script programmers can’t stop at just one levelof interpretation. We can write Perl code that outputs shellscript, which, itself, might output instructions for somethinglike sed. Each level of interpretation will think thatbackslashes escape only the character immediately after them.If we want a special character to make it through severallevels of interpretation, we may have to place more backslashesin front of it. For example, we could get the shell to printout a single backslash with: <tt>echo `echo \\\\\\\\`</tt></p><p>Write a program to determine how backslashes should beinserted in order to produce some desired literal string aftermultiple levels of interpretation. We’ll assume that all ASCIIcharacters from <tt>!</tt> up to and including <tt>*</tt> arespecial. Also, characters from <tt>[</tt> up to and including<tt>]</tt> are considered special. If string <span class=\"tex2jax_process\">$s$</span> needs to be output after one levelof interpretation, we have to start with a string <span class=\"tex2jax_process\">$s’$</span> where <span class=\"tex2jax_process\">$s’$</span> is just like <span class=\"tex2jax_process\">$s$</span>, but with every special characterin <span class=\"tex2jax_process\">$s$</span> escaped. If we wantto produce <span class=\"tex2jax_process\">$s$</span> after twolevels of interpretation, we have to start with a string<span class=\"tex2jax_process\">$s’{}’$</span> that is just like<span class=\"tex2jax_process\">$s’$</span>, but with everyspecial character in <span class=\"tex2jax_process\">$s’$</span>escaped.</p><h2>Input</h2><p>Input consists of up to <span class=\"tex2jax_process\">$100$</span> test cases. Each test case hastwo lines. The first line contains an integer <span class=\"tex2jax_process\">$0 \\le n \\le 8$</span>, the number of levelsof interpretation that should be applied. The second linecontains a string <span class=\"tex2jax_process\">$s$</span>using only printable ASCII characters, of length <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$100$</span>. Test cases will end with theend of file.</p><h2>Output</h2><p>For each test case, output a string <span class=\"tex2jax_process\">$s’$</span> containing appropriatebackslashes to produce the given string <span class=\"tex2jax_process\">$s$</span> after <span class=\"tex2jax_process\">$n$</span> levels of interpretation.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of up to <span class=\"tex2jax_process\">$100$</span> test cases. Each test case hastwo lines. The first line contains an integer <span class=\"tex2jax_process\">$0 \\le n \\le 8$</span>, the number of levelsof interpretation that should be applied. The second linecontains a string <span class=\"tex2jax_process\">$s$</span>using only printable ASCII characters, of length <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$100$</span>. Test cases will end with theend of file.</p>",
+    "text": "Input consists of up to 100 test cases. Each test case has two lines. The first line contains an integer 0 \\le n \\le 8, the number of levels of interpretation that should be applied. The second line contains a string s using only printable ASCII characters, of length 1 to 100. Test cases will end with the end of file."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a string <span class=\"tex2jax_process\">$s’$</span> containing appropriatebackslashes to produce the given string <span class=\"tex2jax_process\">$s$</span> after <span class=\"tex2jax_process\">$n$</span> levels of interpretation.</p>",
+    "text": "For each test case, output a string s’ containing appropriate backslashes to produce the given string s after n levels of interpretation."
+  },
+  "SampleIO": [
+    {
+      "input": "1\nthis is a 'test'\n2\n/:-)",
+      "output": "this is a \\'test\\'\n/:-\\\\\\)"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.2",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "David Sturgill"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "60",
+    "fullSolves": "643",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

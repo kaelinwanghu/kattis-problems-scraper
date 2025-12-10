@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/myszkowski",
+  "ProblemTitle": "Myszkowski Cipher",
+  "ProblemSlug": "myszkowski",
+  "ProblemDescription": "The Myszkowski cipher encrypts text messages by rearranging the original message according to a certain keyword. For example, suppose we want to encrypt the plaintext VERY SENSITIVE INFORMATION HERE using the keyword TOMATO. The cipher proceeds as follows: The plaintext is split into rows, with all spaces ignored. Each row should be the same length as the keyword, except possibly the last row. V E R Y S E N S I T I V E I N F O R M A T I O N H E R E The columns are each assigned a rank, according to the relative alphabetical order of the letters in the keyword. With the keyword TOMATO, we have $\\texttt{A} < \\texttt{M} < \\texttt{O} < \\texttt{T}$, so the column ranks are: 4 3 2 1 4 3 V E R Y S E N S I T I V E I N F O R M A T I O N H E R E To produce the ciphertext, the letters of the plaintext are transcribed in the order of the column ranks. If a column’s rank appears exactly once, the letters are transcribed downward. If a column’s rank appears more than once, the letters are transcribed from left to right, then top to bottom, across all columns with that rank. A space is inserted after every 5 characters of the ciphertext. However, there should never be a trailing space at the end of the ciphertext. In this example, we start from the column with rank 1 and transcribe downward, since rank 1 appears only once: YTFIE We then move to the column with rank 2 and again transcribe downward, since rank 2 appears only once: YTFIE RINTR We then move to rank 3. Since rank 3 appears more than once, we transcribe across all columns with rank 3: YTFIE RINTR EESVI RANE Finally, we move to the leftmost column with rank 4. Since rank 4 appears more than once, we transcribe across all columns with rank 4: YTFIE RINTR EESVI RANEV SNIEO MOH Input Input begins with a number n on a single line, denoting the number of messages to encrypt, with 1 <= n <= 100. n lines follow. Each line begins with a keyword (which cannot contain any spaces), followed by a space, followed by a message to encrypt. The message may contain any number of space-separated words. The number of characters in the message (excluding spaces) is at least the number of characters in the keyword. Both the keyword and the message contain only upper-case letters. Output For each keyword and message, output the resulting ciphertext.",
+  "ProblemDescriptionHtml": "<p>The Myszkowski cipher encrypts text messages by rearrangingthe original message according to a certain keyword. Forexample, suppose we want to encrypt the plaintext <tt class=\"ttfamily\">VERY SENSITIVE INFORMATION HERE</tt> using thekeyword <tt class=\"ttfamily\">TOMATO</tt>. The cipher proceedsas follows:</p><ul class=\"itemize\"><li><p>The plaintext is split into rows, with all spacesignored. Each row should be the same length as the keyword,except possibly the last row.</p><pre>  V E R Y S EN S I T I VE I N F O RM A T I O NH E R E</pre></li><li><p>The columns are each assigned a rank, according to therelative alphabetical order of the letters in the keyword.With the keyword <tt class=\"ttfamily\">TOMATO</tt>, we have<span class=\"tex2jax_process\">$\\texttt{A} &lt; \\texttt{M}&lt; \\texttt{O} &lt; \\texttt{T}$</span>, so the columnranks are:</p><pre>  4 3 2 1 4 3V E R Y S EN S I T I VE I N F O RM A T I O NH E R E</pre></li><li><p>To produce the ciphertext, the letters of the plaintextare transcribed in the order of the column ranks. If acolumn’s rank appears exactly once, the letters aretranscribed downward. If a column’s rank appears more thanonce, the letters are transcribed from left to right, thentop to bottom, across all columns with that rank.</p></li><li><p>A space is inserted after every 5 characters of theciphertext. However, there should never be a trailing spaceat the end of the ciphertext.</p></li></ul><p>In this example, we start from the column with rank 1 andtranscribe downward, since rank 1 appears only once:</p><pre>YTFIE</pre><p>We then move to the column with rank 2 and again transcribedownward, since rank 2 appears only once:</p><pre>YTFIE RINTR</pre><p>We then move to rank 3. Since rank 3 appears more than once,we transcribe across all columns with rank 3:</p><pre>YTFIE RINTR EESVI RANE</pre><p>Finally, we move to the leftmost column with rank 4. Sincerank 4 appears more than once, we transcribe across all columnswith rank 4:</p><pre>YTFIE RINTR EESVI RANEV SNIEO MOH</pre><h2>Input</h2><p>Input begins with a number <span class=\"tex2jax_process\">$n$</span> on a single line, denoting thenumber of messages to encrypt, with <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span>.</p><p><span class=\"tex2jax_process\">$n$</span> lines follow. Eachline begins with a keyword (which cannot contain any spaces),followed by a space, followed by a message to encrypt. Themessage may contain any number of space-separated words. Thenumber of characters in the message (excluding spaces) is atleast the number of characters in the keyword. Both the keywordand the message contain only upper-case letters.</p><h2>Output</h2><p>For each keyword and message, output the resultingciphertext.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a number <span class=\"tex2jax_process\">$n$</span> on a single line, denoting thenumber of messages to encrypt, with <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span>.</p><p><span class=\"tex2jax_process\">$n$</span> lines follow. Eachline begins with a keyword (which cannot contain any spaces),followed by a space, followed by a message to encrypt. Themessage may contain any number of space-separated words. Thenumber of characters in the message (excluding spaces) is atleast the number of characters in the keyword. Both the keywordand the message contain only upper-case letters.</p>",
+    "text": "Input begins with a number n on a single line, denoting the number of messages to encrypt, with 1 <= n <= 100. n lines follow. Each line begins with a keyword (which cannot contain any spaces), followed by a space, followed by a message to encrypt. The message may contain any number of space-separated words. The number of characters in the message (excluding spaces) is at least the number of characters in the keyword. Both the keyword and the message contain only upper-case letters."
+  },
+  "OutputSection": {
+    "html": "<p>For each keyword and message, output the resultingciphertext.</p>",
+    "text": "For each keyword and message, output the resulting ciphertext."
+  },
+  "SampleIO": [
+    {
+      "input": "1\nTOMATO VERY SENSITIVE INFORMATION HERE",
+      "output": "YTFIE RINTR EESVI RANEV SNIEO MOH"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Kriangsiri Malasri"
+    ],
+    "source": "Consortium for Computing Sciences in Colleges Mid-South Programming Contest 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "216",
+    "fullSolves": "17",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

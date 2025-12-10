@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/dimensionaldebugging",
+  "ProblemTitle": "Dimensional Debugging",
+  "ProblemSlug": "dimensionaldebugging",
+  "ProblemDescription": "After struggling with this one problem for days, you have had enough! You are determined to find the bug in your algorithm once and for all! To do so, you will start all over. From scratch. At least you are sure you know the correct answer in the most trivial case: the answer in (0,0, \\dots , 0) is 0. You will re-solve the problem, which takes k parameters, using n simpler but slower algorithms. Each algorithm has two bounds for every parameter i (L_i and H_i). An algorithm is only fast enough to run on inputs $(x_1, \\dots , x_k) where x_i <= H_i for all parameters i$. You are confident the implementation of an algorithm is correct if you can verify its correctness at least once on an input (x_1, \\dots , x_k) where x_i >= L_i for all parameters i. To do so, you will need another algorithm that you already proved to be correct and can handle such large inputs, or your knowledge of the answer for $(0,0, \\dots , 0)$. Given a list of algorithms and their bounds, find the number of algorithms you are sure are correctly implemented. As an example, consider the first sample case shown in Figure 1 on the left. The first algorithm (red, bottom left) can be used to verify the correctness of the second (yellow, top left) and third (blue, bottom right) algorithms. No algorithm can be used to verify the correctness of the fourth algorithm (grey, top right). Figure 1: The algorithms to be tested in samples 1 and 2, respectively. The boxes indicate the parameters where an algorithm must be tested, while the lighter background indicates the region where an algorithm can be used to verify other algorithms. Input The input consists of: One line with two integers n and k (1<= n<= 1000, 1<= k<= 10), the number of algorithms to test and the number of parameters. Then follow n pairs of lines: One line with k integers L_i, \\dots , L_k ($0<= L_i <= 10^9 for all i$). One line with k integers H_1, \\dots , H_k ($0<= H_i <= 10^9 for all i$). It is guaranteed that $L_i <= H_i for all 1 <= i<= k$. Output Output the number of algorithms of which you can verify the correctness.",
+  "ProblemDescriptionHtml": "<p>After struggling with this <em>one</em> problem for<em>days</em>, you have had enough! You are determined to findthe bug in your algorithm once and for all! To do so, you willstart all over. From scratch. At least you are sure you knowthe correct answer in the most trivial case: the answer in<span class=\"tex2jax_process\">$(0,0, \\dots , 0)$</span> is<span class=\"tex2jax_process\">$0$</span>.</p><p>You will re-solve the problem, which takes <span class=\"tex2jax_process\">$k$</span> parameters, using <span class=\"tex2jax_process\">$n$</span> simpler but slower algorithms.Each algorithm has two bounds for every parameter <span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$L_i$</span> and <span class=\"tex2jax_process\">$H_i$</span>). An algorithm is only fastenough to run on inputs <span class=\"tex2jax_process\">$(x_1,\\dots , x_k)$</span> where <span class=\"tex2jax_process\">$x_i\\leq H_i$</span> for all parameters <span class=\"tex2jax_process\">$i$</span>. You are confident theimplementation of an algorithm is correct if you can verify itscorrectness at least once on an input <span class=\"tex2jax_process\">$(x_1, \\dots , x_k)$</span> where<span class=\"tex2jax_process\">$x_i \\geq L_i$</span> for allparameters <span class=\"tex2jax_process\">$i$</span>. To do so,you will need another algorithm that you already proved to becorrect and can handle such large inputs, or your knowledge ofthe answer for <span class=\"tex2jax_process\">$(0,0, \\dots ,0)$</span>.</p><p>Given a list of algorithms and their bounds, find the numberof algorithms you are sure are correctly implemented.</p><p>As an example, consider the first sample case shown inFigure&nbsp;1 on the left. The first algorithm (red, bottomleft) can be used to verify the correctness of the second(yellow, top left) and third (blue, bottom right) algorithms.No algorithm can be used to verify the correctness of thefourth algorithm (grey, top right).</p><div id=\"fig:debugging\" class=\"figure\"><center><p><img src=\"/problems/dimensionaldebugging/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.35\\textwidth ]{sample1}\" style=\"width:35.00%\"> <img src=\"/problems/dimensionaldebugging/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.35\\textwidth ]{sample2}\" style=\"width:35.00%\"></p><div class=\"caption\"><b>Figure 1</b>:<center>The algorithms to be tested in samples 1 and 2,respectively. The boxes indicate the parameters wherean algorithm must be tested, while the lighterbackground indicates the region where an algorithm canbe used to verify other algorithms.</center></div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>, <span class=\"tex2jax_process\">$1\\leq k\\leq 10$</span>), the number ofalgorithms to test and the number of parameters.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$n$</span>pairs of lines:</p><ul class=\"itemize\"><li><p>One line with <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$L_i, \\dots , L_k$</span>(<span class=\"tex2jax_process\">$0\\leq L_i \\leq10^9$</span> for all <span class=\"tex2jax_process\">$i$</span>).</p></li><li><p>One line with <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$H_1, \\dots , H_k$</span>(<span class=\"tex2jax_process\">$0\\leq H_i \\leq10^9$</span> for all <span class=\"tex2jax_process\">$i$</span>).</p></li></ul><p>It is guaranteed that <span class=\"tex2jax_process\">$L_i\\leq H_i$</span> for all <span class=\"tex2jax_process\">$1\\leq i\\leq k$</span>.</p></li></ul><h2>Output</h2><p>Output the number of algorithms of which you can verify thecorrectness.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>, <span class=\"tex2jax_process\">$1\\leq k\\leq 10$</span>), the number ofalgorithms to test and the number of parameters.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$n$</span>pairs of lines:</p><ul class=\"itemize\"><li><p>One line with <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$L_i, \\dots , L_k$</span>(<span class=\"tex2jax_process\">$0\\leq L_i \\leq10^9$</span> for all <span class=\"tex2jax_process\">$i$</span>).</p></li><li><p>One line with <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$H_1, \\dots , H_k$</span>(<span class=\"tex2jax_process\">$0\\leq H_i \\leq10^9$</span> for all <span class=\"tex2jax_process\">$i$</span>).</p></li></ul><p>It is guaranteed that <span class=\"tex2jax_process\">$L_i\\leq H_i$</span> for all <span class=\"tex2jax_process\">$1\\leq i\\leq k$</span>.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and k (1<= n<= 1000, 1<= k<= 10), the number of algorithms to test and the number of parameters. Then follow n pairs of lines: One line with k integers L_i, \\dots , L_k ($0<= L_i <= 10^9 for all i$). One line with k integers H_1, \\dots , H_k ($0<= H_i <= 10^9 for all i$). It is guaranteed that $L_i <= H_i for all 1 <= i<= k$."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of algorithms of which you can verify thecorrectness.</p>",
+    "text": "Output the number of algorithms of which you can verify the correctness."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2\n0 0\n4 3\n1 2\n4 6\n3 1\n7 2\n6 4\n8 5",
+      "output": "3"
+    },
+    {
+      "input": "4 2\n0 0\n4 3\n0 2\n5 5\n7 1\n8 2\n5 5\n8 6",
+      "output": "4"
+    },
+    {
+      "input": "3 1\n1\n10\n10\n100\n0\n1",
+      "output": "3"
+    },
+    {
+      "input": "3 3\n0 0 1\n2 2 1\n1 0 0\n2 3 4\n0 1 0\n3 4 5",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "384",
+    "fullSolves": "12",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

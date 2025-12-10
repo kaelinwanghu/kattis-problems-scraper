@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/cursedcactuschallenge",
+  "ProblemTitle": "Cursed Cactus Challenge",
+  "ProblemSlug": "cursedcactuschallenge",
+  "ProblemDescription": "You are given a simple connected graph G with n vertices and m edges. Each vertex i has a value a_ i. No two edges connect the same pair of vertices. Interestingly, each edge lies in at most one simple cycle. A simple cycle is a sequence of k distinct vertices v_1,v_2,\\dots ,v_ k, such that there is an edge connecting $v_ i and v_{i+1}$ for every $1 <= i <= k-1, and also an edge connecting v_ k and v_1. We note that these k$ edges lies in the simple cycle $v_1 \\to v_2 \\to \\dots \\to v_ k \\to 1$. Let S be a subset of vertices. We call S an independent set if for all $u,v \\in S and u != v$, there is no edge connecting the vertices u and v. The score F(S) of an independent set S is defined as\\[ F(S) = \\left(\\sum _{v \\in S} a_ v\\right)^2 \\] Let \\mathcal{I} be the set of all possible independent sets in G. In other words,\\[ \\mathcal{I} = \\{ S \\subseteq \\{ 1,2,\\dots ,n\\} \\mid S \\text { is an independent set}\\} \\] Find the following sum, modulo 998\\, 244\\, 353.\\[ \\sum _{S \\in \\mathcal{I}} F(S) \\] Input The first line of input contains two integers n ($2 <= n <= 10^5) and m (n-1 <= m <= 2n$). The second line contains n integers, the i-th of which denotes a_ i (1 <= a_ i <= 10^8). It is guaranteed that the given graph is simple, connected, and each edge lies in at most one simple cycle. Output Output $\\sum _{S \\in \\mathcal{I}} F(S), modulo 998\\, 244\\, 353$.",
+  "ProblemDescriptionHtml": "<p>You are given a simple connected graph <span class=\"tex2jax_process\">$G$</span> with <span class=\"tex2jax_process\">$n$</span> vertices and <span class=\"tex2jax_process\">$m$</span> edges. Each vertex <span class=\"tex2jax_process\">$i$</span> has a value <span class=\"tex2jax_process\">$a_ i$</span>. No two edges connect the samepair of vertices. Interestingly, each edge lies in at most onesimple cycle.</p><p>A simple cycle is a sequence of <span class=\"tex2jax_process\">$k$</span> distinct vertices <span class=\"tex2jax_process\">$v_1,v_2,\\dots ,v_ k$</span>, such that thereis an edge connecting <span class=\"tex2jax_process\">$v_i$</span> and <span class=\"tex2jax_process\">$v_{i+1}$</span>for every <span class=\"tex2jax_process\">$1 \\leq i \\leqk-1$</span>, and also an edge connecting <span class=\"tex2jax_process\">$v_ k$</span> and <span class=\"tex2jax_process\">$v_1$</span>. We note that these <span class=\"tex2jax_process\">$k$</span> edges lies in the simple cycle<span class=\"tex2jax_process\">$v_1 \\to v_2 \\to \\dots \\to v_ k\\to 1$</span>.</p><p>Let <span class=\"tex2jax_process\">$S$</span> be a subset ofvertices. We call <span class=\"tex2jax_process\">$S$</span> anindependent set if for all <span class=\"tex2jax_process\">$u,v\\in S$</span> and <span class=\"tex2jax_process\">$u \\neqv$</span>, there is no edge connecting the vertices<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>. The score <span class=\"tex2jax_process\">$F(S)$</span> of an independent set<span class=\"tex2jax_process\">$S$</span> is definedas</p><span class=\"tex2jax_process\">\\[ F(S) = \\left(\\sum _{v\\in S} a_ v\\right)^2 \\]</span><p>Let <span class=\"tex2jax_process\">$\\mathcal{I}$</span> bethe set of all possible independent sets in <span class=\"tex2jax_process\">$G$</span>. In other words,</p><span class=\"tex2jax_process\">\\[ \\mathcal{I} = \\{ S \\subseteq \\{ 1,2,\\dots,n\\} \\mid S \\text { is an independent set}\\} \\]</span><p>Find the following sum, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p><span class=\"tex2jax_process\">\\[ \\sum _{S \\in \\mathcal{I}} F(S) \\]</span><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 10^5$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\leq m \\leq 2n$</span>).</p><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers, the <span class=\"tex2jax_process\">$i$</span>-th of which denotes <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq 10^8$</span>).</p><p>It is guaranteed that the given graph is simple, connected,and each edge lies in at most one simple cycle.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$\\sum _{S \\in\\mathcal{I}} F(S)$</span>, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 10^5$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\leq m \\leq 2n$</span>).</p><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers, the <span class=\"tex2jax_process\">$i$</span>-th of which denotes <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq 10^8$</span>).</p><p>It is guaranteed that the given graph is simple, connected,and each edge lies in at most one simple cycle.</p>",
+    "text": "The first line of input contains two integers n ($2 <= n <= 10^5) and m (n-1 <= m <= 2n). The second line contains n integers, the i-th of which denotes a_ i (1 <= a_ i <= 10^8$). It is guaranteed that the given graph is simple, connected, and each edge lies in at most one simple cycle."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$\\sum _{S \\in\\mathcal{I}} F(S)$</span>, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+    "text": "Output $\\sum _{S \\in \\mathcal{I}} F(S), modulo 998\\, 244\\, 353$."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n1 1 1\n1 2\n2 3",
+      "output": "7"
+    },
+    {
+      "input": "4 4\n3 2 3 3\n1 2\n2 3\n3 4\n4 1",
+      "output": "92"
+    },
+    {
+      "input": "10 12\n1 2 3 4 5 6 7 8 9 10\n1 2\n2 3\n3 1\n1 4\n4 5\n5 1\n1 6\n6 7\n7 1\n1 8\n8 9\n9 10",
+      "output": "50520"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.11",
+    "shortest": "2773",
+    "fullSolves": "7",
+    "ratio": "37%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

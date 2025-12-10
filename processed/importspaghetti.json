@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/importspaghetti",
+  "ProblemTitle": "Import Spaghetti",
+  "ProblemSlug": "importspaghetti",
+  "ProblemDescription": "cc-by NCPC 2017 You just graduated from programming school and nailed a Python programming job. The first day at work you realize that you have inherited a mess. The spaghetti design pattern was chosen by the previous maintainer, who recently fled the country. You try to make sense of the code, but immediately discover that different files depend cyclically on each other. Testing the code, in fact running the code, has not yet been attempted. As you sit down and think, you decide that the first thing to do is to eliminate the cycles in the dependency graph. So you start by finding a shortest dependency cycle. Input The first line of input contains a number n, $1 \\le n \\le 500$, the number of files. Then follows one line with n distinct names of files. Each name is a string with at least 1 and at most 8 lower case letters ‘a’ to ‘z’. Then follow n sections, one section per file name, in the order they were given on the second line. Each section starts with one line containing the name of the file and an integer k, followed by k lines, each starting with “import”. Each “import” line is a comma-space separated line of dependencies. No file imports the same file more than once, and every file imported is listed in the second line of the input. Comma-space separated means that every line will start with “import”, then have a list of file names separated by “, ” (see sample inputs for examples). Each import statement is followed by at least one file name. Output If the code base has no cyclic dependencies, output “SHIP IT”. Otherwise, output a line containing the names of files in a shortest cycle, in the order of the cycle (i.e., the ith file listed must import the (i+1)st file listed, and the last file listed must import the first). If there are many shortest cycles, any one will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/importspaghetti/file/statement/en/img-0001.png\" alt=\"/problems/importspaghetti/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">cc-by NCPC&nbsp;2017</div></div>You just graduated from programming school and nailed aPython programming job. The first day at work you realize thatyou have inherited a mess. The <em>spaghetti</em> designpattern was chosen by the previous maintainer, who recentlyfled the country. You try to make sense of the code, butimmediately discover that different files depend cyclically oneach other. Testing the code, in fact running the code, has notyet been attempted.<p>As you sit down and think, you decide that the first thingto do is to eliminate the cycles in the dependency graph. Soyou start by finding a shortest dependency cycle.</p><h2>Input</h2><p>The first line of input contains a number <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$1\\le n \\le 500$</span>, the number of files. Then follows oneline with&nbsp;<span class=\"tex2jax_process\">$n$</span>distinct names of files. Each name is a string with at least<span class=\"tex2jax_process\">$1$</span> and at most<span class=\"tex2jax_process\">$8$</span> lower case letters‘<tt class=\"ttfamily\">a</tt>’ to ‘<tt class=\"ttfamily\">z</tt>’.Then follow&nbsp;<span class=\"tex2jax_process\">$n$</span>sections, one section per file name, in the order they weregiven on the second line. Each section starts with one linecontaining the name of the file and aninteger&nbsp;<span class=\"tex2jax_process\">$k$</span>, followedby&nbsp;<span class=\"tex2jax_process\">$k$</span> lines, eachstarting with “<tt class=\"ttfamily\">import</tt>”.</p><p>Each “<tt class=\"ttfamily\">import</tt>” line is acomma-space separated line of dependencies. No file imports thesame file more than once, and every file imported is listed inthe second line of the input. Comma-space separated means thatevery line will start with “<tt class=\"ttfamily\">import</tt>”,then have a list of file names separated by <tt class=\"ttfamily\">“, ”</tt> (see sample inputs for examples). Eachimport statement is followed by at least one file name.</p><h2>Output</h2><p>If the code base has no cyclic dependencies, output“<tt class=\"ttfamily\">SHIP IT</tt>”. Otherwise, output a linecontaining the names of files in a shortest cycle, in the orderof the cycle (i.e., the <span class=\"tex2jax_process\">$i$</span>th file listed must import the<span class=\"tex2jax_process\">$(i+1)$</span>st file listed, andthe last file listed must import the first). If there are manyshortest cycles, any one will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a number <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$1\\le n \\le 500$</span>, the number of files. Then follows oneline with&nbsp;<span class=\"tex2jax_process\">$n$</span>distinct names of files. Each name is a string with at least<span class=\"tex2jax_process\">$1$</span> and at most<span class=\"tex2jax_process\">$8$</span> lower case letters‘<tt class=\"ttfamily\">a</tt>’ to ‘<tt class=\"ttfamily\">z</tt>’.Then follow&nbsp;<span class=\"tex2jax_process\">$n$</span>sections, one section per file name, in the order they weregiven on the second line. Each section starts with one linecontaining the name of the file and aninteger&nbsp;<span class=\"tex2jax_process\">$k$</span>, followedby&nbsp;<span class=\"tex2jax_process\">$k$</span> lines, eachstarting with “<tt class=\"ttfamily\">import</tt>”.</p><p>Each “<tt class=\"ttfamily\">import</tt>” line is acomma-space separated line of dependencies. No file imports thesame file more than once, and every file imported is listed inthe second line of the input. Comma-space separated means thatevery line will start with “<tt class=\"ttfamily\">import</tt>”,then have a list of file names separated by <tt class=\"ttfamily\">“, ”</tt> (see sample inputs for examples). Eachimport statement is followed by at least one file name.</p>",
+    "text": "The first line of input contains a number n, $1 \\le n \\le 500$, the number of files. Then follows one line with n distinct names of files. Each name is a string with at least 1 and at most 8 lower case letters ‘a’ to ‘z’. Then follow n sections, one section per file name, in the order they were given on the second line. Each section starts with one line containing the name of the file and an integer k, followed by k lines, each starting with “import”. Each “import” line is a comma-space separated line of dependencies. No file imports the same file more than once, and every file imported is listed in the second line of the input. Comma-space separated means that every line will start with “import”, then have a list of file names separated by “, ” (see sample inputs for examples). Each import statement is followed by at least one file name."
+  },
+  "OutputSection": {
+    "html": "<p>If the code base has no cyclic dependencies, output“<tt class=\"ttfamily\">SHIP IT</tt>”. Otherwise, output a linecontaining the names of files in a shortest cycle, in the orderof the cycle (i.e., the <span class=\"tex2jax_process\">$i$</span>th file listed must import the<span class=\"tex2jax_process\">$(i+1)$</span>st file listed, andthe last file listed must import the first). If there are manyshortest cycles, any one will be accepted.</p>",
+    "text": "If the code base has no cyclic dependencies, output “SHIP IT”. Otherwise, output a line containing the names of files in a shortest cycle, in the order of the cycle (i.e., the ith file listed must import the (i+1)st file listed, and the last file listed must import the first). If there are many shortest cycles, any one will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "4\na b c d\na 1\nimport d, b, c\nb 2\nimport d\nimport c\nc 1\nimport c\nd 0",
+      "output": "c"
+    },
+    {
+      "input": "5\nclassa classb myfilec execd libe\nclassa 2\nimport classb\nimport myfilec, libe\nclassb 1\nimport execd\nmyfilec 1\nimport libe\nexecd 1\nimport libe\nlibe 0",
+      "output": "SHIP IT"
+    },
+    {
+      "input": "5\nclassa classb myfilec execd libe\nclassa 2\nimport classb\nimport myfilec, libe\nclassb 1\nimport execd\nmyfilec 1\nimport libe\nexecd 1\nimport libe, classa\nlibe 0",
+      "output": "classa classb execd"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Markus Dregi",
+      "Pål Grønås Drange"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "684",
+    "fullSolves": "609",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/horror",
+  "ProblemTitle": "Horror List",
+  "ProblemSlug": "horror",
+  "ProblemDescription": "Photo by Janet Hudson It was time for the 7th Nordic Cinema Popcorn Convention, and this year the manager Ian had a brilliant idea. In addition to the traditional film program, there would be a surprise room where a small group of people could stream a random movie from a large collection, while enjoying popcorn and martinis. However, it turned out that some people were extremely disappointed, because they got to see movies like Ghosts of Mars, which instead caused them to tear out their hair in despair and horror. To avoid this problem for the next convention, Ian has come up with a solution, but he needs your help to implement it. When the group enters the surprise room, they will type in a list of movies in a computer. This is the so-called horror list, which consists of bad movies that no one in the group would ever like to see. Of course, this list varies from group to group. You also have access to the database Awesome Comparison of Movies which tells you which movies are directly similar to which. You can assume that movies that are similar to bad movies will be almost as bad. More specificly, we define the Horror index as follows:\\[ HI = \\left\\{ \\begin{array}{ll} 0 & \\textrm{if movie is on horror list. This overrides the other definitions.} \\\\ Q+1 & \\textrm{if the worst directly similar movie has HI = Q} \\\\ +\\infty & \\textrm{if not similar at all to a horrible movie} \\end{array} \\right. \\] Input The first line of input contains three positive integers N, H, L ($1 <= H < N <= 1\\, 000,0 <= L <= 10\\, 000$), where N is the number of movies (represented by IDs, ranging from 0 to N-1), H is the number of movies on the horror list and L is the number of similarities in the database. The second line contains H unique space-separated integers x_ i (0 <= x_ i <N) denoting the ID of the movies on the horror list. The following L lines contains two space-separated integers a_ i,b_ i (0 <= a_ i < b_ i < N), denoting that movie with ID $a_ i is similar to movie with ID b_ i$ (and vice versa). Output Output the ID of the movie in the collection with the highest Horror Index. In case of a tie, output the movie with the lowest ID.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/horror/file/statement/en/img-0001.jpg\" alt=\"/problems/horror/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"http://www.flickr.com/photos/veganfeast/4057737488/\">JanetHudson</a></div></div>It was time for the 7th <em>Nordic Cinema PopcornConvention</em>, and this year the manager Ian had a brilliantidea. In addition to the traditional film program, there wouldbe a surprise room where a small group of people could stream arandom movie from a large collection, while enjoying popcornand martinis.<p>However, it turned out that some people were extremelydisappointed, because they got to see movies like <em>Ghosts ofMars</em>, which instead caused them to tear out their hair indespair and horror.</p><p>To avoid this problem for the next convention, Ian has comeup with a solution, but he needs your help to implement it.When the group enters the surprise room, they will type in alist of movies in a computer. This is the so-called <em>horrorlist</em>, which consists of bad movies that no one in thegroup would ever like to see. Of course, this list varies fromgroup to group.</p><p>You also have access to the database <em>Awesome Comparisonof Movies</em> which tells you which movies are directlysimilar to which. You can assume that movies that are similarto bad movies will be almost as bad. More specificly, we definethe <em>Horror index</em> as follows:</p><span class=\"tex2jax_process\">\\[ HI = \\left\\{ \\begin{array}{ll} 0 &amp;\\textrm{if movie is on horror list. This overrides the otherdefinitions.} \\\\ Q+1 &amp; \\textrm{if the worst directlysimilar movie has $HI = Q$} \\\\ +\\infty &amp; \\textrm{if notsimilar at all to a horrible movie} \\end{array} \\right.\\]</span><h2>Input</h2><p>The first line of input contains three positive integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$H$</span>, <span class=\"tex2jax_process\">$L$</span> (<span class=\"tex2jax_process\">$1\\leq H &lt; N \\leq 1\\, 000,0 \\leq L \\leq 10\\, 000$</span>),where <span class=\"tex2jax_process\">$N$</span> is the number ofmovies (represented by IDs, ranging from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N-1$</span>), <span class=\"tex2jax_process\">$H$</span> is the number of movies on thehorror list and <span class=\"tex2jax_process\">$L$</span> is thenumber of similarities in the database.</p><p>The second line contains <span class=\"tex2jax_process\">$H$</span> unique space-separated integers<span class=\"tex2jax_process\">$x_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i &lt;N$</span>) denoting the IDof the movies on the horror list.</p><p>The following <span class=\"tex2jax_process\">$L$</span> linescontains two space-separated integers <span class=\"tex2jax_process\">$a_ i,b_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; b_ i &lt; N$</span>),denoting that movie with ID <span class=\"tex2jax_process\">$a_i$</span> is similar to movie with ID <span class=\"tex2jax_process\">$b_ i$</span> (and vice versa).</p><h2>Output</h2><p>Output the ID of the movie in the collection with thehighest Horror Index. In case of a tie, output the movie withthe lowest ID.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three positive integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$H$</span>, <span class=\"tex2jax_process\">$L$</span> (<span class=\"tex2jax_process\">$1\\leq H &lt; N \\leq 1\\, 000,0 \\leq L \\leq 10\\, 000$</span>),where <span class=\"tex2jax_process\">$N$</span> is the number ofmovies (represented by IDs, ranging from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N-1$</span>), <span class=\"tex2jax_process\">$H$</span> is the number of movies on thehorror list and <span class=\"tex2jax_process\">$L$</span> is thenumber of similarities in the database.</p><p>The second line contains <span class=\"tex2jax_process\">$H$</span> unique space-separated integers<span class=\"tex2jax_process\">$x_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i &lt;N$</span>) denoting the IDof the movies on the horror list.</p><p>The following <span class=\"tex2jax_process\">$L$</span> linescontains two space-separated integers <span class=\"tex2jax_process\">$a_ i,b_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; b_ i &lt; N$</span>),denoting that movie with ID <span class=\"tex2jax_process\">$a_i$</span> is similar to movie with ID <span class=\"tex2jax_process\">$b_ i$</span> (and vice versa).</p>",
+    "text": "The first line of input contains three positive integers N, H, L ($1 <= H < N <= 1\\, 000,0 <= L <= 10\\, 000$), where N is the number of movies (represented by IDs, ranging from 0 to N-1), H is the number of movies on the horror list and L is the number of similarities in the database. The second line contains H unique space-separated integers x_ i (0 <= x_ i <N) denoting the ID of the movies on the horror list. The following L lines contains two space-separated integers a_ i,b_ i (0 <= a_ i < b_ i < N), denoting that movie with ID $a_ i is similar to movie with ID b_ i$ (and vice versa)."
+  },
+  "OutputSection": {
+    "html": "<p>Output the ID of the movie in the collection with thehighest Horror Index. In case of a tie, output the movie withthe lowest ID.</p>",
+    "text": "Output the ID of the movie in the collection with the highest Horror Index. In case of a tie, output the movie with the lowest ID."
+  },
+  "SampleIO": [
+    {
+      "input": "6 3 5\n0 5 2\n0 1\n1 2\n4 5\n3 5\n0 2",
+      "output": "1"
+    },
+    {
+      "input": "6 2 3\n5 2\n0 5\n0 1\n3 4",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Matias Holte"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "113",
+    "fullSolves": "1708",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

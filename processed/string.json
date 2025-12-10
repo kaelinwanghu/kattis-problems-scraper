@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/string",
+  "ProblemTitle": "String Theory",
+  "ProblemSlug": "string",
+  "ProblemDescription": "Nested quotations are great not only for writing literature with a complex narrative structure, but also in programming languages. While it may seem necessary to use different quotation marks at different nesting levels for clarity, there is an alternative. We can display various nesting levels using k-quotations, which are defined as follows. A 1-quotation is a string that begins with a quote character, ends with another quote character and contains no quote characters in-between. These are just the usual (unnested) quotations. For example, 'this is a string' is a 1-quotation. For k > 1, a k-quotation is a string that begins with k quote characters, ends with another k quote characters and contains a nested string in-between. The nested string is a non-empty sequence of (k-1)-quotations, which may be preceded, separated, and/or succeeded by any number of non-quote characters. For example, ''All 'work' and no 'play''' is a 2-quotation. Given a description of a string, you must determine its maximum possible nesting level. Input The input consists of two lines. The first line contains an integer n (1 \\le n \\le 100). The second line contains n integers a_1, a_2, \\ldots , a_ n (1 \\le a_ i \\le 100), which describe a string as follows. The string starts with a_1 quote characters, which are followed by a positive number of non-quote characters, which are followed by a_2 quote characters, which are followed by a positive number of non-quote characters, and so on, until the string ends with a_ n quote characters. Output Display the largest number k such that a string described by the input is a k-quotation. If there is no such k, display no quotation instead.",
+  "ProblemDescriptionHtml": "<p>Nested quotations are great not only for writing literaturewith a complex narrative structure, but also in programminglanguages. While it may seem necessary to use differentquotation marks at different nesting levels for clarity, thereis an alternative. We can display various nesting levels using<span class=\"tex2jax_process\">$k$</span>-quotations, which aredefined as follows.</p><p>A <span class=\"tex2jax_process\">$1$</span>-quotation is astring that begins with a quote character, ends with anotherquote character and contains no quote characters in-between.These are just the usual (unnested) quotations. For example,<tt class=\"ttfamily\">'this is a string'</tt> is a <span class=\"tex2jax_process\">$1$</span>-quotation.</p><p>For <span class=\"tex2jax_process\">$k &gt; 1$</span>, a<span class=\"tex2jax_process\">$k$</span>-quotation is a stringthat begins with <span class=\"tex2jax_process\">$k$</span> quotecharacters, ends with another <span class=\"tex2jax_process\">$k$</span> quote characters and contains anested string in-between. The nested string is a non-emptysequence of <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$(k-1)$</span>-quotations</span>, which maybe preceded, separated, and/or succeeded by any number ofnon-quote characters. For example, <tt class=\"ttfamily\">''All'work' and no 'play'''</tt> is a <span class=\"tex2jax_process\">$2$</span>-quotation.</p><p>Given a description of a string, you must determine itsmaximum possible nesting level.</p><h2>Input</h2><p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>). The second linecontains <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_ n$</span>(<span class=\"tex2jax_process\">$1 \\le a_ i \\le 100$</span>),which describe a string as follows. The string starts with<span class=\"tex2jax_process\">$a_1$</span> quote characters,which are followed by a positive number of non-quotecharacters, which are followed by <span class=\"tex2jax_process\">$a_2$</span> quote characters, which arefollowed by a positive number of non-quote characters, and soon, until the string ends with <span class=\"tex2jax_process\">$a_ n$</span> quote characters.</p><h2>Output</h2><p>Display the largest number <span class=\"tex2jax_process\">$k$</span> such that a string described bythe input is a <span class=\"tex2jax_process\">$k$</span>-quotation. If there is no such<span class=\"tex2jax_process\">$k$</span>, display <tt class=\"tt\">no quotation</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>). The second linecontains <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_ n$</span>(<span class=\"tex2jax_process\">$1 \\le a_ i \\le 100$</span>),which describe a string as follows. The string starts with<span class=\"tex2jax_process\">$a_1$</span> quote characters,which are followed by a positive number of non-quotecharacters, which are followed by <span class=\"tex2jax_process\">$a_2$</span> quote characters, which arefollowed by a positive number of non-quote characters, and soon, until the string ends with <span class=\"tex2jax_process\">$a_ n$</span> quote characters.</p>",
+    "text": "The input consists of two lines. The first line contains an integer n (1 \\le n \\le 100). The second line contains n integers a_1, a_2, \\ldots , a_ n (1 \\le a_ i \\le 100), which describe a string as follows. The string starts with a_1 quote characters, which are followed by a positive number of non-quote characters, which are followed by a_2 quote characters, which are followed by a positive number of non-quote characters, and so on, until the string ends with a_ n quote characters."
+  },
+  "OutputSection": {
+    "html": "<p>Display the largest number <span class=\"tex2jax_process\">$k$</span> such that a string described bythe input is a <span class=\"tex2jax_process\">$k$</span>-quotation. If there is no such<span class=\"tex2jax_process\">$k$</span>, display <tt class=\"tt\">no quotation</tt> instead.</p>",
+    "text": "Display the largest number k such that a string described by the input is a k-quotation. If there is no such k, display no quotation instead."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n2 1 1 1 3",
+      "output": "2"
+    },
+    {
+      "input": "1\n22",
+      "output": "4"
+    },
+    {
+      "input": "1\n1",
+      "output": "no quotation"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2016",
+    "fastest": "0.00",
+    "shortest": "555",
+    "fullSolves": "229",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "285"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/horserace",
+  "ProblemTitle": "Horse Race",
+  "ProblemSlug": "horserace",
+  "ProblemDescription": "You are currently in a horse racing competition with your arch nemesis. Both you and your arch nemesis have N horses. This race has N rounds, where in each round, one of your horses will race against one of your nemesis’s horses. All horses only race once. You possess N horses currently arranged in a line. The i-th horse in this line will have speed a_i. Your arch nemesis is sending out N horses too, one per round. In each round, the horse with a higher speed will always win the race. If your horse and your opponent’s horse have the same speed, your horse will win. You know the exact sequence in which your arch nemesis will send out their horses. The i-th horse in your nemesis’s ordering (which will run in the i-th round zero-indexed) will have speed b_i. Your arch nemesis has a specific strategy, which is to place the horses in a non-decreasing order of speed. Thus, $b_0 <= b_1 <= b_2 \\dotsc <= b_{n-1}$. Since your horses are currently arranged in a line, it would take too much work to fully reorder them. Instead, you can pick any cyclic shift of the horses, and send them out in that order. We consider the i-th (0 <= i <= N - 1) cyclic shift to be the cyclic shift where the first i horses are sent to the back. You win the competition if, in the ordering you choose, you win all the individual races. Print the number of cyclic shifts that results in you winning the competition! Input The first line of the input consists of a single integer n (1 <= n <= 5 * 10^5), representing the number of rounds in the race. The second line of the input consists of n integers a_1, a_2, \\dots , a_n (0 <= a_i <= 10^9), where a_i represents the speed of your i-th horse in the line. The third line of the input consists of n integers b_1, b_2, \\dots , b_n (0 <= b_i <= 10^9), where b_i represents the speed of the i-th horse in your arch nemesis’ ordering. It is guaranteed that $b_0 <= b_1 <= b_2 \\dotsc <= b_{n-1}$. Output Output a single integer, the number of cyclic shifts of your horses that result in you winning all individual horse races.",
+  "ProblemDescriptionHtml": "<p>You are currently in a horse racing competition with yourarch nemesis. Both you and your arch nemesis have <span class=\"tex2jax_process\">$N$</span> horses. This race has <span class=\"tex2jax_process\">$N$</span> rounds, where in each round, oneof your horses will race against one of your nemesis’s horses.All horses only race once.</p><p>You possess <span class=\"tex2jax_process\">$N$</span> horsescurrently arranged in a line. The <span class=\"tex2jax_process\">$i$</span>-th horse in this line will havespeed <span class=\"tex2jax_process\">$a_i$</span>.</p><p>Your arch nemesis is sending out <span class=\"tex2jax_process\">$N$</span> horses too, one per round. In eachround, the horse with a higher speed will always win the race.If your horse and your opponent’s horse have the same speed,your horse will win.</p><p>You know the exact sequence in which your arch nemesis willsend out their horses. The <span class=\"tex2jax_process\">$i$</span>-th horse in your nemesis’sordering (which will run in the <span class=\"tex2jax_process\">$i$</span>-th round zero-indexed) will havespeed <span class=\"tex2jax_process\">$b_i$</span>. Your archnemesis has a specific strategy, which is to place the horsesin a non-decreasing order of speed. Thus, <span class=\"tex2jax_process\">$b_0 \\leq b_1 \\leq b_2 \\dotsc \\leqb_{n-1}$</span>.</p><p>Since your horses are currently arranged in a line, it wouldtake too much work to fully reorder them. Instead, you can pickany cyclic shift of the horses, and send them out in thatorder. We consider the <span class=\"tex2jax_process\">$i$</span>-th (<span class=\"tex2jax_process\">$0 \\leq i \\leq N - 1$</span>) cyclic shift tobe the cyclic shift where the first <span class=\"tex2jax_process\">$i$</span> horses are sent to the back.</p><p>You win the competition if, in the ordering you choose, youwin all the individual races. Print the number of cyclic shiftsthat results in you winning the competition!</p><h2>Input</h2><p>The first line of the input consists of a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 5 \\cdot 10^5$</span>),representing the number of rounds in the race. The second lineof the input consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$a_i$</span> represents the speedof your <span class=\"tex2jax_process\">$i$</span>-th horse inthe line. The third line of the input consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\dots , b_n$</span> (<span class=\"tex2jax_process\">$0 \\leq b_i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$b_i$</span> represents the speedof the <span class=\"tex2jax_process\">$i$</span>-th horse inyour arch nemesis’ ordering. It is guaranteed that <span class=\"tex2jax_process\">$b_0 \\leq b_1 \\leq b_2 \\dotsc \\leqb_{n-1}$</span>.</p><h2>Output</h2><p>Output a single integer, the number of cyclic shifts of yourhorses that result in you winning all individual horseraces.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input consists of a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 5 \\cdot 10^5$</span>),representing the number of rounds in the race. The second lineof the input consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$a_i$</span> represents the speedof your <span class=\"tex2jax_process\">$i$</span>-th horse inthe line. The third line of the input consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\dots , b_n$</span> (<span class=\"tex2jax_process\">$0 \\leq b_i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$b_i$</span> represents the speedof the <span class=\"tex2jax_process\">$i$</span>-th horse inyour arch nemesis’ ordering. It is guaranteed that <span class=\"tex2jax_process\">$b_0 \\leq b_1 \\leq b_2 \\dotsc \\leqb_{n-1}$</span>.</p>",
+    "text": "The first line of the input consists of a single integer n (1 <= n <= 5 * 10^5), representing the number of rounds in the race. The second line of the input consists of n integers a_1, a_2, \\dots , a_n (0 <= a_i <= 10^9), where a_i represents the speed of your i-th horse in the line. The third line of the input consists of n integers b_1, b_2, \\dots , b_n (0 <= b_i <= 10^9), where b_i represents the speed of the i-th horse in your arch nemesis’ ordering. It is guaranteed that $b_0 <= b_1 <= b_2 \\dotsc <= b_{n-1}$."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the number of cyclic shifts of yourhorses that result in you winning all individual horseraces.</p>",
+    "text": "Output a single integer, the number of cyclic shifts of your horses that result in you winning all individual horse races."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n3 4 7\n1 5 6",
+      "output": "0"
+    },
+    {
+      "input": "5\n3 6 9 12 15\n1 2 3 4 5",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ho Lyun Jeong",
+      "Suhas Nagar"
+    ],
+    "source": "CodeSprint LA 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "359",
+    "fullSolves": "32",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

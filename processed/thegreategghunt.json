@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/thegreategghunt",
+  "ProblemTitle": "The Great Egg Hunt",
+  "ProblemSlug": "thegreategghunt",
+  "ProblemDescription": "Easter Egg with Candy. Wikimedia Commons, CC BY-SA 3.0. Every year at Easter Bob’s grandmother organizes The Great Egg Hunt in their family mansion. This has been a family tradition since even before Bob was born. Bob’s grandmother starts by filling up a giant Easter Egg with candy. She then picks a room (uniformly) at random and hides the egg there. First person to find the egg gets to keep all the candy inside. Bob’s family mansion consists of N rooms. There are N-1 doorways between pairs of rooms. You can assume that the mansion is connected, meaning it is always possible to walk from any room to any other room using the doorways. As Bob is a veteran egg hunter, Bob has developed a method for finding the egg, which he calls Egg First Search: If Bob is currently in an unexplored room, then he searches that room. Since Bob is a veteran egg hunter, if the egg is in that room, then he will find it. Otherwise, Bob moves to an adjacent room that is in the direction of any of the closest unexplored rooms. If there are multiple rooms he could move to, then he picks one (uniformly) at random. Assume it takes 1 unit of time for Bob to search a room, and also assume that it takes 1 unit of time for Bob to move from a room to an adjacent room. The one thing Bob is still not sure about is in which room he should start his search. So he asks you for help. Given a map of the mansion, find which starting room(s) that minimize the expected time to find the egg using Bob’s Egg First Search method. Input The first line consists of one integer N ($1 <= N <= 2 * 10^5$), the number of rooms in the mansion. The next N-1 lines consist of two space separated integers u and v ($1 <= u,v <= N, u != v$), a pair of rooms that are connected by a doorway. It is guaranteed that the mansion is connected, meaning it is always possible to walk from any room to any other room using the doorways. Output On the first line print an integer M, the number of optimal starting rooms. On the second line, print M space separated integers S_1, \\ldots , S_ M ($1 <= S_1 < S_2 < \\ldots < S_ M <= N$), the list of optimal starting rooms.",
+  "ProblemDescriptionHtml": "<div style=\"width:42.00%\" class=\"illustration\"><img src=\"/problems/thegreategghunt/file/statement/en/img-0001.jpg\" alt=\"/problems/thegreategghunt/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Easter Egg with Candy. Wikimedia Commons, CC BY-SA 3.0.</div></div><p>Every year at Easter Bob’s grandmother organizes <i class=\"itshape\">The Great Egg Hunt</i> in their family mansion. Thishas been a family tradition since even before Bob was born.Bob’s grandmother starts by filling up a giant Easter Egg withcandy. She then picks a room (uniformly) at random and hidesthe egg there. First person to find the egg gets to keep allthe candy inside.</p><p>Bob’s family mansion consists of <span class=\"tex2jax_process\">$N$</span> rooms. There are <span class=\"tex2jax_process\">$N-1$</span> doorways between pairs of rooms.You can assume that the mansion is connected, meaning it isalways possible to walk from any room to any other room usingthe doorways.</p><p>As Bob is a veteran egg hunter, Bob has developed a methodfor finding the egg, which he calls <i class=\"itshape\">EggFirst Search</i>:</p><ol class=\"enumerate\"><li><p>If Bob is currently in an unexplored room, then hesearches that room. Since Bob is a veteran egg hunter, ifthe egg is in that room, then he will find it.</p></li><li><p>Otherwise, Bob moves to an adjacent room that is in thedirection of any of the closest unexplored rooms. If thereare multiple rooms he could move to, then he picks one(uniformly) at random.</p></li></ol><p>Assume it takes <span class=\"tex2jax_process\">$1$</span>unit of time for Bob to search a room, and also assume that ittakes <span class=\"tex2jax_process\">$1$</span> unit of time forBob to move from a room to an adjacent room.</p><p>The one thing Bob is still not sure about is in which roomhe should start his search. So he asks you for help. Given amap of the mansion, find which starting room(s) that minimizethe expected time to find the egg using Bob’s Egg First Searchmethod.</p><h2>Input</h2><p>The first line consists of one integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 2 \\cdot 10^5$</span>), the number of rooms in themansion. The next <span class=\"tex2jax_process\">$N-1$</span>lines consist of two space separated integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\leq u,v \\leq N$</span>, <span class=\"tex2jax_process\">$u \\neqv$</span>), a pair of rooms that are connected by a doorway. Itis guaranteed that the mansion is connected, meaning it isalways possible to walk from any room to any other room usingthe doorways.</p><h2>Output</h2><p>On the first line print an integer <span class=\"tex2jax_process\">$M$</span>, the number of optimal startingrooms. On the second line, print <span class=\"tex2jax_process\">$M$</span> space separated integers<span class=\"tex2jax_process\">$S_1, \\ldots , S_ M$</span>(<span class=\"tex2jax_process\">$1 \\leq S_1 &lt; S_2 &lt; \\ldots&lt; S_ M \\leq N$</span>), the list of optimal startingrooms.</p>",
+  "InputSection": {
+    "html": "<p>The first line consists of one integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 2 \\cdot 10^5$</span>), the number of rooms in themansion. The next <span class=\"tex2jax_process\">$N-1$</span>lines consist of two space separated integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\leq u,v \\leq N$</span>, <span class=\"tex2jax_process\">$u \\neqv$</span>), a pair of rooms that are connected by a doorway. Itis guaranteed that the mansion is connected, meaning it isalways possible to walk from any room to any other room usingthe doorways.</p>",
+    "text": "The first line consists of one integer N ($1 <= N <= 2 * 10^5$), the number of rooms in the mansion. The next N-1 lines consist of two space separated integers u and v ($1 <= u,v <= N, u != v$), a pair of rooms that are connected by a doorway. It is guaranteed that the mansion is connected, meaning it is always possible to walk from any room to any other room using the doorways."
+  },
+  "OutputSection": {
+    "html": "<p>On the first line print an integer <span class=\"tex2jax_process\">$M$</span>, the number of optimal startingrooms. On the second line, print <span class=\"tex2jax_process\">$M$</span> space separated integers<span class=\"tex2jax_process\">$S_1, \\ldots , S_ M$</span>(<span class=\"tex2jax_process\">$1 \\leq S_1 &lt; S_2 &lt; \\ldots&lt; S_ M \\leq N$</span>), the list of optimal startingrooms.</p>",
+    "text": "On the first line print an integer M, the number of optimal starting rooms. On the second line, print M space separated integers S_1, \\ldots , S_ M ($1 <= S_1 < S_2 < \\ldots < S_ M <= N$), the list of optimal starting rooms."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 2\n2 3",
+      "output": "2\n1 3"
+    },
+    {
+      "input": "5\n1 2\n1 3\n1 4\n1 5",
+      "output": "4\n2 3 4 5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Björn Martinsson"
+    ],
+    "source": "KTH Challenge 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "776",
+    "fullSolves": "18",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

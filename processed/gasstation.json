@@ -1,0 +1,55 @@
+{
+  "URL": "https://open.kattis.com/problems/gasstation",
+  "ProblemTitle": "Gas Station",
+  "ProblemSlug": "gasstation",
+  "ProblemDescription": "You are a late night attendant at a busy gas station. You can only go home after all the cars have topped up their fuel tanks and left the gas station. The gas station you work at has P gas pump columns, counting from left to right, and each column has two gas pumps, pump A and pump B. A pump can serve cars with left side fuel doors on its right side, or cars with right side fuel doors on its left side. A pump can serve a car on its left side and a car on its right side simultaneously. Thus, each pump column has two lanes for cars. Cars arriving at the gas station follow strict rules. A car will go to the leftmost open lane that is suitable for its fuel door side. If there are no open lanes, the car will queue up for the suitable lane with the shortest queue. If there are multiple lanes with the shortest queue, the car will queue up in the leftmost one. Once a car has joined a queue, it cannot switch to a different one. After cars leave after refueling and a lane becomes open, the next car in the queue for that lane will go to use a pump. A lane is open if pump A is available. If pump B is available but pump A is occupied, the lane is not open. When a car goes to an open lane, if both pumps are available, the car will go to pump B, otherwise it will go to pump A. If a car arrives at the same time as some other cars have just finished filling up and left, the new car waits for all other cars in the queues to move to the open pumps (if any) before deciding where to queue. When a car leaves from a pump A, but the pump B ahead of it is occupied, the car is stil able to leave immediately. You know that Car i arrives at time t_ i, requires just under f_ i minutes to fill up and leave, and has its fuel door on the s_ i side. Knowing all this, you want to know when you will be able to go home. Input The first line of input contains two space separated integers, $1<= P<= 10, the number of gas pump columns, and 1<= N<= 1000$, the total number of cars that will arrive. The next N lines each contains two integers $1<= t_ i<= 10^{5}, 1<= f_ i<= 100$, and a single character R or L for s_ i, all separated by a space. It is guaranteed that $t_ i < t_{i+1} for all 1 <= i < N$. Output Output N lines containing the time when each car leaves the gas station, in the order that the cars are listed in the input.",
+  "ProblemDescriptionHtml": "<p>You are a late night attendant at a busy gas station. Youcan only go home after all the cars have topped up their fueltanks and left the gas station. The gas station you work at has<span class=\"tex2jax_process\">$P$</span> gas pump columns,counting from left to right, and each column has two gas pumps,pump A and pump B. A pump can serve cars with left side fueldoors on its right side, or cars with right side fuel doors onits left side. A pump can serve a car on its left side and acar on its right side simultaneously. Thus, each pump columnhas two lanes for cars.</p><p>Cars arriving at the gas station follow strict rules. A carwill go to the leftmost open lane that is suitable for its fueldoor side. If there are no open lanes, the car will queue upfor the suitable lane with the shortest queue. If there aremultiple lanes with the shortest queue, the car will queue upin the leftmost one. Once a car has joined a queue, it cannotswitch to a different one. After cars leave after refueling anda lane becomes open, the next car in the queue for that lanewill go to use a pump.</p><p>A lane is open if pump A is available. If pump B isavailable but pump A is occupied, the lane is not open. When acar goes to an open lane, if both pumps are available, the carwill go to pump B, otherwise it will go to pump A. If a cararrives at the same time as some other cars have just finishedfilling up and left, the new car waits for all other cars inthe queues to move to the open pumps (if any) before decidingwhere to queue. When a car leaves from a pump A, but the pump Bahead of it is occupied, the car is stil able to leaveimmediately.</p><p>You know that Car <span class=\"tex2jax_process\">$i$</span>arrives at time <span class=\"tex2jax_process\">$t_ i$</span>,requires just under <span class=\"tex2jax_process\">$f_ i$</span>minutes to fill up and leave, and has its fuel door on the<span class=\"tex2jax_process\">$s_ i$</span> side.</p><p>Knowing all this, you want to know when you will be able togo home.</p><center><img src=\"/problems/gasstation/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{diagram.png}\" style=\"width:50.00%\"></center><h2>Input</h2><p>The first line of input contains two space separatedintegers, <span class=\"tex2jax_process\">$1\\leq P\\leq10$</span>, the number of gas pump columns, and <span class=\"tex2jax_process\">$1\\leq N\\leq 1000$</span>, the total numberof cars that will arrive.</p><p>The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$1\\leq t_i\\leq 10^{5}$</span>, <span class=\"tex2jax_process\">$1\\leq f_i\\leq 100$</span>, and a single character <tt class=\"ttfamily\">R</tt> or <tt class=\"ttfamily\">L</tt> for<span class=\"tex2jax_process\">$s_ i$</span>, all separated by aspace.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$t_ i&lt; t_{i+1}$</span> for all <span class=\"tex2jax_process\">$1\\leq i &lt; N$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N$</span> linescontaining the time when each car leaves the gas station, inthe order that the cars are listed in the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two space separatedintegers, <span class=\"tex2jax_process\">$1\\leq P\\leq10$</span>, the number of gas pump columns, and <span class=\"tex2jax_process\">$1\\leq N\\leq 1000$</span>, the total numberof cars that will arrive.</p><p>The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$1\\leq t_i\\leq 10^{5}$</span>, <span class=\"tex2jax_process\">$1\\leq f_i\\leq 100$</span>, and a single character <tt class=\"ttfamily\">R</tt> or <tt class=\"ttfamily\">L</tt> for<span class=\"tex2jax_process\">$s_ i$</span>, all separated by aspace.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$t_ i&lt; t_{i+1}$</span> for all <span class=\"tex2jax_process\">$1\\leq i &lt; N$</span>.</p>",
+    "text": "The first line of input contains two space separated integers, $1<= P<= 10, the number of gas pump columns, and 1<= N<= 1000$, the total number of cars that will arrive. The next N lines each contains two integers $1<= t_ i<= 10^{5}, 1<= f_ i<= 100$, and a single character R or L for s_ i, all separated by a space. It is guaranteed that $t_ i < t_{i+1} for all 1 <= i < N$."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N$</span> linescontaining the time when each car leaves the gas station, inthe order that the cars are listed in the input.</p>",
+    "text": "Output N lines containing the time when each car leaves the gas station, in the order that the cars are listed in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "1 4\n1 9 L\n2 5 L\n3 10 L\n4 10 L",
+      "output": "10\n7\n17\n27"
+    },
+    {
+      "input": "1 4\n1 9 L\n2 9 L\n3 10 L\n4 10 L",
+      "output": "10\n11\n21\n21"
+    },
+    {
+      "input": "1 2\n8 11 R\n9 10 L",
+      "output": "19\n19"
+    },
+    {
+      "input": "2 10\n1 10 R\n2 3 R\n3 10 R\n4 12 R\n5 1 R\n6 5 R\n7 10 R\n10 2 R\n11 7 R\n13 4 R",
+      "output": "11\n5\n13\n16\n6\n11\n21\n18\n18\n22"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Howard Cheng",
+      "Charlie Zheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "965",
+    "fullSolves": "65",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

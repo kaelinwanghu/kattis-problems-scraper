@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/dunglish",
+  "ProblemTitle": "Dunglish",
+  "ProblemSlug": "dunglish",
+  "ProblemDescription": "A group of confused Dutchmen. Public domain. A confused Dutchman trying to speak English could say “I am in the war”, even though there is no hostile activity going on. The confusion1 here is that the English sentence “I am confused” is translated in Dutch as “Ik ben in de war”, which is phonetically (“sounding”) quite close to the first sentence. Such confusion leads to much enjoyment, but can complicate matters a bit. Given a sentence in Dutch and a dictionary containing both correct translations as well as phonetic (incorrect) translations of individual words, find the translation of the sentence and indicate whether it is correct, or in case there is more than one find the total number of correct and incorrect translations. A sentence is correctly translated when each word of the sentence is correctly translated. Input The input consists of: One line with an integer n (1 <= n <= 20), the number of words in the Dutch sentence. One line with n words, the Dutch sentence s. One line with an integer m (1 <= m <= 10^5), the number of words in the dictionary. m lines, each with three strings d, e and c, a Dutch word, the English translation, and “correct” if this is the correct translation or “incorrect” otherwise. A word consists of between 1 and 20 lowercase letters. Each word in s appears at least once as a Dutch word in the dictionary, no word appears more than 8 times as a Dutch word in the dictionary, and each combination of a Dutch and English word appears at most once. Output In case there is only a single translation of s, output one line with the translation followed by one line with “correct” or “incorrect”. In case there is more than one translation, output one line with the number of possible correct translations followed by “correct”, and one line with the number of possible incorrect translations followed by “incorrect”.",
+  "ProblemDescriptionHtml": "<div style=\"width:31.00%\" class=\"illustration\"><img src=\"/problems/dunglish/file/statement/en/img-0001.jpg\" alt=\"/problems/dunglish/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A group of confused Dutchmen. Public domain.</div></div>A confused Dutchman trying to speak English could say“<em>I am in the war</em>”, even though there is no hostileactivity going on. The confusion<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> here is thatthe English sentence “<em>I am confused</em>” is translated inDutch as “<em>Ik ben in de war</em>”, which is phonetically(“sounding”) quite close to the first sentence. Such confusionleads to much enjoyment, but can complicate matters a bit.<p>Given a sentence in Dutch and a dictionary containing bothcorrect translations as well as phonetic (incorrect)translations of individual words, find the translation of thesentence and indicate whether it is correct, or in case thereis more than one find the total number of correct and incorrecttranslations. A sentence is correctly translated when each wordof the sentence is correctly translated.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>), the number ofwords in the Dutch sentence.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>words, the Dutch sentence <span class=\"tex2jax_process\">$s$</span>.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>), the numberof words in the dictionary.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith three strings <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$e$</span> and <span class=\"tex2jax_process\">$c$</span>, a Dutch word, the Englishtranslation, and “<tt class=\"ttfamily\">correct</tt>” ifthis is the correct translation or “<tt class=\"ttfamily\">incorrect</tt>” otherwise.</p></li></ul><p>A word consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> lowercase letters. Each word in<span class=\"tex2jax_process\">$s$</span> appears at least onceas a Dutch word in the dictionary, no word appears more than<span class=\"tex2jax_process\">$8$</span> times as a Dutch wordin the dictionary, and each combination of a Dutch and Englishword appears at most once.</p><h2>Output</h2><p>In case there is only a single translation of <span class=\"tex2jax_process\">$s$</span>, output one line with thetranslation followed by one line with “<tt class=\"ttfamily\">correct</tt>” or “<tt class=\"ttfamily\">incorrect</tt>”. In case there is more than onetranslation, output one line with the number of possiblecorrect translations followed by “<tt class=\"ttfamily\">correct</tt>”, and one line with the number ofpossible incorrect translations followed by “<tt class=\"ttfamily\">incorrect</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>), the number ofwords in the Dutch sentence.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>words, the Dutch sentence <span class=\"tex2jax_process\">$s$</span>.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>), the numberof words in the dictionary.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith three strings <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$e$</span> and <span class=\"tex2jax_process\">$c$</span>, a Dutch word, the Englishtranslation, and “<tt class=\"ttfamily\">correct</tt>” ifthis is the correct translation or “<tt class=\"ttfamily\">incorrect</tt>” otherwise.</p></li></ul><p>A word consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> lowercase letters. Each word in<span class=\"tex2jax_process\">$s$</span> appears at least onceas a Dutch word in the dictionary, no word appears more than<span class=\"tex2jax_process\">$8$</span> times as a Dutch wordin the dictionary, and each combination of a Dutch and Englishword appears at most once.</p>",
+    "text": "The input consists of: One line with an integer n (1 <= n <= 20), the number of words in the Dutch sentence. One line with n words, the Dutch sentence s. One line with an integer m (1 <= m <= 10^5), the number of words in the dictionary. m lines, each with three strings d, e and c, a Dutch word, the English translation, and “correct” if this is the correct translation or “incorrect” otherwise. A word consists of between 1 and 20 lowercase letters. Each word in s appears at least once as a Dutch word in the dictionary, no word appears more than 8 times as a Dutch word in the dictionary, and each combination of a Dutch and English word appears at most once."
+  },
+  "OutputSection": {
+    "html": "<p>In case there is only a single translation of <span class=\"tex2jax_process\">$s$</span>, output one line with thetranslation followed by one line with “<tt class=\"ttfamily\">correct</tt>” or “<tt class=\"ttfamily\">incorrect</tt>”. In case there is more than onetranslation, output one line with the number of possiblecorrect translations followed by “<tt class=\"ttfamily\">correct</tt>”, and one line with the number ofpossible incorrect translations followed by “<tt class=\"ttfamily\">incorrect</tt>”.</p>",
+    "text": "In case there is only a single translation of s, output one line with the translation followed by one line with “correct” or “incorrect”. In case there is more than one translation, output one line with the number of possible correct translations followed by “correct”, and one line with the number of possible incorrect translations followed by “incorrect”."
+  },
+  "SampleIO": [
+    {
+      "input": "7\nals mollen mollen mollen mollen mollen mollen\n4\nals when correct\nmollen moles correct\nmollen destroy correct\nmollen mills incorrect",
+      "output": "64 correct\n665 incorrect"
+    },
+    {
+      "input": "5\nde zuigers zijn buiten werking\n6\nzijn are correct\nbanaan banana correct\nde the correct\nzuigers suckers incorrect\nbuiten out correct\nwerking working incorrect",
+      "output": "the suckers are out working\nincorrect"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Jeroen Bransen"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "339",
+    "fullSolves": "795",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

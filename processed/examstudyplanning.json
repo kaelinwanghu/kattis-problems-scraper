@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/examstudyplanning",
+  "ProblemTitle": "Exam Study Planning",
+  "ProblemSlug": "examstudyplanning",
+  "ProblemDescription": "Pixabay Content License by Andrew Tan on Pixabay You have a lot of exams today! And you have not yet prepared for any of them! At least you know from experience that if you study enough for an exam, you will for sure pass it quickly, well within the allotted time. Even better, you stared so long at the daunting course curricula that you now know exactly how much time you will need to study for each exam in order to pass it within the given time. If you do not study long enough, you will for sure fail it. As it happens, your university has some weird bureaucratic rules that require you to attend all your exams. The horror! And leaving early is not allowed, unless you know for sure you passed it! Given the full exam schedule of when each exam starts, how long each exam takes, how much time you need to study for each exam, and how quickly you can finish each exam you studied for, how many exams can you pass at most? You may start studying at time 0, but can only study while not making an exam. The preparation for an exam does not have to be done in a contiguous block of time and may be interrupted. Input The input consists of: One line with an integer n (1 <= n<= 2000), the number of exams you have to attend. n lines, the ith of which contains four integers describing an exam: s_i (0 <= s_i), the start time of the ith exam, p_i (s_i < p_i), the end time of the ith exam if you prepare for it, e_i ($p_i <= e_i <= 10^9), the end time of the i$th exam if you do not prepare for it, a_i ($1 <= a_i <= 10^9$), the time needed to prepare the ith exam. The exams are given in ascending order of start time, and do not overlap, i.e. $e_i <= s_{i+1} holds for 1 <= i < n$. Output Output the maximum number of exams you can pass.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/examstudyplanning/file/statement/en/img-0001.jpg\" alt=\"/problems/examstudyplanning/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Pixabay Content License by<br>Andrew Tan on <a href=\"https://pixabay.com/photos/library-la-trobe-study-students-1400313/\">Pixabay</a></div></div><p>You have <em>a lot</em> of exams today! And you have not yetprepared for any of them! At least you know from experiencethat if you study enough for an exam, you will for sure pass itquickly, well within the allotted time. Even better, you staredso long at the daunting course curricula that you now knowexactly how much time you will need to study for each exam inorder to pass it within the given time. If you do not studylong enough, you will for sure fail it.</p><p>As it happens, your university has some weird bureaucraticrules that require you to attend <em>all</em> your exams. Thehorror! And leaving early is not allowed, unless you know forsure you passed it!</p><p>Given the full exam schedule of when each exam starts, howlong each exam takes, how much time you need to study for eachexam, and how quickly you can finish each exam you studied for,how many exams can you pass at most?</p><p>You may start studying at time <span class=\"tex2jax_process\">$0$</span>, but can only study while notmaking an exam. The preparation for an exam does not have to bedone in a contiguous block of time and may be interrupted.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n\\leq 2000$</span>), the numberof exams you have to attend.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains four integers describing an exam:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$s_i$</span>(<span class=\"tex2jax_process\">$0 \\leq s_i$</span>),the start time of the <span class=\"tex2jax_process\">$i$</span>th exam,</p></li><li><p><span class=\"tex2jax_process\">$p_i$</span>(<span class=\"tex2jax_process\">$s_i &lt; p_i$</span>),the end time of the <span class=\"tex2jax_process\">$i$</span>th exam if you prepare forit,</p></li><li><p><span class=\"tex2jax_process\">$e_i$</span>(<span class=\"tex2jax_process\">$p_i \\leq e_i \\leq10^9$</span>), the end time of the <span class=\"tex2jax_process\">$i$</span>th exam if you do notprepare for it,</p></li><li><p><span class=\"tex2jax_process\">$a_i$</span>(<span class=\"tex2jax_process\">$1 \\leq a_i \\leq10^9$</span>), the time needed to prepare the<span class=\"tex2jax_process\">$i$</span>th exam.</p></li></ul></li></ul><p>The exams are given in ascending order of start time, and donot overlap,&nbsp;i.e.&nbsp;<span class=\"tex2jax_process\">$e_i\\leq s_{i+1}$</span> holds for <span class=\"tex2jax_process\">$1\\leq i &lt; n$</span>.</p><h2>Output</h2><p>Output the maximum number of exams you can pass.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n\\leq 2000$</span>), the numberof exams you have to attend.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains four integers describing an exam:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$s_i$</span>(<span class=\"tex2jax_process\">$0 \\leq s_i$</span>),the start time of the <span class=\"tex2jax_process\">$i$</span>th exam,</p></li><li><p><span class=\"tex2jax_process\">$p_i$</span>(<span class=\"tex2jax_process\">$s_i &lt; p_i$</span>),the end time of the <span class=\"tex2jax_process\">$i$</span>th exam if you prepare forit,</p></li><li><p><span class=\"tex2jax_process\">$e_i$</span>(<span class=\"tex2jax_process\">$p_i \\leq e_i \\leq10^9$</span>), the end time of the <span class=\"tex2jax_process\">$i$</span>th exam if you do notprepare for it,</p></li><li><p><span class=\"tex2jax_process\">$a_i$</span>(<span class=\"tex2jax_process\">$1 \\leq a_i \\leq10^9$</span>), the time needed to prepare the<span class=\"tex2jax_process\">$i$</span>th exam.</p></li></ul></li></ul><p>The exams are given in ascending order of start time, and donot overlap,&nbsp;i.e.&nbsp;<span class=\"tex2jax_process\">$e_i\\leq s_{i+1}$</span> holds for <span class=\"tex2jax_process\">$1\\leq i &lt; n$</span>.</p>",
+    "text": "The input consists of: One line with an integer n (1 <= n<= 2000), the number of exams you have to attend. n lines, the ith of which contains four integers describing an exam: s_i (0 <= s_i), the start time of the ith exam, p_i (s_i < p_i), the end time of the ith exam if you prepare for it, e_i ($p_i <= e_i <= 10^9), the end time of the i$th exam if you do not prepare for it, a_i ($1 <= a_i <= 10^9$), the time needed to prepare the ith exam. The exams are given in ascending order of start time, and do not overlap, i.e. $e_i <= s_{i+1} holds for 1 <= i < n$."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum number of exams you can pass.</p>",
+    "text": "Output the maximum number of exams you can pass."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n10 20 30 5\n30 50 100 15\n100 101 200 50",
+      "output": "3"
+    },
+    {
+      "input": "3\n1000 1001 1002 1000\n1003 1004 1005 500\n1006 1007 1008 500",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jorke de Vlas",
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "495",
+    "fullSolves": "19",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

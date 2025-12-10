@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/seattleberries",
+  "ProblemTitle": "Seattle Berries",
+  "ProblemSlug": "seattleberries",
+  "ProblemDescription": "Your aunt has a berry farm outside of Seattle where each row of berry bushes has been assigned a number and was planted at a different time. Your mom has sent you and your siblings to help your aunt on her berry farm this summer. Your aunt has predicted the order in which the rows of berry bushes should be picked based on when she planted them. However, you and your siblings disagree with her prediction once you see the bushes. You tell your aunt the way in which you would pick he berries. Your aunt decides to compare all of your picking orders to hers to determine the best way to pick the berries. Your aunt decides to assign scores to each of your orderings by determining the longest (not necessarily continuous) sequence of bushes for which both your ordering and your aunt’s orderings re the same. For example, if your aunt has the picking order 3 4 2 1 and your sister has the picking order 1 4 2 3, then your sister would receive a score of 2 because both your aunt’s and your sister’s orderings contain the subsequence 4 2 in that order. If your brother, on the other hand, came up with the ordering 1 2 3 4, his ordering would also receive a score of 2 because both your aunt’s and his orderings contain the subsequence 3 4. Unfortunately for your aunt, she has too many bushes and you have too many siblings to assign scores to all of these orderings by hand. Therefore, she’s asked you to create a program that will help her assign scores to all of the orders. Input The first line contains the integers n and n ($2 <= n <= 200, 2 <= m <= 2000$), the number of berry bushes. The following m lines each contain a permutation of the integers 1, \\dots , n. The first of these of n numbers are the are your aunt’s orderings of bushes. each of the sets of numbers after that are the orderings created by you and each of your siblings. Output For each ordering provided by you or one of your siblings, print the score of that ordering.",
+  "ProblemDescriptionHtml": "<p>Your aunt has a berry farm outside of Seattle where each rowof berry bushes has been assigned a number and was planted at adifferent time. Your mom has sent you and your siblings to helpyour aunt on her berry farm this summer. Your aunt haspredicted the order in which the rows of berry bushes should bepicked based on when she planted them. However, you and yoursiblings disagree with her prediction once you see the bushes.You tell your aunt the way in which you would pick he berries.Your aunt decides to compare all of your picking orders to hersto determine the best way to pick the berries.</p><p>Your aunt decides to assign scores to each of your orderingsby determining the longest (not necessarily continuous)sequence of bushes for which both your ordering and your aunt’sorderings re the same. For example, if your aunt has thepicking order <tt class=\"ttfamily\">3 4 2 1</tt> and your sisterhas the picking order <tt class=\"ttfamily\">1 4 2 3</tt>, thenyour sister would receive a score of <span class=\"tex2jax_process\">$2$</span> because both your aunt’s and yoursister’s orderings contain the subsequence <tt class=\"ttfamily\">4 2</tt> in that order. If your brother, on theother hand, came up with the ordering <tt class=\"ttfamily\">1 23 4</tt>, his ordering would also receive a score of<span class=\"tex2jax_process\">$2$</span> because both youraunt’s and his orderings contain the subsequence <tt class=\"ttfamily\">3 4</tt>.</p><p>Unfortunately for your aunt, she has too many bushes and youhave too many siblings to assign scores to all of theseorderings by hand. Therefore, she’s asked you to create aprogram that will help her assign scores to all of theorders.</p><h2>Input</h2><p>The first line contains the integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 200$</span>, <span class=\"tex2jax_process\">$2 \\leqm \\leq 2000$</span>), the number of berry bushes.</p><p>The following <span class=\"tex2jax_process\">$m$</span> lineseach contain a permutation of the integers <span class=\"tex2jax_process\">$1, \\dots , n$</span>.</p><p>The first of these of <span class=\"tex2jax_process\">$n$</span> numbers are the are your aunt’sorderings of bushes. each of the sets of numbers after that arethe orderings created by you and each of your siblings.</p><h2>Output</h2><p>For each ordering provided by you or one of your siblings,print the score of that ordering.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 200$</span>, <span class=\"tex2jax_process\">$2 \\leqm \\leq 2000$</span>), the number of berry bushes.</p><p>The following <span class=\"tex2jax_process\">$m$</span> lineseach contain a permutation of the integers <span class=\"tex2jax_process\">$1, \\dots , n$</span>.</p><p>The first of these of <span class=\"tex2jax_process\">$n$</span> numbers are the are your aunt’sorderings of bushes. each of the sets of numbers after that arethe orderings created by you and each of your siblings.</p>",
+    "text": "The first line contains the integers n and n ($2 <= n <= 200, 2 <= m <= 2000), the number of berry bushes. The following m$ lines each contain a permutation of the integers 1, \\dots , n. The first of these of n numbers are the are your aunt’s orderings of bushes. each of the sets of numbers after that are the orderings created by you and each of your siblings."
+  },
+  "OutputSection": {
+    "html": "<p>For each ordering provided by you or one of your siblings,print the score of that ordering.</p>",
+    "text": "For each ordering provided by you or one of your siblings, print the score of that ordering."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\n4 3 1 5 2\n1 4 5 2 3\n5 2 1 3 4\n4 2 3 5 1\n2 5 3 4 1",
+      "output": "3\n2\n3\n2"
+    },
+    {
+      "input": "10 6\n1 2 3 4 5 6 7 8 9 10\n8 4 5 7 1 6 10 3 9 2\n6 1 9 7 3 4 2 8 5 10\n1 2 3 7 8 9 10 5 4 6\n9 1 4 5 2 7 8 10 6 3\n6 7 4 1 10 5 8 2 9 3",
+      "output": "4\n5\n7\n6\n4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.1",
+    "difficultyLabel": "Hard",
+    "source": "CodePSU 2017 Advanced",
+    "fastest": "0.01",
+    "shortest": "294",
+    "fullSolves": "9",
+    "ratio": "31%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "29"
+    ]
+  }
+}

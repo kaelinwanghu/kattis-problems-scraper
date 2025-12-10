@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/alienmicrowave",
+  "ProblemTitle": "Alien Microwave",
+  "ProblemSlug": "alienmicrowave",
+  "ProblemDescription": "A standard microwave is operated by entering the cooking time as a string in the form of hhmmss, where hh, mm, and ss are two-digit integers less than 24, 60, and 60, respectively. Leading zeros in the string hhmmss are omitted. For example, the cooking time of 3 minutes is entered as 300, though 0300 or 00300 is also accepted. When any of hh, mm, or ss exceeds the limit, the microwave will not accept it as a valid cooking time and gives an error. For example, 75 is not accepted, nor is 240000. Note that for the purpose of this problem, we assume that zero seconds of cooking time (represented by a sequence of zero or more 0’s) is valid. Sometimes, one might make a mistake by omitting a digit while entering the cooking time. For example, while entering 1030 (10 minutes and 30 seconds), omitting the digit 3 turns the input time into 100 (1 minute) instead. Omitting the digit 1 turns it into 030 (30 seconds). In this case, omitting any of the four digits will still make the resulting string a valid cooking time. However, some other strings, while valid cooking times themselves, can become invalid when exactly one of the digits is omitted. For example, 1700 (17 minutes) becomes invalid if either of the zeros is omitted. Such strings are called Error-Prone cooking times. Now, imagine some extraterrestrial planet, on which a standard microwave is operated by a string in the form a_1a_2a_3 \\ldots a_ n, where each of a_1, a_2, …, a_ n is a two-digit non-negative integer (somehow they also use base 10) less than limits t_1, t_2, …, t_ n, respectively. The rules of valid and invalid cooking time still hold. Given limits t_1, t_2, …, t_ n, find the number of Error-Prone cooking times. Note that leading zeros don’t change the cooking time, so a time specification like 066 is the same as 66, and should not be counted twice. Also note that 0 is a legitimate cooking time. Input The first line of input contains an integer n ($1 \\le n <= 9$), which is the number of time types in the alien time scheme. Each of the next n lines contains an integer $t_ i (1 \\le t_ i \\le 100$), which is the number of partitions in the i^{th} time type in the alien scheme. Output Output a single integer, which is the number of Error-Prone cooking times without leading zeros.",
+  "ProblemDescriptionHtml": "<p>A standard microwave is operated by entering the cookingtime as a string in the form of <tt class=\"tt\">hhmmss</tt>,where <tt class=\"tt\">hh</tt>, <tt class=\"tt\">mm</tt>, and<tt class=\"tt\">ss</tt> are two-digit integers less than<span class=\"tex2jax_process\">$24$</span>, <span class=\"tex2jax_process\">$60$</span>, and <span class=\"tex2jax_process\">$60$</span>, respectively. Leading zeros inthe string <tt class=\"tt\">hhmmss</tt> are omitted. For example,the cooking time of <span class=\"tex2jax_process\">$3$</span>minutes is entered as <tt class=\"tt\">300</tt>, though<tt class=\"tt\">0300</tt> or <tt class=\"tt\">00300</tt> is alsoaccepted.</p><p>When any of <tt class=\"tt\">hh</tt>, <tt class=\"tt\">mm</tt>,or <tt class=\"tt\">ss</tt> exceeds the limit, the microwave willnot accept it as a valid cooking time and gives an error. Forexample, <tt class=\"tt\">75</tt> is not accepted, nor is<tt class=\"tt\">240000</tt>. Note that for the purpose of thisproblem, we assume that zero seconds of cooking time(represented by a sequence of zero or more <tt class=\"tt\">0</tt>’s) is valid.</p><p>Sometimes, one might make a mistake by omitting a digitwhile entering the cooking time. For example, while entering<tt class=\"tt\">1030</tt> (<span class=\"tex2jax_process\">$10$</span> minutes and <span class=\"tex2jax_process\">$30$</span> seconds), omitting the digit<tt class=\"tt\">3</tt> turns the input time into <tt class=\"tt\">100</tt> (<span class=\"tex2jax_process\">$1$</span> minute)instead. Omitting the digit <tt class=\"tt\">1</tt> turns it into<tt class=\"tt\">030</tt> (<span class=\"tex2jax_process\">$30$</span> seconds). In this case, omittingany of the four digits will still make the resulting string avalid cooking time. However, some other strings, while validcooking times themselves, can become invalid when <i class=\"it\">exactly</i> one of the digits is omitted. For example,<tt class=\"tt\">1700</tt> (<span class=\"tex2jax_process\">$17$</span> minutes) becomes invalid ifeither of the zeros is omitted. Such strings are called<em>Error-Prone</em> cooking times.</p><p>Now, imagine some extraterrestrial planet, on which astandard microwave is operated by a string in the form<span class=\"tex2jax_process\">$a_1a_2a_3 \\ldots a_ n$</span>,where each of <span class=\"tex2jax_process\">$a_1$</span>,<span class=\"tex2jax_process\">$a_2$</span>, …, <span class=\"tex2jax_process\">$a_ n$</span> is a two-digit non-negativeinteger (somehow they also use base <span class=\"tex2jax_process\">$10$</span>) less than limits <span class=\"tex2jax_process\">$t_1$</span>, <span class=\"tex2jax_process\">$t_2$</span>, …, <span class=\"tex2jax_process\">$t_ n$</span>, respectively. The rules ofvalid and invalid cooking time still hold.</p><p>Given limits <span class=\"tex2jax_process\">$t_1$</span>,<span class=\"tex2jax_process\">$t_2$</span>, …, <span class=\"tex2jax_process\">$t_ n$</span>, find the number of<em>Error-Prone</em> cooking times. Note that leading zerosdon’t change the cooking time, so a time specification like<tt class=\"tt\">066</tt> is the same as <tt class=\"tt\">66</tt>,and should not be counted twice. Also note that <span class=\"tex2jax_process\">$0$</span> is a legitimate cooking time.</p><p><br></p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\leq 9$</span>), which is the number of time types in thealien time scheme.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains an integer <span class=\"tex2jax_process\">$t_i$</span> (<span class=\"tex2jax_process\">$1 \\le t_ i \\le100$</span>), which is the number of partitions in the<span class=\"tex2jax_process\">$i^{th}$</span> time type in thealien scheme.</p><h2>Output</h2><p>Output a single integer, which is the number of<em>Error-Prone</em> cooking times without leading zeros.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\leq 9$</span>), which is the number of time types in thealien time scheme.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains an integer <span class=\"tex2jax_process\">$t_i$</span> (<span class=\"tex2jax_process\">$1 \\le t_ i \\le100$</span>), which is the number of partitions in the<span class=\"tex2jax_process\">$i^{th}$</span> time type in thealien scheme.</p>",
+    "text": "The first line of input contains an integer n ($1 \\le n <= 9$), which is the number of time types in the alien time scheme. Each of the next n lines contains an integer $t_ i (1 \\le t_ i \\le 100$), which is the number of partitions in the i^{th} time type in the alien scheme."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the number of<em>Error-Prone</em> cooking times without leading zeros.</p>",
+    "text": "Output a single integer, which is the number of Error-Prone cooking times without leading zeros."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n24\n60\n60",
+      "output": "51840"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "source": "2021 ICPC North America Division Championships",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "317",
+    "fullSolves": "115",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "171"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/desertstrike",
+  "ProblemTitle": "Desert Strike",
+  "ProblemSlug": "desertstrike",
+  "ProblemDescription": "Illustration of sample 1, where K = 5 and W = 12. Maru and Byun love playing the real time strategy game Desert Strike, where they first assemble a little army in a confined area, then unleash the troops and watch them battle it out in the open field. They soon realized that space runs out quickly because each troop takes up 1 unit of space. Strategically it is important to know the exact size of the confined area in order to come up with an optimal budget and army composition, etc. The shape of the confined area looks like a rotated square rasterized naively. Suppose the bottom edge of the square has slope \\frac{2}{K}, and its length in the x-axis is W, the rasterization process is as follows: Starting from $(0, 0)$, draw a line to the right with length \\lceil {K/2}\\rceil , draw a line up with length 1, draw a line to the right with length $\\lfloor {K/2}\\rfloor $, and finally another line up with length 1. This creates a jagged line starting from (0, 0) and ends at (K, 2) i.e. the slope is \\frac{2}{K}. Repeat this process starting from (K, 2). Stop immediately when the coordinate $(W, \\lfloor W\\frac{2}{K}\\rfloor )$ is reached! I.e., no part of any line segment should have coordinate $(X, Y) s.t. X > W or Y>\\lfloor W\\frac{2}{K}\\rfloor $. This completes one edge of the rotated square. As with regular squares, duplicate one edge 3 times, rotating by 90 degrees each time and attach them from end to end, this completes the square. This is one possible way to rasterize a rotated square, and although it’s not a particularly good one, it creates an interesting shape for an area to assemble an army. Can you help Maru and Byun figure out the area of this shape? Input The first line of input contains the integers 2 \\le K \\le 10^9, and 1 \\le W \\le 10^9. Output Output should contain the integer area of the shape. Since this number can be very large, output the number modulo 10^9 + 9.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/desertstrike/file/statement/en/img-0001.png\" alt=\"/problems/desertstrike/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Illustration of sample 1, where <span class=\"tex2jax_process\">$K = 5$</span> and <span class=\"tex2jax_process\">$W = 12$</span>.</div></div><p>Maru and Byun love playing the real time strategy gameDesert Strike, where they first assemble a little army in aconfined area, then unleash the troops and watch them battle itout in the open field.</p><p>They soon realized that space runs out quickly because eachtroop takes up <span class=\"tex2jax_process\">$1$</span> unit ofspace. Strategically it is important to know the exact size ofthe confined area in order to come up with an optimal budgetand army composition, etc.</p><p>The shape of the confined area looks like a rotated squarerasterized naively.</p><p>Suppose the bottom edge of the square has slope <span class=\"tex2jax_process\">$\\frac{2}{K}$</span>, and its length in thex-axis is <span class=\"tex2jax_process\">$W$</span>, therasterization process is as follows:</p><ol class=\"enumerate\"><li><p>Starting from <span class=\"tex2jax_process\">$(0,0)$</span>, draw a line to the right with length<span class=\"tex2jax_process\">$\\lceil {K/2}\\rceil $</span>,draw a line up with length 1, draw a line to the right withlength <span class=\"tex2jax_process\">$\\lfloor {K/2}\\rfloor$</span>, and finally another line up with length 1. Thiscreates a jagged line starting from <span class=\"tex2jax_process\">$(0, 0)$</span> and ends at <span class=\"tex2jax_process\">$(K, 2)$</span> i.e. the slope is<span class=\"tex2jax_process\">$\\frac{2}{K}$</span>.</p></li><li><p>Repeat this process starting from <span class=\"tex2jax_process\">$(K, 2)$</span>.</p></li><li><p>Stop immediately when the coordinate <span class=\"tex2jax_process\">$(W, \\lfloor W\\frac{2}{K}\\rfloor)$</span> is reached! I.e., no part of any line segmentshould have coordinate <span class=\"tex2jax_process\">$(X,Y)$</span> s.t. <span class=\"tex2jax_process\">$X &gt;W$</span> or <span class=\"tex2jax_process\">$Y&gt;\\lfloorW\\frac{2}{K}\\rfloor $</span>.</p></li><li><p>This completes one edge of the rotated square.</p></li><li><p>As with regular squares, duplicate one edge 3 times,rotating by 90 degrees each time and attach them from endto end, this completes the square.</p></li></ol><p>This is one possible way to rasterize a rotated square, andalthough it’s not a particularly good one, it creates aninteresting shape for an area to assemble an army.</p><p>Can you help Maru and Byun figure out the area of thisshape?</p><h2>Input</h2><p>The first line of input contains the integers <span class=\"tex2jax_process\">$2 \\le K \\le 10^9$</span>, and <span class=\"tex2jax_process\">$1 \\le W \\le 10^9$</span>.</p><h2>Output</h2><p>Output should contain the integer area of the shape. Sincethis number can be very large, output the number modulo<span class=\"tex2jax_process\">$10^9 + 9$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integers <span class=\"tex2jax_process\">$2 \\le K \\le 10^9$</span>, and <span class=\"tex2jax_process\">$1 \\le W \\le 10^9$</span>.</p>",
+    "text": "The first line of input contains the integers 2 \\le K \\le 10^9, and 1 \\le W \\le 10^9."
+  },
+  "OutputSection": {
+    "html": "<p>Output should contain the integer area of the shape. Sincethis number can be very large, output the number modulo<span class=\"tex2jax_process\">$10^9 + 9$</span>.</p>",
+    "text": "Output should contain the integer area of the shape. Since this number can be very large, output the number modulo 10^9 + 9."
+  },
+  "SampleIO": [
+    {
+      "input": "5 12",
+      "output": "168"
+    },
+    {
+      "input": "5 10",
+      "output": "140"
+    },
+    {
+      "input": "5 4",
+      "output": "21"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Anthony Han"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "195",
+    "fullSolves": "41",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

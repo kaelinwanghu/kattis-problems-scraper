@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/countingstaircases",
+  "ProblemTitle": "Counting Staircases",
+  "ProblemSlug": "countingstaircases",
+  "ProblemDescription": "Umi’s Flags Umi Matsuzaki is raising signal flags to wish sailors good luck. She has N flags with different heights. Her N flags are represented by distinct integers $a_1, a_2, a_3, \\dotsc , a_N, where a_i$ corresponds to the height of the ith flag. Umi realizes that her signal flags are especially easy to see when they form patterns known as “staircases.” Umi knows a special width M. Then, define a “staircase” as a sequence of 2M-1 flags such that the first M flag heights form an increasing sequence and the last M flag heights form a decreasing sequence. Formally, a staircase is a sequence of 2M - 1 flags whose heights are $b_1, b_2, \\dotsc , b_{2m-1}, where b_1 < b_2 < \\dotsc < b_m and b_m > b_{m+1} > b_{m+2} \\dotsc > b_{2m-1}$. Umi can rearrange her N flags in any order. She notices that there may be groups of consecutive 2M -1 flags in her ordering that form staircases. Compute the maximum number of staircases possible after considering all rearrangements of her N flags. Also, give an ordering of Umi’s flags that produces this maximum number of staircases. Input The first line of input contain two space-separated integers $N \\: (3 <= N <= 200\\, 000), the number of flags Umi owns, and M \\: (2 <= M <= \\lceil \\frac{N}{2} \\rceil )$, denoting that a staircase must consist of 2M - 1 flags. The second line of input contains N space-separated integers $a_1, a_2, a_3, \\dotsc , a_N where -10^5 <= a_i <= 10^5$. Each a_i represents the height of the i-th flag, and all a_i are distinct. Output The first line of output should contain the maximum amount of staircases possible in an ordering of Umi’s N flags. The second line of output should contain N space-separated integers, where the i-th integer corresponds to the height of the i-th flag in an optimal ordering of Umi’s flags. If there are multiple optimal orderings, you may output any such ordering.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/countingstaircases/file/statement/en/img-0001.jpg\" alt=\"/problems/countingstaircases/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Umi’s Flags</div></div><p>Umi Matsuzaki is raising signal flags to wish sailors goodluck. She has <span class=\"tex2jax_process\">$N$</span> flagswith different heights. Her <span class=\"tex2jax_process\">$N$</span> flags are represented by distinctintegers <span class=\"tex2jax_process\">$a_1, a_2, a_3, \\dotsc ,a_N$</span>, where <span class=\"tex2jax_process\">$a_i$</span>corresponds to the height of the <span class=\"tex2jax_process\">$i$</span>th flag.</p><p>Umi realizes that her signal flags are especially easy tosee when they form patterns known as “staircases.” Umi knows aspecial width <span class=\"tex2jax_process\">$M$</span>. Then,define a “staircase” as a sequence of <span class=\"tex2jax_process\">$2M-1$</span> flags such that the first<span class=\"tex2jax_process\">$M$</span> flag heights form anincreasing sequence and the last <span class=\"tex2jax_process\">$M$</span> flag heights form a decreasingsequence. Formally, a staircase is a sequence of <span class=\"tex2jax_process\">$2M - 1$</span> flags whose heights are<span class=\"tex2jax_process\">$b_1, b_2, \\dotsc ,b_{2m-1}$</span>, where <span class=\"tex2jax_process\">$b_1 &lt;b_2 &lt; \\dotsc &lt; b_m$</span> and <span class=\"tex2jax_process\">$b_m &gt; b_{m+1} &gt; b_{m+2} \\dotsc &gt;b_{2m-1}$</span>.</p><p>Umi can rearrange her <span class=\"tex2jax_process\">$N$</span> flags in any order. She noticesthat there may be groups of consecutive <span class=\"tex2jax_process\">$2M -1$</span> flags in her ordering thatform staircases. Compute the maximum number of staircasespossible after considering all rearrangements of her<span class=\"tex2jax_process\">$N$</span> flags. Also, give anordering of Umi’s flags that produces this maximum number ofstaircases.</p><h2>Input</h2><p>The first line of input contain two space-separated integers<span class=\"tex2jax_process\">$N \\: (3 \\leq N \\leq 200\\,000)$</span>, the number of flags Umi owns, and <span class=\"tex2jax_process\">$M \\: (2 \\leq M \\leq \\lceil \\frac{N}{2}\\rceil )$</span>, denoting that a staircase must consist of<span class=\"tex2jax_process\">$2M - 1$</span> flags. The secondline of input contains <span class=\"tex2jax_process\">$N$</span>space-separated integers <span class=\"tex2jax_process\">$a_1,a_2, a_3, \\dotsc , a_N$</span> where <span class=\"tex2jax_process\">$-10^5 \\leq a_i \\leq 10^5$</span>. Each<span class=\"tex2jax_process\">$a_i$</span> represents theheight of the <span class=\"tex2jax_process\">$i$</span>-th flag,and all <span class=\"tex2jax_process\">$a_i$</span> aredistinct.</p><h2>Output</h2><p>The first line of output should contain the maximum amountof staircases possible in an ordering of Umi’s <span class=\"tex2jax_process\">$N$</span> flags. The second line of outputshould contain <span class=\"tex2jax_process\">$N$</span>space-separated integers, where the <span class=\"tex2jax_process\">$i$</span>-th integer corresponds to theheight of the <span class=\"tex2jax_process\">$i$</span>-th flagin an optimal ordering of Umi’s flags. If there are multipleoptimal orderings, you may output any such ordering.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contain two space-separated integers<span class=\"tex2jax_process\">$N \\: (3 \\leq N \\leq 200\\,000)$</span>, the number of flags Umi owns, and <span class=\"tex2jax_process\">$M \\: (2 \\leq M \\leq \\lceil \\frac{N}{2}\\rceil )$</span>, denoting that a staircase must consist of<span class=\"tex2jax_process\">$2M - 1$</span> flags. The secondline of input contains <span class=\"tex2jax_process\">$N$</span>space-separated integers <span class=\"tex2jax_process\">$a_1,a_2, a_3, \\dotsc , a_N$</span> where <span class=\"tex2jax_process\">$-10^5 \\leq a_i \\leq 10^5$</span>. Each<span class=\"tex2jax_process\">$a_i$</span> represents theheight of the <span class=\"tex2jax_process\">$i$</span>-th flag,and all <span class=\"tex2jax_process\">$a_i$</span> aredistinct.</p>",
+    "text": "The first line of input contain two space-separated integers $N \\: (3 <= N <= 200\\, 000), the number of flags Umi owns, and M \\: (2 <= M <= \\lceil \\frac{N}{2} \\rceil )$, denoting that a staircase must consist of 2M - 1 flags. The second line of input contains N space-separated integers $a_1, a_2, a_3, \\dotsc , a_N where -10^5 <= a_i <= 10^5$. Each a_i represents the height of the i-th flag, and all a_i are distinct."
+  },
+  "OutputSection": {
+    "html": "<p>The first line of output should contain the maximum amountof staircases possible in an ordering of Umi’s <span class=\"tex2jax_process\">$N$</span> flags. The second line of outputshould contain <span class=\"tex2jax_process\">$N$</span>space-separated integers, where the <span class=\"tex2jax_process\">$i$</span>-th integer corresponds to theheight of the <span class=\"tex2jax_process\">$i$</span>-th flagin an optimal ordering of Umi’s flags. If there are multipleoptimal orderings, you may output any such ordering.</p>",
+    "text": "The first line of output should contain the maximum amount of staircases possible in an ordering of Umi’s N flags. The second line of output should contain N space-separated integers, where the i-th integer corresponds to the height of the i-th flag in an optimal ordering of Umi’s flags. If there are multiple optimal orderings, you may output any such ordering."
+  },
+  "SampleIO": [
+    {
+      "input": "8 2\n-5 7 1 4 -3 6 2 11",
+      "output": "3\n-5 7 1 6 -3 4 2 11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "William Zhao"
+    ],
+    "source": "CodeSprint LA 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "265",
+    "fullSolves": "75",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

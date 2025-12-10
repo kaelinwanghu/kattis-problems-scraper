@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/polyaconjecture",
+  "ProblemTitle": "Polya Conjecture",
+  "ProblemSlug": "polyaconjecture",
+  "ProblemDescription": "By Linas at the English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1869174 Thinking about solar eclipses has put Ivan in the mood to consider systems in which simple, regular behavior leads to seemingly irregular outcomes—such as simple orbital mechanics leading to seemingly irregular times and places of eclipses, or simple rules of arithmetic leading to the seemingly irregular distribution of prime numbers. Let \\Omega (n) denote the total number of prime factors of an integer n >= 1. That is, if $n = p_1^{\\alpha _1} p_2^{\\alpha _2} *s p_ k^{\\alpha _ k}$ is the prime factorization of n (where p_1, \\dots , p_ k are distinct primes), then $\\Omega (n) = \\alpha _1 + \\alpha _2 + \\dots + \\alpha _ k$. For example, \\Omega (12) = 3 since $12 = 2 * 2 * 3. Note that \\Omega (1) = 0$. Now let $\\lambda (n) = (-1)^{\\Omega (n)}, so that \\lambda (n) = 1 if n$ has an even number of prime factors, and $\\lambda (n) = -1 if n$ has an odd number of prime factors. Then define\\[ L(n) = \\sum _{k = 1}^ n \\lambda (k), \\] so L(n) is the difference between the number of k up to n with even and odd numbers of prime factors. For example, up to $n = 12$, there are five integers with an even number of prime factors (namely, 1, 4, 6, 9, and 10), and seven with an odd number of prime factors (2, 3, 5, 7, 8, 11, 12), so L(12) = 5 - 7 = -2. The Polya Conjecture stated that L(n) <= 0 for all n > 1, that is, up to any n there are always more integers with an odd number of prime factors than with an even number of prime factors. However, this conjecture turns out to be false, and was disproven in 1958, with the smallest counterexample $n = 906\\, 150\\, 257$ found in 1980. Input The input consists of a single integer d ($0 <= d <= 1000$). Output Output a single integer, the smallest n > 1 for which L(n) = -d. For this range of d values, it is guaranteed that the answer will be at most 10^6.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/polyaconjecture/file/statement/en/img-0001.png\" alt=\"/problems/polyaconjecture/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">By Linas at the English Wikipedia, CC BY-SA 3.0, <a href=\"https://commons.wikimedia.org/w/index.php?curid=1869174\">https://commons.wikimedia.org/w/index.php?curid=1869174</a></div></div><p>Thinking about solar eclipses has put Ivan in the mood toconsider systems in which simple, regular behavior leads toseemingly irregular outcomes—such as simple orbital mechanicsleading to seemingly irregular times and places of eclipses, orsimple rules of arithmetic leading to the seemingly irregulardistribution of prime numbers.</p><p>Let <span class=\"tex2jax_process\">$\\Omega (n)$</span> denotethe total number of prime factors of an integer <span class=\"tex2jax_process\">$n \\geq 1$</span>. That is, if <span class=\"tex2jax_process\">$n = p_1^{\\alpha _1} p_2^{\\alpha _2} \\cdotsp_ k^{\\alpha _ k}$</span> is the prime factorization of<span class=\"tex2jax_process\">$n$</span> (where <span class=\"tex2jax_process\">$p_1, \\dots , p_ k$</span> are distinctprimes), then <span class=\"tex2jax_process\">$\\Omega (n) =\\alpha _1 + \\alpha _2 + \\dots + \\alpha _ k$</span>. Forexample, <span class=\"tex2jax_process\">$\\Omega (12) = 3$</span>since <span class=\"tex2jax_process\">$12 = 2 \\cdot 2 \\cdot3$</span>. Note that <span class=\"tex2jax_process\">$\\Omega (1)= 0$</span>.</p><p>Now let <span class=\"tex2jax_process\">$\\lambda (n) =(-1)^{\\Omega (n)}$</span>, so that <span class=\"tex2jax_process\">$\\lambda (n) = 1$</span> if <span class=\"tex2jax_process\">$n$</span> has an even number of primefactors, and <span class=\"tex2jax_process\">$\\lambda (n) =-1$</span> if <span class=\"tex2jax_process\">$n$</span> has anodd number of prime factors. Then define</p><span class=\"tex2jax_process\">\\[ L(n) = \\sum _{k = 1}^ n \\lambda (k),\\]</span><p>so <span class=\"tex2jax_process\">$L(n)$</span> is thedifference between the number of <span class=\"tex2jax_process\">$k$</span> up to <span class=\"tex2jax_process\">$n$</span> with even and odd numbers of primefactors. For example, up to <span class=\"tex2jax_process\">$n =12$</span>, there are five integers with an even number ofprime factors (namely, <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$9$</span>, and <span class=\"tex2jax_process\">$10$</span>), and seven with an odd number ofprime factors (<span class=\"tex2jax_process\">$2$</span>,<span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$7$</span>, <span class=\"tex2jax_process\">$8$</span>, <span class=\"tex2jax_process\">$11$</span>, <span class=\"tex2jax_process\">$12$</span>), so <span class=\"tex2jax_process\">$L(12) = 5 - 7 = -2$</span>.</p><p>The Polya Conjecture stated that <span class=\"tex2jax_process\">$L(n) \\leq 0$</span> for all <span class=\"tex2jax_process\">$n &gt; 1$</span>, that is, up to any<span class=\"tex2jax_process\">$n$</span> there are always moreintegers with an odd number of prime factors than with an evennumber of prime factors. However, this conjecture turns out tobe false, and was disproven in 1958, with the smallestcounterexample <span class=\"tex2jax_process\">$n = 906\\, 150\\,257$</span> found in 1980.</p><h2>Input</h2><p>The input consists of a single integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\leq d \\leq 1000$</span>).</p><h2>Output</h2><p>Output a single integer, the smallest <span class=\"tex2jax_process\">$n &gt; 1$</span> for which <span class=\"tex2jax_process\">$L(n) = -d$</span>. For this range of<span class=\"tex2jax_process\">$d$</span> values, it isguaranteed that the answer will be at most <span class=\"tex2jax_process\">$10^6$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\leq d \\leq 1000$</span>).</p>",
+    "text": "The input consists of a single integer d ($0 <= d <= 1000$)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the smallest <span class=\"tex2jax_process\">$n &gt; 1$</span> for which <span class=\"tex2jax_process\">$L(n) = -d$</span>. For this range of<span class=\"tex2jax_process\">$d$</span> values, it isguaranteed that the answer will be at most <span class=\"tex2jax_process\">$10^6$</span>.</p>",
+    "text": "Output a single integer, the smallest n > 1 for which L(n) = -d. For this range of d values, it is guaranteed that the answer will be at most 10^6."
+  },
+  "SampleIO": [
+    {
+      "input": "1",
+      "output": "3"
+    },
+    {
+      "input": "2",
+      "output": "8"
+    },
+    {
+      "input": "12",
+      "output": "176"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "Hendrix College Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "705",
+    "fullSolves": "4",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

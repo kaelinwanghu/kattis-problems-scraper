@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/mandelbrot",
+  "ProblemTitle": "Mandelbrot",
+  "ProblemSlug": "mandelbrot",
+  "ProblemDescription": "Born in Warsaw, Benoît Mandelbrot (1924–2010) is considered the father of fractal geometry. He studied mathematical processes that described self-similar and natural shapes known as fractals. Perhaps his most well-known contribution is the Mandelbrot set, which is pictured below (the set contains the black points): The Mandelbrot set is typically drawn on the complex plane, a 2-dimensional plane representing all complex numbers. The horizontal axis represents the real portion of the number, and the vertical axis represents the imaginary portion. A complex number c = x + yi (at position (x,y) on the complex plane) is not in the Mandelbrot set if the following sequence diverges:\\[ z_{n+1} \\leftarrow z_ n^2 + c \\] beginning with z_0=0. That is, $\\lim _{n\\rightarrow \\infty } |z_ n| = \\infty $. If the sequence does not diverge, then c is in the set. Recall the following facts about imaginary numbers and their arithmetic:\\[ i = \\sqrt {-1}, \\quad i^2 = -1, \\quad (x + yi)^2 = x^2 - y^2 + 2xyi, \\quad |x+yi| = \\sqrt {x^2 + y^2} \\] where x and y are real numbers, and |* | is known as the modulus of a complex number (in the complex plane, the modulus of x+yi is equal to the straight-line distance from the origin to the the point (x, y)). Write a program which determines if the sequence z_ n diverges for a given value c within a fixed number of iterations. That is, is c in the Mandelbrot set or not? To detect divergence, just check to see if |z_ n| > 2 for any z_ n that we compute – if this happens, the sequence is guaranteed to diverge. Input There are up to 15 test cases, one per line, up to end of file. Each test case is described by a single line containing three numbers: two real numbers $-3 <= x, y <= 3, and an integer 0 <= r <= 10\\, 000$. Each real number has at most 4 digits after the decimal point. The value of c for this case is x + yi, and r is the maximum number of iterations to compute. Output For each case, display the case number followed by whether the given c is in the Mandelbrot set, using IN or OUT.",
+  "ProblemDescriptionHtml": "<p>Born in Warsaw, Benoît Mandelbrot (1924–2010) is consideredthe father of fractal geometry. He studied mathematicalprocesses that described self-similar and natural shapes knownas fractals. Perhaps his most well-known contribution is theMandelbrot set, which is pictured below (the set contains theblack points):</p><center><img src=\"/problems/mandelbrot/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{mandelbrot}\" style=\"width:30.00%\"></center><p>The Mandelbrot set is typically drawn on the complex plane,a 2-dimensional plane representing all complex numbers. Thehorizontal axis represents the real portion of the number, andthe vertical axis represents the imaginary portion. A complexnumber <span class=\"tex2jax_process\">$c = x + yi$</span> (atposition <span class=\"tex2jax_process\">$(x,y)$</span> on thecomplex plane) is <em>not</em> in the Mandelbrot set if thefollowing sequence diverges:</p><span class=\"tex2jax_process\">\\[ z_{n+1} \\leftarrow z_ n^2 + c \\]</span><p>beginning with <span class=\"tex2jax_process\">$z_0=0$</span>.That is, <span class=\"tex2jax_process\">$\\lim _{n\\rightarrow\\infty } |z_ n| = \\infty $</span>. If the sequence does notdiverge, then <span class=\"tex2jax_process\">$c$</span> is inthe set.</p><p>Recall the following facts about imaginary numbers and theirarithmetic:</p><span class=\"tex2jax_process\">\\[ i = \\sqrt {-1},\\quad i^2 = -1, \\quad (x + yi)^2 = x^2 - y^2 + 2xyi, \\quad|x+yi| = \\sqrt {x^2 + y^2} \\]</span><p>where <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> are real numbers, and<span class=\"tex2jax_process\">$|\\cdot |$</span> is known as the<em>modulus</em> of a complex number (in the complex plane, themodulus of <span class=\"tex2jax_process\">$x+yi$</span> is equalto the straight-line distance from the origin to the the point<span class=\"tex2jax_process\">$(x, y)$</span>).</p><p>Write a program which determines if the sequence<span class=\"tex2jax_process\">$z_ n$</span> diverges for agiven value <span class=\"tex2jax_process\">$c$</span> within afixed number of iterations. That is, is <span class=\"tex2jax_process\">$c$</span> in the Mandelbrot set or not? Todetect divergence, just check to see if <span class=\"tex2jax_process\">$|z_ n| &gt; 2$</span> for any <span class=\"tex2jax_process\">$z_ n$</span> that we compute – if thishappens, the sequence is guaranteed to diverge.</p><h2>Input</h2><p>There are up to <span class=\"tex2jax_process\">$15$</span>test cases, one per line, up to end of file. Each test case isdescribed by a single line containing three numbers: two realnumbers <span class=\"tex2jax_process\">$-3 \\leq x, y \\leq3$</span>, and an integer <span class=\"tex2jax_process\">$0 \\leqr \\leq 10\\, 000$</span>. Each real number has at most<span class=\"tex2jax_process\">$4$</span> digits after thedecimal point. The value of <span class=\"tex2jax_process\">$c$</span> for this case is <span class=\"tex2jax_process\">$x + yi$</span>, and <span class=\"tex2jax_process\">$r$</span> is the maximum number ofiterations to compute.</p><h2>Output</h2><p>For each case, display the case number followed by whetherthe given <span class=\"tex2jax_process\">$c$</span> is in theMandelbrot set, using <tt class=\"tt\">IN</tt> or <tt class=\"tt\">OUT</tt>.</p>",
+  "InputSection": {
+    "html": "<p>There are up to <span class=\"tex2jax_process\">$15$</span>test cases, one per line, up to end of file. Each test case isdescribed by a single line containing three numbers: two realnumbers <span class=\"tex2jax_process\">$-3 \\leq x, y \\leq3$</span>, and an integer <span class=\"tex2jax_process\">$0 \\leqr \\leq 10\\, 000$</span>. Each real number has at most<span class=\"tex2jax_process\">$4$</span> digits after thedecimal point. The value of <span class=\"tex2jax_process\">$c$</span> for this case is <span class=\"tex2jax_process\">$x + yi$</span>, and <span class=\"tex2jax_process\">$r$</span> is the maximum number ofiterations to compute.</p>",
+    "text": "There are up to 15 test cases, one per line, up to end of file. Each test case is described by a single line containing three numbers: two real numbers $-3 <= x, y <= 3, and an integer 0 <= r <= 10\\, 000$. Each real number has at most 4 digits after the decimal point. The value of c for this case is x + yi, and r is the maximum number of iterations to compute."
+  },
+  "OutputSection": {
+    "html": "<p>For each case, display the case number followed by whetherthe given <span class=\"tex2jax_process\">$c$</span> is in theMandelbrot set, using <tt class=\"tt\">IN</tt> or <tt class=\"tt\">OUT</tt>.</p>",
+    "text": "For each case, display the case number followed by whether the given c is in the Mandelbrot set, using IN or OUT."
+  },
+  "SampleIO": [
+    {
+      "input": "0 0 100\n1.264 -1.109 100\n1.264 -1.109 10\n1.264 -1.109 1\n-2.914 -1.783 200\n0.124 0.369 200",
+      "output": "Case 1: IN\nCase 2: OUT\nCase 3: OUT\nCase 4: IN\nCase 5: OUT\nCase 6: IN"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "International Collegiate Programming Contest (ACM-ICPC) Dress Rehearsal 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "103",
+    "fullSolves": "1069",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

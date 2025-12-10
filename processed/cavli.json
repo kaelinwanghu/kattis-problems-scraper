@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/cavli",
+  "ProblemTitle": "Cavli",
+  "ProblemSlug": "cavli",
+  "ProblemDescription": "Mirko found a wooden board and N nails in his attic. Mirko hammered the nails into the board as fast as possible. The board can be modeled by a coordinate plane and the nails as points in it. No two nails have the same x- or the same y-coordinate. In order to keep having fun, Mirko stole his sister’s elastic hair band, spread it over all nails and then let go. The elastic, naturally, tightened around the nails. Mirko then repeats these steps while there are at least three nails in the board: Write down the area of the shape enclosed by the hair band. Picks the leftmost, rightmost, topmost or bottommost nail in the board. Remove the chosen nail from the board; the elastic tightens again around the remaining nails. Write a program that calculates the numbers written in step 1 of each iteration, if we know the nail Mirko picks in step 2 of each iteration. Input The first line contains the integer N $(3 <= N <= 300\\, 000)$, the number of nails. Each of the following N lines contains two integers separated by a space, the coordinates of a nail. All coordinates will be between 1 and 1\\, 000\\, 000\\, 000. No two nails will share the same x- or y-coordinate. The next line contains N-2 letters ’L’, ’R’, ’U’ or ’D’. The letters represent the nails Mirko picked in order: ’L’ for the leftmost nail (smallest x-coordinate), ’R’ for the rightmost nail (largest x-coordinate), ’U’ for the topmost nail (largest y-coordinate), ’D’ for the bottommost nail (smallest y-coordinate). Output Output N-2 numbers, each on a separate line. The numbers are, in order, the areas that Mirko wrote down. Output numbers with one digit after the decimal point.",
+  "ProblemDescriptionHtml": "<p>Mirko found a wooden board and <span class=\"tex2jax_process\">$N$</span> nails in his attic. Mirko hammeredthe nails into the board as fast as possible. The board can bemodeled by a coordinate plane and the nails as points in it. Notwo nails have the same <span class=\"tex2jax_process\">$x$</span>- or the same <span class=\"tex2jax_process\">$y$</span>-coordinate.</p><p>In order to keep having fun, Mirko stole his sister’selastic hair band, spread it over all nails and then let go.The elastic, naturally, tightened around the nails.</p><p>Mirko then repeats these steps while there are at leastthree nails in the board:</p><ol class=\"enumerate\"><li><p>Write down the area of the shape enclosed by the hairband.</p></li><li><p>Picks the leftmost, rightmost, topmost or bottommostnail in the board.</p></li><li><p>Remove the chosen nail from the board; the elastictightens again around the remaining nails.</p></li></ol><p>Write a program that calculates the numbers written in step1 of each iteration, if we know the nail Mirko picks in step 2of each iteration.</p><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(3\\leq N \\leq 300\\, 000)$</span>, the number of nails.</p><p>Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains two integersseparated by a space, the coordinates of a nail. Allcoordinates will be between 1 and <span class=\"tex2jax_process\">$1\\, 000\\, 000\\, 000$</span>. No two nailswill share the same <span class=\"tex2jax_process\">$x$</span>-or <span class=\"tex2jax_process\">$y$</span>-coordinate. Thenext line contains <span class=\"tex2jax_process\">$N-2$</span>letters ’<tt class=\"ttfamily\">L</tt>’, ’<tt class=\"ttfamily\">R</tt>’, ’<tt class=\"ttfamily\">U</tt>’ or’<tt class=\"ttfamily\">D</tt>’. The letters represent the nailsMirko picked in order:</p><ul class=\"itemize\"><li><p>’<tt class=\"ttfamily\">L</tt>’ for the leftmost nail(smallest <span class=\"tex2jax_process\">$x$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">R</tt>’ for the rightmost nail(largest <span class=\"tex2jax_process\">$x$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">U</tt>’ for the topmost nail(largest <span class=\"tex2jax_process\">$y$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">D</tt>’ for the bottommost nail(smallest <span class=\"tex2jax_process\">$y$</span>-coordinate).</p></li></ul><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N-2$</span> numbers,each on a separate line. The numbers are, in order, the areasthat Mirko wrote down. Output numbers with one digit after thedecimal point.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(3\\leq N \\leq 300\\, 000)$</span>, the number of nails.</p><p>Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains two integersseparated by a space, the coordinates of a nail. Allcoordinates will be between 1 and <span class=\"tex2jax_process\">$1\\, 000\\, 000\\, 000$</span>. No two nailswill share the same <span class=\"tex2jax_process\">$x$</span>-or <span class=\"tex2jax_process\">$y$</span>-coordinate. Thenext line contains <span class=\"tex2jax_process\">$N-2$</span>letters ’<tt class=\"ttfamily\">L</tt>’, ’<tt class=\"ttfamily\">R</tt>’, ’<tt class=\"ttfamily\">U</tt>’ or’<tt class=\"ttfamily\">D</tt>’. The letters represent the nailsMirko picked in order:</p><ul class=\"itemize\"><li><p>’<tt class=\"ttfamily\">L</tt>’ for the leftmost nail(smallest <span class=\"tex2jax_process\">$x$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">R</tt>’ for the rightmost nail(largest <span class=\"tex2jax_process\">$x$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">U</tt>’ for the topmost nail(largest <span class=\"tex2jax_process\">$y$</span>-coordinate),</p></li><li><p>’<tt class=\"ttfamily\">D</tt>’ for the bottommost nail(smallest <span class=\"tex2jax_process\">$y$</span>-coordinate).</p></li></ul>",
+    "text": "The first line contains the integer N $(3 <= N <= 300\\, 000), the number of nails. Each of the following N$ lines contains two integers separated by a space, the coordinates of a nail. All coordinates will be between 1 and 1\\, 000\\, 000\\, 000. No two nails will share the same x- or y-coordinate. The next line contains N-2 letters ’L’, ’R’, ’U’ or ’D’. The letters represent the nails Mirko picked in order: ’L’ for the leftmost nail (smallest x-coordinate), ’R’ for the rightmost nail (largest x-coordinate), ’U’ for the topmost nail (largest y-coordinate), ’D’ for the bottommost nail (smallest y-coordinate)."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N-2$</span> numbers,each on a separate line. The numbers are, in order, the areasthat Mirko wrote down. Output numbers with one digit after thedecimal point.</p>",
+    "text": "Output N-2 numbers, each on a separate line. The numbers are, in order, the areas that Mirko wrote down. Output numbers with one digit after the decimal point."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 4\n2 2\n4 1\n3 5\n5 3\nLUR",
+      "output": "9.0\n6.5\n2.5"
+    },
+    {
+      "input": "8\n1 6\n2 4\n3 1\n4 2\n5 7\n6 5\n7 9\n8 3\nURDLUU",
+      "output": "34.0\n24.0\n16.5\n14.0\n9.5\n5.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.3",
+    "difficultyLabel": "Hard",
+    "source": "Croatian Open Competition in Informatics 2008/2009, contest #2",
+    "fastest": "0.19",
+    "shortest": "2899",
+    "fullSolves": "17",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "28"
+    ]
+  }
+}

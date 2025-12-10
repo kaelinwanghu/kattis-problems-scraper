@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/traderoutes",
+  "ProblemTitle": "Trade Routes",
+  "ProblemSlug": "traderoutes",
+  "ProblemDescription": "All roads lead to Rome. In this case, we mean every road in the road network in the Roman Empire can be travelled in only one direction. Each city that is not Rome has exactly one road that leaves it and by following these roads, you will always end up in Rome. Each city, including Rome itself, may create a trade route to Rome which brings Rome some value. These values are all distinct. Each city does not want to be too congested with traders so they constrain the number of trade routes that the city can be a part of. We say that a city is part of a trade route if it is contained in the unique path from the city that created the trade route and Rome. A city is a part of its own trade route. Given the city constraints, determine the maximum value that can be brought to Rome by choosing a subset of cities to create trade routes. Input The first line of input contains a single integer N (2 <= N <= 300\\, 000), which is the number of cities. The cities are numbered 1 to N. Rome is city number 1. The next line contains N-1 integers p_2, p_3, \\ldots , p_{N} (1 <= p_ i < i), where p_ i is the city you reach by following the single road out of city i. The next line contains N integers b_1, b_2, \\ldots , b_{N} (0 <= b_ i <= N), where b_ i is the maximum number of trade routes that city i can be a part of. The next line contains N distinct integers v_1, v_2, \\ldots , v_ N (0 <= v_ i <= 10^9), which is the value brought to Rome if city i creates a trade route. Output First display the maximum possible value Rome can receive from any valid subset of chosen trade routes. Next display T, the number of trade routes created, then display the T cities, in increasing order, that were selected. If there are multiple possible solutions, display any of them.",
+  "ProblemDescriptionHtml": "<p>All roads lead to Rome. In this case, we mean every road inthe road network in the Roman Empire can be travelled in onlyone direction. Each city that is not Rome has exactly one roadthat leaves it and by following these roads, you will alwaysend up in Rome.</p><p>Each city, including Rome itself, may create a trade routeto Rome which brings Rome some value. These values are alldistinct. Each city does not want to be too congested withtraders so they constrain the number of trade routes that thecity can be a part of.</p><p>We say that a city is part of a trade route if it iscontained in the unique path from the city that created thetrade route and Rome. A city is a part of its own traderoute.</p><p>Given the city constraints, determine the maximum value thatcan be brought to Rome by choosing a subset of cities to createtrade routes.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 300\\, 000$</span>), which isthe number of cities. The cities are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. Rome is city number <span class=\"tex2jax_process\">$1$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$N-1$</span> integers <span class=\"tex2jax_process\">$p_2, p_3, \\ldots , p_{N}$</span>(<span class=\"tex2jax_process\">$1 \\leq p_ i &lt; i$</span>),where <span class=\"tex2jax_process\">$p_ i$</span> is the cityyou reach by following the single road out of city <span class=\"tex2jax_process\">$i$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_{N}$</span>(<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq N$</span>),where <span class=\"tex2jax_process\">$b_ i$</span> is themaximum number of trade routes that city <span class=\"tex2jax_process\">$i$</span> can be a part of.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> distinct integers <span class=\"tex2jax_process\">$v_1, v_2, \\ldots , v_ N$</span>(<span class=\"tex2jax_process\">$0 \\leq v_ i \\leq 10^9$</span>),which is the value brought to Rome if city <span class=\"tex2jax_process\">$i$</span> creates a trade route.</p><h2>Output</h2><p>First display the maximum possible value Rome can receivefrom any valid subset of chosen trade routes. Next display<span class=\"tex2jax_process\">$T$</span>, the number of traderoutes created, then display the <span class=\"tex2jax_process\">$T$</span> cities, in increasing order, thatwere selected.</p><p>If there are multiple possible solutions, display any ofthem.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 300\\, 000$</span>), which isthe number of cities. The cities are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. Rome is city number <span class=\"tex2jax_process\">$1$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$N-1$</span> integers <span class=\"tex2jax_process\">$p_2, p_3, \\ldots , p_{N}$</span>(<span class=\"tex2jax_process\">$1 \\leq p_ i &lt; i$</span>),where <span class=\"tex2jax_process\">$p_ i$</span> is the cityyou reach by following the single road out of city <span class=\"tex2jax_process\">$i$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_{N}$</span>(<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq N$</span>),where <span class=\"tex2jax_process\">$b_ i$</span> is themaximum number of trade routes that city <span class=\"tex2jax_process\">$i$</span> can be a part of.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> distinct integers <span class=\"tex2jax_process\">$v_1, v_2, \\ldots , v_ N$</span>(<span class=\"tex2jax_process\">$0 \\leq v_ i \\leq 10^9$</span>),which is the value brought to Rome if city <span class=\"tex2jax_process\">$i$</span> creates a trade route.</p>",
+    "text": "The first line of input contains a single integer N (2 <= N <= 300\\, 000), which is the number of cities. The cities are numbered 1 to N. Rome is city number 1. The next line contains N-1 integers p_2, p_3, \\ldots , p_{N} (1 <= p_ i < i), where p_ i is the city you reach by following the single road out of city i. The next line contains N integers b_1, b_2, \\ldots , b_{N} (0 <= b_ i <= N), where b_ i is the maximum number of trade routes that city i can be a part of. The next line contains N distinct integers v_1, v_2, \\ldots , v_ N (0 <= v_ i <= 10^9), which is the value brought to Rome if city i creates a trade route."
+  },
+  "OutputSection": {
+    "html": "<p>First display the maximum possible value Rome can receivefrom any valid subset of chosen trade routes. Next display<span class=\"tex2jax_process\">$T$</span>, the number of traderoutes created, then display the <span class=\"tex2jax_process\">$T$</span> cities, in increasing order, thatwere selected.</p><p>If there are multiple possible solutions, display any ofthem.</p>",
+    "text": "First display the maximum possible value Rome can receive from any valid subset of chosen trade routes. Next display T, the number of trade routes created, then display the T cities, in increasing order, that were selected. If there are multiple possible solutions, display any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n1 1 2 2 3 3\n2 1 2 1 1 1 1\n6 5 3 8 4 7 1",
+      "output": "15\n2 4 6"
+    },
+    {
+      "input": "9\n1 1 2 3 3 4 4 4\n4 4 2 4 1 0 1 1 1\n100 30 10 0 50 200 12 15 13",
+      "output": "195\n4 1 2 5 8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.17",
+    "shortest": "628",
+    "fullSolves": "86",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

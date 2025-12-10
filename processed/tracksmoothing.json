@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/tracksmoothing",
+  "ProblemTitle": "Track Smoothing",
+  "ProblemSlug": "tracksmoothing",
+  "ProblemDescription": "Bob has the task to plan a racing track of a specific length. He thought it is a great idea to just form a convex polygon that has exactly the required length. Then he was told that racing cars cannot drive such sharp corners like in his plan. He has to ensure some minimal radius for all curves in his track. Bobs loves the shape of his track, so he don’t want to change it too much. His plan is to scale the track down around the balance point of the polygon that specifies his track. Then, he wants to draw the new track with a line that has a constant distance to the scaled track. The chosen distance should be minimal distance that fulfils the given minimum radius constraint. He asks you to write a program to calculate the scale factor for a given track and minimum radius so that the resulting track has the same length as the one of his original plan. Bob made some drawings of the first test case: Figure 1: Original track and scaled down track Figure 2: Scaled down track and resulting track Input The input starts with the number of test cases t ($0 < t <= 100$). Every test case starts with a line consisting of two integers: the minimal required radius r and the number of points n of the original track polygon ($0 <= r <= 1\\, 000; 3 \\le n \\le 10\\, 000). Then n$ lines follow, where each line specifies 2D-coordinates as two integers x_ i and y_ i ($-10\\, 000 \\le x_ i, y_ i \\le 10\\, 000). (0,0)$ is the lower left corner. These are the coordinates of the original track in counterclockwise direction. You may safely assume that the area of the given polygon is non-empty. Output For each test case print out one line. If it is possible to construct a course according to the above description, output the scaling factor, “Not possible” otherwise. The factor must have a relative or absolute error smaller than 10^{-5}.",
+  "ProblemDescriptionHtml": "<p>Bob has the task to plan a racing track of a specificlength. He thought it is a great idea to just form a convexpolygon that has exactly the required length. Then he was toldthat racing cars cannot drive such sharp corners like in hisplan.</p><p>He has to ensure some minimal radius for all curves in histrack. Bobs loves the shape of his track, so he don’t want tochange it too much. His plan is to scale the track down aroundthe balance point of the polygon that specifies his track.Then, he wants to draw the new track with a line that has aconstant distance to the scaled track. The chosen distanceshould be minimal distance that fulfils the given minimumradius constraint. He asks you to write a program to calculatethe scale factor for a given track and minimum radius so thatthe resulting track has the same length as the one of hisoriginal plan.</p><p>Bob made some drawings of the first test case:</p><div class=\"figure\"><div style=\"width:225.4824pt\" class=\"minipage\"><center><img src=\"/problems/tracksmoothing/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=1.2]{scale}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Original track and scaled down track</div></center></div><div style=\"width:225.4824pt\" class=\"minipage\"><center><img src=\"/problems/tracksmoothing/file/statement/en/img-0002.png\" alt=\"\\includegraphics[scale=1.2]{dist}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 2</b>: Scaled down track and resulting track</div></center></div></div><h2>Input</h2><p>The input starts with the number of test cases <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$0&lt; t \\leq 100$</span>). Every test case starts with a lineconsisting of two integers: the minimal required radius<span class=\"tex2jax_process\">$r$</span> and the number ofpoints <span class=\"tex2jax_process\">$n$</span> of the originaltrack polygon (<span class=\"tex2jax_process\">$0 \\leq r \\leq 1\\,000$</span>; <span class=\"tex2jax_process\">$3 \\le n \\le 10\\,000$</span>). Then <span class=\"tex2jax_process\">$n$</span>lines follow, where each line specifies 2D-coordinates as twointegers <span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$-10\\, 000 \\le x_ i, y_ i \\le 10\\,000$</span>). <span class=\"tex2jax_process\">$(0,0)$</span> isthe lower left corner. These are the coordinates of theoriginal track in counterclockwise direction. You may safelyassume that the area of the given polygon is non-empty.</p><h2>Output</h2><p>For each test case print out one line. If it is possible toconstruct a course according to the above description, outputthe scaling factor, “<tt class=\"tt\">Not possible</tt>”otherwise. The factor must have a relative or absolute errorsmaller than <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with the number of test cases <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$0&lt; t \\leq 100$</span>). Every test case starts with a lineconsisting of two integers: the minimal required radius<span class=\"tex2jax_process\">$r$</span> and the number ofpoints <span class=\"tex2jax_process\">$n$</span> of the originaltrack polygon (<span class=\"tex2jax_process\">$0 \\leq r \\leq 1\\,000$</span>; <span class=\"tex2jax_process\">$3 \\le n \\le 10\\,000$</span>). Then <span class=\"tex2jax_process\">$n$</span>lines follow, where each line specifies 2D-coordinates as twointegers <span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$-10\\, 000 \\le x_ i, y_ i \\le 10\\,000$</span>). <span class=\"tex2jax_process\">$(0,0)$</span> isthe lower left corner. These are the coordinates of theoriginal track in counterclockwise direction. You may safelyassume that the area of the given polygon is non-empty.</p>",
+    "text": "The input starts with the number of test cases t ($0 < t <= 100$). Every test case starts with a line consisting of two integers: the minimal required radius r and the number of points n of the original track polygon ($0 <= r <= 1\\, 000; 3 \\le n \\le 10\\, 000). Then n$ lines follow, where each line specifies 2D-coordinates as two integers x_ i and y_ i ($-10\\, 000 \\le x_ i, y_ i \\le 10\\, 000). (0,0)$ is the lower left corner. These are the coordinates of the original track in counterclockwise direction. You may safely assume that the area of the given polygon is non-empty."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case print out one line. If it is possible toconstruct a course according to the above description, outputthe scaling factor, “<tt class=\"tt\">Not possible</tt>”otherwise. The factor must have a relative or absolute errorsmaller than <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+    "text": "For each test case print out one line. If it is possible to construct a course according to the above description, output the scaling factor, “Not possible” otherwise. The factor must have a relative or absolute error smaller than 10^{-5}."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n20 5\n10 0\n110 0\n130 20\n0 150\n0 10\n1 5\n0 0\n1 0\n2 0\n2 1\n0 1",
+      "output": "0.730494\nNot possible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.9",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Daniel Brinkers"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "179",
+    "fullSolves": "399",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

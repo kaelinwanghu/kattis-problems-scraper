@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mahjongmadness",
+  "ProblemTitle": "Mahjong Madness",
+  "ProblemSlug": "mahjongmadness",
+  "ProblemDescription": "Mahjong is an ancient game similar to poker, where players build hands of tiles to win. You are playing a very simple version of the game, where there is only one player and one “suit” of tiles. Tiles can be numbered from 1-9, and there are a total of 4 of each numbered tile, resulting in a total of 36 tiles. You win the game once you complete a hand, which consists of 14 tiles in total: 4 “sets” of tiles and a “pair” of tiles. A “pair” of tiles is any pair of the same numbered tile, and a “set” of tiles can be either 3 of the same numbered tile, or a 3-length straight of numbered tiles (1-2-3 or 6-7-8). If a tile is counted in a “set” or “pair”, it cannot be counted again in any other “set” or “pair”. No set can wrap around (8-9-1 is not a valid set). In addition, different completed hands have different scores. At the start of each game, you will be given a number x such that all tiles numbered x will be worth more points. In this game, a completed hand is worth 1 point, and each tile numbered x in your completed hand is worth 1 additional point. An incomplete hand is worth 0 points. In this version of the game, you are given a starting hand of 14 tiles out of the total 36 tiles, and you are given one turn where you must discard a tile from your hand and draw a new tile from the remaining unused tiles. Given a starting hand and the extra point tile, find the maximal expected point value after drawing and discarding a single tile. Also note that you must discard a tile even if you are dealt a winning starting hand. In the first sample input, you would output 0.863636, since if you discard the 1, you complete your hand if you draw any tile other than 1. This means that out of the 22 tiles remaining, there are 19 tiles that can complete the hand, and the resulting hand will be worth 1 point, so the expected point value after discarding the 1 would be \\frac{19}{22} = 0.863636. An example of the hand that can be formed after discarding a 1 and picking up a 9 would be $3-3-3, \\; \\; 4-5-6, \\; \\; 7-8-9, \\; \\; 9-9-9, \\; \\; 8-8$. On the other hand, if you discard the 4 or 7 tile instead and wait for the 1, your expected value is lower: $\\frac{3}{22}*3 = 0.409091$. Input The first line of input contains a single integer x that represents the extra point tile. ($1 <= x <= 9$) The second line of input contains 14 space-separated integers n_ i representing the tiles in your starting hand. ($1 <= n_ i <= 9$) Output Output one line containing a single real value representing the maximal expected point value of your starting hand. Your answer will be considered correct if it is within an absolute or relative error of 10^{-6}",
+  "ProblemDescriptionHtml": "<p>Mahjong is an ancient game similar to poker, where playersbuild hands of tiles to win. You are playing a very simpleversion of the game, where there is only one player and one“suit” of tiles. Tiles can be numbered from <span class=\"tex2jax_process\">$1-9$</span>, and there are a total of<span class=\"tex2jax_process\">$4$</span> of each numbered tile,resulting in a total of <span class=\"tex2jax_process\">$36$</span> tiles.</p><p>You win the game once you complete a hand, which consists of<span class=\"tex2jax_process\">$14$</span> tiles in total:<span class=\"tex2jax_process\">$4$</span> “sets” of tiles and a“pair” of tiles. A “pair” of tiles is any pair of the samenumbered tile, and a “set” of tiles can be either <span class=\"tex2jax_process\">$3$</span> of the same numbered tile, or a<span class=\"tex2jax_process\">$3$</span>-length straight ofnumbered tiles (<span class=\"tex2jax_process\">$1-2-3$</span> or<span class=\"tex2jax_process\">$6-7-8$</span>). If a tile iscounted in a “set” or “pair”, it cannot be counted again in anyother “set” or “pair”. No set can wrap around (<span class=\"tex2jax_process\">$8-9-1$</span> is not a valid set).</p><p>In addition, different completed hands have differentscores. At the start of each game, you will be given a number<span class=\"tex2jax_process\">$x$</span> such that all tilesnumbered <span class=\"tex2jax_process\">$x$</span> will be worthmore points. In this game, a completed hand is worth<span class=\"tex2jax_process\">$1$</span> point, and each tilenumbered <span class=\"tex2jax_process\">$x$</span> in yourcompleted hand is worth <span class=\"tex2jax_process\">$1$</span> additional point. An incompletehand is worth <span class=\"tex2jax_process\">$0$</span>points.</p><p>In this version of the game, you are given a starting handof <span class=\"tex2jax_process\">$14$</span> tiles out of thetotal <span class=\"tex2jax_process\">$36$</span> tiles, and youare given one turn where you must discard a tile from your handand draw a new tile from the remaining unused tiles. Given astarting hand and the extra point tile, find the maximalexpected point value after drawing and discarding a singletile.</p><p>Also note that you must discard a tile even if you are dealta winning starting hand.<br></p><p>In the first sample input, you would output <span class=\"tex2jax_process\">$0.863636$</span>, since if you discard the<span class=\"tex2jax_process\">$1$</span>, you complete yourhand if you draw any tile other than <span class=\"tex2jax_process\">$1$</span>. This means that out of the<span class=\"tex2jax_process\">$22$</span> tiles remaining,there are <span class=\"tex2jax_process\">$19$</span> tiles thatcan complete the hand, and the resulting hand will be worth<span class=\"tex2jax_process\">$1$</span> point, so the expectedpoint value after discarding the <span class=\"tex2jax_process\">$1$</span> would be <span class=\"tex2jax_process\">$\\frac{19}{22} = 0.863636$</span>. An exampleof the hand that can be formed after discarding a <span class=\"tex2jax_process\">$1$</span> and picking up a <span class=\"tex2jax_process\">$9$</span> would be <span class=\"tex2jax_process\">$3-3-3, \\; \\; 4-5-6, \\; \\; 7-8-9, \\; \\;9-9-9, \\; \\; 8-8$</span>. On the other hand, if you discard the<span class=\"tex2jax_process\">$4$</span> or <span class=\"tex2jax_process\">$7$</span> tile instead and wait for the<span class=\"tex2jax_process\">$1$</span>, your expected valueis lower: <span class=\"tex2jax_process\">$\\frac{3}{22}*3 =0.409091$</span>.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$x$</span> that represents theextra point tile. (<span class=\"tex2jax_process\">$1 \\leq x \\leq9$</span>)</p><p>The second line of input contains <span class=\"tex2jax_process\">$14$</span> space-separated integers<span class=\"tex2jax_process\">$n_ i$</span> representing thetiles in your starting hand. (<span class=\"tex2jax_process\">$1\\leq n_ i \\leq 9$</span>)</p><h2>Output</h2><p>Output one line containing a single real value representingthe maximal expected point value of your starting hand. Youranswer will be considered correct if it is within an absoluteor relative error of <span class=\"tex2jax_process\">$10^{-6}$</span></p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$x$</span> that represents theextra point tile. (<span class=\"tex2jax_process\">$1 \\leq x \\leq9$</span>)</p><p>The second line of input contains <span class=\"tex2jax_process\">$14$</span> space-separated integers<span class=\"tex2jax_process\">$n_ i$</span> representing thetiles in your starting hand. (<span class=\"tex2jax_process\">$1\\leq n_ i \\leq 9$</span>)</p>",
+    "text": "The first line of input contains a single integer x that represents the extra point tile. ($1 <= x <= 9) The second line of input contains 14$ space-separated integers n_ i representing the tiles in your starting hand. ($1 <= n_ i <= 9$)"
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing a single real value representingthe maximal expected point value of your starting hand. Youranswer will be considered correct if it is within an absoluteor relative error of <span class=\"tex2jax_process\">$10^{-6}$</span></p>",
+    "text": "Output one line containing a single real value representing the maximal expected point value of your starting hand. Your answer will be considered correct if it is within an absolute or relative error of 10^{-6}"
+  },
+  "SampleIO": [
+    {
+      "input": "1\n1 3 3 3 4 5 6 7 8 8 8 9 9 9",
+      "output": "0.863636"
+    },
+    {
+      "input": "3\n1 3 3 3 4 5 6 7 8 8 8 9 9 9",
+      "output": "3.500000"
+    },
+    {
+      "input": "1\n1 1 2 2 4 4 6 6 7 7 8 8 9 9",
+      "output": "0.000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bill Liu"
+    ],
+    "source": "CodeSprint LA 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "846",
+    "fullSolves": "57",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

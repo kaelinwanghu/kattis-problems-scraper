@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/islands2",
+  "ProblemTitle": "Islands",
+  "ProblemSlug": "islands2",
+  "ProblemDescription": "Picture by Anne Sheppard, cc-by Weenesia is an archipelago of perfectly circular islands in the 2D plane. Many islands have palm trees growing in them, perfectly straight up, so we can represent a tree by a 2D point and a height. We want to build a courier system in the islands, i.e., we want to be able to move any object from any land point to any other land point. It is possible to move an object within an island without restrictions. It is also possible to climb to a palm tree and throw the object to a distance proportional to the height of the palm tree (or less), and possibly in a different island. Unfortunately, this may not be enough to reach our goal, so we might want to build a tunnel between two islands. The tunnel connects two points on two islands and may cross under both the sea and other islands. Each of the two entrances of a tunnel must be at least 1 meter away from the sea to avoid flooding. Your task is to find the minimum length of a tunnel such that a courier system is possible. Input The first line contains three integers n, m, and k ($1 <= n <= 5\\, 000, 0 <= m <= 10\\, 000, 1 <= k <= 1\\, 000$), the number of islands and palm trees respectively, and the ratio between object throwing range and palm height. Each of the next n lines contains three integers x, y, and r (|x|,|y|<= 10^6, 100 <= r <= 10^6), the center and radius of an island, in centimetres. Each of the next m lines contains three integers x, y, h (|x|,|y|<= 10^6, 1 <= h <= 10^4), the center and height of a palm tree, in centimetres. No two islands intersect. Each palm tree lies strictly inside an island. No two palm trees grow in the same spot. Output Output the minimum length of a tunnel in centimetres, 0 if no tunnel is needed, or “impossible” if no such tunnel exists. Answers with an absolute or relative precision up to 10^{-6} will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/islands2/file/statement/en/img-0001.jpg\" alt=\"/problems/islands2/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:Salomons_Atoll_in_the_Chagos.jpg\">Picture</a> by Anne Sheppard, cc-by</div></div><p>Weenesia is an archipelago of perfectly circular islands inthe 2D plane. Many islands have palm trees growing in them,perfectly straight up, so we can represent a tree by a 2D pointand a height.</p><p>We want to build a courier system in the islands, i.e., wewant to be able to move any object from any land point to anyother land point. It is possible to move an object within anisland without restrictions. It is also possible to climb to apalm tree and throw the object to a distance proportional tothe height of the palm tree (or less), and possibly in adifferent island.</p><p>Unfortunately, this may not be enough to reach our goal, sowe might want to build a tunnel between two islands. The tunnelconnects two points on two islands and may cross under both thesea and other islands. Each of the two entrances of a tunnelmust be at least <span class=\"tex2jax_process\">$1$</span> meteraway from the sea to avoid flooding.</p><p>Your task is to find the minimum length of a tunnel suchthat a courier system is possible.</p><h2>Input</h2><p>The first line contains three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 5\\, 000$</span>, <span class=\"tex2jax_process\">$0\\leq m \\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq k \\leq 1\\, 000$</span>), the number of islands and palmtrees respectively, and the ratio between object throwing rangeand palm height.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$|x|,|y|\\leq 10^6$</span>, <span class=\"tex2jax_process\">$100 \\leq r \\leq 10^6$</span>), the centerand radius of an island, in centimetres. Each of the next<span class=\"tex2jax_process\">$m$</span> lines contains threeintegers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$|x|,|y|\\leq 10^6$</span>, <span class=\"tex2jax_process\">$1 \\leq h \\leq 10^4$</span>), the center andheight of a palm tree, in centimetres.</p><p>No two islands intersect. Each palm tree lies strictlyinside an island. No two palm trees grow in the same spot.</p><h2>Output</h2><p>Output the minimum length of a tunnel in centimetres,<span class=\"tex2jax_process\">$0$</span> if no tunnel isneeded, or “<tt class=\"ttfamily\">impossible</tt>” if no suchtunnel exists. Answers with an absolute or relative precisionup to <span class=\"tex2jax_process\">$10^{-6}$</span> will beaccepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 5\\, 000$</span>, <span class=\"tex2jax_process\">$0\\leq m \\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq k \\leq 1\\, 000$</span>), the number of islands and palmtrees respectively, and the ratio between object throwing rangeand palm height.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$|x|,|y|\\leq 10^6$</span>, <span class=\"tex2jax_process\">$100 \\leq r \\leq 10^6$</span>), the centerand radius of an island, in centimetres. Each of the next<span class=\"tex2jax_process\">$m$</span> lines contains threeintegers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$|x|,|y|\\leq 10^6$</span>, <span class=\"tex2jax_process\">$1 \\leq h \\leq 10^4$</span>), the center andheight of a palm tree, in centimetres.</p><p>No two islands intersect. Each palm tree lies strictlyinside an island. No two palm trees grow in the same spot.</p>",
+    "text": "The first line contains three integers n, m, and k ($1 <= n <= 5\\, 000, 0 <= m <= 10\\, 000, 1 <= k <= 1\\, 000$), the number of islands and palm trees respectively, and the ratio between object throwing range and palm height. Each of the next n lines contains three integers x, y, and r (|x|,|y|<= 10^6, 100 <= r <= 10^6), the center and radius of an island, in centimetres. Each of the next m lines contains three integers x, y, h (|x|,|y|<= 10^6, 1 <= h <= 10^4), the center and height of a palm tree, in centimetres. No two islands intersect. Each palm tree lies strictly inside an island. No two palm trees grow in the same spot."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum length of a tunnel in centimetres,<span class=\"tex2jax_process\">$0$</span> if no tunnel isneeded, or “<tt class=\"ttfamily\">impossible</tt>” if no suchtunnel exists. Answers with an absolute or relative precisionup to <span class=\"tex2jax_process\">$10^{-6}$</span> will beaccepted.</p>",
+    "text": "Output the minimum length of a tunnel in centimetres, 0 if no tunnel is needed, or “impossible” if no such tunnel exists. Answers with an absolute or relative precision up to 10^{-6} will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2 3\n0 0 400\n1000 0 400\n2000 0 400\n300 0 150\n1300 0 150",
+      "output": "1400"
+    },
+    {
+      "input": "3 2 2\n0 0 400\n1000 0 400\n2000 0 400\n300 0 100\n1300 0 100",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Marc Vinyals"
+    ],
+    "source": "KTH Challenge 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.26",
+    "shortest": "1564",
+    "fullSolves": "43",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

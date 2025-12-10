@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/lostisclosetolose",
+  "ProblemTitle": "Lost is Close to Lose",
+  "ProblemSlug": "lostisclosetolose",
+  "ProblemDescription": "Better Documents Inc. is contemplating the next generation of word processors. Now, nearly every word processor includes a Spell Checker. BDI, however, is looking forward to replacing that with a true Typo Checker. We’ve all been caught, after relying on a spell checker, by typing mistakes (“typos”) that just happen to wind up as a correctly spelled word, just not the word we intended. BDI hopes to use AI to determine when a word’s context suggests that it is out of place and probably should have been a different, but similarly spelled, word. As a first step in this process, they want to see how common such similar words really are in ordinary text. Write a program to read in paragraphs of text and to produce a list of similarly spelled words occurring in that text. For the purpose of this program, a word is any maximal string of non-whitespace characters containing at least one alphabetic character. Whitespace can be either blanks or line terminators (“\\r” or “\\n”). The core of a word is what you have left after removing any non-alphabetic characters and replacing any upper-case alphabetic characters to their lower-case equivalents. Two words are considered to be similarly spelled if the core of one word can be converted to the core of the other word by a single application of any one of the following transformations: Delete a single character. Insert a single alphabetic character. Replace a single character by a different alphabetic character. Transpose (exchange) any two adjacent characters. Input Input consists of 1 to 100 lines of text, followed by an end of input marker in the form of a line containing only the string “***”. Each line of text will contain 0 to 80 ASCII characters (not counting line terminators). Output For each word core in the text that has one or more similarly spelled words, print a line consisting of That word core A colon (“:”) followed by a blank A list of all similarly spelled word cores (with no duplicates and not containing the core to the left of the colons), in alphabetic order, separated by single spaces. The lines printed should be in alphabetic order of the word cores to the left of the colon. If there are no similarly spelled words in the input, print a single line containing the string “***”.",
+  "ProblemDescriptionHtml": "<div style=\"width:33.00%\" class=\"illustration\"><img src=\"/problems/lostisclosetolose/file/statement/en/img-0001.png\" alt=\"/problems/lostisclosetolose/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>Better Documents Inc.&nbsp;is contemplating the nextgeneration of word processors. Now, nearly every word processorincludes a Spell Checker. BDI, however, is looking forward toreplacing that with a true Typo Checker. We’ve all been caught,after relying on a spell checker, by typing mistakes (“typos”)that just happen to wind up as a correctly spelled word, justnot the word we intended. BDI hopes to use AI to determine whena word’s context suggests that it is out of place and probablyshould have been a different, but similarly spelled, word.</p><p>As a first step in this process, they want to see how commonsuch similar words really are in ordinary text. Write a programto read in paragraphs of text and to produce a list ofsimilarly spelled words occurring in that text.</p><p>For the purpose of this program, a <em>word</em> is anymaximal string of non-whitespace characters containing at leastone alphabetic character. <em>Whitespace</em> can be eitherblanks or line terminators (“<tt class=\"ttfamily\">\\r</tt>” or“<tt class=\"ttfamily\">\\n</tt>”). The <em>core</em> of a word iswhat you have left after removing any non-alphabetic charactersand replacing any upper-case alphabetic characters to theirlower-case equivalents.</p><p>Two words are considered to be <em>similarly spelled</em> ifthe core of one word can be converted to the core of the otherword by a single application of any one of the followingtransformations:</p><ul class=\"itemize\"><li><p>Delete a single character.</p></li><li><p>Insert a single alphabetic character.</p></li><li><p>Replace a single character by a different alphabeticcharacter.</p></li><li><p>Transpose (exchange) any two adjacent characters.</p></li></ul><h2>Input</h2><p>Input consists of <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$100$</span> lines of text,followed by an end of input marker in the form of a linecontaining only the string “***”.</p><p>Each line of text will contain <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$80$</span> ASCII characters (not countingline terminators).</p><h2>Output</h2><p>For each word core in the text that has one or moresimilarly spelled words, print a line consisting of</p><ol class=\"enumerate\"><li><p>That word core</p></li><li><p>A colon (“:”) followed by a blank</p></li><li><p>A list of all similarly spelled word cores (with noduplicates and not containing the core to the left of thecolons), in alphabetic order, separated by singlespaces.</p></li></ol><p>The lines printed should be in alphabetic order of the wordcores to the left of the colon.</p><p>If there are no similarly spelled words in the input, printa single line containing the string “***”.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$100$</span> lines of text,followed by an end of input marker in the form of a linecontaining only the string “***”.</p><p>Each line of text will contain <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$80$</span> ASCII characters (not countingline terminators).</p>",
+    "text": "Input consists of 1 to 100 lines of text, followed by an end of input marker in the form of a line containing only the string “***”. Each line of text will contain 0 to 80 ASCII characters (not counting line terminators)."
+  },
+  "OutputSection": {
+    "html": "<p>For each word core in the text that has one or moresimilarly spelled words, print a line consisting of</p><ol class=\"enumerate\"><li><p>That word core</p></li><li><p>A colon (“:”) followed by a blank</p></li><li><p>A list of all similarly spelled word cores (with noduplicates and not containing the core to the left of thecolons), in alphabetic order, separated by singlespaces.</p></li></ol><p>The lines printed should be in alphabetic order of the wordcores to the left of the colon.</p><p>If there are no similarly spelled words in the input, printa single line containing the string “***”.</p>",
+    "text": "For each word core in the text that has one or more similarly spelled words, print a line consisting of That word core A colon (“:”) followed by a blank A list of all similarly spelled word cores (with no duplicates and not containing the core to the left of the colons), in alphabetic order, separated by single spaces. The lines printed should be in alphabetic order of the word cores to the left of the colon. If there are no similarly spelled words in the input, print a single line containing the string “***”."
+  },
+  "SampleIO": [
+    {
+      "input": "Lost is Close to Lose\n\n\"Better Documents Inc. wants to add Typo Checking in to the\nnext generation of word processors,\" he said.\n***",
+      "output": "close: lose\nhe: the\nin: inc is\ninc: in\nis: in\nlose: close lost\nlost: lose\nthe: he"
+    },
+    {
+      "input": "The fox said, \"When?\"\n\"Not till 12 o'clock\", replied the hen.\n\"That clock is stopped, it will never strike.\", he said.\n***",
+      "output": "clock: oclock\nhe: hen the\nhen: he when\nis: it\nit: is\noclock: clock\nthe: he\ntill: will\nwhen: hen\nwill: till"
+    },
+    {
+      "input": "There are no similar words\nin this input set.\n***",
+      "output": "***"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Steven Zeil"
+    ],
+    "source": "2018 ICPC Mid-Atlantic Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "682",
+    "fullSolves": "92",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

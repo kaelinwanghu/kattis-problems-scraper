@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/usbkeyboard",
+  "ProblemTitle": "USB Keyboard",
+  "ProblemSlug": "usbkeyboard",
+  "ProblemDescription": "Most modern keyboards are connected to a computer by USB, presenting themselves as USB HID (Human Interface Devices) keyboards. HID keyboards communicate keypresses to the software reading inputs through a series reports. A report consists of up to six keypress values, describing what keys are currently pressed on the keyboard. For example, if you simultaneously hold down the keys coding on the keyboard, the report will contain the values representing those six letters. On some operating systems, these reports are interpreted not in the order in which these values are sent in the report, but rather in increasing alphabetical order. Thus, a report containing the keys coding would actually cause the software to input the characters in the order cdgino. You are creating a small USB device acting as a keyboard, meant to as quickly as possible input a long text string into the computer. Can you write a program that, given such a text string, determines the number of USB HID reports needed by the device to input the entire string? Input The first line contains the text string. It has between 1 and 100\\, 000 characters, all small letters between a-z. Output Output a single number – the minimum number of USB HID reports that a keyboard could use to input the given text string.",
+  "ProblemDescriptionHtml": "<p>Most modern keyboards are connected to a computer by USB,presenting themselves as USB HID (Human Interface Devices)keyboards. HID keyboards communicate keypresses to the softwarereading inputs through a series <em>reports</em>. A reportconsists of up to six <em>keypress</em> values, describing whatkeys are currently pressed on the keyboard. For example, if yousimultaneously hold down the keys <tt class=\"ttfamily\">coding</tt> on the keyboard, the report will containthe values representing those six letters.</p><p>On some operating systems, these reports are interpreted notin the order in which these values are sent in the report, butrather in increasing alphabetical order. Thus, a reportcontaining the keys <tt class=\"ttfamily\">coding</tt> wouldactually cause the software to input the characters in theorder <tt class=\"ttfamily\">cdgino</tt>.</p><p>You are creating a small USB device acting as a keyboard,meant to as quickly as possible input a long text string intothe computer. Can you write a program that, given such a textstring, determines the number of USB HID reports needed by thedevice to input the entire string?</p><h2>Input</h2><p>The first line contains the text string. It has between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100\\, 000$</span> characters, all smallletters between <tt class=\"ttfamily\">a-z</tt>.</p><h2>Output</h2><p>Output a single number – the minimum number of USB HIDreports that a keyboard could use to input the given textstring.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the text string. It has between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100\\, 000$</span> characters, all smallletters between <tt class=\"ttfamily\">a-z</tt>.</p>",
+    "text": "The first line contains the text string. It has between 1 and 100\\, 000 characters, all small letters between a-z."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single number – the minimum number of USB HIDreports that a keyboard could use to input the given textstring.</p>",
+    "text": "Output a single number – the minimum number of USB HID reports that a keyboard could use to input the given text string."
+  },
+  "SampleIO": [
+    {
+      "input": "abcdef",
+      "output": "1"
+    },
+    {
+      "input": "fedcba",
+      "output": "6"
+    },
+    {
+      "input": "abababab",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Accenture Coding Challenge 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "51",
+    "fullSolves": "61",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

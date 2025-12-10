@@ -1,0 +1,66 @@
+{
+  "URL": "https://open.kattis.com/problems/meetmeinthemiddle",
+  "ProblemTitle": "Meet Me in the Middle",
+  "ProblemSlug": "meetmeinthemiddle",
+  "ProblemDescription": "Two voters’ ideal policies can be represented by points in the plane (x_1, y_1) and (x_2, y_2). They each have a level of flexibility r_1 and r_2, representing how far a policy can be from their ideal policy such that they are still happy, instead of unhappy. We say those policies are in the voter’s range of approval. Many different distance metrics may be used, but we will use Euclidean distance here. These two voters want to find common ground where they agree. This common ground can take different shapes depending on where their ideal policy is located in the plane and how unhappy they are with the current state of affairs. The first voter is us and the second voter is them. We cannot agree with them on anything, so it is impossible. They are happy with any policy within our range of approval. We are happy with any policy within their range of approval. We can only agree with them on a single policy as a compromise. We have many policies within our range of approval and their range of approval to choose from as potential compromises. This compromise range can be represented by the two points at which the edges of the ranges of approval intersect. Note that the second and third case overlap slightly, when both voters have the exact same opinion. Input The first line contains three integers x_1, y_1, r_1, representing our ideal policy and our level of flexibility. The second line contains three integers $x_2, y_2, r_2$ representing their ideal policy and their level of flexibility. All coordinates are between -10^6 and 10^6, inclusive. All radii are between 1 and 2 * 10^6, inclusive. You may assume all voters are unique. Output Depending on which shape of common ground we have, output impossible our their compromise and two numbers x, y representing the unique compromise policy. compromises and four numbers x_a, y_a, x_b, y_b representing the policies at which the edges of the ranges of approvals intersect. Output the policies in lexicographical order. Your output is considered correct if it has at most a relative error of 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>Two voters’ ideal policies can be represented by points inthe plane <span class=\"tex2jax_process\">$(x_1, y_1)$</span> and<span class=\"tex2jax_process\">$(x_2, y_2)$</span>. They eachhave a level of flexibility <span class=\"tex2jax_process\">$r_1$</span> and <span class=\"tex2jax_process\">$r_2$</span>, representing how far a policycan be from their ideal policy such that they are still happy,instead of unhappy. We say those policies are in the voter’s<i class=\"itshape\">range of approval</i>. Many differentdistance metrics may be used, but we will use Euclideandistance here.</p><p>These two voters want to find common ground where theyagree. This common ground can take different shapes dependingon where their ideal policy is located in the plane and howunhappy they are with the current state of affairs. The firstvoter is <i class=\"itshape\">us</i> and the second voter is<i class=\"itshape\">them</i>.</p><ol class=\"enumerate\"><li><p>We cannot agree with them on anything, so it is<tt class=\"ttfamily\">impossible</tt>.</p></li><li><p>They are happy with any policy within <tt class=\"ttfamily\">our</tt> range of approval.</p></li><li><p>We are happy with any policy within <tt class=\"ttfamily\">their</tt> range of approval.</p></li><li><p>We can only agree with them on a single policy as a<tt class=\"ttfamily\">compromise</tt>.</p></li><li><p>We have many policies within our range of approval andtheir range of approval to choose from as potential<tt class=\"ttfamily\">compromises</tt>. This compromiserange can be represented by the two points at which theedges of the ranges of approval intersect.</p></li></ol><p>Note that the second and third case overlap slightly, whenboth voters have the exact same opinion.</p><h2>Input</h2><p>The first line contains three integers <span class=\"tex2jax_process\">$x_1, y_1, r_1$</span>, representing ourideal policy and our level of flexibility. The second linecontains three integers <span class=\"tex2jax_process\">$x_2,y_2, r_2$</span> representing their ideal policy and theirlevel of flexibility.</p><p>All coordinates are between <span class=\"tex2jax_process\">$-10^6$</span> and <span class=\"tex2jax_process\">$10^6$</span>, inclusive. All radii arebetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$2 \\cdot 10^6$</span>, inclusive.You may assume all voters are unique.</p><h2>Output</h2><p>Depending on which shape of common ground we have,output</p><ol class=\"enumerate\"><li><p><tt class=\"ttfamily\">impossible</tt></p></li><li><p><tt class=\"ttfamily\">our</tt></p></li><li><p><tt class=\"ttfamily\">their</tt></p></li><li><p><tt class=\"ttfamily\">compromise</tt> and two numbers<span class=\"tex2jax_process\">$x, y$</span> representingthe unique compromise policy.</p></li><li><p><tt class=\"ttfamily\">compromises</tt> and four numbers<span class=\"tex2jax_process\">$x_a, y_a, x_b, y_b$</span>representing the policies at which the edges of the rangesof approvals intersect. Output the policies inlexicographical order.</p></li></ol><p>Your output is considered correct if it has at most arelative error of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three integers <span class=\"tex2jax_process\">$x_1, y_1, r_1$</span>, representing ourideal policy and our level of flexibility. The second linecontains three integers <span class=\"tex2jax_process\">$x_2,y_2, r_2$</span> representing their ideal policy and theirlevel of flexibility.</p><p>All coordinates are between <span class=\"tex2jax_process\">$-10^6$</span> and <span class=\"tex2jax_process\">$10^6$</span>, inclusive. All radii arebetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$2 \\cdot 10^6$</span>, inclusive.You may assume all voters are unique.</p>",
+    "text": "The first line contains three integers x_1, y_1, r_1, representing our ideal policy and our level of flexibility. The second line contains three integers $x_2, y_2, r_2$ representing their ideal policy and their level of flexibility. All coordinates are between -10^6 and 10^6, inclusive. All radii are between 1 and 2 * 10^6, inclusive. You may assume all voters are unique."
+  },
+  "OutputSection": {
+    "html": "<p>Depending on which shape of common ground we have,output</p><ol class=\"enumerate\"><li><p><tt class=\"ttfamily\">impossible</tt></p></li><li><p><tt class=\"ttfamily\">our</tt></p></li><li><p><tt class=\"ttfamily\">their</tt></p></li><li><p><tt class=\"ttfamily\">compromise</tt> and two numbers<span class=\"tex2jax_process\">$x, y$</span> representingthe unique compromise policy.</p></li><li><p><tt class=\"ttfamily\">compromises</tt> and four numbers<span class=\"tex2jax_process\">$x_a, y_a, x_b, y_b$</span>representing the policies at which the edges of the rangesof approvals intersect. Output the policies inlexicographical order.</p></li></ol><p>Your output is considered correct if it has at most arelative error of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Depending on which shape of common ground we have, output impossible our their compromise and two numbers x, y representing the unique compromise policy. compromises and four numbers x_a, y_a, x_b, y_b representing the policies at which the edges of the ranges of approvals intersect. Output the policies in lexicographical order. Your output is considered correct if it has at most a relative error of 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2 4\n7 6 2",
+      "output": "impossible"
+    },
+    {
+      "input": "5 4 10\n9 7 5",
+      "output": "their"
+    },
+    {
+      "input": "5 5 1\n-4 -7 20",
+      "output": "our"
+    },
+    {
+      "input": "0 0 5\n16 12 15",
+      "output": "compromise\n4.0000000000000000 3.0000000000000000"
+    },
+    {
+      "input": "-1 -1 2\n1 1 2",
+      "output": "compromises\n-1.0 1.0\n1.0 -1.0"
+    },
+    {
+      "input": "-5 2 4\n-2 4 6",
+      "output": "compromises\n-7.960164396867 4.690246595300\n-3.655220218518 -1.767169672223"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnar Bjarni Arnarson"
+    ],
+    "source": "E-402-STFO 2024 Module P",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "512",
+    "fullSolves": "13",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

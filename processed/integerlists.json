@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/integerlists",
+  "ProblemTitle": "Integer Lists",
+  "ProblemSlug": "integerlists",
+  "ProblemDescription": "The programming language Better And Portable Code (BAPC) is a language for working with lists of integers. The language has two built-in functions: ‘R’ (reverse) and ‘D’ (drop). The function ‘R’ reverses its input list, and ’D’ drops the first element of its input and returns the rest, or gives an error in case its input is an empty list. To get more advanced behavior, functions can be composed: “AB\" is the function that first applies ‘A’ to its input and then ‘B’ to the resulting list. For example, “RDD\" is a function that reverses a list and then drops the first two elements. Unfortunately, our BAPC interpreter has bit rotted, so we ask you to write a new one. Given a BAPC program and its input, return its output or “error\" in case ‘D’ is applied to an empty list. Lists are represented as the character ‘[’ followed by a comma-separated list of integers followed by the character ‘]’. Notice that the input and output lists can be quite long. Input On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with a string p $(1\\le \\text {length}(p) \\le 100\\, 000)$: a BAPC program, consisting of the characters ‘R’ and ‘D’. one line with an integer n (0\\le n \\le 100\\, 000): the number of elements in the input. one line with a list of n integers in the form [x_1, \\ldots ,x_ n] (1\\le x_ i \\le 100): the input list. Output Per test case: one line with the resulting integer list or “error\" in case of an error.",
+  "ProblemDescriptionHtml": "<p>The programming language <em>Better And Portable Code</em>(BAPC) is a language for working with lists of integers. Thelanguage has two built-in functions: ‘<tt>R</tt>’(<em>reverse</em>) and ‘<tt>D</tt>’ (<em>drop</em>).</p><p>The function ‘<tt>R</tt>’ reverses its input list, and’<tt>D</tt>’ drops the first element of its input and returnsthe rest, or gives an error in case its input is an empty list.To get more advanced behavior, functions can be composed:“<tt>AB</tt>\" is the function that first applies ‘<tt>A</tt>’to its input and then ‘<tt>B</tt>’ to the resulting list. Forexample, “<tt>RDD</tt>\" is a function that reverses a list andthen drops the first two elements.</p><p>Unfortunately, our BAPC interpreter has bit rotted, so weask you to write a new one. Given a BAPC program and its input,return its output or “<tt>error</tt>\" in case ‘<tt>D</tt>’ isapplied to an empty list. Lists are represented as thecharacter ‘<tt>[</tt>’ followed by a comma-separated list ofintegers followed by the character ‘<tt>]</tt>’. Notice thatthe input and output lists can be quite long.</p><h2>Input</h2><p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with a string <span class=\"tex2jax_process\">$p$</span> <span class=\"tex2jax_process\">$(1\\le \\text {length}(p) \\le 100\\,000)$</span>: a BAPC program, consisting of the characters‘<tt>R</tt>’ and ‘<tt>D</tt>’.</p></li><li><p>one line with an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(0\\le n \\le 100\\, 000)$</span>: thenumber of elements in the input.</p></li><li><p>one line with a list of <span class=\"tex2jax_process\">$n$</span> integers in the form<span class=\"tex2jax_process\">$[x_1, \\ldots ,x_ n]$</span><span class=\"tex2jax_process\">$(1\\le x_ i \\le 100)$</span>:the input list.</p></li></ul><h2>Output</h2><p>Per test case:</p><ul class=\"itemize\"><li><p>one line with the resulting integer list or“<tt>error</tt>\" in case of an error.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with a string <span class=\"tex2jax_process\">$p$</span> <span class=\"tex2jax_process\">$(1\\le \\text {length}(p) \\le 100\\,000)$</span>: a BAPC program, consisting of the characters‘<tt>R</tt>’ and ‘<tt>D</tt>’.</p></li><li><p>one line with an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(0\\le n \\le 100\\, 000)$</span>: thenumber of elements in the input.</p></li><li><p>one line with a list of <span class=\"tex2jax_process\">$n$</span> integers in the form<span class=\"tex2jax_process\">$[x_1, \\ldots ,x_ n]$</span><span class=\"tex2jax_process\">$(1\\le x_ i \\le 100)$</span>:the input list.</p></li></ul>",
+    "text": "On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with a string p $(1\\le \\text {length}(p) \\le 100\\, 000)$: a BAPC program, consisting of the characters ‘R’ and ‘D’. one line with an integer n (0\\le n \\le 100\\, 000): the number of elements in the input. one line with a list of n integers in the form [x_1, \\ldots ,x_ n] (1\\le x_ i \\le 100): the input list."
+  },
+  "OutputSection": {
+    "html": "<p>Per test case:</p><ul class=\"itemize\"><li><p>one line with the resulting integer list or“<tt>error</tt>\" in case of an error.</p></li></ul>",
+    "text": "Per test case: one line with the resulting integer list or “error\" in case of an error."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nRDD\n4\n[1,2,3,4]\nDD\n1\n[42]\nRRD\n6\n[1,1,2,3,5,8]\nD\n0\n[]",
+      "output": "[2,1]\nerror\n[1,2,3,5,8]\nerror"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "181",
+    "fullSolves": "3115",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "4023"
+    ]
+  }
+}

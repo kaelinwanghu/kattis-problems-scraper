@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/cuttingedge",
+  "ProblemTitle": "Cutting Edge",
+  "ProblemSlug": "cuttingedge",
+  "ProblemDescription": "In recent years, the automated manufacturing of various kinds of 3D objects has been a growing trend among hobbyists worldwide. Your friend Lewis has fully bought into this trend, in the sense that his garage is now lined with various kinds of 3D printers and other expensive machinery. The newest addition to his ever expanding collection is an automated cutting machine. The machine works by cutting off material from a workpiece that is initially in the shape of a rectangular cuboid. Each cut then slices through the workpiece along a plane and only keeps the material on one of the two sides of that plane. This means that the final shape of the workpiece is necessarily a convex polyhedron. The programming interface of Lewis’ machine is fairly particular. Instead of directly specifying the planes along which the piece should be cut, the user inputs a list of points and the machine then computes the cutting planes such that all the points belong to the final shape and the volume of the shape is minimal. Formally, it computes the convex hull of the input points. While this setup can be quite convenient for many applications, it is also a bit restrictive because the machine only allows using integer multiples of 1\\text { mm} for the coordinates of the points. Lewis wants to use his machine to cut gaming pieces for a tabletop game. He does not particularly care about the shape of the pieces, but he does require them to have a specific weight. The workpieces have constant density, so that he just needs to ensure that the final shape has a specific volume. Still, this proves to be challenging because of the machine’s input requirements. Help Lewis find a valid input for his cutting machine. Input The input consists of: One line with four integers a, b, c and v ($1 \\le a,b,c \\le 10^6, 1 \\le v \\le 6 * a* b* c$), where the workpiece has dimensions $a\\text { mm}* b\\text { mm}* c\\text { mm}$ and the final shape must have a volume of \\frac{v}{6}\\text { mm}^3. Output Output an integer n (4 \\le n \\le 100), followed by n points that specify the final shape. Each point is given by three integers x, y and z ($0 \\le x \\le a, 0 \\le y \\le b, 0 \\le z \\le c$). The shape is then calculated as the convex hull of these n points and its volume needs to be exactly $\\frac{v}{6}\\text { mm}^3$. If there is more than one valid solution, you may output any one of them. It is guaranteed that a solution always exists. Note that outputting duplicate points is allowed.",
+  "ProblemDescriptionHtml": "<p>In recent years, the automated manufacturing of variouskinds of 3D objects has been a growing trend among hobbyistsworldwide. Your friend Lewis has fully bought into this trend,in the sense that his garage is now lined with various kinds of3D printers and other expensive machinery.</p><p>The newest addition to his ever expanding collection is anautomated cutting machine. The machine works by cutting offmaterial from a workpiece that is initially in the shape of arectangular cuboid. Each cut then slices through the workpiecealong a plane and only keeps the material on one of the twosides of that plane. This means that the final shape of theworkpiece is necessarily a convex polyhedron.</p><p>The programming interface of Lewis’ machine is fairlyparticular. Instead of directly specifying the planes alongwhich the piece should be cut, the user inputs a list of pointsand the machine then computes the cutting planes such that allthe points belong to the final shape and the volume of theshape is minimal. Formally, it computes the convex hull of theinput points. While this setup can be quite convenient for manyapplications, it is also a bit restrictive because the machineonly allows using integer multiples of <span class=\"tex2jax_process\">$1\\text { mm}$</span> for the coordinates ofthe points.</p><p>Lewis wants to use his machine to cut gaming pieces for atabletop game. He does not particularly care about the shape ofthe pieces, but he does require them to have a specific weight.The workpieces have constant density, so that he just needs toensure that the final shape has a specific volume. Still, thisproves to be challenging because of the machine’s inputrequirements. Help Lewis find a valid input for his cuttingmachine.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\le a,b,c \\le 10^6, 1 \\le v \\le 6\\cdot a\\cdot b\\cdot c$</span>), where the workpiece hasdimensions <span class=\"tex2jax_process\">$a\\text {mm}\\times b\\text { mm}\\times c\\text { mm}$</span> and thefinal shape must have a volume of <span class=\"tex2jax_process\">$\\frac{v}{6}\\text { mm}^3$</span>.</p></li></ul><h2>Output</h2><p>Output an integer <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$4 \\le n \\le 100$</span>),followed by <span class=\"tex2jax_process\">$n$</span> pointsthat specify the final shape. Each point is given by threeintegers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span> and <span class=\"tex2jax_process\">$z$</span> (<span class=\"tex2jax_process\">$0\\le x \\le a, 0 \\le y \\le b, 0 \\le z \\le c$</span>). The shapeis then calculated as the convex hull of these <span class=\"tex2jax_process\">$n$</span> points and its volume needs to beexactly <span class=\"tex2jax_process\">$\\frac{v}{6}\\text {mm}^3$</span>. If there is more than one valid solution, youmay output any one of them. It is guaranteed that a solutionalways exists. Note that outputting duplicate points isallowed.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\le a,b,c \\le 10^6, 1 \\le v \\le 6\\cdot a\\cdot b\\cdot c$</span>), where the workpiece hasdimensions <span class=\"tex2jax_process\">$a\\text {mm}\\times b\\text { mm}\\times c\\text { mm}$</span> and thefinal shape must have a volume of <span class=\"tex2jax_process\">$\\frac{v}{6}\\text { mm}^3$</span>.</p></li></ul>",
+    "text": "The input consists of: One line with four integers a, b, c and v ($1 \\le a,b,c \\le 10^6, 1 \\le v \\le 6 * a* b* c$), where the workpiece has dimensions $a\\text { mm}* b\\text { mm}* c\\text { mm}$ and the final shape must have a volume of \\frac{v}{6}\\text { mm}^3."
+  },
+  "OutputSection": {
+    "html": "<p>Output an integer <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$4 \\le n \\le 100$</span>),followed by <span class=\"tex2jax_process\">$n$</span> pointsthat specify the final shape. Each point is given by threeintegers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span> and <span class=\"tex2jax_process\">$z$</span> (<span class=\"tex2jax_process\">$0\\le x \\le a, 0 \\le y \\le b, 0 \\le z \\le c$</span>). The shapeis then calculated as the convex hull of these <span class=\"tex2jax_process\">$n$</span> points and its volume needs to beexactly <span class=\"tex2jax_process\">$\\frac{v}{6}\\text {mm}^3$</span>. If there is more than one valid solution, youmay output any one of them. It is guaranteed that a solutionalways exists. Note that outputting duplicate points isallowed.</p>",
+    "text": "Output an integer n (4 \\le n \\le 100), followed by n points that specify the final shape. Each point is given by three integers x, y and z ($0 \\le x \\le a, 0 \\le y \\le b, 0 \\le z \\le c$). The shape is then calculated as the convex hull of these n points and its volume needs to be exactly $\\frac{v}{6}\\text { mm}^3$. If there is more than one valid solution, you may output any one of them. It is guaranteed that a solution always exists. Note that outputting duplicate points is allowed."
+  },
+  "SampleIO": [
+    {
+      "input": "1 1 1 1",
+      "output": "4\n0 0 0\n1 0 0\n0 1 0\n0 0 1"
+    },
+    {
+      "input": "3 1 2 7",
+      "output": "5\n0 0 1\n2 0 0\n3 0 0\n3 0 2\n2 1 1"
+    },
+    {
+      "input": "2 2 2 25",
+      "output": "9\n0 0 2\n2 0 0\n0 2 0\n1 0 2\n2 1 2\n2 0 1\n0 2 2\n1 2 2\n2 1 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild",
+      "Timon Knigge"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2479",
+    "fullSolves": "4",
+    "ratio": "25%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

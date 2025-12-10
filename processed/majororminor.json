@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/majororminor",
+  "ProblemTitle": "Major or Minor",
+  "ProblemSlug": "majororminor",
+  "ProblemDescription": "C Major and Minor chord shapes You are a student at a university that combines music and technology. As a part of the curriculum, you are assigned to write a program to recognize basic chord shapes on the piano. Neighboring keys on a piano (including both black and white keys) correspond to notes that are a semitone apart. The leftmost key on a standard piano keyboard corresponds to a note called A. A semitone up from A is note A\\# . Note B is a (whole) tone above A, which is two semitones up from A. If we continue to add semitones, we obtain notes C, C\\# , D, D\\# , E, F, F\\# , G, G\\# before the pattern repeats. To distinguish notes with the same name that are separated by a multiple of 12 semitones (also called an octave) a subscript is used: for instance, A_1 is 12 semitones up from A_0. To represent the piano digitally, we represent each key on the piano by its distance from the lowest note on the piano. Thus the leftmost piano key, A_0, corresponds to 0. B_0 corresponds to 2. A_1, the piano key one octave above A_0, corresponds to 12, and so on. A musical interval measures the number of semitones between any two notes. For instance, a so-called major third interval spans 4 semitones, a minor third spans 3 semitones, and a perfect fifth encompasses 7 semitones. A (triad) chord contains 3 notes: a root note, a note that’s up a major or minor third (up 4 or 3 semitones, respectively), and a third note that is a perfect fifth (seven semi-tones) from the root note. Write a program that, given a set of three musical notes, outputs whether these notes are part of a major or minor chord. To determine whether notes are part of a chord, ignore the octave to which they belong: for instance, (C_0, E_4, G_2) would still be considered a C major chord since it contains C, G, and E. When identifying chords, your program should output the root note and whether the chord is major or minor. Input The input is a single line with three integers a, b, c $(0 <= a , b , c <= 87)$ corresponding to three distinct notes on a piano. The notes can appear in any order. Output Print the root note and whether the chord is major, minor. If the three notes do not correspond to a chord, output neither.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/majororminor/file/statement/en/img-0001.jpg\" alt=\"/problems/majororminor/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">C Major and Minor chord shapes</div></div><p>You are a student at a university that combines music andtechnology. As a part of the curriculum, you are assigned towrite a program to recognize basic chord shapes on thepiano.</p><p>Neighboring keys on a piano (including both black and whitekeys) correspond to notes that are a semitone apart. Theleftmost key on a standard piano keyboard corresponds to a notecalled <span class=\"tex2jax_process\">$A$</span>. A semitone upfrom <span class=\"tex2jax_process\">$A$</span> is note<span class=\"tex2jax_process\">$A\\# $</span>. Note <span class=\"tex2jax_process\">$B$</span> is a (whole) tone above<span class=\"tex2jax_process\">$A$</span>, which is twosemitones up from <span class=\"tex2jax_process\">$A$</span>. Ifwe continue to add semitones, we obtain notes <span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$C\\# $</span>, <span class=\"tex2jax_process\">$D$</span>, <span class=\"tex2jax_process\">$D\\# $</span>, <span class=\"tex2jax_process\">$E$</span>, <span class=\"tex2jax_process\">$F$</span>, <span class=\"tex2jax_process\">$F\\# $</span>, <span class=\"tex2jax_process\">$G$</span>, <span class=\"tex2jax_process\">$G\\# $</span> before the pattern repeats. Todistinguish notes with the same name that are separated by amultiple of <span class=\"tex2jax_process\">$12$</span> semitones(also called an octave) a subscript is used: for instance,<span class=\"tex2jax_process\">$A_1$</span> is <span class=\"tex2jax_process\">$12$</span> semitones up from <span class=\"tex2jax_process\">$A_0$</span>.</p><p>To represent the piano digitally, we represent each key onthe piano by its distance from the lowest note on the piano.Thus the leftmost piano key, <span class=\"tex2jax_process\">$A_0$</span>, corresponds to <span class=\"tex2jax_process\">$0$</span>. <span class=\"tex2jax_process\">$B_0$</span> corresponds to <span class=\"tex2jax_process\">$2$</span>. <span class=\"tex2jax_process\">$A_1$</span>, the piano key one octave above<span class=\"tex2jax_process\">$A_0$</span>, corresponds to<span class=\"tex2jax_process\">$12$</span>, and so on.</p><p>A musical interval measures the number of semitones betweenany two notes. For instance, a so-called major third intervalspans <span class=\"tex2jax_process\">$4$</span> semitones, aminor third spans <span class=\"tex2jax_process\">$3$</span>semitones, and a perfect fifth encompasses <span class=\"tex2jax_process\">$7$</span> semitones.</p><p>A (triad) chord contains <span class=\"tex2jax_process\">$3$</span> notes: a root note, a note that’sup a major or minor third (up <span class=\"tex2jax_process\">$4$</span> or <span class=\"tex2jax_process\">$3$</span> semitones, respectively), and athird note that is a perfect fifth (seven semi-tones) from theroot note.</p><p>Write a program that, given a set of three musical notes,outputs whether these notes are part of a major or minor chord.To determine whether notes are part of a chord, ignore theoctave to which they belong: for instance, <span class=\"tex2jax_process\">$(C_0, E_4, G_2)$</span> would still beconsidered a <span class=\"tex2jax_process\">$C$</span> majorchord since it contains <span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$G$</span>, and <span class=\"tex2jax_process\">$E$</span>.</p><p>When identifying chords, your program should output the rootnote and whether the chord is major or minor.</p><h2>Input</h2><p>The input is a single line with three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$(0\\leq a , b , c \\leq 87)$</span> corresponding to three distinctnotes on a piano. The notes can appear in any order.</p><h2>Output</h2><p>Print the root note and whether the chord is major, minor.If the three notes do not correspond to a chord, output<tt class=\"ttfamily\">neither</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input is a single line with three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$(0\\leq a , b , c \\leq 87)$</span> corresponding to three distinctnotes on a piano. The notes can appear in any order.</p>",
+    "text": "The input is a single line with three integers a, b, c $(0 <= a , b , c <= 87)$ corresponding to three distinct notes on a piano. The notes can appear in any order."
+  },
+  "OutputSection": {
+    "html": "<p>Print the root note and whether the chord is major, minor.If the three notes do not correspond to a chord, output<tt class=\"ttfamily\">neither</tt>.</p>",
+    "text": "Print the root note and whether the chord is major, minor. If the three notes do not correspond to a chord, output neither."
+  },
+  "SampleIO": [
+    {
+      "input": "0 4 7",
+      "output": "A major"
+    },
+    {
+      "input": "1 5 8",
+      "output": "A# major"
+    },
+    {
+      "input": "0 3 7",
+      "output": "A minor"
+    },
+    {
+      "input": "1 4 8",
+      "output": "A# minor"
+    },
+    {
+      "input": "11 2 6",
+      "output": "G# minor"
+    },
+    {
+      "input": "87 86 83",
+      "output": "neither"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jack Golden"
+    ],
+    "source": "2023 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "461",
+    "fullSolves": "24",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

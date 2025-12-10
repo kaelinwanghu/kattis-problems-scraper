@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/kudzukniving",
+  "ProblemTitle": "Kudzu Kniving",
+  "ProblemSlug": "kudzukniving",
+  "ProblemDescription": "Kudzu overgrowing trees By Scott Ehardt on Wikipedia You can’t deny it anymore: the kudzu vines in your garden have grown out of control. Some years ago, you planted a single seedling which you received as a gift from your Mathematics teacher. You vaguely remember her explaining how it grows: It started as a single root vertex, labelled 0. Every year, it grows some new vertices and edges: if at the start of the year it has n vertices, then during this year, it will grow a new edge and vertex from each of the n vertices. If an old vertex had index v, then the new vertex which grows from it will have index v+n. It can be shown that after i years, your kudzu plant has exactly 2^i vertices, numbered 0 to 2^i-1. Today, it is time to get out your machete knife and remove a number of branches (subtrees) from the kudzu, one by one. You plan on pruning the tree in a fancy shape, which will probably not stay intact for a long time given how fast your kudzu is growing, but at least you promise yourself to keep pruning every year. After deciding which branches you want to cut off today, you call up the Branching And Pruning Company to ask if they can dispose of the plant waste. They want to know exactly how much they need to clean up. You feel like you should be able to compute that, but how? When a subtree rooted at some vertex v is removed, this means that vertex v will be removed, together with all vertices which have grown from it (and the vertices which have grown from those, and so on). Figure 1 shows this process for the second sample case. Given the indices of the roots of the subtrees which you will remove, compute the number of vertices which will be removed for each of these removed subtrees. Since these numbers may be large, you should find them modulo 10^9 + 7. Input The input consists of: One line containing two integers a (0 <= a <= 10^6), the age of the tree in years, and m (1 <= m <= 10^5), the number of subtrees which will be removed. m lines, each with an integer v ($0 <= v <= 10^9$), the index of a vertex to be removed from the tree. It is guaranteed that v will not yet have been removed. Output Output m lines. The ith line should contain the number of vertices removed in the ith removal, modulo 10^9+7. Figure 1: The tree of the second sample case. The different colours indicate in which removal the vertices are removed.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/kudzukniving/file/statement/en/img-0001.jpg\" alt=\"/problems/kudzukniving/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Kudzu overgrowing trees<br>By Scott Ehardt on Wikipedia</div></div><p>You can’t deny it anymore: the kudzu vines in your gardenhave grown out of control. Some years ago, you planted a singleseedling which you received as a gift from your Mathematicsteacher. You vaguely remember her explaining how it grows:</p><ul class=\"itemize\"><li><p>It started as a single root vertex, labelled<span class=\"tex2jax_process\">$0$</span>.</p></li><li><p>Every year, it grows some new vertices and edges: if atthe start of the year it has <span class=\"tex2jax_process\">$n$</span> vertices, then during thisyear, it will grow a new edge and vertex from each of the<span class=\"tex2jax_process\">$n$</span> vertices. If anold vertex had index <span class=\"tex2jax_process\">$v$</span>, then the new vertex whichgrows from it will have index <span class=\"tex2jax_process\">$v+n$</span>.</p></li><li><p><span style=\"width:\" class=\"mbox\">It can be shown thatafter <span class=\"tex2jax_process\">$i$</span> years, yourkudzu plant has exactly <span class=\"tex2jax_process\">$2^i$</span> vertices, numbered</span><span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$2^i-1$</span>.</p></li></ul><p>Today, it is time to get out your machete knife and remove anumber of branches (subtrees) from the kudzu, one by one. Youplan on pruning the tree in a fancy shape, which will probablynot stay intact for a long time given how fast your kudzu isgrowing, but at least you promise yourself to keep pruningevery year. After deciding which branches you want to cut offtoday, you call up the Branching And Pruning Company to ask ifthey can dispose of the plant waste. They want to know exactlyhow much they need to clean up. You feel like you should beable to compute that, but how?</p><p>When a subtree rooted at some vertex <span class=\"tex2jax_process\">$v$</span> is removed, this means that vertex<span class=\"tex2jax_process\">$v$</span> will be removed,together with all vertices which have grown from it (and thevertices which have grown from those, and so on). Figure&nbsp;1shows this process for the second sample case.</p><p>Given the indices of the roots of the subtrees which youwill remove, compute the number of vertices which will beremoved for each of these removed subtrees. Since these numbersmay be large, you should find them modulo <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing two integers <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$0 \\leq a \\leq 10^6$</span>), the age ofthe tree in years, and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>), the numberof subtrees which will be removed.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith an integer <span class=\"tex2jax_process\">$v$</span>(<span class=\"tex2jax_process\">$0 \\leq v \\leq10^9$</span>), the index of a vertex to be removed from thetree. It is guaranteed that <span class=\"tex2jax_process\">$v$</span> will not yet have beenremoved.</p></li></ul><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$m$</span> lines. The<span class=\"tex2jax_process\">$i$</span>th line should containthe number of vertices removed in the <span class=\"tex2jax_process\">$i$</span>th removal, modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><p><br></p><div id=\"fig:prune-example\" class=\"figure\"><center><img src=\"/problems/kudzukniving/file/statement/en/img-0002.png\" alt=\"\\includegraphics{figure.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: The tree of the second sample case. Thedifferent colours indicate in which removal the verticesare removed.</div></center></div>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing two integers <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$0 \\leq a \\leq 10^6$</span>), the age ofthe tree in years, and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>), the numberof subtrees which will be removed.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith an integer <span class=\"tex2jax_process\">$v$</span>(<span class=\"tex2jax_process\">$0 \\leq v \\leq10^9$</span>), the index of a vertex to be removed from thetree. It is guaranteed that <span class=\"tex2jax_process\">$v$</span> will not yet have beenremoved.</p></li></ul>",
+    "text": "The input consists of: One line containing two integers a (0 <= a <= 10^6), the age of the tree in years, and m (1 <= m <= 10^5), the number of subtrees which will be removed. m lines, each with an integer v ($0 <= v <= 10^9$), the index of a vertex to be removed from the tree. It is guaranteed that v will not yet have been removed."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$m$</span> lines. The<span class=\"tex2jax_process\">$i$</span>th line should containthe number of vertices removed in the <span class=\"tex2jax_process\">$i$</span>th removal, modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><p><br></p><div id=\"fig:prune-example\" class=\"figure\"><center><img src=\"/problems/kudzukniving/file/statement/en/img-0002.png\" alt=\"\\includegraphics{figure.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: The tree of the second sample case. Thedifferent colours indicate in which removal the verticesare removed.</div></center></div>",
+    "text": "Output m lines. The ith line should contain the number of vertices removed in the ith removal, modulo 10^9+7. Figure 1: The tree of the second sample case. The different colours indicate in which removal the vertices are removed."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1\n0",
+      "output": "16"
+    },
+    {
+      "input": "3 4\n4\n3\n1\n0",
+      "output": "1\n2\n2\n3"
+    },
+    {
+      "input": "5 5\n6\n3\n1\n18\n2",
+      "output": "4\n8\n8\n1\n3"
+    },
+    {
+      "input": "42 1\n0",
+      "output": "46480318"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "718",
+    "fullSolves": "15",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

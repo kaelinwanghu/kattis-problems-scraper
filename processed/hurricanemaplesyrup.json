@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/hurricanemaplesyrup",
+  "ProblemTitle": "Hurricane Maple Syrup",
+  "ProblemSlug": "hurricanemaplesyrup",
+  "ProblemDescription": "Image created using ChatGPT This year a harsh Atlantic hurricane season is predicted. You are a maple syrup producer who owns a number of maple tree stands all within a particular geographic region, and so the harsh hurricane prediction is troubling for you. You know that a hurricane has the potential to blow down a tree stand, but you also know that if a tree stand is shielded from the wind then it can survive a hurricane without issue. A map of the geographic region is presented as a grid of letters in which your maple tree stands are denoted with the letter M, other tree stands are denoted with T, low areas like lakes, bogs, or fields are denoted with L, and solid structures like barns are denoted with S. Any tree stand (M or T) that is adjacent to other tree stands or solid structures (M, T, or S) on all four sides (north, south, east, and west) will survive a hurricane. But any tree stand that is on a boundary square, or is adjacent to a low area or a tree stand that was already destroyed, will be destroyed by a hurricane. In a harsh hurricane season, many hurricanes could hit your region. Your task is to determine the minimum number of hurricanes it would take to destroy all of your maple stands, or if at least one of your maple stands can survive any number of hurricanes. For example, suppose your region is given by: LML LML SMT LML After one hurricane hits your region, it would look like this (where X denotes a destroyed tree stand): LXL LXL SMX LXL If a second hurricane hits your region, it would then look like this: LXL LXL SXX LXL Thus in the above example it would take 2 hurricanes to destroy all of your maple stands. Input The first line of input contains two space-separated integers, R (1 <= R <= 1000) and C (1 <= C <= 1000), the number of rows and columns in the map, respectively. This is followed by the map, given as R lines containing C characters each, with all characters from the set $\\{ \\texttt{M}, \\texttt{T}, \\texttt{L}, \\texttt{S} \\} .$ It is guaranteed that the map will contain at least one M. Output Output a single integer: the minimum number of hurricanes it would take to destroy all of your maple stands, or -1 if at least one maple stand would survive any number of hurricanes.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/hurricanemaplesyrup/file/statement/en/img-0001.jpg\" alt=\"/problems/hurricanemaplesyrup/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image created using <a href=\"https://chatgpt.com\">ChatGPT</a></div></div><p>This year a harsh Atlantic hurricane season is predicted.You are a maple syrup producer who owns a number of maple treestands all within a particular geographic region, and so theharsh hurricane prediction is troubling for you. You know thata hurricane has the potential to blow down a tree stand, butyou also know that if a tree stand is shielded from the windthen it can survive a hurricane without issue.</p><p>A map of the geographic region is presented as a grid ofletters in which your maple tree stands are denoted with theletter&nbsp;M, other tree stands are denoted with&nbsp;T, lowareas like lakes, bogs, or fields are denoted with&nbsp;L, andsolid structures like barns are denoted with&nbsp;S. Any treestand (M or T) that is adjacent to other tree stands or solidstructures (M, T, or S) on all four sides (north, south, east,and west) will survive a hurricane. But any tree stand that ison a boundary square, or is adjacent to a low area or a treestand that was already destroyed, will be destroyed by ahurricane.</p><p>In a harsh hurricane season, many hurricanes could hit yourregion. Your task is to determine the minimum number ofhurricanes it would take to destroy all of your maple stands,or if at least one of your maple stands can survive any numberof hurricanes.</p><p>For example, suppose your region is given by:</p><pre>      LMLLMLSMTLML</pre><p>After one hurricane hits your region, it would look likethis (where X denotes a destroyed tree stand):</p><pre>      LXL      LXL      SMX      LXL      </pre><p>If a second hurricane hits your region, it would then looklike this:</p><pre>      LXL      LXL      SXX      LXL      </pre><p>Thus in the above example it would take <span class=\"tex2jax_process\">$2$</span> hurricanes to destroy all of yourmaple stands.</p><h2>Input</h2><p>The first line of input contains two space-separatedintegers, <span class=\"tex2jax_process\">$R$</span> <span class=\"tex2jax_process\">$(1 \\leq R \\leq 1000)$</span> and<span class=\"tex2jax_process\">$C$</span> <span class=\"tex2jax_process\">$(1 \\leq C \\leq 1000),$</span> the number ofrows and columns in the map, respectively. This is followed bythe map, given as <span class=\"tex2jax_process\">$R$</span>lines containing <span class=\"tex2jax_process\">$C$</span>characters each, with all characters from the set <span class=\"tex2jax_process\">$\\{ \\texttt{M}, \\texttt{T}, \\texttt{L},\\texttt{S} \\} .$</span> It is guaranteed that the map willcontain at least one&nbsp;<tt class=\"ttfamily\">M</tt>.</p><h2>Output</h2><p>Output a single integer: the minimum number of hurricanes itwould take to destroy all of your maple stands, or <span class=\"tex2jax_process\">$-1$</span> if at least one maple stand wouldsurvive any number of hurricanes.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two space-separatedintegers, <span class=\"tex2jax_process\">$R$</span> <span class=\"tex2jax_process\">$(1 \\leq R \\leq 1000)$</span> and<span class=\"tex2jax_process\">$C$</span> <span class=\"tex2jax_process\">$(1 \\leq C \\leq 1000),$</span> the number ofrows and columns in the map, respectively. This is followed bythe map, given as <span class=\"tex2jax_process\">$R$</span>lines containing <span class=\"tex2jax_process\">$C$</span>characters each, with all characters from the set <span class=\"tex2jax_process\">$\\{ \\texttt{M}, \\texttt{T}, \\texttt{L},\\texttt{S} \\} .$</span> It is guaranteed that the map willcontain at least one&nbsp;<tt class=\"ttfamily\">M</tt>.</p>",
+    "text": "The first line of input contains two space-separated integers, R (1 <= R <= 1000) and C (1 <= C <= 1000), the number of rows and columns in the map, respectively. This is followed by the map, given as R lines containing C characters each, with all characters from the set $\\{ \\texttt{M}, \\texttt{T}, \\texttt{L}, \\texttt{S} \\} .$ It is guaranteed that the map will contain at least one M."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer: the minimum number of hurricanes itwould take to destroy all of your maple stands, or <span class=\"tex2jax_process\">$-1$</span> if at least one maple stand wouldsurvive any number of hurricanes.</p>",
+    "text": "Output a single integer: the minimum number of hurricanes it would take to destroy all of your maple stands, or -1 if at least one maple stand would survive any number of hurricanes."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3\nLML\nLML\nSMT\nLML",
+      "output": "2"
+    },
+    {
+      "input": "4 3\nLML\nLLL\nSMT\nLLL",
+      "output": "1"
+    },
+    {
+      "input": "3 4\nSSSM\nSMSL\nSSSL",
+      "output": "-1"
+    },
+    {
+      "input": "5 5\nMMMMM\nMMMMM\nMMMMM\nMMMMM\nMMMMM",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andrew Godbout"
+    ],
+    "source": "2025 Atlantic Canadian Programming Competition",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1183",
+    "fullSolves": "8",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/heropower",
+  "ProblemTitle": "Hero Power",
+  "ProblemSlug": "heropower",
+  "ProblemDescription": "Photo by friskytuna, cc-by-sa Rhythm gaming seems to be having a bit of a renaissance this October, with both a new “Rock Band” and a “Guitar Hero” game coming out. Bj0rn is preparing to achieve top scores in “Guitar Hero Live”, but he needs your help in figuring out what the maximum score is for all the new songs. Apparently, the new game has something called Hero Power, but Bj0rn is betting that it really is the same thing as the “Star Power” that has always been in these games. “Guitar Hero’s” scoring essentially works as follows: the player advances along a note chart and scores one point for each note he hits. Bj0rn will settle for nothing less than perfection; every note will be hit! However, there’s an added twist: “Star Power!”—simply called SP. Every now and then, a streak of star-shaped notes appear on the note chart. These streaks are SP phrases. When between the first and last note of an SP phrase, the player has the ability to charge up a so-called SP meter, which stores the amount of time the player has spent charging it. You can start charging at the exact moment of the first note and all the way up till the last note. You can also pause charging at any time and you do not have to use the accumulated SP immediately after you stop charging, so it is possible to accumulate SP charge from multiple phrases. When the SP meter contains a positive amount of seconds, at any point in the song—even at the exact moment of a note—the player is free to activate Star Power. From this moment, the SP meter starts draining until it is completely empty. For example, if it contains \\pi + {\\root 4 \\of {7}} seconds of SP, it will take $\\pi + {\\root 4 \\of {7}}$ seconds to drain completely. During an activation, every note is worth two points as long as the SP meter is non-empty! In particular, if you start activating at the exact moment of a note, that note is already worth two points and if you hit a note during the last moment of activation, that note is only worth one point, because the SP meter has just become empty. There is a downside to activating Star Power. If an SP activation overlaps with an SP phrase and the SP meter is positive at some point during the overlap, the SP phrase degrades back to plain notes. In particular, if you hit the first note of an SP phrase on the exact moment when the SP meter drains to 0, the SP phrase is not degraded. It’s fine to activate mid-phrase, but the rest of the phrase still suffers from the overlap and disappears, so you can not charge more Star Power from that phrase. Can you help Bj0rn find the best strategy and figure out how many points he can get? Input The first line of input consists of two integers 1 <= n <= 50\\, 000 and 0 <= p <= 100, the number of notes and SP phrases respectively. The second line is a strictly increasing sequence of n integers 0 <= t_ i <= 50\\, 000\\, 000, the positions of all notes in milliseconds. Then follow p lines containing two integers each, $0 <= s_ i < e_ i <= 50\\, 000\\, 000$, the positions of the start and end of the i’th Star Power phrase. Notes are guaranteed to exist on the start and end positions of each SP phrase. SP phrases never overlap and are given in ascending order. Output The maximum score as a single integer.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/heropower/file/statement/en/img-0001.jpg\" alt=\"/problems/heropower/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by friskytuna, cc-by-sa</div></div><p>Rhythm gaming seems to be having a bit of a renaissance thisOctober, with both a new “Rock Band” and a “Guitar Hero” gamecoming out. Bj0rn is preparing to achieve top scores in “GuitarHero Live”, but he needs your help in figuring out what themaximum score is for all the new songs. Apparently, the newgame has something called Hero Power, but Bj0rn is betting thatit really is the same thing as the “Star Power” that has alwaysbeen in these games.</p><p>“Guitar Hero’s” scoring essentially works as follows: theplayer advances along a note chart and scores one point foreach note he hits. Bj0rn will settle for nothing less thanperfection; every note will be hit!</p><p>However, there’s an added twist: “Star Power!”—simply called<em>SP</em>. Every now and then, a streak of star-shaped notesappear on the note chart. These streaks are <em>SPphrases</em>. When between the first and last note of an SPphrase, the player has the ability to charge up a so-called<em>SP meter</em>, which stores the amount of time the playerhas spent charging it. You can start charging at the exactmoment of the first note and all the way up till the last note.You can also pause charging at any time and you do not have touse the accumulated SP immediately after you stop charging, soit is possible to accumulate SP charge from multiplephrases.</p><p>When the SP meter contains a positive amount of seconds, atany point in the song—even at the exact moment of a note—theplayer is free to <em>activate</em> Star Power. From thismoment, the SP meter starts draining until it is completelyempty. For example, if it contains <span class=\"tex2jax_process\">$\\pi + {\\root 4 \\of {7}}$</span> seconds ofSP, it will take <span class=\"tex2jax_process\">$\\pi + {\\root 4\\of {7}}$</span> seconds to drain completely. During anactivation, every note is worth two points as long as the SPmeter is non-empty! In particular, if you start activating atthe exact moment of a note, that note is already worth twopoints and if you hit a note during the last moment ofactivation, that note is only worth one point, because the SPmeter has just become empty.</p><p>There is a downside to activating Star Power. If an SPactivation overlaps with an SP phrase and the SP meter ispositive at some point during the overlap, the SP phrasedegrades back to plain notes. In particular, if you hit thefirst note of an SP phrase on the exact moment when the SPmeter drains to <span class=\"tex2jax_process\">$0$</span>, theSP phrase is not degraded. It’s fine to activate mid-phrase,but the rest of the phrase still suffers from the overlap anddisappears, so you can not charge more Star Power from thatphrase.</p><p>Can you help Bj0rn find the best strategy and figure out howmany points he can get?</p><h2>Input</h2><p>The first line of input consists of two integers<span class=\"tex2jax_process\">$1 \\leq n \\leq 50\\, 000$</span>and <span class=\"tex2jax_process\">$0 \\leq p \\leq 100$</span>,the number of notes and SP phrases respectively. The secondline is a strictly increasing sequence of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0 \\leq t_ i \\leq 50\\, 000\\, 000$</span>, thepositions of all notes in milliseconds. Then follow<span class=\"tex2jax_process\">$p$</span> lines containing twointegers each, <span class=\"tex2jax_process\">$0 \\leq s_ i &lt;e_ i \\leq 50\\, 000\\, 000$</span>, the positions of the startand end of the <span class=\"tex2jax_process\">$i$</span>’th StarPower phrase.</p><p>Notes are guaranteed to exist on the start and end positionsof each SP phrase. SP phrases never overlap and are given inascending order.</p><h2>Output</h2><p>The maximum score as a single integer.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of two integers<span class=\"tex2jax_process\">$1 \\leq n \\leq 50\\, 000$</span>and <span class=\"tex2jax_process\">$0 \\leq p \\leq 100$</span>,the number of notes and SP phrases respectively. The secondline is a strictly increasing sequence of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0 \\leq t_ i \\leq 50\\, 000\\, 000$</span>, thepositions of all notes in milliseconds. Then follow<span class=\"tex2jax_process\">$p$</span> lines containing twointegers each, <span class=\"tex2jax_process\">$0 \\leq s_ i &lt;e_ i \\leq 50\\, 000\\, 000$</span>, the positions of the startand end of the <span class=\"tex2jax_process\">$i$</span>’th StarPower phrase.</p><p>Notes are guaranteed to exist on the start and end positionsof each SP phrase. SP phrases never overlap and are given inascending order.</p>",
+    "text": "The first line of input consists of two integers 1 <= n <= 50\\, 000 and 0 <= p <= 100, the number of notes and SP phrases respectively. The second line is a strictly increasing sequence of n integers 0 <= t_ i <= 50\\, 000\\, 000, the positions of all notes in milliseconds. Then follow p lines containing two integers each, $0 <= s_ i < e_ i <= 50\\, 000\\, 000$, the positions of the start and end of the i’th Star Power phrase. Notes are guaranteed to exist on the start and end positions of each SP phrase. SP phrases never overlap and are given in ascending order."
+  },
+  "OutputSection": {
+    "html": "<p>The maximum score as a single integer.</p>",
+    "text": "The maximum score as a single integer."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1\n0 10 20\n0 10",
+      "output": "4"
+    },
+    {
+      "input": "6 1\n0 10 20 26 40 50\n0 40",
+      "output": "9"
+    },
+    {
+      "input": "10 2\n0 10 20 30 40 50 60 70 80 90\n0 40\n70 80",
+      "output": "14"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Björn Hegerfors"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "810",
+    "fullSolves": "38",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

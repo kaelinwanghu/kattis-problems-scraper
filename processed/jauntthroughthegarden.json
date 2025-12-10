@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/jauntthroughthegarden",
+  "ProblemTitle": "Jaunt Through the Garden",
+  "ProblemSlug": "jauntthroughthegarden",
+  "ProblemDescription": "TL;DR: Let $T = \\{ (r, c) \\mid 1 <= r, c <= N\\} $. Count the number of distinct functions $f : T \\to \\{ 0, 1, 2\\} such that \\exists X \\subseteq T, T \\cap f^{-1}(1) = f^{-1}(1), T \\cap f^{-1}(2) = \\emptyset , (r, c) \\in X \\implies (r = N \\lor (r+1, c) \\in X) \\land (c = 1 \\lor (r, c-1) \\in X)$. There is a square garden consisting of N * N tiles in the School of Computing. Each tile is either empty, has a blue flower, or has a red flower. A cat can walk on the border of the garden or between the sides of two adjacent tiles, but not on the tiles themselves. SoCCat (the cat) is a perfectionist, and considers a path through the garden starting from the top-left corner and ending at the bottom-right corner to be good if and only if: SoCCat always moves optimally towards the bottom-right corner, i.e., the path only moves right or down. Whenever SoCCat looks to the left, all tiles (from SoCCat’s direct line of sight) are either empty or have a blue flower, and whenever SoCCat looks to the right, all tiles (from SoCCat’s direct line of sight) are either empty or have a red flower. In other words, if we consider the path as splitting the garden into two parts, the top-right part must contain only empty or blue flower tiles, and the bottom-left part must contain only empty or red flower tiles. For example, The orange path and the green path in the garden on the left are examples of a good path. On the other hand, the pink path is not a good path, since there is a tile with a red flower when SoCCat looks to the left when traversing the path (in the garden on the left), or SoCCat doesn’t move optimally (in the garden on the right). Note that there are no good paths in the garden on the right. SoCCat hasn’t seen the garden yet, and so wonders: among the 3^{N * N} possible gardens, how many possible gardens are there such that there exists a good path through the garden? Since the answer can be very large, output the answer modulo 10^9 + 3233. Input The input contains a single integer N ($2 <= N <= 2500$) denoting the size of the garden. Output Output a single integer denoting the number of possible gardens such that there exists a good path through the garden, modulo 10^9 + 3233.",
+  "ProblemDescriptionHtml": "<p>TL;DR: Let <span class=\"tex2jax_process\">$T = \\{ (r, c) \\mid1 \\leq r, c \\leq N\\} $</span>. Count the number of distinctfunctions <span class=\"tex2jax_process\">$f : T \\to \\{ 0, 1, 2\\}$</span> such that <span class=\"tex2jax_process\">$\\exists X\\subseteq T$</span>, <span class=\"tex2jax_process\">$T \\capf^{-1}(1) = f^{-1}(1)$</span>, <span class=\"tex2jax_process\">$T\\cap f^{-1}(2) = \\emptyset $</span>, <span class=\"tex2jax_process\">$(r, c) \\in X \\implies (r = N \\lor (r+1, c)\\in X) \\land (c = 1 \\lor (r, c-1) \\in X)$</span>.</p><p>There is a square garden consisting of <span class=\"tex2jax_process\">$N \\times N$</span> tiles in the School ofComputing. Each tile is either empty, has a blue flower, or hasa red flower. A cat can walk on the border of the garden orbetween the sides of two adjacent tiles, but not on the tilesthemselves.</p><p>SoCCat (the cat) is a perfectionist, and considers a paththrough the garden starting from the top-left corner and endingat the bottom-right corner to be <em>good</em> if and onlyif:</p><ul class=\"itemize\"><li><p>SoCCat always moves optimally towards the bottom-rightcorner, i.e., the path only moves right or down.</p></li><li><p>Whenever SoCCat looks to the left, all tiles (<b class=\"bfseries\">from SoCCat’s direct line of sight</b>) areeither empty or have a blue flower, and whenever SoCCatlooks to the right, all tiles (<b class=\"bfseries\">fromSoCCat’s direct line of sight</b>) are either empty or havea red flower. In other words, if we consider the path assplitting the garden into two parts, the top-right partmust contain only empty or blue flower tiles, and thebottom-left part must contain only empty or red flowertiles.</p></li></ul><p>For example,</p><center><img src=\"/problems/jauntthroughthegarden/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.5]{example2.png}\" style=\"width:; height:\"></center><p>The orange path and the green path in the garden on the leftare examples of a <em>good</em> path. On the other hand, thepink path is not a good path, since there is a tile with a redflower when SoCCat looks to the left when traversing the path(in the garden on the left), or SoCCat doesn’t move optimally(in the garden on the right). Note that there are no good pathsin the garden on the right.</p><p>SoCCat hasn’t seen the garden yet, and so wonders: among the<span class=\"tex2jax_process\">$3^{N \\times N}$</span> possiblegardens, how many possible gardens are there such that thereexists a good path through the garden? Since the answer can bevery large, output the answer modulo <span class=\"tex2jax_process\">$10^9 + 3233$</span>.</p><h2>Input</h2><p>The input contains a single integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 2500$</span>) denoting the size of the garden.</p><h2>Output</h2><p>Output a single integer denoting the number of possiblegardens such that there exists a good path through the garden,modulo <span class=\"tex2jax_process\">$10^9 + 3233$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a single integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 2500$</span>) denoting the size of the garden.</p>",
+    "text": "The input contains a single integer N ($2 <= N <= 2500$) denoting the size of the garden."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer denoting the number of possiblegardens such that there exists a good path through the garden,modulo <span class=\"tex2jax_process\">$10^9 + 3233$</span>.</p>",
+    "text": "Output a single integer denoting the number of possible gardens such that there exists a good path through the garden, modulo 10^9 + 3233."
+  },
+  "SampleIO": [
+    {
+      "input": "1",
+      "output": "3"
+    },
+    {
+      "input": "2",
+      "output": "52"
+    },
+    {
+      "input": "3",
+      "output": "4032"
+    },
+    {
+      "input": "4",
+      "output": "1314816"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "332",
+    "fullSolves": "19",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

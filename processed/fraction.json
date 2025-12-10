@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/fraction",
+  "ProblemTitle": "Continued Fraction",
+  "ProblemSlug": "fraction",
+  "ProblemDescription": "The (simple) continued fraction representation of a real number r is an expression obtained by an iterative process of representing r as the sum of its integer part and the reciprocal of another number, then writing this other number as the sum of its integer part and another reciprocal, and so on. In other words, a continued fraction representation of r is of the form \\begin{equation*} r = a_0 + \\cfrac {1}{a_1 + \\cfrac {1}{a_2 + \\cfrac {1}{a_3+\\dots }}} \\end{equation*} where $a_0, a_1, a_2, \\dots are integers and a_1, a_2, \\dots > 0. We call the a_ i$-values partial quotients. For example, in the continued fraction representation of 5.4, the partial quotients are $a_0 = 5, a_1 = 2, a_2 = 2$. This representation of a real number has several applications in theory and practice. If r is a rational number, the partial quotients are eventually all zero, so we only need to consider a finite number of partial quotients. Given two rational numbers in continued fraction representation, your task is to perform the four elementary arithmetic operations on these numbers and display the results in continued fraction representation. Input The input consists of a single test case. The test case consists of three lines. The first line contains two integers n_1 and n_2, where 1 \\le n_ i \\le 9 is the number of partial quotients of rational number r_ i for 1 \\le i \\le 2. The second line contains the partial quotients of r_1 and the third line contains the partial quotients of r_2. The absolute values of the quotients are not more than 10 and you may assume that r_1 > r_2 > 0. Output Display the partial quotients of the continued fraction representations of r_1+r_2, r_1-r_2, r_1 * r_2, and r_1 / r_2, in order, each in a line. Consecutive partial quotients on each line are separated by a single space. Do not print any trailing zero partial quotients.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/fraction/file/statement/en/img-0001.jpg\" alt=\"/problems/fraction/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>The (simple) continued fraction representation of a realnumber <span class=\"tex2jax_process\">$r$</span> is anexpression obtained by an iterative process of representing<span class=\"tex2jax_process\">$r$</span> as the sum of itsinteger part and the reciprocal of another number, then writingthis other number as the sum of its integer part and anotherreciprocal, and so on. In other words, a continued fractionrepresentation of <span class=\"tex2jax_process\">$r$</span> isof the form <span class=\"tex2jax_process\">\\begin{equation*} r =a_0 + \\cfrac {1}{a_1 + \\cfrac {1}{a_2 + \\cfrac {1}{a_3+\\dots}}} \\end{equation*}</span><p>where <span class=\"tex2jax_process\">$a_0, a_1, a_2, \\dots$</span> are integers and <span class=\"tex2jax_process\">$a_1,a_2, \\dots &gt; 0$</span>. We call the <span class=\"tex2jax_process\">$a_ i$</span>-values <i class=\"itshape\">partial quotients</i>. For example, in the continuedfraction representation of <span class=\"tex2jax_process\">$5.4$</span>, the partial quotients are<span class=\"tex2jax_process\">$a_0 = 5, a_1 = 2, a_2 =2$</span>. This representation of a real number has severalapplications in theory and practice. If <span class=\"tex2jax_process\">$r$</span> is a rational number, the partialquotients are eventually all zero, so we only need to considera finite number of partial quotients.</p><p>Given two rational numbers in continued fractionrepresentation, your task is to perform the four elementaryarithmetic operations on these numbers and display the resultsin continued fraction representation.</p><h2>Input</h2><p>The input consists of a single test case. The test caseconsists of three lines. The first line contains two integers<span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>, where <span class=\"tex2jax_process\">$1 \\le n_ i \\le 9$</span> is the number ofpartial quotients of rational number <span class=\"tex2jax_process\">$r_ i$</span> for <span class=\"tex2jax_process\">$1 \\le i \\le 2$</span>. The second linecontains the partial quotients of <span class=\"tex2jax_process\">$r_1$</span> and the third line contains thepartial quotients of <span class=\"tex2jax_process\">$r_2$</span>. The absolute values of thequotients are not more than 10&nbsp;and you may assume that<span class=\"tex2jax_process\">$r_1 &gt; r_2 &gt; 0$</span>.</p><h2>Output</h2><p>Display the partial quotients of the continued fractionrepresentations of <span class=\"tex2jax_process\">$r_1+r_2$</span>, <span class=\"tex2jax_process\">$r_1-r_2$</span>, <span class=\"tex2jax_process\">$r_1 \\times r_2$</span>, and <span class=\"tex2jax_process\">$r_1 / r_2$</span>, in order, each in a line.Consecutive partial quotients on each line are separated by asingle space. Do not print any trailing zero partialquotients.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. The test caseconsists of three lines. The first line contains two integers<span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>, where <span class=\"tex2jax_process\">$1 \\le n_ i \\le 9$</span> is the number ofpartial quotients of rational number <span class=\"tex2jax_process\">$r_ i$</span> for <span class=\"tex2jax_process\">$1 \\le i \\le 2$</span>. The second linecontains the partial quotients of <span class=\"tex2jax_process\">$r_1$</span> and the third line contains thepartial quotients of <span class=\"tex2jax_process\">$r_2$</span>. The absolute values of thequotients are not more than 10&nbsp;and you may assume that<span class=\"tex2jax_process\">$r_1 &gt; r_2 &gt; 0$</span>.</p>",
+    "text": "The input consists of a single test case. The test case consists of three lines. The first line contains two integers n_1 and n_2, where 1 \\le n_ i \\le 9 is the number of partial quotients of rational number r_ i for 1 \\le i \\le 2. The second line contains the partial quotients of r_1 and the third line contains the partial quotients of r_2. The absolute values of the quotients are not more than 10 and you may assume that r_1 > r_2 > 0."
+  },
+  "OutputSection": {
+    "html": "<p>Display the partial quotients of the continued fractionrepresentations of <span class=\"tex2jax_process\">$r_1+r_2$</span>, <span class=\"tex2jax_process\">$r_1-r_2$</span>, <span class=\"tex2jax_process\">$r_1 \\times r_2$</span>, and <span class=\"tex2jax_process\">$r_1 / r_2$</span>, in order, each in a line.Consecutive partial quotients on each line are separated by asingle space. Do not print any trailing zero partialquotients.</p>",
+    "text": "Display the partial quotients of the continued fraction representations of r_1+r_2, r_1-r_2, r_1 * r_2, and r_1 / r_2, in order, each in a line. Consecutive partial quotients on each line are separated by a single space. Do not print any trailing zero partial quotients."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3\n5 1 1 2\n5 2 2",
+      "output": "11\n0 5\n30 4 6\n1 27"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Babak Behsaz"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "340",
+    "fullSolves": "287",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

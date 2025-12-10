@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/junk",
+  "ProblemTitle": "Space Junk",
+  "ProblemSlug": "junk",
+  "ProblemDescription": "According to NASA’s web page, there are more than 500\\, 000 pieces of “space junk” that are tracked. Care must be taken in mission planning so satellites and other spacecrafts do not collide with these pieces of space junk. For this problem, we will consider the simplified case in which both the spacecraft and the space junk can be modelled as spheres that are travelling in a straight line. Given the current locations of the two spheres as well as their velocities, when would they collide in the future, if ever? Input The first line of input contains a single positive integer T <= 500 indicating the number of test cases. Each test case is specified by two lines. The first line specifies the sphere representing the spacecraft, while the second line specifies the sphere representing the space junk. Each sphere is specified by the seven integers $ x, y, z, r, v_ x, v_ y, v_ z$. The center of the sphere is currently located at (x,y,z), the radius of the sphere is r, and the sphere is travelling along the direction specified by the vector (v_ x,v_ y, v_ z). If the vector is (0,0,0), the sphere is stationary. The absolute value of all integers are at most 100, and r is positive. All coordinates and radii are measured in meters, and the velocities are measured in meters/second. You may assume that the two spheres do not touch each other initially. Output For each test case, output a line containing the time (in seconds) at which the spacecraft first collides with the space junk. If they never collide, print No collision instead. Answers within 0.01 of the correct result are acceptable.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/junk/file/statement/en/img-0001.png\" alt=\"/problems/junk/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>According to NASA’s web page, there are more than<span class=\"tex2jax_process\">$500\\, 000$</span> pieces of“space junk” that are tracked. Care must be taken in missionplanning so satellites and other spacecrafts do not collidewith these pieces of space junk.<p>For this problem, we will consider the simplified case inwhich both the spacecraft and the space junk can be modelled asspheres that are travelling in a straight line. Given thecurrent locations of the two spheres as well as theirvelocities, when would they collide in the future, if ever?</p><h2>Input</h2><p>The first line of input contains a single positive integer<span class=\"tex2jax_process\">$T \\leq 500$</span> indicatingthe number of test cases. Each test case is specified by twolines. The first line specifies the sphere representing thespacecraft, while the second line specifies the sphererepresenting the space junk. Each sphere is specified by theseven integers <span class=\"tex2jax_process\">$ x, y, z, r, v_x, v_ y, v_ z$</span>. The center of the sphere is currentlylocated at <span class=\"tex2jax_process\">$(x,y,z)$</span>, theradius of the sphere is <span class=\"tex2jax_process\">$r$</span>, and the sphere is travellingalong the direction specified by the vector <span class=\"tex2jax_process\">$(v_ x,v_ y, v_ z)$</span>. If the vector is<span class=\"tex2jax_process\">$(0,0,0)$</span>, the sphere isstationary.</p><p>The absolute value of all integers are at most 100, and<span class=\"tex2jax_process\">$r$</span> is positive. Allcoordinates and radii are measured in meters, and thevelocities are measured in meters/second.</p><p>You may assume that the two spheres do not touch each otherinitially.</p><h2>Output</h2><p>For each test case, output a line containing the time (inseconds) at which the spacecraft first collides with the spacejunk. If they never collide, print <tt>No collision</tt>instead. Answers within 0.01 of the correct result areacceptable.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single positive integer<span class=\"tex2jax_process\">$T \\leq 500$</span> indicatingthe number of test cases. Each test case is specified by twolines. The first line specifies the sphere representing thespacecraft, while the second line specifies the sphererepresenting the space junk. Each sphere is specified by theseven integers <span class=\"tex2jax_process\">$ x, y, z, r, v_x, v_ y, v_ z$</span>. The center of the sphere is currentlylocated at <span class=\"tex2jax_process\">$(x,y,z)$</span>, theradius of the sphere is <span class=\"tex2jax_process\">$r$</span>, and the sphere is travellingalong the direction specified by the vector <span class=\"tex2jax_process\">$(v_ x,v_ y, v_ z)$</span>. If the vector is<span class=\"tex2jax_process\">$(0,0,0)$</span>, the sphere isstationary.</p><p>The absolute value of all integers are at most 100, and<span class=\"tex2jax_process\">$r$</span> is positive. Allcoordinates and radii are measured in meters, and thevelocities are measured in meters/second.</p><p>You may assume that the two spheres do not touch each otherinitially.</p>",
+    "text": "The first line of input contains a single positive integer T <= 500 indicating the number of test cases. Each test case is specified by two lines. The first line specifies the sphere representing the spacecraft, while the second line specifies the sphere representing the space junk. Each sphere is specified by the seven integers $ x, y, z, r, v_ x, v_ y, v_ z$. The center of the sphere is currently located at (x,y,z), the radius of the sphere is r, and the sphere is travelling along the direction specified by the vector (v_ x,v_ y, v_ z). If the vector is (0,0,0), the sphere is stationary. The absolute value of all integers are at most 100, and r is positive. All coordinates and radii are measured in meters, and the velocities are measured in meters/second. You may assume that the two spheres do not touch each other initially."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a line containing the time (inseconds) at which the spacecraft first collides with the spacejunk. If they never collide, print <tt>No collision</tt>instead. Answers within 0.01 of the correct result areacceptable.</p>",
+    "text": "For each test case, output a line containing the time (in seconds) at which the spacecraft first collides with the space junk. If they never collide, print No collision instead. Answers within 0.01 of the correct result are acceptable."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n10 3 -10 5 -9 3 -8\n2 0 0 6 -4 3 -10\n-7 5 0 3 -1 0 3\n10 7 -6 6 -2 0 4\n-4 -1 0 3 -1 -5 -6\n2 1 8 6 4 0 -1",
+      "output": "0.492\n8.628\nNo collision"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "230",
+    "fullSolves": "321",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

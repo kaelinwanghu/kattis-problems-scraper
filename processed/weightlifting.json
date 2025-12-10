@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/weightlifting",
+  "ProblemTitle": "Weightlifting",
+  "ProblemSlug": "weightlifting",
+  "ProblemDescription": "In competitive weightlifting, you must perform a sequence of lifts. You have a constant strength s, and a decreasing energy reserve e. For each lift, you may choose any positive (not necessarily integer) weight w to attempt. If s \\ge w, the lift succeeds and your energy goes down by e_{\\text {success}}; if s < w, the lift fails and your energy goes down by $e_{\\text {failure}}$. You may continue attempting lifts as long as e > 0. If at any point e \\le 0, you can make no further attempts. Your score is the maximum weight you successfully lift or 0 if every attempt failed. Ideally, you should lift exactly at your strength limit. However, you do not know your strength s. You only know that you can definitely lift the empty bar (25\\text { kg}), and that the maximum conceivable lift is $225\\text { kg}$. How close to an optimal score can you guarantee? That is, what’s the smallest d for which you can ensure a score of at least s-d? For example, suppose $e = 4, e_{\\text {success}} = 1 and e_{\\text {failure}} = 2. You try to lift 200\\text { kg}$ and fail. Now, e = 2. You try 100\\text { kg} and succeed. Now, e = 1. You try 150\\text { kg} and succeed. Now, e = 0 and you must stop. You know that you can lift 150\\text { kg}, but you cannot lift 200\\text { kg}. Your strength s must be somewhere between $150\\text { kg} and 200\\text { kg}. You scored 150$, your optimal score might be as high as (just under) 200. You still don’t know s, but you know you’re within 50. In this case, d = 50. That’s a specific example, and the strategy used is certainly not optimal. You can do better. What’s the smallest value of d you can get so that you can guarantee a score of at least s-d for any and all possible values of s? Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The input consists of a single line with 3 space-separated integers e, e_{\\text {success}}, e_{\\text {failure}} ($1 \\le e, e_{\\text {success}}, e_{\\text {failure}} \\le 10^7) where e$ is your beginning energy reserve, e_{\\text {success}} is the amount of energy expended in a successful lift, and e_{\\text {failure}} is the amount of energy expended in a failed lift. Output Output a single line with a real number d, which is the minimum weight in \\text {kg} such that you can ensure a score of at least s-d. Your answer will be considered correct if its absolute or relative error does not exceed 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>In competitive weightlifting, you must perform a sequence oflifts. You have a constant strength <span class=\"tex2jax_process\">$s$</span>, and a decreasing energy reserve<span class=\"tex2jax_process\">$e$</span>. For each lift, youmay choose any positive (not necessarily integer) weight<span class=\"tex2jax_process\">$w$</span> to attempt. If<span class=\"tex2jax_process\">$s \\ge w$</span>, the liftsucceeds and your energy goes down by <span class=\"tex2jax_process\">$e_{\\text {success}}$</span>; if <span class=\"tex2jax_process\">$s &lt; w$</span>, the lift fails and yourenergy goes down by <span class=\"tex2jax_process\">$e_{\\text{failure}}$</span>. You may continue attempting lifts as longas <span class=\"tex2jax_process\">$e &gt; 0$</span>. If at anypoint <span class=\"tex2jax_process\">$e \\le 0$</span>, you canmake no further attempts. Your score is the maximum weight yousuccessfully lift or <span class=\"tex2jax_process\">$0$</span>if every attempt failed.</p><p>Ideally, you should lift exactly at your strength limit.However, you do not know your strength <span class=\"tex2jax_process\">$s$</span>. You only know that you candefinitely lift the empty bar (<span class=\"tex2jax_process\">$25\\text { kg}$</span>), and that the maximumconceivable lift is <span class=\"tex2jax_process\">$225\\text {kg}$</span>. How close to an optimal score can you guarantee?That is, what’s the smallest <span class=\"tex2jax_process\">$d$</span> for which you can ensure a scoreof at least <span class=\"tex2jax_process\">$s-d$</span>?</p><p>For example, suppose <span class=\"tex2jax_process\">$e =4$</span>, <span class=\"tex2jax_process\">$e_{\\text {success}} =1$</span> and <span class=\"tex2jax_process\">$e_{\\text{failure}} = 2$</span>. You try to lift <span class=\"tex2jax_process\">$200\\text { kg}$</span> and fail. Now,<span class=\"tex2jax_process\">$e = 2$</span>. You try<span class=\"tex2jax_process\">$100\\text { kg}$</span> andsucceed. Now, <span class=\"tex2jax_process\">$e = 1$</span>. Youtry <span class=\"tex2jax_process\">$150\\text { kg}$</span> andsucceed. Now, <span class=\"tex2jax_process\">$e = 0$</span> andyou must stop. You know that you can lift <span class=\"tex2jax_process\">$150\\text { kg}$</span>, but you cannot lift<span class=\"tex2jax_process\">$200\\text { kg}$</span>. Yourstrength <span class=\"tex2jax_process\">$s$</span> must besomewhere between <span class=\"tex2jax_process\">$150\\text {kg}$</span> and <span class=\"tex2jax_process\">$200\\text {kg}$</span>. You scored <span class=\"tex2jax_process\">$150$</span>, your optimal score might be ashigh as (just under) <span class=\"tex2jax_process\">$200$</span>. You still don’t know<span class=\"tex2jax_process\">$s$</span>, but you know you’rewithin <span class=\"tex2jax_process\">$50$</span>. In this case,<span class=\"tex2jax_process\">$d = 50$</span>.</p><p>That’s a specific example, and the strategy used iscertainly not optimal. You can do better. What’s the smallestvalue of <span class=\"tex2jax_process\">$d$</span> you can getso that you can guarantee a score of at least <span class=\"tex2jax_process\">$s-d$</span> for any and all possible valuesof <span class=\"tex2jax_process\">$s$</span>?</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Theinput consists of a single line with <span class=\"tex2jax_process\">$3$</span> space-separated integers<span class=\"tex2jax_process\">$e$</span>, <span class=\"tex2jax_process\">$e_{\\text {success}}$</span>, <span class=\"tex2jax_process\">$e_{\\text {failure}}$</span> (<span class=\"tex2jax_process\">$1 \\le e, e_{\\text {success}}, e_{\\text{failure}} \\le 10^7$</span>) where <span class=\"tex2jax_process\">$e$</span> is your beginning energy reserve,<span class=\"tex2jax_process\">$e_{\\text {success}}$</span> isthe amount of energy expended in a successful lift, and<span class=\"tex2jax_process\">$e_{\\text {failure}}$</span> isthe amount of energy expended in a failed lift.</p><h2>Output</h2><p>Output a single line with a real number <span class=\"tex2jax_process\">$d$</span>, which is the minimum weight in<span class=\"tex2jax_process\">$\\text {kg}$</span> such that youcan ensure a score of at least <span class=\"tex2jax_process\">$s-d$</span>. Your answer will be consideredcorrect if its absolute or relative error does not exceed<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Theinput consists of a single line with <span class=\"tex2jax_process\">$3$</span> space-separated integers<span class=\"tex2jax_process\">$e$</span>, <span class=\"tex2jax_process\">$e_{\\text {success}}$</span>, <span class=\"tex2jax_process\">$e_{\\text {failure}}$</span> (<span class=\"tex2jax_process\">$1 \\le e, e_{\\text {success}}, e_{\\text{failure}} \\le 10^7$</span>) where <span class=\"tex2jax_process\">$e$</span> is your beginning energy reserve,<span class=\"tex2jax_process\">$e_{\\text {success}}$</span> isthe amount of energy expended in a successful lift, and<span class=\"tex2jax_process\">$e_{\\text {failure}}$</span> isthe amount of energy expended in a failed lift.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The input consists of a single line with 3 space-separated integers e, e_{\\text {success}}, e_{\\text {failure}} ($1 \\le e, e_{\\text {success}}, e_{\\text {failure}} \\le 10^7) where e$ is your beginning energy reserve, e_{\\text {success}} is the amount of energy expended in a successful lift, and e_{\\text {failure}} is the amount of energy expended in a failed lift."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with a real number <span class=\"tex2jax_process\">$d$</span>, which is the minimum weight in<span class=\"tex2jax_process\">$\\text {kg}$</span> such that youcan ensure a score of at least <span class=\"tex2jax_process\">$s-d$</span>. Your answer will be consideredcorrect if its absolute or relative error does not exceed<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output a single line with a real number d, which is the minimum weight in \\text {kg} such that you can ensure a score of at least s-d. Your answer will be considered correct if its absolute or relative error does not exceed 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "1 3 3",
+      "output": "112.5"
+    },
+    {
+      "input": "12 3 3",
+      "output": "13.333333333333334"
+    },
+    {
+      "input": "3000 2 3",
+      "output": "2.0E-8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "source": "2015 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "127",
+    "fullSolves": "59",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "83"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/discretelogging",
+  "ProblemTitle": "Discrete Logging",
+  "ProblemSlug": "discretelogging",
+  "ProblemDescription": "Given a prime P, 2 \\le P < 2^{31}, an integer B, 2 \\le B < P, and an integer N, 1 \\le N < P, compute the discrete logarithm of N, base B, modulo P. That is, find an integer L \\ge 0 such that\\[ B^ L \\equiv N \\bmod {P}. \\] The solution to this problem requires a well known result in number theory that is probably expected of you for Putnam but not ACM competitions. It is Fermat’s theorem that states\\[ B^{P-1} \\equiv 1 \\bmod {P} \\] for any prime P and some other (fairly rare) numbers known as base-B pseudoprimes. A rarer subset of the base-B pseudoprimes, known as Carmichael numbers, are pseudoprimes for every base between 2 and P-1. A corollary to Fermat’s theorem is that for any m\\[ B^{-m} \\equiv B^{P-1-m} \\bmod {P} \\] Input There are several lines of input (at most 15), each containing P, B, and N separated by a space. Output For each input line, print the logarithm on a separate line. If there are several solutions, print the smallest; if there is none, print “no solution”.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/discretelogging/file/statement/en/img-0001.jpg\" alt=\"/problems/discretelogging/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Given a prime <span class=\"tex2jax_process\">$P$</span>,<span class=\"tex2jax_process\">$2 \\le P &lt; 2^{31}$</span>, aninteger <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$2 \\le B &lt; P$</span>, and an integer<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$1 \\le N &lt; P$</span>, compute the discretelogarithm of <span class=\"tex2jax_process\">$N$</span>, base<span class=\"tex2jax_process\">$B$</span>, modulo <span class=\"tex2jax_process\">$P$</span>. That is, find an integer<span class=\"tex2jax_process\">$L \\ge 0$</span> suchthat</p><span class=\"tex2jax_process\">\\[ B^ L \\equiv N \\bmod{P}. \\]</span><p>The solution to this problem requires a well known result innumber theory that is probably expected of you for Putnam butnot ACM competitions. It is Fermat’s theorem thatstates</p><span class=\"tex2jax_process\">\\[ B^{P-1} \\equiv 1\\bmod {P} \\]</span><p>for any prime <span class=\"tex2jax_process\">$P$</span> andsome other (fairly rare) numbers known as base-<span class=\"tex2jax_process\">$B$</span> pseudoprimes. A rarer subset ofthe base-<span class=\"tex2jax_process\">$B$</span> pseudoprimes,known as Carmichael numbers, are pseudoprimes for every basebetween <span class=\"tex2jax_process\">$2$</span> and<span class=\"tex2jax_process\">$P-1$</span>. A corollary toFermat’s theorem is that for any <span class=\"tex2jax_process\">$m$</span></p><span class=\"tex2jax_process\">\\[ B^{-m} \\equiv B^{P-1-m} \\bmod {P}\\]</span><h2>Input</h2><p>There are several lines of input (at most <span class=\"tex2jax_process\">$15$</span>), each containing <span class=\"tex2jax_process\">$P$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$N$</span> separated by a space.</p><h2>Output</h2><p>For each input line, print the logarithm on a separate line.If there are several solutions, print the smallest; if there isnone, print “<tt class=\"ttfamily\">no solution</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>There are several lines of input (at most <span class=\"tex2jax_process\">$15$</span>), each containing <span class=\"tex2jax_process\">$P$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$N$</span> separated by a space.</p>",
+    "text": "There are several lines of input (at most 15), each containing P, B, and N separated by a space."
+  },
+  "OutputSection": {
+    "html": "<p>For each input line, print the logarithm on a separate line.If there are several solutions, print the smallest; if there isnone, print “<tt class=\"ttfamily\">no solution</tt>”.</p>",
+    "text": "For each input line, print the logarithm on a separate line. If there are several solutions, print the smallest; if there is none, print “no solution”."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2 1\n5 2 2\n5 2 3\n5 2 4\n5 3 1\n5 3 2\n5 3 3\n5 3 4\n5 4 1\n5 4 2\n5 4 3\n5 4 4\n12345701 2 1111111\n1111111121 65537 1111111111",
+      "output": "0\n1\n3\n2\n0\n3\n1\n2\n0\nno solution\nno solution\n1\n9584351\n462803587"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "source": "Waterloo Programming Contest 2002-01-26",
+    "fastest": "0.04",
+    "shortest": "268",
+    "fullSolves": "50",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "60"
+    ]
+  }
+}

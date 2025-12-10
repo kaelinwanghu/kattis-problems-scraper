@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/tictactoecounting",
+  "ProblemTitle": "Tic Tac Toe Counting",
+  "ProblemSlug": "tictactoecounting",
+  "ProblemDescription": "Tic Tac Toe is a simple children’s game. It is played on a 3 * 3 grid. The first player places an X in any of the 9 cells. The next player places an O in any of the remaining 8 cells. The players continue to alternate placing Xs and Os in unoccupied cells until either a player gets three of their symbols in a row, or the grid is full. If either player gets three in a row, in any of the three rows, three columns or two diagonals, that player wins and the game ends. Fred and Sam are playing a game of Tic Tac Toe. In the middle of the game, Fred wonders: “How many games from this point in the game onward are winners for X? How many for O?” Two games are different if they have different sequences of moves, even if they result in the grid looking the same at any point. Given a list of grids, determine first if they can be reached in a game of Tic Tac Toe, and if they can, how many games from that point on result in wins for X, and how many for O. Input The first line of input contains a single integer t (1 \\le t \\le 10^5), which is the number of test case grids. Each of the next t lines contains a single string s (|s|=9) which consists of only the characters ‘.’, ‘X’ and/or ‘O’. These are the test case grids. The first three characters represent the first row, the second three are the second row, and the last three are the last row, with ‘.’ representing an empty cell. For example, the string XX..O.... represents this grid: Output For each test case, output two space-separated integers. If the grid is not reachable in a game of Tic Tac Toe, output -1 -1. If the grid is reachable, output the number of games from that point on (including that grid) that are wins for X, followed by wins for O.",
+  "ProblemDescriptionHtml": "<p>Tic Tac Toe is a simple children’s game. It is played on a<span class=\"tex2jax_process\">$3 \\times 3$</span> grid. Thefirst player places an <tt class=\"ttfamily\">X</tt> in any ofthe <span class=\"tex2jax_process\">$9$</span> cells. The nextplayer places an <tt class=\"ttfamily\">O</tt> in any of theremaining 8 cells. The players continue to alternate placing<tt class=\"ttfamily\">X</tt>s and <tt class=\"ttfamily\">O</tt>sin unoccupied cells until either a player gets three of theirsymbols in a row, or the grid is full. If either player getsthree in a row, in any of the three rows, three columns or twodiagonals, that player wins and the game ends.</p><p>Fred and Sam are playing a game of Tic Tac Toe. In themiddle of the game, Fred wonders: “How many games from thispoint in the game onward are winners for <tt class=\"ttfamily\">X</tt>? How many for <tt class=\"ttfamily\">O</tt>?”Two games are different if they have different sequences ofmoves, even if they result in the grid looking the same at anypoint.</p><p>Given a list of grids, determine first if they can bereached in a game of Tic Tac Toe, and if they can, how manygames from that point on result in wins for <tt class=\"ttfamily\">X</tt>, and how many for <tt class=\"ttfamily\">O</tt>.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le 10^5$</span>), which is thenumber of test case grids.</p><p>Each of the next <span class=\"tex2jax_process\">$t$</span>lines contains a single string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$|s|=9$</span>) which consists of only thecharacters <tt class=\"ttfamily\">‘.’</tt>, <tt class=\"ttfamily\">‘X’</tt> and/or <tt class=\"ttfamily\">‘O’</tt>. Theseare the test case grids. The first three characters representthe first row, the second three are the second row, and thelast three are the last row, with <tt class=\"ttfamily\">‘.’</tt>representing an empty cell. For example, the string <tt class=\"ttfamily\">XX..O....</tt> represents this grid:</p><center><img src=\"/problems/tictactoecounting/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{ttt.png}\" style=\"width:20.00%\"></center><h2>Output</h2><p>For each test case, output two space-separated integers. Ifthe grid is not reachable in a game of Tic Tac Toe, output<tt class=\"ttfamily\">-1 -1</tt>. If the grid is reachable,output the number of games from that point on (including thatgrid) that are wins for <tt class=\"ttfamily\">X</tt>, followedby wins for <tt class=\"ttfamily\">O</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le 10^5$</span>), which is thenumber of test case grids.</p><p>Each of the next <span class=\"tex2jax_process\">$t$</span>lines contains a single string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$|s|=9$</span>) which consists of only thecharacters <tt class=\"ttfamily\">‘.’</tt>, <tt class=\"ttfamily\">‘X’</tt> and/or <tt class=\"ttfamily\">‘O’</tt>. Theseare the test case grids. The first three characters representthe first row, the second three are the second row, and thelast three are the last row, with <tt class=\"ttfamily\">‘.’</tt>representing an empty cell. For example, the string <tt class=\"ttfamily\">XX..O....</tt> represents this grid:</p><center><img src=\"/problems/tictactoecounting/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{ttt.png}\" style=\"width:20.00%\"></center>",
+    "text": "The first line of input contains a single integer t (1 \\le t \\le 10^5), which is the number of test case grids. Each of the next t lines contains a single string s (|s|=9) which consists of only the characters ‘.’, ‘X’ and/or ‘O’. These are the test case grids. The first three characters represent the first row, the second three are the second row, and the last three are the last row, with ‘.’ representing an empty cell. For example, the string XX..O.... represents this grid:"
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output two space-separated integers. Ifthe grid is not reachable in a game of Tic Tac Toe, output<tt class=\"ttfamily\">-1 -1</tt>. If the grid is reachable,output the number of games from that point on (including thatgrid) that are wins for <tt class=\"ttfamily\">X</tt>, followedby wins for <tt class=\"ttfamily\">O</tt>.</p>",
+    "text": "For each test case, output two space-separated integers. If the grid is not reachable in a game of Tic Tac Toe, output -1 -1. If the grid is reachable, output the number of games from that point on (including that grid) that are wins for X, followed by wins for O."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nXX..O....\nX...OX...\nOOOX.X.X.\nOOOXXX...",
+      "output": "191 194\n232 200\n0 1\n-1 -1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "3.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "David Van Brackle"
+    ],
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "392",
+    "fullSolves": "254",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/blobsofdoom",
+  "ProblemTitle": "Blobs of Doom",
+  "ProblemSlug": "blobsofdoom",
+  "ProblemDescription": "Photograph by Kerryn Parkinson, ©NORFANZ Founding Parties The Mischievous Troublemakers’ Association (MTA) has hatched a sinister plot for world domination! All through the night, the Troublemakers work tirelessly, arranging rocks in the shape of hideous, misshapen blobs on the lawns of the unsuspecting residents of Quackville. For the sake of efficiency, the MTA splits up into several factions, each of which covers a particular neighbourhood. The faction in charge of spreading doom to a given neighbourhood never visits the same lawn twice. While there is no consistency whatsoever as to the shapes of the evil rock blobs, the MTA is very specific about the number of rocks each blob should contain. In order to generate this number easily, the k^{\\mathrm{th}} faction (k >= 1) has devised a sequence, F_ k(n), whose n^{\\mathrm{th}} term (n >= 1) is the number of rocks its members will use to make their blob on the n^{\\mathrm{th}} lawn they visit. This sequence can be defined recursively by\\begin{align*} F_ k(1) & = 42\\\\ F_ k(2) & = 11k + 77\\\\ F_ k(n) & = 2F_ k(n - 1) - F_ k(n - 2) + 10k \\, , \\ \\textrm{ for } n > 2 \\end{align*} So, for example, the members of the first faction (k = 1) place 42 rocks on the first lawn they visit, 88 rocks on the second lawn they visit, then 144, 210, 286, and so on, on subsequent lawns. While others stare confusedly at the amorphous piles of rocks, wondering what any of this has to do with world domination, Rex Tangleton leaps into action! Despite a complete lack of evidence, he is convinced that Quackvillians can only be saved if someone turns these ghastly blobs of doom into wonderful rectangles. According to Rex, a p by q rectangle of rocks is wonderful if p and q are prime. Note that he does not care whether or not p and q are equal. For each lawn that he visits, he will rearrange all of the rocks in the blob into a wonderful rectangle if this is possible. Otherwise, he will simply stare at the rocks and grunt, but not move any of them. Originally, Rex had been planning to check as many lawns as possible. However, he has been informed that his grunting frightens people, and he will therefore not be paid for his work. Saving your community is no fun if you do not get remunerated, so Rex decides to pick random positive integers k and n, and then check only the first n lawns that the k^{\\mathrm{th}} faction has visited. Rex wants to know how much work lies ahead of him, so he has asked you to write a program that, given k and n, will determine on how many lawns he will rearrange rocks. Input The input consists of one line with two space-separated positive integers, k and n. It is guaranteed that k <= 100 and $n <= 1\\, 000\\, 000$. Output Output a single non-negative integer giving the number of lawns that Rex will visit on which he will rearrange rocks.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/blobsofdoom/file/statement/en/img-0001.jpg\" alt=\"/problems/blobsofdoom/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photograph by <a href=\"https://australianmuseum.net.au/learn/animals/fishes/fathead-psychrolutes-aka-mr-blobby/\">Kerryn Parkinson</a>, ©NORFANZ Founding Parties</div></div><p>The Mischievous Troublemakers’ Association (MTA) has hatcheda sinister plot for world domination! All through the night,the Troublemakers work tirelessly, arranging rocks in the shapeof hideous, misshapen blobs on the lawns of the unsuspectingresidents of Quackville. For the sake of efficiency, the MTAsplits up into several factions, each of which covers aparticular neighbourhood. The faction in charge of spreadingdoom to a given neighbourhood never visits the same lawn twice.While there is no consistency whatsoever as to the shapes ofthe evil rock blobs, the MTA is very specific about the numberof rocks each blob should contain. In order to generate thisnumber easily, the <span class=\"tex2jax_process\">$k^{\\mathrm{th}}$</span> faction(<span class=\"tex2jax_process\">$k \\geq 1$</span>) has devised asequence, <span class=\"tex2jax_process\">$F_ k(n)$</span>, whose<span class=\"tex2jax_process\">$n^{\\mathrm{th}}$</span> term(<span class=\"tex2jax_process\">$n \\geq 1$</span>) is the numberof rocks its members will use to make their blob on the<span class=\"tex2jax_process\">$n^{\\mathrm{th}}$</span> lawnthey visit. This sequence can be defined recursivelyby</p><span class=\"tex2jax_process\">\\begin{align*} F_ k(1)&amp; = 42\\\\ F_ k(2) &amp; = 11k + 77\\\\ F_ k(n) &amp; = 2F_ k(n- 1) - F_ k(n - 2) + 10k \\, , \\ \\textrm{ for } n &gt; 2\\end{align*}</span><p>So, for example, the members of the first faction(<span class=\"tex2jax_process\">$k = 1$</span>) place<span class=\"tex2jax_process\">$42$</span> rocks on the firstlawn they visit, <span class=\"tex2jax_process\">$88$</span>rocks on the second lawn they visit, then <span class=\"tex2jax_process\">$144$</span>, <span class=\"tex2jax_process\">$210$</span>, <span class=\"tex2jax_process\">$286$</span>, and so on, on subsequentlawns.</p><p>While others stare confusedly at the amorphous piles ofrocks, wondering what any of this has to do with worlddomination, Rex Tangleton leaps into action! Despite a completelack of evidence, he is convinced that Quackvillians can onlybe saved if someone turns these ghastly blobs of doom intowonderful rectangles. According to Rex, a <span class=\"tex2jax_process\">$p$</span> by <span class=\"tex2jax_process\">$q$</span> rectangle of rocks is wonderful if<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> are prime. Note that he does notcare whether or not <span class=\"tex2jax_process\">$p$</span>and <span class=\"tex2jax_process\">$q$</span> are equal. Foreach lawn that he visits, he will rearrange all of the rocks inthe blob into a wonderful rectangle if this is possible.Otherwise, he will simply stare at the rocks and grunt, but notmove any of them.</p><p>Originally, Rex had been planning to check as many lawns aspossible. However, he has been informed that his gruntingfrightens people, and he will therefore not be paid for hiswork. Saving your community is no fun if you do not getremunerated, so Rex decides to pick random positive integers<span class=\"tex2jax_process\">$k$</span> and <span class=\"tex2jax_process\">$n$</span>, and then check only the first<span class=\"tex2jax_process\">$n$</span> lawns that the<span class=\"tex2jax_process\">$k^{\\mathrm{th}}$</span> factionhas visited. Rex wants to know how much work lies ahead of him,so he has asked you to write a program that, given <span class=\"tex2jax_process\">$k$</span> and <span class=\"tex2jax_process\">$n$</span>, will determine on how many lawnshe will rearrange rocks.</p><h2>Input</h2><p>The input consists of one line with two space-separatedpositive integers, <span class=\"tex2jax_process\">$k$</span> and<span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$k \\leq 100$</span> and<span class=\"tex2jax_process\">$n \\leq 1\\, 000\\,000$</span>.</p><h2>Output</h2><p>Output a single non-negative integer giving the number oflawns that Rex will visit on which he will rearrange rocks.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one line with two space-separatedpositive integers, <span class=\"tex2jax_process\">$k$</span> and<span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$k \\leq 100$</span> and<span class=\"tex2jax_process\">$n \\leq 1\\, 000\\,000$</span>.</p>",
+    "text": "The input consists of one line with two space-separated positive integers, k and n. It is guaranteed that k <= 100 and $n <= 1\\, 000\\, 000$."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single non-negative integer giving the number oflawns that Rex will visit on which he will rearrange rocks.</p>",
+    "text": "Output a single non-negative integer giving the number of lawns that Rex will visit on which he will rearrange rocks."
+  },
+  "SampleIO": [
+    {
+      "input": "1 5",
+      "output": "0"
+    },
+    {
+      "input": "2 12",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Isaac Lee"
+    ],
+    "source": "Mount Allison Programming Showdown (MAPS 2019)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "85",
+    "fullSolves": "96",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

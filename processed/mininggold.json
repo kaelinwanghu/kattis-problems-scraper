@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mininggold",
+  "ProblemTitle": "Mining Gold!",
+  "ProblemSlug": "mininggold",
+  "ProblemDescription": "Gold Bar Lot. Photo by Pixabay It has been a long, tiring week of tests at UCLA. Your friend wants to cheer you up, so he invites you over to his dorm to play a new game he recently purchased: Mining Gold! In the game, you are the owner of a goldmine. Your underground tunnel network can be represented as a rooted tree with n different checkpoints, with the tree rooted at checkpoint 1. Each tunnel connects exactly two checkpoints, and has a transportation value, which is the amount of gold that can be gained by travelling through that tunnel between the checkpoints. It turns out, some tunnels are very poorly built so every time you travel through that tunnel you need to use some gold to hire a guide! Thus, some edges may have a negative transportation value. Your friend is curious about the gold transportation within the goldmine and asks you to answer q queries, where each query gives a single integer x (1 <= x <= n). For each integer x, your friend asks you, \"If you travel along some simple path while staying in the subtree of x, what’s the smallest amount of gold you can possibly gain?\" In other words, you want to find the minimum sum of transportation values of all the tunnels traveled through if you start at checkpoint x and travel to some checkpoint in its subtree without visiting any checkpoint twice and without ever leaving the subtree of x. Input The first line of input gives n and q $(1 <= n, q <= 2 * 10^5)$, the number of checkpoints and queries, respectively. The next n - 1 lines will give three integers per line in the form a b c, denoting an edge between checkpoints a and b (1 <= a, b <= n, a != b) with transportation value c $(-10^9 <= c <= 10^9)$. The next q lines will give a single integer x, the checkpoint in which to process the current query. Output Output q lines, where the i^{th} line will contain the answer to the i^{th} query.",
+  "ProblemDescriptionHtml": "<div class=\"figure\"><center><div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/mininggold/file/statement/en/img-0001.jpg\" alt=\"/problems/mininggold/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Gold Bar Lot. Photo by Pixabay</div></div></center></div><p>It has been a long, tiring week of tests at UCLA. Yourfriend wants to cheer you up, so he invites you over to hisdorm to play a new game he recently purchased: <i class=\"itshape\">Mining Gold!</i></p><p>In the game, you are the owner of a goldmine. Yourunderground tunnel network can be represented as a rooted treewith <span class=\"tex2jax_process\">$n$</span> differentcheckpoints, with the tree rooted at checkpoint <span class=\"tex2jax_process\">$1$</span>. Each tunnel connects exactly twocheckpoints, and has a <i class=\"itshape\">transportationvalue</i>, which is the amount of gold that can be gained bytravelling through that tunnel between the checkpoints. Itturns out, some tunnels are very poorly built so every time youtravel through that tunnel you need to use some gold to hire aguide! Thus, some edges may have a negative <i class=\"itshape\">transportation value</i>.</p><p>Your friend is curious about the gold transportation withinthe goldmine and asks you to answer <span class=\"tex2jax_process\">$q$</span> queries, where each query gives asingle integer <span class=\"tex2jax_process\">$x$</span><span class=\"tex2jax_process\">$(1 \\leq x \\leq n)$</span>. Foreach integer <span class=\"tex2jax_process\">$x$</span>, yourfriend asks you, \"If you travel along some simple path whilestaying in the subtree of <span class=\"tex2jax_process\">$x$</span>, what’s the smallest amount ofgold you can possibly gain?\" In other words, you want to findthe minimum sum of <i class=\"itshape\">transportation values</i>of all the tunnels traveled through if you start at checkpoint<span class=\"tex2jax_process\">$x$</span> and travel to somecheckpoint in its subtree without visiting any checkpoint twiceand without ever leaving the subtree of <span class=\"tex2jax_process\">$x$</span>.</p><h2>Input</h2><p>The first line of input gives <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1\\leq n, q \\leq 2 \\cdot 10^5)$</span>, the number of checkpointsand queries, respectively.</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> lineswill give three integers per line in the form <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$c$</span>, denoting an edge betweencheckpoints <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$(1 \\leq a, b \\leq n, a \\neq b)$</span> withtransportation value <span class=\"tex2jax_process\">$c$</span><span class=\"tex2jax_process\">$(-10^9 \\leq c \\leq10^9)$</span>.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines willgive a single integer <span class=\"tex2jax_process\">$x$</span>,the checkpoint in which to process the current query.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$q$</span> lines, wherethe <span class=\"tex2jax_process\">$i^{th}$</span> line willcontain the answer to the <span class=\"tex2jax_process\">$i^{th}$</span> query.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input gives <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1\\leq n, q \\leq 2 \\cdot 10^5)$</span>, the number of checkpointsand queries, respectively.</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> lineswill give three integers per line in the form <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$c$</span>, denoting an edge betweencheckpoints <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$(1 \\leq a, b \\leq n, a \\neq b)$</span> withtransportation value <span class=\"tex2jax_process\">$c$</span><span class=\"tex2jax_process\">$(-10^9 \\leq c \\leq10^9)$</span>.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines willgive a single integer <span class=\"tex2jax_process\">$x$</span>,the checkpoint in which to process the current query.</p>",
+    "text": "The first line of input gives n and q $(1 <= n, q <= 2 * 10^5)$, the number of checkpoints and queries, respectively. The next n - 1 lines will give three integers per line in the form a b c, denoting an edge between checkpoints a and b (1 <= a, b <= n, a != b) with transportation value c $(-10^9 <= c <= 10^9). The next q$ lines will give a single integer x, the checkpoint in which to process the current query."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$q$</span> lines, wherethe <span class=\"tex2jax_process\">$i^{th}$</span> line willcontain the answer to the <span class=\"tex2jax_process\">$i^{th}$</span> query.</p>",
+    "text": "Output q lines, where the i^{th} line will contain the answer to the i^{th} query."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n1 2 -1\n2 3 2\n2 4 3\n4\n2\n3\n1",
+      "output": "0\n2\n0\n-1"
+    },
+    {
+      "input": "1 2\n1\n1",
+      "output": "0\n0"
+    },
+    {
+      "input": "5 5\n1 2 1\n2 3 -2\n3 4 3\n4 5 -4\n1\n2\n3\n4\n5",
+      "output": "-2\n-3\n-1\n-4\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Justin Li"
+    ],
+    "source": "CodeSprintLA 2020 (UCLA ACM-ICPC)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.14",
+    "shortest": "639",
+    "fullSolves": "18",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

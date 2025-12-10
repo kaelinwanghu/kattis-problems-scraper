@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/digitsofunity",
+  "ProblemTitle": "Digits of Unity",
+  "ProblemSlug": "digitsofunity",
+  "ProblemDescription": "At the beginning of the school year, the students in the International College of Paper Cutters (ICPC) choose their student IDs. The students can choose any positive integer less than or equal to some maximum number for their IDs, but no two students can choose the same student ID. After some deliberation among the ranks, the students decided they wanted to find some common ground between all their IDs. In particular, they want to choose their IDs such that the bitwise AND of all of their student IDs has at least some minimum number of 1-bits. The students of the ICPC are asking you to write a program to compute the number of ways to do this. Two assignments are different if there is at least one student that has a different student ID in each assignment. The bitwise AND of two integers a and b is an integer c whose binary representation is as follows: the ith bit of c is 1 if and only if the ith bits of both a and b are 1. C, C++, Java, and Python all support computing the bitwise AND of two integers using the & operator. This definition generalizes to sets of numbers. The bitwise AND of a set of integers S is an integer c whose binary representation is as follows: the ith bit of c is 1 if and only if the ith bit of each element of S is 1. Input The single line of input contains three integers n (1<= n <= 5 * 10^5), k (1 <= k <= 5 * 10^5), and m (n <= m <= 5 * 10^6), where n is the number of students, k is the required minimum number of common bits, and m is the maximum number any student ID could be. Output Output a single integer, which is the number of ways to choose n distinct student IDs from the range $[1, m] such that the number of 1$-bits in the bitwise AND of the student IDs has at least k 1-bits. Since the answer may be large, output it modulo $998\\, 244\\, 353$. Sample Explanation There are 2 students, they want the bitwise AND of their student IDs to have at least 2 1-bits and the maximum allowed student ID is 10. The valid ID assignments are $\\{ (3, 7), (5, 7), (6, 7), (7, 3), (7, 5), (7, 6)\\} $.",
+  "ProblemDescriptionHtml": "<p>At the beginning of the school year, the students in theInternational College of Paper Cutters (ICPC) choose theirstudent IDs. The students can choose any positive integer lessthan or equal to some maximum number for their IDs, but no twostudents can choose the same student ID.</p><p>After some deliberation among the ranks, the studentsdecided they wanted to find some common ground between alltheir IDs. In particular, they want to choose their IDs suchthat the bitwise AND of all of their student IDs has at leastsome minimum number of <span class=\"tex2jax_process\">$1$</span>-bits. The students of the ICPC areasking you to write a program to compute the number of ways todo this. Two assignments are different if there is at least onestudent that has a different student ID in each assignment.</p><p>The bitwise AND of two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> is an integer <span class=\"tex2jax_process\">$c$</span> whose binary representation is asfollows: the <span class=\"tex2jax_process\">$i$</span>th bit of<span class=\"tex2jax_process\">$c$</span> is <span class=\"tex2jax_process\">$1$</span> if and only if the <span class=\"tex2jax_process\">$i$</span>th bits of both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are <span class=\"tex2jax_process\">$1$</span>. C, C++, Java, and Python allsupport computing the bitwise AND of two integers using the<tt class=\"ttfamily\">&amp;</tt> operator.</p><p>This definition generalizes to sets of numbers. The bitwiseAND of a set of integers <span class=\"tex2jax_process\">$S$</span> is an integer <span class=\"tex2jax_process\">$c$</span> whose binary representation is asfollows: the <span class=\"tex2jax_process\">$i$</span>th bit of<span class=\"tex2jax_process\">$c$</span> is <span class=\"tex2jax_process\">$1$</span> if and only if the <span class=\"tex2jax_process\">$i$</span>th bit of each element of<span class=\"tex2jax_process\">$S$</span> is <span class=\"tex2jax_process\">$1$</span>.</p><h2>Input</h2><p>The single line of input contains three integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 5 \\times 10^5$</span>),<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq 5 \\times 10^5$</span>), and<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n \\leq m \\leq 5 \\times 10^6$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number ofstudents, <span class=\"tex2jax_process\">$k$</span> is therequired minimum number of common bits, and <span class=\"tex2jax_process\">$m$</span> is the maximum number any studentID could be.</p><h2>Output</h2><p>Output a single integer, which is the number of ways tochoose <span class=\"tex2jax_process\">$n$</span> distinctstudent IDs from the range <span class=\"tex2jax_process\">$[1,m]$</span> such that the number of <span class=\"tex2jax_process\">$1$</span>-bits in the bitwise AND of thestudent IDs has at least <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$1$</span>-bits. Since the answer may belarge, output it modulo <span class=\"tex2jax_process\">$998\\,244\\, 353$</span>.</p><h2>Sample Explanation</h2><p>There are <span class=\"tex2jax_process\">$2$</span> students,they want the bitwise AND of their student IDs to have at least<span class=\"tex2jax_process\">$2$</span> <span class=\"tex2jax_process\">$1$</span>-bits and the maximum allowedstudent ID is <span class=\"tex2jax_process\">$10$</span>. Thevalid ID assignments are <span class=\"tex2jax_process\">$\\{ (3,7), (5, 7), (6, 7), (7, 3), (7, 5), (7, 6)\\} $</span>.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains three integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 5 \\times 10^5$</span>),<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq 5 \\times 10^5$</span>), and<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n \\leq m \\leq 5 \\times 10^6$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number ofstudents, <span class=\"tex2jax_process\">$k$</span> is therequired minimum number of common bits, and <span class=\"tex2jax_process\">$m$</span> is the maximum number any studentID could be.</p>",
+    "text": "The single line of input contains three integers n (1<= n <= 5 * 10^5), k (1 <= k <= 5 * 10^5), and m (n <= m <= 5 * 10^6), where n is the number of students, k is the required minimum number of common bits, and m is the maximum number any student ID could be."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the number of ways tochoose <span class=\"tex2jax_process\">$n$</span> distinctstudent IDs from the range <span class=\"tex2jax_process\">$[1,m]$</span> such that the number of <span class=\"tex2jax_process\">$1$</span>-bits in the bitwise AND of thestudent IDs has at least <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$1$</span>-bits. Since the answer may belarge, output it modulo <span class=\"tex2jax_process\">$998\\,244\\, 353$</span>.</p><h2>Sample Explanation</h2><p>There are <span class=\"tex2jax_process\">$2$</span> students,they want the bitwise AND of their student IDs to have at least<span class=\"tex2jax_process\">$2$</span> <span class=\"tex2jax_process\">$1$</span>-bits and the maximum allowedstudent ID is <span class=\"tex2jax_process\">$10$</span>. Thevalid ID assignments are <span class=\"tex2jax_process\">$\\{ (3,7), (5, 7), (6, 7), (7, 3), (7, 5), (7, 6)\\} $</span>.</p>",
+    "text": "Output a single integer, which is the number of ways to choose n distinct student IDs from the range $[1, m] such that the number of 1$-bits in the bitwise AND of the student IDs has at least k 1-bits. Since the answer may be large, output it modulo $998\\, 244\\, 353. Sample Explanation There are 2$ students, they want the bitwise AND of their student IDs to have at least 2 1-bits and the maximum allowed student ID is 10. The valid ID assignments are $\\{ (3, 7), (5, 7), (6, 7), (7, 3), (7, 5), (7, 6)\\} $."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2 10",
+      "output": "6"
+    },
+    {
+      "input": "3 4 14",
+      "output": "0"
+    },
+    {
+      "input": "2 1 100000",
+      "output": "910073387"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "806",
+    "fullSolves": "47",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

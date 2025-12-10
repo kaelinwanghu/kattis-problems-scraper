@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/colorcodes",
+  "ProblemTitle": "Color Codes",
+  "ProblemSlug": "colorcodes",
+  "ProblemDescription": "Picture by designmilk on Flickr, cc by-sa Gray codes are a classic topic in information theory with a number of practical applications, none of which we are concerned with in this problem. An n-bit Gray code is an ordering $(x_1, x_2, \\ldots , x_{2^ n}) of all n$-bit binary strings, with the property that any consecutive pair of strings differ in exactly 1 bit. More formally, for every 1 \\le i < 2^ n, it holds that $d(x_{i}, x_{i+1}) = 1, where d(* , * )$ denotes the Hamming distance between two binary strings. For instance, for n=3, the sequence $(000, 001, 011, 010, 110, 111, 101, 100)$ is a Gray code. While Gray codes are great, they are also a bit, well... gray1. In this problem, we look at a much more colorful variant. For an integer $n \\ge 1 and set of integers P \\subseteq \\{ 1, \\ldots , n\\} $, we say that an ordering (x_1, \\ldots , x_{2^ n}) of all n-bit binary strings is an n-bit color code with palette P, if for all 1 \\le i < 2^ n, it holds that d(x_ i, x_{i+1}) \\in P, i.e., the number of bits by which any consecutive pair of strings differ is in P. Note that for some palettes, color codes do not exist. For instance, if n = 6 and P = \\{ 6\\} , the second string must be the binary negation of the first one, but then the third string must be the negation of the second one, i.e., equal to the first string. Given n and P, can you construct an n-bit color code with palette P? Input The first line of input consists of two integers n (1 \\le n \\le 16) and p ($1 \\le p \\le n). Then follow a line with p distinct integers s_1, \\ldots , s_ p (1 <= s_ i <= n$ for each i) – the elements of P. Output If there is an n-bit color code with palette P, output 2^ n lines, containing the elements of such a code, in order. If there are many different codes, any one will be accepted. If no such code exists, output “impossible”.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/colorcodes/file/statement/en/img-0001.jpg\" alt=\"/problems/colorcodes/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://www.flickr.com/photos/designmilk/23965668670\">Picture</a>by designmilk on Flickr, cc by-sa</div></div><em>Gray codes</em> are a classic topic in informationtheory with a number of practical applications, none of whichwe are concerned with in this problem. An <span class=\"tex2jax_process\">$n$</span>-bit Gray code is an ordering<span class=\"tex2jax_process\">$(x_1, x_2, \\ldots , x_{2^n})$</span> of all <span class=\"tex2jax_process\">$n$</span>-bitbinary strings, with the property that any consecutive pair ofstrings differ in exactly <span class=\"tex2jax_process\">$1$</span> bit. More formally, for every<span class=\"tex2jax_process\">$1 \\le i &lt; 2^ n$</span>, itholds that <span class=\"tex2jax_process\">$d(x_{i}, x_{i+1}) =1$</span>, where <span class=\"tex2jax_process\">$d(\\cdot , \\cdot)$</span> denotes the Hamming distance between two binarystrings. For instance, for <span class=\"tex2jax_process\">$n=3$</span>, the sequence <span class=\"tex2jax_process\">$(000, 001, 011, 010, 110, 111, 101,100)$</span> is a Gray code.<p>While Gray codes are great, they are also a bit, well...gray<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a>. In this problem, we look at a muchmore colorful variant.</p><p>For an integer <span class=\"tex2jax_process\">$n \\ge1$</span> and set of integers <span class=\"tex2jax_process\">$P\\subseteq \\{ 1, \\ldots , n\\} $</span>, we say that an ordering<span class=\"tex2jax_process\">$(x_1, \\ldots , x_{2^ n})$</span>of all <span class=\"tex2jax_process\">$n$</span>-bit binarystrings is an <em><span class=\"tex2jax_process\">$n$</span>-bitcolor code with palette <span class=\"tex2jax_process\">$P$</span></em>, if for all <span class=\"tex2jax_process\">$1 \\le i &lt; 2^ n$</span>, it holds that<span class=\"tex2jax_process\">$d(x_ i, x_{i+1}) \\in P$</span>,i.e., the number of bits by which any consecutive pair ofstrings differ is in <span class=\"tex2jax_process\">$P$</span>.</p><p>Note that for some palettes, color codes do not exist. Forinstance, if <span class=\"tex2jax_process\">$n = 6$</span> and<span class=\"tex2jax_process\">$P = \\{ 6\\} $</span>, the secondstring must be the binary negation of the first one, but thenthe third string must be the negation of the second one, i.e.,equal to the first string.</p><p>Given <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$P$</span>, can you construct an<span class=\"tex2jax_process\">$n$</span>-bit color code withpalette <span class=\"tex2jax_process\">$P$</span>?</p><h2>Input</h2><p>The first line of input consists of two integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 16$</span>) and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le p \\le n$</span>). Then follow a line with <span class=\"tex2jax_process\">$p$</span> distinct integers <span class=\"tex2jax_process\">$s_1, \\ldots , s_ p$</span> (<span class=\"tex2jax_process\">$1 \\leq s_ i \\leq n$</span> for each<span class=\"tex2jax_process\">$i$</span>) – the elements of<span class=\"tex2jax_process\">$P$</span>.</p><h2>Output</h2><p>If there is an <span class=\"tex2jax_process\">$n$</span>-bitcolor code with palette <span class=\"tex2jax_process\">$P$</span>, output <span class=\"tex2jax_process\">$2^ n$</span> lines, containing the elementsof such a code, in order. If there are many different codes,any one will be accepted. If no such code exists, output“<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of two integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 16$</span>) and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le p \\le n$</span>). Then follow a line with <span class=\"tex2jax_process\">$p$</span> distinct integers <span class=\"tex2jax_process\">$s_1, \\ldots , s_ p$</span> (<span class=\"tex2jax_process\">$1 \\leq s_ i \\leq n$</span> for each<span class=\"tex2jax_process\">$i$</span>) – the elements of<span class=\"tex2jax_process\">$P$</span>.</p>",
+    "text": "The first line of input consists of two integers n (1 \\le n \\le 16) and p ($1 \\le p \\le n). Then follow a line with p distinct integers s_1, \\ldots , s_ p (1 <= s_ i <= n$ for each i) – the elements of P."
+  },
+  "OutputSection": {
+    "html": "<p>If there is an <span class=\"tex2jax_process\">$n$</span>-bitcolor code with palette <span class=\"tex2jax_process\">$P$</span>, output <span class=\"tex2jax_process\">$2^ n$</span> lines, containing the elementsof such a code, in order. If there are many different codes,any one will be accepted. If no such code exists, output“<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "If there is an n-bit color code with palette P, output 2^ n lines, containing the elements of such a code, in order. If there are many different codes, any one will be accepted. If no such code exists, output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "6 1\n6",
+      "output": "impossible"
+    },
+    {
+      "input": "3 1\n1",
+      "output": "000\n001\n011\n010\n110\n111\n101\n100"
+    },
+    {
+      "input": "4 2\n3 2",
+      "output": "0110\n1101\n1011\n0001\n0111\n1100\n1001\n0000\n0101\n0011\n1111\n1010\n0100\n1000\n0010\n1110"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "KTH Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "986",
+    "fullSolves": "15",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

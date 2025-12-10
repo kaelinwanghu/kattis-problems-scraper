@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/spin",
+  "ProblemTitle": "Spin Doctor",
+  "ProblemSlug": "spin",
+  "ProblemDescription": "As an employee of the world’s most respected political polling corporation, you must take complex, real-world issues and simplify them down to a few numbers. It isn’t always easy. A big election is coming up and, at the request of Candidate X, you have just finished polling n people. You have gathered three pieces of information from each person, with the values for the i^\\text {th} person recorded as: a_ i – the number of digits of \\pi they have memorized b_ i – the number of hairs on their head c_ i – whether they will vote for Candidate X Unfortunately, you are beginning to wonder if these are really the most relevant questions to ask. In fact, you cannot see any correlation between a, b, and c in the data. Of course, you cannot just contradict your customer – that is a good way to lose your job! Perhaps the answer is to find some weighting formula to make the results look meaningful. You will pick two real values S and T, and sort the poll results (a_ i, b_ i, c_ i) by the measure a_ i * S + b_ i * T. The sort will look best if the results having c_ i true are clustered as close to each other as possible. More precisely, if j and k are the indices of the first and last results with c_ i true, you want to minimize the cluster size which is k-j+1. Note that some choices of S and T will result in ties among the $(a_ i,b_ i,c_ i)$ triples. When this happens, you should assume the worst possible ordering occurs (that which maximizes the cluster size for this $(S, T)$ pair). Input The input starts with a line containing n ($1 <= n <= 250\\, 000$), which is the number of people polled. This is followed by one line for each person polled. Each of those lines contains integers a_ i (0 <= a_ i <= 2\\, 000\\, 000), b_ i (0 <= b_ i <= 2\\, 000\\, 000), and c_ i, where c_ i is 1 if the person will vote for Candidate X and 0 otherwise. The input is guaranteed to contain at least one person who will vote for Candidate X. Output Display the smallest possible cluster size over all possible (S, T) pairs.",
+  "ProblemDescriptionHtml": "<p>As an employee of the world’s most respected politicalpolling corporation, you must take complex, real-world issuesand simplify them down to a few numbers. It isn’t always easy.A big election is coming up and, at the request ofCandidate&nbsp;X, you have just finished polling <span class=\"tex2jax_process\">$n$</span>&nbsp;people. You have gatheredthree pieces of information from each person, with the valuesfor the <span class=\"tex2jax_process\">$i^\\text {th}$</span>person recorded as:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$a_ i$</span> – the numberof digits of <span class=\"tex2jax_process\">$\\pi $</span>they have memorized</p></li><li><p><span class=\"tex2jax_process\">$b_ i$</span> – the numberof hairs on their head</p></li><li><p><span class=\"tex2jax_process\">$c_ i$</span> – whetherthey will vote for Candidate&nbsp;X</p></li></ul><p>Unfortunately, you are beginning to wonder if these arereally the most relevant questions to ask. In fact, you cannotsee any correlation between <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, and <span class=\"tex2jax_process\">$c$</span> in the data. Of course, you cannotjust contradict your customer – that is a good way to lose yourjob!</p><p>Perhaps the answer is to find some weighting formula to makethe results look meaningful. You will pick two real values<span class=\"tex2jax_process\">$S$</span> and <span class=\"tex2jax_process\">$T$</span>, and sort the poll results<span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$(a_ i, b_ i, c_ i)$</span></span> by themeasure <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$a_ i \\cdot S + b_ i \\cdot T$</span></span>.The sort will look best if the results having <span class=\"tex2jax_process\">$c_ i$</span> true are clustered as close toeach other as possible. More precisely, if <span class=\"tex2jax_process\">$j$</span> and <span class=\"tex2jax_process\">$k$</span> are the indices of the first andlast results with <span class=\"tex2jax_process\">$c_ i$</span>true, you want to minimize the <em>cluster size</em> which is<span class=\"tex2jax_process\">$k-j+1$</span>. Note that somechoices of <span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$T$</span> will result in tiesamong the <span class=\"tex2jax_process\">$(a_ i,b_ i,c_i)$</span> triples. When this happens, you should assume theworst possible ordering occurs (that which maximizes thecluster size for this <span class=\"tex2jax_process\">$(S,T)$</span> pair).</p><h2>Input</h2><p>The input starts with a line containing <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 250\\, 000$</span>), which is the number of peoplepolled. This is followed by one line for each person polled.Each of those lines contains integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 2\\, 000\\, 000$</span>),<span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 2\\, 000\\, 000$</span>), and<span class=\"tex2jax_process\">$c_ i$</span>, where <span class=\"tex2jax_process\">$c_ i$</span> is <span class=\"tex2jax_process\">$1$</span> if the person will vote forCandidate&nbsp;X and <span class=\"tex2jax_process\">$0$</span>otherwise. The input is guaranteed to contain at least oneperson who will vote for Candidate&nbsp;X.</p><h2>Output</h2><p>Display the smallest possible cluster size over all possible<span class=\"tex2jax_process\">$(S, T)$</span> pairs.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a line containing <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 250\\, 000$</span>), which is the number of peoplepolled. This is followed by one line for each person polled.Each of those lines contains integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 2\\, 000\\, 000$</span>),<span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 2\\, 000\\, 000$</span>), and<span class=\"tex2jax_process\">$c_ i$</span>, where <span class=\"tex2jax_process\">$c_ i$</span> is <span class=\"tex2jax_process\">$1$</span> if the person will vote forCandidate&nbsp;X and <span class=\"tex2jax_process\">$0$</span>otherwise. The input is guaranteed to contain at least oneperson who will vote for Candidate&nbsp;X.</p>",
+    "text": "The input starts with a line containing n ($1 <= n <= 250\\, 000$), which is the number of people polled. This is followed by one line for each person polled. Each of those lines contains integers a_ i (0 <= a_ i <= 2\\, 000\\, 000), b_ i (0 <= b_ i <= 2\\, 000\\, 000), and c_ i, where c_ i is 1 if the person will vote for Candidate X and 0 otherwise. The input is guaranteed to contain at least one person who will vote for Candidate X."
+  },
+  "OutputSection": {
+    "html": "<p>Display the smallest possible cluster size over all possible<span class=\"tex2jax_process\">$(S, T)$</span> pairs.</p>",
+    "text": "Display the smallest possible cluster size over all possible (S, T) pairs."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n0 10 0\n10 0 1\n12 8 1\n5 5 0\n11 2 1\n11 3 0",
+      "output": "4"
+    },
+    {
+      "input": "10\n6 1 1\n0 2 0\n2 1 1\n6 1 1\n8 2 0\n4 4 0\n4 0 0\n2 3 1\n6 1 0\n6 3 1",
+      "output": "8"
+    },
+    {
+      "input": "5\n5 7 0\n3 4 0\n5 7 0\n5 7 1\n9 4 0",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2016",
+    "fastest": "0.20",
+    "shortest": "3061",
+    "fullSolves": "48",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "66"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/bokforing",
+  "ProblemTitle": "Accounting",
+  "ProblemSlug": "bokforing",
+  "ProblemDescription": "Erika the economist studies economic inequality. Her model starts in a situation where everybody has the same amount of money. After that, people’s wealth changes in various complicated ways. Erika needs to run a simulation a large number of times to check if her model works. The simulation consists of N people, each of whom begins with 0 kroners. Then Q events happen, of three different types: An event of type “SET i x” means that the ith person’s wealth is set to x. An event of type “RESTART x” means that the simulation is restarted, and everybody’s wealth is set to x. An event of type “PRINT i” reports the current wealth of the ith person. Unfortunately, Erika’s current implementation is very slow; it takes far too much time to keep track of how much money everybody has. She decides to use her algorithmic insights to speed up the simulation. Input The first line includes two integers N and Q, where 1 <= N <= 10^6 and 1 <= Q <= 2 * 10^5. The following Q lines each start with a string that is either “SET”, “RESTART”, or “PRINT”. There is guaranteed to be at least one event of type “PRINT”. If the string is “SET” then it is followed by two integers i and x with 1 <= i <= N and 0 <= x <= 10^4. If the string is “RESTART” then it is followed by an integer x with 0 <= x <= 10^4. If the string is “PRINT” then it is followed by an integer i with 1 <= i <= N. Output For each event of type “PRINT”, write the ith person’s capital.",
+  "ProblemDescriptionHtml": "<p>Erika the economist studies economic inequality. Her modelstarts in a situation where everybody has the same amount ofmoney. After that, people’s wealth changes in variouscomplicated ways.</p><p>Erika needs to run a simulation a large number of times tocheck if her model works. The simulation consists of<span class=\"tex2jax_process\">$N$</span> people, each of whombegins with <span class=\"tex2jax_process\">$0$</span>&nbsp;kroners. Then <span class=\"tex2jax_process\">$Q$</span> events happen, of three differenttypes:</p><ol class=\"enumerate\"><li><p>An event of type “SET <span class=\"tex2jax_process\">$i$</span> <span class=\"tex2jax_process\">$x$</span>” means that the <span class=\"tex2jax_process\">$i$</span>th person’s wealth is set to<span class=\"tex2jax_process\">$x$</span>.</p></li><li><p>An event of type “RESTART <span class=\"tex2jax_process\">$x$</span>” means that the simulation isrestarted, and everybody’s wealth is set to <span class=\"tex2jax_process\">$x$</span>.</p></li><li><p>An event of type “PRINT <span class=\"tex2jax_process\">$i$</span>” reports the current wealth ofthe <span class=\"tex2jax_process\">$i$</span>th person.</p></li></ol><p>Unfortunately, Erika’s current implementation is very slow;it takes far too much time to keep track of how much moneyeverybody has. She decides to use her algorithmic insights tospeed up the simulation.</p><h2>Input</h2><p>The first line includes two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$Q$</span>, where <span class=\"tex2jax_process\">$1 \\leq N \\leq 10^6$</span> and <span class=\"tex2jax_process\">$1 \\leq Q \\leq 2 \\cdot 10^5$</span>. Thefollowing <span class=\"tex2jax_process\">$Q$</span> lines eachstart with a string that is either “SET”, “RESTART”, or“PRINT”. There is guaranteed to be at least one event of type“PRINT”.</p><p>If the string is “SET” then it is followed by two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$x$</span> with <span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span> and <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^4$</span>. If the string is“RESTART” then it is followed by an integer <span class=\"tex2jax_process\">$x$</span> with <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^4$</span>. If the string is“PRINT” then it is followed by an integer <span class=\"tex2jax_process\">$i$</span> with <span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span>.</p><h2>Output</h2><p>For each event of type “PRINT”, write the <span class=\"tex2jax_process\">$i$</span>th person’s capital.</p>",
+  "InputSection": {
+    "html": "<p>The first line includes two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$Q$</span>, where <span class=\"tex2jax_process\">$1 \\leq N \\leq 10^6$</span> and <span class=\"tex2jax_process\">$1 \\leq Q \\leq 2 \\cdot 10^5$</span>. Thefollowing <span class=\"tex2jax_process\">$Q$</span> lines eachstart with a string that is either “SET”, “RESTART”, or“PRINT”. There is guaranteed to be at least one event of type“PRINT”.</p><p>If the string is “SET” then it is followed by two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$x$</span> with <span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span> and <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^4$</span>. If the string is“RESTART” then it is followed by an integer <span class=\"tex2jax_process\">$x$</span> with <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^4$</span>. If the string is“PRINT” then it is followed by an integer <span class=\"tex2jax_process\">$i$</span> with <span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span>.</p>",
+    "text": "The first line includes two integers N and Q, where 1 <= N <= 10^6 and 1 <= Q <= 2 * 10^5. The following Q lines each start with a string that is either “SET”, “RESTART”, or “PRINT”. There is guaranteed to be at least one event of type “PRINT”. If the string is “SET” then it is followed by two integers i and x with 1 <= i <= N and 0 <= x <= 10^4. If the string is “RESTART” then it is followed by an integer x with 0 <= x <= 10^4. If the string is “PRINT” then it is followed by an integer i with 1 <= i <= N."
+  },
+  "OutputSection": {
+    "html": "<p>For each event of type “PRINT”, write the <span class=\"tex2jax_process\">$i$</span>th person’s capital.</p>",
+    "text": "For each event of type “PRINT”, write the ith person’s capital."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5\nSET 1 7\nPRINT 1\nPRINT 2\nRESTART 33\nPRINT 1",
+      "output": "7\n0\n33"
+    },
+    {
+      "input": "5 7\nRESTART 5\nSET 3 7\nPRINT 1\nPRINT 2\nPRINT 3\nPRINT 4\nPRINT 5",
+      "output": "5\n5\n7\n5\n5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Kodsport Summer Challenge 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "66",
+    "fullSolves": "1828",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "sv",
+        "name": "Svenska"
+      }
+    ]
+  }
+}

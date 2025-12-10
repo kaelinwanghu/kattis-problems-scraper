@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/morsenumbers",
+  "ProblemTitle": "Morse Numbers",
+  "ProblemSlug": "morsenumbers",
+  "ProblemDescription": "Image by OpenClipArt.org, Public domain Morse code was used in the 1800s to send telegraph messages. While Morse code can be used to send messages with both letters and digits, we will focus on sending messages that are numbers (sequences of digits, with spaces between numbers). Each decimal digit in Morse code is encoded into a sequence of dits and dashes. Each dit is a sound that takes 1 unit of time to send, and each dash is a sound that takes 3 units. Between consecutive symbols (dits or dashes) from the same digit, there is 1 unit of silence. Also, there is a silence lasting 3 units between two digits in the same number. The space between two numbers is represented by 7 units of silence. Given a message that is a sequence of numbers, your job is to determine the total number of time units to transmit that message. The Morse code for digits is as follows: digit Morse code sequence 0 dash dash dash dash dash 1 dit dash dash dash dash 2 dit dit dash dash dash 3 dit dit dit dash dash 4 dit dit dit dit dash 5 dit dit dit dit dit 6 dash dit dit dit dit 7 dash dash dit dit dit 8 dash dash dash dit dit 9 dash dash dash dash dit Input The input is two lines. The first has a single positive integer, N, between 1 and 20, inclusive. It represents the number of integers making up the message. The second line holds the message. It consists of N integers between 0 and 999\\, 999\\, 999, inclusive. A single space separates each integer in the message. There is only one integer (zero) that starts with a leading 0. Output The output is a positive number, representing the number of time units to transmit the message.",
+  "ProblemDescriptionHtml": "<div style=\"width:41.00%\" class=\"illustration\"><img src=\"/problems/morsenumbers/file/statement/en/img-0001.png\" alt=\"/problems/morsenumbers/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://openclipart.org/detail/313656/morse-code-signal-key-line-art\">OpenClipArt.org</a>, Public domain</div></div><p>Morse code was used in the 1800s to send telegraph messages.While Morse code can be used to send messages with both lettersand digits, we will focus on sending messages that are numbers(sequences of digits, with spaces between numbers).</p><p>Each decimal digit in Morse code is encoded into a sequenceof <em>dits</em> and <em>dashes</em>. Each dit is a sound thattakes <span class=\"tex2jax_process\">$1$</span> unit of time tosend, and each dash is a sound that takes <span class=\"tex2jax_process\">$3$</span> units. Between consecutive symbols(dits or dashes) from the same digit, there is <span class=\"tex2jax_process\">$1$</span> unit of silence. Also, there is asilence lasting <span class=\"tex2jax_process\">$3$</span> unitsbetween two digits in the same number. The space between twonumbers is represented by <span class=\"tex2jax_process\">$7$</span> units of silence.</p><p>Given a message that is a sequence of numbers, your job isto determine the total number of time units to transmit thatmessage.</p><p>The Morse code for digits is as follows:<br></p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>digit</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Morse code sequence</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>0</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>dash dash dash dash dash</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>1</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dit dash dash dash dash</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>2</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dit dit dash dash dash</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>3</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dit dit dit dash dash</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>4</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dit dit dit dit dash</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>5</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dit dit dit dit dit</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>6</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dash dit dit dit dit</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>7</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dash dash dit dit dit</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>8</p></td><td style=\"text-align:left; border-right:1px solid black\"><p>dash dash dash dit dit</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>9</p></td><td style=\"text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>dash dash dash dash dit</p></td></tr></tbody></table><h2>Input</h2><p>The input is two lines. The first has a single positiveinteger, <span class=\"tex2jax_process\">$N$</span>, between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span>, inclusive. It represents thenumber of integers making up the message. The second line holdsthe message. It consists of <span class=\"tex2jax_process\">$N$</span> integers between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$999\\, 999\\, 999$</span>, inclusive. A singlespace separates each integer in the message. There is only oneinteger (zero) that starts with a leading <span class=\"tex2jax_process\">$0$</span>.</p><h2>Output</h2><p>The output is a positive number, representing the number oftime units to transmit the message.</p>",
+  "InputSection": {
+    "html": "<p>The input is two lines. The first has a single positiveinteger, <span class=\"tex2jax_process\">$N$</span>, between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span>, inclusive. It represents thenumber of integers making up the message. The second line holdsthe message. It consists of <span class=\"tex2jax_process\">$N$</span> integers between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$999\\, 999\\, 999$</span>, inclusive. A singlespace separates each integer in the message. There is only oneinteger (zero) that starts with a leading <span class=\"tex2jax_process\">$0$</span>.</p>",
+    "text": "The input is two lines. The first has a single positive integer, N, between 1 and 20, inclusive. It represents the number of integers making up the message. The second line holds the message. It consists of N integers between 0 and 999\\, 999\\, 999, inclusive. A single space separates each integer in the message. There is only one integer (zero) that starts with a leading 0."
+  },
+  "OutputSection": {
+    "html": "<p>The output is a positive number, representing the number oftime units to transmit the message.</p>",
+    "text": "The output is a positive number, representing the number of time units to transmit the message."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n5",
+      "output": "9"
+    },
+    {
+      "input": "3\n2022 4 28",
+      "output": "131"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Owen Kaser"
+    ],
+    "source": "NB High School Programming Competition 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "47",
+    "fullSolves": "42",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

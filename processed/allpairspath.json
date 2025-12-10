@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/allpairspath",
+  "ProblemTitle": "All Pairs Shortest Path",
+  "ProblemSlug": "allpairspath",
+  "ProblemDescription": "Input The input consists of several test cases. Each test case starts with a line with three non-negative integers, 1 \\le n \\le 150, 0 \\le m \\le 5000 and 1 \\le q \\le 1000, separated by single single spaces, where n is the numbers of nodes in the graph, m the number of edges and q the number of queries. Nodes are numbered from 0 to n-1. Then follow m lines, each line consisting of three (space-separated) integers u, v and w indicating that there is an edge from u to v in the graph with weight -1000 \\le w \\le 1000. Then follow q lines of queries, each consisting of two node numbers u and v (separated by a space), asking for the minimum distance from node u to node v. Input will be terminated by a line containing 0 0 0, this line should not be processed. Output For each query, output a single line containing the minimum distance from node u to v, or the word Impossible if there is no path from u to v, or -Infinity if there are arbitrarily short paths from u to v. Print a blank line after each test case.",
+  "ProblemDescriptionHtml": "<h2>Input</h2><p>The input consists of several test cases. Each test casestarts with a line with three non-negative integers,<span class=\"tex2jax_process\">$1 \\le n \\le 150$</span>,<span class=\"tex2jax_process\">$0 \\le m \\le 5000$</span> and<span class=\"tex2jax_process\">$1 \\le q \\le 1000$</span>,separated by single single spaces, where <span class=\"tex2jax_process\">$n$</span> is the numbers of nodes in thegraph, <span class=\"tex2jax_process\">$m$</span> the number ofedges and <span class=\"tex2jax_process\">$q$</span> the numberof queries. Nodes are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>. Then follow <span class=\"tex2jax_process\">$m$</span> lines, each line consisting ofthree (space-separated) integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$w$</span> indicating that there is an edgefrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> in the graph with weight<span class=\"tex2jax_process\">$-1000 \\le w \\le 1000$</span>.Then follow <span class=\"tex2jax_process\">$q$</span> lines ofqueries, each consisting of two node numbers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (separated by a space), asking forthe minimum distance from node <span class=\"tex2jax_process\">$u$</span> to node <span class=\"tex2jax_process\">$v$</span>.</p><p>Input will be terminated by a line containing <tt class=\"ttfamily\">0 0 0</tt>, this line should <em>not</em> beprocessed.</p><h2>Output</h2><p>For each query, output a single line containing the minimumdistance from node <span class=\"tex2jax_process\">$u$</span> to<span class=\"tex2jax_process\">$v$</span>, or the word<tt class=\"ttfamily\">Impossible</tt> if there is no path from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>, or <tt class=\"ttfamily\">-Infinity</tt> if there are arbitrarily short pathsfrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. Print a blank line after eachtest case.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of several test cases. Each test casestarts with a line with three non-negative integers,<span class=\"tex2jax_process\">$1 \\le n \\le 150$</span>,<span class=\"tex2jax_process\">$0 \\le m \\le 5000$</span> and<span class=\"tex2jax_process\">$1 \\le q \\le 1000$</span>,separated by single single spaces, where <span class=\"tex2jax_process\">$n$</span> is the numbers of nodes in thegraph, <span class=\"tex2jax_process\">$m$</span> the number ofedges and <span class=\"tex2jax_process\">$q$</span> the numberof queries. Nodes are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>. Then follow <span class=\"tex2jax_process\">$m$</span> lines, each line consisting ofthree (space-separated) integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$w$</span> indicating that there is an edgefrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> in the graph with weight<span class=\"tex2jax_process\">$-1000 \\le w \\le 1000$</span>.Then follow <span class=\"tex2jax_process\">$q$</span> lines ofqueries, each consisting of two node numbers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (separated by a space), asking forthe minimum distance from node <span class=\"tex2jax_process\">$u$</span> to node <span class=\"tex2jax_process\">$v$</span>.</p><p>Input will be terminated by a line containing <tt class=\"ttfamily\">0 0 0</tt>, this line should <em>not</em> beprocessed.</p>",
+    "text": "The input consists of several test cases. Each test case starts with a line with three non-negative integers, 1 \\le n \\le 150, 0 \\le m \\le 5000 and 1 \\le q \\le 1000, separated by single single spaces, where n is the numbers of nodes in the graph, m the number of edges and q the number of queries. Nodes are numbered from 0 to n-1. Then follow m lines, each line consisting of three (space-separated) integers u, v and w indicating that there is an edge from u to v in the graph with weight -1000 \\le w \\le 1000. Then follow q lines of queries, each consisting of two node numbers u and v (separated by a space), asking for the minimum distance from node u to node v. Input will be terminated by a line containing 0 0 0, this line should not be processed."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, output a single line containing the minimumdistance from node <span class=\"tex2jax_process\">$u$</span> to<span class=\"tex2jax_process\">$v$</span>, or the word<tt class=\"ttfamily\">Impossible</tt> if there is no path from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>, or <tt class=\"ttfamily\">-Infinity</tt> if there are arbitrarily short pathsfrom <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. Print a blank line after eachtest case.</p>",
+    "text": "For each query, output a single line containing the minimum distance from node u to v, or the word Impossible if there is no path from u to v, or -Infinity if there are arbitrarily short paths from u to v. Print a blank line after each test case."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3 4\n0 1 2\n1 2 2\n3 3 1\n0 2\n1 2\n3 0\n3 3\n2 1 2\n0 1 100\n0 1\n1 0\n0 0 0",
+      "output": "4\n2\nImpossible\n0\n\n100\nImpossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "KTH CSC Popup 2005",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "389",
+    "fullSolves": "2234",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

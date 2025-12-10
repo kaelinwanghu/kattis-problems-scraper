@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/diagonals",
+  "ProblemTitle": "Diagonals",
+  "ProblemSlug": "diagonals",
+  "ProblemDescription": "Diagonals is a pencil puzzle which is played on a square grid. The player must draw a diagonal line corner to corner in every cell in the grid, either top left to bottom right, or bottom left to top right. There are two constraints: Some intersections of gridlines have a number from 0 to 4 inclusive on them, which is the exact number of diagonals that must touch that point. No set of diagonals may form a loop of any size or shape. The following is a $5\\! * \\! 5$ example, with its unique solution: Given the numbers at the intersections of a grid, solve the puzzle. Input The first line of input contains an integer n ($1 \\le n \\le 8$), which is the size of the grid. Each of the next n+1 lines contains a string s ($|s|=n+1, s \\in \\{ \\texttt{0},\\texttt{1},\\texttt{2},\\texttt{3},\\texttt{4},\\texttt{+}\\} ^*$). These are the intersections of the grid, with ‘+’ indicating that there is no number at that intersection. The input data will be such that the puzzle has exactly one solution. Output Output exactly n lines, each with exactly n characters, representing the solution to the puzzle. Each character must be either ‘/’ or ‘\\’. Note that Sample 1 corresponds to the example in the problem description.",
+  "ProblemDescriptionHtml": "<p>Diagonals is a pencil puzzle which is played on a squaregrid. The player must draw a diagonal line corner to corner inevery cell in the grid, either top left to bottom right, orbottom left to top right. There are two constraints:</p><ul class=\"itemize\"><li><p>Some intersections of gridlines have a number from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$4$</span> inclusive on them, which isthe exact number of diagonals that must touch thatpoint.</p></li><li><p>No set of diagonals may form a loop of any size orshape.</p></li></ul><p>The following is a <span class=\"tex2jax_process\">$5\\! \\times\\! 5$</span> example, with its unique solution:</p><center><img src=\"/problems/diagonals/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{diagonals.pdf}\" style=\"width:75.00%\"></center><p>Given the numbers at the intersections of a grid, solve thepuzzle.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 8$</span>), which is the size of the grid.</p><p>Each of the next <span class=\"tex2jax_process\">$n+1$</span>lines contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$|s|=n+1, s \\in \\{\\texttt{0},\\texttt{1},\\texttt{2},\\texttt{3},\\texttt{4},\\texttt{+}\\}^*$</span>). These are the intersections of the grid, with<tt class=\"ttfamily\">‘+’</tt> indicating that there is nonumber at that intersection.</p><p>The input data will be such that the puzzle has exactly onesolution.</p><h2>Output</h2><p>Output exactly <span class=\"tex2jax_process\">$n$</span>lines, each with exactly <span class=\"tex2jax_process\">$n$</span> characters, representing thesolution to the puzzle. Each character must be either<tt class=\"ttfamily\">‘/’</tt> or <tt class=\"ttfamily\">‘\\’</tt>.</p><p>Note that Sample 1 corresponds to the example in the problemdescription.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 8$</span>), which is the size of the grid.</p><p>Each of the next <span class=\"tex2jax_process\">$n+1$</span>lines contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$|s|=n+1, s \\in \\{\\texttt{0},\\texttt{1},\\texttt{2},\\texttt{3},\\texttt{4},\\texttt{+}\\}^*$</span>). These are the intersections of the grid, with<tt class=\"ttfamily\">‘+’</tt> indicating that there is nonumber at that intersection.</p><p>The input data will be such that the puzzle has exactly onesolution.</p>",
+    "text": "The first line of input contains an integer n ($1 \\le n \\le 8), which is the size of the grid. Each of the next n+1$ lines contains a string s ($|s|=n+1, s \\in \\{ \\texttt{0},\\texttt{1},\\texttt{2},\\texttt{3},\\texttt{4},\\texttt{+}\\} ^*$). These are the intersections of the grid, with ‘+’ indicating that there is no number at that intersection. The input data will be such that the puzzle has exactly one solution."
+  },
+  "OutputSection": {
+    "html": "<p>Output exactly <span class=\"tex2jax_process\">$n$</span>lines, each with exactly <span class=\"tex2jax_process\">$n$</span> characters, representing thesolution to the puzzle. Each character must be either<tt class=\"ttfamily\">‘/’</tt> or <tt class=\"ttfamily\">‘\\’</tt>.</p><p>Note that Sample 1 corresponds to the example in the problemdescription.</p>",
+    "text": "Output exactly n lines, each with exactly n characters, representing the solution to the puzzle. Each character must be either ‘/’ or ‘\\’. Note that Sample 1 corresponds to the example in the problem description."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n+1+2++\n1++11+\n+3+2++\n02+++1\n++3+1+\n+1+++1",
+      "output": "\\\\/\\\\\n\\/\\\\/\n\\\\\\\\\\\n////\\\n//\\\\\\"
+    },
+    {
+      "input": "3\n++++\n+1+1\n+31+\n+0+0",
+      "output": "/\\/\n///\n/\\/"
+    },
+    {
+      "input": "4\n+++++\n+3++2\n++3++\n+3+3+\n++2+0",
+      "output": "\\//\\\n\\\\//\n\\\\\\/\n/\\//"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "10 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "David Van Brackle"
+    ],
+    "source": "2021 ICPC North America Regional Programming Contests (March 5 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1853",
+    "fullSolves": "44",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

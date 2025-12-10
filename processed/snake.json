@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/snake",
+  "ProblemTitle": "Snake",
+  "ProblemSlug": "snake",
+  "ProblemDescription": "Google’s version of Snake Snake is a video game classic, preserved at the Museum of Modern Art (MoMA) and listed as one of the “Top 100 Video Games” of all time. The goal of the game is to move a snake’s head to an apple. Once the snake reaches the apple, it eats it and grows in length. A new apple is placed, which the now grown snake must then eat. The game is played on a grid, and every segment of the snake’s body occupies one cell. The snake’s head can turn in three directions, but it cannot go backwards. The body follows the head. The head may not collide with the body or exit the grid. Since the entire snake moves at the same time, the head is allowed to enter the cell that the tail is vacating, unless doing so would cause the snake’s head to move backwards. A snake consisting of just the head (with no other body parts) may move in any direction. Playing the game requires quickness and foresight. It’s all too easy to take turns that put the snake head in a position where it’s doomed to hit the wall or its body before reaching the apple, especially as the snake grows longer. You’re being asked to write a program that can determine whether the snake’s head can reach the apple from a given position, or not and the snake is doomed to die. Input The first line of output contains two integers r and c ($1 \\le r,c \\le 10, r * c \\ge 2$), where the grid has r rows and c columns. Each of the next r lines contains a string of length exactly c characters from the set {‘.’,‘0’,$\\ \\ \\dots \\ \\ ,‘9’,‘a’,\\ \\ \\dots \\ \\ $,‘f’,‘A’} where ‘.’ represents an open cell in the grid, the hexadecimal digits ‘0’,$\\ \\ \\dots \\ \\ ,‘9’ and ‘a’,\\ \\ \\dots \\ \\ $,‘f’ represent the snake, and ‘A’ represents the apple. The snake may be anywhere from one to sixteen characters long, with ‘0’ as its head, followed by the other hexadecimal digits in strict order (‘1’ follows ‘0’, ‘2’ follows ‘1’, etc., with no skipping digits.). It is guaranteed that there is at most one of each digit, each digit (except ‘0’) is adjacent to the immediately previous digit, and that there is exactly one apple in the grid. Output Output a single integer, which is 1 if the snake can reach the apple, and 0 if it cannot and is doomed to die.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/snake/file/statement/en/img-0001.png\" alt=\"/problems/snake/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Google’s version of Snake</div></div>Snake is a video game classic, preserved at the Museum ofModern Art (MoMA) and listed as one of the “Top 100 VideoGames” of all time. The goal of the game is to move a snake’shead to an apple. Once the snake reaches the apple, it eats itand grows in length. A new apple is placed, which the now grownsnake must then eat.<p>The game is played on a grid, and every segment of thesnake’s body occupies one cell. The snake’s head can turn inthree directions, but it cannot go backwards. The body followsthe head. The head may not collide with the body or exit thegrid. Since the entire snake moves at the same time, the headis allowed to enter the cell that the tail is vacating, unlessdoing so would cause the snake’s head to move backwards. Asnake consisting of just the head (with no other body parts)may move in any direction.</p><p>Playing the game requires quickness and foresight. It’s alltoo easy to take turns that put the snake head in a positionwhere it’s doomed to hit the wall or its body before reachingthe apple, especially as the snake grows longer.</p><p>You’re being asked to write a program that can determinewhether the snake’s head can reach the apple from a givenposition, or not and the snake is doomed to die.</p><h2>Input</h2><p>The first line of output contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\le r,c \\le 10, r \\cdot c \\ge 2$</span>), where the grid has<span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains a string of length exactly <span class=\"tex2jax_process\">$c$</span> characters from the set</p><center>{‘<tt class=\"ttfamily\">.</tt>’,‘<tt class=\"ttfamily\">0</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\\\ $</span>,‘<tt class=\"ttfamily\">9</tt>’,‘<tt class=\"ttfamily\">a</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\\\ $</span>,‘<tt class=\"ttfamily\">f</tt>’,‘<tt class=\"ttfamily\">A</tt>’}</center><p>where ‘<tt class=\"ttfamily\">.</tt>’ represents an open cellin the grid, the hexadecimal digits ‘<tt class=\"ttfamily\">0</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\ \\$</span>,‘<tt class=\"ttfamily\">9</tt>’ and ‘<tt class=\"ttfamily\">a</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\ \\$</span>,‘<tt class=\"ttfamily\">f</tt>’ represent the snake, and‘<tt class=\"ttfamily\">A</tt>’ represents the apple. The snakemay be anywhere from one to sixteen characters long, with‘<tt class=\"ttfamily\">0</tt>’ as its head, followed by theother hexadecimal digits in strict order (‘<tt class=\"ttfamily\">1</tt>’ follows ‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">2</tt>’ follows ‘<tt class=\"ttfamily\">1</tt>’, etc., with no skipping digits.). It isguaranteed that there is at most one of each digit, each digit(except ‘<tt class=\"ttfamily\">0</tt>’) is adjacent to theimmediately previous digit, and that there is exactly one applein the grid.</p><h2>Output</h2><p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the snake can reach the apple,and <span class=\"tex2jax_process\">$0$</span> if it cannot andis doomed to die.</p>",
+  "InputSection": {
+    "html": "<p>The first line of output contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\le r,c \\le 10, r \\cdot c \\ge 2$</span>), where the grid has<span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains a string of length exactly <span class=\"tex2jax_process\">$c$</span> characters from the set</p><center>{‘<tt class=\"ttfamily\">.</tt>’,‘<tt class=\"ttfamily\">0</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\\\ $</span>,‘<tt class=\"ttfamily\">9</tt>’,‘<tt class=\"ttfamily\">a</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\\\ $</span>,‘<tt class=\"ttfamily\">f</tt>’,‘<tt class=\"ttfamily\">A</tt>’}</center><p>where ‘<tt class=\"ttfamily\">.</tt>’ represents an open cellin the grid, the hexadecimal digits ‘<tt class=\"ttfamily\">0</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\ \\$</span>,‘<tt class=\"ttfamily\">9</tt>’ and ‘<tt class=\"ttfamily\">a</tt>’,<span class=\"tex2jax_process\">$\\ \\ \\dots \\ \\$</span>,‘<tt class=\"ttfamily\">f</tt>’ represent the snake, and‘<tt class=\"ttfamily\">A</tt>’ represents the apple. The snakemay be anywhere from one to sixteen characters long, with‘<tt class=\"ttfamily\">0</tt>’ as its head, followed by theother hexadecimal digits in strict order (‘<tt class=\"ttfamily\">1</tt>’ follows ‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">2</tt>’ follows ‘<tt class=\"ttfamily\">1</tt>’, etc., with no skipping digits.). It isguaranteed that there is at most one of each digit, each digit(except ‘<tt class=\"ttfamily\">0</tt>’) is adjacent to theimmediately previous digit, and that there is exactly one applein the grid.</p>",
+    "text": "The first line of output contains two integers r and c ($1 \\le r,c \\le 10, r * c \\ge 2$), where the grid has r rows and c columns. Each of the next r lines contains a string of length exactly c characters from the set {‘.’,‘0’,$\\ \\ \\dots \\ \\ ,‘9’,‘a’,\\ \\ \\dots \\ \\ $,‘f’,‘A’} where ‘.’ represents an open cell in the grid, the hexadecimal digits ‘0’,$\\ \\ \\dots \\ \\ ,‘9’ and ‘a’,\\ \\ \\dots \\ \\ $,‘f’ represent the snake, and ‘A’ represents the apple. The snake may be anywhere from one to sixteen characters long, with ‘0’ as its head, followed by the other hexadecimal digits in strict order (‘1’ follows ‘0’, ‘2’ follows ‘1’, etc., with no skipping digits.). It is guaranteed that there is at most one of each digit, each digit (except ‘0’) is adjacent to the immediately previous digit, and that there is exactly one apple in the grid."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the snake can reach the apple,and <span class=\"tex2jax_process\">$0$</span> if it cannot andis doomed to die.</p>",
+    "text": "Output a single integer, which is 1 if the snake can reach the apple, and 0 if it cannot and is doomed to die."
+  },
+  "SampleIO": [
+    {
+      "input": "5 8\n......01\n....98.2\n...A.7.3\n.....654\n........",
+      "output": "1"
+    },
+    {
+      "input": "5 4\n...A\n....\n6789\n5432\n..01",
+      "output": "0"
+    },
+    {
+      "input": "5 5\n....A\n.....\n678..\n54321\n....0",
+      "output": "1"
+    },
+    {
+      "input": "4 4\n567A\n4389\n12ba\n0dc.",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Godmar Back"
+    ],
+    "source": "2024 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "457",
+    "fullSolves": "156",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

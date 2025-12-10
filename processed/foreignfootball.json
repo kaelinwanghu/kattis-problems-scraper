@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/foreignfootball",
+  "ProblemTitle": "Foreign Football",
+  "ProblemSlug": "foreignfootball",
+  "ProblemDescription": "You are on vacation in a foreign country. This country has a local football league, and you don’t know any of the team names. However, you have found a table of all the results from this season, and next to every match is the concatenated names of the two teams that played. There are n teams in total, named $s_1, s_2, *s , s_ n. You are given the concatenation s_ i+s_ j$ for every ordered pair i != j. Find the teams names $s_1, s_2, *s , s_ n$. Team names must be nonempty, but they do not need to be distinct. Input The first line of input contains the integer n ($2 <= n <= 500$). The following n lines each contain n strings, the table of concatenated team names. The j:th string on the i:th of these lines will contain the string s_ i + s_ j if i != j, and “*” if i = j. The concatenated team names will consist of lower case characters a-z. The total number of characters in concatenated team names is at most 10^6. Output If there is no solution, print “NONE”. If there is more than one solution, print “MANY”. If there is one unique solution, print “UNIQUE”, followed by n lines containing $s_1, s_2, *s , s_ n$.",
+  "ProblemDescriptionHtml": "<p>You are on vacation in a foreign country. This country has alocal football league, and you don’t know any of the teamnames. However, you have found a table of all the results fromthis season, and next to every match is the concatenated namesof the two teams that played.</p><p>There are <span class=\"tex2jax_process\">$n$</span> teams intotal, named <span class=\"tex2jax_process\">$s_1, s_2, \\cdots ,s_ n$</span>. You are given the concatenation <span class=\"tex2jax_process\">$s_ i+s_ j$</span> for every ordered pair<span class=\"tex2jax_process\">$i \\neq j$</span>. Find the teamsnames <span class=\"tex2jax_process\">$s_1, s_2, \\cdots , s_n$</span>. Team names must be nonempty, but they do not need tobe distinct.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 500$</span>).</p><p>The following <span class=\"tex2jax_process\">$n$</span> lineseach contain <span class=\"tex2jax_process\">$n$</span> strings,the table of concatenated team names. The <span class=\"tex2jax_process\">$j$</span>:th string on the <span class=\"tex2jax_process\">$i$</span>:th of these lines will contain thestring <span class=\"tex2jax_process\">$s_ i + s_ j$</span> if<span class=\"tex2jax_process\">$i \\neq j$</span>, and “*” if<span class=\"tex2jax_process\">$i = j$</span>. The concatenatedteam names will consist of lower case characters a-z.</p><p>The total number of characters in concatenated team names isat most <span class=\"tex2jax_process\">$10^6$</span>.</p><h2>Output</h2><p>If there is no solution, print “NONE”.</p><p>If there is more than one solution, print “MANY”.</p><p>If there is one unique solution, print “UNIQUE”, followed by<span class=\"tex2jax_process\">$n$</span> lines containing<span class=\"tex2jax_process\">$s_1, s_2, \\cdots , s_n$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 500$</span>).</p><p>The following <span class=\"tex2jax_process\">$n$</span> lineseach contain <span class=\"tex2jax_process\">$n$</span> strings,the table of concatenated team names. The <span class=\"tex2jax_process\">$j$</span>:th string on the <span class=\"tex2jax_process\">$i$</span>:th of these lines will contain thestring <span class=\"tex2jax_process\">$s_ i + s_ j$</span> if<span class=\"tex2jax_process\">$i \\neq j$</span>, and “*” if<span class=\"tex2jax_process\">$i = j$</span>. The concatenatedteam names will consist of lower case characters a-z.</p><p>The total number of characters in concatenated team names isat most <span class=\"tex2jax_process\">$10^6$</span>.</p>",
+    "text": "The first line of input contains the integer n ($2 <= n <= 500). The following n$ lines each contain n strings, the table of concatenated team names. The j:th string on the i:th of these lines will contain the string s_ i + s_ j if i != j, and “*” if i = j. The concatenated team names will consist of lower case characters a-z. The total number of characters in concatenated team names is at most 10^6."
+  },
+  "OutputSection": {
+    "html": "<p>If there is no solution, print “NONE”.</p><p>If there is more than one solution, print “MANY”.</p><p>If there is one unique solution, print “UNIQUE”, followed by<span class=\"tex2jax_process\">$n$</span> lines containing<span class=\"tex2jax_process\">$s_1, s_2, \\cdots , s_n$</span>.</p>",
+    "text": "If there is no solution, print “NONE”. If there is more than one solution, print “MANY”. If there is one unique solution, print “UNIQUE”, followed by n lines containing $s_1, s_2, *s , s_ n$."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n* difaik difhammarby\naikdif * aikhammarby\nhammarbydif hammarbyaik *",
+      "output": "UNIQUE\ndif\naik\nhammarby"
+    },
+    {
+      "input": "2\n* aaaa\naaaa *",
+      "output": "MANY"
+    },
+    {
+      "input": "3\n* a ab\na * b\nba b *",
+      "output": "NONE"
+    },
+    {
+      "input": "2\n* zz\nzz *",
+      "output": "UNIQUE\nz\nz"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1234",
+    "fullSolves": "113",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

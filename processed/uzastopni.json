@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/uzastopni",
+  "ProblemTitle": "Uzastopni",
+  "ProblemSlug": "uzastopni",
+  "ProblemDescription": "Petar is throwing a birthday party and he decided to invite some of the employees of his company where he is the CEO. Each employee, including Petar, has a unique label from 1 to N, and an accompanying type of jokes they tell V_ i. Also, each employee of the company except Petar has exactly one supervisor. Since Petar is the CEO of the company, he has the label 1 and is directly or indirectly superordinate to all the employees. At the birthday party, there are certain rules that all people present (including Petar) must follow. At the party, there shouldn’t be two people that tell the same type of jokes. Person X cannot be invited if their direct supervisor is not invited. Person X cannot be invited if the set of jokes the invitees that person X is superior to (directly or indirectly) tell and person X don’t form a set of consecutive numbers. The numbers in the set are consecutive if the difference between adjacent elements is exactly 1 when the set is sorted ascendingly. For example, $(3, 1, 2) and (5, 1, 2, 4, 3)$. Petar wants to know how many different sets of jokes he can see at his party with the listed constraints. Input The first line of input contains the integer N, ($1 <= N <= 10\\ 000$). The second line of input contains N integers, the types of jokes person i tells, V_ i, (1 <= V_ i <= 100). Each of the following N-1 lines contains two integers A and B, (1 <= A, B <= N), denoting that person A is directly superior to person B. Output The first and only line of output must contain the number of different sets of jokes that comply to the previously listed constraints.",
+  "ProblemDescriptionHtml": "<p>Petar is throwing a birthday party and he decided to invitesome of the employees of his company where he is the CEO.</p><p>Each employee, including Petar, has a unique label from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>, and an accompanying type of jokesthey tell <span class=\"tex2jax_process\">$V_ i$</span>. Also,each employee of the company except Petar has exactly onesupervisor. Since Petar is the CEO of the company, he has thelabel <span class=\"tex2jax_process\">$1$</span> and is directlyor indirectly superordinate to all the employees.</p><p>At the birthday party, there are certain rules that allpeople present (including Petar) must follow.</p><ul class=\"itemize\"><li><p>At the party, there shouldn’t be two people that tellthe same type of jokes.</p></li><li><p>Person <span class=\"tex2jax_process\">$X$</span> cannotbe invited if their direct supervisor is not invited.</p></li><li><p>Person <span class=\"tex2jax_process\">$X$</span> cannotbe invited if the set of jokes the invitees that person<span class=\"tex2jax_process\">$X$</span> is superior to(directly or indirectly) tell and person <span class=\"tex2jax_process\">$X$</span> don’t form a set ofconsecutive numbers.</p></li></ul><p>The numbers in the set are consecutive if the differencebetween adjacent elements is exactly <span class=\"tex2jax_process\">$1$</span> when the set is sortedascendingly. For example, <span class=\"tex2jax_process\">$(3, 1,2)$</span> and <span class=\"tex2jax_process\">$(5, 1, 2, 4,3)$</span>. Petar wants to know how many different sets ofjokes he can see at his party with the listed constraints.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span>, (<span class=\"tex2jax_process\">$1\\leq N \\leq 10\\ 000$</span>). The second line of input contains<span class=\"tex2jax_process\">$N$</span> integers, the types ofjokes person <span class=\"tex2jax_process\">$i$</span> tells,<span class=\"tex2jax_process\">$V_ i$</span>, (<span class=\"tex2jax_process\">$1 \\leq V_ i \\leq 100$</span>). Each of thefollowing <span class=\"tex2jax_process\">$N-1$</span> linescontains two integers <span class=\"tex2jax_process\">$A$</span>and <span class=\"tex2jax_process\">$B$</span>, (<span class=\"tex2jax_process\">$1 \\leq A, B \\leq N$</span>), denoting thatperson <span class=\"tex2jax_process\">$A$</span> is directlysuperior to person <span class=\"tex2jax_process\">$B$</span>.</p><h2>Output</h2><p>The first and only line of output must contain the number ofdifferent sets of jokes that comply to the previously listedconstraints.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span>, (<span class=\"tex2jax_process\">$1\\leq N \\leq 10\\ 000$</span>). The second line of input contains<span class=\"tex2jax_process\">$N$</span> integers, the types ofjokes person <span class=\"tex2jax_process\">$i$</span> tells,<span class=\"tex2jax_process\">$V_ i$</span>, (<span class=\"tex2jax_process\">$1 \\leq V_ i \\leq 100$</span>). Each of thefollowing <span class=\"tex2jax_process\">$N-1$</span> linescontains two integers <span class=\"tex2jax_process\">$A$</span>and <span class=\"tex2jax_process\">$B$</span>, (<span class=\"tex2jax_process\">$1 \\leq A, B \\leq N$</span>), denoting thatperson <span class=\"tex2jax_process\">$A$</span> is directlysuperior to person <span class=\"tex2jax_process\">$B$</span>.</p>",
+    "text": "The first line of input contains the integer N, ($1 <= N <= 10\\ 000$). The second line of input contains N integers, the types of jokes person i tells, V_ i, (1 <= V_ i <= 100). Each of the following N-1 lines contains two integers A and B, (1 <= A, B <= N), denoting that person A is directly superior to person B."
+  },
+  "OutputSection": {
+    "html": "<p>The first and only line of output must contain the number ofdifferent sets of jokes that comply to the previously listedconstraints.</p>",
+    "text": "The first and only line of output must contain the number of different sets of jokes that comply to the previously listed constraints."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n2 1 3 4\n1 2\n1 3\n3 4",
+      "output": "6"
+    },
+    {
+      "input": "4\n3 4 5 6\n1 2\n1 3\n2 4",
+      "output": "3"
+    },
+    {
+      "input": "6\n5 3 6 4 2 1\n1 2\n1 3\n1 4\n2 5\n5 6",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dominik Gleich"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #1",
+    "fastest": "0.01",
+    "shortest": "1149",
+    "fullSolves": "33",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

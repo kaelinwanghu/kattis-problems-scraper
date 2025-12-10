@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/watersheds",
+  "ProblemTitle": "Watersheds",
+  "ProblemSlug": "watersheds",
+  "ProblemDescription": "Geologists sometimes divide an area of land into different regions based on where rainfall flows down to. These regions are called drainage basins. Given an elevation map (a 2-dimensional array of altitudes), label the map such that locations in the same drainage basin have the same label, subject to the following rules. From each cell, water flows down to at most one of its 4 neighboring cells. For each cell, if none of its 4 neighboring cells has a lower altitude than the current cell’s, then the water does not flow, and the current cell is called a sink. Otherwise, water flows from the current cell to the neighbor with the lowest altitude. In case of a tie, water will choose the first direction with the lowest altitude from this list: North, West, East, South. Every cell that drains directly or indirectly to the same sink is part of the same drainage basin. Each basin is labeled by a unique lower-case letter, in such a way that, when the rows of the map are concatenated from top to bottom, the resulting string is lexicographically smallest. (In particular, the basin of the most North-Western cell is always labeled ‘a’.) Input The first line of the input file will contain the number of maps T, 1 \\le T \\le 100. T maps will follow, each starting with two integers on a line – H and W – the height and width of the map, in cells. You can assume that $1 \\le H, W \\le 100. The next H$ lines will each contain a row of the map, from north to south, each containing W integers, from west to east, specifying the altitudes of the cells. All altitudes are at least 0 and at most $10\\, 000$. You can assume that there will be at most 26 basins. Output For each test case, output 1+H lines. The first line must be of the form “Case #X:”, where X is the test case number, starting from 1. The next H lines must list the basin labels for each of the cells, in the same order as they appear in the input.",
+  "ProblemDescriptionHtml": "<p>Geologists sometimes divide an area of land into differentregions based on where rainfall flows down to. These regionsare called drainage basins.</p><p>Given an elevation map (a 2-dimensional array of altitudes),label the map such that locations in the same drainage basinhave the same label, subject to the following rules.</p><ul class=\"itemize\"><li><p>From each cell, water flows down to at most one of its 4neighboring cells.</p></li><li><p>For each cell, if none of its 4 neighboring cells has alower altitude than the current cell’s, then the water doesnot flow, and the current cell is called a sink.</p></li><li><p>Otherwise, water flows from the current cell to theneighbor with the lowest altitude.</p></li><li><p>In case of a tie, water will choose the first directionwith the lowest altitude from this list: North, West, East,South.</p></li></ul><p>Every cell that drains directly or indirectly to the samesink is part of the same drainage basin. Each basin is labeledby a unique lower-case letter, in such a way that, when therows of the map are concatenated from top to bottom, theresulting string is lexicographically smallest. (In particular,the basin of the most North-Western cell is always labeled‘a’.)</p><h2>Input</h2><p>The first line of the input file will contain the number ofmaps <span class=\"tex2jax_process\">$T, 1 \\le T \\le 100$</span>.<span class=\"tex2jax_process\">$T$</span> maps will follow, eachstarting with two integers on a line – <span class=\"tex2jax_process\">$H$</span> and <span class=\"tex2jax_process\">$W$</span> – the height and width of the map,in cells. You can assume that <span class=\"tex2jax_process\">$1\\le H, W \\le 100$</span>. The next <span class=\"tex2jax_process\">$H$</span> lines will each contain a row ofthe map, from north to south, each containing <span class=\"tex2jax_process\">$W$</span> integers, from west to east,specifying the altitudes of the cells. All altitudes are atleast 0 and at most <span class=\"tex2jax_process\">$10\\,000$</span>. You can assume that there will be at most 26basins.</p><h2>Output</h2><p>For each test case, output <span class=\"tex2jax_process\">$1+H$</span> lines. The first line must be ofthe form “Case #<span class=\"tex2jax_process\">$X$</span>:”,where <span class=\"tex2jax_process\">$X$</span> is the test casenumber, starting from 1. The next <span class=\"tex2jax_process\">$H$</span> lines must list the basin labelsfor each of the cells, in the same order as they appear in theinput.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input file will contain the number ofmaps <span class=\"tex2jax_process\">$T, 1 \\le T \\le 100$</span>.<span class=\"tex2jax_process\">$T$</span> maps will follow, eachstarting with two integers on a line – <span class=\"tex2jax_process\">$H$</span> and <span class=\"tex2jax_process\">$W$</span> – the height and width of the map,in cells. You can assume that <span class=\"tex2jax_process\">$1\\le H, W \\le 100$</span>. The next <span class=\"tex2jax_process\">$H$</span> lines will each contain a row ofthe map, from north to south, each containing <span class=\"tex2jax_process\">$W$</span> integers, from west to east,specifying the altitudes of the cells. All altitudes are atleast 0 and at most <span class=\"tex2jax_process\">$10\\,000$</span>. You can assume that there will be at most 26basins.</p>",
+    "text": "The first line of the input file will contain the number of maps T, 1 \\le T \\le 100. T maps will follow, each starting with two integers on a line – H and W – the height and width of the map, in cells. You can assume that $1 \\le H, W \\le 100. The next H$ lines will each contain a row of the map, from north to south, each containing W integers, from west to east, specifying the altitudes of the cells. All altitudes are at least 0 and at most $10\\, 000$. You can assume that there will be at most 26 basins."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output <span class=\"tex2jax_process\">$1+H$</span> lines. The first line must be ofthe form “Case #<span class=\"tex2jax_process\">$X$</span>:”,where <span class=\"tex2jax_process\">$X$</span> is the test casenumber, starting from 1. The next <span class=\"tex2jax_process\">$H$</span> lines must list the basin labelsfor each of the cells, in the same order as they appear in theinput.</p>",
+    "text": "For each test case, output 1+H lines. The first line must be of the form “Case #X:”, where X is the test case number, starting from 1. The next H lines must list the basin labels for each of the cells, in the same order as they appear in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 3\n9 6 3\n5 9 6\n3 5 9\n1 10\n0 1 2 3 4 5 6 7 8 7\n2 3\n7 6 7\n7 6 7\n5 5\n1 2 3 4 5\n2 9 3 9 6\n3 3 0 8 7\n4 9 8 9 8\n5 6 7 8 9\n2 13\n8 8 8 8 8 8 8 8 8 8 8 8 8\n8 8 8 8 8 8 8 8 8 8 8 8 8",
+      "output": "Case #1:\na b b\na a b\na a a\nCase #2:\na a a a a a a a a b\nCase #3:\na a a\nb b b\nCase #4:\na a a a a\na a b b a\na b b b a\na b b b a\na a a a a\nCase #5:\na b c d e f g h i j k l m\nn o p q r s t u v w x y z"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andrew Gove"
+    ],
+    "source": "Google Code Jam 2009 Qualification Round",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "644",
+    "fullSolves": "203",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

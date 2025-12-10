@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/signprofile",
+  "ProblemTitle": "Sign Profile",
+  "ProblemSlug": "signprofile",
+  "ProblemDescription": "Consider a polynomial f(x) like the one plotted below. For sufficiently small (large negative magnitude) values of x, the function f(x) has a negative value. As x gets larger (more positive), f(x) become positive, then negative again, then positive again. We could describe the left-to-right behavior of this curve with the string “-+-+”. For curves like this, we say the sign profile is a string of + and - characters. If $\\lim _{x \\rightarrow -\\infty } f(x) < 0$, the string starts with -. Otherwise, it starts with +. Each time the curve crosses the X axis, we append another character to the string that has the opposite sign of its predecessor. Thus, the sign profile is a sequence of alternating + and - characters that describes the sign of the curve from left to right. If $\\lim _{x \\rightarrow \\infty } f(x) < 0$, the string ends with -. Otherwise it ends with +. Input Input consists of up to 100 test cases, one per line. Each test case consists of four real numbers, c_0, c_1, c_2 and c_3, some of which may be zero. Each is in the range [-100,100] with at most 8 digits past the decimal point. These values give the coefficients of a polynomial $f( x ) = c_0 + c_1 x + c_2 x^2 + c_3 x^3$. The end of input is marked with values of zero for all coefficients. The input data will be such that the answer will not change if any of the non-zero coefficients are changed by 10^{-6} or less. Output For each test case, print out a line giving the sign profile of f(x).",
+  "ProblemDescriptionHtml": "<p>Consider a polynomial <span class=\"tex2jax_process\">$f(x)$</span> like the one plotted below. Forsufficiently small (large negative magnitude) values of<span class=\"tex2jax_process\">$x$</span>, the function<span class=\"tex2jax_process\">$f(x)$</span> has a negativevalue. As <span class=\"tex2jax_process\">$x$</span> gets larger(more positive), <span class=\"tex2jax_process\">$f(x)$</span>become positive, then negative again, then positive again. Wecould describe the left-to-right behavior of this curve withthe string “<tt class=\"ttfamily\">-+-+</tt>”.</p><center><img src=\"/problems/signprofile/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{curve1}\" style=\"width:50.00%\"></center><p>For curves like this, we say the sign profile is a string of<tt class=\"ttfamily\">+</tt> and <tt class=\"ttfamily\">-</tt>characters. If <span class=\"tex2jax_process\">$\\lim _{x\\rightarrow -\\infty } f(x) &lt; 0$</span>, the string startswith <tt class=\"ttfamily\">-</tt>. Otherwise, it starts with<tt class=\"ttfamily\">+</tt>. Each time the curve crosses the<span class=\"tex2jax_process\">$X$</span> axis, we appendanother character to the string that has the opposite sign ofits predecessor. Thus, the sign profile is a sequence ofalternating <tt class=\"ttfamily\">+</tt> and <tt class=\"ttfamily\">-</tt> characters that describes the sign of thecurve from left to right. If <span class=\"tex2jax_process\">$\\lim _{x \\rightarrow \\infty } f(x) &lt;0$</span>, the string ends with <tt class=\"ttfamily\">-</tt>.Otherwise it ends with <tt class=\"ttfamily\">+</tt>.</p><h2>Input</h2><p>Input consists of up to 100 test cases, one per line. Eachtest case consists of four real numbers, <span class=\"tex2jax_process\">$c_0$</span>, <span class=\"tex2jax_process\">$c_1$</span>, <span class=\"tex2jax_process\">$c_2$</span> and <span class=\"tex2jax_process\">$c_3$</span>, some of which may be zero. Eachis in the range <span class=\"tex2jax_process\">$[-100,100]$</span> with at most <span class=\"tex2jax_process\">$8$</span> digits past the decimal point.These values give the coefficients of a polynomial <span class=\"tex2jax_process\">$f( x ) = c_0 + c_1 x + c_2 x^2 + c_3x^3$</span>. The end of input is marked with values of zero forall coefficients. The input data will be such that the answerwill not change if any of the non-zero coefficients are changedby <span class=\"tex2jax_process\">$10^{-6}$</span> or less.</p><h2>Output</h2><p>For each test case, print out a line giving the sign profileof <span class=\"tex2jax_process\">$f(x)$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of up to 100 test cases, one per line. Eachtest case consists of four real numbers, <span class=\"tex2jax_process\">$c_0$</span>, <span class=\"tex2jax_process\">$c_1$</span>, <span class=\"tex2jax_process\">$c_2$</span> and <span class=\"tex2jax_process\">$c_3$</span>, some of which may be zero. Eachis in the range <span class=\"tex2jax_process\">$[-100,100]$</span> with at most <span class=\"tex2jax_process\">$8$</span> digits past the decimal point.These values give the coefficients of a polynomial <span class=\"tex2jax_process\">$f( x ) = c_0 + c_1 x + c_2 x^2 + c_3x^3$</span>. The end of input is marked with values of zero forall coefficients. The input data will be such that the answerwill not change if any of the non-zero coefficients are changedby <span class=\"tex2jax_process\">$10^{-6}$</span> or less.</p>",
+    "text": "Input consists of up to 100 test cases, one per line. Each test case consists of four real numbers, c_0, c_1, c_2 and c_3, some of which may be zero. Each is in the range [-100,100] with at most 8 digits past the decimal point. These values give the coefficients of a polynomial $f( x ) = c_0 + c_1 x + c_2 x^2 + c_3 x^3$. The end of input is marked with values of zero for all coefficients. The input data will be such that the answer will not change if any of the non-zero coefficients are changed by 10^{-6} or less."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print out a line giving the sign profileof <span class=\"tex2jax_process\">$f(x)$</span>.</p>",
+    "text": "For each test case, print out a line giving the sign profile of f(x)."
+  },
+  "SampleIO": [
+    {
+      "input": "-1 -3 4 -1\n-1 0 -5 5\n-0.2 0 1 0\n0 0 0 0",
+      "output": "+-+-\n-+\n+-+"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "David Sturgill"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "554",
+    "fullSolves": "85",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

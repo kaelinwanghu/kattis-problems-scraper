@@ -1,0 +1,48 @@
+{
+  "URL": "https://open.kattis.com/problems/emergencyexits",
+  "ProblemTitle": "Emergency Exits",
+  "ProblemSlug": "emergencyexits",
+  "ProblemDescription": "An emergency exit. The university is set to undergo a comprehensive quality inspection next month. The set of requirements that will be checked are known in advance, and the university has been going through the list, making sure everything is in order. Under the “Fire Safety” section there is a requirement concerning emergency exits that they are having a hard time assessing. It states that it must be possible to reach an emergency exit from any location within the university building in a reasonable time. You have been asked to help with assessing the current state of these emergency exits. The university has provided you with a graph representation of the building, where each location in the building is represented as a vertex, and each pathway is represented as a weighted directed edge from one location to another. The weight of an edge represents the time in seconds required to travel along that pathway. Note that each pathway can only be traveled in one direction. Given at which locations an emergency exit is present, determine the maximum time required to reach the closest emergency exit from any location in the building. Input The input consists of: One line with three integers n, m and k (1 \\le k \\le n \\le 2* 10^5, $0 \\le m \\le 2* 10^5$), the number of locations, pathways and emergency exits. One line with k integers, the distinct locations of the emergency exits. m lines, the ith of which contains three integers $u_ i, v_ i$ and s_ i (1 \\le u_ i,v_ i \\le n, 0 \\le s_ i \\le 10^6, u_ i != v_ i), representing a unidirectional pathway from location u_ i to location v_ i that takes s_ i seconds to travel along. No two pathways have the same source and destination. Output Output the minimum time, in seconds, required to reach the closest emergency exit from any location in the building. If it is not possible to reach an emergency exit from all locations in the building, output “danger”.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/emergencyexits/file/statement/en/img-0001.jpg\" alt=\"/problems/emergencyexits/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">An emergency exit.</div></div>The university is set to undergo a comprehensive qualityinspection next month. The set of requirements that will bechecked are known in advance, and the university has been goingthrough the list, making sure everything is in order.<p>Under the “Fire Safety” section there is a requirementconcerning emergency exits that they are having a hard timeassessing. It states that it must be possible to reach anemergency exit from any location within the university buildingin a reasonable time.</p><p>You have been asked to help with assessing the current stateof these emergency exits. The university has provided you witha graph representation of the building, where each location inthe building is represented as a vertex, and each pathway isrepresented as a weighted directed edge from one location toanother. The weight of an edge represents the time in secondsrequired to travel along that pathway. Note that each pathwaycan only be traveled in one direction.</p><p>Given at which locations an emergency exit is present,determine the maximum time required to reach the closestemergency exit from any location in the building.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\le k \\le n \\le 2\\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\le m \\le 2\\cdot10^5$</span>), the number of locations, pathways andemergency exits.</p></li><li><p>One line with <span class=\"tex2jax_process\">$k$</span>integers, the distinct locations of the emergencyexits.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains three integers <span class=\"tex2jax_process\">$u_i$</span>, <span class=\"tex2jax_process\">$v_ i$</span> and<span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$1 \\le u_ i,v_ i \\le n$</span>,<span class=\"tex2jax_process\">$0 \\le s_ i \\le 10^6$</span>,<span class=\"tex2jax_process\">$u_ i \\neq v_ i$</span>),representing a unidirectional pathway from location<span class=\"tex2jax_process\">$u_ i$</span> to location<span class=\"tex2jax_process\">$v_ i$</span> that takes<span class=\"tex2jax_process\">$s_ i$</span> seconds totravel along.</p></li></ul><p>No two pathways have the same source and destination.</p><h2>Output</h2><p>Output the minimum time, in seconds, required to reach theclosest emergency exit from any location in the building. If itis not possible to reach an emergency exit from all locationsin the building, output “<tt class=\"ttfamily\">danger</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\le k \\le n \\le 2\\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\le m \\le 2\\cdot10^5$</span>), the number of locations, pathways andemergency exits.</p></li><li><p>One line with <span class=\"tex2jax_process\">$k$</span>integers, the distinct locations of the emergencyexits.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains three integers <span class=\"tex2jax_process\">$u_i$</span>, <span class=\"tex2jax_process\">$v_ i$</span> and<span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$1 \\le u_ i,v_ i \\le n$</span>,<span class=\"tex2jax_process\">$0 \\le s_ i \\le 10^6$</span>,<span class=\"tex2jax_process\">$u_ i \\neq v_ i$</span>),representing a unidirectional pathway from location<span class=\"tex2jax_process\">$u_ i$</span> to location<span class=\"tex2jax_process\">$v_ i$</span> that takes<span class=\"tex2jax_process\">$s_ i$</span> seconds totravel along.</p></li></ul><p>No two pathways have the same source and destination.</p>",
+    "text": "The input consists of: One line with three integers n, m and k (1 \\le k \\le n \\le 2* 10^5, $0 \\le m \\le 2* 10^5$), the number of locations, pathways and emergency exits. One line with k integers, the distinct locations of the emergency exits. m lines, the ith of which contains three integers $u_ i, v_ i$ and s_ i (1 \\le u_ i,v_ i \\le n, 0 \\le s_ i \\le 10^6, u_ i != v_ i), representing a unidirectional pathway from location u_ i to location v_ i that takes s_ i seconds to travel along. No two pathways have the same source and destination."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum time, in seconds, required to reach theclosest emergency exit from any location in the building. If itis not possible to reach an emergency exit from all locationsin the building, output “<tt class=\"ttfamily\">danger</tt>”.</p>",
+    "text": "Output the minimum time, in seconds, required to reach the closest emergency exit from any location in the building. If it is not possible to reach an emergency exit from all locations in the building, output “danger”."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5 2\n3 4\n1 2 4\n1 3 11\n2 4 3\n4 2 2\n4 3 20",
+      "output": "7"
+    },
+    {
+      "input": "4 5 1\n4\n1 3 10\n2 3 2\n2 4 5\n3 1 10\n4 2 1",
+      "output": "danger"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnar Bjarni Arnarson",
+      "Bjarki Ágúst Guðmundsson",
+      "Unnar Freyr Erlendsson"
+    ],
+    "source": "Reykjavík University Spring Contest 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "619",
+    "fullSolves": "11",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

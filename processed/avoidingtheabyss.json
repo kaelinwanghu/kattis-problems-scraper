@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/avoidingtheabyss",
+  "ProblemTitle": "Avoiding the Abyss",
+  "ProblemSlug": "avoidingtheabyss",
+  "ProblemDescription": "This picture represents sample 1. The path taken avoids the hidden pool, but based on the information given it could also have intersected it. So the sample solution was quite lucky here. You are standing on a point with integer coordinates (x_s, y_s). You want to walk to the point with integer coordinates (x_t, y_t). To do this, you can walk along a sequence of line segments. But there is a swimming pool in your way. The swimming pool is an axis aligned rectangle whose lower left corner is on the point (x_l, y_l) and the upper right corner is on the point $(x_r, y_r)$. You cannot ever cross the swimming pool, not even on the border. However, it is dark and you do not know the coordinates (x_l, y_l) and (x_r, y_r). Instead, you threw a rock into the pool which revealed that the point (x_p, y_p) is in the pool (or on the boundary). Find a way to walk from the start to the end point along a sequence of line segments, so that you never cross the swimming pool. Input The first line contains two integers x_s and y_s (-10^4 <= x_s, y_s <= 10^4). The second line contains two integers x_t and y_t (-10^4 <= x_t, y_t <= 10^4). The third line contains two integers x_p and y_p (-10^4 <= x_p, y_p <= 10^4). The problem is not adaptive, i.e. for every test case there exist four integers $x_l, y_l, x_r, y_r (-10^4 <= x_l < x_r <= 10^4, -10^4 <= y_l < y_r <= 10^4$) that constitute a swimming pool. The start and end points are always strictly outside the swimming pool, and the point (x_p,y_p) is inside (or on the border). The start and end points are always distinct. Note that the problem is technically interactive, so the input will not contain an EOF character. Output First, print one integer N ($0 <= N <= 10$), the number of points in between the start and end point that you want to visit. Then, print N lines, the ith containing two integers x_i, y_i. These coordinates must satisfy $-10^9 <= x_i, y_i <= 10^9$. Note that these are not the same bounds than on the other coordinates. This means that you will walk along straight line segments between $(x_s, y_s), (x_1, y_1), \\dots , (x_N, y_N), (x_t, y_t)$ such that none of the line segments touch the swimming pool. It can be proven that a solution always exists.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/avoidingtheabyss/file/statement/en/img-0001.jpg\" alt=\"/problems/avoidingtheabyss/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">This picture represents sample 1. The path taken avoids thehidden pool, but based on the information given it couldalso have intersected it. So the sample solution was quitelucky here.</div></div><p>You are standing on a point with integer coordinates<span class=\"tex2jax_process\">$(x_s, y_s)$</span>. You want towalk to the point with integer coordinates <span class=\"tex2jax_process\">$(x_t, y_t)$</span>. To do this, you can walkalong a sequence of line segments. But there is a swimming poolin your way. The swimming pool is an axis aligned rectanglewhose lower left corner is on the point <span class=\"tex2jax_process\">$(x_l, y_l)$</span> and the upper rightcorner is on the point <span class=\"tex2jax_process\">$(x_r,y_r)$</span>. You cannot ever cross the swimming pool, not evenon the border. However, it is dark and you do not know thecoordinates <span class=\"tex2jax_process\">$(x_l, y_l)$</span>and <span class=\"tex2jax_process\">$(x_r, y_r)$</span>. Instead,you threw a rock into the pool which revealed that the point<span class=\"tex2jax_process\">$(x_p, y_p)$</span> is in thepool (or on the boundary).</p><p>Find a way to walk from the start to the end point along asequence of line segments, so that you never cross the swimmingpool.</p><h3>Input</h3><p>The first line contains two integers <span class=\"tex2jax_process\">$x_s$</span> and <span class=\"tex2jax_process\">$y_s$</span> (<span class=\"tex2jax_process\">$-10^4 \\leq x_s, y_s \\leq 10^4$</span>).</p><p>The second line contains two integers <span class=\"tex2jax_process\">$x_t$</span> and <span class=\"tex2jax_process\">$y_t$</span> (<span class=\"tex2jax_process\">$-10^4 \\leq x_t, y_t \\leq 10^4$</span>).</p><p>The third line contains two integers <span class=\"tex2jax_process\">$x_p$</span> and <span class=\"tex2jax_process\">$y_p$</span> (<span class=\"tex2jax_process\">$-10^4 \\leq x_p, y_p \\leq 10^4$</span>).</p><p>The problem is not adaptive, i.e. for every test case thereexist four integers <span class=\"tex2jax_process\">$x_l, y_l,x_r, y_r$</span> (<span class=\"tex2jax_process\">$-10^4 \\leq x_l&lt; x_r \\leq 10^4$</span>, <span class=\"tex2jax_process\">$-10^4 \\leq y_l &lt; y_r \\leq 10^4$</span>)that constitute a swimming pool. The start and end points arealways strictly outside the swimming pool, and the point<span class=\"tex2jax_process\">$(x_p,y_p)$</span> is inside (oron the border). The start and end points are always distinct.Note that the problem is technically interactive, so the inputwill not contain an EOF character.</p><h3>Output</h3><p>First, print one integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0\\leq N \\leq 10$</span>), the number of points in between thestart and end point that you want to visit. Then, print<span class=\"tex2jax_process\">$N$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th containing twointegers <span class=\"tex2jax_process\">$x_i, y_i$</span>. Thesecoordinates must satisfy <span class=\"tex2jax_process\">$-10^9\\leq x_i, y_i \\leq 10^9$</span>. Note that these are not thesame bounds than on the other coordinates.</p><p>This means that you will walk along straight line segmentsbetween <span class=\"tex2jax_process\">$(x_s, y_s), (x_1, y_1),\\dots , (x_N, y_N), (x_t, y_t)$</span> such that none of theline segments touch the swimming pool. It can be proven that asolution always exists.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "0 0\n4 4\n2 2",
+      "output": "2\n0 3\n1 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "78",
+    "fullSolves": "271",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

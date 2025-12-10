@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/alphabetmodeling",
+  "ProblemTitle": "Alphabet Modeling",
+  "ProblemSlug": "alphabetmodeling",
+  "ProblemDescription": "You are an artist that has just earned a bachelor’s degree. To be a part of your dream company, you must apply and pass their three tests. You’re only worried about tackling the first test for now, which requires you to submit art pieces that incorporate both math and the alphabet. Fortunately, you’ve learnt a lot during your undergrad years and remember taking one or two beginner-leveled computer science course as electives. Thus, you are able to design and plan how your work will look before actually finalizing it. By doing this, you can make changes on your plans as you share them with your peers for feedback before submitting. Input There are three inputs received - two strings and one integer. string: A string consisting of only capital letters and no spaces, of length L such that 0 < L <= 100. Calculate the rotation of each value by summing up the values of each character (A = 0,…,Z = 25). Then, rotate A that many positions forward. This new value must be converted back to its corresponding capital letter in the alphabet. For example, if the input was ACF, this would mean that we are adding 0+2+5=7. When this number is added to A and converted back to its corresponding capital letter in the alphabet, it would be H. sym: A string consisting of any of these symbols $+, -, * , /$. The one letter output must be outputted in the shape of the variable sym. For example, if the sym input was - make sure that there are spaces above and below the output. dim: 0 < dim <= 26. An integer that specifies the area in which the output should be contained in. If dim is an even number, the area of the outputted letter must be doubled. For example, if dim = 5, then the output should be contained in a $5* 5$ square. Output The output displays the string letter in the form of the sym variable with the dimensions of dim.",
+  "ProblemDescriptionHtml": "<p>You are an artist that has just earned a bachelor’s degree.To be a part of your dream company, you must apply and passtheir three tests. You’re only worried about tackling the firsttest for now, which requires you to submit art pieces thatincorporate both math and the alphabet. Fortunately, you’velearnt a lot during your undergrad years and remember takingone or two beginner-leveled computer science course aselectives. Thus, you are able to design and plan how your workwill look before actually finalizing it. By doing this, you canmake changes on your plans as you share them with your peersfor feedback before submitting.</p><h2>Input</h2><p>There are three inputs received - two strings and oneinteger.</p><ul class=\"itemize\"><li><p><i class=\"itshape\">string</i>: A string consisting ofonly capital letters and no spaces, of length L such that<span class=\"tex2jax_process\">$0 &lt; L \\leq 100$</span>.Calculate the rotation of each value by summing up thevalues of each character (A = <span class=\"tex2jax_process\">$0$</span>,…,Z = <span class=\"tex2jax_process\">$25$</span>). Then, rotate A that manypositions forward. This new value must be converted back toits corresponding capital letter in the alphabet. Forexample, if the input was <i class=\"itshape\">ACF</i>, thiswould mean that we are adding <span class=\"tex2jax_process\">$0+2+5=7$</span>. When this number isadded to <span class=\"tex2jax_process\">$A$</span> andconverted back to its corresponding capital letter in thealphabet, it would be <span class=\"tex2jax_process\">$H$</span>.</p></li><li><p><i class=\"itshape\">sym</i>: A string consisting of anyof these symbols <span class=\"tex2jax_process\">$+, -,\\times , /$</span>. The one letter output must be outputtedin the shape of the variable <i class=\"itshape\">sym</i>.For example, if the <i class=\"itshape\">sym</i> input was<span class=\"tex2jax_process\">$-$</span> make sure thatthere are spaces above and below the output.</p></li><li><p><i class=\"itshape\">dim</i>: <span class=\"tex2jax_process\">$0 &lt; dim \\leq 26$</span>. An integerthat specifies the area in which the output should becontained in. If <i class=\"itshape\">dim</i> is an evennumber, the area of the outputted letter must be doubled.For example, if <i class=\"itshape\">dim</i> = <span class=\"tex2jax_process\">$5$</span>, then the output should becontained in a <span class=\"tex2jax_process\">$5\\times5$</span> square.</p></li></ul><h2>Output</h2><p>The output displays the <i class=\"itshape\">string</i> letterin the form of the <i class=\"itshape\">sym</i> variable with thedimensions of <span class=\"tex2jax_process\">$dim$</span>.</p>",
+  "InputSection": {
+    "html": "<p>There are three inputs received - two strings and oneinteger.</p><ul class=\"itemize\"><li><p><i class=\"itshape\">string</i>: A string consisting ofonly capital letters and no spaces, of length L such that<span class=\"tex2jax_process\">$0 &lt; L \\leq 100$</span>.Calculate the rotation of each value by summing up thevalues of each character (A = <span class=\"tex2jax_process\">$0$</span>,…,Z = <span class=\"tex2jax_process\">$25$</span>). Then, rotate A that manypositions forward. This new value must be converted back toits corresponding capital letter in the alphabet. Forexample, if the input was <i class=\"itshape\">ACF</i>, thiswould mean that we are adding <span class=\"tex2jax_process\">$0+2+5=7$</span>. When this number isadded to <span class=\"tex2jax_process\">$A$</span> andconverted back to its corresponding capital letter in thealphabet, it would be <span class=\"tex2jax_process\">$H$</span>.</p></li><li><p><i class=\"itshape\">sym</i>: A string consisting of anyof these symbols <span class=\"tex2jax_process\">$+, -,\\times , /$</span>. The one letter output must be outputtedin the shape of the variable <i class=\"itshape\">sym</i>.For example, if the <i class=\"itshape\">sym</i> input was<span class=\"tex2jax_process\">$-$</span> make sure thatthere are spaces above and below the output.</p></li><li><p><i class=\"itshape\">dim</i>: <span class=\"tex2jax_process\">$0 &lt; dim \\leq 26$</span>. An integerthat specifies the area in which the output should becontained in. If <i class=\"itshape\">dim</i> is an evennumber, the area of the outputted letter must be doubled.For example, if <i class=\"itshape\">dim</i> = <span class=\"tex2jax_process\">$5$</span>, then the output should becontained in a <span class=\"tex2jax_process\">$5\\times5$</span> square.</p></li></ul>",
+    "text": "There are three inputs received - two strings and one integer. string: A string consisting of only capital letters and no spaces, of length L such that 0 < L <= 100. Calculate the rotation of each value by summing up the values of each character (A = 0,…,Z = 25). Then, rotate A that many positions forward. This new value must be converted back to its corresponding capital letter in the alphabet. For example, if the input was ACF, this would mean that we are adding 0+2+5=7. When this number is added to A and converted back to its corresponding capital letter in the alphabet, it would be H. sym: A string consisting of any of these symbols $+, -, * , /$. The one letter output must be outputted in the shape of the variable sym. For example, if the sym input was - make sure that there are spaces above and below the output. dim: 0 < dim <= 26. An integer that specifies the area in which the output should be contained in. If dim is an even number, the area of the outputted letter must be doubled. For example, if dim = 5, then the output should be contained in a $5* 5$ square."
+  },
+  "OutputSection": {
+    "html": "<p>The output displays the <i class=\"itshape\">string</i> letterin the form of the <i class=\"itshape\">sym</i> variable with thedimensions of <span class=\"tex2jax_process\">$dim$</span>.</p>",
+    "text": "The output displays the string letter in the form of the sym variable with the dimensions of dim."
+  },
+  "SampleIO": [
+    {
+      "input": "ABC\n+\n5",
+      "output": "D  \n  D  \nDDDDD\n  D  \n  D"
+    },
+    {
+      "input": "ZZZ\nx\n6",
+      "output": "XX    XX\n XX  XX \n  XXXX  \n  XXXX  \n XX  XX \nXX    XX"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "CodePSU"
+    ],
+    "source": "CodePSU Spring 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "349",
+    "fullSolves": "8",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

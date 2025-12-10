@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/kleptocrat",
+  "ProblemTitle": "Kleptocrat",
+  "ProblemSlug": "kleptocrat",
+  "ProblemDescription": "Your company has a policy that every employee should be refunded an amount of money proportional to the shortest distance between their home and office. This causes the loophole that many employees intentionally move very far away to claim the maximum possible reimbursement. One employee has taken this policy way too far and is in danger of bankrupting you. You must find a way to stop this before cancelling the policy next year. However, the rules are strict: as long as the employee keeps track of the distances they have travelled, you are forced to reimburse them. Suddenly you have a flash of inspiration: nowhere does it say that you have to use the Euclidean distances! You start working on more subtle distance functions and now you have a first prototype: XOR distance. The length of a path is defined as the XOR of the lengths of the edges on the path (as opposed to the sum). The distance between two locations is defined as the length of the shortest path between them. You will need to test this principle on the transport network with the locations of each of your employees in turn. Input One line containing three integers n (2 <= n <= 10^4), m (n-1 <= m <= 10^5), and q ({1 <= q <= 10^5}), the number of nodes, edges, and questions respectively. m lines describing an edge. Each line consists of three integers x, y, w (1 <= x,y <= n, x!= y and 0 <= w <= 10^{18}), indicating that there is an undirected edge of length w between nodes x and y. q lines describing a question. Each line consists of two integers a, b (1 <= a,b <= n) asking for the shortest distance between nodes a and b. Between every pair of distinct nodes, there is at most one edge, and every node can be reached from any other node. Output For every question, output one line containing the shortest distance between nodes a and b.",
+  "ProblemDescriptionHtml": "<p>Your company has a policy that every employee should berefunded an amount of money proportional to the shortestdistance between their home and office. This causes theloophole that many employees intentionally move very far awayto claim the maximum possible reimbursement.</p><p>One employee has taken this policy way too far and is indanger of bankrupting you. You must find a way to stop thisbefore cancelling the policy next year. However, the rules arestrict: as long as the employee keeps track of the distancesthey have travelled, you are forced to reimburse them.</p><p>Suddenly you have a flash of inspiration: nowhere does itsay that you have to use the <em>Euclidean</em> distances! Youstart working on more subtle distance functions and now youhave a first prototype: XOR distance. The length of a path isdefined as the XOR of the lengths of the edges on the path (asopposed to the sum). The distance between two locations isdefined as the length of the shortest path between them.</p><p>You will need to test this principle on the transportnetwork with the locations of each of your employees inturn.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^4$</span>),<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\leq m \\leq 10^5$</span>), and<span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">${1 \\leq q \\leq 10^5}$</span>), thenumber of nodes, edges, and questions respectively.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> linesdescribing an edge. Each line consists of three integers<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq x,y \\leq n$</span>, <span class=\"tex2jax_process\">$x\\neq y$</span> and <span class=\"tex2jax_process\">$0 \\leq w \\leq 10^{18}$</span>),indicating that there is an undirected edge of length<span class=\"tex2jax_process\">$w$</span> between nodes<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span>.</p></li><li><p><span class=\"tex2jax_process\">$q$</span> linesdescribing a question. Each line consists of two integers<span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a,b \\leq n$</span>) asking forthe shortest distance between nodes <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>Between every pair of distinct nodes, there is at most oneedge, and every node can be reached from any other node.</p><h2>Output</h2><p>For every question, output one line containing the shortestdistance between nodes <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^4$</span>),<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\leq m \\leq 10^5$</span>), and<span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">${1 \\leq q \\leq 10^5}$</span>), thenumber of nodes, edges, and questions respectively.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> linesdescribing an edge. Each line consists of three integers<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq x,y \\leq n$</span>, <span class=\"tex2jax_process\">$x\\neq y$</span> and <span class=\"tex2jax_process\">$0 \\leq w \\leq 10^{18}$</span>),indicating that there is an undirected edge of length<span class=\"tex2jax_process\">$w$</span> between nodes<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span>.</p></li><li><p><span class=\"tex2jax_process\">$q$</span> linesdescribing a question. Each line consists of two integers<span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a,b \\leq n$</span>) asking forthe shortest distance between nodes <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>Between every pair of distinct nodes, there is at most oneedge, and every node can be reached from any other node.</p>",
+    "text": "One line containing three integers n (2 <= n <= 10^4), m (n-1 <= m <= 10^5), and q ({1 <= q <= 10^5}), the number of nodes, edges, and questions respectively. m lines describing an edge. Each line consists of three integers x, y, w (1 <= x,y <= n, x!= y and 0 <= w <= 10^{18}), indicating that there is an undirected edge of length w between nodes x and y. q lines describing a question. Each line consists of two integers a, b (1 <= a,b <= n) asking for the shortest distance between nodes a and b. Between every pair of distinct nodes, there is at most one edge, and every node can be reached from any other node."
+  },
+  "OutputSection": {
+    "html": "<p>For every question, output one line containing the shortestdistance between nodes <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span>.</p>",
+    "text": "For every question, output one line containing the shortest distance between nodes a and b."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 3\n1 2 2\n1 3 2\n2 3 3\n1 2\n1 3\n2 3",
+      "output": "1\n1\n0"
+    },
+    {
+      "input": "7 10 5\n1 2 45\n2 3 11\n2 4 46\n3 4 28\n3 5 59\n3 6 12\n3 7 3\n4 5 11\n5 6 23\n6 7 20\n1 4\n2 6\n3 5\n1 7\n5 5",
+      "output": "1\n5\n0\n5\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "12 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jorke de Vlas"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "638",
+    "fullSolves": "27",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

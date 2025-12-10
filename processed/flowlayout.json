@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/flowlayout",
+  "ProblemTitle": "Flow Layout",
+  "ProblemSlug": "flowlayout",
+  "ProblemDescription": "A flow layout manager takes rectangular objects and places them in a rectangular window from left to right. If there isn’t enough room in one row for an object, it is placed completely below all the objects in the first row at the left edge, where the order continues from left to right again. Given a set of rectangular dimensions and a maximum window width, you are to write a program that computes the dimensions of the final window after all the rectangles have been placed in it. For example, given a window that can be at most 35 units wide, and three rectangles with dimensions 10 * 5, 20 * 12, and 8 * 13, the flow layout manager would create a window that looked like the figures below after each rectangle was added. The final dimensions of the resulting window are 30 * 25, since the width of the first row is $10+20 = 30$ and the combined height of the first and second rows is 12+13 = 25. Input The input consists of one or more sets of data, followed by a final line containing only the value 0. Each data set starts with a line containing an integer, m, 1 \\le m \\le 80, which is the maximum width of the resulting window. This is followed by at least one and at most 15 lines, each containing the dimensions of one rectangle, width first, then height. The end of the list of rectangles is signaled by the pair -1 -1, which is not counted as the dimensions of an actual rectangle. Each rectangle is between 1 and m units wide (inclusive) and between 1 and 100 units high (inclusive). Output For each input set print the width of the resulting window, followed by a space, then the lowercase letter “x”, followed by a space, then the height of the resulting window.",
+  "ProblemDescriptionHtml": "<p>A flow layout manager takes rectangular objects and placesthem in a rectangular window from left to right. If there isn’tenough room in one row for an object, it is placed completelybelow all the objects in the first row at the left edge, wherethe order continues from left to right again. Given a set ofrectangular dimensions and a maximum window width, you are towrite a program that computes the dimensions of the finalwindow after all the rectangles have been placed in it.</p><p>For example, given a window that can be at most 35 unitswide, and three rectangles with dimensions <span class=\"tex2jax_process\">$10 \\times 5$</span>, <span class=\"tex2jax_process\">$20 \\times 12$</span>, and <span class=\"tex2jax_process\">$8 \\times 13$</span>, the flow layout managerwould create a window that looked like the figures below aftereach rectangle was added.</p><div class=\"figure\"><center><img src=\"/problems/flowlayout/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.3\\textwidth ]{fig1a.png}\" style=\"width:30.00%\">   <img src=\"/problems/flowlayout/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.3\\textwidth ]{fig1b.png}\" style=\"width:30.00%\">   <img src=\"/problems/flowlayout/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=.3\\textwidth ]{fig1c.png}\" style=\"width:30.00%\"></center></div><p>The final dimensions of the resulting window are<span class=\"tex2jax_process\">$30 \\times 25$</span>, since thewidth of the first row is <span class=\"tex2jax_process\">$10+20= 30$</span> and the combined height of the first and secondrows is <span class=\"tex2jax_process\">$12+13 = 25$</span>.</p><h2>Input</h2><p>The input consists of one or more sets of data, followed bya final line containing only the value <tt class=\"ttfamily\">0</tt>. Each data set starts with a line containingan integer, <span class=\"tex2jax_process\">$m$</span>,<span class=\"tex2jax_process\">$1 \\le m \\le 80$</span>, which isthe maximum width of the resulting window. This is followed byat least one and at most 15 lines, each containing thedimensions of one rectangle, width first, then height. The endof the list of rectangles is signaled by the pair <tt class=\"ttfamily\">-1 -1</tt>, which is not counted as the dimensionsof an actual rectangle. Each rectangle is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$m$</span> units wide (inclusive) and between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100$</span> units high (inclusive).</p><h2>Output</h2><p>For each input set print the width of the resulting window,followed by a space, then the lowercase letter “<tt class=\"ttfamily\">x</tt>”, followed by a space, then the height of theresulting window.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one or more sets of data, followed bya final line containing only the value <tt class=\"ttfamily\">0</tt>. Each data set starts with a line containingan integer, <span class=\"tex2jax_process\">$m$</span>,<span class=\"tex2jax_process\">$1 \\le m \\le 80$</span>, which isthe maximum width of the resulting window. This is followed byat least one and at most 15 lines, each containing thedimensions of one rectangle, width first, then height. The endof the list of rectangles is signaled by the pair <tt class=\"ttfamily\">-1 -1</tt>, which is not counted as the dimensionsof an actual rectangle. Each rectangle is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$m$</span> units wide (inclusive) and between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100$</span> units high (inclusive).</p>",
+    "text": "The input consists of one or more sets of data, followed by a final line containing only the value 0. Each data set starts with a line containing an integer, m, 1 \\le m \\le 80, which is the maximum width of the resulting window. This is followed by at least one and at most 15 lines, each containing the dimensions of one rectangle, width first, then height. The end of the list of rectangles is signaled by the pair -1 -1, which is not counted as the dimensions of an actual rectangle. Each rectangle is between 1 and m units wide (inclusive) and between 1 and 100 units high (inclusive)."
+  },
+  "OutputSection": {
+    "html": "<p>For each input set print the width of the resulting window,followed by a space, then the lowercase letter “<tt class=\"ttfamily\">x</tt>”, followed by a space, then the height of theresulting window.</p>",
+    "text": "For each input set print the width of the resulting window, followed by a space, then the lowercase letter “x”, followed by a space, then the height of the resulting window."
+  },
+  "SampleIO": [
+    {
+      "input": "35\n10 5\n20 12\n8 13\n-1 -1\n25\n10 5\n20 13\n3 12\n-1 -1\n15\n5 17\n5 17\n5 17\n7 9\n7 20\n2 10\n-1 -1\n0",
+      "output": "30 x 25\n23 x 18\n15 x 47"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "John Cigas"
+    ],
+    "source": "2004 ACM ICPC Mid-Central North American Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "139",
+    "fullSolves": "1610",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "URL": "https://open.kattis.com/problems/skylinereconstruction",
+  "ProblemTitle": "Skyline Reconstruction",
+  "ProblemSlug": "skylinereconstruction",
+  "ProblemDescription": "From a ridge outside the city, you observe a straight line of n=2025 tall buildings at night. Some buildings have an enhanced security beacon on their roof. From this distance, you cannot identify individual beacons, but your device can report an illumination coefficient for any contiguous frame of buildings you choose. Your task is to recover the full skyline — for every building, determine whether it has a beacon — using at most \\mathbf{405} queries. Let $s_1, \\dots , s_n \\in \\{ 0,1\\} be the hidden skyline, where s_i = 1$ if and only if building i has a beacon. For a query frame [l,r] with 1 \\le l \\le r \\le n, the device returns the integer\\[ C(l,r) = \\sum _{l \\le x \\le y \\le r} \\# \\{ \\, i \\in [x,y] \\mid s_i = 1\\, \\} , \\] the total number of beaconed buildings counted across all contiguous subframes [x,y] \\subseteq [l,r]. (Notation: [x,y] is inclusive, and \\# \\{ * \\} denotes set cardinality.) Interaction Your program communicates with the judge as follows: Query a frame [l,r]: ? l r The judge replies with a single integer C(l,r). Output the recovered skyline (then terminate): ! s where s is a binary string of length n (1 if the corresponding building has a beacon, 0 otherwise). All indices are 1-based and inclusive. Limits Your program will be run on exactly 100 test cases. Each test case consists of a uniformly random binary string of length n=2025. The interactor is not adaptive: the hidden string for each case is fixed before your program execution. You may perform at most \\mathbf{405} queries. Reporting the final answer does not count toward this query limit. Each query must satisfy $1 \\le l \\le r \\le n$, and there should be no extraneous output. Remember to flush after every output. If the judge ever responds with -1 (indicating an error due to malformed output or exceeding the query limit), your program must terminate immediately to avoid unexpected verdicts. ? 3 9 49 ? 1 1 0 ? 5 5 1 ! 000110101110111100101100...",
+  "ProblemDescriptionHtml": "<p>From a ridge outside the city, you observe a straight lineof <span class=\"tex2jax_process\">$n=2025$</span> tall buildingsat night. Some buildings have an enhanced security beacon ontheir roof. From this distance, you cannot identify individualbeacons, but your device can report an <em>illuminationcoefficient</em> for any contiguous frame of buildings youchoose.</p><p>Your task is to <b class=\"bfseries\">recover the fullskyline</b> — for every building, determine whether it has abeacon — using at most <span class=\"tex2jax_process\">$\\mathbf{405}$</span> queries.</p><p>Let <span class=\"tex2jax_process\">$s_1, \\dots , s_n \\in \\{0,1\\} $</span> be the hidden skyline, where <span class=\"tex2jax_process\">$s_i = 1$</span> if and only if building<span class=\"tex2jax_process\">$i$</span> has a beacon. For aquery frame <span class=\"tex2jax_process\">$[l,r]$</span> with<span class=\"tex2jax_process\">$1 \\le l \\le r \\le n$</span>, thedevice returns the integer</p><span class=\"tex2jax_process\">\\[C(l,r) = \\sum _{l \\le x \\le y \\le r} \\# \\{ \\, i \\in [x,y] \\mids_i = 1\\, \\} , \\]</span><p>the total number of beaconed buildings counted across<em>all</em> contiguous subframes <span class=\"tex2jax_process\">$[x,y] \\subseteq [l,r]$</span>. (Notation:<span class=\"tex2jax_process\">$[x,y]$</span> is inclusive, and<span class=\"tex2jax_process\">$\\# \\{ \\cdot \\} $</span> denotesset cardinality.)</p><h2>Interaction</h2><p>Your program communicates with the judge as follows:</p><ul class=\"itemize\"><li><p><b class=\"bfseries\">Query a frame <span class=\"tex2jax_process\">$[l,r]$</span>:</b></p><pre>? l r</pre><p>The judge replies with a single integer <span class=\"tex2jax_process\">$C(l,r)$</span>.</p></li><li><p><b class=\"bfseries\">Output the recovered skyline (thenterminate):</b></p><pre>! s</pre><p>where <tt class=\"ttfamily\">s</tt> is a binary string oflength <span class=\"tex2jax_process\">$n$</span> (<tt class=\"ttfamily\">1</tt> if the corresponding building has abeacon, <tt class=\"ttfamily\">0</tt> otherwise).</p></li></ul><p>All indices are 1-based and inclusive.</p><h2>Limits</h2><ul class=\"itemize\"><li><p>Your program will be run on exactly 100 test cases.</p></li><li><p>Each test case consists of a uniformly random binarystring of length <span class=\"tex2jax_process\">$n=2025$</span>. The interactor is notadaptive: the hidden string for each case is fixed beforeyour program execution.</p></li><li><p>You may perform at most <span class=\"tex2jax_process\">$\\mathbf{405}$</span> queries. Reportingthe final answer does not count toward this querylimit.</p></li><li><p>Each query must satisfy <span class=\"tex2jax_process\">$1\\le l \\le r \\le n$</span>, and there should be noextraneous output. Remember to flush after everyoutput.</p></li><li><p>If the judge ever responds with <tt class=\"ttfamily\">-1</tt> (indicating an error due to malformedoutput or exceeding the query limit), your program mustterminate immediately to avoid unexpected verdicts.</p></li></ul><div class=\"sampleinteractionwrite\"><pre>? 3 9</pre></div><div class=\"sampleinteractionread\"><pre>49</pre></div><div class=\"sampleinteractionwrite\"><pre>? 1 1</pre></div><div class=\"sampleinteractionread\"><pre>0</pre></div><div class=\"sampleinteractionwrite\"><pre>? 5 5</pre></div><div class=\"sampleinteractionread\"><pre>1</pre></div><div class=\"sampleinteractionwrite\"><pre>! 000110101110111100101100...</pre></div>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nikil Selvam"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "974",
+    "fullSolves": "7",
+    "ratio": "44%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

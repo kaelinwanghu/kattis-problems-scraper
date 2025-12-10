@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/topographicisolation",
+  "ProblemTitle": "Topographic Isolation",
+  "ProblemSlug": "topographicisolation",
+  "ProblemDescription": "As a mountaineer, you are interested in the most impressive mountains. One way of comparing mountains against each other is their topographic isolation. The topographic isolation of a mountain is the minimal horizontal distance you would have to travel from the peak to reach another point of equal or higher elevation. You are given a 1D array, representing the elevations of different points on a straight line. A peak is defined as any point where the adjacent points are both strictly lower than the current point (so the edges of the array are never peaks). For each peak, determine if it has a topographic isolation, and if it does, calculate it. Input The first line of input contains an integer n ($3 <= n <= 2 * 10^5$), the size of the array. The next line of input contains n space-seperated integers $1 <= h_1, h_2, \\ldots , h_n <= 10^9$, the elevation of different points along the straight line. Output Output a line containing n space-seperated integers a_1, a_2, \\ldots , a_n, where for all $1 <= i <= n, the following conditions for a_i$ must be met. If the i^\\text {th} point is not a peak, $a_i = 0$. Otherwise, if the $i^\\text {th}$ point is a peak but has no topographic isolation because an equal or higher point does not exist, a_i = -1. And finally, if the $i^\\text {th}$ point is a peak and has a topographic isolation, a_i is equal to the topographic isolation.",
+  "ProblemDescriptionHtml": "<p>As a mountaineer, you are interested in the most impressivemountains. One way of comparing mountains against each other istheir <i class=\"itshape\">topographic isolation</i>. Thetopographic isolation of a mountain is the minimal horizontaldistance you would have to travel from the peak to reachanother point of equal or higher elevation.</p><p>You are given a 1D array, representing the elevations ofdifferent points on a straight line. A peak is defined as anypoint where the adjacent points are both strictly lower thanthe current point (so the edges of the array are never peaks).For each peak, determine if it has a topographic isolation, andif it does, calculate it.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n \\leq 2 \\times 10^5$</span>), the size of the array.</p><p>The next line of input contains <span class=\"tex2jax_process\">$n$</span> space-seperated integers<span class=\"tex2jax_process\">$1 \\leq h_1, h_2, \\ldots , h_n\\leq 10^9$</span>, the elevation of different points along thestraight line.</p><h2>Output</h2><p>Output a line containing <span class=\"tex2jax_process\">$n$</span> space-seperated integers<span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span>,where for all <span class=\"tex2jax_process\">$1 \\leq i \\leqn$</span>, the following conditions for <span class=\"tex2jax_process\">$a_i$</span> must be met.</p><p>If the <span class=\"tex2jax_process\">$i^\\text {th}$</span>point is not a peak, <span class=\"tex2jax_process\">$a_i =0$</span>.</p><p>Otherwise, if the <span class=\"tex2jax_process\">$i^\\text{th}$</span> point is a peak but has no topographic isolationbecause an equal or higher point does not exist, <span class=\"tex2jax_process\">$a_i = -1$</span>.</p><p>And finally, if the <span class=\"tex2jax_process\">$i^\\text{th}$</span> point is a peak and has a topographic isolation,<span class=\"tex2jax_process\">$a_i$</span> is equal to thetopographic isolation.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n \\leq 2 \\times 10^5$</span>), the size of the array.</p><p>The next line of input contains <span class=\"tex2jax_process\">$n$</span> space-seperated integers<span class=\"tex2jax_process\">$1 \\leq h_1, h_2, \\ldots , h_n\\leq 10^9$</span>, the elevation of different points along thestraight line.</p>",
+    "text": "The first line of input contains an integer n ($3 <= n <= 2 * 10^5), the size of the array. The next line of input contains n$ space-seperated integers $1 <= h_1, h_2, \\ldots , h_n <= 10^9$, the elevation of different points along the straight line."
+  },
+  "OutputSection": {
+    "html": "<p>Output a line containing <span class=\"tex2jax_process\">$n$</span> space-seperated integers<span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span>,where for all <span class=\"tex2jax_process\">$1 \\leq i \\leqn$</span>, the following conditions for <span class=\"tex2jax_process\">$a_i$</span> must be met.</p><p>If the <span class=\"tex2jax_process\">$i^\\text {th}$</span>point is not a peak, <span class=\"tex2jax_process\">$a_i =0$</span>.</p><p>Otherwise, if the <span class=\"tex2jax_process\">$i^\\text{th}$</span> point is a peak but has no topographic isolationbecause an equal or higher point does not exist, <span class=\"tex2jax_process\">$a_i = -1$</span>.</p><p>And finally, if the <span class=\"tex2jax_process\">$i^\\text{th}$</span> point is a peak and has a topographic isolation,<span class=\"tex2jax_process\">$a_i$</span> is equal to thetopographic isolation.</p>",
+    "text": "Output a line containing n space-seperated integers a_1, a_2, \\ldots , a_n, where for all $1 <= i <= n, the following conditions for a_i must be met. If the i^\\text {th}$ point is not a peak, $a_i = 0. Otherwise, if the i^\\text {th}$ point is a peak but has no topographic isolation because an equal or higher point does not exist, a_i = -1. And finally, if the $i^\\text {th}$ point is a peak and has a topographic isolation, a_i is equal to the topographic isolation."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 3 2 10 2",
+      "output": "0 2 0 -1 0"
+    },
+    {
+      "input": "10\n6 2 1 1 4 3 1 5 2 4",
+      "output": "0 0 0 0 3 0 0 7 0 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Zheng"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "743",
+    "fullSolves": "43",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

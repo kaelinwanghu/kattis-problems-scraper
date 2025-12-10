@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/rocketpoweredhovercraft",
+  "ProblemTitle": "Rocket Powered Hovercraft",
+  "ProblemSlug": "rocketpoweredhovercraft",
+  "ProblemDescription": "You are programming an autonomous rocket powered hovercraft. The vehicle can travel very, very fast, but turning is difficult. Since it’s hovering, it turns by firing directional thrusters, which will turn the vehicle whether it is moving forward or is stationary. The salt flats on which you’re testing have been mapped with a 2D Cartesian grid. The hovercraft starts at location (0{,}0) on this grid, facing in the positive X direction. Your job is to get the vehicle to another location (x{,}y) on the flats. The hovercraft has a fixed ground speed v miles per second and a fixed rate of rotation w radians per second. Due to the power of the rockets both for acceleration and deceleration, it can attain its maximum speed virtually instantaneously, and come to a stop from maximum speed just as quickly. Likewise, it can begin rotating at its fixed rate instantaneously, and stop just as quickly. It can rotate either clockwise or counter-clockwise. You must figure out the minimum amount of time to get the vehicle to its target. The program which controls the vehicle can start forward motion, stop forward motion, start rotating, and stop rotating, each exactly once. Note that starting/stopping forward movement can be independent of starting/stopping rotation. Input Each test case will consist of exactly two lines. The first line will contain two space-separated integers x and y ($-1\\, 000\\! \\le \\! x,y\\! \\le \\! 1\\, 000, (x{,}y){!= }(0{,}0)$), which indicate the location on the grid mapped onto the flats that you are trying to reach, in units of miles. The second line of input will contain two space-separated real numbers with exactly two decimal places: v (0.01\\! \\le \\! v\\! \\le \\! 10.00) and w (0.01\\! \\le \\! w\\! \\le \\! 10.00), where v is the fixed speed of travel in miles per second, and w is the fixed rate of rotation in either direction in radians per second. Output Output a single real number, which is the minimum amount of time (in seconds) it would take get the hovercraft from (0{,}0) to (x{,}y) subject to the constraints. Your answer will be accepted if it is within an absolute error of 10^{-3}.",
+  "ProblemDescriptionHtml": "<p>You are programming an autonomous rocket powered hovercraft.The vehicle can travel very, very fast, but turning isdifficult. Since it’s hovering, it turns by firing directionalthrusters, which will turn the vehicle whether it is movingforward or is stationary.</p><p>The salt flats on which you’re testing have been mapped witha 2D Cartesian grid. The hovercraft starts at location<span class=\"tex2jax_process\">$(0{,}0)$</span> on this grid,facing in the positive <span class=\"tex2jax_process\">$X$</span>direction. Your job is to get the vehicle to another location<span class=\"tex2jax_process\">$(x{,}y)$</span> on theflats.</p><p>The hovercraft has a fixed ground speed <span class=\"tex2jax_process\">$v$</span> miles per second and a fixed rateof rotation <span class=\"tex2jax_process\">$w$</span> radiansper second. Due to the power of the rockets both foracceleration and deceleration, it can attain its maximum speedvirtually instantaneously, and come to a stop from maximumspeed just as quickly. Likewise, it can begin rotating at itsfixed rate instantaneously, and stop just as quickly. It canrotate either clockwise or counter-clockwise.</p><p>You must figure out the minimum amount of time to get thevehicle to its target. The program which controls the vehiclecan start forward motion, stop forward motion, start rotating,and stop rotating, each exactly once. Note thatstarting/stopping forward movement can be independent ofstarting/stopping rotation.</p><h2>Input</h2><p>Each test case will consist of exactly two lines.</p><p>The first line will contain two space-separated integers<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-1\\, 000\\! \\le \\! x,y\\! \\le \\! 1\\, 000,(x{,}y){\\neq }(0{,}0)$</span>), which indicate the location onthe grid mapped onto the flats that you are trying to reach, inunits of miles.</p><p>The second line of input will contain two space-separatedreal numbers with exactly two decimal places: <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$0.01\\! \\le \\! v\\! \\le \\! 10.00$</span>) and<span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$0.01\\! \\le \\! w\\! \\le \\! 10.00$</span>),where <span class=\"tex2jax_process\">$v$</span> is the fixedspeed of travel in miles per second, and <span class=\"tex2jax_process\">$w$</span> is the fixed rate of rotation ineither direction in radians per second.</p><h2>Output</h2><p>Output a single real number, which is the minimum amount oftime (in seconds) it would take get the hovercraft from<span class=\"tex2jax_process\">$(0{,}0)$</span> to <span class=\"tex2jax_process\">$(x{,}y)$</span> subject to the constraints.Your answer will be accepted if it is within an absolute errorof <span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each test case will consist of exactly two lines.</p><p>The first line will contain two space-separated integers<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-1\\, 000\\! \\le \\! x,y\\! \\le \\! 1\\, 000,(x{,}y){\\neq }(0{,}0)$</span>), which indicate the location onthe grid mapped onto the flats that you are trying to reach, inunits of miles.</p><p>The second line of input will contain two space-separatedreal numbers with exactly two decimal places: <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$0.01\\! \\le \\! v\\! \\le \\! 10.00$</span>) and<span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$0.01\\! \\le \\! w\\! \\le \\! 10.00$</span>),where <span class=\"tex2jax_process\">$v$</span> is the fixedspeed of travel in miles per second, and <span class=\"tex2jax_process\">$w$</span> is the fixed rate of rotation ineither direction in radians per second.</p>",
+    "text": "Each test case will consist of exactly two lines. The first line will contain two space-separated integers x and y ($-1\\, 000\\! \\le \\! x,y\\! \\le \\! 1\\, 000, (x{,}y){!= }(0{,}0)$), which indicate the location on the grid mapped onto the flats that you are trying to reach, in units of miles. The second line of input will contain two space-separated real numbers with exactly two decimal places: v (0.01\\! \\le \\! v\\! \\le \\! 10.00) and w (0.01\\! \\le \\! w\\! \\le \\! 10.00), where v is the fixed speed of travel in miles per second, and w is the fixed rate of rotation in either direction in radians per second."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single real number, which is the minimum amount oftime (in seconds) it would take get the hovercraft from<span class=\"tex2jax_process\">$(0{,}0)$</span> to <span class=\"tex2jax_process\">$(x{,}y)$</span> subject to the constraints.Your answer will be accepted if it is within an absolute errorof <span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+    "text": "Output a single real number, which is the minimum amount of time (in seconds) it would take get the hovercraft from (0{,}0) to (x{,}y) subject to the constraints. Your answer will be accepted if it is within an absolute error of 10^{-3}."
+  },
+  "SampleIO": [
+    {
+      "input": "20 0\n1.00 0.10",
+      "output": "20.00000000"
+    },
+    {
+      "input": "-10 10\n10.00 1.00",
+      "output": "3.14159265"
+    },
+    {
+      "input": "0 20\n1.00 0.10",
+      "output": "28.26445910"
+    },
+    {
+      "input": "-997 -3\n5.64 2.15",
+      "output": "177.76915187"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "source": "North American Invitational Programming Contest (NAIPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "857",
+    "fullSolves": "41",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "49"
+    ]
+  }
+}

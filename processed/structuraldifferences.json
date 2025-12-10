@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/structuraldifferences",
+  "ProblemTitle": "Structural Differences",
+  "ProblemSlug": "structuraldifferences",
+  "ProblemDescription": "The Association for Confounded Metadata is hiring, and you are applying. The job application is a programming task, which is described below. If you do well, you’ll be hired. The Association is a clearinghouse for identifying and rectifying differences between documents that are structured with metadata. In this case, the metadata are HTML-like tags. The goal is to compare two documents and explain whether they have: identical metadata (i.e. sequences of tags), similar metadata (the two sequences of tags are identical except for differences in case), or different metadata. For this program, do not worry about similarities or differences that occur outside the tags. There are two types of tags – open and close – having the following formats: Open: <TAGNAME[ ADDITIONAL DATA]> Close: </TAGNAME> Here, TAGNAME is a string of 1 or more letters (a–z). The optional [ ADDITIONAL DATA] in an open tag may contain spaces, letters, quotations, and punctuation. In addition to the tag name, all additional data (including space), is considered relevant to the comparison. Input Input starts with a line containing an integer 1 \\le n \\le 100 indicating the number of cases. Following this are 2n lines, each having between 1 and 10\\, 000 characters. Each pair of lines represents two documents that should be compared. Tags have the format as described earlier; the characters < and > are only used to delimit tags. All open tags are properly closed and tags are properly nested. Output For each pair of documents, output the result from the comparison of the two documents. If they have identical metadata, output ‘identical’. If they differ only in their case, output ‘similar’ followed by a list of the names (lowercase) of the open tags that differ in the order they appear. Otherwise, output ‘different’.",
+  "ProblemDescriptionHtml": "<p>The Association for Confounded Metadata is hiring, and youare applying. The job application is a programming task, whichis described below. If you do well, you’ll be hired.</p><p>The Association is a clearinghouse for identifying andrectifying differences between documents that are structuredwith metadata. In this case, the metadata are HTML-liketags.</p><p>The goal is to compare two documents and explain whetherthey have:</p><ul class=\"itemize\"><li><p>identical metadata (i.e. sequences of tags),</p></li><li><p>similar metadata (the two sequences of tags areidentical except for differences in case), or</p></li><li><p>different metadata.</p></li></ul><p>For this program, do not worry about similarities ordifferences that occur outside the tags.</p><p>There are two types of tags – open and close – having thefollowing formats:</p><ul class=\"itemize\"><li><p>Open: <tt>&lt;TAGNAME[ ADDITIONAL DATA]&gt;</tt></p></li><li><p>Close: <tt>&lt;/TAGNAME&gt;</tt></p></li></ul><p>Here, <tt>TAGNAME</tt> is a string of <span class=\"tex2jax_process\">$1$</span> or more letters (a–z). Theoptional <tt>[ ADDITIONAL DATA]</tt> in an open tag may containspaces, letters, quotations, and punctuation. In addition tothe tag name, all additional data (including space), isconsidered relevant to the comparison.</p><h2>Input</h2><p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$1 \\le n \\le 100$</span> indicating thenumber of cases. Following this are <span class=\"tex2jax_process\">$2n$</span> lines, each having between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span> characters. Each pair oflines represents two documents that should be compared. Tagshave the format as described earlier; the characters<tt>&lt;</tt> and <tt>&gt;</tt> are only used to delimit tags.All open tags are properly closed and tags are properlynested.</p><h2>Output</h2><p>For each pair of documents, output the result from thecomparison of the two documents. If they have identicalmetadata, output ‘identical’. If they differ only in theircase, output ‘similar’ followed by a list of the names(lowercase) of the open tags that differ in the order theyappear. Otherwise, output ‘different’.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$1 \\le n \\le 100$</span> indicating thenumber of cases. Following this are <span class=\"tex2jax_process\">$2n$</span> lines, each having between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span> characters. Each pair oflines represents two documents that should be compared. Tagshave the format as described earlier; the characters<tt>&lt;</tt> and <tt>&gt;</tt> are only used to delimit tags.All open tags are properly closed and tags are properlynested.</p>",
+    "text": "Input starts with a line containing an integer 1 \\le n \\le 100 indicating the number of cases. Following this are 2n lines, each having between 1 and 10\\, 000 characters. Each pair of lines represents two documents that should be compared. Tags have the format as described earlier; the characters < and > are only used to delimit tags. All open tags are properly closed and tags are properly nested."
+  },
+  "OutputSection": {
+    "html": "<p>For each pair of documents, output the result from thecomparison of the two documents. If they have identicalmetadata, output ‘identical’. If they differ only in theircase, output ‘similar’ followed by a list of the names(lowercase) of the open tags that differ in the order theyappear. Otherwise, output ‘different’.</p>",
+    "text": "For each pair of documents, output the result from the comparison of the two documents. If they have identical metadata, output ‘identical’. If they differ only in their case, output ‘similar’ followed by a list of the names (lowercase) of the open tags that differ in the order they appear. Otherwise, output ‘different’."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n<html><head><title>ACM web page</title></head></html>\n<html><head><title>Association for Confounded Metadata</title></head></html>\n<htmL><head><title id=\"pagetitle\">ACM web page</title></head></htmL>\n<html><HEAD><TITLE id=\"pagetitle\">ACM web page</TITLE></HEAD></html>\n<html lang=\"en\"><head><title>acm web page</title></head></html>\n<html><head><title>acm web page</title></head></html>",
+      "output": "identical\nsimilar html head title\ndifferent"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "555",
+    "fullSolves": "20",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

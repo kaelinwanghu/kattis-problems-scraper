@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/incaseofinvasion",
+  "ProblemTitle": "In Case of an Invasion, Please...",
+  "ProblemSlug": "incaseofinvasion",
+  "ProblemDescription": "Image from https://pixabay.com/en/abduction-flying-saucer-ufo-alien-155651/. After Curiosity discovered not just water on Mars, but also an aggressive, bloodthirsty bunch of aliens, the Louvain-la-Neuve municipal government decided to take precautionary measures; they built shelters in order to shelter everyone in the city in the event of an extraterrestial attack. Several alien-proof shelters have been erected throughout the city, where citizens can weather an alien invasion. However, due to municipal regulations and local building codes the shelters are limited in size. This makes it necessary for the government to assign every citizen a shelter to calmly direct themselves towards in the rare event of a fleet of UFOs blotting out the sun. Conditional on no shelter being assigned more people than it can fit, it is of the utmost importance that the time it takes until everyone has arrived at a shelter is minimized. We model Louvain-la-Neuve as a network of n locations at which people live, connected by m bidirectional roads. Located at s points throughout the city are the shelters, each with a given maximum capacity. What is the minimum amount of time it takes for everyone to arrive at a shelter, when we assign people to shelters optimally? The Louvain-la-Neuve municipal government has made sure that there is enough shelter capacity for its citizens and all shelters can be reached from any location, i.e. it is always possible to shelter everyone in some way. Input On the first line are three integers, the number of locations $1 <= n <= 10^5, roads 0 <= m <= 2* 10^5, and shelters 1 <= s <= 10$. Then follows a line with n integers 0 <= p_ i <= 10^9, indicating the the number of people living at location 1 <= i <= n. Then follow m lines containing three integers 1 <= u, v <= n and 1 <= w <= 10^9 indicating that there is a bidirectional road connecting u and v that takes w time to traverse. For any two locations there is at most one road connecting them directly, and no road connects a location to itself. Finally follow s lines with two integers $1 <= s_ i <= n and 1 <= c_ i <= 10^9$, indicating that there is a shelter with capacity c_ i at location s_ i. Output Print the minimum amount of time it takes to shelter everyone.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/incaseofinvasion/file/statement/en/img-0001.png\" alt=\"/problems/incaseofinvasion/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image from <a href=\"https://pixabay.com/en/abduction-flying-saucer-ufo-alien-155651/\">https://pixabay.com/en/abduction-flying-saucer-ufo-alien-155651/</a>.</div></div><p>After Curiosity discovered not just water on Mars, but alsoan aggressive, bloodthirsty bunch of aliens, theLouvain-la-Neuve municipal government decided to takeprecautionary measures; they built shelters in order to sheltereveryone in the city in the event of an extraterrestialattack.</p><p>Several alien-proof shelters have been erected throughoutthe city, where citizens can weather an alien invasion.However, due to municipal regulations and local building codesthe shelters are limited in size. This makes it necessary forthe government to assign every citizen a shelter to calmlydirect themselves towards in the rare event of a fleet of UFOsblotting out the sun. Conditional on no shelter being assignedmore people than it can fit, it is of the utmost importancethat the time it takes until everyone has arrived at a shelteris minimized.</p><p>We model Louvain-la-Neuve as a network of <span class=\"tex2jax_process\">$n$</span> locations at which people live,connected by <span class=\"tex2jax_process\">$m$</span>bidirectional roads. Located at <span class=\"tex2jax_process\">$s$</span> points throughout the city are theshelters, each with a given maximum capacity. What is theminimum amount of time it takes for everyone to arrive at ashelter, when we assign people to shelters optimally?</p><p>The Louvain-la-Neuve municipal government has made sure thatthere is enough shelter capacity for its citizens and allshelters can be reached from any location, i.e. it is alwayspossible to shelter everyone in some way.</p><h2>Input</h2><ul class=\"itemize\"><li><p>On the first line are three integers, the number oflocations <span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, roads <span class=\"tex2jax_process\">$0 \\leq m\\leq 2\\cdot 10^5$</span>, and shelters <span class=\"tex2jax_process\">$1 \\leq s \\leq 10$</span>.</p></li><li><p>Then follows a line with <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0 \\leq p_ i \\leq 10^9$</span>,indicating the the number of people living at location<span class=\"tex2jax_process\">$1 \\leq i \\leq n$</span>.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$m$</span>lines containing three integers <span class=\"tex2jax_process\">$1 \\leq u, v \\leq n$</span> and<span class=\"tex2jax_process\">$1 \\leq w \\leq 10^9$</span>indicating that there is a bidirectional road connecting<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> that takes <span class=\"tex2jax_process\">$w$</span> time to traverse. For any twolocations there is at most one road connecting themdirectly, and no road connects a location to itself.</p></li><li><p>Finally follow <span class=\"tex2jax_process\">$s$</span>lines with two integers <span class=\"tex2jax_process\">$1\\leq s_ i \\leq n$</span> and <span class=\"tex2jax_process\">$1 \\leq c_ i \\leq 10^9$</span>,indicating that there is a shelter with capacity<span class=\"tex2jax_process\">$c_ i$</span> at location<span class=\"tex2jax_process\">$s_ i$</span>.</p></li></ul><h2>Output</h2><p>Print the minimum amount of time it takes to sheltereveryone.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>On the first line are three integers, the number oflocations <span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, roads <span class=\"tex2jax_process\">$0 \\leq m\\leq 2\\cdot 10^5$</span>, and shelters <span class=\"tex2jax_process\">$1 \\leq s \\leq 10$</span>.</p></li><li><p>Then follows a line with <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0 \\leq p_ i \\leq 10^9$</span>,indicating the the number of people living at location<span class=\"tex2jax_process\">$1 \\leq i \\leq n$</span>.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$m$</span>lines containing three integers <span class=\"tex2jax_process\">$1 \\leq u, v \\leq n$</span> and<span class=\"tex2jax_process\">$1 \\leq w \\leq 10^9$</span>indicating that there is a bidirectional road connecting<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> that takes <span class=\"tex2jax_process\">$w$</span> time to traverse. For any twolocations there is at most one road connecting themdirectly, and no road connects a location to itself.</p></li><li><p>Finally follow <span class=\"tex2jax_process\">$s$</span>lines with two integers <span class=\"tex2jax_process\">$1\\leq s_ i \\leq n$</span> and <span class=\"tex2jax_process\">$1 \\leq c_ i \\leq 10^9$</span>,indicating that there is a shelter with capacity<span class=\"tex2jax_process\">$c_ i$</span> at location<span class=\"tex2jax_process\">$s_ i$</span>.</p></li></ul>",
+    "text": "On the first line are three integers, the number of locations $1 <= n <= 10^5, roads 0 <= m <= 2* 10^5, and shelters 1 <= s <= 10$. Then follows a line with n integers 0 <= p_ i <= 10^9, indicating the the number of people living at location 1 <= i <= n. Then follow m lines containing three integers 1 <= u, v <= n and 1 <= w <= 10^9 indicating that there is a bidirectional road connecting u and v that takes w time to traverse. For any two locations there is at most one road connecting them directly, and no road connects a location to itself. Finally follow s lines with two integers $1 <= s_ i <= n and 1 <= c_ i <= 10^9$, indicating that there is a shelter with capacity c_ i at location s_ i."
+  },
+  "OutputSection": {
+    "html": "<p>Print the minimum amount of time it takes to sheltereveryone.</p>",
+    "text": "Print the minimum amount of time it takes to shelter everyone."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1 1\n3 2\n1 2 4\n1 6",
+      "output": "4"
+    },
+    {
+      "input": "4 5 2\n2 0 0 2\n1 2 6\n1 3 2\n2 3 3\n3 4 4\n4 2 6\n3 2\n2 2",
+      "output": "5"
+    },
+    {
+      "input": "7 8 3\n0 1 1 1 1 0 2\n1 2 1\n2 3 1\n3 1 1\n4 6 5\n4 3 1\n6 7 10\n7 5 3\n5 6 3\n6 5\n1 1\n2 1",
+      "output": "6"
+    },
+    {
+      "input": "2 1 1\n0 2\n1 2 1000000000\n2 2",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Timon Knigge"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.45",
+    "shortest": "1434",
+    "fullSolves": "102",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

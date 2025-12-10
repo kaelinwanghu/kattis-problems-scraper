@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/posterize",
+  "ProblemTitle": "Posterize",
+  "ProblemSlug": "posterize",
+  "ProblemDescription": "Pixels in a digital picture can be represented with three integers in the range 0 to 255 that indicate the intensity of the red, green, and blue colors. To compress an image or to create an artistic effect, many photo-editing tools include a “posterize” operation which works as follows. Each color channel is examined separately; this problem focuses only on the red channel. Rather than allow all integers from 0 to 255 for the red channel, a posterized image allows at most k integers from this range. Each pixel’s original red intensity is replaced with the nearest of the allowed integers. The photo-editing tool selects a set of k integers that minimizes the sum of the squared errors introduced across all pixels in the original image. If there are n pixels that have original red values $r_1, \\ldots , r_ n, and k$ allowed integers $v_1, \\ldots , v_ k$, the sum of squared errors is defined as\\[ \\sum _{i=1}^ n \\min _{1 <= j <= k} (r_ i - v_ j)^2. \\] Your task is to compute the minimum achievable sum of squared errors, given parameter k and a description of the red intensities of an image’s pixels. Input The first line of the input contains two integers d (1 <= d <= 256), the number of distinct red values that occur in the original image, and k (1 <= k <= d), the number of distinct red values allowed in the posterized image. The remaining d lines indicate the number of pixels of the image having various red values. Each such line contains two integers r ($0 <= r <= 255) and p (1 <= p <= 2^{26}), where r$ is a red intensity value and p is the number of pixels having red intensity r. Those d lines are given in increasing order of red value. Output Display the sum of the squared errors for an optimally chosen set of k allowed integer values.",
+  "ProblemDescriptionHtml": "<center><img src=\"/problems/posterize/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.95\\textwidth ]{RushmoreOpt2}\" style=\"width:95.00%\"></center><p>Pixels in a digital picture can be represented with threeintegers in the range <span class=\"tex2jax_process\">$0$</span>to <span class=\"tex2jax_process\">$255$</span> that indicate theintensity of the red, green, and blue colors. To compress animage or to create an artistic effect, many photo-editing toolsinclude a “posterize” operation which works as follows. Eachcolor channel is examined separately; this problem focuses onlyon the red channel. Rather than allow all integers from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$255$</span> for the red channel, aposterized image allows at most <span class=\"tex2jax_process\">$k$</span> integers from this range. Eachpixel’s original red intensity is replaced with the nearest ofthe allowed integers. The photo-editing tool selects a set of<span class=\"tex2jax_process\">$k$</span> integers thatminimizes the <em>sum of the squared errors</em> introducedacross all pixels in the original image. If there are<span class=\"tex2jax_process\">$n$</span> pixels that haveoriginal red values <span class=\"tex2jax_process\">$r_1, \\ldots, r_ n$</span>, and <span class=\"tex2jax_process\">$k$</span>allowed integers <span class=\"tex2jax_process\">$v_1, \\ldots ,v_ k$</span>, the sum of squared errors is definedas</p><span class=\"tex2jax_process\">\\[ \\sum _{i=1}^ n \\min _{1\\leq j \\leq k} (r_ i - v_ j)^2. \\]</span><p>Your task is to compute the minimum achievable sum ofsquared errors, given parameter&nbsp;<span class=\"tex2jax_process\">$k$</span> and a description of the redintensities of an image’s pixels.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\leq d \\leq 256$</span>), the number ofdistinct red values that occur in the original image, and<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq d$</span>), the number ofdistinct red values allowed in the posterized image. Theremaining <span class=\"tex2jax_process\">$d$</span> linesindicate the number of pixels of the image having various redvalues. Each such line contains two integers <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$0\\leq r \\leq 255$</span>) and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\leq p \\leq 2^{26}$</span>), where <span class=\"tex2jax_process\">$r$</span> is a red intensity value and<span class=\"tex2jax_process\">$p$</span> is the number ofpixels having red intensity <span class=\"tex2jax_process\">$r$</span>. Those <span class=\"tex2jax_process\">$d$</span> lines are given in increasingorder of red value.</p><h2>Output</h2><p>Display the sum of the squared errors for an optimallychosen set of <span class=\"tex2jax_process\">$k$</span> allowedinteger values.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\leq d \\leq 256$</span>), the number ofdistinct red values that occur in the original image, and<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq d$</span>), the number ofdistinct red values allowed in the posterized image. Theremaining <span class=\"tex2jax_process\">$d$</span> linesindicate the number of pixels of the image having various redvalues. Each such line contains two integers <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$0\\leq r \\leq 255$</span>) and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\leq p \\leq 2^{26}$</span>), where <span class=\"tex2jax_process\">$r$</span> is a red intensity value and<span class=\"tex2jax_process\">$p$</span> is the number ofpixels having red intensity <span class=\"tex2jax_process\">$r$</span>. Those <span class=\"tex2jax_process\">$d$</span> lines are given in increasingorder of red value.</p>",
+    "text": "The first line of the input contains two integers d (1 <= d <= 256), the number of distinct red values that occur in the original image, and k (1 <= k <= d), the number of distinct red values allowed in the posterized image. The remaining d lines indicate the number of pixels of the image having various red values. Each such line contains two integers r ($0 <= r <= 255) and p (1 <= p <= 2^{26}), where r$ is a red intensity value and p is the number of pixels having red intensity r. Those d lines are given in increasing order of red value."
+  },
+  "OutputSection": {
+    "html": "<p>Display the sum of the squared errors for an optimallychosen set of <span class=\"tex2jax_process\">$k$</span> allowedinteger values.</p>",
+    "text": "Display the sum of the squared errors for an optimally chosen set of k allowed integer values."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1\n50 20000\n150 10000",
+      "output": "66670000"
+    },
+    {
+      "input": "2 2\n50 20000\n150 10000",
+      "output": "0"
+    },
+    {
+      "input": "4 2\n0 30000\n25 30000\n50 30000\n255 30000",
+      "output": "37500000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.2",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2017",
+    "fastest": "0.00",
+    "shortest": "402",
+    "fullSolves": "483",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "558"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/travelingsalesman",
+  "ProblemTitle": "Traveling Salesman",
+  "ProblemSlug": "travelingsalesman",
+  "ProblemDescription": "Long before the days of international trade treaties, a salesman would need to pay taxes at every border crossed. So your task is to find the minimum number of borders that need to be crossed when traveling between two countries. We model the surface of Earth as a set of polygons in three dimensions forming a closed convex 3D shape, where each polygon corresponds to one country. You are not allowed to cross at points where more than two countries meet. Input Each test case consists of a line containing c, the number of countries (4 \\le c \\le 6000), followed by c lines containing the integers $n\\; x_1\\; y_1\\; z_1\\; \\dots \\; x_ n\\; y_ n\\; z_ n$, describing (in order) the n corners of a closed polygon (3 \\le n \\le 20). Then follows a line with one integer m $(0 < m <= 50), and then m lines with queries c_ a\\; c_ b, where c_ a and c_ b$ are country numbers (starting with 1). No point will be on the line between two connected points, and $-10^7 <= x,y,z <= 10^7$ for all points. No two non-adjacent edges of a country share a common point. The input is terminated by a case where c=0, which should not be processed. Output For each query, output the number of borders you must cross to go from c_ a to c_ b.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/travelingsalesman/file/statement/en/img-0001.png\" alt=\"/problems/travelingsalesman/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>Long before the days of international trade treaties, asalesman would need to pay taxes at every border crossed. Soyour task is to find the minimum number of borders that need tobe crossed when traveling between two countries. We model thesurface of Earth as a set of polygons in three dimensionsforming a closed convex 3D shape, where each polygoncorresponds to one country. You are not allowed to cross atpoints where more than two countries meet.<h2>Input</h2><p>Each test case consists of a line containing <span class=\"tex2jax_process\">$c$</span>, the number of countries(<span class=\"tex2jax_process\">$4 \\le c \\le 6000$</span>),followed by <span class=\"tex2jax_process\">$c$</span> linescontaining the integers <span class=\"tex2jax_process\">$n\\;x_1\\; y_1\\; z_1\\; \\dots \\; x_ n\\; y_ n\\; z_ n$</span>,describing (in order) the <span class=\"tex2jax_process\">$n$</span> corners of a closed polygon(<span class=\"tex2jax_process\">$3 \\le n \\le 20$</span>). Thenfollows a line with one integer <span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(0&lt; m \\leq 50)$</span>, and then <span class=\"tex2jax_process\">$m$</span> lines with queries <span class=\"tex2jax_process\">$c_ a\\; c_ b$</span>, where <span class=\"tex2jax_process\">$c_ a$</span> and <span class=\"tex2jax_process\">$c_ b$</span> are country numbers (startingwith 1). No point will be on the line between two connectedpoints, and <span class=\"tex2jax_process\">$-10^7 \\leq x,y,z\\leq 10^7$</span> for all points. No two non-adjacent edges ofa country share a common point. The input is terminated by acase where <span class=\"tex2jax_process\">$c=0$</span>, whichshould not be processed.</p><h2>Output</h2><p>For each query, output the number of borders you must crossto go from <span class=\"tex2jax_process\">$c_ a$</span> to<span class=\"tex2jax_process\">$c_ b$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each test case consists of a line containing <span class=\"tex2jax_process\">$c$</span>, the number of countries(<span class=\"tex2jax_process\">$4 \\le c \\le 6000$</span>),followed by <span class=\"tex2jax_process\">$c$</span> linescontaining the integers <span class=\"tex2jax_process\">$n\\;x_1\\; y_1\\; z_1\\; \\dots \\; x_ n\\; y_ n\\; z_ n$</span>,describing (in order) the <span class=\"tex2jax_process\">$n$</span> corners of a closed polygon(<span class=\"tex2jax_process\">$3 \\le n \\le 20$</span>). Thenfollows a line with one integer <span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(0&lt; m \\leq 50)$</span>, and then <span class=\"tex2jax_process\">$m$</span> lines with queries <span class=\"tex2jax_process\">$c_ a\\; c_ b$</span>, where <span class=\"tex2jax_process\">$c_ a$</span> and <span class=\"tex2jax_process\">$c_ b$</span> are country numbers (startingwith 1). No point will be on the line between two connectedpoints, and <span class=\"tex2jax_process\">$-10^7 \\leq x,y,z\\leq 10^7$</span> for all points. No two non-adjacent edges ofa country share a common point. The input is terminated by acase where <span class=\"tex2jax_process\">$c=0$</span>, whichshould not be processed.</p>",
+    "text": "Each test case consists of a line containing c, the number of countries (4 \\le c \\le 6000), followed by c lines containing the integers $n\\; x_1\\; y_1\\; z_1\\; \\dots \\; x_ n\\; y_ n\\; z_ n$, describing (in order) the n corners of a closed polygon (3 \\le n \\le 20). Then follows a line with one integer m $(0 < m <= 50), and then m lines with queries c_ a\\; c_ b, where c_ a and c_ b$ are country numbers (starting with 1). No point will be on the line between two connected points, and $-10^7 <= x,y,z <= 10^7$ for all points. No two non-adjacent edges of a country share a common point. The input is terminated by a case where c=0, which should not be processed."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, output the number of borders you must crossto go from <span class=\"tex2jax_process\">$c_ a$</span> to<span class=\"tex2jax_process\">$c_ b$</span>.</p>",
+    "text": "For each query, output the number of borders you must cross to go from c_ a to c_ b."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n4 0 0 0 0 0 1 0 1 1 0 1 0\n4 1 0 0 1 0 1 1 1 1 1 1 0\n4 0 0 0 1 0 0 1 0 1 0 0 1\n4 0 1 0 1 1 0 1 1 1 0 1 1\n4 0 0 0 0 1 0 1 1 0 1 0 0\n4 0 0 1 0 1 1 1 1 1 1 0 1\n2\n1 2\n1 3\n0",
+      "output": "2\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Øyvind Grotmol"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2006",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "926",
+    "fullSolves": "46",
+    "ratio": "42%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

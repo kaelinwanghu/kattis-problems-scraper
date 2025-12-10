@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/rapqueries",
+  "ProblemTitle": "Rap Queries",
+  "ProblemSlug": "rapqueries",
+  "ProblemDescription": "Fernando is an accomplished rapper. He is very fast, not only when singing, but also to compose his raps. But behind his success in composition, there is a method based on data analysis. Fernando has a sequence of n words that he knows fit raps well. He receives several requests (queries) to make raps every day. Each query is defined by the integers l, r and t, parameters defined from the target audience of the rap he is asked to make. For each query Fernando must choose the maximum number of words that t-rhyme in the range from l to r inclusive from his list. A set of words t-rhyme if every word in the set has the same suffix of length t. A suffix of length t is the last t letters of a word. Words with a size less than t never t-rhyme and can never be chosen in a query with parameter t. And also equal words in different positions are considered different. Help Fernando answer for each query the maximum number of words he can choose respecting the restrictions and maybe he’ll give you a ticket for his next show! Input The first line of the input contains one integer n the number of words in Fernando’s list ($1 <= n <= 10^5), followed by n$ lines, each with a word consisting only of lower case letters of the Latin alphabet. The sum of the sizes of all words does not exceed 2* 10^5. The next line contains the integer q the number of queries ($1 <= q <= 2* 10^5) followed by q$ lines, each with the integers l, r and t ($1 <= l <= r <= n, 1 <= t <= 2* 10^5$) the parameters of each query. Words are numbered from 1 to n in the order they are read in the input. Output Print q lines, each with an integer, the maximum number of words Fernando can choose for each query.",
+  "ProblemDescriptionHtml": "<p>Fernando is an accomplished rapper. He is very fast, notonly when singing, but also to compose his raps. But behind hissuccess in composition, there is a method based on dataanalysis.</p><p>Fernando has a sequence of <span class=\"tex2jax_process\">$n$</span> words that he knows fit raps well.He receives several requests (queries) to make raps every day.Each query is defined by the integers <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$t$</span>, parameters defined from thetarget audience of the rap he is asked to make.</p><p>For each query Fernando must choose the maximum number ofwords that <span class=\"tex2jax_process\">$t$</span>-rhyme inthe range from <span class=\"tex2jax_process\">$l$</span> to<span class=\"tex2jax_process\">$r$</span> inclusive from hislist. A set of words <span class=\"tex2jax_process\">$t$</span>-rhyme if every word in the set hasthe same suffix of length <span class=\"tex2jax_process\">$t$</span>. A suffix of length <span class=\"tex2jax_process\">$t$</span> is the last <span class=\"tex2jax_process\">$t$</span> letters of a word. Words with asize less than <span class=\"tex2jax_process\">$t$</span> never<span class=\"tex2jax_process\">$t$</span>-rhyme and can never bechosen in a query with parameter <span class=\"tex2jax_process\">$t$</span>. And also equal words in differentpositions are considered different.</p><p>Help Fernando answer for each query the maximum number ofwords he can choose respecting the restrictions and maybe he’llgive you a ticket for his next show!</p><h2>Input</h2><p>The first line of the input contains one integer<span class=\"tex2jax_process\">$n$</span> the number of words inFernando’s list (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>), followed by <span class=\"tex2jax_process\">$n$</span> lines, each with a word consistingonly of lower case letters of the Latin alphabet. The sum ofthe sizes of all words does not exceed <span class=\"tex2jax_process\">$2\\cdot 10^5$</span>. The next line containsthe integer <span class=\"tex2jax_process\">$q$</span> the numberof queries (<span class=\"tex2jax_process\">$1 \\leq q \\leq 2\\cdot10^5$</span>) followed by <span class=\"tex2jax_process\">$q$</span> lines, each with the integers<span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq r \\leq n, 1 \\leq t \\leq 2\\cdot 10^5$</span>) theparameters of each query. Words are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order they are read in theinput.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$q$</span> lines, eachwith an integer, the maximum number of words Fernando canchoose for each query.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains one integer<span class=\"tex2jax_process\">$n$</span> the number of words inFernando’s list (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>), followed by <span class=\"tex2jax_process\">$n$</span> lines, each with a word consistingonly of lower case letters of the Latin alphabet. The sum ofthe sizes of all words does not exceed <span class=\"tex2jax_process\">$2\\cdot 10^5$</span>. The next line containsthe integer <span class=\"tex2jax_process\">$q$</span> the numberof queries (<span class=\"tex2jax_process\">$1 \\leq q \\leq 2\\cdot10^5$</span>) followed by <span class=\"tex2jax_process\">$q$</span> lines, each with the integers<span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq r \\leq n, 1 \\leq t \\leq 2\\cdot 10^5$</span>) theparameters of each query. Words are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order they are read in theinput.</p>",
+    "text": "The first line of the input contains one integer n the number of words in Fernando’s list ($1 <= n <= 10^5), followed by n$ lines, each with a word consisting only of lower case letters of the Latin alphabet. The sum of the sizes of all words does not exceed 2* 10^5. The next line contains the integer q the number of queries ($1 <= q <= 2* 10^5) followed by q$ lines, each with the integers l, r and t ($1 <= l <= r <= n, 1 <= t <= 2* 10^5$) the parameters of each query. Words are numbered from 1 to n in the order they are read in the input."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$q$</span> lines, eachwith an integer, the maximum number of words Fernando canchoose for each query.</p>",
+    "text": "Print q lines, each with an integer, the maximum number of words Fernando can choose for each query."
+  },
+  "SampleIO": [
+    {
+      "input": "10\ntudo\nvale\na\npena\nse\na\nalma\nnao\ne\npequena\n5\n1 10 1\n4 10 3\n4 10 4\n2 4 100\n1 1 4",
+      "output": "5\n2\n1\n0\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "source": "VTEX Code Cup",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.31",
+    "shortest": "4205",
+    "fullSolves": "2",
+    "ratio": "33%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "pt",
+        "name": "Português"
+      }
+    ],
+    "authors": [
+      "6"
+    ]
+  }
+}

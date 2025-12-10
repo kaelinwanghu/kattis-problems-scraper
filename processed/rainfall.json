@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/rainfall",
+  "ProblemTitle": "Rainfall",
+  "ProblemSlug": "rainfall",
+  "ProblemDescription": "About to leave the university to go home, you notice dark clouds packed in the distance. Since you’re travelling by bicycle, you’re not looking forward to getting wet in the rain. Maybe if you race home quickly you might avert the rain. But then you’d get wet from sweat… Facing this dilemma, you decide to consider this problem properly with all data available. First you look up the rain radar image that shows you precisely the predicted intensity of rainfall in the upcoming hours. You know at what time you want to be home at the latest. Also, you came up with a good estimate of how much you sweat depending on your cycling speed. Now the question remains: what is the best strategy to get home as dry as possible? The rain is given for each minute interval in millilitres, indicating how wet you get from cycling through this — note that you can cycle just a fraction of a whole minute interval at the start and end of your trip: then only that fraction of the rain during that interval affects you. Sweating makes you wet at a rate of $s = c * v^2 per minute where v is your speed in \\mathrm{km}/\\mathrm{h}$ and c is a positive constant you have determined. You have to cover the distance to your home in a given time (you don’t want to wait forever for it to become dry), but otherwise you can choose your strategy of when to leave and how fast to cycle (and even change speeds) as you wish. What is the least wet you can get from the combination of rain and sweat? Input One line containing a single positive integer T (0 < T \\le 10\\, 000), the number of minutes from now you want to be home by at the latest. Another line with two positive floating point numbers: c (0.01 \\le c \\le 10), the constant determining your sweating, and d (1 \\le d \\le 50), the distance from university to home in kilometres. T more lines, where each line contains an integer r_ i (0 \\le r_ i \\le 100) the number of millilitres of rain during the i-th minute interval (zero-based). Output On a single line print a floating point number: the number of millilitres of rain and sweat you get wet from when optimally planning your cycle home. Your answer should be correct up to an absolute or relative precision of 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>About to leave the university to go home, you notice darkclouds packed in the distance. Since you’re travelling bybicycle, you’re not looking forward to getting wet in the rain.Maybe if you race home quickly you might avert the rain. Butthen you’d get wet from sweat…</p><p>Facing this dilemma, you decide to consider this problemproperly with all data available. First you look up the rainradar image that shows you precisely the predicted intensity ofrainfall in the upcoming hours. You know at what time you wantto be home at the latest. Also, you came up with a goodestimate of how much you sweat depending on your cycling speed.Now the question remains: what is the best strategy to get homeas dry as possible?</p><p>The rain is given for each minute interval in millilitres,indicating how wet you get from cycling through this — notethat you can cycle just a fraction of a whole minute intervalat the start and end of your trip: then only that fraction ofthe rain during that interval affects you. Sweating makes youwet at a rate of <span class=\"tex2jax_process\">$s = c \\cdotv^2$</span> per minute where <span class=\"tex2jax_process\">$v$</span> is your speed in <span class=\"tex2jax_process\">$\\mathrm{km}/\\mathrm{h}$</span> and<span class=\"tex2jax_process\">$c$</span> is a positive constantyou have determined. You have to cover the distance to yourhome in a given time (you don’t want to wait forever for it tobecome dry), but otherwise you can choose your strategy of whento leave and how fast to cycle (and even change speeds) as youwish. What is the least wet you can get from the combination ofrain and sweat?</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing a single positive integer<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$0 &lt; T \\le 10\\, 000$</span>), thenumber of minutes from now you want to be home by at thelatest.</p></li><li><p>Another line with two positive floating point numbers:<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$0.01 \\le c \\le 10$</span>), the constantdetermining your sweating, and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\le d \\le 50$</span>), the distancefrom university to home in kilometres.</p></li><li><p><span class=\"tex2jax_process\">$T$</span> more lines,where each line contains an integer <span class=\"tex2jax_process\">$r_ i$</span> (<span class=\"tex2jax_process\">$0 \\le r_ i \\le 100$</span>) the numberof millilitres of rain during the <span class=\"tex2jax_process\">$i$</span>-th minute interval(zero-based).</p></li></ul><h2>Output</h2><p>On a single line print a floating point number: the numberof millilitres of rain and sweat you get wet from whenoptimally planning your cycle home. Your answer should becorrect up to an absolute or relative precision of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing a single positive integer<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$0 &lt; T \\le 10\\, 000$</span>), thenumber of minutes from now you want to be home by at thelatest.</p></li><li><p>Another line with two positive floating point numbers:<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$0.01 \\le c \\le 10$</span>), the constantdetermining your sweating, and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\le d \\le 50$</span>), the distancefrom university to home in kilometres.</p></li><li><p><span class=\"tex2jax_process\">$T$</span> more lines,where each line contains an integer <span class=\"tex2jax_process\">$r_ i$</span> (<span class=\"tex2jax_process\">$0 \\le r_ i \\le 100$</span>) the numberof millilitres of rain during the <span class=\"tex2jax_process\">$i$</span>-th minute interval(zero-based).</p></li></ul>",
+    "text": "One line containing a single positive integer T (0 < T \\le 10\\, 000), the number of minutes from now you want to be home by at the latest. Another line with two positive floating point numbers: c (0.01 \\le c \\le 10), the constant determining your sweating, and d (1 \\le d \\le 50), the distance from university to home in kilometres. T more lines, where each line contains an integer r_ i (0 \\le r_ i \\le 100) the number of millilitres of rain during the i-th minute interval (zero-based)."
+  },
+  "OutputSection": {
+    "html": "<p>On a single line print a floating point number: the numberof millilitres of rain and sweat you get wet from whenoptimally planning your cycle home. Your answer should becorrect up to an absolute or relative precision of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "On a single line print a floating point number: the number of millilitres of rain and sweat you get wet from when optimally planning your cycle home. Your answer should be correct up to an absolute or relative precision of 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0.1 2.0\n0\n0\n0\n0\n0",
+      "output": "288"
+    },
+    {
+      "input": "30\n0.01 2\n0\n0\n0\n100\n100\n100\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1",
+      "output": "24"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jaap Eldering"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "333",
+    "fullSolves": "38",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

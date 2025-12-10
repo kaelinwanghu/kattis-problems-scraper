@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/cropeasy",
+  "ProblemTitle": "Crop Triangles (Easy)",
+  "ProblemSlug": "cropeasy",
+  "ProblemDescription": "Note that this is an easier version of the problem crophard. Some pranksters have watched too much Discovery Channel and now they want to build a crop triangle during the night. They want to build it inside a large crop that looks like an evenly spaced grid from above. There are some trees planted on the field. Each tree is situated on an intersection of two grid lines (a grid point). The pranksters want the vertices of their crop triangle to be located at these trees. Also, for their crop triangle to be more interesting they want the center of that triangle to be located at some grid point as well. We remind you that if a triangle has the vertices $(x_1, y_1), (x_2, y_2) and (x_3, y_3)$, then the center for this triangle will have the coordinates $((x_1 + x_2 + x_3) / 3, (y_1 + y_2 + y_3) / 3)$. You will be given a set of points with integer coordinates giving the location of all the trees on the grid. You are asked to compute how many triangles you can form with distinct vertices in this set of points so that their center is a grid point as well (i.e. the center has integer coordinates). If a triangle has area 0 we will still consider it a valid triangle. Input The first line of input gives the number of cases, T. T test cases follow. Each test case consists of one line containing the integers n, A, B, C, D, x_0, y_0 and M separated by exactly one space. n will be the number of trees in the input set. Using the numbers $n, A, B, C, D, x_0, y_0 and M$ the following pseudocode will print the coordinates of the trees in the input set. \\bmod indicates the remainder operation. The parameters will be chosen such that the input set of trees will not have duplicates. X = x0, Y = y0 print X, Y for i = 1 to n-1 X = (A * X + B) mod M Y = (C * Y + D) mod M print X, Y You can assume that $1<= T<= 10; 0<= A, B, C, D, x_0, y_0 <= 10^9; 1<= M<= 10^9 and 3<= n<= 100$. Output For each test case, output one line containing \"Case #X: \" where X is the test case number (starting from 1). This should be followed by an integer indicating the number of triangles which can be located at 3 distinct trees and has a center that is a grid point.",
+  "ProblemDescriptionHtml": "<p><em>Note that this is an easier version of the problemcrophard.</em></p><p>Some pranksters have watched too much Discovery Channel andnow they want to build a crop triangle during the night. Theywant to build it inside a large crop that looks like an evenlyspaced grid from above. There are some trees planted on thefield. Each tree is situated on an intersection of two gridlines (a grid point). The pranksters want the vertices of theircrop triangle to be located at these trees. Also, for theircrop triangle to be more interesting they want the<em>center</em> of that triangle to be located at some gridpoint as well. We remind you that if a triangle has thevertices <span class=\"tex2jax_process\">$(x_1, y_1), (x_2,y_2)$</span> and <span class=\"tex2jax_process\">$(x_3,y_3)$</span>, then the center for this triangle will have thecoordinates <span class=\"tex2jax_process\">$((x_1 + x_2 + x_3) /3, (y_1 + y_2 + y_3) / 3)$</span>.</p><p>You will be given a set of points with integer coordinatesgiving the location of all the trees on the grid. You are askedto compute how many triangles you can form with<em>distinct</em> vertices in this set of points so that theircenter is a grid point as well (i.e. the center has integercoordinates).</p><p>If a triangle has area 0 we will still consider it a validtriangle.</p><h2>Input</h2><p>The first line of input gives the number of cases,<span class=\"tex2jax_process\">$T$</span>.</p><p><span class=\"tex2jax_process\">$T$</span> test cases follow.Each test case consists of one line containing the integers<span class=\"tex2jax_process\">$n, A, B, C, D, x_0, y_0$</span>and <span class=\"tex2jax_process\">$M$</span> separated byexactly one space. <span class=\"tex2jax_process\">$n$</span>will be the number of trees in the input set.</p><p>Using the numbers <span class=\"tex2jax_process\">$n, A, B, C,D, x_0, y_0$</span> and <span class=\"tex2jax_process\">$M$</span> the following pseudocode willprint the coordinates of the trees in the input set.<span class=\"tex2jax_process\">$\\bmod $</span> indicates theremainder operation. The parameters will be chosen such thatthe input set of trees will not have duplicates.</p><pre>X = x0, Y = y0print X, Yfor i = 1 to n-1X = (A * X + B) mod MY = (C * Y + D) mod Mprint X, Y</pre><p>You can assume that <span class=\"tex2jax_process\">$1\\leqT\\leq 10; 0\\leq A, B, C, D, x_0, y_0 \\leq 10^9; 1\\leq M\\leq10^9$</span> and <span class=\"tex2jax_process\">$3\\leq n\\leq100$</span>.</p><h2>Output</h2><p>For each test case, output one line containing \"Case#<span class=\"tex2jax_process\">$X$</span>: \" where <span class=\"tex2jax_process\">$X$</span> is the test case number (startingfrom 1). This should be followed by an integer indicating thenumber of triangles which can be located at 3 distinct treesand has a center that is a grid point.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input gives the number of cases,<span class=\"tex2jax_process\">$T$</span>.</p><p><span class=\"tex2jax_process\">$T$</span> test cases follow.Each test case consists of one line containing the integers<span class=\"tex2jax_process\">$n, A, B, C, D, x_0, y_0$</span>and <span class=\"tex2jax_process\">$M$</span> separated byexactly one space. <span class=\"tex2jax_process\">$n$</span>will be the number of trees in the input set.</p><p>Using the numbers <span class=\"tex2jax_process\">$n, A, B, C,D, x_0, y_0$</span> and <span class=\"tex2jax_process\">$M$</span> the following pseudocode willprint the coordinates of the trees in the input set.<span class=\"tex2jax_process\">$\\bmod $</span> indicates theremainder operation. The parameters will be chosen such thatthe input set of trees will not have duplicates.</p><pre>X = x0, Y = y0print X, Yfor i = 1 to n-1X = (A * X + B) mod MY = (C * Y + D) mod Mprint X, Y</pre><p>You can assume that <span class=\"tex2jax_process\">$1\\leqT\\leq 10; 0\\leq A, B, C, D, x_0, y_0 \\leq 10^9; 1\\leq M\\leq10^9$</span> and <span class=\"tex2jax_process\">$3\\leq n\\leq100$</span>.</p>",
+    "text": "The first line of input gives the number of cases, T. T test cases follow. Each test case consists of one line containing the integers n, A, B, C, D, x_0, y_0 and M separated by exactly one space. n will be the number of trees in the input set. Using the numbers $n, A, B, C, D, x_0, y_0 and M$ the following pseudocode will print the coordinates of the trees in the input set. \\bmod indicates the remainder operation. The parameters will be chosen such that the input set of trees will not have duplicates. X = x0, Y = y0 print X, Y for i = 1 to n-1 X = (A * X + B) mod M Y = (C * Y + D) mod M print X, Y You can assume that $1<= T<= 10; 0<= A, B, C, D, x_0, y_0 <= 10^9; 1<= M<= 10^9 and 3<= n<= 100$."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output one line containing \"Case#<span class=\"tex2jax_process\">$X$</span>: \" where <span class=\"tex2jax_process\">$X$</span> is the test case number (startingfrom 1). This should be followed by an integer indicating thenumber of triangles which can be located at 3 distinct treesand has a center that is a grid point.</p>",
+    "text": "For each test case, output one line containing \"Case #X: \" where X is the test case number (starting from 1). This should be followed by an integer indicating the number of triangles which can be located at 3 distinct trees and has a center that is a grid point."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4 10 7 1 2 0 1 20\n6 2 0 2 1 1 2 11",
+      "output": "Case #1: 1\nCase #2: 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Cosmin Negruseri"
+    ],
+    "source": "Google Code Jam 2008 Round 1B",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "259",
+    "fullSolves": "372",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

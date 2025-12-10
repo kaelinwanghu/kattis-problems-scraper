@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/harbour2",
+  "ProblemTitle": "Hectic Harbour II",
+  "ProblemSlug": "harbour2",
+  "ProblemDescription": "An upcycled shipping container makes a good site to open a pop-up store in a trendy part of town. Such a business comes with its own risks – for example, this morning a local freight company mistook your premises for one of their crates and sent it to the shipyard for loading. Your crate is now sitting in the shipyard in one of two stacks ready for loading onto the ship. Each crate except yours has its own tracking number. Figure 1: Illustration of Sample Input 2. Your business is in the unmarked crate. The system for loading crates is automated and proceeds in a preset order. First, the crate with the next tracking number is uncovered by picking up all of the crates on top, one-by-one, and moving every single one across to the other stack individually. Then the crate is taken to the ship. Since your crate is not part of this order, it is generally ignored and will not be loaded. After loading a crate, some time is spent securing the whole cargo on board. This is your chance to recover your container – if it is on top of one of the stacks, you will have just enough time to slide it off and get it back. How many such opportunities will you have in total? Input The input consists of: One line with three integers n, s_1 and s_2 ($2 <= s_1, s_2 <= 2 * 10^{5}, s_1 + s_2 = n + 1$), the number of crates with a tracking number, the number of crates on the first stack, and the number of crates on the second stack respectively. One line containing s_1 integers, the tracking numbers of the crates on the first stack, in order from bottom to top. One line containing s_2 integers, the tracking numbers of the crates on the second stack, in order from bottom to top. The crates with tracking number are numbered from 1 to n and are removed from the stacks in that order. Your crate has tracking number 0 and will never be on top of one of the stacks initially. Output Output the number of occasions at which your crate is on top of one of the stacks and the crane is busy loading a crate. Figure 2: Step by step illustration of Sample Input 2. There are 4 occasions at which your crate is on top of one of the stacks, while any of crates 1, 4, 5 or 6 is loaded.",
+  "ProblemDescriptionHtml": "<p>An upcycled shipping container makes a good site to open apop-up store in a trendy part of town. Such a business comeswith its own risks – for example, this morning a local freightcompany mistook your premises for one of their crates and sentit to the shipyard for loading.</p><p>Your crate is now sitting in the shipyard in one of twostacks ready for loading onto the ship. Each crate except yourshas its own tracking number.</p><div id=\"fig:crates\" class=\"figure\"><center><img src=\"/problems/harbour2/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{sample}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 2. Yourbusiness is in the unmarked crate.</div></center></div><p>The system for loading crates is automated and proceeds in apreset order. First, the crate with the next tracking number isuncovered by picking up all of the crates on top, one-by-one,and moving every single one across to the other stackindividually. Then the crate is taken to the ship. Since yourcrate is not part of this order, it is generally ignored andwill not be loaded.</p><p>After loading a crate, some time is spent securing the wholecargo on board. This is your chance to recover your container –if it is on top of one of the stacks, you will have just enoughtime to slide it off and get it back.</p><p>How many such opportunities will you have in total?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$s_1$</span> and <span class=\"tex2jax_process\">$s_2$</span> (<span class=\"tex2jax_process\">$2 \\leq s_1, s_2 \\leq 2 \\cdot 10^{5}, s_1+ s_2 = n + 1$</span>), the number of crates with atracking number, the number of crates on the first stack,and the number of crates on the second stackrespectively.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s_1$</span> integers, the trackingnumbers of the crates on the first stack, in order frombottom to top.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s_2$</span> integers, the trackingnumbers of the crates on the second stack, in order frombottom to top.</p></li></ul><p>The crates with tracking number are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> and are removed from the stacks inthat order. Your crate has tracking number <span class=\"tex2jax_process\">$0$</span> and will never be on top of one ofthe stacks initially.</p><h2>Output</h2><p>Output the number of occasions at which your crate is on topof one of the stacks and the crane is busy loading a crate.</p><div id=\"a0000000004\" class=\"figure\"><center><img alt=\"\\includegraphics[width=0.8\\textwidth ]{harbour2/problem_statement/demo}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 2</b>: Step by step illustration of SampleInput 2. There are <span class=\"tex2jax_process\">$4$</span> occasions at which yourcrate is on top of one of the stacks, while any of crates<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span> or <span class=\"tex2jax_process\">$6$</span> is loaded.</div></center></div>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$s_1$</span> and <span class=\"tex2jax_process\">$s_2$</span> (<span class=\"tex2jax_process\">$2 \\leq s_1, s_2 \\leq 2 \\cdot 10^{5}, s_1+ s_2 = n + 1$</span>), the number of crates with atracking number, the number of crates on the first stack,and the number of crates on the second stackrespectively.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s_1$</span> integers, the trackingnumbers of the crates on the first stack, in order frombottom to top.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s_2$</span> integers, the trackingnumbers of the crates on the second stack, in order frombottom to top.</p></li></ul><p>The crates with tracking number are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> and are removed from the stacks inthat order. Your crate has tracking number <span class=\"tex2jax_process\">$0$</span> and will never be on top of one ofthe stacks initially.</p>",
+    "text": "The input consists of: One line with three integers n, s_1 and s_2 ($2 <= s_1, s_2 <= 2 * 10^{5}, s_1 + s_2 = n + 1$), the number of crates with a tracking number, the number of crates on the first stack, and the number of crates on the second stack respectively. One line containing s_1 integers, the tracking numbers of the crates on the first stack, in order from bottom to top. One line containing s_2 integers, the tracking numbers of the crates on the second stack, in order from bottom to top. The crates with tracking number are numbered from 1 to n and are removed from the stacks in that order. Your crate has tracking number 0 and will never be on top of one of the stacks initially."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of occasions at which your crate is on topof one of the stacks and the crane is busy loading a crate.</p><div id=\"a0000000004\" class=\"figure\"><center><img alt=\"\\includegraphics[width=0.8\\textwidth ]{harbour2/problem_statement/demo}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 2</b>: Step by step illustration of SampleInput 2. There are <span class=\"tex2jax_process\">$4$</span> occasions at which yourcrate is on top of one of the stacks, while any of crates<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span> or <span class=\"tex2jax_process\">$6$</span> is loaded.</div></center></div>",
+    "text": "Output the number of occasions at which your crate is on top of one of the stacks and the crane is busy loading a crate. Figure 2: Step by step illustration of Sample Input 2. There are 4 occasions at which your crate is on top of one of the stacks, while any of crates 1, 4, 5 or 6 is loaded."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3 2\n2 0 3\n1 4",
+      "output": "3"
+    },
+    {
+      "input": "6 4 3\n2 4 0 1\n6 3 5",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Alexander Dietsch"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "710",
+    "fullSolves": "3",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

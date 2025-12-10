@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kaldorianknights",
+  "ProblemTitle": "Kaldorian Knights",
+  "ProblemSlug": "kaldorianknights",
+  "ProblemDescription": "Painting of a medieval tournament, Codex Manesse. The king of Kaldoria traditionally celebrates his birthday by inviting the knights of his realm to a big jousting tournament, and every noble house participates by sending their best knights to win fame and glory. At the end of the tournament, the king does not only choose a winner but ranks all n knights from worst to best. The number of knights belonging to house i is denoted by k_i. Each knight serves at most one house. There can be knights who do not serve any house. The houses are ordered by their influence in the kingdom (with the first one being the most influential). If the k_1 knights of the most powerful house take the last k_1 places in the tournament, the house will incite a revolt against king and crown. The members of the second most influential house are not that powerful. Even if all its k_2 knights end up at the bottom of the ranking, it would be considered a strong provocation but the house would not be able to start a revolt. However, if the last $k_1 + k_2$ places are taken by all the knights of the two most influential houses combined, then the two houses will unite and start fighting the king. More generally, if the knights of the \\ell most powerful houses occupy the last $k_1 + k_2 + \\dots + k_\\ell $ places in the tournament, they will unite and incite a revolt. Of course, a revolt has to be avoided at all cost. Knowing that the king often chooses the ranking spontaneously and without too much consideration, the chief mathematician of the crown has been tasked with analysing how many rankings will not lead to a revolt. Input The input consists of: One line with integers n (1 <= n <= 10^6) and h (0 <= h <= 5000), the number of knights and the number of houses. h lines, with the ith line containing an integer k_i (1 <= k_i <= n), denoting the number of knights from house i. Note that every house is represented by at least one knight. It holds that $\\sum _{i=1}^h k_i <= n$. Output Output the number of rankings that do not lead to a revolt. As this number can be quite large, it should be output modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<div style=\"width:28.00%\" class=\"illustration\"><img src=\"/problems/kaldorianknights/file/statement/en/img-0001.jpg\" alt=\"/problems/kaldorianknights/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Painting of a medieval tournament, <a href=\"https://commons.wikimedia.org/wiki/File:Codex_Manesse_(Herzog)_von_Anhalt.jpg\">Codex Manesse</a>.</div></div>The king of Kaldoria traditionally celebrates hisbirthday by inviting the knights of his realm to a big joustingtournament, and every noble house participates by sending theirbest knights to win fame and glory. At the end of thetournament, the king does not only choose a winner but ranksall <span class=\"tex2jax_process\">$n$</span> knights from worstto best.<p>The number of knights belonging to house <span class=\"tex2jax_process\">$i$</span> is denoted by <span class=\"tex2jax_process\">$k_i$</span>. Each knight serves at most onehouse. There can be knights who do not serve any house. Thehouses are ordered by their influence in the kingdom (with thefirst one being the most influential). If the <span class=\"tex2jax_process\">$k_1$</span> knights of the most powerfulhouse take the last <span class=\"tex2jax_process\">$k_1$</span>places in the tournament, the house will incite a revoltagainst king and crown. The members of the second mostinfluential house are not that powerful. Even if all its<span class=\"tex2jax_process\">$k_2$</span> knights end up atthe bottom of the ranking, it would be considered a strongprovocation but the house would not be able to start a revolt.However, if the last <span class=\"tex2jax_process\">$k_1 +k_2$</span> places are taken by all the knights of the two mostinfluential houses combined, then the two houses will unite andstart fighting the king. More generally, if the knights of the<span class=\"tex2jax_process\">$\\ell $</span> most powerfulhouses occupy the last <span class=\"tex2jax_process\">$k_1 + k_2+ \\dots + k_\\ell $</span> places in the tournament, they willunite and incite a revolt.</p><p>Of course, a revolt has to be avoided at all cost. Knowingthat the king often chooses the ranking spontaneously andwithout too much consideration, the chief mathematician of thecrown has been tasked with analysing how many rankings will<em>not</em> lead to a revolt.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^6$</span>) and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$0 \\leq h \\leq 5000$</span>), the numberof knights and the number of houses.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, with the<span class=\"tex2jax_process\">$i$</span>th line containingan integer <span class=\"tex2jax_process\">$k_i$</span>(<span class=\"tex2jax_process\">$1 \\leq k_i \\leq n$</span>),denoting the number of knights from house <span class=\"tex2jax_process\">$i$</span>. Note that every house isrepresented by at least one knight.</p></li></ul><p>It holds that <span class=\"tex2jax_process\">$\\sum _{i=1}^hk_i \\leq n$</span>.</p><h2>Output</h2><p>Output the number of rankings that do not lead to a revolt.As this number can be quite large, it should be output modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^6$</span>) and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$0 \\leq h \\leq 5000$</span>), the numberof knights and the number of houses.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, with the<span class=\"tex2jax_process\">$i$</span>th line containingan integer <span class=\"tex2jax_process\">$k_i$</span>(<span class=\"tex2jax_process\">$1 \\leq k_i \\leq n$</span>),denoting the number of knights from house <span class=\"tex2jax_process\">$i$</span>. Note that every house isrepresented by at least one knight.</p></li></ul><p>It holds that <span class=\"tex2jax_process\">$\\sum _{i=1}^hk_i \\leq n$</span>.</p>",
+    "text": "The input consists of: One line with integers n (1 <= n <= 10^6) and h (0 <= h <= 5000), the number of knights and the number of houses. h lines, with the ith line containing an integer k_i (1 <= k_i <= n), denoting the number of knights from house i. Note that every house is represented by at least one knight. It holds that $\\sum _{i=1}^h k_i <= n$."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of rankings that do not lead to a revolt.As this number can be quite large, it should be output modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Output the number of rankings that do not lead to a revolt. As this number can be quite large, it should be output modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "3 0",
+      "output": "6"
+    },
+    {
+      "input": "4 1\n3",
+      "output": "18"
+    },
+    {
+      "input": "4 2\n2\n1",
+      "output": "16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Marcel Wienöbst"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "244",
+    "fullSolves": "11",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

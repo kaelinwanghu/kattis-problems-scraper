@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/edgedetection",
+  "ProblemTitle": "Edge Detection",
+  "ProblemSlug": "edgedetection",
+  "ProblemDescription": "IONU Satellite Imaging, Inc. records and stores very large images using run-length encoding (RLE). You are to write a program that: Reads a compressed image, Finds the edges in the image using the method described below, Outputs another compressed image representing the detected edges. Edge Detection Algorithm A simple edge detection algorithm sets an output pixel’s value to be the **maximum absolute value of the differences** between it and all of its surrounding pixels in the input image. Consider the input image below: For example: The upper-left pixel in the output image is computed as:\\[ \\max \\left(|15{-}15|,\\ |15{-}100|,\\ |15{-}100|\\right) = 85 \\] The pixel in the 4th row, 2nd column:\\[ \\max \\left( |175{-}100|,\\ |175{-}100|,\\ |175{-}100|,\\ |175{-}175|,\\\\ |175{-}25|,\\ |175{-}175|,\\ |175{-}175|,\\ |175{-}25| \\right) = 150 \\] Input Each image contains between 2 and 10^9 pixels. All images are stored using **run-length encoding (RLE)**. Each RLE entry is a pair: <pixel_value> <run_length> Where: pixel_value is an integer between 0 and 255. run_length is an integer between 1 and 10^9. Each image: Starts with one line containing a single integer: the width (number of pixels per row). Followed by up to 1,000 RLE pairs (one pair per line). Ends with a line containing 0 0. A width of 0 on its own line signals the end of input (no more images). Output The output is a series of edge-detected images, one for each input image. Each output is in the same RLE format, but may contain more than 1,000 pairs. The format is: One line with the width of the image, Followed by RLE pairs, Ending with a 0 0 line. Note: A brute-force approach that individually computes values for every pixel is likely to be too slow or memory-intensive.",
+  "ProblemDescriptionHtml": "<p>IONU Satellite Imaging, Inc. records and stores very largeimages using run-length encoding (RLE). You are to write aprogram that:</p><ol class=\"enumerate\"><li><p>Reads a compressed image,</p></li><li><p>Finds the edges in the image using the method describedbelow,</p></li><li><p>Outputs another compressed image representing thedetected edges.</p></li></ol><h3>Edge Detection Algorithm</h3><p>A simple edge detection algorithm sets an output pixel’svalue to be the **maximum absolute value of the differences**between it and all of its surrounding pixels in the inputimage.</p><p>Consider the input image below:</p><center><img src=\"/problems/edgedetection/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{edge1a.png}\" style=\"width:45.00%\"> <img src=\"/problems/edgedetection/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{edge1b.png}\" style=\"width:45.00%\"></center><p>For example:</p><ul class=\"itemize\"><li><p>The upper-left pixel in the output image is computedas:</p><span class=\"tex2jax_process\">\\[ \\max\\left(|15{-}15|,\\ |15{-}100|,\\ |15{-}100|\\right) = 85\\]</span></li><li><p>The pixel in the 4th row, 2nd column:</p><span class=\"tex2jax_process\">\\[ \\max \\left( |175{-}100|,\\|175{-}100|,\\ |175{-}100|,\\ |175{-}175|,\\\\ |175{-}25|,\\|175{-}175|,\\ |175{-}175|,\\ |175{-}25| \\right) = 150\\]</span></li></ul><h2>Input</h2><p>Each image contains between 2 and <span class=\"tex2jax_process\">$10^9$</span> pixels. All images are storedusing **run-length encoding (RLE)**. Each RLE entry is apair:</p><center><tt class=\"ttfamily\">&lt;pixel_value&gt;&lt;run_length&gt;</tt></center><p>Where:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">pixel_value</tt> is an integerbetween 0 and 255.</p></li><li><p><tt class=\"ttfamily\">run_length</tt> is an integerbetween 1 and <span class=\"tex2jax_process\">$10^9$</span>.</p></li></ul><p>Each image:</p><ul class=\"itemize\"><li><p>Starts with one line containing a single integer: the<tt class=\"ttfamily\">width</tt> (number of pixels perrow).</p></li><li><p>Followed by up to 1,000 RLE pairs (one pair perline).</p></li><li><p>Ends with a line containing <tt class=\"ttfamily\">00</tt>.</p></li></ul><p>A width of <tt class=\"ttfamily\">0</tt> on its own linesignals the end of input (no more images).</p><h2>Output</h2><p>The output is a series of edge-detected images, one for eachinput image. Each output is in the same RLE format, but maycontain more than 1,000 pairs. The format is:</p><ul class=\"itemize\"><li><p>One line with the width of the image,</p></li><li><p>Followed by RLE pairs,</p></li><li><p>Ending with a <tt class=\"ttfamily\">0 0</tt> line.</p></li></ul><p><b class=\"bfseries\">Note:</b> A brute-force approach thatindividually computes values for every pixel is likely to betoo slow or memory-intensive.</p>",
+  "InputSection": {
+    "html": "<p>Each image contains between 2 and <span class=\"tex2jax_process\">$10^9$</span> pixels. All images are storedusing **run-length encoding (RLE)**. Each RLE entry is apair:</p><center><tt class=\"ttfamily\">&lt;pixel_value&gt;&lt;run_length&gt;</tt></center><p>Where:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">pixel_value</tt> is an integerbetween 0 and 255.</p></li><li><p><tt class=\"ttfamily\">run_length</tt> is an integerbetween 1 and <span class=\"tex2jax_process\">$10^9$</span>.</p></li></ul><p>Each image:</p><ul class=\"itemize\"><li><p>Starts with one line containing a single integer: the<tt class=\"ttfamily\">width</tt> (number of pixels perrow).</p></li><li><p>Followed by up to 1,000 RLE pairs (one pair perline).</p></li><li><p>Ends with a line containing <tt class=\"ttfamily\">00</tt>.</p></li></ul><p>A width of <tt class=\"ttfamily\">0</tt> on its own linesignals the end of input (no more images).</p>",
+    "text": "Each image contains between 2 and 10^9 pixels. All images are stored using **run-length encoding (RLE)**. Each RLE entry is a pair: <pixel_value> <run_length> Where: pixel_value is an integer between 0 and 255. run_length is an integer between 1 and 10^9. Each image: Starts with one line containing a single integer: the width (number of pixels per row). Followed by up to 1,000 RLE pairs (one pair per line). Ends with a line containing 0 0. A width of 0 on its own line signals the end of input (no more images)."
+  },
+  "OutputSection": {
+    "html": "<p>The output is a series of edge-detected images, one for eachinput image. Each output is in the same RLE format, but maycontain more than 1,000 pairs. The format is:</p><ul class=\"itemize\"><li><p>One line with the width of the image,</p></li><li><p>Followed by RLE pairs,</p></li><li><p>Ending with a <tt class=\"ttfamily\">0 0</tt> line.</p></li></ul><p><b class=\"bfseries\">Note:</b> A brute-force approach thatindividually computes values for every pixel is likely to betoo slow or memory-intensive.</p>",
+    "text": "The output is a series of edge-detected images, one for each input image. Each output is in the same RLE format, but may contain more than 1,000 pairs. The format is: One line with the width of the image, Followed by RLE pairs, Ending with a 0 0 line. Note: A brute-force approach that individually computes values for every pixel is likely to be too slow or memory-intensive."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n15 4\n100 15\n25 2\n175 2\n25 5\n175 2\n25 5\n0 0\n0",
+      "output": "7\n85 5\n0 2\n85 5\n75 10\n150 2\n75 3\n0 2\n150 2\n0 4\n0 0\n0"
+    },
+    {
+      "input": "10\n35 500000000\n200 500000000\n0 0\n0",
+      "output": "10\n0 499999990\n165 20\n0 499999990\n0 0\n0"
+    },
+    {
+      "input": "3\n255 1\n10 1\n255 2\n10 1\n255 2\n10 1\n255 1\n0 0\n0",
+      "output": "3\n245 9\n0 0\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Harrington"
+    ],
+    "source": "2000 ACM Mid-Central Regional Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "3384",
+    "fullSolves": "2",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

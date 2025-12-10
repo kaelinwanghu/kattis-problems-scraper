@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/problematicpolygons",
+  "ProblemTitle": "Problematic Polygons",
+  "ProblemSlug": "problematicpolygons",
+  "ProblemDescription": "You are an employee at the Polygon Packing Plant, where your job is to pack objects with simple polygon shapes into containers with simple polygon shapes. However, the object and containers are often misaligned, so the object may need to be rotated before it can fit inside. You want to automate the packing process by utilizing the Polygon-Rotating Robot, which has an arm capable of rotating objects with simple polygon shapes before placing them into the container. Unfortunately, the robot lacks some crucial programming: it cannot determine the angle needed to rotate the object by to fit into the container. Write a program to determine the minimum integer angle \\theta \\in [0, 359] such that the robot can rotate the object counter-clockwise \\theta degrees around the origin so that it will fit inside the box. Figure 1: The left image depicts Sample Input 2 where the goal is to rotate the blue object to fit within the orange container. The right image depicts the minimum integer rotation of $\\theta = 113$ degrees counter-clockwise around the origin (0, 0). Input The first line of input contains two integers N, M (3 <= N, M <= 100), the number of points for the polygon representing the object and the number of points for the polygon representing the container, respectively. The next N lines describe the points for the polygon representing the object. Each line contains a pair of real-valued coordinates x, y (-10^3 <= x,y <= 10^3), a point on the cartesian plane. Similarly the next M lines describe the points for the polygon representing the container following the same format. It is guaranteed that the points of these polygons will be given in counter-clockwise order. It is also guaranteed that for any rotation in integer increments, between [0, 359] degrees, that the distance between any point of a polygon and any edge of the other polygon is at least 10^{-6}. Output Display the smallest integer rotation \\theta \\in [0, 359] such that rotating the object $\\theta $ degrees around the origin causes it to fit inside the container. If no such $\\theta $ exists, display impossible instead.",
+  "ProblemDescriptionHtml": "<p>You are an employee at the Polygon Packing Plant, where yourjob is to pack objects with simple polygon shapes intocontainers with simple polygon shapes. However, the object andcontainers are often misaligned, so the object may need to berotated before it can fit inside.</p><p>You want to automate the packing process by utilizing thePolygon-Rotating Robot, which has an arm capable of rotatingobjects with simple polygon shapes before placing them into thecontainer. Unfortunately, the robot lacks some crucialprogramming: it cannot determine the angle needed to rotate theobject by to fit into the container. Write a program todetermine the minimum integer angle <span class=\"tex2jax_process\">$\\theta \\in [0, 359]$</span> such that therobot can rotate the object counter-clockwise <span class=\"tex2jax_process\">$\\theta $</span> degrees around the origin sothat it will fit inside the box.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/problematicpolygons/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.9\\textwidth ]{sample2.png}\" style=\"width:90.00%\"><div class=\"caption\"><b>Figure 1</b>: The left image depicts Sample Input<span class=\"tex2jax_process\">$2$</span> where the goalis to rotate the blue object to fit within the orangecontainer. The right image depicts the minimum integerrotation of <span class=\"tex2jax_process\">$\\theta =113$</span> degrees counter-clockwise around the origin<span class=\"tex2jax_process\">$(0, 0)$</span>.</div></center></div><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N, M$</span> (<span class=\"tex2jax_process\">$3 \\leq N, M \\leq 100$</span>), the number ofpoints for the polygon representing the object and the numberof points for the polygon representing the container,respectively.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linesdescribe the points for the polygon representing the object.Each line contains a pair of real-valued coordinates<span class=\"tex2jax_process\">$x, y$</span> (<span class=\"tex2jax_process\">$-10^3 \\leq x,y \\leq 10^3$</span>), a pointon the cartesian plane. Similarly the next <span class=\"tex2jax_process\">$M$</span> lines describe the points for thepolygon representing the container following the sameformat.</p><p>It is guaranteed that the points of these polygons will begiven in counter-clockwise order. It is also guaranteed thatfor any rotation in integer increments, between <span class=\"tex2jax_process\">$[0, 359]$</span> degrees, that the distancebetween any point of a polygon and any edge of the otherpolygon is at least <span class=\"tex2jax_process\">$10^{-6}$</span>.</p><h2>Output</h2><p>Display the smallest integer rotation <span class=\"tex2jax_process\">$\\theta \\in [0, 359]$</span> such thatrotating the object <span class=\"tex2jax_process\">$\\theta$</span> degrees around the origin causes it to fit inside thecontainer. If no such <span class=\"tex2jax_process\">$\\theta$</span> exists, display <tt class=\"ttfamily\">impossible</tt>instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N, M$</span> (<span class=\"tex2jax_process\">$3 \\leq N, M \\leq 100$</span>), the number ofpoints for the polygon representing the object and the numberof points for the polygon representing the container,respectively.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linesdescribe the points for the polygon representing the object.Each line contains a pair of real-valued coordinates<span class=\"tex2jax_process\">$x, y$</span> (<span class=\"tex2jax_process\">$-10^3 \\leq x,y \\leq 10^3$</span>), a pointon the cartesian plane. Similarly the next <span class=\"tex2jax_process\">$M$</span> lines describe the points for thepolygon representing the container following the sameformat.</p><p>It is guaranteed that the points of these polygons will begiven in counter-clockwise order. It is also guaranteed thatfor any rotation in integer increments, between <span class=\"tex2jax_process\">$[0, 359]$</span> degrees, that the distancebetween any point of a polygon and any edge of the otherpolygon is at least <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "The first line of input contains two integers N, M (3 <= N, M <= 100), the number of points for the polygon representing the object and the number of points for the polygon representing the container, respectively. The next N lines describe the points for the polygon representing the object. Each line contains a pair of real-valued coordinates x, y (-10^3 <= x,y <= 10^3), a point on the cartesian plane. Similarly the next M lines describe the points for the polygon representing the container following the same format. It is guaranteed that the points of these polygons will be given in counter-clockwise order. It is also guaranteed that for any rotation in integer increments, between [0, 359] degrees, that the distance between any point of a polygon and any edge of the other polygon is at least 10^{-6}."
+  },
+  "OutputSection": {
+    "html": "<p>Display the smallest integer rotation <span class=\"tex2jax_process\">$\\theta \\in [0, 359]$</span> such thatrotating the object <span class=\"tex2jax_process\">$\\theta$</span> degrees around the origin causes it to fit inside thecontainer. If no such <span class=\"tex2jax_process\">$\\theta$</span> exists, display <tt class=\"ttfamily\">impossible</tt>instead.</p>",
+    "text": "Display the smallest integer rotation \\theta \\in [0, 359] such that rotating the object $\\theta $ degrees around the origin causes it to fit inside the container. If no such $\\theta $ exists, display impossible instead."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\n-3.0 -1.0\n3.0 -1.0\n0.0 1.0\n-2.0 -4.0\n2.0 -4.0\n2.0 4.0\n-2.0 4.0",
+      "output": "70"
+    },
+    {
+      "input": "4 6\n6.0 -1.5\n6.0 1.5\n-6.0 1.5\n-6.0 -1.5\n-4.5 7.0\n-7.5 4.0\n-4.5 -5.0\n7.5 -8.0\n4.5 -2.0\n7.5 4.0",
+      "output": "113"
+    },
+    {
+      "input": "3 4\n-1.5 -0.5\n1.5 -0.5\n0.0 1.5\n-1.0 -1.0\n1.0 -1.0\n1.0 1.0\n-1.0 1.0",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jason Cannon"
+    ],
+    "source": "University of Alberta Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1329",
+    "fullSolves": "42",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

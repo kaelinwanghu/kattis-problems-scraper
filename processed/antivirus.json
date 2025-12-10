@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/antivirus",
+  "ProblemTitle": "Antivirus",
+  "ProblemSlug": "antivirus",
+  "ProblemDescription": "A computer network has been infected by evil viruses, so Hacke Hackspett 1 has been tasked with removing them. Each computer in the network has some number of viruses or antiviruses. There can never be both viruses and antiviruses in the same computer at the same time because they would immediately delete each other in pairs. First, Hacke placed the N computers in a row and numbered them from left to right with numbers 1 to N. He then used N one-way network cables to connect each computer to exactly one other computer. To make the setup tidy, he made sure that each computer is connected to a computer further to the left, except for computer number 1, which could be connected to any other computer. Each day, starting with day 1, Hacke will let the computer with the most antiviruses send them all to the computer that it is connected to. If multiple computers are tied for most antiviruses, he chooses the one furthest to the left (the one with the smallest number). If a virus-infected computer receives antiviruses, the viruses and antiviruses will delete each other in pairs. For example, if there are 5 viruses in a computer when it receives 3 antiviruses, only 2 viruses will remain. Input The first line contains the integer N ($2 <= N <= 200\\, 000$), the number of computers. The second line contains N integers a_1, \\dots , a_ N. For each i, Hacke has connected computer number i to computer a_ i. a_1 > 1 and 1 <= a_ i < i for i != 1. The third line contains N integers b_1, \\dots , b_ N (-10^9 <= b_ i <= 10^9). b_ i is the number of viruses or antiviruses in computer i at the start. A positive b_ i means there are b_ i antiviruses in computer i, while a negative b_ i means there are -b_ i viruses in computer i. Output Output the the day on which the last virus is deleted. If some virus will never be deleted (or if all antiviruses are deleted first), output never instead.",
+  "ProblemDescriptionHtml": "<p>A computer network has been infected by evil viruses, soHacke Hackspett <a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> has beentasked with removing them.</p><p>Each computer in the network has some number of viruses orantiviruses. There can never be both viruses and antiviruses inthe same computer at the same time because they wouldimmediately delete each other in pairs.</p><p>First, Hacke placed the <span class=\"tex2jax_process\">$N$</span> computers in a row and numberedthem from left to right with numbers <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. He then used <span class=\"tex2jax_process\">$N$</span> one-way network cables to connecteach computer to exactly one other computer. To make the setuptidy, he made sure that each computer is connected to acomputer further to the left, except for computer number<span class=\"tex2jax_process\">$1$</span>, which could beconnected to any other computer.</p><p>Each day, starting with day 1, Hacke will let the computerwith the most antiviruses send them all to the computer that itis connected to. If multiple computers are tied for mostantiviruses, he chooses the one furthest to the left (the onewith the smallest number). If a virus-infected computerreceives antiviruses, the viruses and antiviruses will deleteeach other in pairs. For example, if there are <span class=\"tex2jax_process\">$5$</span> viruses in a computer when itreceives <span class=\"tex2jax_process\">$3$</span> antiviruses,only <span class=\"tex2jax_process\">$2$</span> viruses willremain.</p><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 200\\, 000$</span>), the number of computers.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_1, \\dots , a_ N$</span>. For each<span class=\"tex2jax_process\">$i$</span>, Hacke has connectedcomputer number <span class=\"tex2jax_process\">$i$</span> tocomputer <span class=\"tex2jax_process\">$a_ i$</span>.<span class=\"tex2jax_process\">$a_1 &gt; 1$</span> and<span class=\"tex2jax_process\">$1 \\leq a_ i &lt; i$</span> for<span class=\"tex2jax_process\">$i \\neq 1$</span>.</p><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, \\dots , b_ N$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq b_ i \\leq 10^9$</span>).<span class=\"tex2jax_process\">$b_ i$</span> is the number ofviruses or antiviruses in computer <span class=\"tex2jax_process\">$i$</span> at the start. A positive<span class=\"tex2jax_process\">$b_ i$</span> means there are<span class=\"tex2jax_process\">$b_ i$</span> antiviruses incomputer <span class=\"tex2jax_process\">$i$</span>, while anegative <span class=\"tex2jax_process\">$b_ i$</span> meansthere are <span class=\"tex2jax_process\">$-b_ i$</span> virusesin computer <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>Output the the day on which the last virus is deleted. Ifsome virus will never be deleted (or if all antiviruses aredeleted first), output <tt class=\"ttfamily\">never</tt>instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 200\\, 000$</span>), the number of computers.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_1, \\dots , a_ N$</span>. For each<span class=\"tex2jax_process\">$i$</span>, Hacke has connectedcomputer number <span class=\"tex2jax_process\">$i$</span> tocomputer <span class=\"tex2jax_process\">$a_ i$</span>.<span class=\"tex2jax_process\">$a_1 &gt; 1$</span> and<span class=\"tex2jax_process\">$1 \\leq a_ i &lt; i$</span> for<span class=\"tex2jax_process\">$i \\neq 1$</span>.</p><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, \\dots , b_ N$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq b_ i \\leq 10^9$</span>).<span class=\"tex2jax_process\">$b_ i$</span> is the number ofviruses or antiviruses in computer <span class=\"tex2jax_process\">$i$</span> at the start. A positive<span class=\"tex2jax_process\">$b_ i$</span> means there are<span class=\"tex2jax_process\">$b_ i$</span> antiviruses incomputer <span class=\"tex2jax_process\">$i$</span>, while anegative <span class=\"tex2jax_process\">$b_ i$</span> meansthere are <span class=\"tex2jax_process\">$-b_ i$</span> virusesin computer <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The first line contains the integer N ($2 <= N <= 200\\, 000), the number of computers. The second line contains N integers a_1, \\dots , a_ N$. For each i, Hacke has connected computer number i to computer a_ i. a_1 > 1 and 1 <= a_ i < i for i != 1. The third line contains N integers b_1, \\dots , b_ N (-10^9 <= b_ i <= 10^9). b_ i is the number of viruses or antiviruses in computer i at the start. A positive b_ i means there are b_ i antiviruses in computer i, while a negative b_ i means there are -b_ i viruses in computer i."
+  },
+  "OutputSection": {
+    "html": "<p>Output the the day on which the last virus is deleted. Ifsome virus will never be deleted (or if all antiviruses aredeleted first), output <tt class=\"ttfamily\">never</tt>instead.</p>",
+    "text": "Output the the day on which the last virus is deleted. If some virus will never be deleted (or if all antiviruses are deleted first), output never instead."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n4 1 2 3\n-3 0 2 1",
+      "output": "5"
+    },
+    {
+      "input": "4\n4 1 2 3\n-3 0 1 1",
+      "output": "never"
+    },
+    {
+      "input": "4\n4 1 2 2\n-1 2 2 -1",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Gustav Kalander"
+    ],
+    "source": "Chalmers Challenge 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "675",
+    "fullSolves": "19",
+    "ratio": "37%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

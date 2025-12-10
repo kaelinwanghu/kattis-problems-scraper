@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gymleadersterritory",
+  "ProblemTitle": "Gym Leader's Territory",
+  "ProblemSlug": "gymleadersterritory",
+  "ProblemDescription": "You are a gym leader, and you’d like to conquer the territory of a certain rival gym leader. However, gym leaders sometimes make mutual alliances with each other to become stronger! When you challenge a gym leader, your Pokemon are only strong enough to defeat them if there is at most one other gym leader allied to them. You may attack as many gym leaders as you want (in any order), and whenever you defeat a gym leader, you take over their territory and terminate all alliances they may have had with other gym leaders. There are n other gym leaders (not including you), numbered from leader 1 to leader n. Your rival is gym leader k. Given a list of m mutual alliances between pairs of the other gym leaders, determine if it is possible to conquer the territory of your rival. Output “YES” if possible, and “NO” otherwise. Input The first line of input contains three space-separated integers n, k, and m: the number of other gym leaders, the rival gym leader, and the total number of alliances, respectively ($1 <= n <= 10^5, 1 <= k <= n, 0 <= m <= 10^{6}$). The next m lines of input each contain two space-separated integers m_1 and m_2, representing that there is an alliance between gym leader m_1 and gym leader m_2 (1 <= m_1, m_2 <= n, m_1 != m_2). It is guaranteed that the input will not contain multiple alliances between the same pair of gym leaders. Output Output one line containing a single string: “YES” if it is possible to conquer gym leader k, “NO” otherwise.",
+  "ProblemDescriptionHtml": "<p>You are a gym leader, and you’d like to conquer theterritory of a certain rival gym leader. However, gym leaderssometimes make mutual alliances with each other to becomestronger! When you challenge a gym leader, your Pokemon areonly strong enough to defeat them if there is at most one othergym leader allied to them. You may attack as many gym leadersas you want (in any order), and whenever you defeat a gymleader, you take over their territory and terminate allalliances they may have had with other gym leaders.</p><p>There are <span class=\"tex2jax_process\">$n$</span> other gymleaders (not including you), numbered from leader <span class=\"tex2jax_process\">$1$</span> to leader <span class=\"tex2jax_process\">$n$</span>. Your rival is gym leader<span class=\"tex2jax_process\">$k$</span>. Given a list of<span class=\"tex2jax_process\">$m$</span> mutual alliancesbetween pairs of the other gym leaders, determine if it ispossible to conquer the territory of your rival. Output “YES”if possible, and “NO” otherwise.</p><h2>Input</h2><p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$m$</span>: the number of other gym leaders,the rival gym leader, and the total number of alliances,respectively (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq k \\leqn$</span>, <span class=\"tex2jax_process\">$0 \\leq m \\leq10^{6}$</span>).</p><p>The next <span class=\"tex2jax_process\">$m$</span> lines ofinput each contain two space-separated integers <span class=\"tex2jax_process\">$m_1$</span> and <span class=\"tex2jax_process\">$m_2$</span>, representing that there is analliance between gym leader <span class=\"tex2jax_process\">$m_1$</span> and gym leader <span class=\"tex2jax_process\">$m_2$</span> (<span class=\"tex2jax_process\">$1 \\leq m_1, m_2 \\leq n$</span>, <span class=\"tex2jax_process\">$m_1 \\neq m_2$</span>). It is guaranteed thatthe input will not contain multiple alliances between the samepair of gym leaders.</p><h2>Output</h2><p>Output one line containing a single string: “YES” if it ispossible to conquer gym leader <span class=\"tex2jax_process\">$k$</span>, “NO” otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$m$</span>: the number of other gym leaders,the rival gym leader, and the total number of alliances,respectively (<span class=\"tex2jax_process\">$1 \\leq n \\leq10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq k \\leqn$</span>, <span class=\"tex2jax_process\">$0 \\leq m \\leq10^{6}$</span>).</p><p>The next <span class=\"tex2jax_process\">$m$</span> lines ofinput each contain two space-separated integers <span class=\"tex2jax_process\">$m_1$</span> and <span class=\"tex2jax_process\">$m_2$</span>, representing that there is analliance between gym leader <span class=\"tex2jax_process\">$m_1$</span> and gym leader <span class=\"tex2jax_process\">$m_2$</span> (<span class=\"tex2jax_process\">$1 \\leq m_1, m_2 \\leq n$</span>, <span class=\"tex2jax_process\">$m_1 \\neq m_2$</span>). It is guaranteed thatthe input will not contain multiple alliances between the samepair of gym leaders.</p>",
+    "text": "The first line of input contains three space-separated integers n, k, and m: the number of other gym leaders, the rival gym leader, and the total number of alliances, respectively ($1 <= n <= 10^5, 1 <= k <= n, 0 <= m <= 10^{6}). The next m$ lines of input each contain two space-separated integers m_1 and m_2, representing that there is an alliance between gym leader m_1 and gym leader m_2 (1 <= m_1, m_2 <= n, m_1 != m_2). It is guaranteed that the input will not contain multiple alliances between the same pair of gym leaders."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing a single string: “YES” if it ispossible to conquer gym leader <span class=\"tex2jax_process\">$k$</span>, “NO” otherwise.</p>",
+    "text": "Output one line containing a single string: “YES” if it is possible to conquer gym leader k, “NO” otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4 3\n1 2\n4 2\n3 4",
+      "output": "YES"
+    },
+    {
+      "input": "5 4 5\n1 2\n4 2\n3 4\n1 5\n2 5",
+      "output": "YES"
+    },
+    {
+      "input": "4 4 4\n1 2\n4 2\n3 4\n1 4",
+      "output": "NO"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bill Liu"
+    ],
+    "source": "CodeSprint LA 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "178",
+    "fullSolves": "179",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/bookshelfbottleneck",
+  "ProblemTitle": "Bookshelf Bottleneck",
+  "ProblemSlug": "bookshelfbottleneck",
+  "ProblemDescription": "Brianna is a bookworm. At home, she has a big bookshelf with all her favourite books. She has a large collection ranging from detective novels and science-fiction novels to biographies. Recently, Brianna has expanded her collection with n graphic novels. However, the new books currently lie around everywhere and form huge stacks on the floor. In the meantime, one of the shelf boards has collected dust and random household utensils that do not belong there. The new books just lying around have become too much to bear, and Brianna finally decided to put them on this shelf board. To do so, she first has to make room on it. Figure 1: Visualization of Sample Input 3. Brianna wants to arrange the books in a single horizontal line without stacking multiple books on top of each other. While the shelf is wide enough to hold all books without problems, it takes time to make room on the shelf. Therefore, Brianna wants to minimize the width of the part of the shelf that she needs to clear. Each book can be described as a cuboid with three side lengths l, w, and h. Since the room above the shelf board is limited by the next shelf board above it, she can only fit a book vertically if its vertical side length is at most the distance H between the two shelf boards. Brianna may rotate each book in three-dimensional space as she wants. It is guaranteed that the shelf is deep enough so that the books will not fall off, no matter the orientation. However, all books must stand properly on the shelf board, meaning that every book touches the shelf board along an entire face and not just by an edge. What is the minimum width of shelf Brianna’s books need? Input The input consists of: One line with two integers n and H (1<= n<= 10^5, 1<= H <= 10^9), the number of books and the height of the shelf, respectively. n lines, each containing three integers l, w, h (1<= l,w,h <= 10^9), the dimensions of the books. Output Output the minimum width of shelf Brianna’s books need, or “impossible” if it is impossible to place the books on the shelf.",
+  "ProblemDescriptionHtml": "<p>Brianna is a bookworm. At home, she has a big bookshelf withall her favourite books. She has a large collection rangingfrom detective novels and science-fiction novels tobiographies.</p><p>Recently, Brianna has expanded her collection with<span class=\"tex2jax_process\">$n$</span> graphic novels.However, the new books currently lie around everywhere and formhuge stacks on the floor. In the meantime, one of the shelfboards has collected dust and random household utensils that donot belong there. The new books just lying around have becometoo much to bear, and Brianna finally decided to put them onthis shelf board. To do so, she first has to make room onit.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/bookshelfbottleneck/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.25\\textwidth ]{books}\" style=\"width:25.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualization of Sample Input 3.</div></center></div><p>Brianna wants to arrange the books in a single horizontalline without stacking multiple books on top of each other.While the shelf is wide enough to hold all books withoutproblems, it takes time to make room on the shelf. Therefore,Brianna wants to minimize the width of the part of the shelfthat she needs to clear.</p><p>Each book can be described as a cuboid with three sidelengths <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, and <span class=\"tex2jax_process\">$h$</span>. Since the room above the shelfboard is limited by the next shelf board above it, she can onlyfit a book vertically if its vertical side length is at mostthe distance <span class=\"tex2jax_process\">$H$</span> betweenthe two shelf boards. Brianna may rotate each book inthree-dimensional space as she wants. It is guaranteed that theshelf is deep enough so that the books will not fall off, nomatter the orientation. However, all books must stand properlyon the shelf board, meaning that every book touches the shelfboard along an entire face and not just by an edge.</p><p>What is the minimum width of shelf Brianna’s books need?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$H$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$1\\leq H \\leq 10^9$</span>), the numberof books and the height of the shelf, respectively.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining three integers <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\leq l,w,h \\leq 10^9$</span>), thedimensions of the books.</p></li></ul><h2>Output</h2><p>Output the minimum width of shelf Brianna’s books need, or“<tt class=\"ttfamily\">impossible</tt>” if it is impossible toplace the books on the shelf.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$H$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$1\\leq H \\leq 10^9$</span>), the numberof books and the height of the shelf, respectively.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining three integers <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\leq l,w,h \\leq 10^9$</span>), thedimensions of the books.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and H (1<= n<= 10^5, 1<= H <= 10^9), the number of books and the height of the shelf, respectively. n lines, each containing three integers l, w, h (1<= l,w,h <= 10^9), the dimensions of the books."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum width of shelf Brianna’s books need, or“<tt class=\"ttfamily\">impossible</tt>” if it is impossible toplace the books on the shelf.</p>",
+    "text": "Output the minimum width of shelf Brianna’s books need, or “impossible” if it is impossible to place the books on the shelf."
+  },
+  "SampleIO": [
+    {
+      "input": "1 3\n10 2 5",
+      "output": "5"
+    },
+    {
+      "input": "1 3\n10 4 5",
+      "output": "impossible"
+    },
+    {
+      "input": "2 10\n10 2 10\n2 3 4",
+      "output": "4"
+    },
+    {
+      "input": "3 1000000000\n1000000000 1000000000 1000000000\n1000000000 1000000000 1000000000\n1000000000 1000000000 1000000000",
+      "output": "3000000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Jannik Olbrich"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "97",
+    "fullSolves": "69",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

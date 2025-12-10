@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/exchangestudents",
+  "ProblemTitle": "Exchange Students",
+  "ProblemSlug": "exchangestudents",
+  "ProblemDescription": "Silhouettes via Freepik A group of n exchange students at Reykjavik University is lining up to get their group photo taken. From left to right, the heights of the students are $g_1, g_2, \\ldots , g_ n$. However, the photographer would like to rearrange the students such that the order of their heights becomes h_1, h_2, \\ldots , h_ n. In order to do this, the photographer will repeatedly exchange two exchange students. Two exchange students can only be exchanged if they can see each other, that is, if every student in between them has strictly smaller height than the two students to be exchanged. Determine the minimum number of exchanges needed to arrange the students in the photographer’s preferred order, and find a suitable sequence of exchanges of this minimal length. The photographer only has time for at most 2* 10^5 exchanges. If more are needed, you only need to determine the first 2* 10^5 exchanges. Input The input consists of: One line with an integer n (1<= n <= 3* 10^5), the number of students. One line with n integers $g_1, g_2, \\ldots , g_ n (1<= g_ i<= 10^9$), the heights of the students. One line with n integers $h_1, h_2, \\ldots , h_ n (1<= h_ i<= 10^9$), the order of heights the photographer prefers. It is guaranteed that $(h_1, \\ldots , h_ n) is a permutation of (g_1, \\ldots , g_ n)$. Output First output an integer s, the minimum number of exchanges needed. Then print $\\min (s, 2* 10^5)$ exchanges, each consisting of two integers i and j, the one-based positions of the students that must be exchanged in this step. If there are multiple valid solutions, you may print any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/exchangestudents/file/statement/en/img-0001.jpg\" alt=\"/problems/exchangestudents/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://en.wikipedia.org/wiki/File:Usain_Bolt_winning.jpg\">Silhouettes</a> via Freepik</div></div>A group of <span class=\"tex2jax_process\">$n$</span>exchange students at Reykjavik University is lining up to gettheir group photo taken. From left to right, the heights of thestudents are <span class=\"tex2jax_process\">$g_1, g_2, \\ldots ,g_ n$</span>. However, the photographer would like to rearrangethe students such that the order of their heights becomes<span class=\"tex2jax_process\">$h_1, h_2, \\ldots , h_ n$</span>.In order to do this, the photographer will repeatedly exchangetwo exchange students. Two exchange students can only beexchanged if they can see each other, that is, if every studentin between them has strictly smaller height than the twostudents to be exchanged.<p>Determine the minimum number of exchanges needed to arrangethe students in the photographer’s preferred order, and find asuitable sequence of exchanges of this minimal length. Thephotographer only has time for at most <span class=\"tex2jax_process\">$2\\cdot 10^5$</span> exchanges. If more areneeded, you only need to determine the first <span class=\"tex2jax_process\">$2\\cdot 10^5$</span> exchanges.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 3\\cdot 10^5$</span>), thenumber of students.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$g_1, g_2, \\ldots ,g_ n$</span> (<span class=\"tex2jax_process\">$1\\leq g_ i\\leq10^9$</span>), the heights of the students.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$h_1, h_2, \\ldots ,h_ n$</span> (<span class=\"tex2jax_process\">$1\\leq h_ i\\leq10^9$</span>), the order of heights the photographerprefers.</p></li></ul><p>It is guaranteed that <span class=\"tex2jax_process\">$(h_1,\\ldots , h_ n)$</span> is a permutation of <span class=\"tex2jax_process\">$(g_1, \\ldots , g_ n)$</span>.</p><h2>Output</h2><p>First output an integer <span class=\"tex2jax_process\">$s$</span>, the minimum number of exchangesneeded. Then print <span class=\"tex2jax_process\">$\\min (s,2\\cdot 10^5)$</span> exchanges, each consisting of two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span>, the one-based positions of thestudents that must be exchanged in this step.</p><p>If there are multiple valid solutions, you may print any oneof them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 3\\cdot 10^5$</span>), thenumber of students.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$g_1, g_2, \\ldots ,g_ n$</span> (<span class=\"tex2jax_process\">$1\\leq g_ i\\leq10^9$</span>), the heights of the students.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$h_1, h_2, \\ldots ,h_ n$</span> (<span class=\"tex2jax_process\">$1\\leq h_ i\\leq10^9$</span>), the order of heights the photographerprefers.</p></li></ul><p>It is guaranteed that <span class=\"tex2jax_process\">$(h_1,\\ldots , h_ n)$</span> is a permutation of <span class=\"tex2jax_process\">$(g_1, \\ldots , g_ n)$</span>.</p>",
+    "text": "The input consists of: One line with an integer n (1<= n <= 3* 10^5), the number of students. One line with n integers $g_1, g_2, \\ldots , g_ n (1<= g_ i<= 10^9$), the heights of the students. One line with n integers $h_1, h_2, \\ldots , h_ n (1<= h_ i<= 10^9$), the order of heights the photographer prefers. It is guaranteed that $(h_1, \\ldots , h_ n) is a permutation of (g_1, \\ldots , g_ n)$."
+  },
+  "OutputSection": {
+    "html": "<p>First output an integer <span class=\"tex2jax_process\">$s$</span>, the minimum number of exchangesneeded. Then print <span class=\"tex2jax_process\">$\\min (s,2\\cdot 10^5)$</span> exchanges, each consisting of two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span>, the one-based positions of thestudents that must be exchanged in this step.</p><p>If there are multiple valid solutions, you may print any oneof them.</p>",
+    "text": "First output an integer s, the minimum number of exchanges needed. Then print $\\min (s, 2* 10^5)$ exchanges, each consisting of two integers i and j, the one-based positions of the students that must be exchanged in this step. If there are multiple valid solutions, you may print any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 1 3\n3 1 2",
+      "output": "1\n1 3"
+    },
+    {
+      "input": "5\n6 7 5 9 6\n9 6 7 6 5",
+      "output": "4\n3 4\n4 5\n1 2\n1 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson",
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "1761",
+    "fullSolves": "27",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/tictacstate",
+  "ProblemTitle": "Tic-Tac State",
+  "ProblemSlug": "tictacstate",
+  "ProblemDescription": "Photo by Symode09 Congratulations! You are starting your internship for the famous digital archaeologist, Endiana Jones. You have been assigned to evaluate the results of saved games of a 1980’s version of Tic-Tac-Toe. In those days, programmers had very little storage, so they saved game state as compactly as possible. In this case, the state was in a 32-bit register. Bits 0-8 stored the positions that had been played and bits 9-17 indicated an X or O. A set bit (1 bit) indicated a played position for bits 0-8 or that X played for bits 9-17. Bit 18 indicated the next player to play. (Bits are numbered from right to left, starting at the least-significant bit.) If bit 18 is set (is 1), it is X’s turn to play next. Visually the bits were laid out as shown in Figure 1: Figure 1: Bits in a game state The game represented by the picture would have bits 0-8 set because all positions have been played. Bits 10, 11, 12, and 15 would be set because those positions contain an X. Bit 18 would be set because it would be X’s turn next. The state would be represented in binary as: 1 001 001 110 111 111 111 or in octal as 01116777. The Tic-Tac-Toe implementation was very simple, and a cat’s game (draw or tie) was not called until all positions had been played. Your task is to interpret the state of the game given an octal integer. Quick review of Tic-Tac-Toe: Two players play the game. Either player may go first. One player’s mark is X and the other’s is O. Each player takes turns placing their mark in one of the empty squares. If a player gets three marks in a horizontal, vertical, or diagonal row, that player wins. If there is no winner and there are no empty spaces left, the game stops, and the game is declared “Cat’s” game. Input The first line of input consists of a single decimal integer c (1 <= c <= 10\\, 000), the number of states to evaluate. Each of the following c lines will have a single octal number representing the state of a game. All numbers will follow the convention of writing octal numbers with a leading 0. All game states will be legal, that is, achievable in a real game of Tic-Tac-Toe. Output For each game state number print a single line indicating the state of the game. The four possible output lines are: X wins O wins Cat's In progress",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/tictacstate/file/statement/en/img-0001.png\" alt=\"/problems/tictacstate/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://commons.wikimedia.org/wiki/File:Tic_tac_toe.svg\">Symode09</a></div></div><p>Congratulations! You are starting your internship for thefamous digital archaeologist, Endiana Jones. You have beenassigned to evaluate the results of saved games of a 1980’sversion of Tic-Tac-Toe. In those days, programmers had verylittle storage, so they saved game state as compactly aspossible. In this case, the state was in a 32-bit register.Bits <span class=\"tex2jax_process\">$0-8$</span> stored thepositions that had been played and bits <span class=\"tex2jax_process\">$9-17$</span> indicated an X or O. A set bit(<span class=\"tex2jax_process\">$1$</span> bit) indicated aplayed position for bits <span class=\"tex2jax_process\">$0-8$</span> or that X played for bits<span class=\"tex2jax_process\">$9-17$</span>. Bit 18 indicatedthe next player to play. (Bits are numbered from right to left,starting at the least-significant bit.) If bit <span class=\"tex2jax_process\">$18$</span> is set (is <span class=\"tex2jax_process\">$1$</span>), it is X’s turn to play next.Visually the bits were laid out as shown in Figure 1:</p><div id=\"fig:bits\" class=\"figure\"><center><img src=\"/problems/tictacstate/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.75\\textwidth ]{bits.png}\" style=\"width:75.00%\"><div class=\"caption\"><b>Figure 1</b>: Bits in a game state</div></center></div><p>The game represented by the picture would have bits<span class=\"tex2jax_process\">$0-8$</span> set because allpositions have been played. Bits <span class=\"tex2jax_process\">$10$</span>, <span class=\"tex2jax_process\">$11$</span>, <span class=\"tex2jax_process\">$12$</span>, and <span class=\"tex2jax_process\">$15$</span> would be set because thosepositions contain an X. Bit <span class=\"tex2jax_process\">$18$</span> would be set because it would beX’s turn next. The state would be represented in binary as:<tt class=\"ttfamily\">1 001 001 110 111 111 111</tt> or in octalas <span class=\"tex2jax_process\">$01116777$</span>.</p><p>The Tic-Tac-Toe implementation was very simple, and a cat’sgame (draw or tie) was not called until all positions had beenplayed. Your task is to interpret the state of the game givenan <b class=\"bfseries\">octal</b> integer.</p><p><b class=\"bfseries\">Quick review of Tic-Tac-Toe:</b> Twoplayers play the game. Either player may go first. One player’smark is X and the other’s is O. Each player takes turns placingtheir mark in one of the empty squares. If a player gets threemarks in a horizontal, vertical, or diagonal row, that playerwins. If there is no winner and there are no empty spaces left,the game stops, and the game is declared “Cat’s” game.</p><h2>Input</h2><p>The first line of input consists of a single decimal integer<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\leq c \\leq 10\\, 000$</span>), the numberof states to evaluate. Each of the following <span class=\"tex2jax_process\">$c$</span> lines will have a single <b class=\"bfseries\">octal</b> number representing the state of a game.All numbers will follow the convention of writing octal numberswith a leading <span class=\"tex2jax_process\">$0$</span>. Allgame states will be legal, that is, achievable in a real gameof Tic-Tac-Toe.</p><h2>Output</h2><p>For each game state number print a single line indicatingthe state of the game. The four possible output lines are:</p><pre>X winsO winsCat'sIn progress</pre>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of a single decimal integer<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\leq c \\leq 10\\, 000$</span>), the numberof states to evaluate. Each of the following <span class=\"tex2jax_process\">$c$</span> lines will have a single <b class=\"bfseries\">octal</b> number representing the state of a game.All numbers will follow the convention of writing octal numberswith a leading <span class=\"tex2jax_process\">$0$</span>. Allgame states will be legal, that is, achievable in a real gameof Tic-Tac-Toe.</p>",
+    "text": "The first line of input consists of a single decimal integer c (1 <= c <= 10\\, 000), the number of states to evaluate. Each of the following c lines will have a single octal number representing the state of a game. All numbers will follow the convention of writing octal numbers with a leading 0. All game states will be legal, that is, achievable in a real game of Tic-Tac-Toe."
+  },
+  "OutputSection": {
+    "html": "<p>For each game state number print a single line indicatingthe state of the game. The four possible output lines are:</p><pre>X winsO winsCat'sIn progress</pre>",
+    "text": "For each game state number print a single line indicating the state of the game. The four possible output lines are: X wins O wins Cat's In progress"
+  },
+  "SampleIO": [
+    {
+      "input": "4\n01116777\n07037\n01416777\n050055",
+      "output": "O wins\nX wins\nCat's\nIn progress"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Benjamin Reed"
+    ],
+    "source": "2021 ICPC North American Qualifier Contest (Jan 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "228",
+    "fullSolves": "859",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

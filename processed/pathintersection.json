@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/pathintersection",
+  "ProblemTitle": "Path Intersection",
+  "ProblemSlug": "pathintersection",
+  "ProblemDescription": "You are given an undirected tree on n vertices. You need to answer q queries of the form “What is the intersection of the path from a to b, and the path from c to d?”. If the intersection is empty, print -1. Otherwise, notice that the intersection will always be a path, so print its endpoints. Input The first line of input contains two integers n and q ($1 \\le n, q \\le 2* 10^5$) —the number of vertices in the tree, and the number of queries, respectively. The next n-1 lines of input contain two integers u and v ($1 \\le u, v \\le n$), representing an undirected edge between u and v. It is guaranteed that the edges given by these lines form a tree. The next q lines of input contain four integers a, b, c, and d ($1 \\le a, b, c, d \\le n$), indicating a query as described above. Output For each query, if there is no intersection between the given paths, print -1. Otherwise, print two integers —the endpoints of the intersection path.",
+  "ProblemDescriptionHtml": "<p>You are given an undirected tree on <span class=\"tex2jax_process\">$n$</span> vertices. You need to answer<span class=\"tex2jax_process\">$q$</span> queries of the form“What is the intersection of the path from <span class=\"tex2jax_process\">$a$</span> to <span class=\"tex2jax_process\">$b$</span>, and the path from <span class=\"tex2jax_process\">$c$</span> to <span class=\"tex2jax_process\">$d$</span>?”.</p><center><img src=\"/problems/pathintersection/file/statement/en/img-0001.png\" alt=\"\\includegraphics{pathintersection.png}\" style=\"width:; height:\"></center><p>If the intersection is empty, print -1. Otherwise, noticethat the intersection will always be a path, so print itsendpoints.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n, q \\le 2\\cdot 10^5$</span>)&nbsp;—the number of verticesin the tree, and the number of queries, respectively.</p><p>The next <span class=\"tex2jax_process\">$n-1$</span> lines ofinput contain two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le u, v \\le n$</span>), representing an undirected edgebetween <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span>. It is guaranteed thatthe edges given by these lines form a tree.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines ofinput contain four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\le a, b, c, d \\le n$</span>), indicating a query as describedabove.</p><h2>Output</h2><p>For each query, if there is no intersection between thegiven paths, print <span class=\"tex2jax_process\">$-1$</span>.Otherwise, print two integers&nbsp;—the endpoints of theintersection path.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n, q \\le 2\\cdot 10^5$</span>)&nbsp;—the number of verticesin the tree, and the number of queries, respectively.</p><p>The next <span class=\"tex2jax_process\">$n-1$</span> lines ofinput contain two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le u, v \\le n$</span>), representing an undirected edgebetween <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span>. It is guaranteed thatthe edges given by these lines form a tree.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines ofinput contain four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\le a, b, c, d \\le n$</span>), indicating a query as describedabove.</p>",
+    "text": "The first line of input contains two integers n and q ($1 \\le n, q \\le 2* 10^5$) —the number of vertices in the tree, and the number of queries, respectively. The next n-1 lines of input contain two integers u and v ($1 \\le u, v \\le n$), representing an undirected edge between u and v. It is guaranteed that the edges given by these lines form a tree. The next q lines of input contain four integers a, b, c, and d ($1 \\le a, b, c, d \\le n$), indicating a query as described above."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, if there is no intersection between thegiven paths, print <span class=\"tex2jax_process\">$-1$</span>.Otherwise, print two integers&nbsp;—the endpoints of theintersection path.</p>",
+    "text": "For each query, if there is no intersection between the given paths, print -1. Otherwise, print two integers —the endpoints of the intersection path."
+  },
+  "SampleIO": [
+    {
+      "input": "12 7\n1 2\n3 1\n2 4\n5 3\n6 3\n3 7\n6 8\n9 6\n8 10\n8 11\n12 11\n10 7 2 12\n12 7 11 11\n2 2 4 4\n2 11 2 11\n4 6 8 12\n5 9 10 7\n5 4 7 10",
+      "output": "3 8\n11 11\n-1\n11 2\n-1\n3 6\n3 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "256 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nick Belov"
+    ],
+    "source": "Rutgers Spring Contest",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.27",
+    "shortest": "1926",
+    "fullSolves": "8",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/enteringenemyencampment",
+  "ProblemTitle": "Entering Enemy Encampment",
+  "ProblemSlug": "enteringenemyencampment",
+  "ProblemDescription": "Watchtower by Ragnar Groot Koerkamp A new two-player game simulates two countries fighting over a territory. This territory contains a number of strategic positions which are suitable for setting up war camps. The players take turns setting up a camp at one of these spots. In this territory, there are also a number of trails that connect two positions each. Whenever a player sets up a new camp, this player will send a small group of soldiers over every adjacent trail that leads to an enemy encampment. Each of these groups of soldiers will raid the enemy camp. In other words, for every trail, the second player to capture one of the incident positions can launch at most one raid over this trail. When every strategic position has been claimed, the game ends. The player that performed the most raids wins the game. Assuming both players play optimally, who wins? Input The input consists of: One line containing two integers n (1 <= n <= 20), the number of strategic positions, and m (0 <= m <= \\frac{n(n-1)}{2}), the number of trails. m lines, each containing two integers a and b (1 <= a, b <= n, a!= b), indicating that there is a trail between position a and position b. There is at most one trail between every pair of strategic positions. Output If the player who goes first wins, output “player 1”. If the player who goes second wins, output “player 2”. If the players tie, output “tie”.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/enteringenemyencampment/file/statement/en/img-0001.jpg\" alt=\"/problems/enteringenemyencampment/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Watchtower by Ragnar Groot Koerkamp</div></div><p>A new two-player game simulates two countries fighting overa territory. This territory contains a number of strategicpositions which are suitable for setting up war camps. Theplayers take turns setting up a camp at one of these spots.</p><p>In this territory, there are also a number of trails thatconnect two positions each. Whenever a player sets up a newcamp, this player will send a small group of soldiers overevery adjacent trail that leads to an enemy encampment. Each ofthese groups of soldiers will raid the enemy camp. In otherwords, for every trail, the second player to capture one of theincident positions can launch at most one raid over this trail.When every strategic position has been claimed, the game ends.The player that performed the most raids wins the game.</p><p>Assuming both players play optimally, who wins?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>), the number ofstrategic positions, and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0 \\leq m \\leq \\frac{n(n-1)}{2}$</span>),the number of trails.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a\\neq b$</span>), indicating that thereis a trail between position <span class=\"tex2jax_process\">$a$</span> and position <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>There is at most one trail between every pair of strategicpositions.</p><h2>Output</h2><p>If the player who goes first wins, output “<tt class=\"ttfamily\">player 1</tt>”. If the player who goes second wins,output “<tt class=\"ttfamily\">player 2</tt>”. If the playerstie, output “<tt class=\"ttfamily\">tie</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>), the number ofstrategic positions, and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0 \\leq m \\leq \\frac{n(n-1)}{2}$</span>),the number of trails.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a\\neq b$</span>), indicating that thereis a trail between position <span class=\"tex2jax_process\">$a$</span> and position <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>There is at most one trail between every pair of strategicpositions.</p>",
+    "text": "The input consists of: One line containing two integers n (1 <= n <= 20), the number of strategic positions, and m (0 <= m <= \\frac{n(n-1)}{2}), the number of trails. m lines, each containing two integers a and b (1 <= a, b <= n, a!= b), indicating that there is a trail between position a and position b. There is at most one trail between every pair of strategic positions."
+  },
+  "OutputSection": {
+    "html": "<p>If the player who goes first wins, output “<tt class=\"ttfamily\">player 1</tt>”. If the player who goes second wins,output “<tt class=\"ttfamily\">player 2</tt>”. If the playerstie, output “<tt class=\"ttfamily\">tie</tt>”.</p>",
+    "text": "If the player who goes first wins, output “player 1”. If the player who goes second wins, output “player 2”. If the players tie, output “tie”."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1 2\n2 3\n1 3",
+      "output": "tie"
+    },
+    {
+      "input": "2 1\n1 2",
+      "output": "player 2"
+    },
+    {
+      "input": "5 7\n3 4\n2 1\n4 5\n1 4\n1 3\n2 3\n2 4",
+      "output": "player 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "1012",
+    "fullSolves": "2",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/buenosairlines",
+  "ProblemTitle": "Buenos Airlines",
+  "ProblemSlug": "buenosairlines",
+  "ProblemDescription": "Alice and Bob dream about future summer vacations where travel is unconstrained by pandemics, budgetary constraints, or other mundane problems. Since they love winter, they want to visit the Southern Hemisphere, in particular Chile. Chile is, geographically speaking, a rather one-dimensional country, and can be represented as an infinitely long y-axis. There are N cities in Chile, numbered from 1 to N, where the ith city is located at y-coordinate y_ i. Alice and Bob will start their journey in city number 1, and travel to some other city from there. Each city has an airport with a direct connection to other cities. However, flights cannot be arbitrarily short: For each city i there is a minimal distance d_ i such that there is a flight to city j if and only if |y_ i-y_ j|>= d_ i. The time for a flight is |y_ i - y_ j| minutes, but it also takes time to travel to the airport, check in, pass security, etc. Thus, for each city there is an additional time r_ i such that the total time to fly from i to j is r_ i + |y_ i - y_ j| minutes. Find the shortest possible time to get to each of the other cities, provided that Alice and Bob start in city 1. Flights are the only means of transportation, but Alice and Bob can take as many flights as they like. Input The first line contains an integer N, the number of cities, where $2 <= N <= 2 * 10^5. The following N$ lines each consist of three integers y_ i, d_ i, and r_ i, where 0 <= y_ i, d_ i, r_ i <= 10^9. All y-coordinates are distinct. Output Print N-1 lines, each containing an integer. On the ith line, print the shortest possible total time for getting from city 1 to city i+1, if possible. If there is no way to get to city i+1, print -1 instead.",
+  "ProblemDescriptionHtml": "<p>Alice and Bob dream about future summer vacations wheretravel is unconstrained by pandemics, budgetary constraints, orother mundane problems. Since they love winter, they want tovisit the Southern Hemisphere, in particular Chile. Chile is,geographically speaking, a rather one-dimensional country, andcan be represented as an infinitely long <span class=\"tex2jax_process\">$y$</span>-axis. There are <span class=\"tex2jax_process\">$N$</span> cities in Chile, numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>, where the <span class=\"tex2jax_process\">$i$</span>th city is located at <span class=\"tex2jax_process\">$y$</span>-coordinate <span class=\"tex2jax_process\">$y_ i$</span>. Alice and Bob will start theirjourney in city number <span class=\"tex2jax_process\">$1$</span>, and travel to some other cityfrom there.</p><p>Each city has an airport with a direct connection to othercities. However, flights cannot be arbitrarily short: For eachcity <span class=\"tex2jax_process\">$i$</span> there is aminimal distance <span class=\"tex2jax_process\">$d_ i$</span>such that there is a flight to city <span class=\"tex2jax_process\">$j$</span> if and only if <span class=\"tex2jax_process\">$|y_ i-y_ j|\\geq d_ i$</span>. The time for aflight is <span class=\"tex2jax_process\">$|y_ i - y_ j|$</span>minutes, but it also takes time to travel to the airport, checkin, pass security, etc. Thus, for each city there is anadditional time <span class=\"tex2jax_process\">$r_ i$</span>such that the total time to fly from <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span> is <span class=\"tex2jax_process\">$r_ i + |y_ i - y_ j|$</span> minutes.</p><p>Find the shortest possible time to get to each of the othercities, provided that Alice and Bob start incity&nbsp;<span class=\"tex2jax_process\">$1$</span>. Flights arethe only means of transportation, but Alice and Bob can take asmany flights as they like.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span>, the number of cities, where<span class=\"tex2jax_process\">$2 \\leq N \\leq 2 \\cdot10^5$</span>. The following <span class=\"tex2jax_process\">$N$</span> lines each consist of threeintegers <span class=\"tex2jax_process\">$y_ i$</span>,<span class=\"tex2jax_process\">$d_ i$</span>, and <span class=\"tex2jax_process\">$r_ i$</span>, where <span class=\"tex2jax_process\">$0 \\leq y_ i, d_ i, r_ i \\leq 10^9$</span>.All <span class=\"tex2jax_process\">$y$</span>-coordinates aredistinct.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$N-1$</span> lines, eachcontaining an integer. On the <span class=\"tex2jax_process\">$i$</span>th line, print the shortestpossible total time for getting from city&nbsp;1 tocity&nbsp;<span class=\"tex2jax_process\">$i+1$</span>, ifpossible. If there is no way to get to city <span class=\"tex2jax_process\">$i+1$</span>, print <span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span>, the number of cities, where<span class=\"tex2jax_process\">$2 \\leq N \\leq 2 \\cdot10^5$</span>. The following <span class=\"tex2jax_process\">$N$</span> lines each consist of threeintegers <span class=\"tex2jax_process\">$y_ i$</span>,<span class=\"tex2jax_process\">$d_ i$</span>, and <span class=\"tex2jax_process\">$r_ i$</span>, where <span class=\"tex2jax_process\">$0 \\leq y_ i, d_ i, r_ i \\leq 10^9$</span>.All <span class=\"tex2jax_process\">$y$</span>-coordinates aredistinct.</p>",
+    "text": "The first line contains an integer N, the number of cities, where $2 <= N <= 2 * 10^5. The following N$ lines each consist of three integers y_ i, d_ i, and r_ i, where 0 <= y_ i, d_ i, r_ i <= 10^9. All y-coordinates are distinct."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$N-1$</span> lines, eachcontaining an integer. On the <span class=\"tex2jax_process\">$i$</span>th line, print the shortestpossible total time for getting from city&nbsp;1 tocity&nbsp;<span class=\"tex2jax_process\">$i+1$</span>, ifpossible. If there is no way to get to city <span class=\"tex2jax_process\">$i+1$</span>, print <span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+    "text": "Print N-1 lines, each containing an integer. On the ith line, print the shortest possible total time for getting from city 1 to city i+1, if possible. If there is no way to get to city i+1, print -1 instead."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 3 2\n2 5 2\n3 0 0\n4 2 4\n5 3 0",
+      "output": "9\n-1\n5\n6"
+    },
+    {
+      "input": "10\n247 50 75\n249 60 45\n211 60 45\n288 70 60\n356 60 35\n189 60 45\n237 85 50\n225 85 40\n412 60 30\n212 85 45",
+      "output": "238\n364\n277\n184\n133\n338\n350\n240\n363"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Kodsport Summer Challenge 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.22",
+    "shortest": "1150",
+    "fullSolves": "31",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "sv",
+        "name": "Svenska"
+      }
+    ]
+  }
+}

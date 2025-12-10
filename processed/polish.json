@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/polish",
+  "ProblemTitle": "Polish Notation",
+  "ProblemSlug": "polish",
+  "ProblemDescription": "One way of representing mathematical expressions is with Polish (or prefix) notation, initially developed by Jan Łukasiewicz (1878–1956) for use in logic. In this notation, the operator appears before its operands. For example, rather than writing\\[ 3\\ +\\ 4\\ *\\ 7 \\] using so-called infix notation, we could write the equivalent expression in Polish notation\\[ +\\ 3\\ *\\ 4\\ 7 \\] In this example, the addition applies to the values of the two following expressions, ‘3’ and ‘*\\ 4\\ 7’. Further, the multiplication applies to two values that follow it, 4 and 7. In general, we can write an expression in Polish notation using the following rules: A constant integer is an expression (e.g. 3). A lowercase single character is an expression (a variable, e.g. x). If A and B are expressions and O is an operator, then the following is an expression: ‘O\\ A\\ B’. The meaning of this expression in infix notation is ‘A\\ O\\ B’. The operators that can occur are all binary: addition (+), subtraction (-), and multiplication (*). Polish notation has the advantage of being easy to parse for a computer. Write a program that reads an expression in Polish notation, simplifies the expression as much as possible, and prints it out in Polish notation. The simplification procedure is just replacing subexpressions that contain no variables with their values wherever possible. Input Input consists of several test cases (at most 5). Each test case is described by a single line containing an expression. The expression is a sequence of space-separated tokens (integers, operators, and single-character lowercase variables). Each expression is correctly formatted in Polish notation, with at most 2\\, 048 symbols (operators and operands combined). Integer constants are in the range [-10, 10]. Output For each case, display the case number followed by the simplified expression in Polish notation, in the same format as the input. Do not modify the expression other than the simplification step described earlier. All intermediate computations fit within a signed 32-bit integer. Follow the format of the sample output.",
+  "ProblemDescriptionHtml": "<p>One way of representing mathematical expressions is withPolish (or prefix) notation, initially developed by JanŁukasiewicz (1878–1956) for use in logic. In this notation, theoperator appears before its operands. For example, rather thanwriting</p><span class=\"tex2jax_process\">\\[ 3\\ +\\ 4\\ *\\ 7\\]</span><p>using so-called infix notation, we could write theequivalent expression in Polish notation</p><span class=\"tex2jax_process\">\\[ +\\ 3\\ *\\ 4\\ 7 \\]</span><p>In this example, the addition applies to the values of thetwo following expressions, ‘<span class=\"tex2jax_process\">$3$</span>’ and ‘<span class=\"tex2jax_process\">$*\\ 4\\ 7$</span>’. Further, themultiplication applies to two values that follow it,<span class=\"tex2jax_process\">$4$</span> and <span class=\"tex2jax_process\">$7$</span>.</p><p>In general, we can write an expression in Polish notationusing the following rules:</p><ul class=\"itemize\"><li><p>A constant integer is an expression (e.g. <span class=\"tex2jax_process\">$3$</span>).</p></li><li><p>A lowercase single character is an expression (avariable, e.g. <span class=\"tex2jax_process\">$x$</span>).</p></li><li><p>If <span class=\"tex2jax_process\">$A$</span> and<span class=\"tex2jax_process\">$B$</span> are expressionsand <span class=\"tex2jax_process\">$O$</span> is anoperator, then the following is an expression:‘<span class=\"tex2jax_process\">$O\\ A\\ B$</span>’. Themeaning of this expression in infix notation is‘<span class=\"tex2jax_process\">$A\\ O\\ B$</span>’.</p></li></ul><p>The operators that can occur are all binary: addition(<span class=\"tex2jax_process\">$+$</span>), subtraction(<span class=\"tex2jax_process\">$-$</span>), and multiplication(<span class=\"tex2jax_process\">$*$</span>).</p><p>Polish notation has the advantage of being easy to parse fora computer. Write a program that reads an expression in Polishnotation, simplifies the expression as much as possible, andprints it out in Polish notation. The simplification procedureis just replacing subexpressions that contain no variables withtheir values wherever possible.</p><h2>Input</h2><p>Input consists of several test cases (at most <span class=\"tex2jax_process\">$5$</span>). Each test case is described by asingle line containing an expression. The expression is asequence of space-separated tokens (integers, operators, andsingle-character lowercase variables). Each expression iscorrectly formatted in Polish notation, with at most<span class=\"tex2jax_process\">$2\\, 048$</span> symbols(operators and operands combined). Integer constants are in therange <span class=\"tex2jax_process\">$[-10, 10]$</span>.</p><h2>Output</h2><p>For each case, display the case number followed by thesimplified expression in Polish notation, in the same format asthe input. Do not modify the expression other than thesimplification step described earlier. All intermediatecomputations fit within a signed <span class=\"tex2jax_process\">$32$</span>-bit integer. Follow the format ofthe sample output.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of several test cases (at most <span class=\"tex2jax_process\">$5$</span>). Each test case is described by asingle line containing an expression. The expression is asequence of space-separated tokens (integers, operators, andsingle-character lowercase variables). Each expression iscorrectly formatted in Polish notation, with at most<span class=\"tex2jax_process\">$2\\, 048$</span> symbols(operators and operands combined). Integer constants are in therange <span class=\"tex2jax_process\">$[-10, 10]$</span>.</p>",
+    "text": "Input consists of several test cases (at most 5). Each test case is described by a single line containing an expression. The expression is a sequence of space-separated tokens (integers, operators, and single-character lowercase variables). Each expression is correctly formatted in Polish notation, with at most 2\\, 048 symbols (operators and operands combined). Integer constants are in the range [-10, 10]."
+  },
+  "OutputSection": {
+    "html": "<p>For each case, display the case number followed by thesimplified expression in Polish notation, in the same format asthe input. Do not modify the expression other than thesimplification step described earlier. All intermediatecomputations fit within a signed <span class=\"tex2jax_process\">$32$</span>-bit integer. Follow the format ofthe sample output.</p>",
+    "text": "For each case, display the case number followed by the simplified expression in Polish notation, in the same format as the input. Do not modify the expression other than the simplification step described earlier. All intermediate computations fit within a signed 32-bit integer. Follow the format of the sample output."
+  },
+  "SampleIO": [
+    {
+      "input": "+ 3 4\n- x x\n* - 6 + x -6 - - 9 6 * 0 c",
+      "output": "Case 1: 7\nCase 2: - x x\nCase 3: * - 6 + x -6 - 3 * 0 c"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "International Collegiate Programming Contest (ACM-ICPC) Dress Rehearsal 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "122",
+    "fullSolves": "519",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

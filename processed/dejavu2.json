@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dejavu2",
+  "ProblemTitle": "Déjà vu",
+  "ProblemSlug": "dejavu2",
+  "ProblemDescription": "You have n objects that you like. The i-th object gives you a happiness rating H_ i when you bring it with you. However, you can only bring exactly k out of those n objects for your upcoming holiday (due to baggage/airline limitation, etc). Which objects should you take? ...wait a minute, have we seen this before? As you know, there are $\\binom {n}{k}$ different ways of choosing which objects you bring for your holiday. For each of these configuration, the happiness rating of a configuration is the sum of happiness ratings of the objects in the configuration. You are curious: what are the l largest happiness ratings of all $\\binom {n}{k}$ configurations? Input The first line of input contains three integers n ($1 <= n <= 10^6), k (1 <= k <= n), and l (1 <= l <= 10^6$). The next line contains n integers. The i-th integer denotes H_ i (1 <= H_ i <= 10^9), the happiness rating that the i-th object gives you if you bring it with you. Output Output l lines, each containing a single integer. The i-th (1 <= i <= l) line should contain the i-th largest happiness rating of a configuration. If i > \\binom {n}{k}, you should output -1 instead.",
+  "ProblemDescriptionHtml": "<p>You have <span class=\"tex2jax_process\">$n$</span> objectsthat you like. The <span class=\"tex2jax_process\">$i$</span>-thobject gives you a happiness rating <span class=\"tex2jax_process\">$H_ i$</span> when you bring it with you.</p><p>However, you can only bring exactly <span class=\"tex2jax_process\">$k$</span> out of those <span class=\"tex2jax_process\">$n$</span> objects for your upcoming holiday(due to baggage/airline limitation, etc).</p><p>Which objects should you take?</p><p>...wait a minute, have we seen this before?</p><p>As you know, there are <span class=\"tex2jax_process\">$\\binom{n}{k}$</span> different ways of choosing which objects youbring for your holiday. For each of these configuration, thehappiness rating of a configuration is the sum of happinessratings of the objects in the configuration. You are curious:what are the <span class=\"tex2jax_process\">$l$</span> largesthappiness ratings of all <span class=\"tex2jax_process\">$\\binom{n}{k}$</span> configurations?</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^6$</span>), <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq k \\leq n$</span>), and <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq 10^6$</span>).</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> integers. The <span class=\"tex2jax_process\">$i$</span>-th integer denotes <span class=\"tex2jax_process\">$H_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq H_ i \\leq 10^9$</span>), thehappiness rating that the <span class=\"tex2jax_process\">$i$</span>-th object gives you if you bringit with you.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$l$</span> lines, eachcontaining a single integer. The <span class=\"tex2jax_process\">$i$</span>-th (<span class=\"tex2jax_process\">$1 \\leq i \\leq l$</span>) line should containthe <span class=\"tex2jax_process\">$i$</span>-th largesthappiness rating of a configuration. If <span class=\"tex2jax_process\">$i &gt; \\binom {n}{k}$</span>, you shouldoutput <span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^6$</span>), <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq k \\leq n$</span>), and <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq 10^6$</span>).</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> integers. The <span class=\"tex2jax_process\">$i$</span>-th integer denotes <span class=\"tex2jax_process\">$H_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq H_ i \\leq 10^9$</span>), thehappiness rating that the <span class=\"tex2jax_process\">$i$</span>-th object gives you if you bringit with you.</p>",
+    "text": "The first line of input contains three integers n ($1 <= n <= 10^6), k (1 <= k <= n), and l (1 <= l <= 10^6). The next line contains n integers. The i-th integer denotes H_ i (1 <= H_ i <= 10^9$), the happiness rating that the i-th object gives you if you bring it with you."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$l$</span> lines, eachcontaining a single integer. The <span class=\"tex2jax_process\">$i$</span>-th (<span class=\"tex2jax_process\">$1 \\leq i \\leq l$</span>) line should containthe <span class=\"tex2jax_process\">$i$</span>-th largesthappiness rating of a configuration. If <span class=\"tex2jax_process\">$i &gt; \\binom {n}{k}$</span>, you shouldoutput <span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+    "text": "Output l lines, each containing a single integer. The i-th (1 <= i <= l) line should contain the i-th largest happiness rating of a configuration. If i > \\binom {n}{k}, you should output -1 instead."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2 6\n3 2 3 3",
+      "output": "6\n6\n6\n5\n5\n5"
+    },
+    {
+      "input": "5 1 10\n1 1 1 1 1",
+      "output": "1\n1\n1\n1\n1\n-1\n-1\n-1\n-1\n-1"
+    },
+    {
+      "input": "20 10 20\n3 1 4 1 5 9 2 6 5 3 5 8 9 7 9 3 2 3 8 4",
+      "output": "71\n70\n70\n70\n70\n70\n70\n69\n69\n69\n69\n69\n69\n69\n69\n69\n69\n69\n69\n69"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.34",
+    "shortest": "959",
+    "fullSolves": "10",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

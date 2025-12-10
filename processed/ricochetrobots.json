@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/ricochetrobots",
+  "ProblemTitle": "Ricochet Robots",
+  "ProblemSlug": "ricochetrobots",
+  "ProblemDescription": "A team of up-to four robots is going to deliver parts in a factory floor. The floor is organized as a rectangular grid where each robot ocupies a single square cell. Each robot is represented by an integer from 1 to 4 and can move in the four orthogonal directions (left, right, up, down). However, once set in motion, a robot will stop only when it detects a neighbouring obstacle (i.e., walls, the edges of the factory or other stationary robots). Robots do not move simultaneously, i.e. only a single robot moves at each time step. The goal is to compute an efficient move sequence such that robot 1 reaches a designed target spot; this may require moving other robots out of the way or to use them as obstacles for “ricocheting” moves. Figure 1: Initial position for sample input 1 Consider the example in Figure 1, where the gray cells represent walls, X is the target location and , mark the initial positions of two robots. One optimal solution consists of the six moves described below. Figure 2: Robot 1 moved up Figure 3: Robot 2 moved right, down, and left Figure 4: Robot 1 moved down and left Note that the move sequence must leave robot 1 at the target location and not simply pass through it (the target does not cause robots to stop — only walls, edges and other robots). Task Given the description of the factory floor plan, the initial robot and target positions, compute the minimal total number of moves such that robot 1 reaches the target position. Input The first line contains the number of robots n, the width w and height h of the factory floor in cells, and an upper-bound limit $\\ell $ on the number of moves for searching solutions. The remaining h lines of text represent rows of the factory floor with exactly w characters each representing a cell position: W a cell occupied by a wall; X the (single) target cell; 1,2,3,4 initial position of a robot; . an empty cell. Constraints 1 <= n<= 4 \\max (w,h) <= 10 w, h >= 1 1 <= \\ell <= 10 Output The output should be the minimal number of moves for robot 1 to reach the target location or NO SOLUTION if no solution with less than or equal the given upper-bound number of moves exists.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/ricochetrobots/file/statement/en/img-0001.jpg\" alt=\"/problems/ricochetrobots/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>A team of up-to four robots is going to deliver parts in afactory floor. The floor is organized as a rectangular gridwhere each robot ocupies a single square cell. Each robot isrepresented by an integer from 1 to 4 and can move in the fourorthogonal directions (left, right, up, down). However, onceset in motion, a robot will stop only when it detects aneighbouring obstacle (i.e., walls, the edges of the factory orother stationary robots). Robots do not move simultaneously,i.e.&nbsp;only a single robot moves at each time step.</p><p>The goal is to compute an efficient move sequence such thatrobot&nbsp;1 reaches a designed target spot; this may requiremoving other robots out of the way or to use them as obstaclesfor “ricocheting” moves.</p><div id=\"fig:position1\" class=\"figure\"><center><img src=\"/problems/ricochetrobots/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{position1.png}\" style=\"width:20.00%\"><div class=\"caption\"><b>Figure 1</b>: Initial position for sample input 1</div></center></div><p>Consider the example in Figure&nbsp;1, where the gray cellsrepresent walls, <span class=\"sffamily\">X</span>&nbsp;is thetarget location and <img src=\"/problems/ricochetrobots/file/statement/en/img-0003.png\" alt=\"\\includegraphics[height=1em]{robot1.png}\" style=\"height:1em\">, <img src=\"/problems/ricochetrobots/file/statement/en/img-0004.png\" alt=\"\\includegraphics[height=1em]{robot2.png}\" style=\"height:1em\">mark the initial positions of two robots. One optimal solutionconsists of the six moves described below.</p><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/ricochetrobots/file/statement/en/img-0005.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{position2.png}\" style=\"width:20.00%\"><div class=\"caption\"><b>Figure 2</b>: Robot 1 moved up</div></center></div><p>&nbsp;</p><div id=\"a0000000007\" class=\"figure\"><center><img src=\"/problems/ricochetrobots/file/statement/en/img-0006.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{position3.png}\" style=\"width:20.00%\"><div class=\"caption\"><b>Figure 3</b>: Robot 2 moved right, down, and left</div></center></div><p>&nbsp;</p><div id=\"a0000000008\" class=\"figure\"><center><img src=\"/problems/ricochetrobots/file/statement/en/img-0007.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{position4.png}\" style=\"width:20.00%\"><div class=\"caption\"><b>Figure 4</b>: Robot 1 moved down and left</div></center></div><p>Note that the move sequence must leave robot 1 at the targetlocation and not simply pass through it (the target does notcause robots to stop — only walls, edges and other robots).</p><h3>Task</h3><p>Given the description of the factory floor plan, the initialrobot and target positions, compute the <em>minimal totalnumber of moves</em> such that robot&nbsp;1 reaches the targetposition.</p><h3>Input</h3><p>The first line contains the number of robots <span class=\"tex2jax_process\">$n$</span>, the width <span class=\"tex2jax_process\">$w$</span> and height <span class=\"tex2jax_process\">$h$</span> of the factory floor in cells, andan upper-bound limit <span class=\"tex2jax_process\">$\\ell$</span> on the number of moves for searching solutions.</p><p>The remaining <span class=\"tex2jax_process\">$h$</span> linesof text represent rows of the factory floor with exactly<span class=\"tex2jax_process\">$w$</span> characters eachrepresenting a cell position:</p><dl class=\"description\"><dt><tt class=\"ttfamily\">W</tt></dt><dd><p>a cell occupied by a wall;</p></dd><dt><tt class=\"ttfamily\">X</tt></dt><dd><p>the (single) target cell;</p></dd><dt><tt class=\"ttfamily\">1,2,3,4</tt></dt><dd><p>initial position of a robot;</p></dd><dt><tt class=\"ttfamily\">.</tt></dt><dd><p>an empty cell.</p></dd></dl><h3>Constraints</h3><p><span class=\"tex2jax_process\">$1 \\leq n\\leq 4$</span><br><span class=\"tex2jax_process\">$\\max (w,h) \\leq 10$</span><br><span class=\"tex2jax_process\">$w, h \\geq 1$</span><br><span class=\"tex2jax_process\">$1 \\leq \\ell \\leq 10$</span></p><h3>Output</h3><p>The output should be the minimal number of moves forrobot&nbsp;1 to reach the target location or <tt class=\"tt\">NOSOLUTION</tt> if no solution with less than or equal the givenupper-bound number of moves exists.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "2 5 4 10\n.2...\n...W.\nWWW..\n.X.1.",
+      "output": "6"
+    },
+    {
+      "input": "1 5 4 10\n.....\n...W.\nWWW..\n.X.1.",
+      "output": "NO SOLUTION"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Pedro Vasconcelos"
+    ],
+    "source": "Southwestern Europe Regional Contest (SWERC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "686",
+    "fullSolves": "168",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

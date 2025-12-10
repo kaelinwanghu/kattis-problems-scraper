@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+
+<head>
+    <!-- Load sentry as early as possible -->
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous"
+        data-lazy="no"></script>
+
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f" type="module">
+        Sentry.onLoad(function () {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/],
+                ignoreErrors: [
+                    "Non-Error exception captured", "Non-Error promise rejection captured", 'ResizeObserver loop limit exceeded', 'Can\'t find variable: zaloJSV2'],
+                denyUrls: ['/static\.cloudflareinsights\.com/'], autoSessionTracking: false,
+                integrations: [new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0, replaysOnErrorSampleRate: 0, tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],
+            });
+            Sentry.setUser({
+                username: "kaelinwanghu",
+                email: "wanghuk@rose-hulman.edu",
+            })
+            Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));
+        })
+    </script>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Question of Ingestion &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+        src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css"
+        rel="stylesheet">
+
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css"
+        rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="/images/favicon/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="/images/favicon/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="/images/favicon/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="/images/favicon/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png" sizes="16x16">
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png" sizes="128x128">
+    <link rel="shortcut icon" href="/images/favicon/favicon.ico">
+    <meta name="application-name" content="Kattis, Kattis">
+    <meta name="msapplication-TileColor" content="#FFFFFF">
+    <meta name="msapplication-TileImage" content="/images/favicon/mstile-144x144.png">
+    <meta name="msapplication-square70x70logo" content="/images/favicon/mstile-70x70.png">
+    <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+    <meta name="msapplication-wide310x150logo" content="/images/favicon/mstile-310x150.png">
+    <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+
+    <meta name="robots" content="noindex">
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f" defer
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <header class="l-page_header">
+        <div class="page_header-arrow_expand_collapse">
+            <i class="page_header-arrow_expand_collapse-arrow"></i>
+        </div>
+        <div class="page_header-wrapper">
+            <div class="logo-container">
+                <a class="logo-link" href="/" title="Kattis">
+                    <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+                </a>
+                <h4 class="logo-container-text">Kattis</h4>
+                <button class="menu_mobile_link">
+                    <i class="fas fa-bars menu_mobile_link_icon"></i>
+                </button>
+                <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                    src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+            </div>
+            <div class="branding_border"></div>
+            <div class="page_header-content">
+                <nav>
+                    <ul class="main_menu">
+                        <li>
+                            <a href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active"
+                                title="Problems">
+                                <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Problems</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                <i class="fas fa-award main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Contests</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                <i class="fas fa-star main_menu-item_icon"></i>
+                                <span class="main_menu-item_name beta_label">Challenge</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                <i class="fas fa-trophy main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Ranklists</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Jobs</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                <i class="fas fa-code main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Languages</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                <i class="fas fa-info main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Info</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://support.kattis.com" class="main_menu-item main_menu-item_link  "
+                                title="Help">
+                                <i class="fas fa-question main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Help</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                        <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                        <input id="search_input" type="search" name="q" class="search-input"
+                            placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="l-main_area">
+
+
+
+        <main class="flex flex-col grow content_padding">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="top_bar ">
+                <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                    src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+                <div class="branding_border"></div>
+                <div class="top_bar-content-wrapper">
+                    <div class="top_bar-section top_bar-section-large">
+                        <div class="breadcrumb top_bar-item">
+                            <a href="/problems" class="breadcrumb-link">Problems</a><span
+                                class="breadcrumb-divider">/</span>
+                            <span class="breadcrumb-current">
+                                A Question of Ingestion
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                        <div class="top_bar-item top_bar-item-right top_bar-item-button top_bar-item-button-user">
+                            <div class="top_bar-button">
+                                <a class="whitespace-nowrap" href="/supporter">
+                                    Support Kattis </a>
+                            </div>
+                        </div>
+                        <div class="top_bar-item top_bar-item-right top_bar-item-button top_bar-item-button-user">
+                            <div class="collapsible-menu-container">
+                                <div class="top_bar-button whitespace-nowrap"
+                                    data-open-collapsible-menu-id="top_user_menu">
+                                    Kaelin Wang Hu
+                                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                                </div>
+                                <div id="top_user_menu" class="collapsible-menu">
+                                    <span class="collapsible-menu-arrow"></span>
+                                    <div class="collapsible-menu-content">
+                                        <a href="/users/kaelinwanghu" class="image_info static_link">
+                                            <div class="image_info-image-container">
+                                                <div class="image_info-image-overlay image_info-image-overlay-strip">KH
+                                                </div>
+                                                <div
+                                                    class="image_info-image image_info-image-strip image_info-image-rounded image_info-image-icon ">
+                                                </div>
+                                            </div>
+                                            <div class="image_info-text-container"><span
+                                                    class="image_info-text-main image_info-text-main-user">Kaelin Wang
+                                                    Hu</span><span class="image_info-text-sub">
+                                                    <ul class="image_info-list-sub">
+                                                        <li>Score: 344.9</li>
+                                                        <li>Rank: 3097</li>
+                                                    </ul>
+                                                </span></div>
+                                        </a>
+                                        <div class="logout-container mt-4">
+                                            <a href="/logout"
+                                                class="button button-basic button-block whitespace-nowrap">Log out<i
+                                                    class="fas fa-sign-out-alt button-icon-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+
+
+            <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f" defer
+                src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+            <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+            <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+            <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+            <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f" type="module"
+                src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+            <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f" type="application/json"
+                id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+            <div class="l-book">
+                <div class="book-container">
+                    <div id="bookmark" class="book-bookmark is-hidden">
+                        <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                            View problem statement: <span class="book-bookmark-text-subtext">A Question of
+                                Ingestion</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+                        </div>
+                    </div>
+                    <div id="instructions-container"
+                        class="book-page-container grow book-page-fixed_width h-max-content">
+                        <article class="book-page">
+                            <div class="book-page-fixed_width">
+                                <div id="instructions-close" class="book-close"><i
+                                        class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                <div id="favourite-btn" title="Favourite Problem" class="favourite-problem-btn "
+                                    data-author-api-id="93dab379-0689-4085-bae1-7cf4fed33c6c"><i
+                                        class="fas fa-star"></i></div>
+                                <h1 class="book-page-heading">A Question of Ingestion</h1>
+
+                                <div class="problembody">
+                                    <p>Stan Ford is a typical college graduate student, meaning
+                                        that one of the most important things on his mind is where his
+                                        next meal will be. Fortune has smiled on him as he’s been
+                                        invited to a multi-course barbecue put on by some of the
+                                        corporate sponsors of his research team, where each course
+                                        lasts exactly one hour. Stan is a bit of an analytical type and
+                                        has determined that his eating pattern over a set of
+                                        consecutive hours is always very consistent. In the first hour,
+                                        he can eat up to <span class="tex2jax_process">$m$</span>
+                                        calories (where <span class="tex2jax_process">$m$</span>
+                                        depends on factors such as stress, bio-rhythms, position of the
+                                        planets, etc.), but that amount goes down by a factor of
+                                        two-thirds each consecutive hour afterwards (always truncating
+                                        in cases of fractions of a calorie). However, if he stops
+                                        eating for one hour, the next hour he can eat at the same rate
+                                        as he did before he stopped. So, for example, if <span
+                                            class="tex2jax_process">$m=900$</span> and he ate for five
+                                        consecutive hours, the most he could eat each of those hours
+                                        would be <span class="tex2jax_process">$900$</span>,
+                                        <span class="tex2jax_process">$600$</span>, <span
+                                            class="tex2jax_process">$400$</span>, <span
+                                            class="tex2jax_process">$266$</span> and <span
+                                            class="tex2jax_process">$177$</span> calories, respectively. If,
+                                        however, he didn’t eat in the third hour, he could then eat
+                                        <span class="tex2jax_process">$900$</span>, <span
+                                            class="tex2jax_process">$600$</span>, <span
+                                            class="tex2jax_process">$0$</span>, <span
+                                            class="tex2jax_process">$600$</span> and <span
+                                            class="tex2jax_process">$400$</span> calories in each of those hours.
+                                        Furthermore, if Stan can refrain from eating for two hours,
+                                        then the hour after that he’s capable of eating <span
+                                            class="tex2jax_process">$m$</span> calories again. In the example
+                                        above, if Stan didn’t eat during the third and fourth hours,
+                                        then he could consume <span class="tex2jax_process">$900$</span>, <span
+                                            class="tex2jax_process">$600$</span>, <span
+                                            class="tex2jax_process">$0$</span>, <span class="tex2jax_process">$0$</span>
+                                        and <span class="tex2jax_process">$900$</span> calories.
+                                    </p>
+
+                                    <p>Stan is waiting to hear what will be served each hour of the
+                                        barbecue as he realizes that the menu will determine when and
+                                        how often he should refrain from eating. For example, if the
+                                        barbecue lasts <span class="tex2jax_process">$5$</span> hours
+                                        and the courses served each hour have calories <span
+                                            class="tex2jax_process">$800$</span>, <span
+                                            class="tex2jax_process">$700$</span>, <span
+                                            class="tex2jax_process">$400$</span>, <span
+                                            class="tex2jax_process">$300$</span>, <span
+                                            class="tex2jax_process">$200$</span> then the best strategy when
+                                        <span class="tex2jax_process">$m=900$</span> is to eat every
+                                        hour for a total consumption of <span
+                                            class="tex2jax_process">$800+600+400+266+177 = 2\, 243$</span>
+                                        calories. If however, the third course is reduced from
+                                        <span class="tex2jax_process">$400$</span> calories to
+                                        <span class="tex2jax_process">$40$</span> calories (some
+                                        low-calorie celery dish), then the best strategy is to not eat
+                                        during the third hour — this results in a total consumption of
+                                        <span class="tex2jax_process">$1\, 900$</span> calories.
+                                    </p>
+
+                                    <p>The prospect of all this upcoming food has got Stan so
+                                        frazzled he can’t think straight. Given the number of courses
+                                        and the number of calories for each course, can you determine
+                                        the maximum amount of calories Stan can eat?</p>
+
+                                    <h2>Input</h2>
+
+                                    <p>Input starts with a line containing two positive integers
+                                        <span class="tex2jax_process">$n$</span> <span
+                                            class="tex2jax_process">$m$</span> (<span class="tex2jax_process">$n
+                                            \leq 100, m \leq 20\, 000$</span>) indicating the number of
+                                        courses and the number of calories Stan can eat in the first
+                                        hour, respectively. The next line contains <span
+                                            class="tex2jax_process">$n$</span> positive integers indicating the
+                                        number of calories for each course.
+                                    </p>
+
+                                    <h2>Output</h2>
+
+                                    <p>Display the maximum number of calories Stan can consume.</p>
+
+                                    <table class="sample" summary="sample data">
+                                        <tr>
+                                            <th>Sample Input 1</th>
+
+                                            <th>Sample Output 1</th>
+                                        </tr>
+
+                                        <tr>
+                                            <td>
+                                                <pre>
+5 900
+800 700 400 300 200
+</pre>
+                                            </td>
+
+                                            <td>
+                                                <pre>
+2243
+</pre>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <table class="sample" summary="sample data">
+                                        <tr>
+                                            <th>Sample Input 2</th>
+
+                                            <th>Sample Output 2</th>
+                                        </tr>
+
+                                        <tr>
+                                            <td>
+                                                <pre>
+5 900
+800 700 40 300 200
+</pre>
+                                            </td>
+
+                                            <td>
+                                                <pre>
+1900
+</pre>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+
+                    <div id="editor-container" class="book-page-container grow static-fixed-parent"
+                        data-problem-name="ingestion" data-submit-url="/problems/ingestion/submit"
+                        data-sourcelim="131072" data-may-submit="true"
+                        data-csrf-token="5383198350971507871363897782310813793187"
+                        data-current-tab="edit-and-submit-tab" data-default-tab="edit-and-submit-tab">
+                        <div class="tab static-fixed-content l-strip_list-flex">
+                            <div class="strip-item-plain problem-view-tab-nav-container">
+                                <nav class="tab-nav problem-view-tab-nav"
+                                    data-mobile-select-classes="is-hidden@md tab-select-js"
+                                    data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link"
+                                        class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit"
+                                        data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a
+                                        id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata"
+                                        data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link"
+                                        class="tab-nav-item tab-nav-js " title="My Submissions"
+                                        data-tab-id-to-open="submissions-tab">My Submissions</a></nav>
+                                <div class="tabs-close book-close-tabs">Hide <i
+                                        class="fas fa-chevron-right book-close-icon"></i></div>
+                            </div>
+                            <div id="edit-and-submit-tab" class="overflow-y-auto grow "
+                                data-tabs-container="#editor-container">
+                                <div id="editor-container-editor" class="editor-container-content is-hidden">
+                                    <div class="editor-top">
+                                        <div class="editor-top-header_items">
+                                            <div class="editor-top-pages editor-top-header_item">
+                                                <template id="editor-file_template">
+                                                    <div class="editor-top-input">
+                                                        <div role="textbox" contenteditable="true" spellcheck="false"
+                                                            class="editor-top-input-field" data-pageId="-1"></div>
+                                                        <i class="fas fa-times editor-top-input-remove"
+                                                            contenteditable="false"></i>
+                                                    </div>
+                                                </template>
+                                            </div>
+
+                                            <div class="editor-top-header-options editor-top-header_item">
+                                                <div class="editor-top-header-option">
+                                                    <select id="editor_languages_list" name="editor_languages_list"
+                                                        class="select2 editor-select2">
+                                                        <option value=""></option>
+
+                                                        <option data-defaultExtension="adb"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Ada">
+                                                            Ada
+                                                        </option>
+                                                        <option data-defaultExtension="alg" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Algol 60">
+                                                            Algol 60
+                                                        </option>
+                                                        <option data-defaultExtension="a68"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Algol 68">
+                                                            Algol 68
+                                                        </option>
+                                                        <option data-defaultExtension="apl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="APL">
+                                                            APL
+                                                        </option>
+                                                        <option data-defaultExtension="sh"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Bash">
+                                                            Bash
+                                                        </option>
+                                                        <option data-defaultExtension="b" data-entryPointName="Mainfile"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="BCPL">
+                                                            BCPL
+                                                        </option>
+                                                        <option data-defaultExtension="bqn"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="BQN">
+                                                            BQN
+                                                        </option>
+                                                        <option data-defaultExtension="c" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="C">
+                                                            C
+                                                        </option>
+                                                        <option data-defaultExtension="cs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="C#">
+                                                            C#
+                                                        </option>
+                                                        <option data-defaultExtension="cpp" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="C++">
+                                                            C++
+                                                        </option>
+                                                        <option data-defaultExtension="cob" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="COBOL">
+                                                            COBOL
+                                                        </option>
+                                                        <option data-defaultExtension="lisp"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Common Lisp">
+                                                            Common Lisp
+                                                        </option>
+                                                        <option data-defaultExtension="cr"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Crystal">
+                                                            Crystal
+                                                        </option>
+                                                        <option data-defaultExtension="d" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="D">
+                                                            D
+                                                        </option>
+                                                        <option data-defaultExtension="dart"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Dart">
+                                                            Dart
+                                                        </option>
+                                                        <option data-defaultExtension="ex"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Elixir">
+                                                            Elixir
+                                                        </option>
+                                                        <option data-defaultExtension="erl"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Erlang">
+                                                            Erlang
+                                                        </option>
+                                                        <option data-defaultExtension="fs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="F#">
+                                                            F#
+                                                        </option>
+                                                        <option data-defaultExtension="fth"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Forth">
+                                                            Forth
+                                                        </option>
+                                                        <option data-defaultExtension="f90" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Fortran">
+                                                            Fortran
+                                                        </option>
+                                                        <option data-defaultExtension="f" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Fortran 77">
+                                                            Fortran 77
+                                                        </option>
+                                                        <option data-defaultExtension="ss"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Gerbil">
+                                                            Gerbil
+                                                        </option>
+                                                        <option data-defaultExtension="go" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="Go">
+                                                            Go
+                                                        </option>
+                                                        <option data-defaultExtension="hs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Haskell">
+                                                            Haskell
+                                                        </option>
+                                                        <option data-defaultExtension="icn" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Icon">
+                                                            Icon
+                                                        </option>
+                                                        <option data-defaultExtension="java"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Java">
+                                                            Java
+                                                        </option>
+                                                        <option data-defaultExtension="js"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="JavaScript (Node.js)">
+                                                            JavaScript (Node.js)
+                                                        </option>
+                                                        <option data-defaultExtension="js"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion"
+                                                            value="JavaScript (SpiderMonkey)">
+                                                            JavaScript (SpiderMonkey)
+                                                        </option>
+                                                        <option data-defaultExtension="jl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Julia">
+                                                            Julia
+                                                        </option>
+                                                        <option data-defaultExtension="kt"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Kotlin">
+                                                            Kotlin
+                                                        </option>
+                                                        <option data-defaultExtension="lua"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Lua">
+                                                            Lua
+                                                        </option>
+                                                        <option data-defaultExtension="mod"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Modula-2">
+                                                            Modula-2
+                                                        </option>
+                                                        <option data-defaultExtension="nim"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Nim">
+                                                            Nim
+                                                        </option>
+                                                        <option data-defaultExtension="m" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Objective-C">
+                                                            Objective-C
+                                                        </option>
+                                                        <option data-defaultExtension="ml" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="OCaml">
+                                                            OCaml
+                                                        </option>
+                                                        <option data-defaultExtension="m" data-entryPointName="Mainfile"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Octave">
+                                                            Octave
+                                                        </option>
+                                                        <option data-defaultExtension="odin" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Odin">
+                                                            Odin
+                                                        </option>
+                                                        <option data-defaultExtension="pas"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Pascal">
+                                                            Pascal
+                                                        </option>
+                                                        <option data-defaultExtension="pl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Perl">
+                                                            Perl
+                                                        </option>
+                                                        <option data-defaultExtension="php"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="PHP">
+                                                            PHP
+                                                        </option>
+                                                        <option data-defaultExtension="pli" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="PL/I">
+                                                            PL/I
+                                                        </option>
+                                                        <option data-defaultExtension="pl" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Prolog">
+                                                            Prolog
+                                                        </option>
+                                                        <option data-defaultExtension="py"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Python 2">
+                                                            Python 2
+                                                        </option>
+                                                        <option data-defaultExtension="py"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Python 3">
+                                                            Python 3
+                                                        </option>
+                                                        <option data-defaultExtension="rkt"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Racket">
+                                                            Racket
+                                                        </option>
+                                                        <option data-defaultExtension="rb"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Ruby">
+                                                            Ruby
+                                                        </option>
+                                                        <option data-defaultExtension="rs"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Rust">
+                                                            Rust
+                                                        </option>
+                                                        <option data-defaultExtension="sim"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Simula 67">
+                                                            Simula 67
+                                                        </option>
+                                                        <option data-defaultExtension="st"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Smalltalk">
+                                                            Smalltalk
+                                                        </option>
+                                                        <option data-defaultExtension="sno"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="SNOBOL">
+                                                            SNOBOL
+                                                        </option>
+                                                        <option data-defaultExtension="swift" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Swift">
+                                                            Swift
+                                                        </option>
+                                                        <option data-defaultExtension="ts"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="TypeScript">
+                                                            TypeScript
+                                                        </option>
+                                                        <option data-defaultExtension="vb" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Visual Basic">
+                                                            Visual Basic
+                                                        </option>
+                                                        <option data-defaultExtension="zig"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Zig">
+                                                            Zig
+                                                        </option>
+
+                                                    </select>
+                                                </div>
+                                                <div class="editor-top-header-option">
+                                                    <button id="editor-add_page-button" class="editor-top-button">+
+                                                        New</button>
+                                                </div>
+                                                <div class="editor-top-header-option">
+                                                    <i class="fas fa-upload editor-top-icon editor-top-upload"><input
+                                                            type="file" class="editor-top-upload-input" multiple /></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="editor">//CODE GOES HERE</div>
+                                    <div class="editor-bottom">
+                                        <div id="mainclass-container" class="mainclass-container-content">
+                                            <label for="mainclass" class="mainclass-label">Mainclass:</label>
+                                            <input type="text" id="mainclass" class="mainclass-field">
+                                        </div>
+                                        <button id="submit_code_button"
+                                            class="button button-primary button-medium button-small ml-auto">Submit</button>
+                                    </div>
+                                    <div class="editor-drag_highlight is-hidden">
+                                        <i class="fas fa-upload editor-container-intro-icon"></i>
+                                        Upload file(s)
+                                    </div>
+                                </div>
+
+                                <div id="editor-container-intro" class="editor-container-content">
+                                    <div class="editor-container-intro-content">
+                                        <div class="editor-container-intro-half">
+                                            <div class="editor-container-intro-half-content">
+                                                <i class="fas fa-code editor-container-intro-icon"></i>
+                                                <p class="editor-container-intro-text">
+                                                    Select your programming language of choice and start writing your
+                                                    code. </p>
+                                                <div class="editor-container-intro-select">
+                                                    <select id="intro_language_select" name="intro_languages_list"
+                                                        class="select2 intro-select2"
+                                                        data-placeholder="Choose language">
+                                                        <option value=""></option>
+
+                                                        <option data-defaultExtension="adb"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Ada">
+                                                            Ada
+                                                        </option>
+                                                        <option data-defaultExtension="alg" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Algol 60">
+                                                            Algol 60
+                                                        </option>
+                                                        <option data-defaultExtension="a68"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Algol 68">
+                                                            Algol 68
+                                                        </option>
+                                                        <option data-defaultExtension="apl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="APL">
+                                                            APL
+                                                        </option>
+                                                        <option data-defaultExtension="sh"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Bash">
+                                                            Bash
+                                                        </option>
+                                                        <option data-defaultExtension="b" data-entryPointName="Mainfile"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="BCPL">
+                                                            BCPL
+                                                        </option>
+                                                        <option data-defaultExtension="bqn"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="BQN">
+                                                            BQN
+                                                        </option>
+                                                        <option data-defaultExtension="c" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="C">
+                                                            C
+                                                        </option>
+                                                        <option data-defaultExtension="cs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="C#">
+                                                            C#
+                                                        </option>
+                                                        <option data-defaultExtension="cpp" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="C++"
+                                                            selected>
+                                                            C++
+                                                        </option>
+                                                        <option data-defaultExtension="cob" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="COBOL">
+                                                            COBOL
+                                                        </option>
+                                                        <option data-defaultExtension="lisp"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Common Lisp">
+                                                            Common Lisp
+                                                        </option>
+                                                        <option data-defaultExtension="cr"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Crystal">
+                                                            Crystal
+                                                        </option>
+                                                        <option data-defaultExtension="d" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="D">
+                                                            D
+                                                        </option>
+                                                        <option data-defaultExtension="dart"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Dart">
+                                                            Dart
+                                                        </option>
+                                                        <option data-defaultExtension="ex"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Elixir">
+                                                            Elixir
+                                                        </option>
+                                                        <option data-defaultExtension="erl"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Erlang">
+                                                            Erlang
+                                                        </option>
+                                                        <option data-defaultExtension="fs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="F#">
+                                                            F#
+                                                        </option>
+                                                        <option data-defaultExtension="fth"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Forth">
+                                                            Forth
+                                                        </option>
+                                                        <option data-defaultExtension="f90" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Fortran">
+                                                            Fortran
+                                                        </option>
+                                                        <option data-defaultExtension="f" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Fortran 77">
+                                                            Fortran 77
+                                                        </option>
+                                                        <option data-defaultExtension="ss"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Gerbil">
+                                                            Gerbil
+                                                        </option>
+                                                        <option data-defaultExtension="go" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion" value="Go">
+                                                            Go
+                                                        </option>
+                                                        <option data-defaultExtension="hs" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Haskell">
+                                                            Haskell
+                                                        </option>
+                                                        <option data-defaultExtension="icn" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Icon">
+                                                            Icon
+                                                        </option>
+                                                        <option data-defaultExtension="java"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Java">
+                                                            Java
+                                                        </option>
+                                                        <option data-defaultExtension="js"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="JavaScript (Node.js)">
+                                                            JavaScript (Node.js)
+                                                        </option>
+                                                        <option data-defaultExtension="js"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion"
+                                                            value="JavaScript (SpiderMonkey)">
+                                                            JavaScript (SpiderMonkey)
+                                                        </option>
+                                                        <option data-defaultExtension="jl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Julia">
+                                                            Julia
+                                                        </option>
+                                                        <option data-defaultExtension="kt"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Kotlin">
+                                                            Kotlin
+                                                        </option>
+                                                        <option data-defaultExtension="lua"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Lua">
+                                                            Lua
+                                                        </option>
+                                                        <option data-defaultExtension="mod"
+                                                            data-entryPointName="Mainclass" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Modula-2">
+                                                            Modula-2
+                                                        </option>
+                                                        <option data-defaultExtension="nim"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Nim">
+                                                            Nim
+                                                        </option>
+                                                        <option data-defaultExtension="m" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Objective-C">
+                                                            Objective-C
+                                                        </option>
+                                                        <option data-defaultExtension="ml" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="OCaml">
+                                                            OCaml
+                                                        </option>
+                                                        <option data-defaultExtension="m" data-entryPointName="Mainfile"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Octave">
+                                                            Octave
+                                                        </option>
+                                                        <option data-defaultExtension="odin" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Odin">
+                                                            Odin
+                                                        </option>
+                                                        <option data-defaultExtension="pas"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Pascal">
+                                                            Pascal
+                                                        </option>
+                                                        <option data-defaultExtension="pl"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Perl">
+                                                            Perl
+                                                        </option>
+                                                        <option data-defaultExtension="php"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="PHP">
+                                                            PHP
+                                                        </option>
+                                                        <option data-defaultExtension="pli" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="PL/I">
+                                                            PL/I
+                                                        </option>
+                                                        <option data-defaultExtension="pl" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Prolog">
+                                                            Prolog
+                                                        </option>
+                                                        <option data-defaultExtension="py"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Python 2">
+                                                            Python 2
+                                                        </option>
+                                                        <option data-defaultExtension="py"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Python 3">
+                                                            Python 3
+                                                        </option>
+                                                        <option data-defaultExtension="rkt"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Racket">
+                                                            Racket
+                                                        </option>
+                                                        <option data-defaultExtension="rb"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Ruby">
+                                                            Ruby
+                                                        </option>
+                                                        <option data-defaultExtension="rs"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Rust">
+                                                            Rust
+                                                        </option>
+                                                        <option data-defaultExtension="sim"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Simula 67">
+                                                            Simula 67
+                                                        </option>
+                                                        <option data-defaultExtension="st"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Smalltalk">
+                                                            Smalltalk
+                                                        </option>
+                                                        <option data-defaultExtension="sno"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="SNOBOL">
+                                                            SNOBOL
+                                                        </option>
+                                                        <option data-defaultExtension="swift" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Swift">
+                                                            Swift
+                                                        </option>
+                                                        <option data-defaultExtension="ts"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="TypeScript">
+                                                            TypeScript
+                                                        </option>
+                                                        <option data-defaultExtension="vb" data-entryPointName="None"
+                                                            data-defaultCode="" data-defaultName="ingestion"
+                                                            value="Visual Basic">
+                                                            Visual Basic
+                                                        </option>
+                                                        <option data-defaultExtension="zig"
+                                                            data-entryPointName="Mainfile" data-defaultCode=""
+                                                            data-defaultName="ingestion" value="Zig">
+                                                            Zig
+                                                        </option>
+
+                                                    </select>
+                                                </div>
+                                                <button id="start_coding_button"
+                                                    class="button button-primary button-medium editor-container-intro-button">Start
+                                                    coding</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="editor-container-intro-half editor-container-intro-drop">
+                                            <div class="editor-container-intro-half-content">
+                                                <i class="fas fa-upload editor-container-intro-icon"></i>
+                                                <p class="editor-container-intro-text">
+                                                    You can also upload your files by drag &amp; drop here or by
+                                                    browsing your computer. </p>
+                                                <button id="upload_files_button"
+                                                    class="button button-primary button-medium upload_files_button editor-container-intro-button">
+                                                    <input type="file" class="upload_files_button-input" multiple />
+                                                    Upload files... </button>
+                                            </div>
+                                            <div class="editor-drag_highlight is-hidden">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="metadata-tab" class="is-hidden scrollable-container"
+                                data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                <div class="overflow-y-auto metadata-grid-container">
+                                    <div class="metadata-grid">
+                                        <div class="card my-0 gap-3 metadata-cpu-card"><i
+                                                class="fas fa-tachometer-alt text-3xl self-center"
+                                                style="color: #ced5e4;"></i>
+                                            <div class="flex flex-col gap-2 self-center"><span class="info_label">CPU
+                                                    Time limit</span><span class="text-lg font-bold text-blue-200">1
+                                                    second</span></div>
+                                        </div>
+                                        <div class="card my-0 gap-3 metadata-memmory-card"><i
+                                                class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i>
+                                            <div class="flex flex-col gap-2 self-center"><span class="info_label">Memory
+                                                    limit</span><span class="text-lg font-bold text-blue-200">1024
+                                                    MB</span></div>
+                                        </div>
+                                        <div class="card my-0 gap-3 metadata-difficulty-card"><span
+                                                class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">6.4</span>
+                                            <div class="flex flex-col gap-2 self-center"><span
+                                                    class="info_label">Difficulty</span><span
+                                                    class="text-lg font-bold text-blue-200">Hard</span></div>
+                                        </div>
+                                        <div class="card my-0 metadata-links-card">
+                                            <div class="flex flex-col gap-3"><span class="info_label">Links</span><a
+                                                    href="/problems/ingestion/statistics" class="flex gap-3"><i
+                                                        class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a>
+                                            </div>
+                                        </div>
+                                        <div class="card my-0 metadata-downloads-card">
+                                            <div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a
+                                                    href="/problems/ingestion/file/statement/samples.zip"
+                                                    class="flex gap-3" download="ingestion.zip" }><i
+                                                        class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample
+                                                    data files</a><a href="/problems/ingestion/statement-pdf"
+                                                    class="flex gap-3" download="ingestion.pdf" }><i
+                                                        class="fas fa-file-arrow-down text-blue-100 self-center"></i>Problem
+                                                    PDF</a></div>
+                                        </div>
+                                        <div class="card my-0 metadata-license-card">
+                                            <div class="flex flex-col gap-3"><span class="info_label">Source &amp;
+                                                    License</span><span class="flex flex-wrap gap-3"><i
+                                                        class="fas fa-feather-pointed text-gray-200 self-center"
+                                                        title="Author"></i><a href="/problem-authors/John%20Bonomo">John
+                                                        Bonomo</a></span><span class="flex gap-3"><a
+                                                        href="/problem-sources/2017%20ICPC%20East-Central%20NA%20Regional%20Contest">2017
+                                                        ICPC East-Central NA Regional Contest</a></span><span
+                                                    class="flex gap-3"><a rel="license"
+                                                        href="https://creativecommons.org/about/cc0"
+                                                        style="vertical-align: middle;"><img class="problem-license"
+                                                            alt="Creative Commons License (cc0)"
+                                                            src="https://licensebuttons.net/p/zero/1.0/80x15.png" /></a></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <section id="submissions-tab" class="scrollable-container is-hidden"
+                                data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+
+                                <div class="table-wrapper overflow-y-auto strip">
+
+
+
+
+
+                                    <table class="table2 report_grid-problems_table double-rows" id="submissions">
+                                        <thead>
+                                            <tr>
+                                                <th> </th>
+                                                <th>
+                                                    <div class="flex whitespace-nowrap"><a href="?order=score">Judgement
+                                                        </a>
+                                                        <span class="sort-indicator">
+                                                            <i class="fa fa-sort sort-directions"></i>
+                                                        </span>
+                                                    </div>
+                                                </th>
+                                                <th>Runtime</th>
+                                                <th>Language</th>
+                                                <th>Test cases</th>
+                                                <th> </th>
+                                            </tr>
+                                        </thead>
+
+
+
+
+                                        <tbody>
+                                            <tr data-submission-id="18367235">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">3/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/18367235"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 4/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="18341389">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">3/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/18341389"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 4/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="18341197">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">3/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/18341197"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 4/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="18341152">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">3/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/18341152"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 4/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="15441393">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">4/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/15441393"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 4/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 5/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="15441390">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.00&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">4/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/15441390"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 4/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 5/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                            <tr data-submission-id="15441386">
+                                                <td data-type="plagiarism" style="min-width:0px"></td>
+                                                <td data-type="status" style="min-width:160px">
+                                                    <div class="status is-status-rejected"><i
+                                                            class="fas fa-times status-icon is-rejected"></i><span>Wrong
+                                                            Answer</span></div>
+                                                </td>
+                                                <td data-type="cpu" style="min-width:80px">0.02&nbsp;s</td>
+                                                <td data-type="lang" style="min-width:110px">C++</td>
+                                                <td data-type="testcases" style="min-width:80px">
+                                                    <div class="horizontal_item">4/32</div>
+                                                </td>
+                                                <td data-type="actions" style="min-width:130px"><a
+                                                        href="/submissions/15441386"
+                                                        class="button button-basic button-tightsmall">View Details</a>
+                                                </td>
+                                            </tr>
+                                            <tr class="testcases-row">
+                                                <td></td>
+                                                <td colspan="5">
+                                                    <div class="status testcase testcase-row"><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 1/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 2/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 3/32: Accepted"></i><i
+                                                            class="fas fa-check status-icon is-accepted"
+                                                            title="Test case 4/32: Accepted"></i><i
+                                                            class="fas fa-times status-icon is-rejected"
+                                                            title="Test case 5/32: Wrong Answer"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i><i
+                                                            class="status-icon is-empty"
+                                                            title="Test case not checked"></i></div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                    <script nonce="0550d32fb0bf28b4d62a2329f3da6d56647870989e9c02da8eabc6024b47190f"
+                                        type="module"
+                                        src="/js/4b74d06a062e23d30aaff9923efb3934/modules/table.js"></script>
+                                </div>
+
+                                <div class="strip mt-2 py-2">
+                                    <a href="/users/kaelinwanghu?tab=submissions&amp;problem=ingestion"
+                                        class="flex self-center">
+                                        View All Submissions </a>
+                                </div>
+                            </section>
+
+                        </div>
+                    </div>
+                    <div id="bookmark-editor" class="book-bookmark is-hidden">
+                        <div class="book-bookmark-text" data-cy="editor-bookmark">
+                            Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext"
+                                data-intro-text="Intro"></span><i
+                                class="fas fa-chevron-right book-bookmark-text-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </main>
+
+
+
+
+
+        <footer class="l-footer ">
+            <span class="text-center text-sm divider-separated-list">
+                <a href="/info/contact">Contact</a>
+                <a href="https://status.kattis.com">System Status</a>
+                <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+                <a rel="" privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+            </span>
+        </footer>
+
+    </div>
+
+
+
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+    <script nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+    <script defer nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        src="https://status.kattis.com/embed/script.js"></script>
+    <script defer
+        src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+        integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+        nonce="f43c8d01bbc06c0e52e2679c1a65ac58a48cae28723a837a4c73b1dbb248d24f"
+        data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

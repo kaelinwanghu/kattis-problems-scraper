@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/lightup",
+  "ProblemTitle": "Light Up",
+  "ProblemSlug": "lightup",
+  "ProblemDescription": "Light Up is a pencil puzzle. Your job will not be to play Light Up, but simply to judge whether a player’s solution is correct. The game is played on a square grid. Some of the cells are blocked, and some of the blocked cells have a number from 0 to 4. The player must place light bulbs in open cells. Each light bulb can light all of the open cells above, below, left, and right (but not diagonally) until the light reaches the edge of the grid or a blocked cell. The player must place light bulbs so that: Every open cell is lit. No two light bulbs can shine on each other. Any blocked cell with a number in it must have exactly that number of light bulbs immediately adjacent above, below, left, or right. Diagonals do not count. The following is an example grid with its solution: Given a grid with light bulbs placed, determine whether it is, in fact, a solution. Note that if a grid has no open cells, and does not violate any other constraints, it is trivially solved. Input The first line of input contains a single integer n (1 \\le n \\le 30), which is the number of rows and columns in the grid. Each of the next n lines contains exactly n characters from the set {‘.’,‘X’,‘?’,‘0’,‘1’,‘2’,‘3’,‘4’}. This is the grid, with ‘.’ representing an open cell, ‘X’ representing a blocked cell, ‘?’ representing a light bulb, and the numbers ‘0’,‘1’,‘2’,‘3’,‘4’ representing a blocked cell with a constraint on the number of adjacent light bulbs. Output Output a single integer, which is 1 if the input is a valid solution, and 0 otherwise.",
+  "ProblemDescriptionHtml": "<p>Light Up is a pencil puzzle. Your job will not be to playLight Up, but simply to judge whether a player’s solution iscorrect.</p><p>The game is played on a square grid. Some of the cells areblocked, and some of the blocked cells have a number from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$4$</span>. The player must place light bulbsin open cells. Each light bulb can light all of the open cellsabove, below, left, and right (but not diagonally) until thelight reaches the edge of the grid or a blocked cell. Theplayer must place light bulbs so that:</p><ul class=\"itemize\"><li><p>Every open cell is lit.</p></li><li><p>No two light bulbs can shine on each other.</p></li><li><p>Any blocked cell with a number in it must have exactlythat number of light bulbs immediately adjacent above,below, left, or right. Diagonals do not count.</p></li></ul><p>The following is an example grid with its solution:</p><center><img src=\"/problems/lightup/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.65\\textwidth ]{lightup.jpg}\" style=\"width:65.00%\"></center><p>Given a grid with light bulbs placed, determine whether itis, in fact, a solution. Note that if a grid has no open cells,and does not violate any other constraints, it is triviallysolved.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 30$</span>), which is the numberof rows and columns in the grid.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains exactly <span class=\"tex2jax_process\">$n$</span>characters from the set {‘<tt class=\"ttfamily\">.</tt>’,‘<tt class=\"ttfamily\">X</tt>’,‘<tt class=\"ttfamily\">?</tt>’,‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">1</tt>’,‘<tt class=\"ttfamily\">2</tt>’,‘<tt class=\"ttfamily\">3</tt>’,‘<tt class=\"ttfamily\">4</tt>’}. This is thegrid, with ‘<tt class=\"ttfamily\">.</tt>’ representing an opencell, ‘<tt class=\"ttfamily\">X</tt>’ representing a blockedcell, ‘<tt class=\"ttfamily\">?</tt>’ representing a light bulb,and the numbers ‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">1</tt>’,‘<tt class=\"ttfamily\">2</tt>’,‘<tt class=\"ttfamily\">3</tt>’,‘<tt class=\"ttfamily\">4</tt>’ representing ablocked cell with a constraint on the number of adjacent lightbulbs.</p><h2>Output</h2><p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the input is a valid solution,and <span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 30$</span>), which is the numberof rows and columns in the grid.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains exactly <span class=\"tex2jax_process\">$n$</span>characters from the set {‘<tt class=\"ttfamily\">.</tt>’,‘<tt class=\"ttfamily\">X</tt>’,‘<tt class=\"ttfamily\">?</tt>’,‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">1</tt>’,‘<tt class=\"ttfamily\">2</tt>’,‘<tt class=\"ttfamily\">3</tt>’,‘<tt class=\"ttfamily\">4</tt>’}. This is thegrid, with ‘<tt class=\"ttfamily\">.</tt>’ representing an opencell, ‘<tt class=\"ttfamily\">X</tt>’ representing a blockedcell, ‘<tt class=\"ttfamily\">?</tt>’ representing a light bulb,and the numbers ‘<tt class=\"ttfamily\">0</tt>’,‘<tt class=\"ttfamily\">1</tt>’,‘<tt class=\"ttfamily\">2</tt>’,‘<tt class=\"ttfamily\">3</tt>’,‘<tt class=\"ttfamily\">4</tt>’ representing ablocked cell with a constraint on the number of adjacent lightbulbs.</p>",
+    "text": "The first line of input contains a single integer n (1 \\le n \\le 30), which is the number of rows and columns in the grid. Each of the next n lines contains exactly n characters from the set {‘.’,‘X’,‘?’,‘0’,‘1’,‘2’,‘3’,‘4’}. This is the grid, with ‘.’ representing an open cell, ‘X’ representing a blocked cell, ‘?’ representing a light bulb, and the numbers ‘0’,‘1’,‘2’,‘3’,‘4’ representing a blocked cell with a constraint on the number of adjacent light bulbs."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the input is a valid solution,and <span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+    "text": "Output a single integer, which is 1 if the input is a valid solution, and 0 otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n.?.0..?\n..X.1?.\n.X.?.2.\n.....?.\n?3?..2.\n.?3.X?.\n..?X?..",
+      "output": "1"
+    },
+    {
+      "input": "7\n.?.0..?\n..X.1?.\n.X...2.\n.....?.\n?3?..2.\n.?3.X?.\n..?X?..",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "David Van Brackle"
+    ],
+    "source": "2024 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "279",
+    "fullSolves": "838",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

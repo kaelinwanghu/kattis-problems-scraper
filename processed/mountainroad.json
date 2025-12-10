@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/mountainroad",
+  "ProblemTitle": "Mountain Road",
+  "ProblemSlug": "mountainroad",
+  "ProblemDescription": "In the Franconian Switzerland, there is a narrow mountain road. With only a single lane, this is a bottleneck for two-way traffic. Your job is to schedule incoming cars at both ends so that the last car leaves the road as early as possible. Each car is specified by three values: the direction in which it is going, the arrival time at the corresponding beginning of the road, and the driving time this car needs to get through, provided it is not slowed down by other cars in front. Cars cannot overtake each other on the mountain road, and reordering cars in the queues at the ends of the road is not allowed. For safety reasons, two successive cars going in the same direction may not pass any point of the road within less than 10 seconds. This ensures that the second car will not crash into the first car if the latter brakes hard. However, if another car passes in the other direction in between, it will be clear that the road is empty, so in this case, this rule does not apply. Input The first line of the input consists of a single integer c (1 <= c <= 50), the number of test cases. Then follow the test cases, each beginning with a single line consisting of an integer n $(1 <= n <= 200)$, the number of cars you are to consider in this test case. The remainder of each test case consists of n lines, one line per car, starting with a single upper case letter (“A” or “B”), giving the direction in which the car is going. Then follow, on the same line, two integers t $(0 <= t <= 100\\, 000) and d (1 <= d <= 100\\, 000)$, giving the arrival time at the beginning of the road and the minimum travel time, respectively, both in seconds. Within a test case, the cars are given in order of increasing arrival time, and no two cars will arrive at the same time. Output For each test case, print a single line consisting of the point in time (in seconds) the last car leaves the road when the cars are scheduled optimally.",
+  "ProblemDescriptionHtml": "<p>In the Franconian Switzerland, there is a narrow mountainroad. With only a single lane, this is a bottleneck for two-waytraffic. Your job is to schedule incoming cars at both ends sothat the last car leaves the road as early as possible.</p><p>Each car is specified by three values: the direction inwhich it is going, the arrival time at the correspondingbeginning of the road, and the driving time this car needs toget through, provided it is not slowed down by other cars infront. Cars cannot overtake each other on the mountain road,and reordering cars in the queues at the ends of the road isnot allowed.</p><p>For safety reasons, two successive cars going in the samedirection may not pass any point of the road within less than10 seconds. This ensures that the second car will not crashinto the first car if the latter brakes hard. However, ifanother car passes in the other direction in between, it willbe clear that the road is empty, so in this case, this ruledoes not apply.</p><h2>Input</h2><p>The first line of the input consists of a single integer<span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$(1 \\leq c \\leq 50)$</span>, the number oftest cases.</p><p>Then follow the test cases, each beginning with a singleline consisting of an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\leq n \\leq 200)$</span>, the number of cars you are toconsider in this test case. The remainder of each test caseconsists of <span class=\"tex2jax_process\">$n$</span> lines, oneline per car, starting with a single upper case letter(“<tt class=\"ttfamily\">A</tt>” or “<tt class=\"ttfamily\">B</tt>”), giving the direction in which the car isgoing. Then follow, on the same line, two integers <span class=\"tex2jax_process\">$t$</span> <span class=\"tex2jax_process\">$(0\\leq t \\leq 100\\, 000)$</span> and <span class=\"tex2jax_process\">$d$</span> <span class=\"tex2jax_process\">$(1\\leq d \\leq 100\\, 000)$</span>, giving the arrival time at thebeginning of the road and the minimum travel time,respectively, both in seconds.</p><p>Within a test case, the cars are given in order ofincreasing arrival time, and no two cars will arrive at thesame time.</p><h2>Output</h2><p>For each test case, print a single line consisting of thepoint in time (in seconds) the last car leaves the road whenthe cars are scheduled optimally.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input consists of a single integer<span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$(1 \\leq c \\leq 50)$</span>, the number oftest cases.</p><p>Then follow the test cases, each beginning with a singleline consisting of an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\leq n \\leq 200)$</span>, the number of cars you are toconsider in this test case. The remainder of each test caseconsists of <span class=\"tex2jax_process\">$n$</span> lines, oneline per car, starting with a single upper case letter(“<tt class=\"ttfamily\">A</tt>” or “<tt class=\"ttfamily\">B</tt>”), giving the direction in which the car isgoing. Then follow, on the same line, two integers <span class=\"tex2jax_process\">$t$</span> <span class=\"tex2jax_process\">$(0\\leq t \\leq 100\\, 000)$</span> and <span class=\"tex2jax_process\">$d$</span> <span class=\"tex2jax_process\">$(1\\leq d \\leq 100\\, 000)$</span>, giving the arrival time at thebeginning of the road and the minimum travel time,respectively, both in seconds.</p><p>Within a test case, the cars are given in order ofincreasing arrival time, and no two cars will arrive at thesame time.</p>",
+    "text": "The first line of the input consists of a single integer c (1 <= c <= 50), the number of test cases. Then follow the test cases, each beginning with a single line consisting of an integer n $(1 <= n <= 200)$, the number of cars you are to consider in this test case. The remainder of each test case consists of n lines, one line per car, starting with a single upper case letter (“A” or “B”), giving the direction in which the car is going. Then follow, on the same line, two integers t $(0 <= t <= 100\\, 000) and d (1 <= d <= 100\\, 000)$, giving the arrival time at the beginning of the road and the minimum travel time, respectively, both in seconds. Within a test case, the cars are given in order of increasing arrival time, and no two cars will arrive at the same time."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print a single line consisting of thepoint in time (in seconds) the last car leaves the road whenthe cars are scheduled optimally.</p>",
+    "text": "For each test case, print a single line consisting of the point in time (in seconds) the last car leaves the road when the cars are scheduled optimally."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4\nA 0 60\nB 19 10\nB 80 20\nA 85 100\n4\nA 0 100\nB 50 100\nA 100 1\nA 170 100",
+      "output": "200\n270"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arne Alex"
+    ],
+    "source": "Northwestern Europe Contest (NWERC) 2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "898",
+    "fullSolves": "36",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

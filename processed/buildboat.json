@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/buildboat",
+  "ProblemTitle": "Build a Boat",
+  "ProblemSlug": "buildboat",
+  "ProblemDescription": "An oft-forgotten part of a well-rounded software engineer’s training is those long but vital months spent learning the art of shipwrighting. Modern boats, as we know, are superbly safe, to the point that they are nigh unsinkable. Even in a head-on collision the ship can be saved by a system of bulkheads, reinforced vertical sections inside the structure designed to prevent ingressed water from spreading to other sections. A splendid new ship of the line has had a team of talented artists hard at work reticulating the finest splines for use in this vessel. However, not being concerned with such details, they have left out the placements of the bulkheads as an exercise for their readers. This is where you can help. First, we need to find how many bulkheads we can fit in the ship. Second, the exact placements of the bulkheads need to be found. Input One line containing an integer C (10 \\le C \\le 10^9), the minimum area of a bulkhead section. One line containing an integer N (3 \\le N \\le 10^5), the number of vertices in the artists’ design for the boat. N unique lines, each containing two integers: x and y (-10^5 \\le x, y \\le 10^5), the coordinates of the vertices from the hull in counter-clockwise winding order. The shape of the boat never doubles back on itself horizontally; that is to say, if a vertical line is drawn through the cross-section, no matter where, it will always pass through the boat exactly once—never twice—however it may run along one or more edges. It is guaranteed that it is always possible to fit at least one bulkhead section into the ship. Output One line containing one integer, M: the maximum number of bulkhead sections that can be created. It is guaranteed that M is between 1 and 100. M-1 lines, each containing one real number: the X-coordinate of the placement of a bulkhead such that the sections defined by it have equal area to all the others. Bulkhead placements must be given in increasing order of X. All output must be accurate to an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>An oft-forgotten part of a well-rounded software engineer’straining is those long but vital months spent learning the artof shipwrighting.</p><p>Modern boats, as we know, are superbly safe, to the pointthat they are nigh unsinkable. Even in a head-on collision theship can be saved by a system of <em>bulkheads</em>, reinforcedvertical sections inside the structure designed to preventingressed water from spreading to other sections.</p><p>A splendid new ship of the line has had a team of talentedartists hard at work reticulating the finest splines for use inthis vessel. However, not being concerned with such details,they have left out the placements of the bulkheads as anexercise for their readers.</p><p>This is where you can help. First, we need to find how manybulkheads we can fit in the ship. Second, the exact placementsof the bulkheads need to be found.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$10 \\le C \\le 10^9$</span>), the minimumarea of a bulkhead section.</p></li><li><p>One line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3 \\le N \\le 10^5$</span>), the number ofvertices in the artists’ design for the boat.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> unique lines,each containing two integers: <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-10^5 \\le x, y \\le 10^5$</span>), thecoordinates of the vertices from the hull incounter-clockwise winding order.</p></li></ul><p>The shape of the boat never doubles back on itselfhorizontally; that is to say, if a vertical line is drawnthrough the cross-section, no matter where, it will always passthrough the boat exactly once—never twice—however it may runalong one or more edges.</p><p>It is guaranteed that it is always possible to fit at leastone bulkhead section into the ship.</p><h2>Output</h2><ul class=\"itemize\"><li><p>One line containing one integer, <span class=\"tex2jax_process\">$M$</span>: the maximum number ofbulkhead sections that can be created. It is guaranteedthat <span class=\"tex2jax_process\">$M$</span> is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$M-1$</span> lines, eachcontaining one real number: the <span class=\"tex2jax_process\">$X$</span>-coordinate of the placement ofa bulkhead such that the sections defined by it have equalarea to all the others. Bulkhead placements must be givenin increasing order of <span class=\"tex2jax_process\">$X$</span>.</p></li></ul><p>All output must be accurate to an absolute or relative errorof at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$10 \\le C \\le 10^9$</span>), the minimumarea of a bulkhead section.</p></li><li><p>One line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3 \\le N \\le 10^5$</span>), the number ofvertices in the artists’ design for the boat.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> unique lines,each containing two integers: <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-10^5 \\le x, y \\le 10^5$</span>), thecoordinates of the vertices from the hull incounter-clockwise winding order.</p></li></ul><p>The shape of the boat never doubles back on itselfhorizontally; that is to say, if a vertical line is drawnthrough the cross-section, no matter where, it will always passthrough the boat exactly once—never twice—however it may runalong one or more edges.</p><p>It is guaranteed that it is always possible to fit at leastone bulkhead section into the ship.</p>",
+    "text": "One line containing an integer C (10 \\le C \\le 10^9), the minimum area of a bulkhead section. One line containing an integer N (3 \\le N \\le 10^5), the number of vertices in the artists’ design for the boat. N unique lines, each containing two integers: x and y (-10^5 \\le x, y \\le 10^5), the coordinates of the vertices from the hull in counter-clockwise winding order. The shape of the boat never doubles back on itself horizontally; that is to say, if a vertical line is drawn through the cross-section, no matter where, it will always pass through the boat exactly once—never twice—however it may run along one or more edges. It is guaranteed that it is always possible to fit at least one bulkhead section into the ship."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing one integer, <span class=\"tex2jax_process\">$M$</span>: the maximum number ofbulkhead sections that can be created. It is guaranteedthat <span class=\"tex2jax_process\">$M$</span> is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$M-1$</span> lines, eachcontaining one real number: the <span class=\"tex2jax_process\">$X$</span>-coordinate of the placement ofa bulkhead such that the sections defined by it have equalarea to all the others. Bulkhead placements must be givenin increasing order of <span class=\"tex2jax_process\">$X$</span>.</p></li></ul><p>All output must be accurate to an absolute or relative errorof at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "One line containing one integer, M: the maximum number of bulkhead sections that can be created. It is guaranteed that M is between 1 and 100. M-1 lines, each containing one real number: the X-coordinate of the placement of a bulkhead such that the sections defined by it have equal area to all the others. Bulkhead placements must be given in increasing order of X. All output must be accurate to an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "50\n4\n110 10\n80 10\n80 0\n110 0",
+      "output": "6\n85\n90\n95\n100\n105"
+    },
+    {
+      "input": "24\n3\n10 10\n30 10\n20 20",
+      "output": "4\n17.071067\n20\n22.928932"
+    },
+    {
+      "input": "1280\n10\n100 120\n97 50\n94 99\n74 97\n50 87\n29 71\n13 50\n3 26\n0 0\n100 0",
+      "output": "6\n27.5015466\n44.3204382\n59.0041321\n72.7008423\n85.8494453"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Lee"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1226",
+    "fullSolves": "44",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

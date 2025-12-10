@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/oneblocktetris",
+  "ProblemTitle": "One Block Tetris",
+  "ProblemSlug": "oneblocktetris",
+  "ProblemDescription": "Tom has one job: rolling barrels. More specifically, Tom has to allocate barrels of rum according to a list into the ship storage, which is w-barrels wide and h-barrels long. The list is a sequence of integers between 0 and w-1, where each integer represents the column where a barrel should go. When Tom places a barrel in storage, he always puts it in the lowest empty row of that column. Additionally, every time Tom fills up a row, the crew celebrates by opening and drinking all the barrels in that row from storage—removing them in the process—and rolling all remaining barrels down. Tom has to try to follow the list in order. However, if a column is filled, Tom can set the barrel aside, putting it at the back of the list so that he can hopefully fill out rows to make more room. Tom cannot change the column a barrel is placed in because each column must only store rum of a particular kind, and his crew refuses to open up the barrels if a row is not completely filled. For example, with a $3 * 3 storage, and Tom follows the list: 0, 0, 0, 0, 1, 2$. Tom would not be able to put the fourth barrel in as column 0 is filled. Thus, he has to put it aside, changing the remaining barrels from 0, 1, 2 to 1, 2, 0. After placing barrels 1 and 2, the bottom row is emptied out by the crew, and Tom can place the final barrel. Tom only sets aside a barrel when it cannot fit inside the storage. Input The first line contains three integers 1 <= w <= 1000, 1 <= h <= 1000, 0 <= n <= 100000. Each of the next N lines contains where a barrel should go according to the list (an integer 0 <= A_ i < W). Output Output the number of times Tom has to set aside a barrel, or -1 if it is impossible to finish the list.",
+  "ProblemDescriptionHtml": "<p>Tom has one job: rolling barrels. More specifically, Tom hasto allocate barrels of rum according to a list into the shipstorage, which is <span class=\"tex2jax_process\">$w$</span>-barrels wide and <span class=\"tex2jax_process\">$h$</span>-barrels long. The list is asequence of integers between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$w-1$</span>, where each integer representsthe column where a barrel should go. When Tom places a barrelin storage, he always puts it in the lowest empty row of thatcolumn.</p><p>Additionally, every time Tom fills up a row, the crewcelebrates by opening and drinking all the barrels in that rowfrom storage—removing them in the process—and rolling allremaining barrels down.</p><p>Tom has to try to follow the list in order. However, if acolumn is filled, Tom can set the barrel aside, putting it atthe back of the list so that he can hopefully fill out rows tomake more room.</p><p>Tom cannot change the column a barrel is placed in becauseeach column must only store rum of a particular kind, and hiscrew refuses to open up the barrels if a row is not completelyfilled.</p><p>For example, with a <span class=\"tex2jax_process\">$3 \\times3$</span> storage, and Tom follows the list: <span class=\"tex2jax_process\">$0, 0, 0, 0, 1, 2$</span>. Tom would not beable to put the fourth barrel in as column <span class=\"tex2jax_process\">$0$</span> is filled. Thus, he has to put itaside, changing the remaining barrels from <span class=\"tex2jax_process\">$0, 1, 2$</span> to <span class=\"tex2jax_process\">$1, 2, 0$</span>. After placing barrels<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2$</span>, the bottom row is emptied out bythe crew, and Tom can place the final barrel.</p><p>Tom only sets aside a barrel when it cannot fit inside thestorage.</p><h2>Input</h2><p>The first line contains three integers <span class=\"tex2jax_process\">$1 \\leq w \\leq 1000$</span>, <span class=\"tex2jax_process\">$1 \\leq h \\leq 1000$</span>, <span class=\"tex2jax_process\">$0 \\leq n \\leq 100000$</span>. Each of thenext <span class=\"tex2jax_process\">$N$</span> lines containswhere a barrel should go according to the list (an integer<span class=\"tex2jax_process\">$0 \\leq A_ i &lt; W$</span>).</p><h2>Output</h2><p>Output the number of times Tom has to set aside a barrel, or<span class=\"tex2jax_process\">$-1$</span> if it is impossibleto finish the list.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three integers <span class=\"tex2jax_process\">$1 \\leq w \\leq 1000$</span>, <span class=\"tex2jax_process\">$1 \\leq h \\leq 1000$</span>, <span class=\"tex2jax_process\">$0 \\leq n \\leq 100000$</span>. Each of thenext <span class=\"tex2jax_process\">$N$</span> lines containswhere a barrel should go according to the list (an integer<span class=\"tex2jax_process\">$0 \\leq A_ i &lt; W$</span>).</p>",
+    "text": "The first line contains three integers 1 <= w <= 1000, 1 <= h <= 1000, 0 <= n <= 100000. Each of the next N lines contains where a barrel should go according to the list (an integer 0 <= A_ i < W)."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of times Tom has to set aside a barrel, or<span class=\"tex2jax_process\">$-1$</span> if it is impossibleto finish the list.</p>",
+    "text": "Output the number of times Tom has to set aside a barrel, or -1 if it is impossible to finish the list."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 6\n0\n0\n0\n0\n1\n2",
+      "output": "1"
+    },
+    {
+      "input": "1 1 0",
+      "output": "0"
+    },
+    {
+      "input": "1 2 3\n0\n0\n0",
+      "output": "0"
+    },
+    {
+      "input": "2 2 3\n0\n0\n0",
+      "output": "-1"
+    },
+    {
+      "input": "3 1 6\n0\n0\n1\n1\n2\n2",
+      "output": "2"
+    },
+    {
+      "input": "3 1 7\n0\n1\n0\n1\n2\n0\n2",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Tung Nguyen"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "554",
+    "fullSolves": "25",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

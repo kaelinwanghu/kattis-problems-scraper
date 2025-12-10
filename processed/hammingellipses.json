@@ -1,0 +1,52 @@
+{
+  "URL": "https://open.kattis.com/problems/hammingellipses",
+  "ProblemTitle": "Hamming Ellipses",
+  "ProblemSlug": "hammingellipses",
+  "ProblemDescription": "In geometry, ellipses are defined by two focal points f_1, f_2 and a length D. The ellipse consists of all points p such that $\\mathop {\\mathrm{distance}}(f_1, p) + \\mathop {\\mathrm{distance}}(f_2, p) = D$. When one normally thinks of ellipses, it is in the context of the Euclidean 2D plane, with the Euclidean distance as a distance measure. This problem explores a different kind of ellipse. The space we will work in is the space of words of length n using an alphabet of q different symbols, often denoted as F_ q^ n. As you can probably see, for given values of q and n, there are q^ n different words (points) in the space F_ q^ n. For a distance measure, we use the Hamming distance. The Hamming distance between two words x, y \\in F_ q^ n is simply the number of positions where the symbols that make up the words x and y differ. For example, the Hamming distance between words 01201 and 21210 is 3 because there are 3 positions where the words have different symbols. The Hamming distance between any two words in F_ q^ n will always be an integer between 0 and n, inclusive. Within the space $F_ q^ n$, we now define the Hamming ellipse as the set of all points p such that $\\mathop {\\mathrm{hammingdistance}}(f_1, p) + \\mathop {\\mathrm{hammingdistance}}(f_2, p) = D$. Given values q and n, focal points f_1 and f_2 and distance D, we ask you to determine the number of points $p \\in F_ q^ n$ that lie on this Hamming ellipse. Input The first line contains three integers q ($2 \\le q \\le 10), n$ (1 \\le n \\le 100) and D (1 \\le D \\le 2 n). The second and third lines specify the two focal points f_1 and f_2, each formatted as a string of length n using digits $\\{ 0, 1 \\ldots q - 1\\} $. Output Output one line containing a single integer, denoting the number of points on the ellipse. The input is chosen such that the answer is less than 2^{63}.",
+  "ProblemDescriptionHtml": "<p>In geometry, ellipses are defined by two focal points<span class=\"tex2jax_process\">$f_1, f_2$</span> and a length<span class=\"tex2jax_process\">$D$</span>. The ellipse consistsof all points <span class=\"tex2jax_process\">$p$</span> suchthat <span class=\"tex2jax_process\">$\\mathop{\\mathrm{distance}}(f_1, p) + \\mathop {\\mathrm{distance}}(f_2,p) = D$</span>.</p><p>When one normally thinks of ellipses, it is in the contextof the Euclidean 2D plane, with the Euclidean distance as adistance measure.</p><p>This problem explores a different kind of ellipse. The spacewe will work in is the space of words of length <span class=\"tex2jax_process\">$n$</span> using an alphabet of <span class=\"tex2jax_process\">$q$</span> different symbols, often denotedas <span class=\"tex2jax_process\">$F_ q^ n$</span>. As you canprobably see, for given values of <span class=\"tex2jax_process\">$q$</span> and <span class=\"tex2jax_process\">$n$</span>, there are <span class=\"tex2jax_process\">$q^ n$</span> different words (points) in thespace <span class=\"tex2jax_process\">$F_ q^ n$</span>.</p><p>For a distance measure, we use the <em>Hammingdistance</em>. The Hamming distance between two words<span class=\"tex2jax_process\">$x, y \\in F_ q^ n$</span> issimply the number of positions where the symbols that make upthe words <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> differ. For example,the Hamming distance between words <tt class=\"ttfamily\">01201</tt> and <tt class=\"ttfamily\">21210</tt> is 3because there are 3 positions where the words have differentsymbols. The Hamming distance between any two words in<span class=\"tex2jax_process\">$F_ q^ n$</span> will always bean integer between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$n$</span>, inclusive.</p><p>Within the space <span class=\"tex2jax_process\">$F_ q^n$</span>, we now define the <em>Hamming ellipse</em> as theset of all points <span class=\"tex2jax_process\">$p$</span> suchthat <span class=\"tex2jax_process\">$\\mathop{\\mathrm{hammingdistance}}(f_1, p) + \\mathop{\\mathrm{hammingdistance}}(f_2, p) = D$</span>. Given values<span class=\"tex2jax_process\">$q$</span> and <span class=\"tex2jax_process\">$n$</span>, focal points <span class=\"tex2jax_process\">$f_1$</span> and <span class=\"tex2jax_process\">$f_2$</span> and distance <span class=\"tex2jax_process\">$D$</span>, we ask you to determine thenumber of points <span class=\"tex2jax_process\">$p \\in F_ q^n$</span> that lie on this Hamming ellipse.</p><h2>Input</h2><p>The first line contains three integers <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$2\\le q \\le 10$</span>), <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) and<span class=\"tex2jax_process\">$D$</span> (<span class=\"tex2jax_process\">$1 \\le D \\le 2 n$</span>).</p><p>The second and third lines specify the two focal points<span class=\"tex2jax_process\">$f_1$</span> and <span class=\"tex2jax_process\">$f_2$</span>, each formatted as a string oflength <span class=\"tex2jax_process\">$n$</span> using digits<span class=\"tex2jax_process\">$\\{ 0, 1 \\ldots q - 1\\}$</span>.</p><h2>Output</h2><p>Output one line containing a single integer, denoting thenumber of points on the ellipse.</p><p>The input is chosen such that the answer is less than<span class=\"tex2jax_process\">$2^{63}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three integers <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$2\\le q \\le 10$</span>), <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) and<span class=\"tex2jax_process\">$D$</span> (<span class=\"tex2jax_process\">$1 \\le D \\le 2 n$</span>).</p><p>The second and third lines specify the two focal points<span class=\"tex2jax_process\">$f_1$</span> and <span class=\"tex2jax_process\">$f_2$</span>, each formatted as a string oflength <span class=\"tex2jax_process\">$n$</span> using digits<span class=\"tex2jax_process\">$\\{ 0, 1 \\ldots q - 1\\}$</span>.</p>",
+    "text": "The first line contains three integers q ($2 \\le q \\le 10), n$ (1 \\le n \\le 100) and D (1 \\le D \\le 2 n). The second and third lines specify the two focal points f_1 and f_2, each formatted as a string of length n using digits $\\{ 0, 1 \\ldots q - 1\\} $."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing a single integer, denoting thenumber of points on the ellipse.</p><p>The input is chosen such that the answer is less than<span class=\"tex2jax_process\">$2^{63}$</span>.</p>",
+    "text": "Output one line containing a single integer, denoting the number of points on the ellipse. The input is chosen such that the answer is less than 2^{63}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5 9\n01201\n21210",
+      "output": "24"
+    },
+    {
+      "input": "4 6 5\n123031\n231222",
+      "output": "0"
+    },
+    {
+      "input": "2 32 32\n01010101010101010101010101010101\n01010101010101010101010101010101",
+      "output": "601080390"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Sidney Cadot",
+      "Joris van Rantwijk",
+      "Mathijs de Weerdt"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "135",
+    "fullSolves": "305",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

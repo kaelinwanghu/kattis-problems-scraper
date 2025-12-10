@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/chemicalequations",
+  "ProblemTitle": "Chemical Equations",
+  "ProblemSlug": "chemicalequations",
+  "ProblemDescription": "Bob is a master chemist and he has a list of N different chemical equations that detail how to create specific compounds. Each chemical equation consists of a compound and R reactants with associated quantities that can be used to make the compound. A “base compound” is defined as a reactant that cannot be further reduced into other reactants according to the list of chemical equations. Given this list of chemical equations and a compound that is in the list of chemical equations (possibly only as a reactant), output an alphabetized list of base compounds and quantities that can be used to form the given compound. Note that the chemical equation that forms the given compound will not necessarily contain only base compounds. You are guaranteed that the list of chemical equations will not form a cycle, meaning that there exists no compound that can be used to make its constituent reactants. Additionally, there will be at most one equation detailing how to create a compound for each compound, so there will be a single unique answer. It is guaranteed that final quantities in your answer will fit into a 32-bit signed integer. Input The first line contains a single integer N such that 1 <= N <= 50. Next will follow N chemical equations. Each chemical equation starts with a line that gives the name of the compound as a string followed by an integer, R, with 1 <= R <= 10, indicating that R reactants are used to make the compound. The next R lines of the chemical equation each consist of an integer $q_ i$ (the quantity of the component reactant needed to make the compound), with $1 <= q_ i <= 3$, and the name of the component reactant given as a string. The final line of the input will contain a compound name that was previously in the list of chemical equations. You will output all the base compounds that are needed to form this compound. Output Given that you can form the desired compound with B base compounds, output B lines sorted alphabetically, with the ith line containing the ith base compound’s name and the quantity of that base compound needed to form the given compound.",
+  "ProblemDescriptionHtml": "<p>Bob is a master chemist and he has a list of <span class=\"tex2jax_process\">$N$</span> different chemical equations thatdetail how to create specific compounds. Each chemical equationconsists of a compound and <span class=\"tex2jax_process\">$R$</span> reactants with associatedquantities that can be used to make the compound. A “basecompound” is defined as a reactant that cannot be furtherreduced into other reactants according to the list of chemicalequations. Given this list of chemical equations and a compoundthat is in the list of chemical equations (possibly only as areactant), output an alphabetized list of <b class=\"bfseries\">base compounds</b> and quantities that can be usedto form the given compound. Note that the chemical equationthat forms the given compound will not necessarily contain onlybase compounds. You are guaranteed that the list of chemicalequations will not form a cycle, meaning that there exists nocompound that can be used to make its constituent reactants.Additionally, there will be at most one equation detailing howto create a compound for each compound, so there will be asingle unique answer.</p><p><b class=\"bfseries\">It is guaranteed that final quantitiesin your answer will fit into a 32-bit signed integer.</b></p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span> such that <span class=\"tex2jax_process\">$1 \\leq N \\leq 50$</span>. Next will follow<span class=\"tex2jax_process\">$N$</span> chemicalequations.</p><p>Each chemical equation starts with a line that gives thename of the compound as a string followed by an integer,<span class=\"tex2jax_process\">$R$</span>, with <span class=\"tex2jax_process\">$1 \\leq R \\leq 10$</span>, indicating that<span class=\"tex2jax_process\">$R$</span> reactants are used tomake the compound. The next <span class=\"tex2jax_process\">$R$</span> lines of the chemical equationeach consist of an integer <span class=\"tex2jax_process\">$q_i$</span> (the quantity of the component reactant needed tomake the compound), with <span class=\"tex2jax_process\">$1 \\leqq_ i \\leq 3$</span>, and the name of the component reactantgiven as a string.</p><p>The final line of the input will contain a compound namethat was previously in the list of chemical equations. You willoutput all the base compounds that are needed to form thiscompound.</p><h2>Output</h2><p>Given that you can form the desired compound with<span class=\"tex2jax_process\">$B$</span> base compounds, output<span class=\"tex2jax_process\">$B$</span> lines sortedalphabetically, with the <span class=\"tex2jax_process\">$i$</span>th line containing the <span class=\"tex2jax_process\">$i$</span>th base compound’s name and thequantity of that base compound needed to form the givencompound.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span> such that <span class=\"tex2jax_process\">$1 \\leq N \\leq 50$</span>. Next will follow<span class=\"tex2jax_process\">$N$</span> chemicalequations.</p><p>Each chemical equation starts with a line that gives thename of the compound as a string followed by an integer,<span class=\"tex2jax_process\">$R$</span>, with <span class=\"tex2jax_process\">$1 \\leq R \\leq 10$</span>, indicating that<span class=\"tex2jax_process\">$R$</span> reactants are used tomake the compound. The next <span class=\"tex2jax_process\">$R$</span> lines of the chemical equationeach consist of an integer <span class=\"tex2jax_process\">$q_i$</span> (the quantity of the component reactant needed tomake the compound), with <span class=\"tex2jax_process\">$1 \\leqq_ i \\leq 3$</span>, and the name of the component reactantgiven as a string.</p><p>The final line of the input will contain a compound namethat was previously in the list of chemical equations. You willoutput all the base compounds that are needed to form thiscompound.</p>",
+    "text": "The first line contains a single integer N such that 1 <= N <= 50. Next will follow N chemical equations. Each chemical equation starts with a line that gives the name of the compound as a string followed by an integer, R, with 1 <= R <= 10, indicating that R reactants are used to make the compound. The next R lines of the chemical equation each consist of an integer $q_ i$ (the quantity of the component reactant needed to make the compound), with $1 <= q_ i <= 3$, and the name of the component reactant given as a string. The final line of the input will contain a compound name that was previously in the list of chemical equations. You will output all the base compounds that are needed to form this compound."
+  },
+  "OutputSection": {
+    "html": "<p>Given that you can form the desired compound with<span class=\"tex2jax_process\">$B$</span> base compounds, output<span class=\"tex2jax_process\">$B$</span> lines sortedalphabetically, with the <span class=\"tex2jax_process\">$i$</span>th line containing the <span class=\"tex2jax_process\">$i$</span>th base compound’s name and thequantity of that base compound needed to form the givencompound.</p>",
+    "text": "Given that you can form the desired compound with B base compounds, output B lines sorted alphabetically, with the ith line containing the ith base compound’s name and the quantity of that base compound needed to form the given compound."
+  },
+  "SampleIO": [
+    {
+      "input": "1\nAL2O3 2\n2 AL\n3 O\nAL2O3",
+      "output": "AL 2\nO 3"
+    },
+    {
+      "input": "2\nCO2 2\n1 C\n1 O2\nO2 1\n2 O\nCO2",
+      "output": "C 1\nO 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Aditya Arjun"
+    ],
+    "source": "Fall 2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "895",
+    "fullSolves": "20",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

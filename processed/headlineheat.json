@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/headlineheat",
+  "ProblemTitle": "Headline Heat",
+  "ProblemSlug": "headlineheat",
+  "ProblemDescription": "Top 10 scoreboard of Winter Contest 2024. The German ICPC scene is widely considered one of the most competitive. At least, that’s what we tell our students. Countless rivalries form a complex web of envy, despair, glory, and triumph woven around and manifested in the unrelenting echoes of two scoreboards – Winter Contest and GCPC. While generations of participants tend to forget the grudges of their predecessors, we coaches, acting as timeless beacons of continuity, preserve these petty conflicts between long forgotten teams. Striving for perfect balance, we express our dedication to our coaching duties in a furious outcry on social media against every unfair news article. That is, a coach gets mad if a news article is published that contains a rival university name more often than their own. To smoothen the waves of conflict in this ocean of rage, a newly appointed authority is tasked with proofreading media coverage of GCPC and Winter Contest to prevent uneven coverage. Input The input consists of: One line with the number of universities n, rivalries m, and articles k. ($1<= n,m,k<= 10^5$) n lines containing the name of a university p_i. m lines containing two integers u,v, meaning that universities u and v are rivals. ($1<= u,v <= n, u!= v$) k lines containing a news article t_i. If a university u is a rival of university v, then v is also a rival of u. Moreover, there are no duplicate rivalries. Names and articles are strings of lowercase Latin letters and spaces. The first and last character of a name or article are never a space. Names can overlap and be contained in other names. The summed length of all names and articles is at most 10^6, i.e. $\\sum _{i=1}^{n} |p_i| + \\sum _{i=1}^{k} |t_i| <= 10^6$. Output For each article, output “no” if it will draw the wrath of at least one coach and “yes” otherwise.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/headlineheat/file/statement/en/img-0001.png\" alt=\"/problems/headlineheat/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Top 10 scoreboard of Winter Contest 2024.</div></div>The German ICPC scene is widely considered one of themost competitive. At least, that’s what we tell our students.Countless rivalries form a complex web of envy, despair, glory,and triumph woven around and manifested in the unrelentingechoes of two scoreboards – Winter Contest and GCPC. Whilegenerations of participants tend to forget the grudges of theirpredecessors, we coaches, acting as timeless beacons ofcontinuity, preserve these petty conflicts between longforgotten teams. Striving for perfect balance, we express ourdedication to our coaching duties in a furious outcry on socialmedia against every unfair news article. That is, a coach getsmad if a news article is published that contains a rivaluniversity name more often than their own.<p>To smoothen the waves of conflict in this ocean of rage, anewly appointed authority is tasked with proofreading mediacoverage of GCPC and Winter Contest to prevent unevencoverage.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with the number of universities <span class=\"tex2jax_process\">$n$</span>, rivalries <span class=\"tex2jax_process\">$m$</span>, and articles <span class=\"tex2jax_process\">$k$</span>.<br>(<span class=\"tex2jax_process\">$1\\leq n,m,k\\leq10^5$</span>)</p></li><li><p><span class=\"tex2jax_process\">$n$</span> linescontaining the name of a university <span class=\"tex2jax_process\">$p_i$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> linescontaining two integers <span class=\"tex2jax_process\">$u,v$</span>, meaning that universities<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> are rivals.<br>(<span class=\"tex2jax_process\">$1\\leq u,v \\leq n, u\\neqv$</span>)</p></li><li><p><span class=\"tex2jax_process\">$k$</span> linescontaining a news article <span class=\"tex2jax_process\">$t_i$</span>.</p></li></ul><p>If a university <span class=\"tex2jax_process\">$u$</span> isa rival of university <span class=\"tex2jax_process\">$v$</span>,then <span class=\"tex2jax_process\">$v$</span> is also a rivalof <span class=\"tex2jax_process\">$u$</span>. Moreover, thereare no duplicate rivalries.</p><p>Names and articles are strings of lowercase Latin lettersand spaces. The first and last character of a name or articleare never a space. Names can overlap and be contained in othernames.</p><p>The summed length of all names and articles is at most<span class=\"tex2jax_process\">$10^6$</span>, i.e. <span class=\"tex2jax_process\">$\\sum _{i=1}^{n} |p_i| + \\sum _{i=1}^{k}|t_i| \\leq 10^6$</span>.</p><h2>Output</h2><p>For each article, output “<tt class=\"ttfamily\">no</tt>” ifit will draw the wrath of at least one coach and “<tt class=\"ttfamily\">yes</tt>” otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with the number of universities <span class=\"tex2jax_process\">$n$</span>, rivalries <span class=\"tex2jax_process\">$m$</span>, and articles <span class=\"tex2jax_process\">$k$</span>.<br>(<span class=\"tex2jax_process\">$1\\leq n,m,k\\leq10^5$</span>)</p></li><li><p><span class=\"tex2jax_process\">$n$</span> linescontaining the name of a university <span class=\"tex2jax_process\">$p_i$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> linescontaining two integers <span class=\"tex2jax_process\">$u,v$</span>, meaning that universities<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> are rivals.<br>(<span class=\"tex2jax_process\">$1\\leq u,v \\leq n, u\\neqv$</span>)</p></li><li><p><span class=\"tex2jax_process\">$k$</span> linescontaining a news article <span class=\"tex2jax_process\">$t_i$</span>.</p></li></ul><p>If a university <span class=\"tex2jax_process\">$u$</span> isa rival of university <span class=\"tex2jax_process\">$v$</span>,then <span class=\"tex2jax_process\">$v$</span> is also a rivalof <span class=\"tex2jax_process\">$u$</span>. Moreover, thereare no duplicate rivalries.</p><p>Names and articles are strings of lowercase Latin lettersand spaces. The first and last character of a name or articleare never a space. Names can overlap and be contained in othernames.</p><p>The summed length of all names and articles is at most<span class=\"tex2jax_process\">$10^6$</span>, i.e. <span class=\"tex2jax_process\">$\\sum _{i=1}^{n} |p_i| + \\sum _{i=1}^{k}|t_i| \\leq 10^6$</span>.</p>",
+    "text": "The input consists of: One line with the number of universities n, rivalries m, and articles k. ($1<= n,m,k<= 10^5$) n lines containing the name of a university p_i. m lines containing two integers u,v, meaning that universities u and v are rivals. ($1<= u,v <= n, u!= v$) k lines containing a news article t_i. If a university u is a rival of university v, then v is also a rival of u. Moreover, there are no duplicate rivalries. Names and articles are strings of lowercase Latin letters and spaces. The first and last character of a name or article are never a space. Names can overlap and be contained in other names. The summed length of all names and articles is at most 10^6, i.e. $\\sum _{i=1}^{n} |p_i| + \\sum _{i=1}^{k} |t_i| <= 10^6$."
+  },
+  "OutputSection": {
+    "html": "<p>For each article, output “<tt class=\"ttfamily\">no</tt>” ifit will draw the wrath of at least one coach and “<tt class=\"ttfamily\">yes</tt>” otherwise.</p>",
+    "text": "For each article, output “no” if it will draw the wrath of at least one coach and “yes” otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1 4\nhpi\nfau\nkit\n1 3\nkit destroys hpi at wintercontest\ngcpc is great\nteam moshpit from hpi beats kit teams\nwhats the abbreviation for university of erlangen nuremberg",
+      "output": "yes\nyes\nno\nyes"
+    },
+    {
+      "input": "6 3 5\nuds\ncu\ntum\nrwth\nuni ulm\nuni\n4 1\n2 5\n1 3\nlast gcpc rwth had a team in top ten two places behind tum\nwho is team debuilding from constructor university bremen\ntop ten teams last year are from kit cu uds hpi tum and rwth\nuni ulm cu uni ulm\nsunday alright lets go",
+      "output": "no\nyes\nno\nno\nyes"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Christopher Weyand"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "1482",
+    "fullSolves": "13",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/juice",
+  "ProblemTitle": "Juice",
+  "ProblemSlug": "juice",
+  "ProblemDescription": "Photo by Joe Friedrichsen In the Favela of Rio de Janeiro there was a flicker of light. After months of careful building, they finally connected the generator to the thousands of extension cords and the slum was illuminated by millions of bright lights… However, the capacity of the extension cords was not enough to meet the energy demands of all the houses in the slum. Thus, the engineers had to carefully select which houses should be powered, and which should not, prior to connecting the power generator. Their idea was to power as many houses as possible, based on the energy demands of each house, and the capacities of the extension cords. More specifically, the generator and all the houses are represented by nodes, and extension cords are represented by directed edges between them. Furthermore, every house node i gets power from exactly one other node p_i and has a non-negative power demand r_i. You can assume that each house can get power from the generator either directly or via other houses. The flow through an extension cord (p_i, i) is the sum of the energy demands that are met in the subtree rooted at i, and this flow can not exceed the capacity c_i of the extension cord. A node which does not have its energy demand satisfied can still have some of its children satisfied. The generator produces an amount of energy that surpasses by far the total capacity of the extension cords connected to it, so can be treated as an infinite energy source. Given the same data as the engineers, find out how many houses the engineers were able to cover the energy demands of. Input The first line of the input contains a single integer 0 <= N <= 1\\, 000, the number of houses in the slum. N lines follow in the format p_i\\ r_i\\ c_i, where 0 <= p_i <= N is the parent node of house i, 0 <= r_i <= 100 is the energy demand of house i and 1 <= c_i <= 100 is the capacity of the extension cord connecting house i to house p_i. The power generator has index 0. Output Output the maximum number of power requirements that can be met.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/juice/file/statement/en/img-0001.jpg\" alt=\"/problems/juice/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"http://www.teachengineering.org/view_activity.php?url=collection/cub_/activities/cub_electricity/cub_electricity_lesson03_activity2.xml\">Joe Friedrichsen</a></div></div><p>In the Favela of Rio de Janeiro there was a flicker oflight. After months of careful building, they finally connectedthe generator to the thousands of extension cords and the slumwas illuminated by millions of bright lights…</p><p>However, the capacity of the extension cords was not enoughto meet the energy demands of all the houses in the slum. Thus,the engineers had to carefully select which houses should bepowered, and which should not, prior to connecting the powergenerator. Their idea was to power as many houses as possible,based on the energy demands of each house, and the capacitiesof the extension cords.</p><p>More specifically, the generator and all the houses arerepresented by nodes, and extension cords are represented bydirected edges between them. Furthermore, every house node<span class=\"tex2jax_process\">$i$</span> gets power fromexactly one other node <span class=\"tex2jax_process\">$p_i$</span> and has a non-negative powerdemand <span class=\"tex2jax_process\">$r_i$</span>. You canassume that each house can get power from the generator eitherdirectly or via other houses.</p><p>The flow through an extension cord <span class=\"tex2jax_process\">$(p_i, i)$</span> is the sum of the energydemands that are met in the subtree rooted at <span class=\"tex2jax_process\">$i$</span>, and this flow can not exceed thecapacity <span class=\"tex2jax_process\">$c_i$</span> of theextension cord. A node which does not have its energy demandsatisfied can still have some of its children satisfied. Thegenerator produces an amount of energy that surpasses by farthe total capacity of the extension cords connected to it, socan be treated as an infinite energy source.</p><p>Given the same data as the engineers, find out how manyhouses the engineers were able to cover the energy demandsof.</p><h2>Input</h2><p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$0 \\leq N \\leq 1\\, 000$</span>,the number of houses in the slum. <span class=\"tex2jax_process\">$N$</span> lines follow in the format<span class=\"tex2jax_process\">$p_i\\ r_i\\ c_i$</span>, where<span class=\"tex2jax_process\">$0 \\leq p_i \\leq N$</span> is theparent node of house <span class=\"tex2jax_process\">$i$</span>,<span class=\"tex2jax_process\">$0 \\leq r_i \\leq 100$</span> isthe energy demand of house <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$1 \\leq c_i \\leq 100$</span> is the capacityof the extension cord connecting house <span class=\"tex2jax_process\">$i$</span> to house <span class=\"tex2jax_process\">$p_i$</span>. The power generator has index<span class=\"tex2jax_process\">$0$</span>.</p><h2>Output</h2><p>Output the maximum number of power requirements that can bemet.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$0 \\leq N \\leq 1\\, 000$</span>,the number of houses in the slum. <span class=\"tex2jax_process\">$N$</span> lines follow in the format<span class=\"tex2jax_process\">$p_i\\ r_i\\ c_i$</span>, where<span class=\"tex2jax_process\">$0 \\leq p_i \\leq N$</span> is theparent node of house <span class=\"tex2jax_process\">$i$</span>,<span class=\"tex2jax_process\">$0 \\leq r_i \\leq 100$</span> isthe energy demand of house <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$1 \\leq c_i \\leq 100$</span> is the capacityof the extension cord connecting house <span class=\"tex2jax_process\">$i$</span> to house <span class=\"tex2jax_process\">$p_i$</span>. The power generator has index<span class=\"tex2jax_process\">$0$</span>.</p>",
+    "text": "The first line of the input contains a single integer 0 <= N <= 1\\, 000, the number of houses in the slum. N lines follow in the format p_i\\ r_i\\ c_i, where 0 <= p_i <= N is the parent node of house i, 0 <= r_i <= 100 is the energy demand of house i and 1 <= c_i <= 100 is the capacity of the extension cord connecting house i to house p_i. The power generator has index 0."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum number of power requirements that can bemet.</p>",
+    "text": "Output the maximum number of power requirements that can be met."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n0 3 2\n0 100 100\n1 1 1",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Pehr Söderman",
+      "Michał Pilipczuk"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "451",
+    "fullSolves": "151",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

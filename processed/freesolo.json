@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/freesolo",
+  "ProblemTitle": "Free Solo",
+  "ProblemSlug": "freesolo",
+  "ProblemDescription": "Alex is a climber who is planning his next free solo expedition. He wants to do a completely new climb this time, one that nobody else has done before. Before he starts the climb, he wants to get a rough idea of what the shortest path to the top is. In climbing, Alex uses his hands and feet to hold on to “holds,\" which are points on the wall he is climbing where he can put either his hands or feet to stabilize himself. In this simplified simulation of the route, Alex is modelled as a single point, from which 4 limbs of up to length 1 extend out from. Holds on the wall are also single points, and can be used by any of his limbs, but one hold can only be used by one limb at a time. In order to stay safe, Alex must ensure that at least 3 of his limbs are attached to holds at all times during the climb. Alex starts at coordinate $(0, 0) on 3 holds located at (-0.2, 0), (0, 0), and (0.2, 0)$ and has a target hold at (T_x, T_y) he is trying to reach. Find the length of the shortest path traced out by Alex’s location until he is able to put one limb on the target hold. Alex’s location is allowed to be anywhere on the wall as long as he stays safe, including locations with negative y-coordinates. Guarantees: No two holds will be within 10^{-3} units of each other. No two holds will be within 10^{-3} units of being distance 2 apart from each other. There will not exist a location on the wall where Alex is able to reach more than 6 holds. If Alex’s reach increases or decreases by up to 10^{-6}, the length of the shortest path will not change by more than 10^{-5}. Input The first line contains an integer n $(1 \\le n \\le 30)$, the number of holds. The next n lines contain two floating point numbers, the x and y coordinates of each hold $(-10 \\le x \\le 10, 0 \\le y \\le 10)$. Floating point numbers will be expressed to exactly 5 decimal places. The three starting holds are not included in the input. The target hold is the last hold given. Output Output the length of the shortest safe path to the target hold, or -1 if no such path exists. Your answer will be accepted if the absolute or relative error is within 10^{-4} of the judge’s answer.",
+  "ProblemDescriptionHtml": "<p>Alex is a climber who is planning his next free soloexpedition. He wants to do a completely new climb this time,one that nobody else has done before. Before he starts theclimb, he wants to get a rough idea of what the shortest pathto the top is.</p><p>In climbing, Alex uses his hands and feet to hold on to“holds,\" which are points on the wall he is climbing where hecan put either his hands or feet to stabilize himself.</p><p>In this simplified simulation of the route, Alex is modelledas a single point, from which 4 limbs of up to length 1 extendout from. Holds on the wall are also single points, and can beused by any of his limbs, but one hold can only be used by onelimb at a time. In order to stay safe, Alex must ensure that atleast 3 of his limbs are attached to holds at all times duringthe climb.</p><p>Alex starts at coordinate <span class=\"tex2jax_process\">$(0,0)$</span> on 3 holds located at <span class=\"tex2jax_process\">$(-0.2, 0)$</span>, <span class=\"tex2jax_process\">$(0, 0)$</span>, and <span class=\"tex2jax_process\">$(0.2, 0)$</span> and has a target hold at<span class=\"tex2jax_process\">$(T_x, T_y)$</span> he is tryingto reach. Find the length of the shortest path traced out byAlex’s location until he is able to put one limb on the targethold. Alex’s location is allowed to be anywhere on the wall aslong as he stays safe, including locations with negativey-coordinates.</p><h3>Guarantees:</h3><ul class=\"itemize\"><li><p>No two holds will be within <span class=\"tex2jax_process\">$10^{-3}$</span> units of each other.</p></li><li><p>No two holds will be within <span class=\"tex2jax_process\">$10^{-3}$</span> units of being distance2 apart from each other.</p></li><li><p>There will not exist a location on the wall where Alexis able to reach more than 6 holds.</p></li><li><p>If Alex’s reach increases or decreases by up to<span class=\"tex2jax_process\">$10^{-6}$</span>, the lengthof the shortest path will not change by more than<span class=\"tex2jax_process\">$10^{-5}$</span>.</p></li></ul><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\le n \\le 30)$</span>, the number of holds.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linescontain two floating point numbers, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of each hold<span class=\"tex2jax_process\">$(-10 \\le x \\le 10, 0 \\le y \\le10)$</span>.</p><p>Floating point numbers will be expressed to exactly 5decimal places.</p><p>The three starting holds are not included in the input. Thetarget hold is the last hold given.</p><h2>Output</h2><p>Output the length of the shortest safe path to the targethold, or <span class=\"tex2jax_process\">$-1$</span> if no suchpath exists. Your answer will be accepted if the absolute orrelative error is within <span class=\"tex2jax_process\">$10^{-4}$</span> of the judge’s answer.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\le n \\le 30)$</span>, the number of holds.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linescontain two floating point numbers, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of each hold<span class=\"tex2jax_process\">$(-10 \\le x \\le 10, 0 \\le y \\le10)$</span>.</p><p>Floating point numbers will be expressed to exactly 5decimal places.</p><p>The three starting holds are not included in the input. Thetarget hold is the last hold given.</p>",
+    "text": "The first line contains an integer n $(1 \\le n \\le 30), the number of holds. The next n$ lines contain two floating point numbers, the x and y coordinates of each hold $(-10 \\le x \\le 10, 0 \\le y \\le 10)$. Floating point numbers will be expressed to exactly 5 decimal places. The three starting holds are not included in the input. The target hold is the last hold given."
+  },
+  "OutputSection": {
+    "html": "<p>Output the length of the shortest safe path to the targethold, or <span class=\"tex2jax_process\">$-1$</span> if no suchpath exists. Your answer will be accepted if the absolute orrelative error is within <span class=\"tex2jax_process\">$10^{-4}$</span> of the judge’s answer.</p>",
+    "text": "Output the length of the shortest safe path to the target hold, or -1 if no such path exists. Your answer will be accepted if the absolute or relative error is within 10^{-4} of the judge’s answer."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n0.00000 1.50000",
+      "output": "0.5000000000"
+    },
+    {
+      "input": "1\n0.00000 2.50000",
+      "output": "-1"
+    },
+    {
+      "input": "4\n0.00000 0.50000\n-0.80000 1.50000\n0.80000 1.50000\n0.70000 2.20000",
+      "output": "1.3647093219"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jonathan Shen"
+    ],
+    "source": "2024 ICPC Pacific Northwest Regional (November 16, 2024)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "2269",
+    "fullSolves": "15",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

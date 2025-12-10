@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/palindromes",
+  "ProblemTitle": "Palindromes",
+  "ProblemSlug": "palindromes",
+  "ProblemDescription": "Sam is starting a new company, and has just chosen its name. The name is a string $s = s_1s_2\\dots s_ n of length n$. The name is so long that customers won’t remember the full name. Rather, each customer is going to remember only a substring t of the full name, and different customers may remember different substrings. Sam is curious how memorable the substring t will be to a customer. Sam believes that the more palindromes t contains, the more memorable it is. Recall that a string w is a palindrome if w reads the same forwards and backwards (for example, the strings radar and level are palindromes, while the string ever is not). After all, customers are sensitive to symmetries in the substring t that he or she remembers, and palindromes are full of symmetries. As such, Sam wants to find out the number of substrings w of t such that w is a palindrome. The challenge is that Sam’s company will have tons of customers. It is difficult for Sam to know how memorable his company name is to all these customers. Can you help Sam? Input The first line of input contains a string s = s_1s_2 \\dots s_ n consisting of n lowercase letters ($1 <= n <= 100\\, 000). The second line contains an integer m (1 <= m <= 100\\, 000$), denoting the number of customers. Then m lines follow, each containing a pair of integers \\ell and r ($1 <= \\ell <= r <= n$), indicating that a customer remembers precisely the substring s_\\ell s_{\\ell +1} \\dots s_ r between the \\ell th and rth characters inclusive. Output For each customer, output a line containing an integer that indicates how memorable the company name is to the customer. More specifically, if this customer remembers the substring $s_\\ell s_{\\ell +1} \\dots s_ r, output the number of pairs of indices (i,j) such that \\ell <= i <= j <= r$ and s_ i s_{i+1} \\dots s_ j is a palindrome.",
+  "ProblemDescriptionHtml": "<p>Sam is starting a new company, and has just chosen its name.The name is a string <span class=\"tex2jax_process\">$s =s_1s_2\\dots s_ n$</span> of length <span class=\"tex2jax_process\">$n$</span>. The name is so long thatcustomers won’t remember the full name. Rather, each customeris going to remember only a substring <span class=\"tex2jax_process\">$t$</span> of the full name, and differentcustomers may remember different substrings.</p><p>Sam is curious how memorable the substring <span class=\"tex2jax_process\">$t$</span> will be to a customer. Sambelieves that the more palindromes <span class=\"tex2jax_process\">$t$</span> contains, the more memorable itis. Recall that a string <span class=\"tex2jax_process\">$w$</span> is a palindrome if <span class=\"tex2jax_process\">$w$</span> reads the same forwards andbackwards (for example, the strings <tt class=\"ttfamily\">radar</tt> and <tt class=\"ttfamily\">level</tt> arepalindromes, while the string <tt class=\"ttfamily\">ever</tt> isnot). After all, customers are sensitive to symmetries in thesubstring <span class=\"tex2jax_process\">$t$</span> that he orshe remembers, and palindromes are full of symmetries. As such,Sam wants to find out the number of substrings <span class=\"tex2jax_process\">$w$</span> of <span class=\"tex2jax_process\">$t$</span> such that <span class=\"tex2jax_process\">$w$</span> is a palindrome.</p><p>The challenge is that Sam’s company will have tons ofcustomers. It is difficult for Sam to know how memorable hiscompany name is to all these customers. Can you help Sam?</p><h2>Input</h2><p>The first line of input contains a string <span class=\"tex2jax_process\">$s = s_1s_2 \\dots s_ n$</span> consisting of<span class=\"tex2jax_process\">$n$</span> lowercase letters(<span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\,000$</span>). The second line contains an integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq m \\leq 100\\, 000$</span>), denoting the number ofcustomers. Then <span class=\"tex2jax_process\">$m$</span> linesfollow, each containing a pair of integers <span class=\"tex2jax_process\">$\\ell $</span> and <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1\\leq \\ell \\leq r \\leq n$</span>), indicating that a customerremembers precisely the substring <span class=\"tex2jax_process\">$s_\\ell s_{\\ell +1} \\dots s_ r$</span>between the <span class=\"tex2jax_process\">$\\ell $</span>th and<span class=\"tex2jax_process\">$r$</span>th charactersinclusive.</p><h2>Output</h2><p>For each customer, output a line containing an integer thatindicates how memorable the company name is to the customer.More specifically, if this customer remembers the substring<span class=\"tex2jax_process\">$s_\\ell s_{\\ell +1} \\dots s_r$</span>, output the number of pairs of indices <span class=\"tex2jax_process\">$(i,j)$</span> such that <span class=\"tex2jax_process\">$\\ell \\leq i \\leq j \\leq r$</span> and<span class=\"tex2jax_process\">$s_ i s_{i+1} \\dots s_ j$</span>is a palindrome.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a string <span class=\"tex2jax_process\">$s = s_1s_2 \\dots s_ n$</span> consisting of<span class=\"tex2jax_process\">$n$</span> lowercase letters(<span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\,000$</span>). The second line contains an integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq m \\leq 100\\, 000$</span>), denoting the number ofcustomers. Then <span class=\"tex2jax_process\">$m$</span> linesfollow, each containing a pair of integers <span class=\"tex2jax_process\">$\\ell $</span> and <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1\\leq \\ell \\leq r \\leq n$</span>), indicating that a customerremembers precisely the substring <span class=\"tex2jax_process\">$s_\\ell s_{\\ell +1} \\dots s_ r$</span>between the <span class=\"tex2jax_process\">$\\ell $</span>th and<span class=\"tex2jax_process\">$r$</span>th charactersinclusive.</p>",
+    "text": "The first line of input contains a string s = s_1s_2 \\dots s_ n consisting of n lowercase letters ($1 <= n <= 100\\, 000). The second line contains an integer m (1 <= m <= 100\\, 000$), denoting the number of customers. Then m lines follow, each containing a pair of integers \\ell and r ($1 <= \\ell <= r <= n$), indicating that a customer remembers precisely the substring s_\\ell s_{\\ell +1} \\dots s_ r between the \\ell th and rth characters inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>For each customer, output a line containing an integer thatindicates how memorable the company name is to the customer.More specifically, if this customer remembers the substring<span class=\"tex2jax_process\">$s_\\ell s_{\\ell +1} \\dots s_r$</span>, output the number of pairs of indices <span class=\"tex2jax_process\">$(i,j)$</span> such that <span class=\"tex2jax_process\">$\\ell \\leq i \\leq j \\leq r$</span> and<span class=\"tex2jax_process\">$s_ i s_{i+1} \\dots s_ j$</span>is a palindrome.</p>",
+    "text": "For each customer, output a line containing an integer that indicates how memorable the company name is to the customer. More specifically, if this customer remembers the substring $s_\\ell s_{\\ell +1} \\dots s_ r, output the number of pairs of indices (i,j) such that \\ell <= i <= j <= r$ and s_ i s_{i+1} \\dots s_ j is a palindrome."
+  },
+  "SampleIO": [
+    {
+      "input": "aabacab\n5\n1 7\n1 4\n3 7\n2 5\n5 7",
+      "output": "11\n6\n7\n5\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lee Chun Yin"
+    ],
+    "source": "Hong Kong Regional Online Preliminary 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "1472",
+    "fullSolves": "86",
+    "ratio": "43%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

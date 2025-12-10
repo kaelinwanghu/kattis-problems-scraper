@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/planetarygrid",
+  "ProblemTitle": "Planetary Grid",
+  "ProblemSlug": "planetarygrid",
+  "ProblemDescription": "Yraglac wants to get around within his gated community on Mars, Cossin. The Cossin community grounds are precisely – but strangely – shaped. Yraglac has spent many hours studying the grounds and has figured out the logic behind the landscaping. If you put the landscaper’s house on a cartesian grid at position (0,0), then the height of the land at each point is equal to $h = \\sin \\left(\\frac{\\pi x}{a}\\right) * \\cos \\left(\\frac{\\pi y}{b} + \\frac{\\pi }{2}\\right)$ for some a and b that Yraglac is still working on figuring out. Roads are laid out wherever the height is zero. Yraglac can drive on the roads, but has to walk through any area that isn’t a road. He doesn’t like walking much, so while walking he takes the shortest possible path between an off-road point and the nearest road, breaking ties by whichever makes his driving shorter. When measuring the distance for walking between an off-road point and the road, we ignore the increase in distance caused by the height difference. In other words we only measure the distance travelled in the xy-plane. Given coordinates that Yraglac wants to travel to and from, can you tell how far Yraglac will have to travel? Input The input begins with an integer 1 <= T <= 1\\, 000, the number of test cases. Each test case contains six integers a, b, x_1, y_1, x_2, and y_2. a and b ($1 <= a,b <= 10^8$) are the parameters to the height calculations, and $(x_1, y_1) and (x_2, y_2) (-10^8 <= x_1, y_1, x_2, y_2 <= 10^8$) are the starting and ending positions of Yraglac’s travel, respectively. You may assume that there is a road intersecting the line segment from the starting position to the ending position. Output The output consists of one number for each test case, the shortest distance Yraglac has to travel, rounded to the nearest integer.",
+  "ProblemDescriptionHtml": "<p>Yraglac wants to get around within his gated community onMars, Cossin. The Cossin community grounds are precisely – butstrangely – shaped. Yraglac has spent many hours studying thegrounds and has figured out the logic behind thelandscaping.</p><p>If you put the landscaper’s house on a cartesian grid atposition <span class=\"tex2jax_process\">$(0,0)$</span>, then theheight of the land at each point is equal to <span class=\"tex2jax_process\">$h = \\sin \\left(\\frac{\\pi x}{a}\\right) \\cdot\\cos \\left(\\frac{\\pi y}{b} + \\frac{\\pi }{2}\\right)$</span> forsome <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> that Yraglac is still working onfiguring out. Roads are laid out wherever the height iszero.</p><p>Yraglac can drive on the roads, but has to walk through anyarea that isn’t a road. He doesn’t like walking much, so whilewalking he takes the shortest possible path between an off-roadpoint and the nearest road, breaking ties by whichever makeshis driving shorter. When measuring the distance for walkingbetween an off-road point and the road, <em>we ignore theincrease in distance caused by the height difference</em>. Inother words we only measure the distance travelled in the<span class=\"tex2jax_process\">$xy$</span>-plane.</p><p>Given coordinates that Yraglac wants to travel to and from,can you tell how far Yraglac will have to travel?</p><h2>Input</h2><p>The input begins with an integer <span class=\"tex2jax_process\">$1 \\leq T \\leq 1\\, 000$</span>, the number oftest cases.</p><p>Each test case contains six integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, and <span class=\"tex2jax_process\">$y_2$</span>. <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a,b \\leq 10^8$</span>) are the parameters to the heightcalculations, and <span class=\"tex2jax_process\">$(x_1,y_1)$</span> and <span class=\"tex2jax_process\">$(x_2,y_2)$</span> (<span class=\"tex2jax_process\">$-10^8 \\leq x_1,y_1, x_2, y_2 \\leq 10^8$</span>) are the starting and endingpositions of Yraglac’s travel, respectively.</p><p>You may assume that there is a road intersecting the linesegment from the starting position to the ending position.</p><h2>Output</h2><p>The output consists of one number for each test case, theshortest distance Yraglac has to travel, rounded to the nearestinteger.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with an integer <span class=\"tex2jax_process\">$1 \\leq T \\leq 1\\, 000$</span>, the number oftest cases.</p><p>Each test case contains six integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, and <span class=\"tex2jax_process\">$y_2$</span>. <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a,b \\leq 10^8$</span>) are the parameters to the heightcalculations, and <span class=\"tex2jax_process\">$(x_1,y_1)$</span> and <span class=\"tex2jax_process\">$(x_2,y_2)$</span> (<span class=\"tex2jax_process\">$-10^8 \\leq x_1,y_1, x_2, y_2 \\leq 10^8$</span>) are the starting and endingpositions of Yraglac’s travel, respectively.</p><p>You may assume that there is a road intersecting the linesegment from the starting position to the ending position.</p>",
+    "text": "The input begins with an integer 1 <= T <= 1\\, 000, the number of test cases. Each test case contains six integers a, b, x_1, y_1, x_2, and y_2. a and b ($1 <= a,b <= 10^8$) are the parameters to the height calculations, and $(x_1, y_1) and (x_2, y_2) (-10^8 <= x_1, y_1, x_2, y_2 <= 10^8$) are the starting and ending positions of Yraglac’s travel, respectively. You may assume that there is a road intersecting the line segment from the starting position to the ending position."
+  },
+  "OutputSection": {
+    "html": "<p>The output consists of one number for each test case, theshortest distance Yraglac has to travel, rounded to the nearestinteger.</p>",
+    "text": "The output consists of one number for each test case, the shortest distance Yraglac has to travel, rounded to the nearest integer."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 1 0 0 1 1\n2 2 1 1 2 2",
+      "output": "2\n2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Kent Williams-King"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1115",
+    "fullSolves": "38",
+    "ratio": "41%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

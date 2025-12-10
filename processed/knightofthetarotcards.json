@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/knightofthetarotcards",
+  "ProblemTitle": "Knight of the Tarot Cards",
+  "ProblemSlug": "knightofthetarotcards",
+  "ProblemDescription": "Consider an infinite chessboard and a special knight whose move types can change given power-ups. The knight is trying to reach square (0, 0). Some of the squares of the infinite chessboard have tarot cards on them. If the knight lands on some position (r, c) on the infinite chessboard with a tarot card on it, then the knight has the option of buying that card at that position. Each tarot card will have a price, and will have two integer values written on it. The tarot card with values a and b written on it allow the knight to make relative jumps: $(-a, -b)\\qquad (a, -b)\\qquad (-a, b)\\qquad (a, b)\\qquad (b, a)\\qquad (-b, a)\\qquad (b, -a)\\qquad (-b, -a)$ The knight retains all cards he purchases and can make relative moves from any of the cards he owns any number of times. The knight must only pay when obtaining cards and can perform jumps at no additional cost. For example, if he buys a card with 3 and 2 and another card with 8 and 4, he may jump by (-2, 3), and from there jump by (8, 4), and later jump by (-3, 2). Of course, he cannot make a jump (a,b) until after he arrives at a square with a tarot card with a and b on it, and purchases that card. Given positions of the tarot cards on the board and their prices, find the least amount that the knight must pay to reach square (0, 0). Input Each test case will begin with a line containing a single integer n (1\\! \\le \\! n\\! \\le \\! 1\\, 000), which is the number of tarot cards on the chessboard. Each of the next n lines contains a description of a tarot card in five space-separated integers: r c a b p ($-10^9\\! \\le \\! r, c\\! \\le \\! 10^9, 1\\! \\le \\! a, b, p\\! \\le \\! 10^9$), where (r,c) is the location of the tarot card, a and b are the offset values, and p is the price of the card. The first tarot card is the initial position of the knight. Multiple tarot cards may exist at the same location. The knight must have a tarot card to move. Output Output a single integer, which is the minimum cost for the knight to reach the goal at (0,0). Output -1 if it is not possible to reach the goal.",
+  "ProblemDescriptionHtml": "<p>Consider an infinite chessboard and a special knight whosemove types can change given power-ups. The knight is trying toreach square <span class=\"tex2jax_process\">$(0, 0)$</span>.</p><p>Some of the squares of the infinite chessboard have tarotcards on them. If the knight lands on some position<span class=\"tex2jax_process\">$(r, c)$</span> on the infinitechessboard with a tarot card on it, then the knight has theoption of buying that card at that position. Each tarot cardwill have a price, and will have two integer values written onit. The tarot card with values <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> written on it allow the knight tomake relative jumps:</p><center><span class=\"tex2jax_process\">$(-a, -b)\\qquad (a, -b)\\qquad(-a, b)\\qquad (a, b)\\qquad (b, a)\\qquad (-b, a)\\qquad (b,-a)\\qquad (-b, -a)$</span></center><p>The knight retains all cards he purchases and can makerelative moves from any of the cards he owns any number oftimes. The knight must only pay when obtaining cards and canperform jumps at no additional cost. For example, if he buys acard with <span class=\"tex2jax_process\">$3$</span> and<span class=\"tex2jax_process\">$2$</span> and another card with<span class=\"tex2jax_process\">$8$</span> and <span class=\"tex2jax_process\">$4$</span>, he may jump by <span class=\"tex2jax_process\">$(-2, 3)$</span>, and from there jump by<span class=\"tex2jax_process\">$(8, 4)$</span>, and later jumpby <span class=\"tex2jax_process\">$(-3, 2)$</span>. Of course,he cannot make a jump <span class=\"tex2jax_process\">$(a,b)$</span> until after he arrives at asquare with a tarot card with <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> on it, and purchases thatcard.</p><p>Given positions of the tarot cards on the board and theirprices, find the least amount that the knight must pay to reachsquare <span class=\"tex2jax_process\">$(0, 0)$</span>.</p><h2>Input</h2><p>Each test case will begin with a line containing a singleinteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! n\\! \\le \\! 1\\, 000$</span>),which is the number of tarot cards on the chessboard.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a description of a tarot card in fivespace-separated integers:</p><center><span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$p$</span></center><p>(<span class=\"tex2jax_process\">$-10^9\\! \\le \\! r, c\\! \\le \\!10^9, 1\\! \\le \\! a, b, p\\! \\le \\! 10^9$</span>), where<span class=\"tex2jax_process\">$(r,c)$</span> is the location ofthe tarot card, <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are the offset values,and <span class=\"tex2jax_process\">$p$</span> is the price ofthe card.</p><p>The first tarot card is the initial position of the knight.Multiple tarot cards may exist at the same location. The knightmust have a tarot card to move.</p><h2>Output</h2><p>Output a single integer, which is the minimum cost for theknight to reach the goal at <span class=\"tex2jax_process\">$(0,0)$</span>. Output <span class=\"tex2jax_process\">$-1$</span> if it is not possible to reachthe goal.</p>",
+  "InputSection": {
+    "html": "<p>Each test case will begin with a line containing a singleinteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\! \\le \\! n\\! \\le \\! 1\\, 000$</span>),which is the number of tarot cards on the chessboard.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a description of a tarot card in fivespace-separated integers:</p><center><span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$p$</span></center><p>(<span class=\"tex2jax_process\">$-10^9\\! \\le \\! r, c\\! \\le \\!10^9, 1\\! \\le \\! a, b, p\\! \\le \\! 10^9$</span>), where<span class=\"tex2jax_process\">$(r,c)$</span> is the location ofthe tarot card, <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are the offset values,and <span class=\"tex2jax_process\">$p$</span> is the price ofthe card.</p><p>The first tarot card is the initial position of the knight.Multiple tarot cards may exist at the same location. The knightmust have a tarot card to move.</p>",
+    "text": "Each test case will begin with a line containing a single integer n (1\\! \\le \\! n\\! \\le \\! 1\\, 000), which is the number of tarot cards on the chessboard. Each of the next n lines contains a description of a tarot card in five space-separated integers: r c a b p ($-10^9\\! \\le \\! r, c\\! \\le \\! 10^9, 1\\! \\le \\! a, b, p\\! \\le \\! 10^9$), where (r,c) is the location of the tarot card, a and b are the offset values, and p is the price of the card. The first tarot card is the initial position of the knight. Multiple tarot cards may exist at the same location. The knight must have a tarot card to move."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum cost for theknight to reach the goal at <span class=\"tex2jax_process\">$(0,0)$</span>. Output <span class=\"tex2jax_process\">$-1$</span> if it is not possible to reachthe goal.</p>",
+    "text": "Output a single integer, which is the minimum cost for the knight to reach the goal at (0,0). Output -1 if it is not possible to reach the goal."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n3 3 2 2 100\n1 1 1 1 500",
+      "output": "600"
+    },
+    {
+      "input": "2\n2 0 2 1 100\n6 0 8 1 1",
+      "output": "100"
+    },
+    {
+      "input": "3\n1 0 100 50 100\n1 50 50 25 100\n26 0 20 30 123",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "13 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "2.55",
+    "shortest": "1305",
+    "fullSolves": "34",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "53"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/musicyourway",
+  "ProblemTitle": "Music Your Way",
+  "ProblemSlug": "musicyourway",
+  "ProblemDescription": "MyTunes, a new music application from Mapple, allows you to display and sort your music according to many different attributes. Attributes like album name, song title, artist, and song length are available, among others. One feature MyTunes does NOT have is stable sorting. You need to write the software which does this. Stable sorting would allow the user to do something like this: first sort the whole list by song title, and then sort the whole list by artist. The result is that the list of songs are sorted primarily by artist (since it’s the last thing used to sort), then within each artist they are sorted by song name (since before the artist sort, the songs were ordered by song name). When sorting two songs with equal attribute values they should remain in their relative order prior to sorting (giving stable sorting). The first sort starts from the order of songs as given in the input. Each subsequent sort starts from the order given by the previous sort, rather than starting from the initial order. All sorting should be done least to greatest, in lexicographic order (using ASCII values, even for numeric data). Input The first line contains a list of 1 to 20 unique attributes, separated by single spaces. The next line contains an integer 1 <= m <= 100 giving the number of songs that follow, one song per line. Each song has the values for all the attributes, separated by single spaces. The next line contains an integer $1 <= n <= 20$ giving the number of sorting commands. The following n lines each contain one sort command, which is the name of an attribute. Initially, the song list is in the order given on the input. All attributes and values are between 1 and 30 characters, using only a–z, A–Z, 0–9, and underscore (_). Output After each sort command, print the list of attributes followed by the song list in the order given by the sort command, one song per line. Print a space between adjacent fields. Between each pair of printed lists, print a blank line.",
+  "ProblemDescriptionHtml": "<p>MyTunes, a new music application from Mapple, allows you todisplay and sort your music according to many differentattributes. Attributes like album name, song title, artist, andsong length are available, among others. One feature MyTunesdoes NOT have is stable sorting. You need to write the softwarewhich does this. Stable sorting would allow the user to dosomething like this: first sort the whole list by song title,and then sort the whole list by artist. The result is that thelist of songs are sorted primarily by artist (since it’s thelast thing used to sort), then within each artist they aresorted by song name (since before the artist sort, the songswere ordered by song name). When sorting two songs with equalattribute values they should remain in their relative orderprior to sorting (giving stable sorting).</p><p>The first sort starts from the order of songs as given inthe input. Each subsequent sort starts from the order given bythe previous sort, rather than starting from the initial order.All sorting should be done least to greatest, in lexicographicorder (using ASCII values, even for numeric data).</p><h2>Input</h2><p>The first line contains a list of <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$20$</span> unique attributes, separated bysingle spaces. The next line contains an integer <span class=\"tex2jax_process\">$1 \\leq m \\leq 100$</span> giving the numberof songs that follow, one song per line. Each song has thevalues for all the attributes, separated by single spaces. Thenext line contains an integer <span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span> giving the number of sorting commands.The following <span class=\"tex2jax_process\">$n$</span> lineseach contain one sort command, which is the name of anattribute. Initially, the song list is in the order given onthe input. All attributes and values are between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$30$</span> characters, using only a–z, A–Z,<span class=\"tex2jax_process\">$0$</span>–<span class=\"tex2jax_process\">$9$</span>, and underscore (_).</p><h2>Output</h2><p>After each sort command, print the list of attributesfollowed by the song list in the order given by the sortcommand, one song per line. Print a space between adjacentfields. Between each pair of printed lists, print a blankline.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a list of <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$20$</span> unique attributes, separated bysingle spaces. The next line contains an integer <span class=\"tex2jax_process\">$1 \\leq m \\leq 100$</span> giving the numberof songs that follow, one song per line. Each song has thevalues for all the attributes, separated by single spaces. Thenext line contains an integer <span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span> giving the number of sorting commands.The following <span class=\"tex2jax_process\">$n$</span> lineseach contain one sort command, which is the name of anattribute. Initially, the song list is in the order given onthe input. All attributes and values are between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$30$</span> characters, using only a–z, A–Z,<span class=\"tex2jax_process\">$0$</span>–<span class=\"tex2jax_process\">$9$</span>, and underscore (_).</p>",
+    "text": "The first line contains a list of 1 to 20 unique attributes, separated by single spaces. The next line contains an integer 1 <= m <= 100 giving the number of songs that follow, one song per line. Each song has the values for all the attributes, separated by single spaces. The next line contains an integer $1 <= n <= 20$ giving the number of sorting commands. The following n lines each contain one sort command, which is the name of an attribute. Initially, the song list is in the order given on the input. All attributes and values are between 1 and 30 characters, using only a–z, A–Z, 0–9, and underscore (_)."
+  },
+  "OutputSection": {
+    "html": "<p>After each sort command, print the list of attributesfollowed by the song list in the order given by the sortcommand, one song per line. Print a space between adjacentfields. Between each pair of printed lists, print a blankline.</p>",
+    "text": "After each sort command, print the list of attributes followed by the song list in the order given by the sort command, one song per line. Print a space between adjacent fields. Between each pair of printed lists, print a blank line."
+  },
+  "SampleIO": [
+    {
+      "input": "Artist Album Song_Title Length_seconds\n5\nTchaikovsky Piano_Favorites November 163\nJames_Taylor Dad_Loves_His_Work Hard_Times 192\nJames_Taylor Dad_Loves_His_Work London_Town 236\nJames_Taylor Dad_Loves_His_Work Summers_Here 163\nGeorge_Winston Summer Lullaby 215\n3\nArtist\nAlbum\nSong_Title",
+      "output": "Artist Album Song_Title Length_seconds\nGeorge_Winston Summer Lullaby 215\nJames_Taylor Dad_Loves_His_Work Hard_Times 192\nJames_Taylor Dad_Loves_His_Work London_Town 236\nJames_Taylor Dad_Loves_His_Work Summers_Here 163\nTchaikovsky Piano_Favorites November 163\n\nArtist Album Song_Title Length_seconds\nJames_Taylor Dad_Loves_His_Work Hard_Times 192\nJames_Taylor Dad_Loves_His_Work London_Town 236\nJames_Taylor Dad_Loves_His_Work Summers_Here 163\nTchaikovsky Piano_Favorites November 163\nGeorge_Winston Summer Lullaby 215\n\nArtist Album Song_Title Length_seconds\nJames_Taylor Dad_Loves_His_Work Hard_Times 192\nJames_Taylor Dad_Loves_His_Work London_Town 236\nGeorge_Winston Summer Lullaby 215\nTchaikovsky Piano_Favorites November 163\nJames_Taylor Dad_Loves_His_Work Summers_Here 163"
+    },
+    {
+      "input": "Artist_Name Song\n2\nChopin Scherzo_no_1_in_B_minor\nChopin Polonaise_no_3_in_A\n2\nArtist_Name\nSong",
+      "output": "Artist_Name Song\nChopin Scherzo_no_1_in_B_minor\nChopin Polonaise_no_3_in_A\n\nArtist_Name Song\nChopin Polonaise_no_3_in_A\nChopin Scherzo_no_1_in_B_minor"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "151",
+    "fullSolves": "1356",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

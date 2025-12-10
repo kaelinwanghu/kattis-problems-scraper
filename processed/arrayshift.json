@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/arrayshift",
+  "ProblemTitle": "Array Shifting",
+  "ProblemSlug": "arrayshift",
+  "ProblemDescription": "Alice had an array a of n integers, each between 0 and 2, written at the top of her page. Then, k times, she performed the following operation: shift the array one position to the left (that is, delete the leftmost element), fill the vacated position at the end with 0, and write the resulting array below the previous one. Finally, she multiplied the numbers in each column to obtain a new array b of length n, and memorized it. To keep the numbers small enough to remember, she computed all products modulo $10^9 + 7$. Unfortunately, the original paper containing the sequence a was lost in a fire. Given b, recover any array a that could have produced the given b, or determine that it is impossible. Input The first line contains two integers n and k ($1 \\le n \\le 200{,}000, 0 \\le k < n$) — the length of the array and the number of operations. The second line contains n integers b_1, b_2, \\ldots , b_n (0 \\le b_i < 10^9 + 7). Output If it is impossible to reconstruct such an array a, output:\\[ -1 \\] Otherwise, output a single line with n integers a_1, a_2, \\ldots , a_n (0 \\le a_i \\le 2) representing any valid array a.",
+  "ProblemDescriptionHtml": "<p>Alice had an array <span class=\"tex2jax_process\">$a$</span>of <span class=\"tex2jax_process\">$n$</span> integers, eachbetween <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$2$</span>, written at the top ofher page.</p><p>Then, <span class=\"tex2jax_process\">$k$</span> times, sheperformed the following operation: <b class=\"bfseries\">shiftthe array one position to the left</b> (that is, delete theleftmost element), fill the vacated position at the end with<span class=\"tex2jax_process\">$0$</span>, and write theresulting array below the previous one.</p><p>Finally, she multiplied the numbers in each column to obtaina new array <span class=\"tex2jax_process\">$b$</span> of length<span class=\"tex2jax_process\">$n$</span>, and memorized it. Tokeep the numbers small enough to remember, she computed allproducts modulo <span class=\"tex2jax_process\">$10^9 +7$</span>.</p><p>Unfortunately, the original paper containing the sequence<span class=\"tex2jax_process\">$a$</span> was lost in a fire.Given <span class=\"tex2jax_process\">$b$</span>, recover anyarray <span class=\"tex2jax_process\">$a$</span> that could haveproduced the given <span class=\"tex2jax_process\">$b$</span>, ordetermine that it is impossible.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 200{,}000$</span>, <span class=\"tex2jax_process\">$0\\le k &lt; n$</span>) — the length of the array and the numberof operations.</p><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_n$</span> (<span class=\"tex2jax_process\">$0 \\le b_i &lt; 10^9 + 7$</span>).</p><h2>Output</h2><p>If it is impossible to reconstruct such an array<span class=\"tex2jax_process\">$a$</span>,output:</p><span class=\"tex2jax_process\">\\[ -1 \\]</span><p>Otherwise, output a single line with <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\le a_i \\le 2$</span>) representing anyvalid array <span class=\"tex2jax_process\">$a$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 200{,}000$</span>, <span class=\"tex2jax_process\">$0\\le k &lt; n$</span>) — the length of the array and the numberof operations.</p><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_n$</span> (<span class=\"tex2jax_process\">$0 \\le b_i &lt; 10^9 + 7$</span>).</p>",
+    "text": "The first line contains two integers n and k ($1 \\le n \\le 200{,}000, 0 \\le k < n$) — the length of the array and the number of operations. The second line contains n integers b_1, b_2, \\ldots , b_n (0 \\le b_i < 10^9 + 7)."
+  },
+  "OutputSection": {
+    "html": "<p>If it is impossible to reconstruct such an array<span class=\"tex2jax_process\">$a$</span>,output:</p><span class=\"tex2jax_process\">\\[ -1 \\]</span><p>Otherwise, output a single line with <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\le a_i \\le 2$</span>) representing anyvalid array <span class=\"tex2jax_process\">$a$</span>.</p>",
+    "text": "If it is impossible to reconstruct such an array a, output: \\[ -1 \\] Otherwise, output a single line with n integers a_1, a_2, \\ldots , a_n (0 \\le a_i \\le 2) representing any valid array a."
+  },
+  "SampleIO": [
+    {
+      "input": "6 2\n2 2 4 4 0 0",
+      "output": "2 1 1 2 2 1"
+    },
+    {
+      "input": "6 2\n1 1 5 0 0 0",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Akif Patel"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2330",
+    "fullSolves": "13",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

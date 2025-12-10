@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/caving",
+  "ProblemTitle": "Caving",
+  "ProblemSlug": "caving",
+  "ProblemDescription": "You recently took on the pastime of caving, primarily because of the treasures that are hidden behind the darkness. Whenever you head into a cave, you map out its structure and assign each cavern an integer value denoting your speculation of the worth of exploring that cavern. This value can be negative. You recently heard about this newly discovered cave and cannot wait to explore it. You have already mapped it out and assigned each cavern a value. While mapping the cave out, you realized that the cave is fully connected, with n caverns connected by n - 1 corridors. The local government does not want its residents to miss out on the fun, so they are planning on clearing out the cave at the pace of one cavern per day starting tomorrow, so that the cave will be safe for the public to enter by the end of day n. The expedition team clears one of the caverns every morning, removing any treasures or dangers, effectively causing the value of that particular cavern to become 0. You usually go on caving adventures in the afternoon (after the government clears out a cavern), and the first expedition by the government is taking place tomorrow morning. Today is day 0; you may go on a caving adventure today (before the government has cleared out any caverns), and you may go on caving adventures on any future day as well (even after the government has cleared all caverns). If you decide to go caving one afternoon, you can choose any of the n caverns to drop down to, explore that cavern, and then you can choose to explore any other cavern connected to caverns you have explored by a corridor. The total value of such an adventure is the sum of the values of the caverns you explore, and you wonder what is the maximum possible value you can get out of an adventure. Since you also want to go caving as soon as possible, find the earliest day you can get the maximum possible value on. Input The first line consists of an integer n ($1 <= n <= 100\\, 000$), the number of caverns. The second line consists of n integers v_1, \\dots , v_ n (-10^9 <= v_ i <= 10^9), where v_ i is the value of the ith cavern. The expedition team will clear out cavern i on day i. The next n - 1 lines consist of two integers u, v ($1 <= u, v <= n, u != v$), denoting that there is a corridor between cavern u and cavern v. Output Output the maximum value of a caving adventure and the earliest day you can achieve it on, separated by a single space. The starting day (today) is day 0.",
+  "ProblemDescriptionHtml": "<p>You recently took on the pastime of caving, primarilybecause of the treasures that are hidden behind the darkness.Whenever you head into a cave, you map out its structure andassign each cavern an integer value denoting your speculationof the worth of exploring that cavern. This value can benegative.</p><p>You recently heard about this newly discovered cave andcannot wait to explore it. You have already mapped it out andassigned each cavern a value. While mapping the cave out, yourealized that the cave is fully connected, with <span class=\"tex2jax_process\">$n$</span> caverns connected by <span class=\"tex2jax_process\">$n - 1$</span> corridors.</p><p>The local government does not want its residents to miss outon the fun, so they are planning on clearing out the cave atthe pace of one cavern per day starting tomorrow, so that thecave will be safe for the public to enter by the end of day<span class=\"tex2jax_process\">$n$</span>. The expedition teamclears one of the caverns every morning, removing any treasuresor dangers, effectively causing the value of that particularcavern to become <span class=\"tex2jax_process\">$0$</span>.</p><p>You usually go on caving adventures in the afternoon (afterthe government clears out a cavern), and the first expeditionby the government is taking place tomorrow morning. Today isday <span class=\"tex2jax_process\">$0$</span>; you may go on acaving adventure today (before the government has cleared outany caverns), and you may go on caving adventures on any futureday as well (even after the government has cleared allcaverns). If you decide to go caving one afternoon, you canchoose any of the <span class=\"tex2jax_process\">$n$</span>caverns to drop down to, explore that cavern, and then you canchoose to explore any other cavern connected to caverns youhave explored by a corridor. The total value of such anadventure is the sum of the values of the caverns you explore,and you wonder what is the maximum possible value you can getout of an adventure. Since you also want to go caving as soonas possible, find the earliest day you can get the maximumpossible value on.</p><h2>Input</h2><p>The first line consists of an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 100\\, 000$</span>), the number of caverns.</p><p>The second line consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$v_1, \\dots , v_ n$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq v_ i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$v_ i$</span> is the value of the<span class=\"tex2jax_process\">$i$</span>th cavern. Theexpedition team will clear out cavern <span class=\"tex2jax_process\">$i$</span> on day <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> linesconsist of two integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\leq u, v \\leq n$</span>, <span class=\"tex2jax_process\">$u \\neqv$</span>), denoting that there is a corridor between cavern<span class=\"tex2jax_process\">$u$</span> and cavern<span class=\"tex2jax_process\">$v$</span>.</p><h2>Output</h2><p>Output the maximum value of a caving adventure and theearliest day you can achieve it on, separated by a singlespace. The starting day (today) is day <span class=\"tex2jax_process\">$0$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line consists of an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 100\\, 000$</span>), the number of caverns.</p><p>The second line consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$v_1, \\dots , v_ n$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq v_ i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$v_ i$</span> is the value of the<span class=\"tex2jax_process\">$i$</span>th cavern. Theexpedition team will clear out cavern <span class=\"tex2jax_process\">$i$</span> on day <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> linesconsist of two integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\leq u, v \\leq n$</span>, <span class=\"tex2jax_process\">$u \\neqv$</span>), denoting that there is a corridor between cavern<span class=\"tex2jax_process\">$u$</span> and cavern<span class=\"tex2jax_process\">$v$</span>.</p>",
+    "text": "The first line consists of an integer n ($1 <= n <= 100\\, 000), the number of caverns. The second line consists of n integers v_1, \\dots , v_ n (-10^9 <= v_ i <= 10^9$), where v_ i is the value of the ith cavern. The expedition team will clear out cavern i on day i. The next n - 1 lines consist of two integers u, v ($1 <= u, v <= n, u != v$), denoting that there is a corridor between cavern u and cavern v."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum value of a caving adventure and theearliest day you can achieve it on, separated by a singlespace. The starting day (today) is day <span class=\"tex2jax_process\">$0$</span>.</p>",
+    "text": "Output the maximum value of a caving adventure and the earliest day you can achieve it on, separated by a single space. The starting day (today) is day 0."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 0 0 3 3\n2 1\n1 3\n1 4\n1 5",
+      "output": "9 0"
+    },
+    {
+      "input": "7\n-4 -6 3 1 9 -8 0\n5 4\n5 6\n4 1\n6 7\n6 3\n1 2",
+      "output": "10 0"
+    },
+    {
+      "input": "7\n-2 -4 -3 -4 -3 -5 -2\n2 5\n2 1\n2 4\n5 6\n1 3\n4 7",
+      "output": "0 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ho Lyun Jeong"
+    ],
+    "source": "CodeSprint LA 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "3314",
+    "fullSolves": "7",
+    "ratio": "37%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

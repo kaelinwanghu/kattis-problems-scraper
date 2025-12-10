@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/canyon",
+  "ProblemTitle": "Canyon Mapping",
+  "ProblemSlug": "canyon",
+  "ProblemDescription": "Canyons are deep ravines between escarpments or cliffs. They exist on more than just Earth. For example, Valles Marineris on Mars is a vast canyon system running along the Martian equator and is roughly the size of the United States. Working for a prestigious mapping company, you’ve been tasked with making maps for such canyons. A canyon can be represented in 2D by a simple polygon outline. The maps you will be constructing will be perfectly square and axis aligned. This is due to the mapping company’s desire that tops of their maps are always North. In order to increase the detail, sometimes multiple maps are used to cover just one canyon. Such a collection is called a mapping system. The mapping system of the canyon must cover the entire area of the canyon. The maps in the mapping system must also be the same scale with respect to the canyon and the same size with respect to their printing. This allows the maps to be easily compared when viewed together. Your mapping system will have exactly k maps. You need to find a mapping system that completely covers the canyon, but each map covers as little area as possible, since a map with less area can be shown at a higher detail. All of the maps must be perfectly square, and must cover the same amount of area on the canyon. The maps can overlap. Since area is the square of side length, just output the side length for simplicity. If things go well enough, your mapping system may even be used to map Valles Marineris in the near future. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input begins with a line with two space-separated integers n (3 \\le n \\le 2\\, 000) and k (1 \\le k \\le 3), where n is the number of vertices in the polygon, and k is the number of square maps in the mapping system. The next n lines each contain two space-separated integers x y (-20\\, 000 \\le x, y \\le 20\\, 000). These are the coordinates of the polygon, in order. No two edges of the polygon will intersect. All points will be distinct. No three consecutive points will be collinear. The polygon will be a simple polygon which does not touch or cross itself. It will not be degenerate, and will have positive area. Output Output a real number rounded to exactly two decimal places, representing the minimum side length with respect to the canyon for each square map in your mapping system, where the maps are identically sized, as small as possible, and the system still covers the entire canyon.",
+  "ProblemDescriptionHtml": "<p>Canyons are deep ravines between escarpments or cliffs. Theyexist on more than just Earth. For example, Valles Marineris onMars is a vast canyon system running along the Martian equatorand is roughly the size of the United States.</p><p>Working for a prestigious mapping company, you’ve beentasked with making maps for such canyons. A canyon can berepresented in 2D by a simple polygon outline. The maps youwill be constructing will be perfectly square and axis aligned.This is due to the mapping company’s desire that tops of theirmaps are always North. In order to increase the detail,sometimes multiple maps are used to cover just one canyon. Sucha collection is called a mapping system. The mapping system ofthe canyon must cover the entire area of the canyon. The mapsin the mapping system must also be the same scale with respectto the canyon and the same size with respect to their printing.This allows the maps to be easily compared when viewedtogether.</p><p>Your mapping system will have exactly <span class=\"tex2jax_process\">$k$</span> maps. You need to find a mappingsystem that completely covers the canyon, but each map coversas little area as possible, since a map with less area can beshown at a higher detail. All of the maps must be perfectlysquare, and must cover the same amount of area on the canyon.The maps can overlap. Since area is the square of side length,just output the side length for simplicity. If things go wellenough, your mapping system may even be used to map VallesMarineris in the near future.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input begins with a line with two space-separated integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3 \\le n \\le 2\\, 000$</span>) and<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\le k \\le 3$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of vertices in thepolygon, and <span class=\"tex2jax_process\">$k$</span> is thenumber of square maps in the mapping system. The next<span class=\"tex2jax_process\">$n$</span> lines each contain twospace-separated integers <span class=\"tex2jax_process\">$x$</span> <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-20\\, 000 \\le x, y \\le 20\\, 000$</span>).These are the coordinates of the polygon, in order. No twoedges of the polygon will intersect. All points will bedistinct. No three consecutive points will be collinear. Thepolygon will be a simple polygon which does not touch or crossitself. It will not be degenerate, and will have positivearea.</p><h2>Output</h2><p>Output a real number rounded to exactly two decimal places,representing the minimum side length with respect to the canyonfor each square map in your mapping system, where the maps areidentically sized, as small as possible, and the system stillcovers the entire canyon.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input begins with a line with two space-separated integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3 \\le n \\le 2\\, 000$</span>) and<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\le k \\le 3$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of vertices in thepolygon, and <span class=\"tex2jax_process\">$k$</span> is thenumber of square maps in the mapping system. The next<span class=\"tex2jax_process\">$n$</span> lines each contain twospace-separated integers <span class=\"tex2jax_process\">$x$</span> <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-20\\, 000 \\le x, y \\le 20\\, 000$</span>).These are the coordinates of the polygon, in order. No twoedges of the polygon will intersect. All points will bedistinct. No three consecutive points will be collinear. Thepolygon will be a simple polygon which does not touch or crossitself. It will not be degenerate, and will have positivearea.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input begins with a line with two space-separated integers n (3 \\le n \\le 2\\, 000) and k (1 \\le k \\le 3), where n is the number of vertices in the polygon, and k is the number of square maps in the mapping system. The next n lines each contain two space-separated integers x y (-20\\, 000 \\le x, y \\le 20\\, 000). These are the coordinates of the polygon, in order. No two edges of the polygon will intersect. All points will be distinct. No three consecutive points will be collinear. The polygon will be a simple polygon which does not touch or cross itself. It will not be degenerate, and will have positive area."
+  },
+  "OutputSection": {
+    "html": "<p>Output a real number rounded to exactly two decimal places,representing the minimum side length with respect to the canyonfor each square map in your mapping system, where the maps areidentically sized, as small as possible, and the system stillcovers the entire canyon.</p>",
+    "text": "Output a real number rounded to exactly two decimal places, representing the minimum side length with respect to the canyon for each square map in your mapping system, where the maps are identically sized, as small as possible, and the system still covers the entire canyon."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1\n1 1\n5 1\n5 5\n4 2",
+      "output": "4.00"
+    },
+    {
+      "input": "6 3\n-8 -8\n0 -1\n8 -8\n1 0\n0 10\n-1 0",
+      "output": "9.00"
+    },
+    {
+      "input": "16 2\n0 0\n3 0\n3 3\n6 3\n8 0\n10 4\n10 10\n8 10\n8 6\n6 10\n6 11\n5 9\n4 7\n3 11\n2 1\n0 4",
+      "output": "9.00"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "2927",
+    "fullSolves": "10",
+    "ratio": "45%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "22"
+    ]
+  }
+}

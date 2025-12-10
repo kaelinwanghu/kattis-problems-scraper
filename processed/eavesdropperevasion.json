@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/eavesdropperevasion",
+  "ProblemTitle": "Eavesdropper Evasion",
+  "ProblemSlug": "eavesdropperevasion",
+  "ProblemDescription": "Alice wants to send n messages to Bob over a communication channel. The ith message takes t_ i time steps to send. At each integer time step, Alice can start sending any number of her messages. Once started, a message must be transmitted in its entirety (it cannot be paused and resumed later). Any number of messages can be sent in parallel over the channel without affecting the transmission time of individual messages. An attacker has the capability to disable the security protocols of the channel for an interval of x continuous time steps, but only once (i.e., after doing this, they cannot wait a while and then disable it for another x time steps). While the security is disabled, the attacker is able to listen in, and any message that is sent in its entirety during those x time steps is considered exposed. What is the minimum time needed for Alice to send all n messages to Bob so that at most two messages are exposed, no matter when the attacker chooses to disable the security? Figure 1: Left: Illustration of a solution to Sample Input 1. Right: sending the message of length 4 a time step earlier would not be a solution, because the three messages of length 6, 4, and 3 would then be exposed to an eavesdropper listening in from time step 5 to time step 15. Input The first line of input contains the two integers n and x ($1 <= n <= 20\\, 000, 1 <= x <= 10\\, 000$), the number of messages Alice wants to send and the number of time steps someone may listen in. This is followed by a line containing n integers t_1, \\ldots , t_ n (1 <= t_ i <= 10\\, 000), the number of time steps it takes to transmit each message. Output Output the minimum number of time steps to complete transmission of all n messages so that at most two of them can be exposed.",
+  "ProblemDescriptionHtml": "<p>Alice wants to send <span class=\"tex2jax_process\">$n$</span>messages to Bob over a communication channel. The <span class=\"tex2jax_process\">$i$</span>th message takes <span class=\"tex2jax_process\">$t_ i$</span> time steps to send. At each<em>integer</em> time step, Alice can start sending any numberof her messages. Once started, a message must be transmitted inits entirety (it cannot be paused and resumed later). Anynumber of messages can be sent in parallel over the channelwithout affecting the transmission time of individualmessages.</p><p>An attacker has the capability to disable the securityprotocols of the channel for an interval of <span class=\"tex2jax_process\">$x$</span> continuous time steps, but onlyonce (i.e., after doing this, they cannot wait a while and thendisable it for another <span class=\"tex2jax_process\">$x$</span>time steps). While the security is disabled, the attacker isable to listen in, and any message that is sent <em>in itsentirety</em> during those <span class=\"tex2jax_process\">$x$</span> time steps is consideredexposed.</p><p>What is the minimum time needed for Alice to send all<span class=\"tex2jax_process\">$n$</span> messages to Bob sothat <em>at most</em> two messages are exposed, no matter whenthe attacker chooses to disable the security?</p><div id=\"fig:eavesdropper\" class=\"figure\"><center><img src=\"/problems/eavesdropperevasion/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.95\\textwidth ]{sample1.pdf}\" style=\"width:95.00%\"><div class=\"caption\"><b>Figure 1</b>: Left: Illustration of a solution toSample Input 1. Right: sending the message of length<span class=\"tex2jax_process\">$4$</span> a time stepearlier would not be a solution, because the threemessages of length <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$4$</span>, and <span class=\"tex2jax_process\">$3$</span> would then be exposed to aneavesdropper listening in from time step <span class=\"tex2jax_process\">$5$</span> to time step <span class=\"tex2jax_process\">$15$</span>.</div></center></div><h2>Input</h2><p>The first line of input contains the two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 20\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq x \\leq 10\\, 000$</span>), the number of messages Alicewants to send and the number of time steps someone may listenin. This is followed by a line containing <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$t_1, \\ldots , t_ n$</span> (<span class=\"tex2jax_process\">$1 \\leq t_ i \\leq 10\\, 000$</span>), thenumber of time steps it takes to transmit each message.</p><h2>Output</h2><p>Output the minimum number of time steps to completetransmission of all <span class=\"tex2jax_process\">$n$</span>messages so that at most two of them can be exposed.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 20\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq x \\leq 10\\, 000$</span>), the number of messages Alicewants to send and the number of time steps someone may listenin. This is followed by a line containing <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$t_1, \\ldots , t_ n$</span> (<span class=\"tex2jax_process\">$1 \\leq t_ i \\leq 10\\, 000$</span>), thenumber of time steps it takes to transmit each message.</p>",
+    "text": "The first line of input contains the two integers n and x ($1 <= n <= 20\\, 000, 1 <= x <= 10\\, 000$), the number of messages Alice wants to send and the number of time steps someone may listen in. This is followed by a line containing n integers t_1, \\ldots , t_ n (1 <= t_ i <= 10\\, 000), the number of time steps it takes to transmit each message."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of time steps to completetransmission of all <span class=\"tex2jax_process\">$n$</span>messages so that at most two of them can be exposed.</p>",
+    "text": "Output the minimum number of time steps to complete transmission of all n messages so that at most two of them can be exposed."
+  },
+  "SampleIO": [
+    {
+      "input": "6 10\n2 3 4 5 6 7",
+      "output": "16"
+    },
+    {
+      "input": "7 6\n9 3 2 3 8 3 3",
+      "output": "11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jimmy Mårdell"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "762",
+    "fullSolves": "42",
+    "ratio": "51%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

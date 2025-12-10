@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kenken",
+  "ProblemTitle": "KenKen You Do It?",
+  "ProblemSlug": "kenken",
+  "ProblemDescription": "KenKen is a popular logic puzzle developed in Japan in 2004. It consists of an $n * n$ grid divided up into various non-overlapping sections, where each section is labeled with an integer target value and an arithmetic operator. The object is to fill in the entire grid with the numbers in the range 1 to n such that no number appears more than once in any row or column in each section you must be able to reach the section’s target using the numbers in the section and the section’s arithmetic operator For this problem we are only interested in single sections of a KenKen puzzle, not the entire puzzle. Two examples of sections from an $8 * 8$ KenKen puzzle are shown below along with some of their possible assignments of digits. Figure C.1 Note that while sections labeled with a subtraction or division operator can consist of only two grid squares, those labeled with addition or multiplication can have any number. Also note that in a $9 * 9$ puzzle the first example would have two more solutions, each involving the numbers 9 and 2. Finally note that in the first solution of the second section you could not swap the 1 and 4 in the first row, since that would result in two 1’s in the same column. You may be wondering: for a given size KenKen puzzle and a given section in the puzzle, how many valid ways are there to fill in the section? Well, stop wondering and start programming! Input The input will start with a single line of the form n m t op, where n is the size of the KenKen puzzle containing the section to be described, m is the number of grid squares in the section, t is the target value and op is either ‘+’, ‘-’, ‘*’ or ‘/’ indicating the arithmetic operator to use for the section. Next will follow m grid locations of the form r c, indicating the row and column number of the grid square. These grid square locations will take up one or more lines. All grid squares in a given section will be connected so that you can move from any one square in the section to any other by crossing shared lines between grid squares. The values of n, m and t will satisfy 4<= n<= 9, 2 <= m <= 10, 0 < t \\le 3 * 10^8 and 1 <= r,c <= n. Output Output the number of valid ways in which the section could be filled in for a KenKen puzzle of the given size.",
+  "ProblemDescriptionHtml": "<p>KenKen is a popular logic puzzle developed in Japan in 2004.It consists of an <span class=\"tex2jax_process\">$n \\timesn$</span> grid divided up into various non-overlappingsections, where each section is labeled with an integer targetvalue and an arithmetic operator. The object is to fill in theentire grid with the numbers in the range 1 to <span class=\"tex2jax_process\">$n$</span> such that</p><ul class=\"itemize\"><li><p>no number appears more than once in any row orcolumn</p></li><li><p>in each section you must be able to reach the section’starget using the numbers in the section and the section’sarithmetic operator</p></li></ul><p>For this problem we are only interested in single sectionsof a KenKen puzzle, not the entire puzzle. Two examples ofsections from an <span class=\"tex2jax_process\">$8 \\times8$</span> KenKen puzzle are shown below along with some oftheir possible assignments of digits.</p><center><img src=\"/problems/kenken/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.85\\textwidth ]{kenken}\" style=\"width:85.00%\"><br>Figure C.1</center><p>Note that while sections labeled with a subtraction ordivision operator can consist of only two grid squares, thoselabeled with addition or multiplication can have any number.Also note that in a <span class=\"tex2jax_process\">$9 \\times9$</span> puzzle the first example would have two moresolutions, each involving the numbers <span class=\"tex2jax_process\">$9$</span> and <span class=\"tex2jax_process\">$2$</span>. Finally note that in the firstsolution of the second section you could not swap the<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$4$</span> in the first row, since that wouldresult in two <span class=\"tex2jax_process\">$1$</span>’s in thesame column.</p><p>You may be wondering: for a given size KenKen puzzle and agiven section in the puzzle, how many valid ways are there tofill in the section? Well, stop wondering and startprogramming!<br></p><h2>Input</h2><p>The input will start with a single line of the form<span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$t$</span> <span class=\"tex2jax_process\">$op$</span>, where <span class=\"tex2jax_process\">$n$</span> is the size of the KenKen puzzlecontaining the section to be described, <span class=\"tex2jax_process\">$m$</span> is the number of grid squares inthe section, <span class=\"tex2jax_process\">$t$</span> is thetarget value and <span class=\"tex2jax_process\">$op$</span> iseither ‘+’, ‘-’, ‘*’ or ‘/’ indicating the arithmetic operatorto use for the section.</p><p>Next will follow <span class=\"tex2jax_process\">$m$</span>grid locations of the form <span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span>, indicating the row and columnnumber of the grid square. These grid square locations willtake up one or more lines.</p><p>All grid squares in a given section will be connected sothat you can move from any one square in the section to anyother by crossing shared lines between grid squares.</p><p>The values of <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$t$</span> will satisfy <span class=\"tex2jax_process\">$4\\leq n\\leq 9$</span>, <span class=\"tex2jax_process\">$2 \\leq m \\leq 10$</span>, <span class=\"tex2jax_process\">$0 &lt; t \\le 3 \\cdot 10^8$</span> and<span class=\"tex2jax_process\">$1 \\leq r,c \\leq n$</span>.</p><h2>Output</h2><p>Output the number of valid ways in which the section couldbe filled in for a KenKen puzzle of the given size.</p>",
+  "InputSection": {
+    "html": "<p>The input will start with a single line of the form<span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$t$</span> <span class=\"tex2jax_process\">$op$</span>, where <span class=\"tex2jax_process\">$n$</span> is the size of the KenKen puzzlecontaining the section to be described, <span class=\"tex2jax_process\">$m$</span> is the number of grid squares inthe section, <span class=\"tex2jax_process\">$t$</span> is thetarget value and <span class=\"tex2jax_process\">$op$</span> iseither ‘+’, ‘-’, ‘*’ or ‘/’ indicating the arithmetic operatorto use for the section.</p><p>Next will follow <span class=\"tex2jax_process\">$m$</span>grid locations of the form <span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span>, indicating the row and columnnumber of the grid square. These grid square locations willtake up one or more lines.</p><p>All grid squares in a given section will be connected sothat you can move from any one square in the section to anyother by crossing shared lines between grid squares.</p><p>The values of <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$t$</span> will satisfy <span class=\"tex2jax_process\">$4\\leq n\\leq 9$</span>, <span class=\"tex2jax_process\">$2 \\leq m \\leq 10$</span>, <span class=\"tex2jax_process\">$0 &lt; t \\le 3 \\cdot 10^8$</span> and<span class=\"tex2jax_process\">$1 \\leq r,c \\leq n$</span>.</p>",
+    "text": "The input will start with a single line of the form n m t op, where n is the size of the KenKen puzzle containing the section to be described, m is the number of grid squares in the section, t is the target value and op is either ‘+’, ‘-’, ‘*’ or ‘/’ indicating the arithmetic operator to use for the section. Next will follow m grid locations of the form r c, indicating the row and column number of the grid square. These grid square locations will take up one or more lines. All grid squares in a given section will be connected so that you can move from any one square in the section to any other by crossing shared lines between grid squares. The values of n, m and t will satisfy 4<= n<= 9, 2 <= m <= 10, 0 < t \\le 3 * 10^8 and 1 <= r,c <= n."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of valid ways in which the section couldbe filled in for a KenKen puzzle of the given size.</p>",
+    "text": "Output the number of valid ways in which the section could be filled in for a KenKen puzzle of the given size."
+  },
+  "SampleIO": [
+    {
+      "input": "8 2 7 -\n1 1 1 2",
+      "output": "2"
+    },
+    {
+      "input": "9 2 7 -\n1 1 1 2",
+      "output": "4"
+    },
+    {
+      "input": "8 3 6 +\n5 2 6 2 5 1",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2015 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "1065",
+    "fullSolves": "64",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

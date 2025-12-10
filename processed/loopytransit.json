@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/loopytransit",
+  "ProblemTitle": "Loopy Transit",
+  "ProblemSlug": "loopytransit",
+  "ProblemDescription": "Luke likes to ride on public transit in different cities he visits, just for fun. He tries to find unique ways to travel in loops: leaving from one transit station, traveling along the transit connections to at least one other station, and returning to the station where he started. He is finding lots of loops, and he wants to know just how many there are in different transit systems. There may be so many he won’t ever have time to try them all, but he’ll find some satisfaction in knowing they are there. He’s particularly interested in counting simple loops. A simple loop is a sequence of unique transit stations $t_1, t_2, \\ldots , t_ j$, where there’s a way to connect directly from t_ i to t_{i+1} for 1 <= i < j and also from t_ j to t_1. Of course, we can write down a simple loop starting with of the stations in the loop, therefore we consider any cyclic shift of such a sequence to be the same simple loop. However, two simple loops which visit the same set of transit stations in a different order are considered distinct. Help Luke by writing a program to count how many unique simple loops there are in each transit system. The following figures illustrate the transit stations (numbered ovals) and one-way connections (arrows) of the sample input. Input Input contains a description of one transit system. The description begins with a line containing an integer 3 <= m <= 9 indicating the number of transit stations in the system. Stations are numbered 0 to m-1. The next line contains an integer $1 <= n <= m(m-1)$ indicating the number of connections that follow, one connection per line. Each connection is a pair of integers s~ t (0 <= s < m, 0 <= t < m, s != t), indicating that there is a one-way connection from station s to station t. Output Print the number of unique simple loops in the transit system.",
+  "ProblemDescriptionHtml": "<p>Luke likes to ride on public transit in different cities hevisits, just for fun. He tries to find unique ways to travel inloops: leaving from one transit station, traveling along thetransit connections to at least one other station, andreturning to the station where he started. He is finding lotsof loops, and he wants to know just how many there are indifferent transit systems. There may be so many he won’t everhave time to try them all, but he’ll find some satisfaction inknowing they are there.</p><p>He’s particularly interested in counting <em>simpleloops</em>. A simple loop is a sequence of unique transitstations <span class=\"tex2jax_process\">$t_1, t_2, \\ldots , t_j$</span>, where there’s a way to connect directly from<span class=\"tex2jax_process\">$t_ i$</span> to <span class=\"tex2jax_process\">$t_{i+1}$</span> for <span class=\"tex2jax_process\">$1 \\leq i &lt; j$</span> and also from<span class=\"tex2jax_process\">$t_ j$</span> to <span class=\"tex2jax_process\">$t_1$</span>. Of course, we can write down asimple loop starting with of the stations in the loop,therefore we consider any cyclic shift of such a sequence to bethe same simple loop. However, two simple loops which visit thesame set of transit stations in a different order areconsidered distinct.</p><p>Help Luke by writing a program to count how many uniquesimple loops there are in each transit system. The followingfigures illustrate the transit stations (numbered ovals) andone-way connections (arrows) of the sample input.</p><center><img src=\"/problems/loopytransit/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.35\\textwidth ]{sampleInput1}\" style=\"width:35.00%\"> <img src=\"/problems/loopytransit/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.35\\textwidth ]{sampleInput2}\" style=\"width:35.00%\"> <img src=\"/problems/loopytransit/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{sampleInput3}\" style=\"width:20.00%\"></center><h2>Input</h2><p>Input contains a description of one transit system. Thedescription begins with a line containing an integer<span class=\"tex2jax_process\">$3 \\leq m \\leq 9$</span>indicating the number of transit stations in the system.Stations are numbered <span class=\"tex2jax_process\">$0$</span>to <span class=\"tex2jax_process\">$m-1$</span>. The next linecontains an integer <span class=\"tex2jax_process\">$1 \\leq n\\leq m(m-1)$</span> indicating the number of connections thatfollow, one connection per line. Each connection is a pair ofintegers <span class=\"tex2jax_process\">$s~ t$</span>(<span class=\"tex2jax_process\">$0 \\leq s &lt; m$</span>,<span class=\"tex2jax_process\">$0 \\leq t &lt; m$</span>,<span class=\"tex2jax_process\">$s \\neq t$</span>), indicatingthat there is a one-way connection from station <span class=\"tex2jax_process\">$s$</span> to station <span class=\"tex2jax_process\">$t$</span>.</p><h2>Output</h2><p>Print the number of unique simple loops in the transitsystem.</p>",
+  "InputSection": {
+    "html": "<p>Input contains a description of one transit system. Thedescription begins with a line containing an integer<span class=\"tex2jax_process\">$3 \\leq m \\leq 9$</span>indicating the number of transit stations in the system.Stations are numbered <span class=\"tex2jax_process\">$0$</span>to <span class=\"tex2jax_process\">$m-1$</span>. The next linecontains an integer <span class=\"tex2jax_process\">$1 \\leq n\\leq m(m-1)$</span> indicating the number of connections thatfollow, one connection per line. Each connection is a pair ofintegers <span class=\"tex2jax_process\">$s~ t$</span>(<span class=\"tex2jax_process\">$0 \\leq s &lt; m$</span>,<span class=\"tex2jax_process\">$0 \\leq t &lt; m$</span>,<span class=\"tex2jax_process\">$s \\neq t$</span>), indicatingthat there is a one-way connection from station <span class=\"tex2jax_process\">$s$</span> to station <span class=\"tex2jax_process\">$t$</span>.</p>",
+    "text": "Input contains a description of one transit system. The description begins with a line containing an integer 3 <= m <= 9 indicating the number of transit stations in the system. Stations are numbered 0 to m-1. The next line contains an integer $1 <= n <= m(m-1)$ indicating the number of connections that follow, one connection per line. Each connection is a pair of integers s~ t (0 <= s < m, 0 <= t < m, s != t), indicating that there is a one-way connection from station s to station t."
+  },
+  "OutputSection": {
+    "html": "<p>Print the number of unique simple loops in the transitsystem.</p>",
+    "text": "Print the number of unique simple loops in the transit system."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n5\n0 1\n1 2\n2 3\n3 4\n4 2",
+      "output": "1"
+    },
+    {
+      "input": "8\n10\n0 1\n1 2\n2 3\n3 4\n4 5\n5 0\n2 6\n6 0\n3 7\n7 0",
+      "output": "3"
+    },
+    {
+      "input": "4\n8\n0 1\n1 2\n2 3\n3 0\n1 0\n2 1\n3 2\n0 3",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "ICPC 2012 North American Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "345",
+    "fullSolves": "187",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

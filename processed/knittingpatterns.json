@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/knittingpatterns",
+  "ProblemTitle": "Knitting Patterns",
+  "ProblemSlug": "knittingpatterns",
+  "ProblemDescription": "Knitting Grandma. Pixabay License It is the most relaxing hobby of anyone’s grandma: knitting! Your grandma uses a lot of wool, even for the most simple patterns that she is knitting. You are sure that she can be more efficient with her wool, so you decide to write a program that calculates the most efficient use of wool. A knitting pattern is a long list of stitches, where each stitch can use a different colour.1 There is a cost for starting or ending the use of a certain colour, for using the wool in a stitch, and for letting it strand through the back unused. For a given knitting pattern, calculate the least possible amount of wool required for every colour of wool. As an example, consider the first sample case. There are three colours of wool (red, green, and blue). The red wool is used at the start and at the end of the pattern: it is most efficient to start and stop using the red wool for both parts separately ($4 * 4 = 16 cost), and it is used in ten stitches (10 * 2 = 20$ cost), giving a total cost of 36. The green and blue wool have the same cost: start once (4 cost), use for five stitches (5 * 2 = 10 cost), strand along the back for four stitches (4 * 1 = 4 cost), and stop using the colour (4 cost), giving a total cost of 22. Input The input consists of: One line with three integers a, b, and c (1<= a < b < c<= 1000), the cost of letting the wool strand through the back unused, the cost of using the wool in a stitch, and the cost of starting or ending the use of a colour of wool. One line with a string w (1 <= |w| <= 26), representing the unique letters used for denoting stitch colours. One line with a string p (1 <= |p| <= 10^6), representing the stitch colours of the knitting pattern. All stitch colours use English lowercase letters (a-z). Output Output, for every colour of wool, in the order as they are in w, the amount of wool used in this pattern.",
+  "ProblemDescriptionHtml": "<div style=\"width:28.00%\" class=\"illustration\"><img src=\"/problems/knittingpatterns/file/statement/en/img-0001.png\" alt=\"/problems/knittingpatterns/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Knitting Grandma.<br>Pixabay License</div></div><p>It is the most relaxing hobby of anyone’s grandma: knitting!Your grandma uses a lot of wool, even for the most simplepatterns that she is knitting. You are sure that she can bemore efficient with her wool, so you decide to write a programthat calculates the most efficient use of wool.</p><p>A knitting pattern is a long list of stitches, where eachstitch can use a different colour.<a class=\"footnote\" href=\"#footnotes\"><sup class=\"footnotemark\">1</sup></a> There is acost for starting or ending the use of a certain colour, forusing the wool in a stitch, and for letting it strand throughthe back unused. For a given knitting pattern, calculate theleast possible amount of wool required for every colour ofwool.</p><p>As an example, consider the first sample case. There arethree colours of wool (red, green, and blue). The red wool isused at the start and at the end of the pattern: it is mostefficient to start and stop using the red wool for both partsseparately (<span class=\"tex2jax_process\">$4 \\cdot 4 =16$</span> cost), and it is used in ten stitches (<span class=\"tex2jax_process\">$10 \\cdot 2 = 20$</span> cost), giving atotal cost of <span class=\"tex2jax_process\">$36$</span>. Thegreen and blue wool have the same cost: start once(<span class=\"tex2jax_process\">$4$</span> cost), use for fivestitches (<span class=\"tex2jax_process\">$5 \\cdot 2 = 10$</span>cost), strand along the back for four stitches (<span class=\"tex2jax_process\">$4 \\cdot 1 = 4$</span> cost), and stop usingthe colour (<span class=\"tex2jax_process\">$4$</span> cost),giving a total cost of <span class=\"tex2jax_process\">$22$</span>.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq a &lt; b &lt; c\\leq 1000$</span>),the cost of letting the wool strand through the backunused, the cost of using the wool in a stitch, and thecost of starting or ending the use of a colour of wool.</p></li><li><p>One line with a string <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq |w| \\leq 26$</span>),representing the unique letters used for denoting stitchcolours.</p></li><li><p>One line with a string <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\leq |p| \\leq 10^6$</span>),representing the stitch colours of the knittingpattern.</p></li></ul><p>All stitch colours use English lowercase letters (<tt class=\"ttfamily\">a-z</tt>).</p><h2>Output</h2><p>Output, for every colour of wool, in the order as they arein <span class=\"tex2jax_process\">$w$</span>, the amount of woolused in this pattern.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq a &lt; b &lt; c\\leq 1000$</span>),the cost of letting the wool strand through the backunused, the cost of using the wool in a stitch, and thecost of starting or ending the use of a colour of wool.</p></li><li><p>One line with a string <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq |w| \\leq 26$</span>),representing the unique letters used for denoting stitchcolours.</p></li><li><p>One line with a string <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\leq |p| \\leq 10^6$</span>),representing the stitch colours of the knittingpattern.</p></li></ul><p>All stitch colours use English lowercase letters (<tt class=\"ttfamily\">a-z</tt>).</p>",
+    "text": "The input consists of: One line with three integers a, b, and c (1<= a < b < c<= 1000), the cost of letting the wool strand through the back unused, the cost of using the wool in a stitch, and the cost of starting or ending the use of a colour of wool. One line with a string w (1 <= |w| <= 26), representing the unique letters used for denoting stitch colours. One line with a string p (1 <= |p| <= 10^6), representing the stitch colours of the knitting pattern. All stitch colours use English lowercase letters (a-z)."
+  },
+  "OutputSection": {
+    "html": "<p>Output, for every colour of wool, in the order as they arein <span class=\"tex2jax_process\">$w$</span>, the amount of woolused in this pattern.</p>",
+    "text": "Output, for every colour of wool, in the order as they are in w, the amount of wool used in this pattern."
+  },
+  "SampleIO": [
+    {
+      "input": "1 2 4\nrgb\nrrrrrgbgbgbgbgbrrrrr",
+      "output": "36\n22\n22"
+    },
+    {
+      "input": "2 4 1000\nab\nabbbbbbbba",
+      "output": "2024\n2032"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Maarten Sijm"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "290",
+    "fullSolves": "11",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

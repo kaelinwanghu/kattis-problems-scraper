@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/gearchanging",
+  "ProblemTitle": "Gear Changing",
+  "ProblemSlug": "gearchanging",
+  "ProblemDescription": "Lucy is making her road bike ready for the season. All parts have been checked for wear and tear and washed clean and she is ready to put the beauty back together again. There is only one thing troubling her. During the winter she has been to several motivational talks by previous professional cyclists. They have all talked about the importance of correct cadence while cycling. The cadence is the frequency your feet are pedaling at when you are cycling. Lucy is now wondering if she should change her gears setup before she reassembles the bike and goes on her first ride for the year. Bike gears typically consist of a set of different-sized gears on the crank (the thing connected to the pedals) and a set of different-sized gears on the back wheel. These are connected by the chain to drive the bike forward. Can you help her figure out if she can keep her current setup and still change to all gears without it affecting her cadence too much? Specifically she does not want her cadence to be increased by more than P% when changing to the next lighter gear. We assume that the bicycle will continue at the same speed immediately after the gear change. Input The first line of the input consists of three integers N, M and P representing the number of gears on the crank, the numbers of gears on the back wheel, and the maximum cadence change in percentage Lucy will tolerate when changing gears. Then follows a line with N integers C_ i each representing the number of teeth on each of the gears on the crank. Then follows a line with M integers D_ j each representing the number of teeth on each of the gears on the back wheel. Output Output a single line with the text Ride on! if Lucy can change through all the gears from heaviest to lightest in her current setup and Time to change gears! if she cannot. Limits $1 <= N, M <= 100$ $0 <= P <= 1\\, 000$ $3 <= C, D <= 100\\, 000$",
+  "ProblemDescriptionHtml": "<p>Lucy is making her road bike ready for the season. All partshave been checked for wear and tear and washed clean and she isready to put the beauty back together again. There is only onething troubling her. During the winter she has been to severalmotivational talks by previous professional cyclists. They haveall talked about the importance of correct cadence whilecycling. The cadence is the frequency your feet are pedaling atwhen you are cycling. Lucy is now wondering if she shouldchange her gears setup before she reassembles the bike and goeson her first ride for the year.</p><p>Bike gears typically consist of a set of different-sizedgears on the crank (the thing connected to the pedals) and aset of different-sized gears on the back wheel. These areconnected by the chain to drive the bike forward. Can you helpher figure out if she can keep her current setup and stillchange to all gears without it affecting her cadence too much?Specifically she does not want her cadence to be increased bymore than <span class=\"tex2jax_process\">$P$</span>% whenchanging to the next lighter gear. We assume that the bicyclewill continue at the same speed immediately after the gearchange.</p><h2>Input</h2><p>The first line of the input consists of three integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$P$</span> representing the number of gearson the crank, the numbers of gears on the back wheel, and themaximum cadence change in percentage Lucy will tolerate whenchanging gears.<br>Then follows a line with <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$C_ i$</span> each representing the number ofteeth on each of the gears on the crank.<br>Then follows a line with <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$D_ j$</span> each representing the number ofteeth on each of the gears on the back wheel.<br></p><h2>Output</h2><p>Output a single line with the text <tt class=\"ttfamily\">Rideon!</tt> if Lucy can change through all the gears from heaviestto lightest in her current setup and <tt class=\"ttfamily\">Timeto change gears!</tt> if she cannot.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq N, M \\leq100$</span></p></li><li><p><span class=\"tex2jax_process\">$0 \\leq P \\leq 1\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$3 \\leq C, D \\leq 100\\,000$</span></p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line of the input consists of three integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$P$</span> representing the number of gearson the crank, the numbers of gears on the back wheel, and themaximum cadence change in percentage Lucy will tolerate whenchanging gears.<br>Then follows a line with <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$C_ i$</span> each representing the number ofteeth on each of the gears on the crank.<br>Then follows a line with <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$D_ j$</span> each representing the number ofteeth on each of the gears on the back wheel.<br></p>",
+    "text": "The first line of the input consists of three integers N, M and P representing the number of gears on the crank, the numbers of gears on the back wheel, and the maximum cadence change in percentage Lucy will tolerate when changing gears. Then follows a line with N integers C_ i each representing the number of teeth on each of the gears on the crank. Then follows a line with M integers D_ j each representing the number of teeth on each of the gears on the back wheel."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with the text <tt class=\"ttfamily\">Rideon!</tt> if Lucy can change through all the gears from heaviestto lightest in her current setup and <tt class=\"ttfamily\">Timeto change gears!</tt> if she cannot.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq N, M \\leq100$</span></p></li><li><p><span class=\"tex2jax_process\">$0 \\leq P \\leq 1\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$3 \\leq C, D \\leq 100\\,000$</span></p></li></ul>",
+    "text": "Output a single line with the text Ride on! if Lucy can change through all the gears from heaviest to lightest in her current setup and Time to change gears! if she cannot. Limits $1 <= N, M <= 100$ $0 <= P <= 1\\, 000$ $3 <= C, D <= 100\\, 000$"
+  },
+  "SampleIO": [
+    {
+      "input": "2 11 15\n50 34\n11 12 13 14 16 18 20 22 25 28 32",
+      "output": "Ride on!"
+    },
+    {
+      "input": "3 8 10\n30 39 48\n10 13 16 22 25 28 32 35",
+      "output": "Time to change gears!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Karl Johan Sande Heimark"
+    ],
+    "source": "IDI Open 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "235",
+    "fullSolves": "642",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

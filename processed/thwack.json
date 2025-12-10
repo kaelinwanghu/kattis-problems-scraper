@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/thwack",
+  "ProblemTitle": "Thwack!",
+  "ProblemSlug": "thwack",
+  "ProblemDescription": "The game Thwack is played on a 1-dimensional grid of cells: the game board. Each grid cell contains either a black stone, a white stone, or is empty. Two players alternate taking turns. A turn consists of choosing two adjacent stones of opposite colours and then choosing one of these stones to capture the other. That is, one stone eliminates the other stone by moving to its position. A player loses when it is their turn to play but there are no available moves, i.e. there is no pair of adjacent stones of different colours. The interesting thing about Thwack is that there is no default “initial setup” of the game board. Any game can be made by simply placing stones randomly on the grid. Given the initial configuration of a game, your job is to list all the opening moves that would be winning moves for the first player assuming both players play optimally. Input The first line of input contains a single integer N (1 <= N <= 100) indicating the number of cells on the game board. The second line contains a single string of length N consisting only of characters B, W, or . which indicate the initial contents of the cells on the game board at the start of the game. Output The first line of output displays the number W of possible opening moves for the first player that would result in them winning, assuming both players play perfectly. Then W lines follow, the ith of which contains two integers A_ i, D_ i ($1 <= A_ i, D_ i <= N, |A_ i - D_ i| = 1) indicating that moving the stone at A_ i$ to capture the stone at position D_ i is one possible opening move that would result in the first player winning. These lines should be presented in lexicographical ordering, i.e. for $1 <= i < N we have either a) A_ i < A_{i+1} or b) A_ i = A_{i+1} and D_ i < D_{i+1}$.",
+  "ProblemDescriptionHtml": "<p>The game <em>Thwack</em> is played on a 1-dimensional gridof cells: the <em>game board</em>. Each grid cell containseither a black stone, a white stone, or is empty.</p><p>Two players alternate taking turns. A turn consists ofchoosing two adjacent stones of opposite colours and thenchoosing one of these stones to <em>capture</em> the other.That is, one stone eliminates the other stone by moving to itsposition. A player loses when it is their turn to play butthere are no available moves, i.e. there is no pair of adjacentstones of different colours.</p><p>The interesting thing about Thwack is that there is nodefault “initial setup” of the game board. Any game can be madeby simply placing stones randomly on the grid.</p><p>Given the initial configuration of a game, your job is tolist all the opening moves that would be winning moves for thefirst player assuming both players play optimally.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 100)$</span> indicating thenumber of cells on the game board.</p><p>The second line contains a single string of length<span class=\"tex2jax_process\">$N$</span> consisting only ofcharacters <tt class=\"ttfamily\">B</tt>, <tt class=\"ttfamily\">W</tt>, or <tt class=\"ttfamily\">.</tt> whichindicate the initial contents of the cells on the game board atthe start of the game.</p><h2>Output</h2><p>The first line of output displays the number <span class=\"tex2jax_process\">$W$</span> of possible opening moves for thefirst player that would result in them winning, assuming bothplayers play perfectly. Then <span class=\"tex2jax_process\">$W$</span> lines follow, the <span class=\"tex2jax_process\">$i$</span>th of which contains two integers<span class=\"tex2jax_process\">$A_ i, D_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, D_ i \\leq N, |A_ i - D_ i| =1$</span>) indicating that moving the stone at <span class=\"tex2jax_process\">$A_ i$</span> to capture the stone atposition <span class=\"tex2jax_process\">$D_ i$</span> is onepossible opening move that would result in the first playerwinning. These lines should be presented in lexicographicalordering, i.e. for <span class=\"tex2jax_process\">$1 \\leq i &lt;N$</span> we have either a) <span class=\"tex2jax_process\">$A_ i&lt; A_{i+1}$</span> or b) <span class=\"tex2jax_process\">$A_ i= A_{i+1}$</span> and <span class=\"tex2jax_process\">$D_ i &lt;D_{i+1}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 100)$</span> indicating thenumber of cells on the game board.</p><p>The second line contains a single string of length<span class=\"tex2jax_process\">$N$</span> consisting only ofcharacters <tt class=\"ttfamily\">B</tt>, <tt class=\"ttfamily\">W</tt>, or <tt class=\"ttfamily\">.</tt> whichindicate the initial contents of the cells on the game board atthe start of the game.</p>",
+    "text": "The first line of input contains a single integer N (1 <= N <= 100) indicating the number of cells on the game board. The second line contains a single string of length N consisting only of characters B, W, or . which indicate the initial contents of the cells on the game board at the start of the game."
+  },
+  "OutputSection": {
+    "html": "<p>The first line of output displays the number <span class=\"tex2jax_process\">$W$</span> of possible opening moves for thefirst player that would result in them winning, assuming bothplayers play perfectly. Then <span class=\"tex2jax_process\">$W$</span> lines follow, the <span class=\"tex2jax_process\">$i$</span>th of which contains two integers<span class=\"tex2jax_process\">$A_ i, D_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, D_ i \\leq N, |A_ i - D_ i| =1$</span>) indicating that moving the stone at <span class=\"tex2jax_process\">$A_ i$</span> to capture the stone atposition <span class=\"tex2jax_process\">$D_ i$</span> is onepossible opening move that would result in the first playerwinning. These lines should be presented in lexicographicalordering, i.e. for <span class=\"tex2jax_process\">$1 \\leq i &lt;N$</span> we have either a) <span class=\"tex2jax_process\">$A_ i&lt; A_{i+1}$</span> or b) <span class=\"tex2jax_process\">$A_ i= A_{i+1}$</span> and <span class=\"tex2jax_process\">$D_ i &lt;D_{i+1}$</span>.</p>",
+    "text": "The first line of output displays the number W of possible opening moves for the first player that would result in them winning, assuming both players play perfectly. Then W lines follow, the ith of which contains two integers A_ i, D_ i ($1 <= A_ i, D_ i <= N, |A_ i - D_ i| = 1) indicating that moving the stone at A_ i$ to capture the stone at position D_ i is one possible opening move that would result in the first player winning. These lines should be presented in lexicographical ordering, i.e. for $1 <= i < N we have either a) A_ i < A_{i+1} or b) A_ i = A_{i+1} and D_ i < D_{i+1}$."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nBWBW",
+      "output": "2\n2 3\n3 2"
+    },
+    {
+      "input": "11\n.BW.WB..W..",
+      "output": "0"
+    },
+    {
+      "input": "8\nBBBBW.BW",
+      "output": "1\n5 4"
+    },
+    {
+      "input": "9\nBBBBBW.BW",
+      "output": "0"
+    },
+    {
+      "input": "12\nWBBWBWWBBWBW",
+      "output": "5\n2 1\n4 5\n5 4\n10 11\n11 10"
+    },
+    {
+      "input": "11\nWBBWWWBBWBW",
+      "output": "5\n1 2\n4 3\n9 10\n10 9\n11 10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "319",
+    "fullSolves": "38",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

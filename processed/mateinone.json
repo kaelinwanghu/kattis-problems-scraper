@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/mateinone",
+  "ProblemTitle": "Mate in One",
+  "ProblemSlug": "mateinone",
+  "ProblemDescription": "\"White to move, mate in one.\" When you are looking back in old editions of the New in Chess magazine, you find loads of chess puzzles. Unfortunately, you realize that it was way too long since you played chess. Even trivial puzzles such as finding a mate in one now far exceed your ability. But, perseverance is the key to success. You realize that you can instead use your new-found algorithmic skills to solve the problem by coding a program to find the winning move. You will be given a chess board, which satisfy: No player may castle. No player can perform an en passant1 The board is a valid chess position. White can mate black in a single, unique move. Write a program to output the move that white should play to mate black. Input The board is given as a $8 * 8$ grid of letters. The first line is rank 8 on the chess board, and the last row is rank 1. The first column is the a-file, and the last column the h-file. Each character represents a piece as follows: P white pawn N white knight B white bishop R white rook Q white queen K white king p black pawn n black knight b black bishop r black rook q black queen k black king . empty square Output Output a move on the form a1b2, where a1 is the square to move a piece from (written as the file, a-h, followed by the rank, 1-8) and b2 is the square to move the piece to.",
+  "ProblemDescriptionHtml": "<blockquote class=\"quote\">\"White to move, mate in one.\"</blockquote><p>When you are looking back in old editions of the New inChess magazine, you find loads of chess puzzles. Unfortunately,you realize that it was way too long since you played chess.Even trivial puzzles such as finding a mate in one now farexceed your ability.</p><p>But, perseverance is the key to success. You realize thatyou can instead use your new-found algorithmic skills to solvethe problem by coding a program to find the winning move.</p><p>You will be given a chess board, which satisfy:</p><ul class=\"itemize\"><li><p>No player may castle.</p></li><li><p>No player can perform an en passant<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a></p></li><li><p>The board is a valid chess position.</p></li><li><p>White can mate black in a single, unique move.</p></li></ul><p>Write a program to output the move that white should play tomate black.</p><h2>Input</h2><p>The board is given as a <span class=\"tex2jax_process\">$8\\times 8$</span> grid of letters. The first line is rank 8 onthe chess board, and the last row is rank 1. The first columnis the a-file, and the last column the h-file.</p><p>Each character represents a piece as follows:</p><dl class=\"description\"><dt>P</dt><dd><p>white pawn</p></dd><dt>N</dt><dd><p>white knight</p></dd><dt>B</dt><dd><p>white bishop</p></dd><dt>R</dt><dd><p>white rook</p></dd><dt>Q</dt><dd><p>white queen</p></dd><dt>K</dt><dd><p>white king</p></dd><dt>p</dt><dd><p>black pawn</p></dd><dt>n</dt><dd><p>black knight</p></dd><dt>b</dt><dd><p>black bishop</p></dd><dt>r</dt><dd><p>black rook</p></dd><dt>q</dt><dd><p>black queen</p></dd><dt>k</dt><dd><p>black king</p></dd><dt>.</dt><dd><p>empty square</p></dd></dl><h2>Output</h2><p>Output a move on the form <tt class=\"ttfamily\">a1b2</tt>,where <tt class=\"ttfamily\">a1</tt> is the square to move apiece from (written as the file, <tt class=\"ttfamily\">a-h</tt>,followed by the rank, <tt class=\"ttfamily\">1-8</tt>) and<tt class=\"ttfamily\">b2</tt> is the square to move the pieceto.</p>",
+  "InputSection": {
+    "html": "<p>The board is given as a <span class=\"tex2jax_process\">$8\\times 8$</span> grid of letters. The first line is rank 8 onthe chess board, and the last row is rank 1. The first columnis the a-file, and the last column the h-file.</p><p>Each character represents a piece as follows:</p><dl class=\"description\"><dt>P</dt><dd><p>white pawn</p></dd><dt>N</dt><dd><p>white knight</p></dd><dt>B</dt><dd><p>white bishop</p></dd><dt>R</dt><dd><p>white rook</p></dd><dt>Q</dt><dd><p>white queen</p></dd><dt>K</dt><dd><p>white king</p></dd><dt>p</dt><dd><p>black pawn</p></dd><dt>n</dt><dd><p>black knight</p></dd><dt>b</dt><dd><p>black bishop</p></dd><dt>r</dt><dd><p>black rook</p></dd><dt>q</dt><dd><p>black queen</p></dd><dt>k</dt><dd><p>black king</p></dd><dt>.</dt><dd><p>empty square</p></dd></dl>",
+    "text": "The board is given as a $8 * 8$ grid of letters. The first line is rank 8 on the chess board, and the last row is rank 1. The first column is the a-file, and the last column the h-file. Each character represents a piece as follows: P white pawn N white knight B white bishop R white rook Q white queen K white king p black pawn n black knight b black bishop r black rook q black queen k black king . empty square"
+  },
+  "OutputSection": {
+    "html": "<p>Output a move on the form <tt class=\"ttfamily\">a1b2</tt>,where <tt class=\"ttfamily\">a1</tt> is the square to move apiece from (written as the file, <tt class=\"ttfamily\">a-h</tt>,followed by the rank, <tt class=\"ttfamily\">1-8</tt>) and<tt class=\"ttfamily\">b2</tt> is the square to move the pieceto.</p>",
+    "text": "Output a move on the form a1b2, where a1 is the square to move a piece from (written as the file, a-h, followed by the rank, 1-8) and b2 is the square to move the piece to."
+  },
+  "SampleIO": [
+    {
+      "input": "rn...q.b\npb..pPkp\n.p......\n..ppN..p\n...P....\n..NB....\nPPPQ.PP.\n..KR....",
+      "output": "d2g5"
+    },
+    {
+      "input": "..kr...r\np..n..pp\n.p.Bnp..\n....p...\n........\n........\nPPP..PPP\n...RKB.R",
+      "output": "f1a6"
+    },
+    {
+      "input": "rnbq..kr\n.p.n..pp\np...p...\n...pP...\n......Q.\nB.PB....\nP.P..PPP\nR....RK.",
+      "output": "g4e6"
+    },
+    {
+      "input": "r.bqkb.r\npp.npppp\n.....n..\n.....N..\n...PN...\n........\nPPPBQPPP\nR...KB.R",
+      "output": "e4d6"
+    },
+    {
+      "input": "........\n.....p..\n...p....\nb...Q.K.\nk.nq....\np..NR..r\n..P..P..\nR..Bn...",
+      "output": "e5e8"
+    },
+    {
+      "input": ".rbq..r.\np.Pk.K.b\n.P.bnp..\n..n....p\n........\n........\n....p...\n...R....",
+      "output": "c7b8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Introduction to Algorithms, Danderyds Gymnasium",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2886",
+    "fullSolves": "31",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

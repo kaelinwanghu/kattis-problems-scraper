@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/stayingonsides",
+  "ProblemTitle": "Staying Onsides",
+  "ProblemSlug": "stayingonsides",
+  "ProblemDescription": "It’s the 2018 Champions League final, the pinnacle of European club soccer, and the two finalist teams are at war for the tournament cup. Real Madrid is coming in hot with a counter-attack for a goal opportunity. Marcelo is about to cross the ball to Gareth Bale, who is sprinting alongside the opponent’s defender, trying to get in position to receive the pass. Bale, however, needs to be careful with not being offsides. Once Marcelo kicks the ball for the pass, Bale can not be ahead of the defender, though being exactly beside the defender makes him safe. We know the number of seconds before Marcelo passes the ball, s, and we can also tell the position pd of the defender and pb of Bale, both in meters away from the end line. On top of that, we also have the defender’s constant speed sd and Bale’s constant speed sb, both in meters/second. However, though the defender is running straight towards the goal in a $90^{\\circ }$ angle from the right sideline, Bale is coming in at an angle from the right sideline, a. Will Bale be offsides? Input The first line contains the integer N, the number of scenarios/test cases given, where ($1 <= N <= 10$). Each test case is composed of three lines. The first test case line contains two space-separated integers, s, the number of seconds, where ($1 <= s <= 5), and a$, the angle of Bale’s run, where ($45 <= a <= 135$). The second test case line contains two space-separated integers denoting the pd and the sd of the defender, where ($30 <= pd <= 60) and (1 <= sd <= 10$). The third test case line contains two space-separated integers denoting the pb and the sb of Bale, where (30 <= pb <= 60) and (1 <= sb <= 10). Output For each test case, print out YES if Bale will be ahead of the defender (offsides) at the time of the pass. Print out NO if he will not.",
+  "ProblemDescriptionHtml": "<p>It’s the <span class=\"tex2jax_process\">$2018$</span>Champions League final, the pinnacle of European club soccer,and the two finalist teams are at war for the tournament cup.Real Madrid is coming in hot with a counter-attack for a goalopportunity. Marcelo is about to cross the ball to Gareth Bale,who is sprinting alongside the opponent’s defender, trying toget in position to receive the pass. Bale, however, needs to becareful with not being offsides. Once Marcelo kicks the ballfor the pass, Bale can not be ahead of the defender, thoughbeing exactly beside the defender makes him safe.<br>We know the number of seconds before Marcelo passes the ball,<span class=\"tex2jax_process\">$s$</span>, and we can also tellthe position <span class=\"tex2jax_process\">$pd$</span> of thedefender and <span class=\"tex2jax_process\">$pb$</span> of Bale,both in meters away from the end line. On top of that, we alsohave the defender’s constant speed <span class=\"tex2jax_process\">$sd$</span> and Bale’s constant speed<span class=\"tex2jax_process\">$sb$</span>, both inmeters/second. However, though the defender is running straighttowards the goal in a <span class=\"tex2jax_process\">$90^{\\circ}$</span> angle from the right sideline, Bale is coming in atan angle from the right sideline, <span class=\"tex2jax_process\">$a$</span>. Will Bale be offsides?</p><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span>, the number of scenarios/testcases given, where (<span class=\"tex2jax_process\">$1 \\leq N\\leq 10$</span>).<br>Each test case is composed of three lines.<br>The first test case line contains two space-separated integers,<span class=\"tex2jax_process\">$s$</span>, the number ofseconds, where (<span class=\"tex2jax_process\">$1 \\leq s \\leq5$</span>), and <span class=\"tex2jax_process\">$a$</span>, theangle of Bale’s run, where (<span class=\"tex2jax_process\">$45\\leq a \\leq 135$</span>).<br>The second test case line contains two space-separated integersdenoting the <span class=\"tex2jax_process\">$pd$</span> and the<span class=\"tex2jax_process\">$sd$</span> of the defender,where (<span class=\"tex2jax_process\">$30 \\leq pd \\leq60$</span>) and (<span class=\"tex2jax_process\">$1 \\leq sd \\leq10$</span>).<br>The third test case line contains two space-separated integersdenoting the <span class=\"tex2jax_process\">$pb$</span> and the<span class=\"tex2jax_process\">$sb$</span> of Bale, where(<span class=\"tex2jax_process\">$30 \\leq pb \\leq 60$</span>) and(<span class=\"tex2jax_process\">$1 \\leq sb \\leq 10$</span>).</p><h2>Output</h2><p>For each test case, print out YES if Bale will be ahead ofthe defender (offsides) at the time of the pass. Print out NOif he will not.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span>, the number of scenarios/testcases given, where (<span class=\"tex2jax_process\">$1 \\leq N\\leq 10$</span>).<br>Each test case is composed of three lines.<br>The first test case line contains two space-separated integers,<span class=\"tex2jax_process\">$s$</span>, the number ofseconds, where (<span class=\"tex2jax_process\">$1 \\leq s \\leq5$</span>), and <span class=\"tex2jax_process\">$a$</span>, theangle of Bale’s run, where (<span class=\"tex2jax_process\">$45\\leq a \\leq 135$</span>).<br>The second test case line contains two space-separated integersdenoting the <span class=\"tex2jax_process\">$pd$</span> and the<span class=\"tex2jax_process\">$sd$</span> of the defender,where (<span class=\"tex2jax_process\">$30 \\leq pd \\leq60$</span>) and (<span class=\"tex2jax_process\">$1 \\leq sd \\leq10$</span>).<br>The third test case line contains two space-separated integersdenoting the <span class=\"tex2jax_process\">$pb$</span> and the<span class=\"tex2jax_process\">$sb$</span> of Bale, where(<span class=\"tex2jax_process\">$30 \\leq pb \\leq 60$</span>) and(<span class=\"tex2jax_process\">$1 \\leq sb \\leq 10$</span>).</p>",
+    "text": "The first line contains the integer N, the number of scenarios/test cases given, where ($1 <= N <= 10$). Each test case is composed of three lines. The first test case line contains two space-separated integers, s, the number of seconds, where ($1 <= s <= 5), and a$, the angle of Bale’s run, where ($45 <= a <= 135$). The second test case line contains two space-separated integers denoting the pd and the sd of the defender, where ($30 <= pd <= 60) and (1 <= sd <= 10$). The third test case line contains two space-separated integers denoting the pb and the sb of Bale, where (30 <= pb <= 60) and (1 <= sb <= 10)."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print out YES if Bale will be ahead ofthe defender (offsides) at the time of the pass. Print out NOif he will not.</p>",
+    "text": "For each test case, print out YES if Bale will be ahead of the defender (offsides) at the time of the pass. Print out NO if he will not."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n2 45\n30 2\n30 2",
+      "output": "NO"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "CodePSU"
+    ],
+    "source": "CodePSU Spring 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "69",
+    "fullSolves": "22",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

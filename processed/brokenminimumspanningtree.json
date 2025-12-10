@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/brokenminimumspanningtree",
+  "ProblemTitle": "Broken Minimum Spanning Tree",
+  "ProblemSlug": "brokenminimumspanningtree",
+  "ProblemDescription": "Ethan was tasked with finding a minimum spanning tree of a weighted, connected, undirected graph. However, he misunderstood the task and found a spanning tree that may not be minimal. To make his spanning tree a minimum spanning tree, you perform a sequence of edge swaps. An edge swap removes one edge from the spanning tree and adds an edge from the graph which is not currently in the spanning tree. After each edge swap, the tree must still be a spanning tree. What is the minimum number of edge swaps you must perform to fix Ethan’s minimum spanning tree? Input The first line of input contains two integers n ($2 \\le n \\le 2\\, 000) and m (n-1 \\le m \\le 3\\, 000$), where n is the number of nodes in the graph and m is the number of edges in the graph. The nodes are numbered from 1 to n. Each of the next m lines contains three integers u, v ($1 \\le u,v \\le n, u \\ne v), and w (1 \\le w \\le 10^9$), signifying an edge connecting nodes u and v with weight w. The edges are numbered from 1 to m. It is guaranteed that the graph is connected. The first n-1 edges of the input are Ethan’s initial spanning tree. The graph may not be simple; there can be multiple edges between the same pair of nodes. Output Output a single integer k, which is the minimum number of edge swaps needed to make the spanning tree a minimum spanning tree. Then output k lines, each with two integers a and b, where a is the number of the edge to remove and b is the number of the edge to add. If there are multiple sets of k edge swaps that work, any one will be accepted.",
+  "ProblemDescriptionHtml": "<p>Ethan was tasked with finding a minimum spanning tree of aweighted, connected, undirected graph. However, hemisunderstood the task and found a spanning tree that may notbe minimal. To make his spanning tree a minimum spanning tree,you perform a sequence of edge swaps. An edge swap removes oneedge from the spanning tree and adds an edge from the graphwhich is not currently in the spanning tree. After each edgeswap, the tree must still be a spanning tree. What is theminimum number of edge swaps you must perform to fix Ethan’sminimum spanning tree?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 2\\, 000$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\le m \\le 3\\, 000$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number of nodesin the graph and <span class=\"tex2jax_process\">$m$</span> isthe number of edges in the graph. The nodes are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains three integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le u,v \\le n, u \\ne v$</span>), and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 10^9$</span>), signifying an edge connecting nodes<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> with weight <span class=\"tex2jax_process\">$w$</span>. The edges are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$m$</span>.</p><p>It is guaranteed that the graph is connected. The first<span class=\"tex2jax_process\">$n-1$</span> edges of the inputare Ethan’s initial spanning tree. The graph may not be simple;there can be multiple edges between the same pair of nodes.</p><h2>Output</h2><p>Output a single integer <span class=\"tex2jax_process\">$k$</span>, which is the minimum number ofedge swaps needed to make the spanning tree a minimum spanningtree. Then output <span class=\"tex2jax_process\">$k$</span>lines, each with two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$a$</span> is the number of the edge toremove and <span class=\"tex2jax_process\">$b$</span> is thenumber of the edge to add. If there are multiple sets of<span class=\"tex2jax_process\">$k$</span> edge swaps that work,any one will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 2\\, 000$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n-1 \\le m \\le 3\\, 000$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number of nodesin the graph and <span class=\"tex2jax_process\">$m$</span> isthe number of edges in the graph. The nodes are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains three integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le u,v \\le n, u \\ne v$</span>), and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 10^9$</span>), signifying an edge connecting nodes<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> with weight <span class=\"tex2jax_process\">$w$</span>. The edges are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$m$</span>.</p><p>It is guaranteed that the graph is connected. The first<span class=\"tex2jax_process\">$n-1$</span> edges of the inputare Ethan’s initial spanning tree. The graph may not be simple;there can be multiple edges between the same pair of nodes.</p>",
+    "text": "The first line of input contains two integers n ($2 \\le n \\le 2\\, 000) and m (n-1 \\le m \\le 3\\, 000$), where n is the number of nodes in the graph and m is the number of edges in the graph. The nodes are numbered from 1 to n. Each of the next m lines contains three integers u, v ($1 \\le u,v \\le n, u \\ne v), and w (1 \\le w \\le 10^9$), signifying an edge connecting nodes u and v with weight w. The edges are numbered from 1 to m. It is guaranteed that the graph is connected. The first n-1 edges of the input are Ethan’s initial spanning tree. The graph may not be simple; there can be multiple edges between the same pair of nodes."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer <span class=\"tex2jax_process\">$k$</span>, which is the minimum number ofedge swaps needed to make the spanning tree a minimum spanningtree. Then output <span class=\"tex2jax_process\">$k$</span>lines, each with two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$a$</span> is the number of the edge toremove and <span class=\"tex2jax_process\">$b$</span> is thenumber of the edge to add. If there are multiple sets of<span class=\"tex2jax_process\">$k$</span> edge swaps that work,any one will be accepted.</p>",
+    "text": "Output a single integer k, which is the minimum number of edge swaps needed to make the spanning tree a minimum spanning tree. Then output k lines, each with two integers a and b, where a is the number of the edge to remove and b is the number of the edge to add. If there are multiple sets of k edge swaps that work, any one will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n1 2 10\n2 3 3\n3 4 1\n1 4 4",
+      "output": "1\n1 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2023 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "991",
+    "fullSolves": "99",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/guardevaders",
+  "ProblemTitle": "Guard Evaders",
+  "ProblemSlug": "guardevaders",
+  "ProblemDescription": "Here is a new game to play. You and a team of your friends sequentially run through a row of guards (a bit like in the playground game “Rover, Red Rover.”) The guards may be facing forward, left, or right. When facing forward, they can’t see you coming until it’s too late, because they have very limited peripheral vision. (Perhaps they wear blinders.) They can similarly not see you if they are facing sideways away from you as you come through. However, as soon as you pass between a pair of guards, they do hear you and turn to face where you came through, so that if you tried to pass through the same pair of guards again they would be positioned to stop you. Two guards stop a player trying to pass between them if at least one of them is facing the gap that the player attempts to run through. More formally: Given a row of g guards labeled 1 through g from left to right, each player chooses to run through the gap between guards i and i+1 (for some 1 <= i <= g-1). A player cannot run to the left of the first guard or to the right of the last. If either guard i is facing right or guard i+1 is facing left (or both), the player is caught. Otherwise, guard i turns to face right and guard i+1 turns to face left. No other guards change orientation. Given how the guards are initially facing and the number of players p on your team, can all p players run through the guards without getting caught? Input The first line of input contains two positive integers: the number of guards g (2 <= g <= 10) and the number of players on your team p (1<= p <= 50). The second line contains a string of uppercase letters representing the directions each of the guards is initially facing. Each character in the string is either L (left), F (forward), or R (right). The first illustration shows four guards configured according to input string RFRL. Output If with optimal play all players can make it past the guards without getting caught, print 1. Otherwise print 0.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/guardevaders/file/statement/en/img-0001.jpg\" alt=\"/problems/guardevaders/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>Here is a new game to play. You and a team of yourfriends sequentially run through a row of guards (a bit like inthe playground game “Rover, Red Rover.”) The guards may befacing forward, left, or right. When facing forward, they can’tsee you coming until it’s too late, because they have verylimited peripheral vision. (Perhaps they wear blinders.) Theycan similarly not see you if they are facing sideways away fromyou as you come through. However, as soon as you pass between apair of guards, they do hear you and turn to face where youcame through, so that if you tried to pass through the samepair of guards again they would be positioned to stop you. Twoguards stop a player trying to pass between them if at leastone of them is facing the gap that the player attempts to runthrough.<p>More formally: Given a row of <span class=\"tex2jax_process\">$g$</span> guards labeled <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$g$</span> from left to right, each playerchooses to run through the gap between guards <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$i+1$</span> (for some <span class=\"tex2jax_process\">$1 \\leq i \\leq g-1$</span>). A player cannotrun to the left of the first guard or to the right of the last.If either guard <span class=\"tex2jax_process\">$i$</span> isfacing right or guard <span class=\"tex2jax_process\">$i+1$</span> is facing left (or both), theplayer is caught. Otherwise, guard <span class=\"tex2jax_process\">$i$</span> turns to face right and guard<span class=\"tex2jax_process\">$i+1$</span> turns to face left.No other guards change orientation.</p><p>Given how the guards are initially facing and the number ofplayers <span class=\"tex2jax_process\">$p$</span> on your team,can all <span class=\"tex2jax_process\">$p$</span> players runthrough the guards without getting caught?</p><div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/guardevaders/file/statement/en/img-0002.jpg\" alt=\"/problems/guardevaders/file/statement/en/img-0002.jpg\" class=\"illustration\"><div class=\"description\"></div></div><h2>Input</h2><p>The first line of input contains two positive integers: thenumber of guards <span class=\"tex2jax_process\">$g$</span><span class=\"tex2jax_process\">$(2 \\leq g \\leq 10)$</span> andthe number of players on your team <span class=\"tex2jax_process\">$p$</span> <span class=\"tex2jax_process\">$(1\\leq p \\leq 50)$</span>. The second linecontains a string of uppercase letters representing thedirections each of the guards is initially facing. Eachcharacter in the string is either <tt class=\"ttfamily\">L</tt>(left), <tt class=\"ttfamily\">F</tt> (forward), or <tt class=\"ttfamily\">R</tt> (right). The first illustration shows fourguards configured according to input string <tt class=\"ttfamily\">RFRL</tt>.</p><h2>Output</h2><p>If with optimal play all players can make it past the guardswithout getting caught, print <tt class=\"ttfamily\">1</tt>.Otherwise print <tt class=\"ttfamily\">0</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two positive integers: thenumber of guards <span class=\"tex2jax_process\">$g$</span><span class=\"tex2jax_process\">$(2 \\leq g \\leq 10)$</span> andthe number of players on your team <span class=\"tex2jax_process\">$p$</span> <span class=\"tex2jax_process\">$(1\\leq p \\leq 50)$</span>. The second linecontains a string of uppercase letters representing thedirections each of the guards is initially facing. Eachcharacter in the string is either <tt class=\"ttfamily\">L</tt>(left), <tt class=\"ttfamily\">F</tt> (forward), or <tt class=\"ttfamily\">R</tt> (right). The first illustration shows fourguards configured according to input string <tt class=\"ttfamily\">RFRL</tt>.</p>",
+    "text": "The first line of input contains two positive integers: the number of guards g (2 <= g <= 10) and the number of players on your team p (1<= p <= 50). The second line contains a string of uppercase letters representing the directions each of the guards is initially facing. Each character in the string is either L (left), F (forward), or R (right). The first illustration shows four guards configured according to input string RFRL."
+  },
+  "OutputSection": {
+    "html": "<p>If with optimal play all players can make it past the guardswithout getting caught, print <tt class=\"ttfamily\">1</tt>.Otherwise print <tt class=\"ttfamily\">0</tt>.</p>",
+    "text": "If with optimal play all players can make it past the guards without getting caught, print 1. Otherwise print 0."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1\nRFRL",
+      "output": "1"
+    },
+    {
+      "input": "4 2\nRFRL",
+      "output": "0"
+    },
+    {
+      "input": "4 4\nFFFF",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Chuck Riedesel",
+      "Josh Brown-Kramer"
+    ],
+    "source": "North Central Regional Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "182",
+    "fullSolves": "167",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

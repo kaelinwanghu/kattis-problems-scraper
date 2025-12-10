@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kioskconstruction",
+  "ProblemTitle": "Kiosk Construction",
+  "ProblemSlug": "kioskconstruction",
+  "ProblemDescription": "CC BY 2.0 by Zion National Park on Flickr You are planning to start a Beautifully Arranged Placid Camping. You already have bought a field, which you have divided into a $h * w$-grid of plots, and numbered them with distinct numbers a_{ij} from 1 to h * w. However, you forgot one thing: you still need to place the reception kiosk at one of the plots. You want to minimise the maximal distance that any guest will walk from the reception kiosk to their plot. Guests will however not take the shortest path to their plot, but instead they follow the following procedure, starting at the reception kiosk: Look at the numbers of the four neighbouring plots. Go to the plot with the number closest to the destination number. In case of a tie, out of the two tying plots, go to the one with the number closest to the current plot number. Repeat until the destination is reached. Note that this procedure might not terminate in some cases. Given the numbering of the plots, find the plot number of the optimal position for the reception kiosk and the maximal walking distance to any plot from this kiosk. If, for every possible position for the reception kiosk, there is at least one plot for which the procedure outlined above does not terminate, output that this is impossible. Figure 1 shows the third sample case: one solution is to put the kiosk in plot 4, so that every other plot is at most distance 3 away. Placing the kiosk in plot 7 does not work as plot 9 cannot be reached from there. Figure 1: Visualisation of the third sample case. Input The input consists of: One line with two integers h and w (2<= h, w<= 40), the dimensions of the camping. h lines, the ith of which contains w integers $a_{i, 1}, \\ldots , a_{i, n} (1 <= a_{i, j} <= h * w$), the plot numbers. It is guaranteed that all numbers from 1 to h * w occur exactly once. Output If there is a position for the reception kiosk such that every other plot can be reached, then output the optimal position for the reception kiosk and the corresponding maximal walking distance. Otherwise, output “impossible”. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:22.00%\" class=\"illustration\"><img src=\"/problems/kioskconstruction/file/statement/en/img-0001.jpg\" alt=\"/problems/kioskconstruction/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC BY 2.0 by Zion National Park on Flickr</div></div><p>You are planning to start a Beautifully Arranged PlacidCamping. You already have bought a field, which you havedivided into a <span class=\"tex2jax_process\">$h \\timesw$</span>-grid of plots, and numbered them with distinctnumbers <span class=\"tex2jax_process\">$a_{ij}$</span> from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$h \\cdot w$</span>. However, you forgot onething: you still need to place the reception kiosk at one ofthe plots. You want to minimise the maximal distance that anyguest will walk from the reception kiosk to their plot. Guestswill however not take the shortest path to their plot, butinstead they follow the following procedure, starting at thereception kiosk:</p><ul class=\"itemize\"><li><p>Look at the numbers of the four neighbouring plots.</p></li><li><p>Go to the plot with the number closest to thedestination number. In case of a tie, out of the two tyingplots, go to the one with the number closest to the currentplot number.</p></li><li><p>Repeat until the destination is reached.</p></li></ul><p>Note that this procedure might not terminate in somecases.</p><p>Given the numbering of the plots, find the plot number ofthe optimal position for the reception kiosk and the maximalwalking distance to any plot from this kiosk. If, for everypossible position for the reception kiosk, there is at leastone plot for which the procedure outlined above does notterminate, output that this is impossible.</p><p>Figure&nbsp;1 shows the third sample case: one solution isto put the kiosk in plot <span class=\"tex2jax_process\">$4$</span>, so that every other plot is atmost distance <span class=\"tex2jax_process\">$3$</span> away.Placing the kiosk in plot <span class=\"tex2jax_process\">$7$</span> does not work as plot <span class=\"tex2jax_process\">$9$</span> cannot be reached from there.</p><div id=\"fig:kiosk\" class=\"figure\"><center><img src=\"/problems/kioskconstruction/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{fig.pdf}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualisation of the third sample case.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$2\\leq h, w\\leq 40$</span>), thedimensions of the camping.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains <span class=\"tex2jax_process\">$w$</span> integers<span class=\"tex2jax_process\">$a_{i, 1}, \\ldots , a_{i,n}$</span> (<span class=\"tex2jax_process\">$1 \\leq a_{i, j}\\leq h \\cdot w$</span>), the plot numbers. It is guaranteedthat all numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$h \\cdot w$</span> occur exactlyonce.</p></li></ul><h2>Output</h2><p>If there is a position for the reception kiosk such thatevery other plot can be reached, then output the optimalposition for the reception kiosk and the corresponding maximalwalking distance. Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$2\\leq h, w\\leq 40$</span>), thedimensions of the camping.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains <span class=\"tex2jax_process\">$w$</span> integers<span class=\"tex2jax_process\">$a_{i, 1}, \\ldots , a_{i,n}$</span> (<span class=\"tex2jax_process\">$1 \\leq a_{i, j}\\leq h \\cdot w$</span>), the plot numbers. It is guaranteedthat all numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$h \\cdot w$</span> occur exactlyonce.</p></li></ul>",
+    "text": "The input consists of: One line with two integers h and w (2<= h, w<= 40), the dimensions of the camping. h lines, the ith of which contains w integers $a_{i, 1}, \\ldots , a_{i, n} (1 <= a_{i, j} <= h * w$), the plot numbers. It is guaranteed that all numbers from 1 to h * w occur exactly once."
+  },
+  "OutputSection": {
+    "html": "<p>If there is a position for the reception kiosk such thatevery other plot can be reached, then output the optimalposition for the reception kiosk and the corresponding maximalwalking distance. Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+    "text": "If there is a position for the reception kiosk such that every other plot can be reached, then output the optimal position for the reception kiosk and the corresponding maximal walking distance. Otherwise, output “impossible”. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\n1 2 3\n6 5 4",
+      "output": "2 2"
+    },
+    {
+      "input": "3 3\n1 4 8\n7 5 2\n3 9 6",
+      "output": "impossible"
+    },
+    {
+      "input": "3 3\n9 3 1\n4 7 2\n8 6 5",
+      "output": "4 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.11",
+    "shortest": "1200",
+    "fullSolves": "7",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

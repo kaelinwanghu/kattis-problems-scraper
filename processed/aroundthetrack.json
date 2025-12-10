@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/aroundthetrack",
+  "ProblemTitle": "Around the Track",
+  "ProblemSlug": "aroundthetrack",
+  "ProblemDescription": "In order to compare race tracks, we wish to compute their lengths. A racetrack is strictly two-dimensional (no elevation). It is described by two simple polygons, where one is completely contained inside the other. The track is the region between these two polygons. We define the length of the track as the absolute minimum distance that one needs to travel in order to complete a lap. This could involve traveling on the very edge of the track and arbitrarily sharp cornering (see Figure 1). Figure 1: Illustration of sample input number 3 together with the shortest route around the track (dashed). Input The input consists of: one line with one integer n (3 <= n <= 50), the number of vertices of the inner polygon; n lines, the ith of which contains two integers $x_ i and y_ i$ ($ -5\\, 000 <= x_ i, y_ i <= 5\\, 000): the coordinates of the i$th vertex of the inner polygon; one line with one integer m (3 <= m <= 50), the number of vertices of the outer polygon; m lines, the ith of which contains two integers $x_ i and y_ i$ ($ -5\\, 000 <= x_ i, y_ i <= 5\\, 000): the coordinates of the i$th vertex of the outer polygon. For both polygons, the vertices are given in counterclockwise order. The borders of the two polygons do not intersect or touch each other. Output Output one line with one floating point number: the length of the race track. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>In order to compare race tracks, we wish to compute theirlengths. A racetrack is strictly two-dimensional (noelevation). It is described by two simple polygons, where oneis completely contained inside the other. The track is theregion between these two polygons. We define the length of thetrack as the absolute minimum distance that one needs to travelin order to complete a lap. This could involve traveling on thevery edge of the track and arbitrarily sharp cornering (seeFigure&nbsp;1).</p><div id=\"fig:racetrack:sample\" class=\"figure\"><center><img src=\"/problems/aroundthetrack/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{racetrack-3}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of sample input number 3together with the shortest route around the track(dashed).</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3 \\leq n \\leq 50$</span>), the number ofvertices of the inner polygon;</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$ -5\\, 000 \\leq x_ i, y_ i\\leq 5\\, 000$</span>): the coordinates of the <span class=\"tex2jax_process\">$i$</span>th vertex of the innerpolygon;</p></li><li><p>one line with one integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$3 \\leq m \\leq 50$</span>), the number ofvertices of the outer polygon;</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$ -5\\, 000 \\leq x_ i, y_ i\\leq 5\\, 000$</span>): the coordinates of the <span class=\"tex2jax_process\">$i$</span>th vertex of the outerpolygon.</p></li></ul><p>For both polygons, the vertices are given incounterclockwise order. The borders of the two polygons do notintersect or touch each other.</p><h2>Output</h2><p>Output one line with one floating point number: the lengthof the race track. Your answer should have an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3 \\leq n \\leq 50$</span>), the number ofvertices of the inner polygon;</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$ -5\\, 000 \\leq x_ i, y_ i\\leq 5\\, 000$</span>): the coordinates of the <span class=\"tex2jax_process\">$i$</span>th vertex of the innerpolygon;</p></li><li><p>one line with one integer <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$3 \\leq m \\leq 50$</span>), the number ofvertices of the outer polygon;</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$ -5\\, 000 \\leq x_ i, y_ i\\leq 5\\, 000$</span>): the coordinates of the <span class=\"tex2jax_process\">$i$</span>th vertex of the outerpolygon.</p></li></ul><p>For both polygons, the vertices are given incounterclockwise order. The borders of the two polygons do notintersect or touch each other.</p>",
+    "text": "The input consists of: one line with one integer n (3 <= n <= 50), the number of vertices of the inner polygon; n lines, the ith of which contains two integers $x_ i and y_ i$ ($ -5\\, 000 <= x_ i, y_ i <= 5\\, 000): the coordinates of the i$th vertex of the inner polygon; one line with one integer m (3 <= m <= 50), the number of vertices of the outer polygon; m lines, the ith of which contains two integers $x_ i and y_ i$ ($ -5\\, 000 <= x_ i, y_ i <= 5\\, 000): the coordinates of the i$th vertex of the outer polygon. For both polygons, the vertices are given in counterclockwise order. The borders of the two polygons do not intersect or touch each other."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line with one floating point number: the lengthof the race track. Your answer should have an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output one line with one floating point number: the length of the race track. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 1\n2 1\n1 2\n3\n0 0\n4 0\n0 4",
+      "output": "3.41421356237309"
+    },
+    {
+      "input": "5\n1 1\n5 1\n5 5\n3 3\n1 5\n4\n0 0\n6 0\n6 6\n0 6",
+      "output": "16"
+    },
+    {
+      "input": "5\n1 1\n5 1\n5 5\n3 3\n1 5\n5\n0 0\n6 0\n6 6\n3 4\n0 6",
+      "output": "16.4721359549996"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Thomas Beuman"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2016",
+    "fullSolves": "36",
+    "ratio": "41%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

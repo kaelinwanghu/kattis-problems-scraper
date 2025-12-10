@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/slalom2",
+  "ProblemTitle": "Slalom 2",
+  "ProblemSlug": "slalom2",
+  "ProblemDescription": "You are competing in a ski slalom, and you need to select the best skis for the race. The format of the race is that there are N pairs of left and right gates, where each right gate is W metres to the right of its corresponding left gate, and you may neither pass to the left of the left gate nor to the right of the right gate. The i-th pair of gates occurs at distance y_{i} down the hill, with the horizontal position of the i<sup>th</sup> left gate given by x_{i}. Each gate is further down the hill than the previous gate (i.e. y_{i} < y_{i+1} for all i). You may select from S pairs of skis, where the j-th pair has speed s_{j}. Your movement is governed by the following rule: if you select a pair of skis with speed s_{j}, you move with a constant downward velocity of s_{j} metres per second. Additionally, at any time you may move at a horizontal speed of at most v_{h} metres per second. You may start and finish at any two horizontal positions. Determine which pair of skis will allow you to get through the race course, passing through all the gates, in the shortest amount of time. Input Specification The first line of input contains the three integers W, v_{h}, and N, separated by spaces, with 1 <= W <= 10^8, 1 <= v_{h} <= 10^6, and $1 <= N <= 10^5$. The following N lines of input each contain two integers x_{i} and y_{i}, the horizontal and vertical positions respectively of the i-th left gate, with 1 <= x_{i},\\, y_{i} <= 10^8. The next line of input contains an integer S, the number of skis, with 1 <= S <= 10^6. The following S lines of input each contain one integer s_{j}, the speed of the j-th pair of skis, with 1 <= s_{j} <= 10^6. Output Specification If it is impossible to complete the race with any pair of skis, print the line IMPOSSIBLE. Otherwise, print the vertical speed s_{j} of the pair of skis that allows you to get through the race course in the shortest time.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/slalom2/file/statement/en/img-0001.png\" alt=\"/problems/slalom2/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>You are competing in a ski slalom, and you need to selectthe best skis for the race. The format of the race is thatthere are <span class=\"tex2jax_process\">$N$</span> pairs ofleft and right gates, where each right gate is <span class=\"tex2jax_process\">$W$</span> metres to the right of itscorresponding left gate, and you may neither pass to the leftof the left gate nor to the right of the right gate. The<span class=\"tex2jax_process\">$i$</span>-th pair of gatesoccurs at distance <span class=\"tex2jax_process\">$y_{i}$</span>down the hill, with the horizontal position of the <span class=\"tex2jax_process\">$i$</span>&lt;sup&gt;th&lt;/sup&gt; left gategiven by <span class=\"tex2jax_process\">$x_{i}$</span>. Eachgate is further down the hill than the previous gate (i.e.<span class=\"tex2jax_process\">$y_{i}$</span> &lt; <span class=\"tex2jax_process\">$y_{i+1}$</span> for all <span class=\"tex2jax_process\">$i$</span>).<p>You may select from <span class=\"tex2jax_process\">$S$</span>pairs of skis, where the <span class=\"tex2jax_process\">$j$</span>-th pair has speed <span class=\"tex2jax_process\">$s_{j}$</span>. Your movement is governed bythe following rule: if you select a pair of skis with speed<span class=\"tex2jax_process\">$s_{j}$</span>, you move with aconstant downward velocity of <span class=\"tex2jax_process\">$s_{j}$</span> metres per second.Additionally, at any time you may move at a horizontal speed ofat most <span class=\"tex2jax_process\">$v_{h}$</span> metres persecond.</p><p>You may start and finish at any two horizontal positions.Determine which pair of skis will allow you to get through therace course, passing through all the gates, in the shortestamount of time.</p><h2>Input Specification</h2><p>The first line of input contains the three integers<span class=\"tex2jax_process\">$W$</span>, <span class=\"tex2jax_process\">$v_{h}$</span>, and <span class=\"tex2jax_process\">$N$</span>, separated by spaces, with<span class=\"tex2jax_process\">$1 &lt;= W &lt;= 10^8$</span>,<span class=\"tex2jax_process\">$1 \\leq v_{h} \\leq 10^6$</span>,and <span class=\"tex2jax_process\">$1 \\leq N \\leq10^5$</span>.</p><p>The following <span class=\"tex2jax_process\">$N$</span> linesof input each contain two integers <span class=\"tex2jax_process\">$x_{i}$</span> and <span class=\"tex2jax_process\">$y_{i}$</span>, the horizontal and verticalpositions respectively of the <span class=\"tex2jax_process\">$i$</span>-th left gate, with <span class=\"tex2jax_process\">$1 \\leq x_{i},\\, y_{i} \\leq 10^8$</span>.</p><p>The next line of input contains an integer <span class=\"tex2jax_process\">$S$</span>, the number of skis, with<span class=\"tex2jax_process\">$1 \\leq S \\leq 10^6$</span>.</p><p>The following <span class=\"tex2jax_process\">$S$</span> linesof input each contain one integer <span class=\"tex2jax_process\">$s_{j}$</span>, the speed of the <span class=\"tex2jax_process\">$j$</span>-th pair of skis, with <span class=\"tex2jax_process\">$1 \\leq s_{j} \\leq 10^6$</span>.</p><h2>Output Specification</h2><p>If it is impossible to complete the race with any pair ofskis, print the line <tt class=\"ttfamily\">IMPOSSIBLE</tt>.Otherwise, print the vertical speed <span class=\"tex2jax_process\">$s_{j}$</span> of the pair of skis thatallows you to get through the race course in the shortesttime.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "3 2 3\n1 1\n5 2\n1 3\n3\n3\n2\n1",
+      "output": "2"
+    },
+    {
+      "input": "3 2 3\n1 1\n5 2\n1 3\n1\n3",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Malcolm Sharpe",
+      "Ondřej Lhoták"
+    ],
+    "source": "Waterloo Programming Contest 2009-06-13",
+    "fastest": "0.10",
+    "shortest": "575",
+    "fullSolves": "122",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

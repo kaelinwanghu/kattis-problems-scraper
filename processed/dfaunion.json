@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dfaunion",
+  "ProblemTitle": "Deterministic Finite Automata - Union",
+  "ProblemSlug": "dfaunion",
+  "ProblemDescription": "You are given two deterministic finite automata that accept the languages \\mathcal{L}_1 and \\mathcal{L}_2. You should output the union, a deterministic finite automaton that accepts the language $\\mathcal{L} = \\mathcal{L}_1 \\cup \\mathcal{L}_2$. Input The input contains the description of two deterministic finite automata that use the same alphabet. Each is described as follows. The first line contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that 1 <= s <= n, and 0 <= f <= n. Let the number of states in the two automata be n_1 and n_2. The input will satisfy $n_1 * n_2 * c <= 300\\, 000$. Output Output any deterministic finite automaton representing the union of the input automata. Your output is subject to the same format and restrictions as the input, except it may be larger, allowing $n * c <= 300\\, 000$.",
+  "ProblemDescriptionHtml": "<p>You are given two deterministic finite automata that acceptthe languages <span class=\"tex2jax_process\">$\\mathcal{L}_1$</span> and <span class=\"tex2jax_process\">$\\mathcal{L}_2$</span>. You should output theunion, a deterministic finite automaton that accepts thelanguage <span class=\"tex2jax_process\">$\\mathcal{L} =\\mathcal{L}_1 \\cup \\mathcal{L}_2$</span>.</p><h2>Input</h2><p>The input contains the description of two deterministicfinite automata that use the same alphabet. Each is describedas follows.</p><p>The first line contains four positive integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>, and<span class=\"tex2jax_process\">$0 \\leq f \\leq n$</span>.</p><p>Let the number of states in the two automata be <span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>. The input will satisfy<span class=\"tex2jax_process\">$n_1 \\cdot n_2 \\cdot c \\leq 300\\,000$</span>.</p><h2>Output</h2><p>Output any deterministic finite automaton representing theunion of the input automata. Your output is subject to the sameformat and restrictions as the input, except it may be larger,allowing <span class=\"tex2jax_process\">$n \\cdot c \\leq 300\\,000$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains the description of two deterministicfinite automata that use the same alphabet. Each is describedas follows.</p><p>The first line contains four positive integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>, and<span class=\"tex2jax_process\">$0 \\leq f \\leq n$</span>.</p><p>Let the number of states in the two automata be <span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>. The input will satisfy<span class=\"tex2jax_process\">$n_1 \\cdot n_2 \\cdot c \\leq 300\\,000$</span>.</p>",
+    "text": "The input contains the description of two deterministic finite automata that use the same alphabet. Each is described as follows. The first line contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that 1 <= s <= n, and 0 <= f <= n. Let the number of states in the two automata be n_1 and n_2. The input will satisfy $n_1 * n_2 * c <= 300\\, 000$."
+  },
+  "OutputSection": {
+    "html": "<p>Output any deterministic finite automaton representing theunion of the input automata. Your output is subject to the sameformat and restrictions as the input, except it may be larger,allowing <span class=\"tex2jax_process\">$n \\cdot c \\leq 300\\,000$</span>.</p>",
+    "text": "Output any deterministic finite automaton representing the union of the input automata. Your output is subject to the same format and restrictions as the input, except it may be larger, allowing $n * c <= 300\\, 000$."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2 1 1\nab\n1\n1 2\n1 3\n3 3\n3 2 1 1\nab\n2\n3 2\n2 2\n3 3",
+      "output": "5 2 5 3\nab\n5 2 4\n1 1\n2 3\n2 1\n4 4\n2 4"
+    },
+    {
+      "input": "1 4 1 0\nacgt\n\n1 1 1 1\n1 4 1 1\nacgt\n1\n1 1 1 1",
+      "output": "1 4 1 1\nacgt\n1\n1 1 1 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Arnar Bjarni Arnarson"
+    ],
+    "source": "E-402-STFO 2024 Module 2",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "508",
+    "fullSolves": "37",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

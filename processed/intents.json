@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/intents",
+  "ProblemTitle": "InTents",
+  "ProblemSlug": "intents",
+  "ProblemDescription": "A circus is constructing their tent. The tent is a large piece of canvas held up by a given number of various length tent poles. The tent poles go in specific places on the ground, but which tent pole goes in which place is up to you. You need to choose a placement for the given tent poles that maximizes the total volume under the tent. There will always be one central pole at the origin; the other poles are distributed around the periphery. The tent is always drawn tight between the central pole and two adjacent poles on the periphery, forming a perfect triangle. Only the volume under these triangles formed by two adjacent outer poles and the central origin pole counts towards the total volume. Adjacency is by angle around the origin. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains an integer n ($3 \\le n \\le 30$), which is the number of poles. The next n-1 lines each contains two integers x and y (-1\\, 000 \\le x, y \\le 1\\, 000), representing a 2D coordinate, giving the locations where the poles may be placed. None of these points are at the origin. The locations may not be in order around the origin. After that, there will be n lines, each containing a single integer h ($1 \\le h \\le 100$). These are the heights of the poles. One pole must be placed at the origin, and the rest must be placed at the (x,y) coordinates in the input. The (x,y) locations will surround the origin; that is, the polygon formed by the (x,y) locations, in order (by angle around the origin), will strictly include the origin. No two holes will be at the same angle with the origin (i.e. no triangle of roof fabric will have area 0). Output Output a single floating point number, which is the maximum volume achievable under the tent. Your answer will be considered correct if its absolute error does not exceed 10^{-2}.",
+  "ProblemDescriptionHtml": "<p>A circus is constructing their tent. The tent is a largepiece of canvas held up by a given number of various lengthtent poles. The tent poles go in specific places on the ground,but which tent pole goes in which place is up to you. You needto choose a placement for the given tent poles that maximizesthe total volume under the tent.</p><p>There will always be one central pole at the origin; theother poles are distributed around the periphery. The tent isalways drawn tight between the central pole and two adjacentpoles on the periphery, forming a perfect triangle. Only thevolume under these triangles formed by two adjacent outer polesand the central origin pole counts towards the total volume.Adjacency is by angle around the origin.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 30$</span>), which is the number of poles.</p><p>The next <span class=\"tex2jax_process\">$n-1$</span> lineseach contains two integers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-1\\, 000 \\le x, y \\le 1\\, 000$</span>),representing a 2D coordinate, giving the locations where thepoles may be placed. None of these points are at the origin.The locations may not be in order around the origin. Afterthat, there will be <span class=\"tex2jax_process\">$n$</span>lines, each containing a single integer <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le h \\le 100$</span>). These are the heights of the poles.</p><p>One pole must be placed at the origin, and the rest must beplaced at the <span class=\"tex2jax_process\">$(x,y)$</span>coordinates in the input. The <span class=\"tex2jax_process\">$(x,y)$</span> locations will surround theorigin; that is, the polygon formed by the <span class=\"tex2jax_process\">$(x,y)$</span> locations, in order (by anglearound the origin), will strictly include the origin. No twoholes will be at the same angle with the origin (i.e. notriangle of roof fabric will have area <span class=\"tex2jax_process\">$0$</span>).</p><h2>Output</h2><p>Output a single floating point number, which is the maximumvolume achievable under the tent. Your answer will beconsidered correct if its absolute error does not exceed<span class=\"tex2jax_process\">$10^{-2}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 30$</span>), which is the number of poles.</p><p>The next <span class=\"tex2jax_process\">$n-1$</span> lineseach contains two integers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-1\\, 000 \\le x, y \\le 1\\, 000$</span>),representing a 2D coordinate, giving the locations where thepoles may be placed. None of these points are at the origin.The locations may not be in order around the origin. Afterthat, there will be <span class=\"tex2jax_process\">$n$</span>lines, each containing a single integer <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le h \\le 100$</span>). These are the heights of the poles.</p><p>One pole must be placed at the origin, and the rest must beplaced at the <span class=\"tex2jax_process\">$(x,y)$</span>coordinates in the input. The <span class=\"tex2jax_process\">$(x,y)$</span> locations will surround theorigin; that is, the polygon formed by the <span class=\"tex2jax_process\">$(x,y)$</span> locations, in order (by anglearound the origin), will strictly include the origin. No twoholes will be at the same angle with the origin (i.e. notriangle of roof fabric will have area <span class=\"tex2jax_process\">$0$</span>).</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains an integer n ($3 \\le n \\le 30), which is the number of poles. The next n-1$ lines each contains two integers x and y (-1\\, 000 \\le x, y \\le 1\\, 000), representing a 2D coordinate, giving the locations where the poles may be placed. None of these points are at the origin. The locations may not be in order around the origin. After that, there will be n lines, each containing a single integer h ($1 \\le h \\le 100$). These are the heights of the poles. One pole must be placed at the origin, and the rest must be placed at the (x,y) coordinates in the input. The (x,y) locations will surround the origin; that is, the polygon formed by the (x,y) locations, in order (by angle around the origin), will strictly include the origin. No two holes will be at the same angle with the origin (i.e. no triangle of roof fabric will have area 0)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single floating point number, which is the maximumvolume achievable under the tent. Your answer will beconsidered correct if its absolute error does not exceed<span class=\"tex2jax_process\">$10^{-2}$</span>.</p>",
+    "text": "Output a single floating point number, which is the maximum volume achievable under the tent. Your answer will be considered correct if its absolute error does not exceed 10^{-2}."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n100 100\n-200 -200\n300 -300\n-400 400\n30\n20\n50\n60\n10",
+      "output": "8566666.666667"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "source": "2016 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "299",
+    "fullSolves": "35",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "45"
+    ]
+  }
+}

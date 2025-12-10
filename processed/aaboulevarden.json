@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/aaboulevarden",
+  "ProblemTitle": "Åboulevarden",
+  "ProblemSlug": "aaboulevarden",
+  "ProblemDescription": "Bars along Aarhus River. Source: Kenny Arne Lang Antonsen, CC BY-SA 4.0 Your study group is planning a pub crawl in the bars along one side of the Aarhus River. All the bars are nice and inviting, but each serves only one kind of beer. The members of your group have different, varying, and even conflicting preferences in beverages, so you switch bars often. You have a map of the N bars located along the river, and want to construct a navigation system for the night out. The portion of the river along which bars are located crosses through the inner part of town in a relatively straight fashion, and every bar takes up about the same amount of space, so you model the positions of the bars as evenly spaced points on a straight line. When the system is finished, it should take as input your group’s current location (i.e., the current bar) and the name of a beer, and return directions to a nearest bar serving that beer. This way, you will have a foolproof way to continue the crawl even when your natural navigation skills inevitably fall short. Input The first line contains an integer 1 <= N <= 150\\, 000, the number of bars along the river. Then follow N lines, one for each bar. The ith line contains the name of the beer served at the ith bar. Each beer name consists of upper- or lowercase letters from the English alphabet, digits, and/or hyphens. The next line contains an integer 1 <= Q <= 50\\, 000, the number of navigation queries. Then follow Q navigation queries, each on a separate line. Each query consists on an integer X with 0 <= X < N, specifying a bar, and a beer name S. There is at least one bar serving S. (This may be include bar X.) You can assume that the input file is no larger than 10 MiB. Output For each navigation query X, S, output a line with an integer D representing the navigation result. There should be a bar at location X + D serving beer S. Additionally, among such valid D, you should output a result that requires you to pass the fewest number of bars (i.e., the absolute value |D| should be minimised). If there are still multiple options any one will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/aaboulevarden/file/statement/en/img-0001.jpg\" alt=\"/problems/aaboulevarden/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Bars along Aarhus River. Source: Kenny Arne Lang Antonsen,CC BY-SA 4.0</div></div><p>Your study group is planning a pub crawl in the bars alongone side of the Aarhus River.</p><p>All the bars are nice and inviting, but each serves only onekind of beer. The members of your group have different,varying, and even conflicting preferences in beverages, so youswitch bars often.</p><p>You have a map of the <span class=\"tex2jax_process\">$N$</span> bars located along the river, andwant to construct a navigation system for the night out. Theportion of the river along which bars are located crossesthrough the inner part of town in a relatively straightfashion, and every bar takes up about the same amount of space,so you model the positions of the bars as evenly spaced pointson a straight line.</p><p>When the system is finished, it should take as input yourgroup’s current location (i.e., the current bar) and the nameof a beer, and return directions to a nearest bar serving thatbeer. This way, you will have a foolproof way to continue thecrawl even when your natural navigation skills inevitably fallshort.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$1 \\leq N \\leq 150\\, 000$</span>, the numberof bars along the river. Then follow <span class=\"tex2jax_process\">$N$</span> lines, one for each bar. The<span class=\"tex2jax_process\">$i$</span>th line contains thename of the beer served at the <span class=\"tex2jax_process\">$i$</span>th bar. Each beer name consists ofupper- or lowercase letters from the English alphabet, digits,and/or hyphens.</p><p>The next line contains an integer <span class=\"tex2jax_process\">$1 \\leq Q \\leq 50\\, 000$</span>, the numberof navigation queries. Then follow <span class=\"tex2jax_process\">$Q$</span> navigation queries, each on aseparate line. Each query consists on aninteger&nbsp;<span class=\"tex2jax_process\">$X$</span> with<span class=\"tex2jax_process\">$0 \\leq X &lt; N$</span>,specifying a bar, and a beer name&nbsp;<span class=\"tex2jax_process\">$S$</span>. There is at least one bar serving<span class=\"tex2jax_process\">$S$</span>. (This may be includebar&nbsp;<span class=\"tex2jax_process\">$X$</span>.)</p><p>You can assume that the input file is no larger than 10MiB.</p><h2>Output</h2><p>For each navigation query <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$S$</span>, output a line with an integer<span class=\"tex2jax_process\">$D$</span> representing thenavigation result.</p><p>There should be a bar at location <span class=\"tex2jax_process\">$X + D$</span> serving beer <span class=\"tex2jax_process\">$S$</span>. Additionally, among such valid<span class=\"tex2jax_process\">$D$</span>, you should output aresult that requires you to pass the fewest number of bars(i.e., the absolute value <span class=\"tex2jax_process\">$|D|$</span> should be minimised). If thereare still multiple options any one will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$1 \\leq N \\leq 150\\, 000$</span>, the numberof bars along the river. Then follow <span class=\"tex2jax_process\">$N$</span> lines, one for each bar. The<span class=\"tex2jax_process\">$i$</span>th line contains thename of the beer served at the <span class=\"tex2jax_process\">$i$</span>th bar. Each beer name consists ofupper- or lowercase letters from the English alphabet, digits,and/or hyphens.</p><p>The next line contains an integer <span class=\"tex2jax_process\">$1 \\leq Q \\leq 50\\, 000$</span>, the numberof navigation queries. Then follow <span class=\"tex2jax_process\">$Q$</span> navigation queries, each on aseparate line. Each query consists on aninteger&nbsp;<span class=\"tex2jax_process\">$X$</span> with<span class=\"tex2jax_process\">$0 \\leq X &lt; N$</span>,specifying a bar, and a beer name&nbsp;<span class=\"tex2jax_process\">$S$</span>. There is at least one bar serving<span class=\"tex2jax_process\">$S$</span>. (This may be includebar&nbsp;<span class=\"tex2jax_process\">$X$</span>.)</p><p>You can assume that the input file is no larger than 10MiB.</p>",
+    "text": "The first line contains an integer 1 <= N <= 150\\, 000, the number of bars along the river. Then follow N lines, one for each bar. The ith line contains the name of the beer served at the ith bar. Each beer name consists of upper- or lowercase letters from the English alphabet, digits, and/or hyphens. The next line contains an integer 1 <= Q <= 50\\, 000, the number of navigation queries. Then follow Q navigation queries, each on a separate line. Each query consists on an integer X with 0 <= X < N, specifying a bar, and a beer name S. There is at least one bar serving S. (This may be include bar X.) You can assume that the input file is no larger than 10 MiB."
+  },
+  "OutputSection": {
+    "html": "<p>For each navigation query <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$S$</span>, output a line with an integer<span class=\"tex2jax_process\">$D$</span> representing thenavigation result.</p><p>There should be a bar at location <span class=\"tex2jax_process\">$X + D$</span> serving beer <span class=\"tex2jax_process\">$S$</span>. Additionally, among such valid<span class=\"tex2jax_process\">$D$</span>, you should output aresult that requires you to pass the fewest number of bars(i.e., the absolute value <span class=\"tex2jax_process\">$|D|$</span> should be minimised). If thereare still multiple options any one will be accepted.</p>",
+    "text": "For each navigation query X, S, output a line with an integer D representing the navigation result. There should be a bar at location X + D serving beer S. Additionally, among such valid D, you should output a result that requires you to pass the fewest number of bars (i.e., the absolute value |D| should be minimised). If there are still multiple options any one will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "5\nLimfjordsporter\nHof\nX-mas\nHof\n1664\n3\n1 Limfjordsporter\n0 Hof\n1 1664",
+      "output": "-1\n1\n3"
+    },
+    {
+      "input": "3\nTop\nGulddame\nLimfjordsporter\n3\n1 Gulddame\n0 Gulddame\n2 Gulddame",
+      "output": "0\n1\n-1"
+    },
+    {
+      "input": "7\nJuleren\nGiraf\nElephant\nNightingAle\nJuleren\nElephant\nGiraf\n4\n0 Elephant\n3 Juleren\n4 Giraf\n6 NightingAle",
+      "output": "2\n1\n2\n-3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Oskar Haarklou Veileborg"
+    ],
+    "source": "Will Code for Drinks 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "392",
+    "fullSolves": "59",
+    "ratio": "55%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

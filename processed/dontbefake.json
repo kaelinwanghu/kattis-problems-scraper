@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/dontbefake",
+  "ProblemTitle": "Don't Be Fake",
+  "ProblemSlug": "dontbefake",
+  "ProblemDescription": "DontBeFake is an app where people get a notification at a random point in time, and they have to take a picture of what they are doing right now. You have N friends on DontBeFake. Each friend has a set of intervals of seconds [L, R] when they are available. If they get a notification at second s and they are available, they will take a picture and you will get to see it. Because the DontBeFake app is slow and so is taking a picture, even if they are available a second later, they will not have time to take the picture. All friends live in the same time zone and will get one notification at exactly the same time in the day. All times are specified as seconds from midnight. You want to know what is the maximum number of pictures you can view in the day, over all possible seconds that the notification can arrive. In addition, you also want to know how many different seconds the notification could arrive for the maximum number of pictures to be taken. Input Input begins with a line containing the integer N ($1 <= N <= 50). The next N$ lines each describes the set of available intervals for the N friends. Each such line starts with an integer M (1 <= M <= 10) followed by M pairs of integers L_ i, R_ i (L_ i <= R_ i) meaning that the friend is available between $L_ i and R_ i$ seconds, inclusive. It is guaranteed that R_ i < L_{i+1} for all 1 <= i < M, so that the intervals do not overlap. It is also guaranteed that $0 <= L_ i, R_ i < 86\\, 400$. Output Output on the first line the maximum number of pictures you can view in the day. On the second line, output the total number of seconds the notification could arrive for the maximum number of pictures to be taken.",
+  "ProblemDescriptionHtml": "<p>DontBeFake is an app where people get a notification at arandom point in time, and they have to take a picture of whatthey are doing right now.</p><p>You have <span class=\"tex2jax_process\">$N$</span> friends onDontBeFake. Each friend has a set of intervals of seconds<span class=\"tex2jax_process\">$[L, R]$</span> when they areavailable. If they get a notification at second <span class=\"tex2jax_process\">$s$</span> and they are available, they willtake a picture and you will get to see it. Because theDontBeFake app is slow and so is taking a picture, even if theyare available a second later, they will not have time to takethe picture. All friends live in the same time zone and willget one notification at exactly the same time in the day. Alltimes are specified as seconds from midnight.</p><p>You want to know what is the maximum number of pictures youcan view in the day, over all possible seconds that thenotification can arrive. In addition, you also want to know howmany different seconds the notification could arrive for themaximum number of pictures to be taken.</p><h2>Input</h2><p>Input begins with a line containing the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 50$</span>). The next <span class=\"tex2jax_process\">$N$</span> lines each describes the set ofavailable intervals for the <span class=\"tex2jax_process\">$N$</span> friends. Each such line startswith an integer <span class=\"tex2jax_process\">$M$</span>(<span class=\"tex2jax_process\">$1 \\leq M \\leq 10$</span>)followed by <span class=\"tex2jax_process\">$M$</span> pairs ofintegers <span class=\"tex2jax_process\">$L_ i$</span>,<span class=\"tex2jax_process\">$R_ i$</span> (<span class=\"tex2jax_process\">$L_ i \\leq R_ i$</span>) meaning that thefriend is available between <span class=\"tex2jax_process\">$L_i$</span> and <span class=\"tex2jax_process\">$R_ i$</span>seconds, inclusive. It is guaranteed that <span class=\"tex2jax_process\">$R_ i &lt; L_{i+1}$</span> for all<span class=\"tex2jax_process\">$1 \\leq i &lt; M$</span>, so thatthe intervals do not overlap. It is also guaranteed that<span class=\"tex2jax_process\">$0 \\leq L_ i, R_ i &lt; 86\\,400$</span>.</p><h2>Output</h2><p>Output on the first line the maximum number of pictures youcan view in the day. On the second line, output the totalnumber of seconds the notification could arrive for the maximumnumber of pictures to be taken.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a line containing the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 50$</span>). The next <span class=\"tex2jax_process\">$N$</span> lines each describes the set ofavailable intervals for the <span class=\"tex2jax_process\">$N$</span> friends. Each such line startswith an integer <span class=\"tex2jax_process\">$M$</span>(<span class=\"tex2jax_process\">$1 \\leq M \\leq 10$</span>)followed by <span class=\"tex2jax_process\">$M$</span> pairs ofintegers <span class=\"tex2jax_process\">$L_ i$</span>,<span class=\"tex2jax_process\">$R_ i$</span> (<span class=\"tex2jax_process\">$L_ i \\leq R_ i$</span>) meaning that thefriend is available between <span class=\"tex2jax_process\">$L_i$</span> and <span class=\"tex2jax_process\">$R_ i$</span>seconds, inclusive. It is guaranteed that <span class=\"tex2jax_process\">$R_ i &lt; L_{i+1}$</span> for all<span class=\"tex2jax_process\">$1 \\leq i &lt; M$</span>, so thatthe intervals do not overlap. It is also guaranteed that<span class=\"tex2jax_process\">$0 \\leq L_ i, R_ i &lt; 86\\,400$</span>.</p>",
+    "text": "Input begins with a line containing the integer N ($1 <= N <= 50). The next N$ lines each describes the set of available intervals for the N friends. Each such line starts with an integer M (1 <= M <= 10) followed by M pairs of integers L_ i, R_ i (L_ i <= R_ i) meaning that the friend is available between $L_ i and R_ i$ seconds, inclusive. It is guaranteed that R_ i < L_{i+1} for all 1 <= i < M, so that the intervals do not overlap. It is also guaranteed that $0 <= L_ i, R_ i < 86\\, 400$."
+  },
+  "OutputSection": {
+    "html": "<p>Output on the first line the maximum number of pictures youcan view in the day. On the second line, output the totalnumber of seconds the notification could arrive for the maximumnumber of pictures to be taken.</p>",
+    "text": "Output on the first line the maximum number of pictures you can view in the day. On the second line, output the total number of seconds the notification could arrive for the maximum number of pictures to be taken."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 0 20000\n2 10000 20000 40000 60000\n1 15000 80000",
+      "output": "3\n5001"
+    },
+    {
+      "input": "3\n1 0 10000\n2 10000 20000 30000 40000\n2 20000 30000 50000 80000",
+      "output": "2\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.2",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Howard Cheng",
+      "Nick Wu"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "99",
+    "fullSolves": "281",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

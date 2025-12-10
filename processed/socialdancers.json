@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/socialdancers",
+  "ProblemTitle": "Social Dancers",
+  "ProblemSlug": "socialdancers",
+  "ProblemDescription": "Community social dance classes are a great way to meet new people. A typical introductory social dance class covers a variety of dance styles, but they all have some basic structural elements in common. Most social dances are set up for two people: one lead and one follow. The local social dance club teaches three types of dances to its students: swing, country, and bachata. At the final dance of the semester, each student knows some subset of these three dances. To keep the students on their toes, the instructors play songs from all three styles. The students are well trained, so they know immediately what kind of dance they should do depending on the song played. When a lead asks a follow to dance, they compare which dances they know. There are three possibilities for what a lead-follow pair does when a song comes on: Both people know how to dance to this song. They dance. Neither person knows how to dance to this song. They sit out and have a nice conversation. Exactly one person knows how to dance to this song. The person who does not turns bright red, gets embarrassed and flustered, and runs out of the dance hall, tripping over a cable on their way out, knocking over a candle, which sets the dance hall on fire. The third case may be a bit of an exaggeration, but the students refuse to pair up if it’s a possibility that exactly one of them knows how to dance to a song. After the students pair up, the school plays M songs. Not all students are required to pair up. Some may sit out and be fire monitors. Each song is chosen uniformly and independently at random to be swing, country or bachata. The students collectively want to do as many dances as possible. The total number of dances is the sum of the number of lead-follow pairs who dance to each song. Assuming the students pair up optimally and the dance styles of the songs are chosen independently at random, what is the expected number of dances that occur over the course of the night? Input The first line of input contains three integers L, F and M, the number of leads, the number of follows, and the number of songs the dance hall plays. L + F <= 10^5, 1 <= M <= 10^{12}. Following are L lines, one for each lead. Each line starts with an integer k (1 <= k <= 3), the number of dances that lead knows, followed by the names of those dances. Each dance name is one of “swing”, “country” or “bachata”. Each dance style appears at most once for a given dancer. Then F lines follow, describing the follows in the same format. Output Output a single real number, the expected number of dances that happen. Your answer is considered correct if its absolute or relative error is at most 10^{-5}.",
+  "ProblemDescriptionHtml": "<p>Community social dance classes are a great way to meet newpeople. A typical introductory social dance class covers avariety of dance styles, but they all have some basicstructural elements in common. Most social dances are set upfor two people: one lead and one follow.</p><p>The local social dance club teaches three types of dances toits students: swing, country, and bachata. At the final danceof the semester, each student knows some subset of these threedances. To keep the students on their toes, the instructorsplay songs from all three styles. The students are welltrained, so they know immediately what kind of dance theyshould do depending on the song played.</p><p>When a lead asks a follow to dance, they compare whichdances they know. There are three possibilities for what alead-follow pair does when a song comes on:</p><ol class=\"enumerate\"><li><p>Both people know how to dance to this song. Theydance.</p></li><li><p>Neither person knows how to dance to this song. They sitout and have a nice conversation.</p></li><li><p>Exactly one person knows how to dance to this song. Theperson who does not turns bright red, gets embarrassed andflustered, and runs out of the dance hall, tripping over acable on their way out, knocking over a candle, which setsthe dance hall on fire.</p></li></ol><p>The third case may be a bit of an exaggeration, but thestudents refuse to pair up if it’s a possibility that exactlyone of them knows how to dance to a song.</p><p>After the students pair up, the school plays <span class=\"tex2jax_process\">$M$</span> songs. Not all students arerequired to pair up. Some may sit out and be fire monitors.Each song is chosen uniformly and independently at random to beswing, country or bachata.</p><p>The students collectively want to do as many dances aspossible. The total number of dances is the sum of the numberof lead-follow pairs who dance to each song. Assuming thestudents pair up optimally and the dance styles of the songsare chosen independently at random, what is the expected numberof dances that occur over the course of the night?</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$F$</span> and <span class=\"tex2jax_process\">$M$</span>, the number of leads, the numberof follows, and the number of songs the dance hall plays.<span class=\"tex2jax_process\">$L + F \\leq 10^5$</span>,<span class=\"tex2jax_process\">$1 \\leq M \\leq 10^{12}$</span>.Following are <span class=\"tex2jax_process\">$L$</span> lines,one for each lead. Each line starts with an integer<span class=\"tex2jax_process\">$k (1 \\leq k \\leq 3)$</span>, thenumber of dances that lead knows, followed by the names ofthose dances. Each dance name is one of “swing”, “country” or“bachata”. Each dance style appears at most once for a givendancer. Then <span class=\"tex2jax_process\">$F$</span> linesfollow, describing the follows in the same format.</p><h2>Output</h2><p>Output a single real number, the expected number of dancesthat happen. Your answer is considered correct if its absoluteor relative error is at most <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$F$</span> and <span class=\"tex2jax_process\">$M$</span>, the number of leads, the numberof follows, and the number of songs the dance hall plays.<span class=\"tex2jax_process\">$L + F \\leq 10^5$</span>,<span class=\"tex2jax_process\">$1 \\leq M \\leq 10^{12}$</span>.Following are <span class=\"tex2jax_process\">$L$</span> lines,one for each lead. Each line starts with an integer<span class=\"tex2jax_process\">$k (1 \\leq k \\leq 3)$</span>, thenumber of dances that lead knows, followed by the names ofthose dances. Each dance name is one of “swing”, “country” or“bachata”. Each dance style appears at most once for a givendancer. Then <span class=\"tex2jax_process\">$F$</span> linesfollow, describing the follows in the same format.</p>",
+    "text": "The first line of input contains three integers L, F and M, the number of leads, the number of follows, and the number of songs the dance hall plays. L + F <= 10^5, 1 <= M <= 10^{12}. Following are L lines, one for each lead. Each line starts with an integer k (1 <= k <= 3), the number of dances that lead knows, followed by the names of those dances. Each dance name is one of “swing”, “country” or “bachata”. Each dance style appears at most once for a given dancer. Then F lines follow, describing the follows in the same format."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single real number, the expected number of dancesthat happen. Your answer is considered correct if its absoluteor relative error is at most <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+    "text": "Output a single real number, the expected number of dances that happen. Your answer is considered correct if its absolute or relative error is at most 10^{-5}."
+  },
+  "SampleIO": [
+    {
+      "input": "1 1 1\n1 swing\n1 swing",
+      "output": "0.333333333333333"
+    },
+    {
+      "input": "2 2 2\n2 swing bachata\n1 country\n1 country\n2 bachata swing",
+      "output": "2.000000000000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Ethan Arnold",
+      "Arnav Sastry"
+    ],
+    "source": "2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "109",
+    "fullSolves": "66",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/closingtheborders",
+  "ProblemTitle": "Closing the Borders",
+  "ProblemSlug": "closingtheborders",
+  "ProblemDescription": "After an epidemic hit most of Europe, countries have started announcing closures of their borders for travel. This is a problem for you, since you are currently on vacation in France, far away from your home in Sweden. You hope to get home before enough borders close so that you can no longer travel. Through deep political analysis, you have determined that the closure of a given country’s borders can be modelled in the following way. At some day $s_ i, the i$’th country will announce that it plans to close its border no later than day t_ i. At day s_ i \\le x \\le t_ i, the probability that the country will have closed their borders by then is $\\frac{x - s_ i}{t_ i - s_ i}$. If a country closes down its border on a given day, no flights to or from that country will depart on that or any later day. It is currently day 1. You are currently in country 0 and want to get to country N - 1. There are a number of one-directional flights that leave daily, that you can use. Since you suspect that all the flights will soon become fully booked, you want to book a single itinerary home, using one or more flights. Each flight leaves in the evening and arrives in the morning the next day. Note that even if the destination of a flight leaving on day d closes its borders on day d + 1, the plane is still allowed to land. If you pick an optimal sequence of flights, what is the probability that it will take you home? Input The first line of the input contains two integers N (2 \\le N \\le 100) and M ($1 \\le M \\le N(N-1)$) – the number of countries and the number of flights. The next N lines contains the integers $s_ i and t_ i$ ($1 \\le s_ i < t_ i \\le 10^9) for each country, in order 0 to N - 1$. The final M lines contains, for each flight, the start and destinations s and d ($0 \\le s != d < N$) of a flight. There will be at most one flight between a given pair of countries. Output Output a single decimal number – the highest probability that you will get home, if you pick an optimal sequences of flights. Your answer will be considered correct if you have an absolute error of at most {10}^{-6}.",
+  "ProblemDescriptionHtml": "<p>After an epidemic hit most of Europe, countries have startedannouncing closures of their borders for travel. This is aproblem for you, since you are currently on vacation in France,far away from your home in Sweden. You hope to get home beforeenough borders close so that you can no longer travel.</p><p>Through deep political analysis, you have determined thatthe closure of a given country’s borders can be modelled in thefollowing way. At some day <span class=\"tex2jax_process\">$s_i$</span>, the <span class=\"tex2jax_process\">$i$</span>’thcountry will announce that it plans to close its border nolater than day <span class=\"tex2jax_process\">$t_ i$</span>. Atday <span class=\"tex2jax_process\">$s_ i \\le x \\le t_ i$</span>,the probability that the country will have closed their bordersby then is <span class=\"tex2jax_process\">$\\frac{x - s_ i}{t_ i- s_ i}$</span>. If a country closes down its border on a givenday, no flights to or from that country will depart on that orany later day. It is currently day <span class=\"tex2jax_process\">$1$</span>.</p><p>You are currently in country <span class=\"tex2jax_process\">$0$</span> and want to get to country<span class=\"tex2jax_process\">$N - 1$</span>. There are anumber of one-directional flights that leave daily, that youcan use. Since you suspect that all the flights will soonbecome fully booked, you want to book a single itinerary home,using one or more flights. Each flight leaves in the eveningand arrives in the morning the next day. Note that even if thedestination of a flight leaving on day <span class=\"tex2jax_process\">$d$</span> closes its borders on day<span class=\"tex2jax_process\">$d + 1$</span>, the plane isstill allowed to land.</p><p>If you pick an optimal sequence of flights, what is theprobability that it will take you home?</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\le N \\le 100$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\le M \\le N(N-1)$</span>) – the number of countries and thenumber of flights.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linescontains the integers <span class=\"tex2jax_process\">$s_i$</span> and <span class=\"tex2jax_process\">$t_ i$</span>(<span class=\"tex2jax_process\">$1 \\le s_ i &lt; t_ i \\le10^9$</span>) for each country, in order <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N - 1$</span>.</p><p>The final <span class=\"tex2jax_process\">$M$</span> linescontains, for each flight, the start and destinations<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le s \\neq d &lt; N$</span>) of a flight. There will be at mostone flight between a given pair of countries.</p><h2>Output</h2><p>Output a single decimal number – the highest probabilitythat you will get home, if you pick an optimal sequences offlights.</p><p>Your answer will be considered correct if you have anabsolute error of at most <span class=\"tex2jax_process\">${10}^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\le N \\le 100$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\le M \\le N(N-1)$</span>) – the number of countries and thenumber of flights.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linescontains the integers <span class=\"tex2jax_process\">$s_i$</span> and <span class=\"tex2jax_process\">$t_ i$</span>(<span class=\"tex2jax_process\">$1 \\le s_ i &lt; t_ i \\le10^9$</span>) for each country, in order <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N - 1$</span>.</p><p>The final <span class=\"tex2jax_process\">$M$</span> linescontains, for each flight, the start and destinations<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le s \\neq d &lt; N$</span>) of a flight. There will be at mostone flight between a given pair of countries.</p>",
+    "text": "The first line of the input contains two integers N (2 \\le N \\le 100) and M ($1 \\le M \\le N(N-1)$) – the number of countries and the number of flights. The next N lines contains the integers $s_ i and t_ i$ ($1 \\le s_ i < t_ i \\le 10^9) for each country, in order 0 to N - 1. The final M$ lines contains, for each flight, the start and destinations s and d ($0 \\le s != d < N$) of a flight. There will be at most one flight between a given pair of countries."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single decimal number – the highest probabilitythat you will get home, if you pick an optimal sequences offlights.</p><p>Your answer will be considered correct if you have anabsolute error of at most <span class=\"tex2jax_process\">${10}^{-6}$</span>.</p>",
+    "text": "Output a single decimal number – the highest probability that you will get home, if you pick an optimal sequences of flights. Your answer will be considered correct if you have an absolute error of at most {10}^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n1 3\n1 3\n1 3\n0 1\n1 2",
+      "output": "0.25"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Simon Lindholm",
+      "Johan Sannemo"
+    ],
+    "source": "SANDVIK Challenge 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "668",
+    "fullSolves": "42",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

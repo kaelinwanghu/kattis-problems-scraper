@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/isahasa",
+  "ProblemTitle": "Is-A? Has-A? Who Knowz-A?",
+  "ProblemSlug": "isahasa",
+  "ProblemDescription": "Two familiar concepts in object oriented programming are the is-a and has-a relationships. Given two classes A and B, we say that A is-a B if A is a subclass of B; we say A has-a B if one of the fields of A is of type B. For example, we could imagine an object-oriented language (call it ICPC++) with code like that in Figure 1, where the class Day is-a Time, the class Appointment is both a DateBook and a Reminder, and class Appointment has-a Day. class Day extends Time class Appointment extends Datebook, Reminder { { ... private Day date; } ... } Figure 1: Two ICPC++ classes. These two relationships are transitive. For example if A is-a B and B is-a C then it follows that A is-a C. This holds as well if we change all the is-a’s in the last sentence to has-a’s. It also works with combinations of is-a’s and has-a’s: in the example above, Appointment has-a Time, since it has-a Day and Day is-a Time. Similarly, if class DateBook has-a Year then Appointment has-a Year, since Appointment is-a DateBook. In this problem you will be given a set of is-a and has-a relationships and a set of queries of the form A is/has-a B. You must determine if each query is true or false. Input: Input starts with two integers n and m, ($1 <= n,m <= 10\\, 000), where n$ specifies the number of given is-a and has-a relationships and m specifies the number of queries. The next n lines each contain one given relationship in the form c_1 r c_2 where c_1 and c_2 are single-word class names, and r is either the string “is-a” or “has-a”. Following this are m queries, one per line, using the same format. There will be at most 500 distinct class names in the n+m lines, and all class names in the last m lines will appear at least once in the initial n lines. All is-a and has-a relationships between the given classes can be deduced from the n given relationships. Is-a relationships can not be circular (apart from the trivial identity “x is-a x”). Output For each query, display the query number (starting at one) and whether the query is true or false.",
+  "ProblemDescriptionHtml": "<p>Two familiar concepts in object oriented programming are theis-a and has-a relationships. Given two classes A and B, we saythat A is-a B if A is a subclass of B; we say A has-a B if oneof the fields of A is of type B. For example, we could imaginean object-oriented language (call it ICPC++) with code likethat in Figure 1, where the class <tt class=\"tt\">Day</tt> is-a<tt class=\"tt\">Time</tt>, the class <tt class=\"tt\">Appointment</tt> is both a <tt class=\"tt\">DateBook</tt>and a <tt class=\"tt\">Reminder</tt>, and class <tt class=\"tt\">Appointment</tt> has-a <tt class=\"tt\">Day</tt>.</p><div id=\"isa_1\" class=\"figure\"><center><pre> class Day extends Time    class Appointment extends Datebook, Reminder{                         {...                       private Day date;}                            ...}</pre><div class=\"caption\"><b>Figure 1</b>: Two ICPC++ classes.</div></center></div><p>These two relationships are transitive. For example if Ais-a B and B is-a C then it follows that A is-a C. This holdsas well if we change all the is-a’s in the last sentence tohas-a’s. It also works with combinations of is-a’s and has-a’s:in the example above, <tt class=\"tt\">Appointment</tt> has-a<tt class=\"tt\">Time</tt>, since it has-a <tt class=\"tt\">Day</tt> and <tt class=\"tt\">Day</tt> is-a <tt class=\"tt\">Time</tt>. Similarly, if class <tt class=\"tt\">DateBook</tt> has-a <tt class=\"tt\">Year</tt> then<tt class=\"tt\">Appointment</tt> has-a <tt class=\"tt\">Year</tt>,since <tt class=\"tt\">Appointment</tt> is-a <tt class=\"tt\">DateBook</tt>.</p><p>In this problem you will be given a set of is-a and has-arelationships and a set of queries of the form A is/has-a B.You must determine if each query is true or false.</p><h2>Input:</h2><p>Input starts with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, (<span class=\"tex2jax_process\">$1\\leq n,m \\leq 10\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> specifies the number of given is-aand has-a relationships and <span class=\"tex2jax_process\">$m$</span> specifies the number of queries.The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain one given relationship in the form <span class=\"tex2jax_process\">$c_1$</span> <span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c_2$</span> where <span class=\"tex2jax_process\">$c_1$</span> and <span class=\"tex2jax_process\">$c_2$</span> are single-word class names, and<span class=\"tex2jax_process\">$r$</span> is either the string“is-a” or “has-a”. Following this are <span class=\"tex2jax_process\">$m$</span> queries, one per line, using thesame format. There will be at most <span class=\"tex2jax_process\">$500$</span> distinct class names in the<span class=\"tex2jax_process\">$n+m$</span> lines, and all classnames in the last <span class=\"tex2jax_process\">$m$</span>lines will appear at least once in the initial <span class=\"tex2jax_process\">$n$</span> lines. All is-a and has-arelationships between the given classes can be deduced from the<span class=\"tex2jax_process\">$n$</span> given relationships.Is-a relationships can not be circular (apart from the trivialidentity “<span class=\"tex2jax_process\">$x$</span> is-a<span class=\"tex2jax_process\">$x$</span>”).</p><h2>Output</h2><p>For each query, display the query number (starting at one)and whether the query is true or false.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "<p>For each query, display the query number (starting at one)and whether the query is true or false.</p>",
+    "text": "For each query, display the query number (starting at one) and whether the query is true or false."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\nDay is-a Time\nAppointment is-a Datebook\nAppointment is-a Reminder\nAppointment has-a Day\nDatebook has-a Year\nDay is-a Time\nTime is-a Day\nAppointment has-a Time\nAppointment has-a Year\nDay is-a Day",
+      "output": "Query 1: true\nQuery 2: false\nQuery 3: true\nQuery 4: true\nQuery 5: true"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2017 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.01",
+    "shortest": "993",
+    "fullSolves": "256",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

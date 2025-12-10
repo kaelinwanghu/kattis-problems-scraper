@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/eulerian",
+  "ProblemTitle": "Eulerian Graphs",
+  "ProblemSlug": "eulerian",
+  "ProblemDescription": "Leonhard Euler In the 1700’s, Leonhard Euler got word of a graph theoretical problem that came to be of practical significance centuries later. It was related to the seven bridges of the city then known as Königsberg (today Kaliningrad). The seven bridges connected four different pieces of land, all separated by rivers. The question was whether it was possible to walk over all the bridges in a tour exactly once. Euler solved the problem by proving that no such walk was possible. The problem can be generalized using graphs, where we ask if there is any walk in a connected graph that passes each edge exactly once. Euler realized that this is the case exactly when all vertices have even degree, possibly except for two (which must then be the first and last vertices of the walk). A generalization of Euler’s result is for directed graphs, where an edge may be walked only in the direction it is pointing. Euler’s rule is simple to adapt to the directed case. A graph has such a walk exactly when the number of incoming and outgoing edges for each vertex are equal, except that one vertex may have one more outgoing edge than incoming edges, and one vertex can have one more incoming than outgoing edge. The walk must then start and end at those vertices, respectively. Furthermore, the graph must be connected if the edges were undirected1. Given all the edges in a directed graph (which is connected if its edges were undirected), determine if it has a walk that passes each edge exactly once. Also, determine if the walk can start anywhere or if there are specific vertices where the walk must start and end. Input The first line contains integers N ($2 \\le N \\le 100\\, 000$), the number of vertices, and M (0 \\le M \\le 1\\, 000\\, 000), the number of edges. This is followed by M lines, one for each edge a \\rightarrow b, containing the numbers a and b (1 \\le a, b \\le N). Output Output no if there is no such walk, anywhere if there is a walk that may start anywhere, or the numbers of the start and end vertices if there is a walk that must start and end at two specific vertices.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/eulerian/file/statement/en/img-0001.jpg\" alt=\"/problems/eulerian/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Leonhard Euler</div></div>In the 1700’s, Leonhard Euler got word of a graphtheoretical problem that came to be of practical significancecenturies later. It was related to the seven bridges of thecity then known as Königsberg (today Kaliningrad).<p>The seven bridges connected four different pieces of land,all separated by rivers. The question was whether it waspossible to walk over all the bridges in a tour exactly once.Euler solved the problem by proving that no such walk waspossible.</p><div class=\"figure\"><center><img src=\"/problems/eulerian/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=0.5\\textwidth ]{konigsberg.jpg}\" style=\"width:50.00%\"></center></div><p>The problem can be generalized using graphs, where we ask ifthere is any walk in a connected graph that passes each edgeexactly once. Euler realized that this is the case exactly whenall vertices have even degree, possibly except for two (whichmust then be the first and last vertices of the walk).</p><p>A generalization of Euler’s result is for <em>directed</em>graphs, where an edge may be walked only in the direction it ispointing. Euler’s rule is simple to adapt to the directed case.A graph has such a walk exactly when the number of incoming andoutgoing edges for each vertex are equal, except that onevertex may have one more outgoing edge than incoming edges, andone vertex can have one more incoming than outgoing edge. Thewalk must then start and end at those vertices, respectively.Furthermore, the graph must be connected if the edges wereundirected<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a>.</p><p>Given all the edges in a directed graph (which is connectedif its edges were undirected), determine if it has a walk thatpasses each edge exactly once. Also, determine if the walk canstart anywhere or if there are specific vertices where the walkmust start and end.</p><h2>Input</h2><p>The first line contains integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 100\\, 000$</span>), the number of vertices, and<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$0 \\le M \\le 1\\, 000\\, 000$</span>), thenumber of edges. This is followed by <span class=\"tex2jax_process\">$M$</span> lines, one for each edge<span class=\"tex2jax_process\">$a \\rightarrow b$</span>,containing the numbers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a, b \\le N$</span>).</p><h2>Output</h2><p>Output <tt class=\"ttfamily\">no</tt> if there is no suchwalk, <tt class=\"ttfamily\">anywhere</tt> if there is a walkthat may start anywhere, or the numbers of the start and endvertices if there is a walk that must start and end at twospecific vertices.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 100\\, 000$</span>), the number of vertices, and<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$0 \\le M \\le 1\\, 000\\, 000$</span>), thenumber of edges. This is followed by <span class=\"tex2jax_process\">$M$</span> lines, one for each edge<span class=\"tex2jax_process\">$a \\rightarrow b$</span>,containing the numbers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a, b \\le N$</span>).</p>",
+    "text": "The first line contains integers N ($2 \\le N \\le 100\\, 000$), the number of vertices, and M (0 \\le M \\le 1\\, 000\\, 000), the number of edges. This is followed by M lines, one for each edge a \\rightarrow b, containing the numbers a and b (1 \\le a, b \\le N)."
+  },
+  "OutputSection": {
+    "html": "<p>Output <tt class=\"ttfamily\">no</tt> if there is no suchwalk, <tt class=\"ttfamily\">anywhere</tt> if there is a walkthat may start anywhere, or the numbers of the start and endvertices if there is a walk that must start and end at twospecific vertices.</p>",
+    "text": "Output no if there is no such walk, anywhere if there is a walk that may start anywhere, or the numbers of the start and end vertices if there is a walk that must start and end at two specific vertices."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1\n1 2",
+      "output": "1 2"
+    },
+    {
+      "input": "2 2\n1 2\n1 2",
+      "output": "no"
+    },
+    {
+      "input": "2 4\n1 2\n2 1\n1 1\n2 2",
+      "output": "anywhere"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Principles of Algorithmic Problem Solving",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "256",
+    "fullSolves": "201",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

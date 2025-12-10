@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/grille",
+  "ProblemTitle": "What's on the Grille?",
+  "ProblemSlug": "grille",
+  "ProblemDescription": "The grille cipher is a technique that dates back to 1550 when it was first described by Girolamo Cardano. The version we’ll be dealing with comes from the late 1800’s and works as follows. The message to be encoded is written on an n * n grid row-wise, top to bottom, and is overlaid with a card with a set of holes punched out of it (this is the grille). The message is encrypted by writing down the letters that appear in the holes, row by row, then rotating the grille 90 degrees clockwise, writing the new letters that appear, and repeating this process two more times. Of course the holes in the grille must be chosen so that every letter in the message will eventually appear in a hole (this is actually not that hard to arrange). An example is shown below, where the message “Send more monkeys” is encrypted as “noeesrksdmnyemoj”, after adding a random letter to fill out the grid (this example corresponds to the first sample input.) Figure I.1 If the message is larger than the n * n grid, then the first n^2 letters are written in the grid and encrypted, then the next n^2 are encrypted, and so on, always filling the last grid with random letters if needed. Here, we will only be dealing with messages of length n^2. Your job, should you choose to accept it, is to take an encrypted message and the corresponding grille and decrypt it. And we’ll add one additional twist: the grille given might be invalid, i.e., the holes used do not allow every location in the grid to be used during the encryption process. If this is the case, then you must indicate that you can’t decrypt the message. Input The input starts with a line containing a positive integer n\\le 10 indicating the size of the grid and grille. The next n lines will specify the grille, using ‘.’ for a hole and ‘X’ for a non-hole. Following this will be a line containing the encrypted message, consisting solely of lowercase alphabetic characters. The number of characters in this line will always be n^2. Output Output the decrypted text as a single string with no spaces, or the phrase “invalid grille” if the grille is invalid.",
+  "ProblemDescriptionHtml": "<p>The <em>grille cipher </em> is a technique that dates backto 1550 when it was first described by Girolamo Cardano. Theversion we’ll be dealing with comes from the late 1800’s andworks as follows. The message to be encoded is written on an<span class=\"tex2jax_process\">$n \\times n$</span> gridrow-wise, top to bottom, and is overlaid with a card with a setof holes punched out of it (this is the grille).</p><p>The message is encrypted by writing down the letters thatappear in the holes, row by row, then rotating the grille 90degrees clockwise, writing the new letters that appear, andrepeating this process two more times. Of course the holes inthe grille must be chosen so that every letter in the messagewill eventually appear in a hole (this is actually not thathard to arrange).</p><p>An example is shown below, where the message “Send moremonkeys” is encrypted as “noeesrksdmnyemoj”, after adding arandom letter to fill out the grid (this example corresponds tothe first sample input.)</p><center><img src=\"/problems/grille/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{grille.png}\" style=\"width:80.00%\"><br>Figure I.1</center><p>If the message is larger than the <span class=\"tex2jax_process\">$n \\times n$</span> grid, then the first<span class=\"tex2jax_process\">$n^2$</span> letters are writtenin the grid and encrypted, then the next <span class=\"tex2jax_process\">$n^2$</span> are encrypted, and so on, alwaysfilling the last grid with random letters if needed. Here, wewill only be dealing with messages of length <span class=\"tex2jax_process\">$n^2$</span>.</p><p>Your job, should you choose to accept it, is to take anencrypted message and the corresponding grille and decrypt it.And we’ll add one additional twist: the grille given might beinvalid, i.e., the holes used do not allow every location inthe grid to be used during the encryption process. If this isthe case, then you must indicate that you can’t decrypt themessage.</p><h2>Input</h2><p>The input starts with a line containing a positive integer<span class=\"tex2jax_process\">$n\\le 10$</span> indicating thesize of the grid and grille. The next <span class=\"tex2jax_process\">$n$</span> lines will specify the grille,using ‘.’ for a hole and ‘X’ for a non-hole. Following thiswill be a line containing the encrypted message, consistingsolely of lowercase alphabetic characters. The number ofcharacters in this line will always be <span class=\"tex2jax_process\">$n^2$</span>.<br></p><h2>Output</h2><p>Output the decrypted text as a single string with no spaces,or the phrase “<tt class=\"ttfamily\">invalid grille</tt>” if thegrille is invalid.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a line containing a positive integer<span class=\"tex2jax_process\">$n\\le 10$</span> indicating thesize of the grid and grille. The next <span class=\"tex2jax_process\">$n$</span> lines will specify the grille,using ‘.’ for a hole and ‘X’ for a non-hole. Following thiswill be a line containing the encrypted message, consistingsolely of lowercase alphabetic characters. The number ofcharacters in this line will always be <span class=\"tex2jax_process\">$n^2$</span>.<br></p>",
+    "text": "The input starts with a line containing a positive integer n\\le 10 indicating the size of the grid and grille. The next n lines will specify the grille, using ‘.’ for a hole and ‘X’ for a non-hole. Following this will be a line containing the encrypted message, consisting solely of lowercase alphabetic characters. The number of characters in this line will always be n^2."
+  },
+  "OutputSection": {
+    "html": "<p>Output the decrypted text as a single string with no spaces,or the phrase “<tt class=\"ttfamily\">invalid grille</tt>” if thegrille is invalid.</p>",
+    "text": "Output the decrypted text as a single string with no spaces, or the phrase “invalid grille” if the grille is invalid."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nXX.X\nX.X.\nXXXX\n.XXX\nnoeesrksdmnyemoj",
+      "output": "sendmoremonkeysj"
+    },
+    {
+      "input": "4\n.XX.\nXXXX\nXXXX\n.XX.\nabcdefghijklmnop",
+      "output": "invalid grille"
+    },
+    {
+      "input": "2\nX.\nXX\naybb",
+      "output": "baby"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2015 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "426",
+    "fullSolves": "613",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

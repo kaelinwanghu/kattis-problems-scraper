@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/anatypicalauction",
+  "ProblemTitle": "An Atypical Auction",
+  "ProblemSlug": "anatypicalauction",
+  "ProblemDescription": "This year, the auctioneer Amadeus has found some very impressive items to sell in his yearly auction. This year’s theme is “Original Algorithm Proofs”, and he has found big hits like Sharir’s linear time connected component algorithm, as well as some obscure Tarjan papers. This year, the auction is in Algoland, where there are strict rules around auctions to keep them fair and accessible to everyone. There are two requirements for an Algoland auction: every participant has to bid on all items presented, and every participant can buy at most one item This makes the auction ordering very important. To avoid people “gaming” the system, the auction order is hidden for the participants. In particular, the auction follows these exact steps: All items are presented, in no particular order, on a website An independent third-party corporation receives binding bids from every participant for every item When all bids have been received, the auctioneer decides on an order in which the items are auctioned at (without knowing what the bids are) The auctioneer receives information about items where is no winning bid, i.e. at least two participants have bid the highest amount. How they handle those cases is up to them. This process went as usual until Amadeus picked the item order: Instead of telling Amadeus identical winning bids, the system informed Amadeus that every bid was unique, and printed them out for Amadeus to see. Clearly, this seems to be a debug setting they forgot to turn off, and Amadeus immediately reported the bug to the developers. Even though the auction order is now fixed, Amadeus wonders if he could have gotten even higher prices if he knew this information before he picked the auction order. Input The first line contains two integers N and M, the number of items and the number of participants, respectively. Then follows N lines, each with M integers. The integer c_{i,j} is the jth element on row i and represents the bid participant j offers on item i. Output Assuming Amadeus’ auction order is item 0 then item 1, \\ldots , N-1, N, output the difference between the maximum possible income and the income provided by Amadeus’ auction order. Then, on the next line, output the optimal item order, separated by whitespace. If there are multiple possible answers, you may pick any of them. Limits $0 < N <= M <= 300$ $0 < c_{i,j} < 1\\, 000\\, 000$ All c_{i,j} are distinct",
+  "ProblemDescriptionHtml": "<p>This year, the auctioneer Amadeus has found some veryimpressive items to sell in his yearly auction. This year’stheme is “Original Algorithm Proofs”, and he has found big hitslike Sharir’s linear time connected component algorithm, aswell as some obscure Tarjan papers.</p><p>This year, the auction is in Algoland, where there arestrict rules around auctions to keep them fair and accessibleto everyone. There are two requirements for an Algolandauction:</p><ul class=\"itemize\"><li><p>every participant has to bid on all items presented,and</p></li><li><p>every participant can buy at most one item</p></li></ul><p>This makes the auction ordering very important. To avoidpeople “gaming” the system, the auction order is hidden for theparticipants. In particular, the auction follows these exactsteps:</p><ol class=\"enumerate\"><li><p>All items are presented, in no particular order, on awebsite</p></li><li><p>An independent third-party corporation receives bindingbids from every participant for every item</p></li><li><p>When all bids have been received, the auctioneer decideson an order in which the items are auctioned at (withoutknowing what the bids are)</p></li><li><p>The auctioneer receives information about items where isno winning bid, i.e. at least two participants have bid thehighest amount. How they handle those cases is up tothem.</p></li></ol><p>This process went as usual until Amadeus picked the itemorder: Instead of telling Amadeus identical winning bids, thesystem informed Amadeus that every bid was unique, and<b class=\"bfseries\">printed them out</b> for Amadeus to see.Clearly, this seems to be a debug setting they forgot to turnoff, and Amadeus immediately reported the bug to thedevelopers.</p><p>Even though the auction order is now fixed, Amadeus wondersif he could have gotten even higher prices if he knew thisinformation before he picked the auction order.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span>, the number of items and thenumber of participants, respectively. Then follows <span class=\"tex2jax_process\">$N$</span> lines, each with <span class=\"tex2jax_process\">$M$</span> integers.</p><p>The integer <span class=\"tex2jax_process\">$c_{i,j}$</span>is the <span class=\"tex2jax_process\">$j$</span>th element onrow <span class=\"tex2jax_process\">$i$</span> and represents thebid participant <span class=\"tex2jax_process\">$j$</span> offerson item <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>Assuming Amadeus’ auction order is item <span class=\"tex2jax_process\">$0$</span> then item <span class=\"tex2jax_process\">$1, \\ldots , N-1, N$</span>, output thedifference between the maximum possible income and the incomeprovided by Amadeus’ auction order. Then, on the next line,output the optimal item order, separated by whitespace. Ifthere are multiple possible answers, you may pick any ofthem.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; N \\leq M \\leq300$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; c_{i,j} &lt; 1\\,000\\, 000$</span></p></li><li><p>All <span class=\"tex2jax_process\">$c_{i,j}$</span> aredistinct</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span>, the number of items and thenumber of participants, respectively. Then follows <span class=\"tex2jax_process\">$N$</span> lines, each with <span class=\"tex2jax_process\">$M$</span> integers.</p><p>The integer <span class=\"tex2jax_process\">$c_{i,j}$</span>is the <span class=\"tex2jax_process\">$j$</span>th element onrow <span class=\"tex2jax_process\">$i$</span> and represents thebid participant <span class=\"tex2jax_process\">$j$</span> offerson item <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The first line contains two integers N and M, the number of items and the number of participants, respectively. Then follows N lines, each with M integers. The integer c_{i,j} is the jth element on row i and represents the bid participant j offers on item i."
+  },
+  "OutputSection": {
+    "html": "<p>Assuming Amadeus’ auction order is item <span class=\"tex2jax_process\">$0$</span> then item <span class=\"tex2jax_process\">$1, \\ldots , N-1, N$</span>, output thedifference between the maximum possible income and the incomeprovided by Amadeus’ auction order. Then, on the next line,output the optimal item order, separated by whitespace. Ifthere are multiple possible answers, you may pick any ofthem.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; N \\leq M \\leq300$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; c_{i,j} &lt; 1\\,000\\, 000$</span></p></li><li><p>All <span class=\"tex2jax_process\">$c_{i,j}$</span> aredistinct</p></li></ul>",
+    "text": "Assuming Amadeus’ auction order is item 0 then item 1, \\ldots , N-1, N, output the difference between the maximum possible income and the income provided by Amadeus’ auction order. Then, on the next line, output the optimal item order, separated by whitespace. If there are multiple possible answers, you may pick any of them. Limits $0 < N <= M <= 300$ $0 < c_{i,j} < 1\\, 000\\, 000$ All c_{i,j} are distinct"
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n50 75 100\n60 95 125\n70 115 150",
+      "output": "30\n2 1 0"
+    },
+    {
+      "input": "3 5\n600 530 750 800 390\n500 490 350 1200 310\n1500 1250 1800 2000 1450",
+      "output": "500\n1 2 0"
+    },
+    {
+      "input": "3 3\n2 8 4\n3 5 6\n9 1 7",
+      "output": "0\n0 1 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "2209",
+    "fullSolves": "4",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

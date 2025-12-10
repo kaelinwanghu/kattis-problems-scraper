@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/corporateretreat",
+  "ProblemTitle": "Corporate Retreat",
+  "ProblemSlug": "corporateretreat",
+  "ProblemDescription": "Your company is going on a one-day retreat to help your employees build new connections. Three activities will be run simultaneously at the retreat so each employee will participate in exactly one activity. Some pairs of employees already work closely in their day-to-day operations. To maximize the likelihood of employees making new connections, you declare that no two employees that already work closely should be in the same activity. Finally, some of your employees are executives. Note, due to company policy every employee that is not an executive works closely with at least one executive. Your job is to determine if it is possible to assign each employee to an activity so that no two employees that work closely are assigned to the same activity. Input The first line of input contains three integers: N (1 <= N <= 1\\, 000), K $(1 <= K <= \\min (7,N)), and M (N-K <= M <= 5\\, 000)$. Here, N is the number of employees, K is the number of executives, and M is the number of pairs of employees that work closely. The employees are numbered from 1 to N, and the executives are employees 1 through K. Then M lines follow, each containing two integers $i, j (1 <= i < j <= N) meaning employees i and j$ work closely together. No pair of employees that work closely will be listed more than once and every employee that is not an executive will work closely with at least one executive. Output In the first line, output possible or impossible, indicating whether or not it is possible to assign each employee to an activity while ensuring any two employees that work closely are assigned to different activities. If it is possible, output a second line containing N integers, each being 1, 2, or 3. The i-th integer on this line indicates the activity that the i-th employee should attend. If there are multiple valid solutions, you may output any.",
+  "ProblemDescriptionHtml": "<p>Your company is going on a one-day retreat to help youremployees build new connections. Three activities will be runsimultaneously at the retreat so each employee will participatein exactly one activity.</p><p>Some pairs of employees already <em>work closely</em> intheir day-to-day operations. To maximize the likelihood ofemployees making new connections, you declare that no twoemployees that already work closely should be in the sameactivity. Finally, some of your employees are<em>executives</em>. Note, due to company policy every employeethat is not an executive works closely with at least oneexecutive.</p><p>Your job is to determine if it is possible to assign eachemployee to an activity so that no two employees that workclosely are assigned to the same activity.</p><h2>Input</h2><p>The first line of input contains three integers:<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>), <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq \\min (7,N))$</span>, and <span class=\"tex2jax_process\">$M$</span> <span class=\"tex2jax_process\">$(N-K \\leq M \\leq 5\\, 000)$</span>. Here,<span class=\"tex2jax_process\">$N$</span> is the number ofemployees, <span class=\"tex2jax_process\">$K$</span> is thenumber of executives, and <span class=\"tex2jax_process\">$M$</span> is the number of pairs ofemployees that work closely. The employees are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>, and the executives are employees<span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$K$</span>.</p><p>Then <span class=\"tex2jax_process\">$M$</span> lines follow,each containing two integers <span class=\"tex2jax_process\">$i,j$</span> (<span class=\"tex2jax_process\">$1 \\leq i &lt; j \\leqN)$</span> meaning employees <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> work closely together. No pair ofemployees that work closely will be listed more than once andevery employee that is not an executive will work closely withat least one executive.</p><h2>Output</h2><p>In the first line, output <tt class=\"ttfamily\">possible</tt>or <tt class=\"ttfamily\">impossible</tt>, indicating whether ornot it is possible to assign each employee to an activity whileensuring any two employees that work closely are assigned todifferent activities.</p><p>If it is possible, output a second line containing<span class=\"tex2jax_process\">$N$</span> integers, each being<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, or <span class=\"tex2jax_process\">$3$</span>. The <span class=\"tex2jax_process\">$i$</span>-th integer on this line indicatesthe activity that the <span class=\"tex2jax_process\">$i$</span>-th employee should attend. Ifthere are multiple valid solutions, you may output any.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers:<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>), <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq \\min (7,N))$</span>, and <span class=\"tex2jax_process\">$M$</span> <span class=\"tex2jax_process\">$(N-K \\leq M \\leq 5\\, 000)$</span>. Here,<span class=\"tex2jax_process\">$N$</span> is the number ofemployees, <span class=\"tex2jax_process\">$K$</span> is thenumber of executives, and <span class=\"tex2jax_process\">$M$</span> is the number of pairs ofemployees that work closely. The employees are numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>, and the executives are employees<span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$K$</span>.</p><p>Then <span class=\"tex2jax_process\">$M$</span> lines follow,each containing two integers <span class=\"tex2jax_process\">$i,j$</span> (<span class=\"tex2jax_process\">$1 \\leq i &lt; j \\leqN)$</span> meaning employees <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> work closely together. No pair ofemployees that work closely will be listed more than once andevery employee that is not an executive will work closely withat least one executive.</p>",
+    "text": "The first line of input contains three integers: N (1 <= N <= 1\\, 000), K $(1 <= K <= \\min (7,N)), and M (N-K <= M <= 5\\, 000)$. Here, N is the number of employees, K is the number of executives, and M is the number of pairs of employees that work closely. The employees are numbered from 1 to N, and the executives are employees 1 through K. Then M lines follow, each containing two integers $i, j (1 <= i < j <= N) meaning employees i and j$ work closely together. No pair of employees that work closely will be listed more than once and every employee that is not an executive will work closely with at least one executive."
+  },
+  "OutputSection": {
+    "html": "<p>In the first line, output <tt class=\"ttfamily\">possible</tt>or <tt class=\"ttfamily\">impossible</tt>, indicating whether ornot it is possible to assign each employee to an activity whileensuring any two employees that work closely are assigned todifferent activities.</p><p>If it is possible, output a second line containing<span class=\"tex2jax_process\">$N$</span> integers, each being<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, or <span class=\"tex2jax_process\">$3$</span>. The <span class=\"tex2jax_process\">$i$</span>-th integer on this line indicatesthe activity that the <span class=\"tex2jax_process\">$i$</span>-th employee should attend. Ifthere are multiple valid solutions, you may output any.</p>",
+    "text": "In the first line, output possible or impossible, indicating whether or not it is possible to assign each employee to an activity while ensuring any two employees that work closely are assigned to different activities. If it is possible, output a second line containing N integers, each being 1, 2, or 3. The i-th integer on this line indicates the activity that the i-th employee should attend. If there are multiple valid solutions, you may output any."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2 7\n1 2\n1 3\n2 3\n2 4\n2 5\n3 4\n4 5",
+      "output": "possible\n2 1 3 2 3"
+    },
+    {
+      "input": "5 2 8\n1 2\n1 3\n2 3\n2 4\n2 5\n3 4\n3 5\n4 5",
+      "output": "impossible"
+    },
+    {
+      "input": "3 2 2\n1 3\n2 3",
+      "output": "possible\n1 1 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "1846",
+    "fullSolves": "23",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

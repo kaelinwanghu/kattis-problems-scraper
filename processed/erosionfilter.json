@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/erosionfilter",
+  "ProblemTitle": "Erosion Filter",
+  "ProblemSlug": "erosionfilter",
+  "ProblemDescription": "One useful tool in image processing is applying filters to images. They can be used to remove noise, sharpen images, and many other things. In this problem, let’s experiment with a new custom filter called the erosion filter. It takes in an image, then, for each pixel, the new value is the weighted average of the values of all the pixels in the image based on their distance. To simplify this further, let’s just work with a one-dimensional array of integers instead of an image. Suppose we have an array A with n elements, and we want to apply the erosion filter to it. The new array B is computed as follows:\\[ B[i] = \\sum _{j=1}^{n} \\frac{A[j]}{2^{|i - j|}} \\] Informally, the value of B[i] is the weighted average of the values of all the elements in A, with the elements closer to i having a much greater effect. Right now, we have this array A with n elements and you want to apply the erosion filter to it. The next step is to implement an algorithm to compute B! Your answer will be considered correct if each value B[i] that you computed is within 10^{-5} of the correct value. Input The first line of input contains one integer n, the number of elements in the array A (1 <= n <= 100\\, 000). The next line of input contains n integers, the values of the pixels in the image A ($1 <= A[i] <= 10^{9}$). Output You should output a line containing n floating-point numbers, the values of the pixels in the image B. Your answer is considered correct if the absolute error of each value is at most 10^{-5}. In other words, if the correct value is x and your answer is y, then $|x - y| <= 10^{-5}$.",
+  "ProblemDescriptionHtml": "<p>One useful tool in image processing is applying filters toimages. They can be used to remove noise, sharpen images, andmany other things.</p><p>In this problem, let’s experiment with a new custom filtercalled the erosion filter. It takes in an image, then, for eachpixel, the new value is the weighted average of the values ofall the pixels in the image based on their distance.</p><p>To simplify this further, let’s just work with aone-dimensional array of integers instead of an image. Supposewe have an array <span class=\"tex2jax_process\">$A$</span> with<span class=\"tex2jax_process\">$n$</span> elements, and we wantto apply the erosion filter to it. The new array <span class=\"tex2jax_process\">$B$</span> is computed asfollows:</p><span class=\"tex2jax_process\">\\[ B[i] = \\sum_{j=1}^{n} \\frac{A[j]}{2^{|i - j|}} \\]</span><p>Informally, the value of <span class=\"tex2jax_process\">$B[i]$</span> is the weighted average of thevalues of all the elements in <span class=\"tex2jax_process\">$A$</span>, with the elements closer to<span class=\"tex2jax_process\">$i$</span> having a much greatereffect.</p><p>Right now, we have this array <span class=\"tex2jax_process\">$A$</span> with <span class=\"tex2jax_process\">$n$</span> elements and you want to apply theerosion filter to it. The next step is to implement analgorithm to compute <span class=\"tex2jax_process\">$B$</span>!</p><p>Your answer will be considered correct if each value<span class=\"tex2jax_process\">$B[i]$</span> that you computedis within <span class=\"tex2jax_process\">$10^{-5}$</span> of thecorrect value.</p><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span>, the number of elements in thearray <span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>).</p><p>The next line of input contains <span class=\"tex2jax_process\">$n$</span> integers, the values of the pixelsin the image <span class=\"tex2jax_process\">$A$</span>(<span class=\"tex2jax_process\">$1 \\leq A[i] \\leq10^{9}$</span>).</p><h2>Output</h2><p>You should output a line containing <span class=\"tex2jax_process\">$n$</span> <em>floating-point</em> numbers,the values of the pixels in the image <span class=\"tex2jax_process\">$B$</span>. Your answer is considered correctif the absolute error of each value is at most <span class=\"tex2jax_process\">$10^{-5}$</span>. In other words, if thecorrect value is <span class=\"tex2jax_process\">$x$</span> andyour answer is <span class=\"tex2jax_process\">$y$</span>, then<span class=\"tex2jax_process\">$|x - y| \\leq10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span>, the number of elements in thearray <span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>).</p><p>The next line of input contains <span class=\"tex2jax_process\">$n$</span> integers, the values of the pixelsin the image <span class=\"tex2jax_process\">$A$</span>(<span class=\"tex2jax_process\">$1 \\leq A[i] \\leq10^{9}$</span>).</p>",
+    "text": "The first line of input contains one integer n, the number of elements in the array A (1 <= n <= 100\\, 000). The next line of input contains n integers, the values of the pixels in the image A ($1 <= A[i] <= 10^{9}$)."
+  },
+  "OutputSection": {
+    "html": "<p>You should output a line containing <span class=\"tex2jax_process\">$n$</span> <em>floating-point</em> numbers,the values of the pixels in the image <span class=\"tex2jax_process\">$B$</span>. Your answer is considered correctif the absolute error of each value is at most <span class=\"tex2jax_process\">$10^{-5}$</span>. In other words, if thecorrect value is <span class=\"tex2jax_process\">$x$</span> andyour answer is <span class=\"tex2jax_process\">$y$</span>, then<span class=\"tex2jax_process\">$|x - y| \\leq10^{-5}$</span>.</p>",
+    "text": "You should output a line containing n floating-point numbers, the values of the pixels in the image B. Your answer is considered correct if the absolute error of each value is at most 10^{-5}. In other words, if the correct value is x and your answer is y, then $|x - y| <= 10^{-5}$."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n5 7 9",
+      "output": "10.75 14 13.75"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "103",
+    "fullSolves": "129",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

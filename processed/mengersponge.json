@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mengersponge",
+  "ProblemTitle": "Menger Sponge",
+  "ProblemSlug": "mengersponge",
+  "ProblemDescription": "The Menger sponge is a simple 3D fractal. Its level-L approximation can be constructed with the following algorithm: Start with a single solid 1* 1* 1 cube with opposite corners at $(0, 0, 0) and (1, 1, 1)$. For each iteration $i = 1,\\ \\dotsc \\ ,L$: For each cube: Cut the cube into a regular 3* 3* 3 grid of 27 subcubes. Delete the seven subcubes that don’t touch an edge of the parent cube (see illustration). The points in the level-L Menger sponge are those that remain after running the above algorithm. Points exactly on the boundary of cubes that remain in the sponge are part of the sponge. The picture below shows the result for L = 0 through L = 3: Given a level L and a point in space given by three rational coordinates, determine if the point is in the level-L Menger sponge. Input The single line of input contains seven integers L, x_{\\text{num}}, x_{\\text{denom}}, y_{\\text{num}}, y_{\\text{denom}}, z_{\\text{num}}, z_{\\text{denom}}: $0 \\le L \\le 10^5$ $0 < x_{\\text{num}} < x_{\\text{denom}} \\le 10^6$ $0 < y_{\\text{num}} < y_{\\text{denom}} \\le 10^6$ $0 < z_{\\text{num}} < z_{\\text{denom}} \\le 10^6$ where L is the level of the Menger Sponge and the point in question is \\left(\\frac{x_{\\text{num}}}{x_{\\text{denom}}},\\frac{y_{\\text{num}}}{y_{\\text{denom}}},\\frac{z_{\\text{num}}}{z_{\\text{denom}}}\\right). Output Output a single integer, which is 1 if the point is in the level-L Menger Sponge, or 0 if not.",
+  "ProblemDescriptionHtml": "<p>The Menger sponge is a simple 3D fractal. Itslevel-<span class=\"tex2jax_process\">$L$</span> approximationcan be constructed with the following algorithm:</p><ul class=\"itemize\"><li><p>Start with a single solid <span class=\"tex2jax_process\">$1\\times 1\\times 1$</span> cube withopposite corners at <span class=\"tex2jax_process\">$(0, 0,0)$</span> and <span class=\"tex2jax_process\">$(1, 1,1)$</span>.</p></li><li><p>For each iteration <span class=\"tex2jax_process\">$i =1,\\ \\dotsc \\ ,L$</span>:</p><ul class=\"itemize\"><li><p>For each cube:</p><ul class=\"itemize\"><li><p>Cut the cube into a regular <span class=\"tex2jax_process\">$3\\times 3\\times 3$</span> gridof <span class=\"tex2jax_process\">$27$</span>subcubes.</p></li><li><p>Delete the seven subcubes that don’t touch anedge of the parent cube (see illustration).</p></li></ul></li></ul></li></ul><p>The points in the level-<span class=\"tex2jax_process\">$L$</span> Menger sponge are those thatremain after running the above algorithm. Points exactly on theboundary of cubes that remain in the sponge <b class=\"bfseries\">are</b> part of the sponge.</p><p>The picture below shows the result for <span class=\"tex2jax_process\">$L = 0$</span> through <span class=\"tex2jax_process\">$L = 3$</span>:</p><center><img src=\"/problems/mengersponge/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.7\\textwidth ]{menger.jpg}\" style=\"width:70.00%\"></center><p>Given a level <span class=\"tex2jax_process\">$L$</span> and apoint in space given by three rational coordinates, determineif the point is in the level-<span class=\"tex2jax_process\">$L$</span> Menger sponge.</p><h2>Input</h2><p>The single line of input contains seven integers<span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$x_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$x_{\\text{denom}}$</span>, <span class=\"tex2jax_process\">$y_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$y_{\\text{denom}}$</span>, <span class=\"tex2jax_process\">$z_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$z_{\\text{denom}}$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\le L \\le10^5$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; x_{\\text{num}}&lt; x_{\\text{denom}} \\le 10^6$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; y_{\\text{num}}&lt; y_{\\text{denom}} \\le 10^6$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; z_{\\text{num}}&lt; z_{\\text{denom}} \\le 10^6$</span></p></li></ul><p>where <span class=\"tex2jax_process\">$L$</span> is the levelof the Menger Sponge and the point in question is <span class=\"tex2jax_process\">$\\left(\\frac{x_{\\text{num}}}{x_{\\text{denom}}},\\frac{y_{\\text{num}}}{y_{\\text{denom}}},\\frac{z_{\\text{num}}}{z_{\\text{denom}}}\\right)$</span>.</p><h2>Output</h2><p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the point is in thelevel-<span class=\"tex2jax_process\">$L$</span> Menger Sponge,or <span class=\"tex2jax_process\">$0$</span> if not.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains seven integers<span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$x_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$x_{\\text{denom}}$</span>, <span class=\"tex2jax_process\">$y_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$y_{\\text{denom}}$</span>, <span class=\"tex2jax_process\">$z_{\\text{num}}$</span>, <span class=\"tex2jax_process\">$z_{\\text{denom}}$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\le L \\le10^5$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; x_{\\text{num}}&lt; x_{\\text{denom}} \\le 10^6$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; y_{\\text{num}}&lt; y_{\\text{denom}} \\le 10^6$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; z_{\\text{num}}&lt; z_{\\text{denom}} \\le 10^6$</span></p></li></ul><p>where <span class=\"tex2jax_process\">$L$</span> is the levelof the Menger Sponge and the point in question is <span class=\"tex2jax_process\">$\\left(\\frac{x_{\\text{num}}}{x_{\\text{denom}}},\\frac{y_{\\text{num}}}{y_{\\text{denom}}},\\frac{z_{\\text{num}}}{z_{\\text{denom}}}\\right)$</span>.</p>",
+    "text": "The single line of input contains seven integers L, x_{\\text{num}}, x_{\\text{denom}}, y_{\\text{num}}, y_{\\text{denom}}, z_{\\text{num}}, z_{\\text{denom}}: $0 \\le L \\le 10^5$ $0 < x_{\\text{num}} < x_{\\text{denom}} \\le 10^6$ $0 < y_{\\text{num}} < y_{\\text{denom}} \\le 10^6$ $0 < z_{\\text{num}} < z_{\\text{denom}} \\le 10^6$ where L is the level of the Menger Sponge and the point in question is \\left(\\frac{x_{\\text{num}}}{x_{\\text{denom}}},\\frac{y_{\\text{num}}}{y_{\\text{denom}}},\\frac{z_{\\text{num}}}{z_{\\text{denom}}}\\right)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the point is in thelevel-<span class=\"tex2jax_process\">$L$</span> Menger Sponge,or <span class=\"tex2jax_process\">$0$</span> if not.</p>",
+    "text": "Output a single integer, which is 1 if the point is in the level-L Menger Sponge, or 0 if not."
+  },
+  "SampleIO": [
+    {
+      "input": "1000 1 3 1 3 1 3",
+      "output": "1"
+    },
+    {
+      "input": "2 49 81 5 6 20 81",
+      "output": "1"
+    },
+    {
+      "input": "3 49 81 5 6 20 81",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Etienne Vouga"
+    ],
+    "source": "2024 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "138",
+    "fullSolves": "395",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

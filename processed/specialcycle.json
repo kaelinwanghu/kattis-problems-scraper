@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/specialcycle",
+  "ProblemTitle": "Special Cycle",
+  "ProblemSlug": "specialcycle",
+  "ProblemDescription": "You are given a simple undirected graph with no self-loops or multiple edges. Some of the edges are marked as Special. Your task is to find a simple cycle where, for each Special edge, that edge either belongs to the cycle or neither of its endpoints touch the cycle. The cycle is not allowed to repeat vertices. Output any solution, or report that none exist. Input The first line of input contains three integers n ($2 \\le n \\le 150), m (1 \\le m \\le \\frac{n * (n-1)}{2}) and k$ (1 \\le k \\le m), where n is the number of nodes in the graph, m is the number of edges, and k is the number of edges that are Special. The nodes are numbered 1 through n. Each of the next m lines contains two integers a and b ($1 \\le a < b \\le n$), denoting an undirected edge between nodes a and b. All edges are distinct. The first k edges are the Special edges. Output Output an integer denoting the length of the found cycle on one line. On subsequent lines, output the vertices of the cycle in order around the cycle, one per line. If no such cycle exists, simply output -1.",
+  "ProblemDescriptionHtml": "<p>You are given a simple undirected graph with no self-loopsor multiple edges. Some of the edges are marked as<em>Special</em>.</p><p>Your task is to find a simple cycle where, for each<em>Special</em> edge, that edge either belongs to the cycle orneither of its endpoints touch the cycle. The cycle is notallowed to repeat vertices. Output any solution, or report thatnone exist.</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 150$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le \\frac{n \\cdot (n-1)}{2}$</span>) and <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\le k \\le m$</span>)</span>,where <span class=\"tex2jax_process\">$n$</span> is the number ofnodes in the graph, <span class=\"tex2jax_process\">$m$</span> isthe number of edges, and <span class=\"tex2jax_process\">$k$</span> is the number of edges that are<em>Special</em>. The nodes are numbered <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), denoting an undirected edgebetween nodes <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span>. All edges aredistinct. The first <span class=\"tex2jax_process\">$k$</span>edges are the <em>Special</em> edges.</p><h2>Output</h2><p>Output an integer denoting the length of the found cycle onone line. On subsequent lines, output the vertices of the cyclein order around the cycle, one per line. If no such cycleexists, simply output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 150$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le \\frac{n \\cdot (n-1)}{2}$</span>) and <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\le k \\le m$</span>)</span>,where <span class=\"tex2jax_process\">$n$</span> is the number ofnodes in the graph, <span class=\"tex2jax_process\">$m$</span> isthe number of edges, and <span class=\"tex2jax_process\">$k$</span> is the number of edges that are<em>Special</em>. The nodes are numbered <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), denoting an undirected edgebetween nodes <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span>. All edges aredistinct. The first <span class=\"tex2jax_process\">$k$</span>edges are the <em>Special</em> edges.</p>",
+    "text": "The first line of input contains three integers n ($2 \\le n \\le 150), m (1 \\le m \\le \\frac{n * (n-1)}{2}) and k$ (1 \\le k \\le m), where n is the number of nodes in the graph, m is the number of edges, and k is the number of edges that are Special. The nodes are numbered 1 through n. Each of the next m lines contains two integers a and b ($1 \\le a < b \\le n$), denoting an undirected edge between nodes a and b. All edges are distinct. The first k edges are the Special edges."
+  },
+  "OutputSection": {
+    "html": "<p>Output an integer denoting the length of the found cycle onone line. On subsequent lines, output the vertices of the cyclein order around the cycle, one per line. If no such cycleexists, simply output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+    "text": "Output an integer denoting the length of the found cycle on one line. On subsequent lines, output the vertices of the cycle in order around the cycle, one per line. If no such cycle exists, simply output -1."
+  },
+  "SampleIO": [
+    {
+      "input": "8 10 3\n1 2\n4 5\n7 8\n2 3\n3 4\n1 4\n5 6\n6 7\n5 8\n3 8",
+      "output": "8\n1\n4\n5\n6\n7\n8\n3\n2"
+    },
+    {
+      "input": "4 6 3\n1 2\n1 3\n1 4\n2 3\n3 4\n2 4",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "9.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lewin Gan"
+    ],
+    "source": "ICPC North America Championship 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2440",
+    "fullSolves": "10",
+    "ratio": "16%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/necklacedecomposition",
+  "ProblemTitle": "Necklace Decomposition",
+  "ProblemSlug": "necklacedecomposition",
+  "ProblemDescription": "The set of cyclic rotations of a string are the strings obtained by embedding the string clockwise on a ring, with the first character following on the last, starting at any character position and moving clockwise on the ring until the character preceeding the starting character is reached. A string is a necklace if it is the lexicographically smallest among all its cyclic rotations. For instance, for the string 01011 the cyclic rotations are (10110,01101,11010,10101,01011), and furthermore 01011 is the smallest string and hence, a necklace. Any string S can be written in a unique way as a concatenation S=T_1 T_2 \\dots T_ k of necklaces T_ i such that T_{i+1} < T_ i for all i=1, \\dots , k-1, and T_ i T_{i+1} is not a necklace for any $i=1, \\dots , k-1$. This representation is called the necklace decomposition of the string S, and your task is to find it. The relation < on two strings is the lexicographical order and has the usual interpretation: A<B if A is a proper prefix of B or if A is equal to B in the first j-1 positions but smaller in the jth position for some j. For instance, 001 < 0010 and $1101011 < 1101100$. Input On the first line of the input is a single positive integer n, telling the number of test scenarios to follow. There will be at most 250 test scenarios. Each scenario consists of one line containing a non-empty string of zeros and ones of length at most 100. Output For each scenario, output one line containing the necklace decomposition of the string. The necklaces should be written as ‘(’ necklace ‘)’.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/necklacedecomposition/file/statement/en/img-0001.jpg\" alt=\"/problems/necklacedecomposition/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>The set of cyclic rotations of a string are the stringsobtained by embedding the string clockwise on a ring, with thefirst character following on the last, starting at anycharacter position and moving clockwise on the ring until thecharacter preceeding the starting character is reached. Astring is a necklace if it is the lexicographically smallestamong all its cyclic rotations. For instance, for the string<span class=\"tex2jax_process\">$01011$</span> the cyclicrotations are <span class=\"tex2jax_process\">$(10110,01101,11010,10101,01011)$</span>, andfurthermore <span class=\"tex2jax_process\">$01011$</span> is thesmallest string and hence, a necklace.</p><p>Any string <span class=\"tex2jax_process\">$S$</span> can bewritten in a unique way as a concatenation <span class=\"tex2jax_process\">$S=T_1 T_2 \\dots T_ k$</span> of necklaces<span class=\"tex2jax_process\">$T_ i$</span> such that<span class=\"tex2jax_process\">$T_{i+1} &lt; T_ i$</span> forall <span class=\"tex2jax_process\">$i=1, \\dots , k-1$</span>,and <span class=\"tex2jax_process\">$T_ i T_{i+1}$</span> is nota necklace for any <span class=\"tex2jax_process\">$i=1, \\dots ,k-1$</span>. This representation is called the necklacedecomposition of the string <span class=\"tex2jax_process\">$S$</span>, and your task is to find it.</p><p>The relation <span class=\"tex2jax_process\">$&lt;$</span> ontwo strings is the lexicographical order and has the usualinterpretation: <span class=\"tex2jax_process\">$A&lt;B$</span>if <span class=\"tex2jax_process\">$A$</span> is a proper prefixof <span class=\"tex2jax_process\">$B$</span> or if <span class=\"tex2jax_process\">$A$</span> is equal to <span class=\"tex2jax_process\">$B$</span> in the first <span class=\"tex2jax_process\">$j-1$</span> positions but smaller in the<span class=\"tex2jax_process\">$j$</span>th position for some<span class=\"tex2jax_process\">$j$</span>. For instance,<span class=\"tex2jax_process\">$001 &lt; 0010$</span> and<span class=\"tex2jax_process\">$1101011 &lt;1101100$</span>.</p><h2>Input</h2><p>On the first line of the input is a single positive integer<span class=\"tex2jax_process\">$n$</span>, telling the number oftest scenarios to follow. There will be at most 250 testscenarios. Each scenario consists of one line containing anon-empty string of zeros and ones of length at most<span class=\"tex2jax_process\">$100$</span>.</p><h2>Output</h2><p>For each scenario, output one line containing the necklacedecomposition of the string. The necklaces should be written as‘<tt class=\"ttfamily\">(</tt>’ necklace ‘<tt class=\"ttfamily\">)</tt>’.</p>",
+  "InputSection": {
+    "html": "<p>On the first line of the input is a single positive integer<span class=\"tex2jax_process\">$n$</span>, telling the number oftest scenarios to follow. There will be at most 250 testscenarios. Each scenario consists of one line containing anon-empty string of zeros and ones of length at most<span class=\"tex2jax_process\">$100$</span>.</p>",
+    "text": "On the first line of the input is a single positive integer n, telling the number of test scenarios to follow. There will be at most 250 test scenarios. Each scenario consists of one line containing a non-empty string of zeros and ones of length at most 100."
+  },
+  "OutputSection": {
+    "html": "<p>For each scenario, output one line containing the necklacedecomposition of the string. The necklaces should be written as‘<tt class=\"ttfamily\">(</tt>’ necklace ‘<tt class=\"ttfamily\">)</tt>’.</p>",
+    "text": "For each scenario, output one line containing the necklace decomposition of the string. The necklaces should be written as ‘(’ necklace ‘)’."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0\n0101\n0001\n0010\n11101111011",
+      "output": "(0)\n(0101)\n(0001)\n(001)(0)\n(111)(01111)(011)"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andreas Björklund"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2005",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "189",
+    "fullSolves": "134",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

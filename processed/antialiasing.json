@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/antialiasing",
+  "ProblemTitle": "Antialiasing",
+  "ProblemSlug": "antialiasing",
+  "ProblemDescription": "To reduce aliasing effects, computer graphics systems render a polygon by setting the brightness of each pixel proportional to the area of the pixel inside the polygon. If a pixel is completely inside the polygon, that pixel is set to the brightest intensity. If only half of the pixel is inside the polygon, then the pixel is set halfway between darkest and brightest. Given a convex polygon and a pixel location, determine the fraction of the pixel’s area that is inside the polygon. Each pixel is square, and is indexed by its row and column coordinates r and c. If a vertex of the polygon is located at (r,c), then the vertex is located at the center of the pixel at row r and column c. Rows are numbered from 0 starting from the top row, and columns are numbered from 0 starting from the leftmost column. Input The first line of input specifies two integers N ($3 <= N <= 100$), which is the number of vertices in the convex polygon, and Q ($1 <= Q <= 1\\, 000$), which is the number of queries. The next N lines each contains two integers r and c giving the coordinates of the polygon in counterclockwise order. The next Q lines each contains two integers r and c indicating the coordinates of the pixel we are interested in. It is guaranteed that the area of the polygon is positive. All coordinates satisfy $0 <= r <= 1\\, 000 and 0 <= c <= 1\\, 000$. Output For each query, display a line indicating the fraction of the pixel’s area inside the polygon. The fraction should be in lowest terms.",
+  "ProblemDescriptionHtml": "<center><img src=\"/problems/antialiasing/file/statement/en/img-0001.png\" alt=\"\\includegraphics{diagram.png}\" style=\"width:; height:\"></center><p>To reduce aliasing effects, computer graphics systems rendera polygon by setting the brightness of each pixel proportionalto the area of the pixel inside the polygon. If a pixel iscompletely inside the polygon, that pixel is set to thebrightest intensity. If only half of the pixel is inside thepolygon, then the pixel is set halfway between darkest andbrightest.</p><p>Given a convex polygon and a pixel location, determine thefraction of the pixel’s area that is inside the polygon. Eachpixel is square, and is indexed by its row and columncoordinates <span class=\"tex2jax_process\">$r$</span> and<span class=\"tex2jax_process\">$c$</span>. If a vertex of thepolygon is located at <span class=\"tex2jax_process\">$(r,c)$</span>, then the vertex is located atthe center of the pixel at row <span class=\"tex2jax_process\">$r$</span> and column <span class=\"tex2jax_process\">$c$</span>. Rows are numbered from<span class=\"tex2jax_process\">$0$</span> starting from the toprow, and columns are numbered from <span class=\"tex2jax_process\">$0$</span> starting from the leftmostcolumn.</p><h2>Input</h2><p>The first line of input specifies two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 100$</span>), which is the number of vertices inthe convex polygon, and <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 1\\, 000$</span>), which is the number of queries.The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$r$</span>and <span class=\"tex2jax_process\">$c$</span> giving thecoordinates of the polygon in counterclockwise order. The next<span class=\"tex2jax_process\">$Q$</span> lines each containstwo integers <span class=\"tex2jax_process\">$r$</span> and<span class=\"tex2jax_process\">$c$</span> indicating thecoordinates of the pixel we are interested in. It is guaranteedthat the area of the polygon is positive. All coordinatessatisfy <span class=\"tex2jax_process\">$0 \\leq r \\leq 1\\,000$</span> and <span class=\"tex2jax_process\">$0 \\leq c \\leq1\\, 000$</span>.</p><h2>Output</h2><p>For each query, display a line indicating the fraction ofthe pixel’s area inside the polygon. The fraction should be inlowest terms.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input specifies two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 100$</span>), which is the number of vertices inthe convex polygon, and <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 1\\, 000$</span>), which is the number of queries.The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$r$</span>and <span class=\"tex2jax_process\">$c$</span> giving thecoordinates of the polygon in counterclockwise order. The next<span class=\"tex2jax_process\">$Q$</span> lines each containstwo integers <span class=\"tex2jax_process\">$r$</span> and<span class=\"tex2jax_process\">$c$</span> indicating thecoordinates of the pixel we are interested in. It is guaranteedthat the area of the polygon is positive. All coordinatessatisfy <span class=\"tex2jax_process\">$0 \\leq r \\leq 1\\,000$</span> and <span class=\"tex2jax_process\">$0 \\leq c \\leq1\\, 000$</span>.</p>",
+    "text": "The first line of input specifies two integers N ($3 <= N <= 100$), which is the number of vertices in the convex polygon, and Q ($1 <= Q <= 1\\, 000$), which is the number of queries. The next N lines each contains two integers r and c giving the coordinates of the polygon in counterclockwise order. The next Q lines each contains two integers r and c indicating the coordinates of the pixel we are interested in. It is guaranteed that the area of the polygon is positive. All coordinates satisfy $0 <= r <= 1\\, 000 and 0 <= c <= 1\\, 000$."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, display a line indicating the fraction ofthe pixel’s area inside the polygon. The fraction should be inlowest terms.</p>",
+    "text": "For each query, display a line indicating the fraction of the pixel’s area inside the polygon. The fraction should be in lowest terms."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n1 1\n4 1\n4 4\n1 4\n3 3\n10 10\n1 3\n1 4",
+      "output": "1/1\n0/1\n1/2\n1/4"
+    },
+    {
+      "input": "3 4\n1 1\n11 11\n1 21\n1 1\n11 11\n21 1\n4 4",
+      "output": "1/8\n1/4\n0/1\n1/2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "974",
+    "fullSolves": "27",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

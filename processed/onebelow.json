@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/onebelow",
+  "ProblemTitle": "One Below",
+  "ProblemSlug": "onebelow",
+  "ProblemDescription": "Number Game. Source: wordclouds.com. Two mathematicians play the following zero-sum game. They independently write a positive integer on a paper slip, then compare the integers they wrote down. If they both wrote the same number, it’s a tie. If one wrote a number that’s smaller than the number written down by the other, they will win 1 point unless the number they wrote was smaller by 1, in which case the other player will win 2 points. For instance, if Player One writes 1 and Player Two writes 3, Player One will win 1 point. If Player One had written 4, Player Two would have lost 2 points instead. Clearly, to be successful at this game, no player can use a deterministic strategy - if they did and their opponent found out, they could always find an integer to counter the integer chosen by this strategy and win. Therefore, Player One will play a randomized strategy, drawing positive integers from 1, 2, 3, \\ldots with some probability p_i. You are Player Two and you have learned Player One’s randomized strategy. Determine the optimal counterstrategy that maximizes the expected value of Player Two’s winnings. Since the game is fair, note that if Player One plays an optimal strategy, Player Two’s expected value will be zero. Input The input consists of two lines. The first line contains an integer n (1 \\le n \\le 20) denoting the maximum n for which p_n is non-zero. That is, Player One will never play a number that is greater than n. The second line contains n real numbers p_i (0 \\le p_i \\le 1, i = 1 \\ldots n), given with at most 8 digits after the decimal point. You are guaranteed that the different values of p_i sum up to 1, i.e., $\\sum _{i=1}^n p_i = 1$. Output Output 2 lines. The first line shall contain two numbers. The first number is the maximum expected win (in points) for Player Two, assuming Player Two plays an optimal strategy. The second number, m is the highest index such that q_m is non-zero, assuming that the optimal strategy involves playing numbers $1, 2, 3, \\ldots , m with probability q_1, q_2, q_3, \\ldots , q_m$. On the second line, output m real numbers which denote the probabilities q_i. Your answer will be accepted if your probability distribution yields the expected win you output on line 1 and if it matches the actual optimal value. The absolute error in both cases must be less or equal than 10^{-5}. If more than one strategy maximizes Player Two’s gains, you may output any of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/onebelow/file/statement/en/img-0001.png\" alt=\"/problems/onebelow/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Number Game. Source: <a href=\"https://www.wordclouds.com/\">wordclouds.com</a>.</div></div><p>Two mathematicians play the following zero-sum game. Theyindependently write a positive integer on a paper slip, thencompare the integers they wrote down. If they both wrote thesame number, it’s a tie. If one wrote a number that’s smallerthan the number written down by the other, they will win<span class=\"tex2jax_process\">$1$</span> point <em>unless</em>the number they wrote was smaller by <span class=\"tex2jax_process\">$1$</span>, in which case the other playerwill win <span class=\"tex2jax_process\">$2$</span> points. Forinstance, if Player One writes <span class=\"tex2jax_process\">$1$</span> and Player Two writes <span class=\"tex2jax_process\">$3$</span>, Player One will win <span class=\"tex2jax_process\">$1$</span> point. If Player One had written<span class=\"tex2jax_process\">$4$</span>, Player Two would havelost <span class=\"tex2jax_process\">$2$</span> pointsinstead.</p><p>Clearly, to be successful at this game, no player can use adeterministic strategy - if they did and their opponent foundout, they could always find an integer to counter the integerchosen by this strategy and win. Therefore, Player One willplay a randomized strategy, drawing positive integers from<span class=\"tex2jax_process\">$1, 2, 3, \\ldots $</span> withsome probability <span class=\"tex2jax_process\">$p_i$</span>.</p><p>You are Player Two and you have learned Player One’srandomized strategy. Determine the optimal counterstrategy thatmaximizes the expected value of Player Two’s winnings. Sincethe game is fair, note that if Player One plays an optimalstrategy, Player Two’s expected value will be zero.</p><h2>Input</h2><p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>) denoting the maximum<span class=\"tex2jax_process\">$n$</span> for which <span class=\"tex2jax_process\">$p_n$</span> is non-zero. That is, Player Onewill never play a number that is greater than <span class=\"tex2jax_process\">$n$</span>. The second line contains<span class=\"tex2jax_process\">$n$</span> real numbers<span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0 \\le p_i \\le 1, i = 1 \\ldots n$</span>),given with at most <span class=\"tex2jax_process\">$8$</span>digits after the decimal point. You are guaranteed that thedifferent values of <span class=\"tex2jax_process\">$p_i$</span>sum up to <span class=\"tex2jax_process\">$1$</span>, i.e.,<span class=\"tex2jax_process\">$\\sum _{i=1}^n p_i =1$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$2$</span> lines. Thefirst line shall contain two numbers. The first number is themaximum expected win (in points) for Player Two, assumingPlayer Two plays an optimal strategy. The second number,<span class=\"tex2jax_process\">$m$</span> is the highest indexsuch that <span class=\"tex2jax_process\">$q_m$</span> isnon-zero, assuming that the optimal strategy involves playingnumbers <span class=\"tex2jax_process\">$1, 2, 3, \\ldots ,m$</span> with probability <span class=\"tex2jax_process\">$q_1,q_2, q_3, \\ldots , q_m$</span>. On the second line, output<span class=\"tex2jax_process\">$m$</span> real numbers whichdenote the probabilities <span class=\"tex2jax_process\">$q_i$</span>. Your answer will be accepted ifyour probability distribution yields the expected win yououtput on line <span class=\"tex2jax_process\">$1$</span> and ifit matches the actual optimal value. The absolute error in bothcases must be less or equal than <span class=\"tex2jax_process\">$10^{-5}$</span>. If more than one strategymaximizes Player Two’s gains, you may output any of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>) denoting the maximum<span class=\"tex2jax_process\">$n$</span> for which <span class=\"tex2jax_process\">$p_n$</span> is non-zero. That is, Player Onewill never play a number that is greater than <span class=\"tex2jax_process\">$n$</span>. The second line contains<span class=\"tex2jax_process\">$n$</span> real numbers<span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0 \\le p_i \\le 1, i = 1 \\ldots n$</span>),given with at most <span class=\"tex2jax_process\">$8$</span>digits after the decimal point. You are guaranteed that thedifferent values of <span class=\"tex2jax_process\">$p_i$</span>sum up to <span class=\"tex2jax_process\">$1$</span>, i.e.,<span class=\"tex2jax_process\">$\\sum _{i=1}^n p_i =1$</span>.</p>",
+    "text": "The input consists of two lines. The first line contains an integer n (1 \\le n \\le 20) denoting the maximum n for which p_n is non-zero. That is, Player One will never play a number that is greater than n. The second line contains n real numbers p_i (0 \\le p_i \\le 1, i = 1 \\ldots n), given with at most 8 digits after the decimal point. You are guaranteed that the different values of p_i sum up to 1, i.e., $\\sum _{i=1}^n p_i = 1$."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$2$</span> lines. Thefirst line shall contain two numbers. The first number is themaximum expected win (in points) for Player Two, assumingPlayer Two plays an optimal strategy. The second number,<span class=\"tex2jax_process\">$m$</span> is the highest indexsuch that <span class=\"tex2jax_process\">$q_m$</span> isnon-zero, assuming that the optimal strategy involves playingnumbers <span class=\"tex2jax_process\">$1, 2, 3, \\ldots ,m$</span> with probability <span class=\"tex2jax_process\">$q_1,q_2, q_3, \\ldots , q_m$</span>. On the second line, output<span class=\"tex2jax_process\">$m$</span> real numbers whichdenote the probabilities <span class=\"tex2jax_process\">$q_i$</span>. Your answer will be accepted ifyour probability distribution yields the expected win yououtput on line <span class=\"tex2jax_process\">$1$</span> and ifit matches the actual optimal value. The absolute error in bothcases must be less or equal than <span class=\"tex2jax_process\">$10^{-5}$</span>. If more than one strategymaximizes Player Two’s gains, you may output any of them.</p>",
+    "text": "Output 2 lines. The first line shall contain two numbers. The first number is the maximum expected win (in points) for Player Two, assuming Player Two plays an optimal strategy. The second number, m is the highest index such that q_m is non-zero, assuming that the optimal strategy involves playing numbers $1, 2, 3, \\ldots , m with probability q_1, q_2, q_3, \\ldots , q_m$. On the second line, output m real numbers which denote the probabilities q_i. Your answer will be accepted if your probability distribution yields the expected win you output on line 1 and if it matches the actual optimal value. The absolute error in both cases must be less or equal than 10^{-5}. If more than one strategy maximizes Player Two’s gains, you may output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n1.0",
+      "output": "2.0 2\n0 1"
+    },
+    {
+      "input": "2\n0.0 1.0",
+      "output": "2.0 3\n0 0 1"
+    },
+    {
+      "input": "10\n0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.5 0.5",
+      "output": "1.0 10\n0 0 0 0 0 0 0 0 0 1"
+    },
+    {
+      "input": "5\n0.0625 0.3125 0.25 0.3125 0.0625",
+      "output": "0.0 5\n0.2 0.2 0.2 0.2 0.2"
+    },
+    {
+      "input": "4\n0.3 0.3 0.3 0.1",
+      "output": "0.1 3\n0 0.4 0.6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Godmar Back"
+    ],
+    "source": "2024 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "228",
+    "fullSolves": "9",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

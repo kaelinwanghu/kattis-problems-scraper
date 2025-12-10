@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/rockymountain",
+  "ProblemTitle": "Rocky Mountain",
+  "ProblemSlug": "rockymountain",
+  "ProblemDescription": "The Rocky Mountain Cable (RMC) company is planning to run cables from the top peak of the Rocky Mountains to lower points in the mountain range, so that cable cars can be used to transport tourists to the highest peak. A cable must connect from one of the potential sites to the highest peak in a straight line, but the cable cannot cross any part of the mountain range. However, the cable may coincide with a slope. In order to serve the most number of tourists, it is desirable to connect the cable from the highest peak to the lowest possible site. Help the company determine the best possible site on the left and the right of the highest peak. If there are ties, choose the leftmost site on the left, and the rightmost site on the right. The mountain range is specified by N sites (x_i, y_i). One of these sites is the unique highest peak $(x_p, y_p) such that 1 < p < N and y_p > y_i for all i != p$. Note that the highest peak cannot be the first or the last site. The entire mountain range is described by straight line segments connecting (x_i, y_i) to (x_{i+1}, y_{i+1}) for 1 <= i < N, such that x_i < x_{i+1}. Input The first line of input contains the integer N ($3 <= N <= 5 * 10^5$) which is the number of sites. The next N lines each contains two integers x_i and y_i, specifying the N sites. The coordinates satisfy $0 <= x_i, y_i <= 10^9$. It is guaranteed that there is a unique highest peak, and that $x_i < x_{i+1} for all 1 <= i < N$. Output On the first line, output the coordinates of the best site to the left of the highest peak. On the second line, output the coordinates of the best site to the right of the highest peak.",
+  "ProblemDescriptionHtml": "<p>The Rocky Mountain Cable (RMC) company is planning to runcables from the top peak of the Rocky Mountains to lower pointsin the mountain range, so that cable cars can be used totransport tourists to the highest peak. A cable must connectfrom one of the potential sites to the highest peak in astraight line, but the cable cannot cross any part of themountain range. However, the cable may coincide with aslope.</p><p>In order to serve the most number of tourists, it isdesirable to connect the cable from the highest peak to thelowest possible site. Help the company determine the bestpossible site on the left and the right of the highest peak. Ifthere are ties, choose the leftmost site on the left, and therightmost site on the right.</p><p>The mountain range is specified by <span class=\"tex2jax_process\">$N$</span> sites <span class=\"tex2jax_process\">$(x_i, y_i)$</span>. One of these sites isthe unique highest peak <span class=\"tex2jax_process\">$(x_p,y_p)$</span> such that <span class=\"tex2jax_process\">$1 &lt; p&lt; N$</span> and <span class=\"tex2jax_process\">$y_p &gt;y_i$</span> for all <span class=\"tex2jax_process\">$i \\neqp$</span>. Note that the highest peak cannot be the first orthe last site. The entire mountain range is described bystraight line segments connecting <span class=\"tex2jax_process\">$(x_i, y_i)$</span> to <span class=\"tex2jax_process\">$(x_{i+1}, y_{i+1})$</span> for <span class=\"tex2jax_process\">$1 \\leq i &lt; N$</span>, such that<span class=\"tex2jax_process\">$x_i &lt; x_{i+1}$</span>.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 5 \\cdot 10^5$</span>) which is the number of sites.The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_i$</span>, specifying the <span class=\"tex2jax_process\">$N$</span> sites. The coordinates satisfy<span class=\"tex2jax_process\">$0 \\leq x_i, y_i \\leq10^9$</span>. It is guaranteed that there is a unique highestpeak, and that <span class=\"tex2jax_process\">$x_i &lt;x_{i+1}$</span> for all <span class=\"tex2jax_process\">$1 \\leq i&lt; N$</span>.</p><h2>Output</h2><p>On the first line, output the coordinates of the best siteto the left of the highest peak. On the second line, output thecoordinates of the best site to the right of the highestpeak.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 5 \\cdot 10^5$</span>) which is the number of sites.The next <span class=\"tex2jax_process\">$N$</span> lines eachcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_i$</span>, specifying the <span class=\"tex2jax_process\">$N$</span> sites. The coordinates satisfy<span class=\"tex2jax_process\">$0 \\leq x_i, y_i \\leq10^9$</span>. It is guaranteed that there is a unique highestpeak, and that <span class=\"tex2jax_process\">$x_i &lt;x_{i+1}$</span> for all <span class=\"tex2jax_process\">$1 \\leq i&lt; N$</span>.</p>",
+    "text": "The first line of input contains the integer N ($3 <= N <= 5 * 10^5$) which is the number of sites. The next N lines each contains two integers x_i and y_i, specifying the N sites. The coordinates satisfy $0 <= x_i, y_i <= 10^9$. It is guaranteed that there is a unique highest peak, and that $x_i < x_{i+1} for all 1 <= i < N$."
+  },
+  "OutputSection": {
+    "html": "<p>On the first line, output the coordinates of the best siteto the left of the highest peak. On the second line, output thecoordinates of the best site to the right of the highestpeak.</p>",
+    "text": "On the first line, output the coordinates of the best site to the left of the highest peak. On the second line, output the coordinates of the best site to the right of the highest peak."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n10 10\n20 20\n30 40\n40 30\n50 0",
+      "output": "10 10\n40 30"
+    },
+    {
+      "input": "5\n10 10\n20 20\n30 30\n40 20\n50 10",
+      "output": "10 10\n50 10"
+    },
+    {
+      "input": "10\n10 10\n20 35\n30 20\n40 40\n50 45\n60 40\n70 30\n80 40\n90 20\n1000 10",
+      "output": "20 35\n1000 10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "211",
+    "fullSolves": "63",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

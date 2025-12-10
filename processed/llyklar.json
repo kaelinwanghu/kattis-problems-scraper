@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/llyklar",
+  "ProblemTitle": "L Keys",
+  "ProblemSlug": "llyklar",
+  "ProblemDescription": "Image by Yoni Toker, commons.wikimedia.org You need to get into a locked file with a rather strange lock system. You can make a file lock out of any \\mathcal{NP}-hard problem you want in theory and the author of this file seems to have really taken that to heart, intending to show that it is not just possible in theory but in practice. When you try to open it, it shows you a pixelated shape you have to fill with L-shaped blocks. You of course know that tiling such a shape with such blocks is a \\mathcal{NP}-hard problem, so you need some additional information for this to be at all feasible. Some time later you manage to figure out that the time it takes the system to check whether a tiling is valid is dependant on the number of tile corners that are in the correct place. Using this you arduously manage to figure out where all the corners go. Is this enough to solve the problem? Input The first line of input contains two integers 1 <= R, C <= 512. Next there are R lines, each with C letters, which describe the shape that needs to be covered with L shaped blocks. The character . denotes a pixel that is not part of the shape. The letter o denotes a pixel that is the corner of an L shaped block. The letter x denotes a pixel covered by a L shaped block but is not a corner. You may assume there is a solution to the input. Output Print the input again but replace the letters x by <, ^, >, v such that the character points to the corner of the L shape it belongs to. If there is more than one correct answer any one of them will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/llyklar/file/statement/en/img-0001.png\" alt=\"/problems/llyklar/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image by Yoni Toker, <a href=\"https://commons.wikimedia.org/wiki/File:L-tromino-dissection.svg\">commons.wikimedia.org</a></div></div><p>You need to get into a locked file with a rather strangelock system. You can make a file lock out of any <span class=\"tex2jax_process\">$\\mathcal{NP}$</span>-hard problem you wantin theory and the author of this file seems to have reallytaken that to heart, intending to show that it is not justpossible in theory but in practice.</p><p>When you try to open it, it shows you a pixelated shape youhave to fill with L-shaped blocks. You of course know thattiling such a shape with such blocks is a <span class=\"tex2jax_process\">$\\mathcal{NP}$</span>-hard problem, so youneed some additional information for this to be at allfeasible.</p><p>Some time later you manage to figure out that the time ittakes the system to check whether a tiling is valid isdependant on the number of tile corners that are in the correctplace. Using this you arduously manage to figure out where allthe corners go. Is this enough to solve the problem?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$1 \\leq R, C \\leq 512$</span>. Next there are<span class=\"tex2jax_process\">$R$</span> lines, each with<span class=\"tex2jax_process\">$C$</span> letters, whichdescribe the shape that needs to be covered with L shapedblocks. The character <tt class=\"ttfamily\">.</tt> denotes apixel that is not part of the shape. The letter <tt class=\"ttfamily\">o</tt> denotes a pixel that is the corner of an Lshaped block. The letter <tt class=\"ttfamily\">x</tt> denotes apixel covered by a L shaped block but is not a corner.</p><p>You may assume there is a solution to the input.</p><h2>Output</h2><p>Print the input again but replace the letters <tt class=\"ttfamily\">x</tt> by <tt class=\"ttfamily\">&lt;</tt>, <tt class=\"ttfamily\">^</tt>, <tt class=\"ttfamily\">&gt;</tt>, <tt class=\"ttfamily\">v</tt> such that the character points to the cornerof the L shape it belongs to.</p><p>If there is more than one correct answer any one of themwill be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$1 \\leq R, C \\leq 512$</span>. Next there are<span class=\"tex2jax_process\">$R$</span> lines, each with<span class=\"tex2jax_process\">$C$</span> letters, whichdescribe the shape that needs to be covered with L shapedblocks. The character <tt class=\"ttfamily\">.</tt> denotes apixel that is not part of the shape. The letter <tt class=\"ttfamily\">o</tt> denotes a pixel that is the corner of an Lshaped block. The letter <tt class=\"ttfamily\">x</tt> denotes apixel covered by a L shaped block but is not a corner.</p><p>You may assume there is a solution to the input.</p>",
+    "text": "The first line of input contains two integers 1 <= R, C <= 512. Next there are R lines, each with C letters, which describe the shape that needs to be covered with L shaped blocks. The character . denotes a pixel that is not part of the shape. The letter o denotes a pixel that is the corner of an L shaped block. The letter x denotes a pixel covered by a L shaped block but is not a corner. You may assume there is a solution to the input."
+  },
+  "OutputSection": {
+    "html": "<p>Print the input again but replace the letters <tt class=\"ttfamily\">x</tt> by <tt class=\"ttfamily\">&lt;</tt>, <tt class=\"ttfamily\">^</tt>, <tt class=\"ttfamily\">&gt;</tt>, <tt class=\"ttfamily\">v</tt> such that the character points to the cornerof the L shape it belongs to.</p><p>If there is more than one correct answer any one of themwill be accepted.</p>",
+    "text": "Print the input again but replace the letters x by <, ^, >, v such that the character points to the corner of the L shape it belongs to. If there is more than one correct answer any one of them will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2\nxo\n.x\nx.\nox",
+      "output": "4 2\n>o\n.^\nv.\no<"
+    },
+    {
+      "input": "6 5\nxxoxo\noxxxx\noxxox\nxxoxo\nxxoxx\noxxox",
+      "output": "6 5\nv>o>o\no<^v^\no<vo<\n^>o>o\nv>ov^\no<^o<"
+    },
+    {
+      "input": "15 15\n........xx.....\n.......xoox....\n......xxooxx...\n.....xoxxxxox..\n....oxxo..oxxx.\n...xxox....xoox\n..xoxx.....xoox\n.xxxo.....oxxx.\nxoox.....xxox..\nxoox....xoxx...\n.xxxo..oxxo....\n..xoxxxxox.....\n...xxooxx......\n....xoox.......\n.....xx........",
+      "output": "15 15\n........vv.....\n.......>oo<....\n......v>oo<v...\n.....>ov^^vo<..\n....o<>o..o<vv.\n...v^o<....>oo<\n..>ov^.....>oo<\n.vv>o.....o<^^.\n>oo<.....v^o<..\n>oo<....>ov^...\n.^^>o..o<>o....\n..>o^vv^o<.....\n...^>oo<^......\n....>oo<.......\n.....^^........"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Forritunarkeppni Háskólanna á Íslandi 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "1662",
+    "fullSolves": "5",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

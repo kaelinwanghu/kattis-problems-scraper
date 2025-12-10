@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/register",
+  "ProblemTitle": "Primary Register",
+  "ProblemSlug": "register",
+  "ProblemDescription": "Picture in public domain via Wikimedia Commons We’re working on a new super-computer, built to unleash the hidden computing powers of all eight dimensions of reality. The secret to utilizing more dimensions turns out to be to use counting registers of different sizes. In particular, we have eight registers, counting cyclically modulo the different primes 2, 3, 5, 7, 11, 13, 17, 19. A size p register stores a value between 0 and p-1 (inclusive). The only operation available is an “increment” operation. When it is performed, the size 2 register is increased by 1. If this increment causes overflow (i.e., if the old value was 1) the value is reset to 0, and the size 3 is incremented. If this causes overflow the size 3 register is reset to 0 and the size 5 register is incremented, and so on. If this goes all the way to the last register and the size 19 register overflows, the computer blows up. In order not to destroy the computer in testing, we need to build a program to check the safety of doing increment operations before we perform them. Given the current state of the registers, you need to compute how many more operations can safely be performed before the computer blows up. Input The input consists of a single line containing eight integers v_2, v_3, v_5, v_7, v_{11}, v_{13}, v_{17}, v_{19} indicating the current values of the registers. The value of the size p register is always between 0 and p-1 (inclusive). Output Ouput a single line containing an integer N, the number of additional operations that can be performed without the computer blowing up.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/register/file/statement/en/img-0001.jpg\" alt=\"/problems/register/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture in public domain via Wikimedia Commons</div></div>We’re working on a new super-computer, built to unleashthe hidden computing powers of all eight dimensions of reality.The secret to utilizing more dimensions turns out to be to usecounting registers of different sizes. In particular, we haveeight registers, counting cyclically modulo the differentprimes <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$7$</span>, <span class=\"tex2jax_process\">$11$</span>, <span class=\"tex2jax_process\">$13$</span>, <span class=\"tex2jax_process\">$17$</span>, <span class=\"tex2jax_process\">$19$</span>. A size <span class=\"tex2jax_process\">$p$</span> register stores a value between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$p-1$</span> (inclusive).<p>The only operation available is an “increment” operation.When it is performed, the size <span class=\"tex2jax_process\">$2$</span> register is increased by<span class=\"tex2jax_process\">$1$</span>. If this incrementcauses overflow (i.e., if the old value was <span class=\"tex2jax_process\">$1$</span>) the value is reset to<span class=\"tex2jax_process\">$0$</span>, and the size<span class=\"tex2jax_process\">$3$</span> is incremented. Ifthis causes overflow the size <span class=\"tex2jax_process\">$3$</span> register is reset to <span class=\"tex2jax_process\">$0$</span> and the size <span class=\"tex2jax_process\">$5$</span> register is incremented, and soon. If this goes all the way to the last register and the size<span class=\"tex2jax_process\">$19$</span> register overflows,the computer blows up.</p><p>In order not to destroy the computer in testing, we need tobuild a program to check the safety of doing incrementoperations before we perform them. Given the current state ofthe registers, you need to compute how many more operations cansafely be performed before the computer blows up.</p><h2>Input</h2><p>The input consists of a single line containing eightintegers <span class=\"tex2jax_process\">$v_2$</span>,<span class=\"tex2jax_process\">$v_3$</span>, <span class=\"tex2jax_process\">$v_5$</span>, <span class=\"tex2jax_process\">$v_7$</span>, <span class=\"tex2jax_process\">$v_{11}$</span>, <span class=\"tex2jax_process\">$v_{13}$</span>, <span class=\"tex2jax_process\">$v_{17}$</span>, <span class=\"tex2jax_process\">$v_{19}$</span> indicating the current valuesof the registers. The value of the size <span class=\"tex2jax_process\">$p$</span> register is always between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$p-1$</span> (inclusive).</p><h2>Output</h2><p>Ouput a single line containing an integer <span class=\"tex2jax_process\">$N$</span>, the number of additionaloperations that can be performed without the computer blowingup.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing eightintegers <span class=\"tex2jax_process\">$v_2$</span>,<span class=\"tex2jax_process\">$v_3$</span>, <span class=\"tex2jax_process\">$v_5$</span>, <span class=\"tex2jax_process\">$v_7$</span>, <span class=\"tex2jax_process\">$v_{11}$</span>, <span class=\"tex2jax_process\">$v_{13}$</span>, <span class=\"tex2jax_process\">$v_{17}$</span>, <span class=\"tex2jax_process\">$v_{19}$</span> indicating the current valuesof the registers. The value of the size <span class=\"tex2jax_process\">$p$</span> register is always between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$p-1$</span> (inclusive).</p>",
+    "text": "The input consists of a single line containing eight integers v_2, v_3, v_5, v_7, v_{11}, v_{13}, v_{17}, v_{19} indicating the current values of the registers. The value of the size p register is always between 0 and p-1 (inclusive)."
+  },
+  "OutputSection": {
+    "html": "<p>Ouput a single line containing an integer <span class=\"tex2jax_process\">$N$</span>, the number of additionaloperations that can be performed without the computer blowingup.</p>",
+    "text": "Ouput a single line containing an integer N, the number of additional operations that can be performed without the computer blowing up."
+  },
+  "SampleIO": [
+    {
+      "input": "0 0 4 6 10 12 16 18",
+      "output": "5"
+    },
+    {
+      "input": "1 2 4 6 10 12 16 18",
+      "output": "0"
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0",
+      "output": "9699689"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Per Austrin",
+      "Mikael Goldmann"
+    ],
+    "source": "Spotify Challenge 2011",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "80",
+    "fullSolves": "1109",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

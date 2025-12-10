@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/ladice",
+  "ProblemTitle": "Ladice",
+  "ProblemSlug": "ladice",
+  "ProblemDescription": "Mirko has N items (labeled with numbers from 1 to N) and L drawers (labeled with numbers from 1 to L). All items are currently scattered throughout his room, so he decided to clean them up. Each drawer can contain one item, and in order to make it easier for Mirko to find them later, he has determined in advance exactly two drawers ($A_ i and B_ i$) for each item i. Mirko stores the items in order from 1 to N using the first rule he can apply: If the drawer $A_ i is empty, he stores the item i$ in that drawer. If the drawer $B_ i is empty, he stores the item i$ in that drawer. Try to move the item from A_ i to its other drawer; if that one’s filled too, try moving that item to its other drawer, and so on until you either succeed or get back to a previously seen drawer. In case of success, store the item i in the drawer A_ i. In case of failure, continue to next rule. Try moving the item from B_ i to its other drawer; if that one’s filled too, try moving that item to its other drawer, and so on until you either succeed or get back to a previously seen drawer. In case of success, store the item i in the drawer B_ i. In case of failure, continue to next rule. Give up and throw away the item i. For given pairs of drawers for each item, determine which items will be stored and which will be thrown away. Input The first line of input consists of two integers, N and L ($1 <= N, L <= 300\\, 000$), the number of items and the number of drawers. Each of the following N lines contains two integers: A_ i and B_ i (1 <= A_ i, B_ i <= L), the pair of drawers corresponding to item i. The numbers A_ i and B_ i will be different. Output For each item, respectively, output where it ends up. In case the item is stored successfully, output “LADICA” (without quotes, Croatian word for drawer). In case the item is thrown away, output “SMECE” (without quotes, Croatian word for trash).",
+  "ProblemDescriptionHtml": "<p>Mirko has <span class=\"tex2jax_process\">$N$</span> items(labeled with numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>) and <span class=\"tex2jax_process\">$L$</span> drawers (labeled with numbers from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$L$</span>). All items are currentlyscattered throughout his room, so he decided to clean them up.Each drawer can contain one item, and in order to make iteasier for Mirko to find them later, he has determined inadvance exactly two drawers (<span class=\"tex2jax_process\">$A_i$</span> and <span class=\"tex2jax_process\">$B_ i$</span>) foreach item <span class=\"tex2jax_process\">$i$</span>.</p><p>Mirko stores the items in order from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span> using the first rule he canapply:</p><ol class=\"enumerate\"><li><p>If the drawer <span class=\"tex2jax_process\">$A_i$</span> is empty, he stores the item <span class=\"tex2jax_process\">$i$</span> in that drawer.</p></li><li><p>If the drawer <span class=\"tex2jax_process\">$B_i$</span> is empty, he stores the item <span class=\"tex2jax_process\">$i$</span> in that drawer.</p></li><li><p>Try to move the item from <span class=\"tex2jax_process\">$A_ i$</span> to its other drawer; ifthat one’s filled too, try moving that item to its otherdrawer, and so on until you either succeed or get back to apreviously seen drawer. In case of success, store the item<span class=\"tex2jax_process\">$i$</span> in the drawer<span class=\"tex2jax_process\">$A_ i$</span>. In case offailure, continue to next rule.</p></li><li><p>Try moving the item from <span class=\"tex2jax_process\">$B_ i$</span> to its other drawer; ifthat one’s filled too, try moving that item to its otherdrawer, and so on until you either succeed or get back to apreviously seen drawer. In case of success, store the item<span class=\"tex2jax_process\">$i$</span> in the drawer<span class=\"tex2jax_process\">$B_ i$</span>. In case offailure, continue to next rule.</p></li><li><p>Give up and throw away the item <span class=\"tex2jax_process\">$i$</span>.</p></li></ol><p>For given pairs of drawers for each item, determine whichitems will be stored and which will be thrown away.</p><h2>Input</h2><p>The first line of input consists of two integers,<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$L$</span> (<span class=\"tex2jax_process\">$1\\leq N, L \\leq 300\\, 000$</span>), the number of items and thenumber of drawers.</p><p>Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains two integers:<span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, B_ i \\leq L$</span>), the pairof drawers corresponding to item <span class=\"tex2jax_process\">$i$</span>. The numbers <span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> will be different.</p><h2>Output</h2><p>For each item, respectively, output where it ends up. Incase the item is stored successfully, output “<tt class=\"ttfamily\">LADICA</tt>” (without quotes, Croatian word fordrawer). In case the item is thrown away, output “<tt class=\"ttfamily\">SMECE</tt>” (without quotes, Croatian word fortrash).</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of two integers,<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$L$</span> (<span class=\"tex2jax_process\">$1\\leq N, L \\leq 300\\, 000$</span>), the number of items and thenumber of drawers.</p><p>Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains two integers:<span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, B_ i \\leq L$</span>), the pairof drawers corresponding to item <span class=\"tex2jax_process\">$i$</span>. The numbers <span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> will be different.</p>",
+    "text": "The first line of input consists of two integers, N and L ($1 <= N, L <= 300\\, 000$), the number of items and the number of drawers. Each of the following N lines contains two integers: A_ i and B_ i (1 <= A_ i, B_ i <= L), the pair of drawers corresponding to item i. The numbers A_ i and B_ i will be different."
+  },
+  "OutputSection": {
+    "html": "<p>For each item, respectively, output where it ends up. Incase the item is stored successfully, output “<tt class=\"ttfamily\">LADICA</tt>” (without quotes, Croatian word fordrawer). In case the item is thrown away, output “<tt class=\"ttfamily\">SMECE</tt>” (without quotes, Croatian word fortrash).</p>",
+    "text": "For each item, respectively, output where it ends up. In case the item is stored successfully, output “LADICA” (without quotes, Croatian word for drawer). In case the item is thrown away, output “SMECE” (without quotes, Croatian word for trash)."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n1 2\n1 3\n1 2\n1 3\n1 2",
+      "output": "LADICA\nLADICA\nLADICA\nSMECE\nSMECE"
+    },
+    {
+      "input": "9 10\n1 2\n3 4\n5 6\n7 8\n9 10\n2 3\n1 5\n8 2\n7 9",
+      "output": "LADICA\nLADICA\nLADICA\nLADICA\nLADICA\nLADICA\nLADICA\nLADICA\nLADICA"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Luka Kalinovčić",
+      "Gustav Matula"
+    ],
+    "source": "Croatian Open Competition in Informatics 2013/2014, contest #5",
+    "fastest": "0.02",
+    "shortest": "250",
+    "fullSolves": "1730",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

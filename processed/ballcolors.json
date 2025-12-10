@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/ballcolors",
+  "ProblemTitle": "Ball Colors",
+  "ProblemSlug": "ballcolors",
+  "ProblemDescription": "Image by Gerhard Bögner from Pixabay Baby Timmy has a pool of balls that he plays with. The pool is made up of balls with n different colors with a certain number of each color. Baby Timmy finds it interesting to order these balls in a line given certain conditions he made. Timmy has two conditions when playing his own game: Balls of certain colors may not be next to each other One particular sequence of colors which Timmy likes most must appear as many times as possible Can you compute the total number of different ways in which Timmy can arrange his balls? For instance, suppose Timmy has 2 red, 1 yellow, 2 green, and 1 blue ball(s). He doesn’t like for red or yellow balls to be next to each other, and his favorite sequence is “green blue.” The following six arrangements meet the requirements: red green blue red green yellow red green blue yellow green red red green red green blue yellow red green yellow green blue red yellow green blue red green red yellow green red green blue red This arrangement corresponds to Sample Input 1. Note that Timmy insists on including his favorite sequence as often as the available balls allow, even if that means not being able to complete the arrangement of balls at all. Input The input consists of a single test case with three lines. The first line contains an integer n ($2 \\le n \\le 50$), which describe the number of different colors. The remaining n integers on that line denote how many balls Timmy has of each color (colors are numbered 1 through n and their frequencies appear in order). The number of balls he has of each color is between 1 and 50, inclusive. The second line of input describes which colors Timmy does not want next to each other. The first integer k ($0 \\le k \\le n$) gives the number of colors. This is followed by k integers c_ i (1 \\le c_ i \\le n) denoting the colors that prevent balls having any of these colors from being next to each other. Each $c_ i$ is unique. The third line of input describes the sequence Timmy likes most. This first integer l ($0 \\le l \\le n$) describes the length of this sequence, and the following l integers s_ i (1 \\le s_ i \\le n) describe the sequence that must appear as often as possible in the arrangement. Each s_ i is unique and the sets $\\{ c_ i \\} and \\{ s_ i \\} $ do not intersect. Output Output the number of arrangements Timmy can make that satisfy the given conditions. Since the number can be large, output its value modulo $1\\, 000\\, 000\\, 007$.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/ballcolors/file/statement/en/img-0001.jpg\" alt=\"/problems/ballcolors/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by Gerhard Bögner from <a href=\"https://pixabay.com/photos/balls-toys-play-round-plastic-798372/\">Pixabay</a></div></div><p>Baby Timmy has a pool of balls that he plays with. The poolis made up of balls with <span class=\"tex2jax_process\">$n$</span> different colors with a certainnumber of each color. Baby Timmy finds it interesting to orderthese balls in a line given certain conditions he made. Timmyhas two conditions when playing his own game:</p><ul class=\"itemize\"><li><p>Balls of certain colors may not be next to eachother</p></li><li><p>One particular sequence of colors which Timmy likes mostmust appear as many times as possible</p></li></ul><p>Can you compute the total number of different ways in whichTimmy can arrange his balls?</p><p>For instance, suppose Timmy has <span class=\"tex2jax_process\">$2$</span> red, <span class=\"tex2jax_process\">$1$</span> yellow, <span class=\"tex2jax_process\">$2$</span> green, and <span class=\"tex2jax_process\">$1$</span> blue ball(s). He doesn’t like forred or yellow balls to be next to each other, and his favoritesequence is “green blue.” The following six arrangements meetthe requirements:</p><pre>red green blue red green yellow red green blue yellow green red red green red green blue yellow red green yellow green blue red yellow green blue red green red yellow green red green blue red </pre><p>This arrangement corresponds to Sample Input 1.</p><p>Note that Timmy insists on including his favorite sequenceas often as the available balls allow, even if that means notbeing able to complete the arrangement of balls at all.</p><h2>Input</h2><p>The input consists of a single test case with three lines.The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 50$</span>), which describe the number of differentcolors. The remaining <span class=\"tex2jax_process\">$n$</span>integers on that line denote how many balls Timmy has of eachcolor (colors are numbered <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span> and their frequencies appear inorder). The number of balls he has of each color is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$50$</span>, inclusive.</p><p>The second line of input describes which colors Timmy doesnot want next to each other. The first integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\le k \\le n$</span>) gives the number of colors. This isfollowed by <span class=\"tex2jax_process\">$k$</span> integers<span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\le c_ i \\le n$</span>) denoting thecolors that prevent balls having any of these colors from beingnext to each other. Each <span class=\"tex2jax_process\">$c_i$</span> is unique.</p><p>The third line of input describes the sequence Timmy likesmost. This first integer <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$0\\le l \\le n$</span>) describes the length of this sequence, andthe following <span class=\"tex2jax_process\">$l$</span> integers<span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$1 \\le s_ i \\le n$</span>) describe thesequence that must appear as often as possible in thearrangement. Each <span class=\"tex2jax_process\">$s_ i$</span>is unique and the sets <span class=\"tex2jax_process\">$\\{ c_ i\\} $</span> and <span class=\"tex2jax_process\">$\\{ s_ i \\}$</span> do not intersect.</p><h2>Output</h2><p>Output the number of arrangements Timmy can make thatsatisfy the given conditions. Since the number can be large,output its value modulo <span class=\"tex2jax_process\">$1\\,000\\, 000\\, 007$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case with three lines.The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 50$</span>), which describe the number of differentcolors. The remaining <span class=\"tex2jax_process\">$n$</span>integers on that line denote how many balls Timmy has of eachcolor (colors are numbered <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span> and their frequencies appear inorder). The number of balls he has of each color is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$50$</span>, inclusive.</p><p>The second line of input describes which colors Timmy doesnot want next to each other. The first integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\le k \\le n$</span>) gives the number of colors. This isfollowed by <span class=\"tex2jax_process\">$k$</span> integers<span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\le c_ i \\le n$</span>) denoting thecolors that prevent balls having any of these colors from beingnext to each other. Each <span class=\"tex2jax_process\">$c_i$</span> is unique.</p><p>The third line of input describes the sequence Timmy likesmost. This first integer <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$0\\le l \\le n$</span>) describes the length of this sequence, andthe following <span class=\"tex2jax_process\">$l$</span> integers<span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$1 \\le s_ i \\le n$</span>) describe thesequence that must appear as often as possible in thearrangement. Each <span class=\"tex2jax_process\">$s_ i$</span>is unique and the sets <span class=\"tex2jax_process\">$\\{ c_ i\\} $</span> and <span class=\"tex2jax_process\">$\\{ s_ i \\}$</span> do not intersect.</p>",
+    "text": "The input consists of a single test case with three lines. The first line contains an integer n ($2 \\le n \\le 50$), which describe the number of different colors. The remaining n integers on that line denote how many balls Timmy has of each color (colors are numbered 1 through n and their frequencies appear in order). The number of balls he has of each color is between 1 and 50, inclusive. The second line of input describes which colors Timmy does not want next to each other. The first integer k ($0 \\le k \\le n$) gives the number of colors. This is followed by k integers c_ i (1 \\le c_ i \\le n) denoting the colors that prevent balls having any of these colors from being next to each other. Each $c_ i$ is unique. The third line of input describes the sequence Timmy likes most. This first integer l ($0 \\le l \\le n$) describes the length of this sequence, and the following l integers s_ i (1 \\le s_ i \\le n) describe the sequence that must appear as often as possible in the arrangement. Each s_ i is unique and the sets $\\{ c_ i \\} and \\{ s_ i \\} $ do not intersect."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of arrangements Timmy can make thatsatisfy the given conditions. Since the number can be large,output its value modulo <span class=\"tex2jax_process\">$1\\,000\\, 000\\, 007$</span>.</p>",
+    "text": "Output the number of arrangements Timmy can make that satisfy the given conditions. Since the number can be large, output its value modulo $1\\, 000\\, 000\\, 007$."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2 1 2 1\n2 1 2\n2 3 4",
+      "output": "6"
+    },
+    {
+      "input": "3 3 1 1\n1 1\n2 2 3",
+      "output": "0"
+    },
+    {
+      "input": "3 2 2 3\n1 1\n2 2 3",
+      "output": "18"
+    },
+    {
+      "input": "3 1 2 3\n2 1 2\n0",
+      "output": "12"
+    },
+    {
+      "input": "3 1 4 1\n1 2\n1 3",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jeffrey Peng"
+    ],
+    "source": "2020 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "613",
+    "fullSolves": "25",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/usingdigits",
+  "ProblemTitle": "Using Digits",
+  "ProblemSlug": "usingdigits",
+  "ProblemDescription": "From Gorman Lobby at University of Dallas As the door slams shut behind Agent Youdy, he realizes that his daring escape from his arch-enemy’s lair is not quite done. Before him lies a grid of numbered squares, and off in the distance he sees the exit door. He recognizes this setup from his training. It’s a Sum Trap, and works as follows: He must begin by stepping onto the square closest to himself, which we can think of as square (1, 1), and walk to some other square, which we can think of as square (X, Y) for some X, Y > 1. Each step he takes is in either the positive-X or positive-Y direction, one square at a time. Every square has a number on it in the range 0 to 9, and the grid carefully monitors which squares he steps on. When he reaches the door, if the sum of the squares that he stepped on is sufficiently small, the door will open and he will be free. If not, he will be trapped forever. After scanning the board for a while Agent Youdy becomes convinced that there is no path to success. But then he remembers a cryptic Code Key that he found while searching the lair. He reaches into his pocket and removes a paper with a large integer on it, each of whose digits is in the range 1 to 9. His training kicks in again, and he remembers the way this works: whenever he wishes, he may use the leading digit of the key, which permits him to hop over exactly that many squares. Whenever he uses a leading digit, it is removed from the number. Note that hops, no matter how far, change only his x- or y-coordinate, but not both. For example, starting at the “1” on the bottom left corner in the figure shown, with Code Key 11, his best path is step right, step right, hop right, hop up, step right, step up, for a total of 1+0+3+2+1+1+8=16. But starting with Code Key 12, his best path is step right, hop up, hop right, step right, step up, for a total of 18. Figure 1: Illustration for the sample inputs. Input The first line of input contains two space-separated integers X and Y, giving the width and height of the grid ($1<= X, Y <= 100$). The next line contains a positive integer, the Code Key, guaranteed to be less than 10^{50} and containing only positive digits. Then follow Y lines, each containing X digits, giving the numbers on the grid of squares. The last digit of the first of these lines represents Agent Youdy’s destination, and the first digit of the last line represents his starting square. Output The smallest sum possible on a path from (1, 1) to (X, Y), including the endpoints.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/usingdigits/file/statement/en/img-0001.png\" alt=\"/problems/usingdigits/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">From Gorman Lobby at University of Dallas</div></div>As the door slams shut behind Agent Youdy, he realizesthat his daring escape from his arch-enemy’s lair is not quitedone. Before him lies a grid of numbered squares, and off inthe distance he sees the exit door. He recognizes this setupfrom his training. It’s a Sum Trap, and works as follows:<p>He must begin by stepping onto the square closest tohimself, which we can think of as square <span class=\"tex2jax_process\">$(1, 1)$</span>, and walk to some othersquare, which we can think of as square <span class=\"tex2jax_process\">$(X, Y)$</span> for some <span class=\"tex2jax_process\">$X, Y &gt; 1$</span>. Each step he takes isin either the positive-X or positive-Y direction, one square ata time. Every square has a number on it in the range<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$9$</span>, and the grid carefully monitorswhich squares he steps on. When he reaches the door, if the sumof the squares that he stepped on is sufficiently small, thedoor will open and he will be free. If not, he will be trappedforever.</p><p>After scanning the board for a while Agent Youdy becomesconvinced that there is no path to success. But then heremembers a cryptic Code Key that he found while searching thelair. He reaches into his pocket and removes a paper with alarge integer on it, each of whose digits is in the range<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$9$</span>. His training kicks in again, andhe remembers the way this works: whenever he wishes, he may usethe leading digit of the key, which permits him to hop overexactly that many squares. Whenever he uses a leading digit, itis removed from the number. Note that hops, no matter how far,change only his <span class=\"tex2jax_process\">$x$</span>- or<span class=\"tex2jax_process\">$y$</span>-coordinate, but notboth.</p><p>For example, starting at the “1” on the bottom left cornerin the figure shown, with Code Key <span class=\"tex2jax_process\">$11$</span>, his best path is step right,step right, hop right, hop up, step right, step up, for a totalof <span class=\"tex2jax_process\">$1+0+3+2+1+1+8=16$</span>. Butstarting with Code Key <span class=\"tex2jax_process\">$12$</span>, his best path is step right, hopup, hop right, step right, step up, for a total of <span class=\"tex2jax_process\">$18$</span>.</p><div id=\"fig\" class=\"figure\"><center><img src=\"/problems/usingdigits/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{sample.png}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration for the sample inputs.</div></center></div><h2>Input</h2><p>The first line of input contains two space-separatedintegers <span class=\"tex2jax_process\">$X$</span> and<span class=\"tex2jax_process\">$Y$</span>, giving the width andheight of the grid (<span class=\"tex2jax_process\">$1\\leq X, Y\\leq 100$</span>). The next line contains a positive integer,the Code Key, guaranteed to be less than <span class=\"tex2jax_process\">$10^{50}$</span> and containing only positivedigits. Then follow <span class=\"tex2jax_process\">$Y$</span>lines, each containing <span class=\"tex2jax_process\">$X$</span>digits, giving the numbers on the grid of squares. The lastdigit of the first of these lines represents Agent Youdy’sdestination, and the first digit of the last line representshis starting square.</p><h2>Output</h2><p>The smallest sum possible on a path from <span class=\"tex2jax_process\">$(1, 1)$</span> to <span class=\"tex2jax_process\">$(X, Y)$</span>, including the endpoints.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two space-separatedintegers <span class=\"tex2jax_process\">$X$</span> and<span class=\"tex2jax_process\">$Y$</span>, giving the width andheight of the grid (<span class=\"tex2jax_process\">$1\\leq X, Y\\leq 100$</span>). The next line contains a positive integer,the Code Key, guaranteed to be less than <span class=\"tex2jax_process\">$10^{50}$</span> and containing only positivedigits. Then follow <span class=\"tex2jax_process\">$Y$</span>lines, each containing <span class=\"tex2jax_process\">$X$</span>digits, giving the numbers on the grid of squares. The lastdigit of the first of these lines represents Agent Youdy’sdestination, and the first digit of the last line representshis starting square.</p>",
+    "text": "The first line of input contains two space-separated integers X and Y, giving the width and height of the grid ($1<= X, Y <= 100$). The next line contains a positive integer, the Code Key, guaranteed to be less than 10^{50} and containing only positive digits. Then follow Y lines, each containing X digits, giving the numbers on the grid of squares. The last digit of the first of these lines represents Agent Youdy’s destination, and the first digit of the last line represents his starting square."
+  },
+  "OutputSection": {
+    "html": "<p>The smallest sum possible on a path from <span class=\"tex2jax_process\">$(1, 1)$</span> to <span class=\"tex2jax_process\">$(X, Y)$</span>, including the endpoints.</p>",
+    "text": "The smallest sum possible on a path from (1, 1) to (X, Y), including the endpoints."
+  },
+  "SampleIO": [
+    {
+      "input": "6 4\n11\n329178\n978211\n837698\n103725",
+      "output": "16"
+    },
+    {
+      "input": "6 4\n12\n329178\n978211\n837698\n103725",
+      "output": "18"
+    },
+    {
+      "input": "6 4\n23232345\n329178\n978211\n837698\n103725",
+      "output": "11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Robert Hochberg"
+    ],
+    "source": "2020 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "579",
+    "fullSolves": "398",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

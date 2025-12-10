@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/alphabeticalaristocrats",
+  "ProblemTitle": "Alphabetical Aristocrats",
+  "ProblemSlug": "alphabeticalaristocrats",
+  "ProblemDescription": "Tavern Scene by Abraham van den Hecken the Younger. CC0 on Wikimedia Commons It is the year 1830 of our Lord, 15 years after the Kingdom of the Netherlands gained independence from its French oppressors. You are secretary of state and aide to his highness William I, Grand Duke of Luxembourg and King of the Netherlands – an empire that is destined to prosper and stretch across centuries to come. To the King’s utter dismay, rogue scoundrels from the south recently dared to defy his benevolent rule. They call themselves Belgians and declared their own kingdom – a fact that his highness will surely deny for at least another seven to eleven years. King William, in all his wisdom, decided to call upon the most trusted noblemen to scheme a campaign against the insubordinate elements that will last more than nine days. You are to assemble a list of trustworthy royalty and sort them according to the Dutch rules. The Dutch rules state that surnames are to be compared lexicographically, according to the values of the ASCII characters, and considering only the part starting from the first capital letter. For example, King William compares the surname of his favourite painter Abraham van den Hecken the Younger according to Hecken the Younger. Input The input consists of: One line with an integer n (1<= n<= 1000), the number of surnames. n lines, each with a string s (1<= |s|<= 50), one of the surnames. The surnames consist of English letters, spaces, and apostrophes (A-Z, a-z, ‘ ’, ‘'’). It is guaranteed that the part starting with the first capital letter is unique. Names have no leading, trailing, or consecutive spaces. Output Output the list of surnames, sorted according to the Dutch rules.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/alphabeticalaristocrats/file/statement/en/img-0001.jpg\" alt=\"/problems/alphabeticalaristocrats/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Tavern Scene by Abraham van den Hecken the Younger.<br>CC0 on <a href=\"https://commons.wikimedia.org/wiki/File:Kroegtafereel,_circa_1601_-_circa_1700,_Groeningemuseum,_0040612000.jpg\">Wikimedia Commons</a></div></div><p>It is the year 1830 of our Lord, 15 years after the Kingdomof the Netherlands gained independence from its Frenchoppressors. You are secretary of state and aide to his highnessWilliam I, Grand Duke of Luxembourg and King of the Netherlands– an empire that is destined to prosper and stretch acrosscenturies to come. To the King’s utter dismay, rogue scoundrelsfrom the south recently dared to defy his benevolent rule. Theycall themselves Belgians and declared their own kingdom – afact that his highness will surely deny for at least anotherseven to eleven years. King William, in all his wisdom, decidedto call upon the most trusted noblemen to scheme a campaignagainst the insubordinate elements that will last more thannine days.</p><p>You are to assemble a list of trustworthy royalty and sortthem according to the Dutch rules. The Dutch rules state thatsurnames are to be compared lexicographically, according to thevalues of the ASCII characters, and considering only the partstarting from the first capital letter. For example, KingWilliam compares the surname of his favourite painter Abraham<tt class=\"ttfamily\">van den Hecken the Younger</tt> accordingto <tt class=\"ttfamily\">Hecken the Younger</tt>.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>), the number ofsurnames.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string <span class=\"tex2jax_process\">$s$</span>(<span class=\"tex2jax_process\">$1\\leq |s|\\leq 50$</span>),one of the surnames.<br>The surnames consist of English letters, spaces, andapostrophes (<tt class=\"ttfamily\">A-Z</tt>, <tt class=\"ttfamily\">a-z</tt>, ‘ ’, ‘<tt>'</tt>’).</p></li></ul><p>It is guaranteed that the part starting with the firstcapital letter is unique. Names have no leading, trailing, orconsecutive spaces.</p><h2>Output</h2><p>Output the list of surnames, sorted according to the Dutchrules.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>), the number ofsurnames.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string <span class=\"tex2jax_process\">$s$</span>(<span class=\"tex2jax_process\">$1\\leq |s|\\leq 50$</span>),one of the surnames.<br>The surnames consist of English letters, spaces, andapostrophes (<tt class=\"ttfamily\">A-Z</tt>, <tt class=\"ttfamily\">a-z</tt>, ‘ ’, ‘<tt>'</tt>’).</p></li></ul><p>It is guaranteed that the part starting with the firstcapital letter is unique. Names have no leading, trailing, orconsecutive spaces.</p>",
+    "text": "The input consists of: One line with an integer n (1<= n<= 1000), the number of surnames. n lines, each with a string s (1<= |s|<= 50), one of the surnames. The surnames consist of English letters, spaces, and apostrophes (A-Z, a-z, ‘ ’, ‘'’). It is guaranteed that the part starting with the first capital letter is unique. Names have no leading, trailing, or consecutive spaces."
+  },
+  "OutputSection": {
+    "html": "<p>Output the list of surnames, sorted according to the Dutchrules.</p>",
+    "text": "Output the list of surnames, sorted according to the Dutch rules."
+  },
+  "SampleIO": [
+    {
+      "input": "7\nvan der Steen\nfakederSteenOfficial\nGroot Koerkamp\nBakker\nvan den Hecken the Younger\nde Waal\nvan 't Hek",
+      "output": "Bakker\nGroot Koerkamp\nvan den Hecken the Younger\nvan 't Hek\nvan der Steen\nfakederSteenOfficial\nde Waal"
+    },
+    {
+      "input": "5\nvar Emreis\nan Gleanna\nTerzieff Godefroy\naep Ceallach\nof Rivia",
+      "output": "aep Ceallach\nvar Emreis\nan Gleanna\nof Rivia\nTerzieff Godefroy"
+    },
+    {
+      "input": "7\nvan den Brand\nden Brand Heek\nBrand 'Heek\nvan Brand heek\nDeN bRAnD hEeK\nden brandHeek\nder Brandheek",
+      "output": "van den Brand\nBrand 'Heek\nden Brand Heek\nvan Brand heek\nder Brandheek\nDeN bRAnD hEeK\nden brandHeek"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Maarten Sijm"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "34",
+    "fullSolves": "277",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

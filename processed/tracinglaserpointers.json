@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/tracinglaserpointers",
+  "ProblemTitle": "Tracing (Laser) Pointers",
+  "ProblemSlug": "tracinglaserpointers",
+  "ProblemDescription": "Can you help me? There are pointers pointing everywhere! I’ve spilled all my laser pointers onto a 2D plane. Even worse, they’re all still turned on! At least this gives us a fun order in which to pick them up! I’d prefer if we grabbed all my pointers in ascending order of where their laser beam contacts the x-axis. If their laser doesn’t shine across the x-axis, then it’s not worth grabbing, and do not include it in the list. It belongs on the ground! Each laser pointer has a name, and I’ll make sure to give you where the laser pointer is, as well as the slope of the line of the direction in which it’s pointing. I’ve never bought the same laser pointer twice, so the names are all unique. Just give me the list of names in the right order, and I’ll pick them up! Don’t worry, we got lucky, and all laser pointers are pointing towards positive infinity on the x-axis, and they’re all at least 1 away from the x-axis. I did a quick scan of all the pointers, and if a laser pointer was ever going to shine on the x-axis, then it’ll do it by at most $x = 100000000$. Also, the gap between where two different laser pointers hit the x-axis is always at least 0.00001. Whew! Imagine how annoying it would have been otherwise! Figure 1: Illustration of the 3rd sample input and output. Lasers B,C,A,E intersect the x-axis in that order. Laser E does not intersect the x axis. Input The first line of input contains an integer N ($1 <= N <= 10^5). Then N$ lines follow, each containing three real numbers $x, y, m, with 0 <= |x| <= 10000, 1 <= |y| <= 10000, and 0 <= |m| <= 10000$ and then the name of the laser pointer. Here, (x, y) indicates the coordinates of the origin of the laser pointer, and m indicates the slope. All real numbers are given with exactly 6 digits of precision after the decimal. Each name is alphanumeric, contains no whitespace, is non-empty, and has at most 100 characters. At least one laser pointer is pointing towards the x-axis. Output Return the list of names of laser pointers that hit the x-axis, in ascending order of where they hit the x-axis. Each name should be on a separate line, with no leading or trailing spaces.",
+  "ProblemDescriptionHtml": "<p>Can you help me? There are pointers pointing everywhere!I’ve spilled all my laser pointers onto a 2D plane. Even worse,they’re all still turned on! At least this gives us a fun orderin which to pick them up! I’d prefer if we grabbed all mypointers in <b class=\"bfseries\">ascending</b> order of wheretheir laser beam contacts the <span class=\"tex2jax_process\">$x$</span>-axis. If their laser doesn’t shineacross the <span class=\"tex2jax_process\">$x$</span>-axis, thenit’s not worth grabbing, and <b class=\"bfseries\">do not</b>include it in the list. It belongs on the ground!</p><p>Each laser pointer has a name, and I’ll make sure to giveyou where the laser pointer is, as well as the slope of theline of the direction in which it’s pointing. I’ve never boughtthe same laser pointer twice, so the names are all unique. Justgive me the list of names in the right order, and I’ll pickthem up!</p><p>Don’t worry, we got lucky, and all laser pointers arepointing towards positive infinity on the <span class=\"tex2jax_process\">$x$</span>-axis, and they’re all at least<span class=\"tex2jax_process\">$1$</span> away from the<span class=\"tex2jax_process\">$x$</span>-axis. I did a quickscan of all the pointers, and if a laser pointer was ever goingto shine on the <span class=\"tex2jax_process\">$x$</span>-axis,then it’ll do it by at most <span class=\"tex2jax_process\">$x =100000000$</span>. Also, the gap between where two differentlaser pointers hit the <span class=\"tex2jax_process\">$x$</span>-axis is always at least<span class=\"tex2jax_process\">$0.00001$</span>. Whew! Imaginehow annoying it would have been otherwise!</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/tracinglaserpointers/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{figure.pdf}\" style=\"width:45.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the 3rd sample input andoutput. Lasers <tt class=\"ttfamily\">B,C,A,E</tt>intersect the <span class=\"tex2jax_process\">$x$</span>-axis in that order. Laser<tt class=\"ttfamily\">E</tt> does not intersect the<span class=\"tex2jax_process\">$x$</span> axis.</div></center></div><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^5$</span>). Then <span class=\"tex2jax_process\">$N$</span> lines follow, each containingthree real numbers <span class=\"tex2jax_process\">$x, y,m$</span>, with <span class=\"tex2jax_process\">$0 \\leq |x| \\leq10000$</span>, <span class=\"tex2jax_process\">$1 \\leq |y| \\leq10000$</span>, and <span class=\"tex2jax_process\">$0 \\leq |m|\\leq 10000$</span> and then the name of the laser pointer.Here, <span class=\"tex2jax_process\">$(x, y)$</span> indicatesthe coordinates of the origin of the laser pointer, and<span class=\"tex2jax_process\">$m$</span> indicates the slope.All real numbers are given with exactly <span class=\"tex2jax_process\">$6$</span> digits of precision after thedecimal. Each name is alphanumeric, contains no whitespace, isnon-empty, and has at most <span class=\"tex2jax_process\">$100$</span> characters. At least one laserpointer is pointing towards the <span class=\"tex2jax_process\">$x$</span>-axis.</p><h2>Output</h2><p>Return the list of names of laser pointers that hit the<span class=\"tex2jax_process\">$x$</span>-axis, in ascendingorder of where they hit the <span class=\"tex2jax_process\">$x$</span>-axis. Each name should be on aseparate line, with no leading or trailing spaces.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^5$</span>). Then <span class=\"tex2jax_process\">$N$</span> lines follow, each containingthree real numbers <span class=\"tex2jax_process\">$x, y,m$</span>, with <span class=\"tex2jax_process\">$0 \\leq |x| \\leq10000$</span>, <span class=\"tex2jax_process\">$1 \\leq |y| \\leq10000$</span>, and <span class=\"tex2jax_process\">$0 \\leq |m|\\leq 10000$</span> and then the name of the laser pointer.Here, <span class=\"tex2jax_process\">$(x, y)$</span> indicatesthe coordinates of the origin of the laser pointer, and<span class=\"tex2jax_process\">$m$</span> indicates the slope.All real numbers are given with exactly <span class=\"tex2jax_process\">$6$</span> digits of precision after thedecimal. Each name is alphanumeric, contains no whitespace, isnon-empty, and has at most <span class=\"tex2jax_process\">$100$</span> characters. At least one laserpointer is pointing towards the <span class=\"tex2jax_process\">$x$</span>-axis.</p>",
+    "text": "The first line of input contains an integer N ($1 <= N <= 10^5). Then N$ lines follow, each containing three real numbers $x, y, m, with 0 <= |x| <= 10000, 1 <= |y| <= 10000, and 0 <= |m| <= 10000$ and then the name of the laser pointer. Here, (x, y) indicates the coordinates of the origin of the laser pointer, and m indicates the slope. All real numbers are given with exactly 6 digits of precision after the decimal. Each name is alphanumeric, contains no whitespace, is non-empty, and has at most 100 characters. At least one laser pointer is pointing towards the x-axis."
+  },
+  "OutputSection": {
+    "html": "<p>Return the list of names of laser pointers that hit the<span class=\"tex2jax_process\">$x$</span>-axis, in ascendingorder of where they hit the <span class=\"tex2jax_process\">$x$</span>-axis. Each name should be on aseparate line, with no leading or trailing spaces.</p>",
+    "text": "Return the list of names of laser pointers that hit the x-axis, in ascending order of where they hit the x-axis. Each name should be on a separate line, with no leading or trailing spaces."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1.000000 3.000000 -0.500000 UberPointerX3000\n2.000000 -4.000000 2.000000 SigmaLaserMarkIIOopsWeMeantMark2",
+      "output": "SigmaLaserMarkIIOopsWeMeantMark2\nUberPointerX3000"
+    },
+    {
+      "input": "3\n-1.000000 5.000000 -5.000000 LegendaryPremiumUltraSuperLaser\n-2.000000 10.000000 -1.000000 LongRangeDeluxeClassyLaser\n-3.000000 15.000000 1.000000 HonestlyJustABoringAndCheapLaserPointerNotReallyWorthPickingUp",
+      "output": "LegendaryPremiumUltraSuperLaser\nLongRangeDeluxeClassyLaser"
+    },
+    {
+      "input": "5\n2.000000 6.000000 -0.600000 A\n3.000000 -4.000000 3.000000 B\n11.000000 -1.000000 2.000000 C\n7.000000 9.000000 0.100000 D\n15.000000 8.000000 -4.500000 E",
+      "output": "B\nC\nA\nE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Joseph Meleshko"
+    ],
+    "source": "University of Alberta Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "81",
+    "fullSolves": "120",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/warehousestocking",
+  "ProblemTitle": "Warehouse Stocking",
+  "ProblemSlug": "warehousestocking",
+  "ProblemDescription": "CS@Mines is restocking on supplies and is looking to make an inventory management system for a warehouse which keeps those supplies. Due to our warehouse constraints, we can only keep one item in any given location at a time! Therefore, we need to manage when items are taken and put into the warehouse inventory. Additionally, we only have at most 10 copies of each item. Additionally, professors and students are actively using the warehouse! While we are still unloading shipments, items may be taken out of the warehouse before more come in. There are three distinct events which can occur in the warehouse: An item can be PUT into a specific location. Someone can TAKE the item currently in the specified location, which removes it from the location. Someone can FIND all of the locations that contain the specified item. Note that since there at most 10 copies of each item, this should return at most 10 locations. Input The first line of input will be an integer 1 <= N <= 10^5 representing how many lines of input are to follow. The next N lines will each consist of one of the following operations: A PUT operation, in the following format: PUT [ITEM] [LOCATION]. A TAKE operation, in the following format: TAKE [LOCATION]. There will never be a TAKE operation for a location that does not currently have an item. A FIND operation, in the following format: FIND [ITEM] indicating that someone wants to look up the locations of a specific item. All LOCATIONs and ITEMs will be strings of uppercase Latin letters (A-Z) of length at most 10. Output For each FIND operation, output the location(s) which contain the ITEM specified by the FIND as a lexicographically sorted, space-separated list. Or, if the item cannot be found, print out: “NOT FOUND” (without the quotes). The output of each FIND operation is based off previously seen operations; in other words, the PUT and TAKE operations are done in chronological order.",
+  "ProblemDescriptionHtml": "<p>CS@Mines is restocking on supplies and is looking to make aninventory management system for a warehouse which keeps thosesupplies.</p><p>Due to our warehouse constraints, we can only keep one itemin any given location at a time! Therefore, we need to managewhen items are taken and put into the warehouse inventory.Additionally, we only have at most <span class=\"tex2jax_process\">$10$</span> copies of each item.</p><p>Additionally, professors and students are actively using thewarehouse! While we are still unloading shipments, items may betaken out of the warehouse before more come in. There are threedistinct events which can occur in the warehouse:</p><p>An item can be <tt class=\"ttfamily\">PUT</tt> into a specificlocation.</p><p>Someone can <tt class=\"ttfamily\">TAKE</tt> the itemcurrently in the specified location, which removes it from thelocation.</p><p>Someone can <tt class=\"ttfamily\">FIND</tt> all of thelocations that contain the specified item. Note that sincethere at most 10 copies of each item, this should return atmost 10 locations.</p><h2>Input</h2><p>The first line of input will be an integer <span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span> representing howmany lines of input are to follow.</p><p>The next <span class=\"tex2jax_process\">$N$</span> lines willeach consist of one of the following operations:</p><p>A <tt class=\"ttfamily\">PUT</tt> operation, in the followingformat: <tt class=\"ttfamily\">PUT [ITEM] [LOCATION]</tt>.</p><p>A <tt class=\"ttfamily\">TAKE</tt> operation, in the followingformat: <tt class=\"ttfamily\">TAKE [LOCATION]</tt>. There willnever be a <tt class=\"ttfamily\">TAKE</tt> operation for alocation that does not currently have an item.</p><p>A <tt class=\"ttfamily\">FIND</tt> operation, in the followingformat: <tt class=\"ttfamily\">FIND [ITEM]</tt> indicating thatsomeone wants to look up the locations of a specific item.</p><p>All <tt class=\"ttfamily\">LOCATION</tt>s and <tt class=\"ttfamily\">ITEM</tt>s will be strings of uppercase Latinletters (A-Z) of length at most <span class=\"tex2jax_process\">$10$</span>.</p><h2>Output</h2><p>For each <tt class=\"ttfamily\">FIND</tt> operation, outputthe location(s) which contain the <tt class=\"ttfamily\">ITEM</tt> specified by the <tt class=\"ttfamily\">FIND</tt> as a lexicographically sorted,space-separated list. Or, if the item cannot be found, printout: “NOT FOUND” (without the quotes).</p><p>The output of each <tt class=\"ttfamily\">FIND</tt> operationis based off previously seen operations; in other words, the<tt class=\"ttfamily\">PUT</tt> and <tt class=\"ttfamily\">TAKE</tt> operations are done in chronologicalorder.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input will be an integer <span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span> representing howmany lines of input are to follow.</p><p>The next <span class=\"tex2jax_process\">$N$</span> lines willeach consist of one of the following operations:</p><p>A <tt class=\"ttfamily\">PUT</tt> operation, in the followingformat: <tt class=\"ttfamily\">PUT [ITEM] [LOCATION]</tt>.</p><p>A <tt class=\"ttfamily\">TAKE</tt> operation, in the followingformat: <tt class=\"ttfamily\">TAKE [LOCATION]</tt>. There willnever be a <tt class=\"ttfamily\">TAKE</tt> operation for alocation that does not currently have an item.</p><p>A <tt class=\"ttfamily\">FIND</tt> operation, in the followingformat: <tt class=\"ttfamily\">FIND [ITEM]</tt> indicating thatsomeone wants to look up the locations of a specific item.</p><p>All <tt class=\"ttfamily\">LOCATION</tt>s and <tt class=\"ttfamily\">ITEM</tt>s will be strings of uppercase Latinletters (A-Z) of length at most <span class=\"tex2jax_process\">$10$</span>.</p>",
+    "text": "The first line of input will be an integer 1 <= N <= 10^5 representing how many lines of input are to follow. The next N lines will each consist of one of the following operations: A PUT operation, in the following format: PUT [ITEM] [LOCATION]. A TAKE operation, in the following format: TAKE [LOCATION]. There will never be a TAKE operation for a location that does not currently have an item. A FIND operation, in the following format: FIND [ITEM] indicating that someone wants to look up the locations of a specific item. All LOCATIONs and ITEMs will be strings of uppercase Latin letters (A-Z) of length at most 10."
+  },
+  "OutputSection": {
+    "html": "<p>For each <tt class=\"ttfamily\">FIND</tt> operation, outputthe location(s) which contain the <tt class=\"ttfamily\">ITEM</tt> specified by the <tt class=\"ttfamily\">FIND</tt> as a lexicographically sorted,space-separated list. Or, if the item cannot be found, printout: “NOT FOUND” (without the quotes).</p><p>The output of each <tt class=\"ttfamily\">FIND</tt> operationis based off previously seen operations; in other words, the<tt class=\"ttfamily\">PUT</tt> and <tt class=\"ttfamily\">TAKE</tt> operations are done in chronologicalorder.</p>",
+    "text": "For each FIND operation, output the location(s) which contain the ITEM specified by the FIND as a lexicographically sorted, space-separated list. Or, if the item cannot be found, print out: “NOT FOUND” (without the quotes). The output of each FIND operation is based off previously seen operations; in other words, the PUT and TAKE operations are done in chronological order."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nPUT COMPUTER UPSTAIRS\nPUT COMPUTER DOWNSTAIRS\nFIND COMPUTER",
+      "output": "DOWNSTAIRS UPSTAIRS"
+    },
+    {
+      "input": "4\nPUT COMPUTER LECTUREHAL\nTAKE LECTUREHAL\nPUT COMPUTER CLOSET\nFIND COMPUTER",
+      "output": "CLOSET"
+    },
+    {
+      "input": "11\nPUT PENCIL A\nPUT PAPER B\nPUT LAPTOP C\nTAKE B\nPUT LAPTOP D\nPUT LAPTOP E\nTAKE E\nPUT PEN F\nTAKE A\nFIND LAPTOP\nFIND PAPER",
+      "output": "C D\nNOT FOUND"
+    },
+    {
+      "input": "22\nPUT DONUTS A\nPUT COFFEE B\nPUT TOAST C\nPUT KETTLE D\nPUT DONUTS E\nPUT MUG F\nPUT MICROWAVE G\nPUT MUG H\nPUT MILK I\nPUT COFFEE J\nFIND DONUTS\nTAKE A\nTAKE B\nTAKE C\nTAKE D\nTAKE E\nTAKE F\nFIND MUG\nTAKE G\nTAKE I\nTAKE J\nFIND MICROWAVE",
+      "output": "A E\nH\nNOT FOUND"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ethan Richards"
+    ],
+    "source": "CS@Mines High School Programming Competition 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "114",
+    "fullSolves": "27",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

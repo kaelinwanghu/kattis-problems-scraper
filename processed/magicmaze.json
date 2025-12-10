@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/magicmaze",
+  "ProblemTitle": "Magic Maze",
+  "ProblemSlug": "magicmaze",
+  "ProblemDescription": "After searching for years, you and your friends have finally found the fabled treasure map and the entrance to its cave. Just as you’re about to step in, one of your companions yells, “Wait! Who knows what’s on the inside. We should send in a robot to check the path out first.” Another responds, “That’s a good idea, but there’s no way we’ll be able to remotely control it through the cave. The walls will block the signal. We need something which can navigate autonomously through the tunnels.” Being the only programmer in the expedition, you know what you have to do. Given a list of actions you get from the map, output the directions the robot should step in. There are 3 types of actions: Cardinal Actions: “Move North”, “Move South”, “Move East”, and “Move West”. For each of these, you take one step in the direction given. For example, if you receive “Move North” as your input, you output a step to the North. Transformation Actions: “Change Direction to Direction” where each “Direction” is a cardinal direction. For example, if you receive “Change North to West”, every “Move North” action should output a step to the West. Note that this transformation is not transitive. In the example provided, if a “Change West to East” action came next, “Move North” would still be a step to the West. You do not take a step when you receive a Transformation Direction. In addition, a Transformation Action does not affect future Transformation Actions. For example, if you receive: “Change North to South” “Change South to East” “Move North” “Move South” then you would take one step South and one step East. Untransform Actions: “Get rid of last n transformation action(s)” where n is some integer. For example, if you had the following sequence of actions: “Change North to South” “Change West to East” “Get rid of last 1 transformation action(s)” “Move West” “Move North” then you would take one step West and one step South. Similar to Transformation Actions, you do not take a step when you see an Untransform Action. While you code up a solution for the robot, your fellow adventurers speculate why the cave has these space bending properties. Input The first line gives you a number n, where 1 <= n <= 1\\, 000\\, 000. This number tells you how many actions are coming. The next n lines each contain one action. A Cardinal Action is of the form “Move Direction”, where Direction is either North, South, East, or West. A Transformation Action is of the form “Change Direction to Direction” where each Direction is a cardinal direction. Finally, an Untransform Action is of the form “Get rid of last m transformation action(s)”, where m will be some integer greater than 0. When you see an Untransform Action of m actions, you can assume that there will be at least m actions to undo. Output For each step, output the actual direction you would move in. Every line you output should be a cardinal direction: North, South, East, or West.",
+  "ProblemDescriptionHtml": "<p>After searching for years, you and your friends have finallyfound the fabled treasure map and the entrance to its cave.Just as you’re about to step in, one of your companions yells,“Wait! Who knows what’s on the inside. We should send in arobot to check the path out first.” Another responds, “That’s agood idea, but there’s no way we’ll be able to remotely controlit through the cave. The walls will block the signal. We needsomething which can navigate autonomously through the tunnels.”Being the only programmer in the expedition, you know what youhave to do. Given a list of actions you get from the map,output the directions the robot should step in. There are<span class=\"tex2jax_process\">$3$</span> types of actions:</p><ul class=\"itemize\"><li><p>Cardinal Actions: “Move North”, “Move South”, “MoveEast”, and “Move West”. For each of these, you take onestep in the direction given. For example, if you receive“Move North” as your input, you output a step to theNorth.</p></li><li><p>Transformation Actions: “Change Direction to Direction”where each “Direction” is a cardinal direction. Forexample, if you receive “Change North to West”, every “MoveNorth” action should output a step to the West. Note thatthis transformation is not transitive. In the exampleprovided, if a “Change West to East” action came next,“Move North” would still be a step to the West.<br></p><p>You do not take a step when you receive a TransformationDirection. In addition, a Transformation Action does notaffect future Transformation Actions. For example, if youreceive: “Change North to South” “Change South to East”“Move North” “Move South” then you would take one stepSouth and one step East.</p></li><li><p>Untransform Actions: “Get rid of last <span class=\"tex2jax_process\">$n$</span> transformation action(s)”where <span class=\"tex2jax_process\">$n$</span> is someinteger. For example, if you had the following sequence ofactions: “Change North to South” “Change West to East” “Getrid of last <span class=\"tex2jax_process\">$1$</span>transformation action(s)” “Move West” “Move North” then youwould take one step West and one step South. Similar toTransformation Actions, you do not take a step when you seean Untransform Action.</p></li></ul><p>While you code up a solution for the robot, your fellowadventurers speculate why the cave has these space bendingproperties.</p><h2>Input</h2><p>The first line gives you a number <span class=\"tex2jax_process\">$n$</span>, where <span class=\"tex2jax_process\">$1 &lt;= n &lt;= 1\\, 000\\, 000$</span>. Thisnumber tells you how many actions are coming. The next<span class=\"tex2jax_process\">$n$</span> lines each contain oneaction. A Cardinal Action is of the form “Move Direction”,where Direction is either North, South, East, or West. ATransformation Action is of the form “Change Direction toDirection” where each Direction is a cardinal direction.Finally, an Untransform Action is of the form “Get rid of last<span class=\"tex2jax_process\">$m$</span> transformationaction(s)”, where <span class=\"tex2jax_process\">$m$</span> willbe some integer greater than <span class=\"tex2jax_process\">$0$</span>. When you see an UntransformAction of <span class=\"tex2jax_process\">$m$</span> actions, youcan assume that there will be at least <span class=\"tex2jax_process\">$m$</span> actions to undo.</p><h2>Output</h2><p>For each step, output the actual direction you would movein. Every line you output should be a cardinal direction:North, South, East, or West.</p>",
+  "InputSection": {
+    "html": "<p>The first line gives you a number <span class=\"tex2jax_process\">$n$</span>, where <span class=\"tex2jax_process\">$1 &lt;= n &lt;= 1\\, 000\\, 000$</span>. Thisnumber tells you how many actions are coming. The next<span class=\"tex2jax_process\">$n$</span> lines each contain oneaction. A Cardinal Action is of the form “Move Direction”,where Direction is either North, South, East, or West. ATransformation Action is of the form “Change Direction toDirection” where each Direction is a cardinal direction.Finally, an Untransform Action is of the form “Get rid of last<span class=\"tex2jax_process\">$m$</span> transformationaction(s)”, where <span class=\"tex2jax_process\">$m$</span> willbe some integer greater than <span class=\"tex2jax_process\">$0$</span>. When you see an UntransformAction of <span class=\"tex2jax_process\">$m$</span> actions, youcan assume that there will be at least <span class=\"tex2jax_process\">$m$</span> actions to undo.</p>",
+    "text": "The first line gives you a number n, where 1 <= n <= 1\\, 000\\, 000. This number tells you how many actions are coming. The next n lines each contain one action. A Cardinal Action is of the form “Move Direction”, where Direction is either North, South, East, or West. A Transformation Action is of the form “Change Direction to Direction” where each Direction is a cardinal direction. Finally, an Untransform Action is of the form “Get rid of last m transformation action(s)”, where m will be some integer greater than 0. When you see an Untransform Action of m actions, you can assume that there will be at least m actions to undo."
+  },
+  "OutputSection": {
+    "html": "<p>For each step, output the actual direction you would movein. Every line you output should be a cardinal direction:North, South, East, or West.</p>",
+    "text": "For each step, output the actual direction you would move in. Every line you output should be a cardinal direction: North, South, East, or West."
+  },
+  "SampleIO": [
+    {
+      "input": "11\nMove West\nMove North\nMove East\nMove South\nChange North to South\nChange West to East\nGet rid of last 1 transformation action(s)\nMove West\nMove North\nMove East\nMove South",
+      "output": "West\nNorth\nEast\nSouth\nWest\nSouth\nEast\nSouth"
+    },
+    {
+      "input": "15\nMove West\nMove North\nMove East\nMove South\nChange North to South\nChange South to East\nMove West\nMove North\nMove East\nMove South\nChange North to West\nMove West\nMove North\nMove East\nMove South",
+      "output": "West\nNorth\nEast\nSouth\nWest\nSouth\nEast\nEast\nWest\nWest\nEast\nEast"
+    },
+    {
+      "input": "6\nChange North to South\nMove North\nMove South\nChange South to East\nMove North\nMove South",
+      "output": "South\nSouth\nSouth\nEast"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jack Garner"
+    ],
+    "source": "CS@Mines High School Programming Competition 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "113",
+    "fullSolves": "27",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

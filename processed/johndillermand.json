@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/johndillermand",
+  "ProblemTitle": "John Dillermand",
+  "ProblemSlug": "johndillermand",
+  "ProblemDescription": "Your university maintains excellent relations with the large public service media company behind John Dillermand, a claymation TV show aimed at four- to eight-year-old children. International reactions to the programme have been mixed, with critics viewing it as sophomoric and tone-deaf at best, a deliberate provocation of public morals or a problematic confirmation of stereotypes at worst. To make the show marketable to audiences more fragile than Danish children it has been decided to clean up the footage by removing the mustachioed protagonist’s prehensile appendage. For most episodes, this task has been adequately performed by training your university’s machine-learned information curation algorithms to remove red and white pixels from individual frames. However, the Christmas episode S1E11, John redder julen, needs more attention. Many of the scenes involve candy canes, Danish flags, and other Christmas decorations that must be kept for narrative cohesion. It turns out that removing only John Dillermand’s eponymous protuberance from these frames requires a lot more delicacy than what deep learning can provide. Instead of editing every frame manually, you decide to write a plug-in to the image processing software that automates this task. Input The input represents a single image of the episode, called a frame. On the first line, the frame’s dimensions as two space-separated integers h and w. Then follow h lines of w symbols, each representing a pixel, with “#” meaning red, “O” meaning white, and “.” meaning anything else. The top left corner is guaranteed to be either white or red and is an endpoint of John’s appendage. The appendage is one pixel wide, alternates between red and white neighbouring pixels, and does neither touch nor intersect itself, nor does it touch other red or white pixels in the frame. Two pixels are considered touching if they share a horizontal or vertical side. Output Print h lines of w symbols: The improved frame, where the pixels that make up John’s appendage have been replaced by “.”. No other pixels may be changed.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/johndillermand/file/statement/en/img-0001.png\" alt=\"/problems/johndillermand/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>Your university maintains excellent relations with thelarge public service media company behind <em>JohnDillermand</em>, a claymation TV show aimed at four- toeight-year-old children. International reactions to theprogramme have been mixed, with critics viewing it assophomoric and tone-deaf at best, a deliberate provocation ofpublic morals or a problematic confirmation of stereotypes atworst. To make the show marketable to audiences more fragilethan Danish children it has been decided to clean up thefootage by removing the mustachioed protagonist’s prehensileappendage.<p>For most episodes, this task has been adequately performedby training your university’s machine-learned informationcuration algorithms to remove red and white pixels fromindividual frames. However, the Christmas episode S1E11,<em>John redder julen</em>, needs more attention. Many of thescenes involve candy canes, Danish flags, and other Christmasdecorations that must be kept for narrative cohesion.</p><p><img src=\"/problems/johndillermand/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=.25\\textwidth ]{img/sample1.jpg}\" style=\"width:25.00%\"></p><p>It turns out that removing <em>only</em> John Dillermand’seponymous protuberance from these frames requires a lot moredelicacy than what deep learning can provide. Instead ofediting every frame manually, you decide to write a plug-in tothe image processing software that automates this task.</p><h2>Input</h2><p>The input represents a single image of the episode, called aframe. On the first line, the frame’s dimensions as twospace-separated integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span>. Then follow <span class=\"tex2jax_process\">$h$</span> lines of <span class=\"tex2jax_process\">$w$</span> symbols, each representing apixel, with “<tt class=\"ttfamily\">#</tt>” meaning red,“<tt class=\"ttfamily\">O</tt>” meaning white, and “<tt class=\"ttfamily\">.</tt>” meaning anything else. The top left corneris guaranteed to be either white or red and is an endpoint ofJohn’s appendage. The appendage is one pixel wide, alternatesbetween red and white neighbouring pixels, and does neithertouch nor intersect itself, nor does it touch other red orwhite pixels in the frame. Two pixels are considered touchingif they share a horizontal or vertical side.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$h$</span> lines of<span class=\"tex2jax_process\">$w$</span> symbols: The improvedframe, where the pixels that make up John’s appendage have beenreplaced by “<tt class=\"ttfamily\">.</tt>”. No other pixels maybe changed.</p>",
+  "InputSection": {
+    "html": "<p>The input represents a single image of the episode, called aframe. On the first line, the frame’s dimensions as twospace-separated integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span>. Then follow <span class=\"tex2jax_process\">$h$</span> lines of <span class=\"tex2jax_process\">$w$</span> symbols, each representing apixel, with “<tt class=\"ttfamily\">#</tt>” meaning red,“<tt class=\"ttfamily\">O</tt>” meaning white, and “<tt class=\"ttfamily\">.</tt>” meaning anything else. The top left corneris guaranteed to be either white or red and is an endpoint ofJohn’s appendage. The appendage is one pixel wide, alternatesbetween red and white neighbouring pixels, and does neithertouch nor intersect itself, nor does it touch other red orwhite pixels in the frame. Two pixels are considered touchingif they share a horizontal or vertical side.</p>",
+    "text": "The input represents a single image of the episode, called a frame. On the first line, the frame’s dimensions as two space-separated integers h and w. Then follow h lines of w symbols, each representing a pixel, with “#” meaning red, “O” meaning white, and “.” meaning anything else. The top left corner is guaranteed to be either white or red and is an endpoint of John’s appendage. The appendage is one pixel wide, alternates between red and white neighbouring pixels, and does neither touch nor intersect itself, nor does it touch other red or white pixels in the frame. Two pixels are considered touching if they share a horizontal or vertical side."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$h$</span> lines of<span class=\"tex2jax_process\">$w$</span> symbols: The improvedframe, where the pixels that make up John’s appendage have beenreplaced by “<tt class=\"ttfamily\">.</tt>”. No other pixels maybe changed.</p>",
+    "text": "Print h lines of w symbols: The improved frame, where the pixels that make up John’s appendage have been replaced by “.”. No other pixels may be changed."
+  },
+  "SampleIO": [
+    {
+      "input": "20 20\nO.#O#O#O#O#O........\n#...........#.......\nO...........O.......\n#.........O#........\nO...................\n#O#O#O#......#......\n......O......#......\n......#....#.#.#....\n......O...#######...\n...O#O#...#O#O#O#...\n...#.......#O#O#....\n...O#O......#O#.....\n.....#O#.....#......\n................O#..\n...............#..O.\n.##O####..........#.\n.##O####.........O..\n.OOOOOOO........#...\n.##O####.......O....\n.##O####......#.....",
+      "output": "..#O#O#O#O#O........\n............#.......\n............O.......\n..........O#........\n....................\n.............#......\n.............#......\n...........#.#.#....\n..........#######...\n..........#O#O#O#...\n...........#O#O#....\n............#O#.....\n.............#......\n................O#..\n...............#..O.\n.##O####..........#.\n.##O####.........O..\n.OOOOOOO........#...\n.##O####.......O....\n.##O####......#....."
+    },
+    {
+      "input": "4 5\n#....\nO....\n...#O\n...O#",
+      "output": ".....\n.....\n...#O\n...O#"
+    },
+    {
+      "input": "2 2\n#.\n.O",
+      "output": "..\n.O"
+    },
+    {
+      "input": "2 2\n#.\nO#",
+      "output": "..\n.."
+    },
+    {
+      "input": "1 1\nO",
+      "output": "."
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Thore Husfeldt"
+    ],
+    "source": "Will Code for Drinks 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "133",
+    "fullSolves": "150",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

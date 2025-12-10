@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/volim",
+  "ProblemTitle": "Volim",
+  "ProblemSlug": "volim",
+  "ProblemDescription": "Croatia’s national television programme is broadcasting an entertainment show titled “I Love Croatia”, modeled on the licensed format I love my country. In this show two teams of celebrities and public figures play various games which require knowledge about Croatia. One of the games is Happy Birthday, which will be used in this task, although somewhat altered. Eight players numbered one through eight are seated in a circle (see picture). One of them is holding a box which will explode after 3 minutes and 30 seconds from the beginning of the game when some colorful confetti will be blown out. The game begins with a question to the player holding the box. If the player answers incorrectly or skips the question, he is immediately given the next question. If the player answers correctly, he passes the box to the first player seated on his left and then that player gets the next question. You are given the numbered label of the player who has the box in the beginning and the outcomes of the first N questions asked. Determine the numbered label of the player who had the box when it finally exploded. The question outcome is described with the following data - time passed from the beginning of the question being asked to the moment an answer was given and whether the answer was true (“T”), false (“N”) or skipped (“P”). The time between giving the answer and asking the next question shouldn’t be taken into consideration, as well as time necessary for the box to be passed to the next player. The box will surely explode on a player’s turn. Input The first line of input contains a positive integer K (1 <= K <= 8), the numbered label of the player who has the box initially. The second line of input contains a positive integer N ($1 <= N <= 100$), the number of questions asked during the game. Each of the following N lines contains a positive integer T (1 <= T <= 100), time passed from the beginning of the i-th question being asked to the moment an answer was given, measured in seconds, and a single character Z (“T”, “N” or “P”), the type of answer given. Output The first and only line of output must contain the numbered label of the player who had the box when it finally exploded.",
+  "ProblemDescriptionHtml": "<p>Croatia’s national television programme is broadcasting anentertainment show titled “I Love Croatia”, modeled on thelicensed format <em>I love my country</em>. In this show twoteams of celebrities and public figures play various gameswhich require knowledge about Croatia. One of the games is<em>Happy Birthday</em>, which will be used in this task,although somewhat altered.</p><center><img src=\"/problems/volim/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.15\\textwidth ]{circle}\" style=\"width:15.00%\"></center><p>Eight players numbered one through eight are seated in acircle (see picture). One of them is holding a box which willexplode after 3 minutes and 30 seconds <em>from the beginningof the game</em> when some colorful confetti will be blown out.The game begins with a question to the player holding the box.If the player <em>answers incorrectly or skips thequestion</em>, he is immediately given the next question. Ifthe player <em>answers correctly</em>, he passes the box to thefirst player seated on his left and then that player gets thenext question.</p><p>You are given the numbered label of the player who has thebox in the beginning and the outcomes of the first <span class=\"tex2jax_process\">$N$</span> questions asked. Determine thenumbered label of the player who had the box when it finallyexploded. The question outcome is described with the followingdata - time passed <em>from the beginning of the question beingasked to the moment an answer was given</em> and whether theanswer was true (“T”), false (“N”) or skipped (“P”). The timebetween giving the answer and asking the next questionshouldn’t be taken into consideration, as well as timenecessary for the box to be passed to the next player. The boxwill surely explode on a player’s turn.</p><h2>Input</h2><p>The first line of input contains a positive integer<span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1 \\leq K \\leq 8$</span>), the numbered labelof the player who has the box initially. The second line ofinput contains a positive integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100$</span>), the number of questions asked duringthe game. Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a positive integer<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$1 \\leq T \\leq 100$</span>), time passed fromthe beginning of the <span class=\"tex2jax_process\">$i$</span>-th question being asked to themoment an answer was given, measured in seconds, and a singlecharacter <span class=\"tex2jax_process\">$Z$</span> (“T”, “N” or“P”), the type of answer given.</p><h2>Output</h2><p>The first and only line of output must contain the numberedlabel of the player who had the box when it finallyexploded.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a positive integer<span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1 \\leq K \\leq 8$</span>), the numbered labelof the player who has the box initially. The second line ofinput contains a positive integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100$</span>), the number of questions asked duringthe game. Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a positive integer<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$1 \\leq T \\leq 100$</span>), time passed fromthe beginning of the <span class=\"tex2jax_process\">$i$</span>-th question being asked to themoment an answer was given, measured in seconds, and a singlecharacter <span class=\"tex2jax_process\">$Z$</span> (“T”, “N” or“P”), the type of answer given.</p>",
+    "text": "The first line of input contains a positive integer K (1 <= K <= 8), the numbered label of the player who has the box initially. The second line of input contains a positive integer N ($1 <= N <= 100$), the number of questions asked during the game. Each of the following N lines contains a positive integer T (1 <= T <= 100), time passed from the beginning of the i-th question being asked to the moment an answer was given, measured in seconds, and a single character Z (“T”, “N” or “P”), the type of answer given."
+  },
+  "OutputSection": {
+    "html": "<p>The first and only line of output must contain the numberedlabel of the player who had the box when it finallyexploded.</p>",
+    "text": "The first and only line of output must contain the numbered label of the player who had the box when it finally exploded."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n5\n20 T\n50 T\n80 T\n50 T\n30 T",
+      "output": "5"
+    },
+    {
+      "input": "3\n5\n100 T\n100 N\n100 T\n100 T\n100 N",
+      "output": "4"
+    },
+    {
+      "input": "5\n6\n70 T\n50 P\n30 N\n50 T\n30 P\n80 T",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Nikola Dmitrović"
+    ],
+    "source": "Croatian Open Competition in Informatics 2013/2014, contest #2",
+    "fastest": "0.00",
+    "shortest": "64",
+    "fullSolves": "2853",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

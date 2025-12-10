@@ -1,0 +1,38 @@
+{
+  "URL": "https://open.kattis.com/problems/accessdenied",
+  "ProblemTitle": "Access Denied",
+  "ProblemSlug": "accessdenied",
+  "ProblemDescription": "IBM 7090 console (Public Domain) Computer passwords have been around for a long time. In fact, 60 years ago CTSS was one of the first computers with a password. The implementation of this was very simple. In CTSS the password was stored in plain text in a file on disk. When logging in, the user would enter a password. The computer would then compare the password to the password on disk. If the comparison failed, it would deny access, if it succeeded, access would be allowed. Researchers at MIT were quick to discover several security flaws in this password system. We will explore one of them, the timing attack. In a timing attack, we exploit that we can deduce a computation path from the time it takes to do the computation. In CTSS the password check was done using a simple string matching algorithm, similar to this: bool CheckPassword(string pwd1, string pwd2) { if (pwd1.Length != pwd2.Length) { return false; } for (int i = 0; i < pwd1.Length; i++) { if (pwd1[i] != pwd2[i]) { return false; } } return true; } For the purpose of this problem, we will use a (very) simplified timing model and the above algorithm. The timing model looks as follows: A branching statement (if or for) takes 1 ms. An assignment, or update of a memory address takes 1 ms. A comparison between two memory addresses takes 3 ms. A return statement takes 1 ms. The password consists of between 1 and 20 English letters, upper or lower case, and digits. Interaction This is an interactive problem. Your submission will be run against an interactor, which reads the standard output of your submission and writes to the standard input of your submission. This interaction needs to follow a specific protocol: Your program first sends a password string, consisting of between 1 and 20 English letters, upper or lower case, and digits. Depending on if the password is correct, the interactor then responds with either: If the password is correct; “ACCESS GRANTED”. Your program should then exit cleanly. If the password is incorrect; “ACCESS DENIED (t ms)”, where t is the time it took to verify the password in ms. Your program can then make another guess. Make sure you flush the buffer after each write. You can guess at most 2\\, 500 times. A testing tool is provided to help you develop your solution. A ACCESS DENIED (5 ms) HunFhun ACCESS DENIED (41 ms) Hunter1 ACCESS DENIED (68 ms) Hunter2 ACCESS GRANTED",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/accessdenied/file/statement/en/img-0001.jpg\" alt=\"/problems/accessdenied/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://en.wikipedia.org/wiki/IBM_7090#/media/File:IBM_7090_console.nasa.jpg\">IBM 7090 console</a> (Public Domain)</div></div>Computer passwords have been around for a long time. Infact, 60 years ago <a href=\"https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System\">CTSS</a>was one of the first computers with a password. Theimplementation of this was very simple. In CTSS the passwordwas stored in plain text in a file on disk. When logging in,the user would enter a password. The computer would thencompare the password to the password on disk. If the comparisonfailed, it would deny access, if it succeeded, access would beallowed. Researchers at MIT were quick to discover severalsecurity flaws in this password system. We will explore one ofthem, the timing attack.<p>In a timing attack, we exploit that we can deduce acomputation path from the time it takes to do the computation.In CTSS the password check was done using a simple stringmatching algorithm, similar to this:</p><pre>bool CheckPassword(string pwd1, string pwd2) {if (pwd1.Length != pwd2.Length) {return false;}for (int i = 0; i &lt; pwd1.Length; i++) {if (pwd1[i] != pwd2[i]) {return false;}}return true;}</pre><p>For the purpose of this problem, we will use a (very)simplified timing model and the above algorithm. The timingmodel looks as follows:</p><ul class=\"itemize\"><li><p>A branching statement (if or for) takes <span class=\"tex2jax_process\">$1$</span> ms.</p></li><li><p>An assignment, or update of a memory address takes<span class=\"tex2jax_process\">$1$</span> ms.</p></li><li><p>A comparison between two memory addresses takes<span class=\"tex2jax_process\">$3$</span> ms.</p></li><li><p>A return statement takes <span class=\"tex2jax_process\">$1$</span> ms.</p></li></ul><p>The password consists of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> English letters, upper or lowercase, and digits.</p><h2>Interaction</h2><p>This is an interactive problem. Your submission will be runagainst an <em>interactor</em>, which reads the standard outputof your submission and writes to the standard input of yoursubmission. This interaction needs to follow a specificprotocol:</p><ul class=\"itemize\"><li><p>Your program first sends a password string, consistingof between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$20$</span> English letters,upper or lower case, and digits.</p></li><li><p>Depending on if the password is correct, the interactorthen responds with either:</p><ul class=\"itemize\"><li><p>If the password is correct; “<tt class=\"ttfamily\">ACCESS GRANTED</tt>”. Your program shouldthen exit cleanly.</p></li><li><p>If the password is incorrect; “<tt class=\"ttfamily\">ACCESS DENIED (<span class=\"tex2jax_process\">$t$</span> ms)</tt>”, where<span class=\"tex2jax_process\">$t$</span> is the time ittook to verify the password in ms. Your program canthen make another guess.</p></li></ul></li></ul><p>Make sure you flush the buffer after each write. You canguess at most <span class=\"tex2jax_process\">$2\\, 500$</span>times. A testing tool is provided to help you develop yoursolution.</p><div class=\"sampleinteractionwrite\"><pre>A</pre></div><div class=\"sampleinteractionread\"><pre>ACCESS DENIED (5 ms)</pre></div><div class=\"sampleinteractionwrite\"><pre>HunFhun</pre></div><div class=\"sampleinteractionread\"><pre>ACCESS DENIED (41 ms)</pre></div><div class=\"sampleinteractionwrite\"><pre>Hunter1</pre></div><div class=\"sampleinteractionread\"><pre>ACCESS DENIED (68 ms)</pre></div><div class=\"sampleinteractionwrite\"><pre>Hunter2</pre></div><div class=\"sampleinteractionread\"><pre>ACCESS GRANTED</pre></div>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Pehr Söderman",
+      "Bjarki Ágúst Guðmundsson"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "115",
+    "fullSolves": "579",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

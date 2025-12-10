@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/wordmorph",
+  "ProblemTitle": "Word Morph",
+  "ProblemSlug": "wordmorph",
+  "ProblemDescription": "Given two words (e.g., food, gold) and a dictionary, find if you can morph the first word into the second word using valid words from the dictionary replacing one character at each step. Supposing that “food”, “good\", and “gold” are in the dictionary, a valid morph from “food” to “gold” would be: food -> good -> gold If more than one valid morph step is possible then the one that appears first in the dictionary is the one that should be used. In addition, an example of a failed morph would be the initial word “poor” and the target word “rich”, with the words “pooh”, “rick”, and “rich” as our dictionary. The morph would fail because the target word can not be reached: poor -> pooh -> However, we impose the following restriction: once a character morphs, that character can not morph again. For example, if the initial word is “hate” and the target word is “love” then the following morph is not valid (assuming that all words are in the dictionary), because the same letter position is morphed twice: hate -> date -> dote -> dove -> love Notice, the first letter ‘h’ morphed twice, the first time it morphed to ‘d’ and then to ‘l’ in love. Therefore, this is not a valid morph. Input The first line contains the initial 4-letter word, and the second line contains the target 4-letter word. The third line contains the dictionary of 4-letter words separated by commas. No word will appear more than once in the dictionary. You can assume that the given words are valid with proper length and contain only lowercase letters. Output Your program should output the morph step number starting from zero, and on the same line the morphed word in each step. Each line represents a morph step with one letter morphed from the previous line. The goal is to have the last morph be the target word. If there is no valid morph between the two words, then “morph failed.” should be printed on a single line. Otherwise, your program should output “morph success!” after the sequence of words in the morph.",
+  "ProblemDescriptionHtml": "<p>Given two words (e.g., food, gold) and a dictionary, find ifyou can morph the first word into the second word using validwords from the dictionary replacing one character at each step.Supposing that “food”, “good\", and “gold” are in thedictionary, a valid morph from “food” to “gold” would be:</p><center><tt>food -&gt; good -&gt; gold</tt></center><p>If more than one valid morph step is possible then the onethat appears first in the dictionary is the one that should beused. In addition, an example of a failed morph would be theinitial word “poor” and the target word “rich”, with the words“pooh”, “rick”, and “rich” as our dictionary. The morph wouldfail because the target word can not be reached:</p><center><tt>poor -&gt; pooh -&gt;</tt></center><p>However, we impose the following restriction: once acharacter morphs, that character can not morph again. Forexample, if the initial word is “hate” and the target word is“love” then the following morph is not valid (assuming that allwords are in the dictionary), because the same letter positionis morphed twice:</p><center><tt>hate -&gt; date -&gt; dote -&gt; dove -&gt; love</tt></center><p>Notice, the first letter ‘h’ morphed twice, the first timeit morphed to ‘d’ and then to ‘l’ in love. Therefore, this isnot a valid morph.</p><h2>Input</h2><p>The first line contains the initial 4-letter word, and thesecond line contains the target 4-letter word. The third linecontains the dictionary of 4-letter words separated by commas.No word will appear more than once in the dictionary. You canassume that the given words are valid with proper length andcontain only lowercase letters.</p><h2>Output</h2><p>Your program should output the morph step number startingfrom zero, and on the same line the morphed word in each step.Each line represents a morph step with one letter morphed fromthe previous line. The goal is to have the last morph be thetarget word. If there is no valid morph between the two words,then “morph failed.” should be printed on a single line.Otherwise, your program should output “morph success!” afterthe sequence of words in the morph.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the initial 4-letter word, and thesecond line contains the target 4-letter word. The third linecontains the dictionary of 4-letter words separated by commas.No word will appear more than once in the dictionary. You canassume that the given words are valid with proper length andcontain only lowercase letters.</p>",
+    "text": "The first line contains the initial 4-letter word, and the second line contains the target 4-letter word. The third line contains the dictionary of 4-letter words separated by commas. No word will appear more than once in the dictionary. You can assume that the given words are valid with proper length and contain only lowercase letters."
+  },
+  "OutputSection": {
+    "html": "<p>Your program should output the morph step number startingfrom zero, and on the same line the morphed word in each step.Each line represents a morph step with one letter morphed fromthe previous line. The goal is to have the last morph be thetarget word. If there is no valid morph between the two words,then “morph failed.” should be printed on a single line.Otherwise, your program should output “morph success!” afterthe sequence of words in the morph.</p>",
+    "text": "Your program should output the morph step number starting from zero, and on the same line the morphed word in each step. Each line represents a morph step with one letter morphed from the previous line. The goal is to have the last morph be the target word. If there is no valid morph between the two words, then “morph failed.” should be printed on a single line. Otherwise, your program should output “morph success!” after the sequence of words in the morph."
+  },
+  "SampleIO": [
+    {
+      "input": "food\ngold\nfood,good,gold,hold,told",
+      "output": "initial: food\nstep 0 is: good\nstep 1 is: gold\nmorph success!"
+    },
+    {
+      "input": "word\ntext\nfood,good,gold,hold,told,wort",
+      "output": "morph failed."
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Naser Al Madi",
+      "Dave Perkins"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "665",
+    "fullSolves": "8",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

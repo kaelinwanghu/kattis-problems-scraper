@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/surveillance",
+  "ProblemTitle": "Surveillance",
+  "ProblemSlug": "surveillance",
+  "ProblemDescription": "The International Corporation for Protection and Control (ICPC) develops efficient technology for, well, protection and control. Naturally, they are keen to have their own headquarters protected and controlled. Viewed from above, the headquarters building has the shape of a convex polygon. There are several suitable places around it where cameras can be installed to monitor the building. Each camera covers a certain range of the polygon sides (building walls), depending on its position. ICPC wants to minimize the number of cameras needed to cover the whole building. Input The input consists of a single test case. Its first line contains two integers n and k (3 \\le n \\le 10^6 and 1 \\le k \\le 10^6), where n is the number of walls and k is the number of possible places for installing cameras. Each of the remaining k lines contains two integers a_ i and b_ i (1 \\le a_ i, b_ i \\le n). These integers specify which walls a camera at the i^{th} place would cover. If a_ i \\le b_ i then the camera covers each wall j such that a_ i \\le j \\le b_ i. If a_ i > b_ i then the camera covers each wall j such that a_ i \\le j \\le n or 1 \\le j \\le b_ i. Output Display the minimal number of cameras that suffice to cover each wall of the building. The ranges covered by two cameras may overlap. If the building cannot be covered, display impossible instead.",
+  "ProblemDescriptionHtml": "<p>The International Corporation for Protection and Control(ICPC) develops efficient technology for, well, protection andcontrol. Naturally, they are keen to have their ownheadquarters protected and controlled. Viewed from above, theheadquarters building has the shape of a&nbsp;convex polygon.There are several suitable places around it where cameras canbe installed to monitor the building. Each camera covers acertain range of the polygon sides (building walls), dependingon its position. ICPC wants to minimize the number of camerasneeded to cover the whole building.</p><h2>Input</h2><p>The input consists of a single test case. Its first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$3 \\le n \\le 10^6$</span> and <span class=\"tex2jax_process\">$1 \\le k \\le 10^6$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number of wallsand <span class=\"tex2jax_process\">$k$</span> is the number ofpossible places for installing cameras. Each of the remaining<span class=\"tex2jax_process\">$k$</span> lines contains twointegers <span class=\"tex2jax_process\">$a_ i$</span> and<span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i \\le n$</span>). Theseintegers specify which walls a camera at the <span class=\"tex2jax_process\">$i^{th}$</span> place would cover. If<span class=\"tex2jax_process\">$a_ i \\le b_ i$</span> then thecamera covers each wall <span class=\"tex2jax_process\">$j$</span> such that <span class=\"tex2jax_process\">$a_ i \\le j \\le b_ i$</span>. If <span class=\"tex2jax_process\">$a_ i &gt; b_ i$</span> then the cameracovers each wall <span class=\"tex2jax_process\">$j$</span> suchthat <span class=\"tex2jax_process\">$a_ i \\le j \\le n$</span> or<span class=\"tex2jax_process\">$1 \\le j \\le b_ i$</span>.</p><h2>Output</h2><p>Display the minimal number of cameras that suffice to covereach wall of the building. The ranges covered by two camerasmay overlap. If the building cannot be covered, display<tt class=\"tt\">impossible</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. Its first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$3 \\le n \\le 10^6$</span> and <span class=\"tex2jax_process\">$1 \\le k \\le 10^6$</span>), where<span class=\"tex2jax_process\">$n$</span> is the number of wallsand <span class=\"tex2jax_process\">$k$</span> is the number ofpossible places for installing cameras. Each of the remaining<span class=\"tex2jax_process\">$k$</span> lines contains twointegers <span class=\"tex2jax_process\">$a_ i$</span> and<span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i \\le n$</span>). Theseintegers specify which walls a camera at the <span class=\"tex2jax_process\">$i^{th}$</span> place would cover. If<span class=\"tex2jax_process\">$a_ i \\le b_ i$</span> then thecamera covers each wall <span class=\"tex2jax_process\">$j$</span> such that <span class=\"tex2jax_process\">$a_ i \\le j \\le b_ i$</span>. If <span class=\"tex2jax_process\">$a_ i &gt; b_ i$</span> then the cameracovers each wall <span class=\"tex2jax_process\">$j$</span> suchthat <span class=\"tex2jax_process\">$a_ i \\le j \\le n$</span> or<span class=\"tex2jax_process\">$1 \\le j \\le b_ i$</span>.</p>",
+    "text": "The input consists of a single test case. Its first line contains two integers n and k (3 \\le n \\le 10^6 and 1 \\le k \\le 10^6), where n is the number of walls and k is the number of possible places for installing cameras. Each of the remaining k lines contains two integers a_ i and b_ i (1 \\le a_ i, b_ i \\le n). These integers specify which walls a camera at the i^{th} place would cover. If a_ i \\le b_ i then the camera covers each wall j such that a_ i \\le j \\le b_ i. If a_ i > b_ i then the camera covers each wall j such that a_ i \\le j \\le n or 1 \\le j \\le b_ i."
+  },
+  "OutputSection": {
+    "html": "<p>Display the minimal number of cameras that suffice to covereach wall of the building. The ranges covered by two camerasmay overlap. If the building cannot be covered, display<tt class=\"tt\">impossible</tt> instead.</p>",
+    "text": "Display the minimal number of cameras that suffice to cover each wall of the building. The ranges covered by two cameras may overlap. If the building cannot be covered, display impossible instead."
+  },
+  "SampleIO": [
+    {
+      "input": "100 7\n1 50\n50 70\n70 90\n90 40\n20 60\n60 80\n80 20",
+      "output": "3"
+    },
+    {
+      "input": "8 2\n8 3\n5 7",
+      "output": "impossible"
+    },
+    {
+      "input": "8 2\n8 4\n5 7",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2014",
+    "fastest": "0.08",
+    "shortest": "752",
+    "fullSolves": "271",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "385"
+    ]
+  }
+}

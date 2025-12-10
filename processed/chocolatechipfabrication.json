@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/chocolatechipfabrication",
+  "ProblemTitle": "Chocolate Chip Fabrication",
+  "ProblemSlug": "chocolatechipfabrication",
+  "ProblemDescription": "You are making a chocolate chip cookie using a machine that has a rectangular pan composed of unit squares. You have determined the shape of your cookie, which occupies some squares in that area. Each square of your cookie must be chocolate chipified. To make the cookie you will repeatedly perform the following two steps: You place cookie dough in some unit squares. You expose the cookie dough to a shallow chocolate chip solution. Any cookie dough square that does not have all four adjacent squares (up, down, left, right) filled with cookie dough becomes chocolate chipified. Note that any cookie dough in a square on the boundary of the pan always gets chipified. The following example shows how to make a cookie of the shape shown on the left (s): (s) (a1) (a2) (b1) (b2) -X-X- -D-D- -C-C- -C-C- -C-C- XXXXX -D-D- -C-C- DCDCD CCCCC XXXXX -DDD- -CCC- DCCCD CCCCC -XXX- --D-- --C-- -DCD- -CCC- --X-- ----- ----- --D-- --C-- First you place cookie dough in 8 squares (a1). All squares become chipified after the first solution exposure (a2). You place cookie dough in 8 more squares (b1). The second exposure makes every square chipified and completes the cookie (b2). Your chocolate chip solution is expensive, so you want to ensure that you perform the exposure as few times as possible. Given a cookie shape, determine the minimum number of chocolate chip solution exposures required to make the cookie. Input The first line of input contains two integers n and m ($1 <= n, m <= 1\\, 000$), indicating the pan has n rows and m columns of unit squares. Each of the next n lines contains a string of exactly m characters, where each character is either “X”, representing a square occupied by your cookie, or “-”, representing an empty square. The shape of your cookie occupies at least one square. Note that the shape may consist of multiple pieces that are disconnected. Output Output the minimum number of chocolate chip solution exposures required to make your cookie.",
+  "ProblemDescriptionHtml": "<p>You are making a chocolate chip cookie using a machine thathas a rectangular pan composed of unit squares. You havedetermined the shape of your cookie, which occupies somesquares in that area. Each square of your cookie must bechocolate chipified.</p><p>To make the cookie you will repeatedly perform the followingtwo steps:</p><ol class=\"enumerate\"><li><p>You place cookie dough in some unit squares.</p></li><li><p>You expose the cookie dough to a shallow chocolate chipsolution. Any cookie dough square that does not have allfour adjacent squares (up, down, left, right) filled withcookie dough becomes chocolate chipified. Note that anycookie dough in a square on the boundary of the pan alwaysgets chipified.</p></li></ol><p>The following example shows how to make a cookie of theshape shown on the left (s):</p><pre>    (s)      (a1)     (a2)     (b1)     (b2) -X-X-    -D-D-    -C-C-    -C-C-    -C-C-XXXXX    -D-D-    -C-C-    DCDCD    CCCCCXXXXX    -DDD-    -CCC-    DCCCD    CCCCC-XXX-    --D--    --C--    -DCD-    -CCC---X--    -----    -----    --D--    --C--</pre><p>First you place cookie dough in <span class=\"tex2jax_process\">$8$</span> squares (a1). All squares becomechipified after the first solution exposure (a2). You placecookie dough in <span class=\"tex2jax_process\">$8$</span> moresquares (b1). The second exposure makes every square chipifiedand completes the cookie (b2).</p><p>Your chocolate chip solution is expensive, so you want toensure that you perform the exposure as few times as possible.Given a cookie shape, determine the minimum number of chocolatechip solution exposures required to make the cookie.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n, m \\leq 1\\, 000$</span>), indicating the pan has<span class=\"tex2jax_process\">$n$</span> rows and <span class=\"tex2jax_process\">$m$</span> columns of unit squares.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a string of exactly <span class=\"tex2jax_process\">$m$</span> characters, where each characteris either “<tt class=\"tt\">X</tt>”, representing a squareoccupied by your cookie, or “<tt class=\"tt\">-</tt>”,representing an empty square.</p><p>The shape of your cookie occupies at least one square. Notethat the shape may consist of multiple pieces that aredisconnected.</p><h2>Output</h2><p>Output the minimum number of chocolate chip solutionexposures required to make your cookie.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n, m \\leq 1\\, 000$</span>), indicating the pan has<span class=\"tex2jax_process\">$n$</span> rows and <span class=\"tex2jax_process\">$m$</span> columns of unit squares.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a string of exactly <span class=\"tex2jax_process\">$m$</span> characters, where each characteris either “<tt class=\"tt\">X</tt>”, representing a squareoccupied by your cookie, or “<tt class=\"tt\">-</tt>”,representing an empty square.</p><p>The shape of your cookie occupies at least one square. Notethat the shape may consist of multiple pieces that aredisconnected.</p>",
+    "text": "The first line of input contains two integers n and m ($1 <= n, m <= 1\\, 000$), indicating the pan has n rows and m columns of unit squares. Each of the next n lines contains a string of exactly m characters, where each character is either “X”, representing a square occupied by your cookie, or “-”, representing an empty square. The shape of your cookie occupies at least one square. Note that the shape may consist of multiple pieces that are disconnected."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of chocolate chip solutionexposures required to make your cookie.</p>",
+    "text": "Output the minimum number of chocolate chip solution exposures required to make your cookie."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\n-X-X-\nXXXXX\nXXXXX\n-XXX-\n--X--",
+      "output": "2"
+    },
+    {
+      "input": "4 5\n--XXX\n--X-X\nX-XXX\nXX---",
+      "output": "1"
+    },
+    {
+      "input": "5 5\nXXXXX\nXXXXX\nXXXXX\nXXXXX\nXXXXX",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Travis Meade"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "498",
+    "fullSolves": "200",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/satisfaction",
+  "ProblemTitle": "Satisfaction Guaranteed",
+  "ProblemSlug": "satisfaction",
+  "ProblemDescription": "Consider a very simple programming language, with only three types of statements: if <boolean expression> then <statement list> fi if <boolean expression> then <statement list> else <statement list> fi checkpoint All keywords are required to consist of all lower case letters. A <statement list> is obviously just a list of one or more statements, and an entire program is a single <statement list>. A <boolean expression> consists of: Variables: a single capital letter Operators: unary ~ (NOT), binary & (AND), binary | (OR). Operator precedence is: ~ > & > | Parentheses NO Spaces Boolean expressions can be described by this grammar: <BE> -> ~<BE> or <BE>&<BE> or <BE>|<BE> or (<BE>) or [A-Z] Given a syntactically correct program in this simple language, what values must the boolean variables hold in order to satisfy each of the checkpoints? Input Input will be a single syntactically correct program in this simple language. Keywords are guaranteed to be in all lower case, and boolean variables are guaranteed to each be a single upper case letter. White space (space, tab or newline) is guaranteed to separate keywords, and surround expressions. Expressions will not contain whitespace. Every <statement list> will contain at least one statement. The input program will not use more than 20 of the available variables, and will not contain more than 5\\, 000 statements. No Boolean expression will be longer than 128 characters. Output For each checkpoint, in the order they appear, output a single line, consisting of ’>’ followed by either a list of variables, or the word ’unreachable’. If the checkpoint is reachable, output a list of variables, in alphabetical order, with an upper case letter if it must be true, or a lower case letter if it must be false to reach the checkpoint. Omit the variable if it can be either. If the checkpoint is not reachable, then output the word ’unreachable’, entirely in lower case. Do not print any spaces, and do not print any blank lines between lines of output.",
+  "ProblemDescriptionHtml": "<p>Consider a very simple programming language, with only threetypes of statements:</p><pre>    if &lt;boolean expression&gt; then &lt;statement list&gt; fiif &lt;boolean expression&gt; then &lt;statement list&gt; else &lt;statement list&gt; ficheckpoint</pre><p>All keywords are required to consist of all lower caseletters. A <tt class=\"ttfamily\">&lt;statement list&gt;</tt> isobviously just a list of one or more statements, and an entireprogram is a single <tt class=\"ttfamily\">&lt;statementlist&gt;</tt>.</p><p>A <tt class=\"ttfamily\">&lt;boolean expression&gt;</tt>consists of:</p><ul class=\"itemize\"><li><p>Variables: a single capital letter</p></li><li><p>Operators: unary ~ (NOT), binary &amp; (AND), binary |(OR).</p></li><li><p>Operator precedence is: ~ &gt; &amp; &gt; |</p></li><li><p>Parentheses</p></li><li><p>NO Spaces</p></li></ul><p>Boolean expressions can be described by this grammar:</p><pre>    &lt;BE&gt; -&gt; ~&lt;BE&gt; or &lt;BE&gt;&amp;&lt;BE&gt; or &lt;BE&gt;|&lt;BE&gt; or (&lt;BE&gt;) or [A-Z]</pre><p>Given a syntactically correct program in this simplelanguage, what values must the boolean variables hold in orderto satisfy each of the checkpoints?</p><h2>Input</h2><p>Input will be a single syntactically correct program in thissimple language. Keywords are guaranteed to be in all lowercase, and boolean variables are guaranteed to each be a singleupper case letter. White space (space, tab or newline) isguaranteed to separate keywords, and surround expressions.Expressions will not contain whitespace. Every<em>&lt;statement list&gt;</em> will contain at least onestatement. The input program will not use more than<span class=\"tex2jax_process\">$20$</span> of the availablevariables, and will not contain more than <span class=\"tex2jax_process\">$5\\, 000$</span> statements. No Booleanexpression will be longer than <span class=\"tex2jax_process\">$128$</span> characters.</p><h2>Output</h2><p>For each <tt class=\"ttfamily\">checkpoint</tt>, in the orderthey appear, output a single line, consisting of ’<tt class=\"ttfamily\">&gt;</tt>’ followed by either a list of variables,or the word ’<tt class=\"ttfamily\">unreachable</tt>’. If the<tt class=\"ttfamily\">checkpoint</tt> is reachable, output alist of variables, in alphabetical order, with an upper caseletter if it must be true, or a lower case letter if it must befalse to reach the <tt class=\"ttfamily\">checkpoint</tt>. Omitthe variable if it can be either. If the <tt class=\"ttfamily\">checkpoint</tt> is not reachable, then output theword ’<tt class=\"ttfamily\">unreachable</tt>’, entirely in lowercase. Do not print any spaces, and do not print any blank linesbetween lines of output.</p>",
+  "InputSection": {
+    "html": "<p>Input will be a single syntactically correct program in thissimple language. Keywords are guaranteed to be in all lowercase, and boolean variables are guaranteed to each be a singleupper case letter. White space (space, tab or newline) isguaranteed to separate keywords, and surround expressions.Expressions will not contain whitespace. Every<em>&lt;statement list&gt;</em> will contain at least onestatement. The input program will not use more than<span class=\"tex2jax_process\">$20$</span> of the availablevariables, and will not contain more than <span class=\"tex2jax_process\">$5\\, 000$</span> statements. No Booleanexpression will be longer than <span class=\"tex2jax_process\">$128$</span> characters.</p>",
+    "text": "Input will be a single syntactically correct program in this simple language. Keywords are guaranteed to be in all lower case, and boolean variables are guaranteed to each be a single upper case letter. White space (space, tab or newline) is guaranteed to separate keywords, and surround expressions. Expressions will not contain whitespace. Every <statement list> will contain at least one statement. The input program will not use more than 20 of the available variables, and will not contain more than 5\\, 000 statements. No Boolean expression will be longer than 128 characters."
+  },
+  "OutputSection": {
+    "html": "<p>For each <tt class=\"ttfamily\">checkpoint</tt>, in the orderthey appear, output a single line, consisting of ’<tt class=\"ttfamily\">&gt;</tt>’ followed by either a list of variables,or the word ’<tt class=\"ttfamily\">unreachable</tt>’. If the<tt class=\"ttfamily\">checkpoint</tt> is reachable, output alist of variables, in alphabetical order, with an upper caseletter if it must be true, or a lower case letter if it must befalse to reach the <tt class=\"ttfamily\">checkpoint</tt>. Omitthe variable if it can be either. If the <tt class=\"ttfamily\">checkpoint</tt> is not reachable, then output theword ’<tt class=\"ttfamily\">unreachable</tt>’, entirely in lowercase. Do not print any spaces, and do not print any blank linesbetween lines of output.</p>",
+    "text": "For each checkpoint, in the order they appear, output a single line, consisting of ’>’ followed by either a list of variables, or the word ’unreachable’. If the checkpoint is reachable, output a list of variables, in alphabetical order, with an upper case letter if it must be true, or a lower case letter if it must be false to reach the checkpoint. Omit the variable if it can be either. If the checkpoint is not reachable, then output the word ’unreachable’, entirely in lower case. Do not print any spaces, and do not print any blank lines between lines of output."
+  },
+  "SampleIO": [
+    {
+      "input": "if A then\n checkpoint\n if ~A then\n checkpoint\n fi\nelse\n checkpoint\nfi\nif (A&B)|(~A&~B) then\n checkpoint\nfi\nif A|~A then checkpoint fi\nif B then\n if ~A then checkpoint fi\nfi",
+      "output": ">A\n>unreachable\n>a\n>\n>\n>aB"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "45 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.1",
+    "difficultyLabel": "Hard",
+    "source": "2013 University of Chicago Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "1.76",
+    "shortest": "1937",
+    "fullSolves": "15",
+    "ratio": "28%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "53"
+    ]
+  }
+}

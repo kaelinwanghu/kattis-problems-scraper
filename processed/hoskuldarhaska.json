@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/hoskuldarhaska",
+  "ProblemTitle": "Höskuldarháska",
+  "ProblemSlug": "hoskuldarhaska",
+  "ProblemDescription": "Image by Randall Munroe, xkcd.com FKHÍ’s continuous integration system performs many tasks. Ensures input data is formatted correctly, looks for typos in problem statements and more. After having made a reference to a popular movie in the last contest and spoiled an important plot point for those who had not seen it yet, the organisers have decided to add a spoiler filtering program into the integration system. The spoiler filtering program should analyse all text in the contest data files and make sure there is no text spoiling important plot points that people would rather not have spoiled. But to create such a system one needs to determine what text is a spoiler, so the program knows what it is looking for. Thus your task is to create a text file containing all possible spoilers. All possible first words of a spoiler have been determined, same for all possible second words and so on. Thus the only task left is to generate all possible combinations of these words to prepare the text file. Input The input begins with a single integer 1 <= n <= 100, the number of words in each spoiler. n lines follow, one for each word. The i-th line begins with an integer 1 <= k <= 100, the number of options for the i-th word. Next these k words follow on the same line, separated by spaces. These k words are distinct from each other. All words in the input only contain English lower and upper case characters. Each word is at least 1 letter and at most 20 letters in length. Output Print all possible ways to combine the words into a spoiler. Each spoiler should be on its own line. The spoilers are to be printed in ASCII-order (note that this is the default order in most programming languages). It is guaranteed that the output will contain at most 10^6 letters.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/hoskuldarhaska/file/statement/en/img-0001.png\" alt=\"/problems/hoskuldarhaska/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image by Randall Munroe, <a href=\"https://xkcd.com/2243/\">xkcd.com</a></div></div><p>FKHÍ’s continuous integration system performs many tasks.Ensures input data is formatted correctly, looks for typos inproblem statements and more. After having made a reference to apopular movie in the last contest and spoiled an important plotpoint for those who had not seen it yet, the organisers havedecided to add a spoiler filtering program into the integrationsystem. The spoiler filtering program should analyse all textin the contest data files and make sure there is no textspoiling important plot points that people would rather nothave spoiled. But to create such a system one needs todetermine what text is a spoiler, so the program knows what itis looking for. Thus your task is to create a text filecontaining all possible spoilers.</p><p>All possible first words of a spoiler have been determined,same for all possible second words and so on. Thus the onlytask left is to generate all possible combinations of thesewords to prepare the text file.</p><h2>Input</h2><p>The input begins with a single integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span>, the number ofwords in each spoiler. <span class=\"tex2jax_process\">$n$</span>lines follow, one for each word. The <span class=\"tex2jax_process\">$i$</span>-th line begins with an integer<span class=\"tex2jax_process\">$1 \\leq k \\leq 100$</span>, thenumber of options for the <span class=\"tex2jax_process\">$i$</span>-th word. Next these <span class=\"tex2jax_process\">$k$</span> words follow on the same line,separated by spaces. These <span class=\"tex2jax_process\">$k$</span> words are distinct from eachother. All words in the input only contain English lower andupper case characters. Each word is at least <span class=\"tex2jax_process\">$1$</span> letter and at most <span class=\"tex2jax_process\">$20$</span> letters in length.</p><h2>Output</h2><p>Print all possible ways to combine the words into a spoiler.Each spoiler should be on its own line. The spoilers are to beprinted in ASCII-order (note that this is the default order inmost programming languages). It is guaranteed that the outputwill contain at most <span class=\"tex2jax_process\">$10^6$</span> letters.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with a single integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span>, the number ofwords in each spoiler. <span class=\"tex2jax_process\">$n$</span>lines follow, one for each word. The <span class=\"tex2jax_process\">$i$</span>-th line begins with an integer<span class=\"tex2jax_process\">$1 \\leq k \\leq 100$</span>, thenumber of options for the <span class=\"tex2jax_process\">$i$</span>-th word. Next these <span class=\"tex2jax_process\">$k$</span> words follow on the same line,separated by spaces. These <span class=\"tex2jax_process\">$k$</span> words are distinct from eachother. All words in the input only contain English lower andupper case characters. Each word is at least <span class=\"tex2jax_process\">$1$</span> letter and at most <span class=\"tex2jax_process\">$20$</span> letters in length.</p>",
+    "text": "The input begins with a single integer 1 <= n <= 100, the number of words in each spoiler. n lines follow, one for each word. The i-th line begins with an integer 1 <= k <= 100, the number of options for the i-th word. Next these k words follow on the same line, separated by spaces. These k words are distinct from each other. All words in the input only contain English lower and upper case characters. Each word is at least 1 letter and at most 20 letters in length."
+  },
+  "OutputSection": {
+    "html": "<p>Print all possible ways to combine the words into a spoiler.Each spoiler should be on its own line. The spoilers are to beprinted in ASCII-order (note that this is the default order inmost programming languages). It is guaranteed that the outputwill contain at most <span class=\"tex2jax_process\">$10^6$</span> letters.</p>",
+    "text": "Print all possible ways to combine the words into a spoiler. Each spoiler should be on its own line. The spoilers are to be printed in ASCII-order (note that this is the default order in most programming languages). It is guaranteed that the output will contain at most 10^6 letters."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 kyle malloc sebelius\n1 gets\n1 a\n3 beige ochre aquamarine\n2 lightsaber moonsquisher",
+      "output": "kyle gets a aquamarine lightsaber \nkyle gets a aquamarine moonsquisher \nkyle gets a beige lightsaber \nkyle gets a beige moonsquisher \nkyle gets a ochre lightsaber \nkyle gets a ochre moonsquisher \nmalloc gets a aquamarine lightsaber \nmalloc gets a aquamarine moonsquisher \nmalloc gets a beige lightsaber \nmalloc gets a beige moonsquisher \nmalloc gets a ochre lightsaber \nmalloc gets a ochre moonsquisher \nsebelius gets a aquamarine lightsaber \nsebelius gets a aquamarine moonsquisher \nsebelius gets a beige lightsaber \nsebelius gets a beige moonsquisher \nsebelius gets a ochre lightsaber \nsebelius gets a ochre moonsquisher"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Forritunarkeppni Háskólanna á Íslandi 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "51",
+    "fullSolves": "156",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

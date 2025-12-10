@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/bracketsequence",
+  "ProblemTitle": "Bracket Sequence",
+  "ProblemSlug": "bracketsequence",
+  "ProblemDescription": "Two great friends, Eddie John and Kris Cross, are attending the Brackets Are Perfection Conference. They wholeheartedly agree with the main message of the conference and they are delighted with all the new things they learn about brackets. One of these things is a bracket sequence. If you want to do a computation with + and * , you usually write it like so:\\[ (2 * (2 + 1 + 0 + 1) * 1) + 3 + 2. \\] The brackets are only used to group multiplications and additions together. This means that you can remove all the operators, as long as you remember that addition is used for numbers outside any parentheses! A bracket sequence can then be shortened to\\[ (\\; 2 \\; ( \\; 2 \\; 1 \\; 0 \\; 1 \\; ) \\; 1 \\; ) \\; 3 \\; 2. \\] That is much better, because it saves on writing all those operators. Reading bracket sequences is easy, too. Suppose you have the following bracket sequence\\[ 5 \\; 2 \\; (\\; 3 \\; 1 \\; (\\; 2 \\; 2 \\; ) \\; ( \\; 3 \\; 3 \\; ) \\; 1 \\; ). \\] You start with addition, so this is the same as the following:\\[ 5 + 2 + (\\; 3 \\; 1 \\; (\\; 2 \\; 2 \\; ) \\; ( \\; 3 \\; 3 \\; ) \\; 1 \\; ). \\] You know the parentheses group a multiplication, so this is equal to\\[ 5 + 2 + (3 * 1 * (\\; 2 \\; 2 \\; ) * ( \\; 3 \\; 3 \\; ) * 1). \\] Then there is another level of parentheses: that groups an operation within a multiplication, so the operation must be addition.\\[ 5 + 2 + (3 * 1 * (2 + 2 ) * (3 + 3) * 1 ) = 5 + 2 + (3 * 1 * 4 * 6 * 1) = 5+2 + 72 = 79. \\] Since bracket sequences are so much easier than normal expressions with operators, it should be easy to evaluate some big ones. We will even allow you to write a program to do it for you. Note that (\\; ) is not a valid bracket sequence, nor a subsequence of any valid bracket sequence. Input One line containing a single integer 1<= n<= 3* 10^5. One line consisting of n tokens, each being either (, ), or an integer $0<= x < 10^9+7$. It is guaranteed that the tokens form a bracket sequence. Output Output the value of the given bracket sequence. Since this may be very large, you should print it modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/bracketsequence/file/statement/en/img-0001.jpg\" alt=\"/problems/bracketsequence/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Two great friends, Eddie John and Kris Cross, are attendingthe Brackets Are Perfection Conference. They wholeheartedlyagree with the main message of the conference and they aredelighted with all the new things they learn aboutbrackets.</p><p>One of these things is a <em>bracket sequence</em>. If youwant to do a computation with <span class=\"tex2jax_process\">$+$</span> and <span class=\"tex2jax_process\">$\\times $</span>, you usually write it likeso:</p><span class=\"tex2jax_process\">\\[ (2 \\times (2 + 1 + 0 +1) \\times 1) + 3 + 2. \\]</span><p>The brackets are only used to group multiplications andadditions together. This means that you can remove all theoperators, as long as you remember that addition is used fornumbers outside any parentheses! A <em>bracket sequence</em>can then be shortened to</p><span class=\"tex2jax_process\">\\[(\\; 2 \\; ( \\; 2 \\; 1 \\; 0 \\; 1 \\; ) \\; 1 \\; ) \\; 3 \\; 2.\\]</span><p>That is much better, because it saves on writing all thoseoperators. Reading bracket sequences is easy, too. Suppose youhave the following bracket sequence</p><span class=\"tex2jax_process\">\\[ 5 \\; 2 \\; (\\; 3 \\; 1 \\; (\\; 2 \\; 2 \\; ) \\;( \\; 3 \\; 3 \\; ) \\; 1 \\; ). \\]</span><p>You start with addition, so this is the same as thefollowing:</p><span class=\"tex2jax_process\">\\[ 5 + 2 + (\\; 3 \\;1 \\; (\\; 2 \\; 2 \\; ) \\; ( \\; 3 \\; 3 \\; ) \\; 1 \\; ). \\]</span><p>You know the parentheses group a multiplication, so this isequal to</p><span class=\"tex2jax_process\">\\[ 5 + 2 + (3 \\times1 \\times (\\; 2 \\; 2 \\; ) \\times ( \\; 3 \\; 3 \\; ) \\times 1).\\]</span><p>Then there is another level of parentheses: that groups anoperation within a multiplication, so the operation must beaddition.</p><span class=\"tex2jax_process\">\\[ 5 + 2 + (3 \\times1 \\times (2 + 2 ) \\times (3 + 3) \\times 1 ) = 5 + 2 + (3 \\times1 \\times 4 \\times 6 \\times 1) = 5+2 + 72 = 79. \\]</span><p>Since bracket sequences are so much easier than normalexpressions with operators, it should be easy to evaluate somebig ones. We will even allow you to write a program to do itfor you.</p><p>Note that <span class=\"tex2jax_process\">$(\\; )$</span> isnot a valid bracket sequence, nor a subsequence of any validbracket sequence.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing a single integer <span class=\"tex2jax_process\">$1\\leq n\\leq 3\\cdot 10^5$</span>.</p></li><li><p>One line consisting of <span class=\"tex2jax_process\">$n$</span> tokens, each being either<tt class=\"ttfamily\">(</tt>, <tt class=\"ttfamily\">)</tt>,or an integer <span class=\"tex2jax_process\">$0\\leq x &lt;10^9+7$</span>. It is guaranteed that the tokens form abracket sequence.</p></li></ul><h2>Output</h2><p>Output the value of the given bracket sequence. Since thismay be very large, you should print it modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing a single integer <span class=\"tex2jax_process\">$1\\leq n\\leq 3\\cdot 10^5$</span>.</p></li><li><p>One line consisting of <span class=\"tex2jax_process\">$n$</span> tokens, each being either<tt class=\"ttfamily\">(</tt>, <tt class=\"ttfamily\">)</tt>,or an integer <span class=\"tex2jax_process\">$0\\leq x &lt;10^9+7$</span>. It is guaranteed that the tokens form abracket sequence.</p></li></ul>",
+    "text": "One line containing a single integer 1<= n<= 3* 10^5. One line consisting of n tokens, each being either (, ), or an integer $0<= x < 10^9+7$. It is guaranteed that the tokens form a bracket sequence."
+  },
+  "OutputSection": {
+    "html": "<p>Output the value of the given bracket sequence. Since thismay be very large, you should print it modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Output the value of the given bracket sequence. Since this may be very large, you should print it modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n2 3",
+      "output": "5"
+    },
+    {
+      "input": "8\n( 2 ( 2 1 ) ) 3",
+      "output": "9"
+    },
+    {
+      "input": "4\n( 12 3 )",
+      "output": "36"
+    },
+    {
+      "input": "6\n( 2 ) ( 3 )",
+      "output": "5"
+    },
+    {
+      "input": "6\n( ( 2 3 ) )",
+      "output": "5"
+    },
+    {
+      "input": "11\n1 ( 0 ( 583920 ( 2839 82 ) ) )",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Timon Knigge"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "176",
+    "fullSolves": "295",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

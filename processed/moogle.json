@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/moogle",
+  "ProblemTitle": "Moogle",
+  "ProblemSlug": "moogle",
+  "ProblemDescription": "You got the original idea of making map software, called Moogle Maps, for the new cool Maple mPhone. It will even be capable of indicating the location of a house address like “Main Street 13”. However, since the mPhone has limited storage capacity, you need to reduce the data amount. You don’t want to store the exact location of every single house number. Instead only a subset of the house numbers will be stored exactly, and the others will be linearly interpolated. So you want to select house numbers that will minimise the average interpolation error, given how many house locations you have capacity to store. We view the street as a straight line, and you will always store the first and the last house location. Given that you’ve stored the locations x_{i} and x_{j} for the houses with numbers i and j respectively, but no other house in between, the interpolated value for a house with number k with i < k < j is $x_{i} + (x_{j}-x_{i}) * \\frac{k-i}{j-i}$. Input The first line of input gives a single integer, 1 \\le t \\le 10, the number of test cases. For each test case, there are two lines. The first contains 2 <= h <= 200 and 2 <= c <= h, where h is the number of houses in the street and c is the number of house locations that can be stored. The second contains h integers in non-decreasing order giving the locations of the h houses. Each location is in the interval [0, 10^6]. There may be more than one house on the same location. Output For each test case, output the average interpolation error over all the h houses for the optimal selection of exactly c house locations to store. The output should be given with an absolute or relative error of at most 10^{-4}.",
+  "ProblemDescriptionHtml": "<p>You got the original idea of making map software, calledMoogle Maps, for the new cool Maple mPhone. It will even becapable of indicating the location of a house address like“Main Street 13”. However, since the mPhone has limited storagecapacity, you need to reduce the data amount. You don’t want tostore the exact location of every single house number. Insteadonly a subset of the house numbers will be stored exactly, andthe others will be linearly interpolated. So you want to selecthouse numbers that will minimise the average interpolationerror, given how many house locations you have capacity tostore. We view the street as a straight line, and you willalways store the first and the last house location.</p><p>Given that you’ve stored the locations <span class=\"tex2jax_process\">$x_{i}$</span> and <span class=\"tex2jax_process\">$x_{j}$</span> for the houses with numbers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> respectively, but no other housein between, the interpolated value for a house with number<span class=\"tex2jax_process\">$k$</span> with <span class=\"tex2jax_process\">$i &lt; k &lt; j$</span> is <span class=\"tex2jax_process\">$x_{i} + (x_{j}-x_{i}) \\cdot\\frac{k-i}{j-i}$</span>.</p><h2>Input</h2><p>The first line of input gives a single integer, <span class=\"tex2jax_process\">$1 \\le t \\le 10$</span>, the number of testcases.</p><p>For each test case, there are two lines. The first contains<span class=\"tex2jax_process\">$2 \\leq h \\leq 200$</span> and<span class=\"tex2jax_process\">$2 \\leq c \\leq h$</span>, where<span class=\"tex2jax_process\">$h$</span> is the number ofhouses in the street and <span class=\"tex2jax_process\">$c$</span> is the number of house locationsthat can be stored. The second contains <span class=\"tex2jax_process\">$h$</span> integers in non-decreasing ordergiving the locations of the <span class=\"tex2jax_process\">$h$</span> houses. Each location is in theinterval <span class=\"tex2jax_process\">$[0, 10^6]$</span>.There may be more than one house on the same location.</p><h2>Output</h2><p>For each test case, output the average interpolation errorover all the <span class=\"tex2jax_process\">$h$</span> housesfor the optimal selection of exactly <span class=\"tex2jax_process\">$c$</span> house locations to store. Theoutput should be given with an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input gives a single integer, <span class=\"tex2jax_process\">$1 \\le t \\le 10$</span>, the number of testcases.</p><p>For each test case, there are two lines. The first contains<span class=\"tex2jax_process\">$2 \\leq h \\leq 200$</span> and<span class=\"tex2jax_process\">$2 \\leq c \\leq h$</span>, where<span class=\"tex2jax_process\">$h$</span> is the number ofhouses in the street and <span class=\"tex2jax_process\">$c$</span> is the number of house locationsthat can be stored. The second contains <span class=\"tex2jax_process\">$h$</span> integers in non-decreasing ordergiving the locations of the <span class=\"tex2jax_process\">$h$</span> houses. Each location is in theinterval <span class=\"tex2jax_process\">$[0, 10^6]$</span>.There may be more than one house on the same location.</p>",
+    "text": "The first line of input gives a single integer, 1 \\le t \\le 10, the number of test cases. For each test case, there are two lines. The first contains 2 <= h <= 200 and 2 <= c <= h, where h is the number of houses in the street and c is the number of house locations that can be stored. The second contains h integers in non-decreasing order giving the locations of the h houses. Each location is in the interval [0, 10^6]. There may be more than one house on the same location."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output the average interpolation errorover all the <span class=\"tex2jax_process\">$h$</span> housesfor the optimal selection of exactly <span class=\"tex2jax_process\">$c$</span> house locations to store. Theoutput should be given with an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+    "text": "For each test case, output the average interpolation error over all the h houses for the optimal selection of exactly c house locations to store. The output should be given with an absolute or relative error of at most 10^{-4}."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4 3\n0 9 20 40\n10 4\n0 10 19 30 40 90 140 190 202 210",
+      "output": "0.2500\n0.3000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Øyvind Grotmol"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2007",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "516",
+    "fullSolves": "105",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

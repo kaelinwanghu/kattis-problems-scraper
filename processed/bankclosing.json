@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/bankclosing",
+  "ProblemTitle": "Bank Closing",
+  "ProblemSlug": "bankclosing",
+  "ProblemDescription": "The bank you work at had way too many customers today to keep the queues in check, so now there are lots of people standing in queues. In fact n people are standing around queued up to talk to one of k tellers, so they stand in one of k separate queues. It is time for a lunch break, so there will only be one queue open while most of the tellers are on lunch break. To prevent angry customers and total anarchy, you have to merge the queues sensibly. You can ask people when they started waiting and know they will not lie. Who would even do such a foul thing? The new queue should be in increasing order of arrival time, just like the current queues are all individually in increasing order of arrival time. Can you get this done? You know when each person at the front of a queue arrived. So your only operation is to pick who should join the new queue and then ask the person behind them when they arrived. If there is a tie between people, any way of resolving the tie will be accepted. Interactivity This is an interactive problem. Your solution will be tested against an interactive judge which reads the output of your solution and prints the input your solution receives. This interaction follows certain rules: First your program should read a line containing two integers separated by a space, n and k. The value n denotes the number of customers and k the number of queues. The values satisfy $n <= 100\\, 000 and 2 <= k <= n$. Next your program should read k integers t_1, t_2, \\dots , t_k on a single line separated by spaces. The value t_i denotes how many seconds after the bank opening the person at the front of queue number i arrived. These values are all non-negative and at most 10^9. Then while there are customers left to put in the new queue the following is repeated. Your program should print the index of the queue where you want to let the front person join the new queue. The first queue is index 1 and the last index k. Then you should read one line. If this queue is now empty this line will say DONE. Otherwise this line will contain a single integer T, the time the person who is now at the front arrived. This value will be non-negative and at most 10^9, and will also be at least the value of the person who was at the front of the queue before them, if any. Once every person has joined the new queue, your program should print DONE and then exit. Make sure to flush after each line, for example using print(..., flush=True) in Python, cout << ... << endl; in C++, System.out.flush(); in Java. 7 3 5 2 3 2 6 3 3 3 5 1 DONE 3 DONE 2 20 2 DONE DONE",
+  "ProblemDescriptionHtml": "<p>The bank you work at had way too many customers today tokeep the queues in check, so now there are lots of peoplestanding in queues. In fact <span class=\"tex2jax_process\">$n$</span> people are standing around queuedup to talk to one of <span class=\"tex2jax_process\">$k$</span>tellers, so they stand in one of <span class=\"tex2jax_process\">$k$</span> separate queues.</p><p>It is time for a lunch break, so there will only be onequeue open while most of the tellers are on lunch break. Toprevent angry customers and total anarchy, you have to mergethe queues sensibly. You can ask people when they startedwaiting and know they will not lie. Who would even do such afoul thing?</p><p>The new queue should be in increasing order of arrival time,just like the current queues are all individually in increasingorder of arrival time. Can you get this done?</p><p>You know when each person at the front of a queue arrived.So your only operation is to pick who should join the new queueand then ask the person behind them when they arrived.</p><p>If there is a tie between people, any way of resolving thetie will be accepted.</p><h2>Interactivity</h2><p>This is an interactive problem. Your solution will be testedagainst an interactive judge which reads the output of yoursolution and prints the input your solution receives. Thisinteraction follows certain rules:</p><p>First your program should read a line containing twointegers separated by a space, <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span>. The value <span class=\"tex2jax_process\">$n$</span> denotes the number of customersand <span class=\"tex2jax_process\">$k$</span> the number ofqueues. The values satisfy <span class=\"tex2jax_process\">$n\\leq 100\\, 000$</span> and <span class=\"tex2jax_process\">$2\\leq k \\leq n$</span>.</p><p>Next your program should read <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$t_1, t_2, \\dots , t_k$</span> on a singleline separated by spaces. The value <span class=\"tex2jax_process\">$t_i$</span> denotes how many seconds afterthe bank opening the person at the front of queue number<span class=\"tex2jax_process\">$i$</span> arrived. These valuesare all non-negative and at most <span class=\"tex2jax_process\">$10^9$</span>.</p><p>Then while there are customers left to put in the new queuethe following is repeated.</p><p>Your program should print the index of the queue where youwant to let the front person join the new queue. The firstqueue is index <span class=\"tex2jax_process\">$1$</span> and thelast index <span class=\"tex2jax_process\">$k$</span>. Then youshould read one line. If this queue is now empty this line willsay <tt class=\"ttfamily\">DONE</tt>. Otherwise this line willcontain a single integer <span class=\"tex2jax_process\">$T$</span>, the time the person who is now atthe front arrived. This value will be non-negative and at most<span class=\"tex2jax_process\">$10^9$</span>, and will also beat least the value of the person who was at the front of thequeue before them, if any.</p><p>Once every person has joined the new queue, your programshould print <tt class=\"ttfamily\">DONE</tt> and then exit.</p><p>Make sure to <tt class=\"ttfamily\">flush</tt> after eachline, for example using</p><ul class=\"itemize\"><li><p><tt>print(..., flush=True)</tt> in Python,</p></li><li><p><tt>cout &lt;&lt; ... &lt;&lt; endl;</tt> in C++,</p></li><li><p><tt>System.out.flush();</tt> in Java.</p></li></ul><div class=\"sampleinteractionread\"><pre>7 35 2 3</pre></div><div class=\"sampleinteractionwrite\"><pre>2</pre></div><div class=\"sampleinteractionread\"><pre>6</pre></div><div class=\"sampleinteractionwrite\"><pre>3</pre></div><div class=\"sampleinteractionread\"><pre>3</pre></div><div class=\"sampleinteractionwrite\"><pre>3</pre></div><div class=\"sampleinteractionread\"><pre>5</pre></div><div class=\"sampleinteractionwrite\"><pre>1</pre></div><div class=\"sampleinteractionread\"><pre>DONE</pre></div><div class=\"sampleinteractionwrite\"><pre>3</pre></div><div class=\"sampleinteractionread\"><pre>DONE</pre></div><div class=\"sampleinteractionwrite\"><pre>2</pre></div><div class=\"sampleinteractionread\"><pre>20</pre></div><div class=\"sampleinteractionwrite\"><pre>2</pre></div><div class=\"sampleinteractionread\"><pre>DONE</pre></div><div class=\"sampleinteractionwrite\"><pre>DONE</pre></div>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Atli Fannar Franklín",
+      "Arnar Bjarni Arnarson",
+      "Magnús Már Halldórsson"
+    ],
+    "source": "T-301-REIR Algorithms",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.44",
+    "shortest": "158",
+    "fullSolves": "41",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

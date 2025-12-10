@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/podnizovi",
+  "ProblemTitle": "Podnizovi",
+  "ProblemSlug": "podnizovi",
+  "ProblemDescription": "You are given an array of integers of length N. Let s_1, s_2, \\ldots , s_ q be the lexicographically sorted array of all its non-empty subsequences. A subsequence of the array is an array obtained by removing zero or more elements from the initial array. Notice that some subsequences can be equal and that it holds q = 2^ N - 1. An array A is lexicographically smaller than array B if A_ i < B_ i where i is the first position at which the arrays differ, or if A is a strict prefix of array B. Let us define the hash of an array that consists of values v_1, v_2, \\ldots , v_ p as:\\[ h(s) = (v_1 * B^{p-1} + v_2 * B^{p-2} + \\ldots + v_{p-1} * B + v_ p ) \\bmod M \\] where B, M are given integers. Calculate $h(s_1) h(s_2), \\ldots , h(s_ K) for a given K$. Input The first line contains integers N, K, B, M ($1 <= N <= 100\\, 000, 1 <= K <= 100\\, 000, 1 <= B, M <= 1\\, 000\\, 000$). The second line contains integers $a_1, a_2, a_3, \\ldots , a_ N (1 <= a_ i <= 100\\, 000$). In all test cases, it will hold K <= 2^ N - 1. Output Output K lines, the j-th line containing h(s_ j).",
+  "ProblemDescriptionHtml": "<p>You are given an array of integers of length <span class=\"tex2jax_process\">$N$</span>. Let <span class=\"tex2jax_process\">$s_1, s_2, \\ldots , s_ q$</span> be thelexicographically sorted array of all its non-emptysubsequences. A subsequence of the array is an array obtainedby removing zero or more elements from the initial array.Notice that some subsequences can be equal and that it holds<span class=\"tex2jax_process\">$q = 2^ N - 1$</span>.</p><p>An array <span class=\"tex2jax_process\">$A$</span> islexicographically smaller than array <span class=\"tex2jax_process\">$B$</span> if <span class=\"tex2jax_process\">$A_ i &lt; B_ i$</span> where <span class=\"tex2jax_process\">$i$</span> is the first position at which thearrays differ, or if <span class=\"tex2jax_process\">$A$</span>is a strict prefix of array <span class=\"tex2jax_process\">$B$</span>.</p><p>Let us define the hash of an array that consists of values<span class=\"tex2jax_process\">$v_1, v_2, \\ldots , v_ p$</span>as:</p><span class=\"tex2jax_process\">\\[ h(s) = (v_1 \\cdotB^{p-1} + v_2 \\cdot B^{p-2} + \\ldots + v_{p-1} \\cdot B + v_ p )\\bmod M \\]</span><p>where <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$M$</span> are given integers.</p><p>Calculate <span class=\"tex2jax_process\">$h(s_1) h(s_2),\\ldots , h(s_ K)$</span> for a given <span class=\"tex2jax_process\">$K$</span>.</p><h2>Input</h2><p>The first line contains integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$K$</span>, <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq K \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq B, M \\leq 1\\, 000\\, 000$</span>). The second line containsintegers <span class=\"tex2jax_process\">$a_1, a_2, a_3, \\ldots ,a_ N$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq100\\, 000$</span>). In all test cases, it will hold<span class=\"tex2jax_process\">$K \\leq 2^ N - 1$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$K$</span> lines, the<span class=\"tex2jax_process\">$j$</span>-th line containing<span class=\"tex2jax_process\">$h(s_ j)$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$K$</span>, <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq K \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq B, M \\leq 1\\, 000\\, 000$</span>). The second line containsintegers <span class=\"tex2jax_process\">$a_1, a_2, a_3, \\ldots ,a_ N$</span> (<span class=\"tex2jax_process\">$1 \\leq a_ i \\leq100\\, 000$</span>). In all test cases, it will hold<span class=\"tex2jax_process\">$K \\leq 2^ N - 1$</span>.</p>",
+    "text": "The first line contains integers N, K, B, M ($1 <= N <= 100\\, 000, 1 <= K <= 100\\, 000, 1 <= B, M <= 1\\, 000\\, 000$). The second line contains integers $a_1, a_2, a_3, \\ldots , a_ N (1 <= a_ i <= 100\\, 000$). In all test cases, it will hold K <= 2^ N - 1."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$K$</span> lines, the<span class=\"tex2jax_process\">$j$</span>-th line containing<span class=\"tex2jax_process\">$h(s_ j)$</span>.</p>",
+    "text": "Output K lines, the j-th line containing h(s_ j)."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3 1 5\n1 2",
+      "output": "1\n3\n2"
+    },
+    {
+      "input": "3 4 2 3\n1 3 1",
+      "output": "1\n1\n0\n2"
+    },
+    {
+      "input": "5 6 23 1000\n1 2 4 2 3",
+      "output": "1\n25\n25\n577\n274\n578"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mislav Balunović"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #5",
+    "fastest": "0.04",
+    "shortest": "980",
+    "fullSolves": "10",
+    "ratio": "42%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

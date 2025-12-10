@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/strangelightswitches",
+  "ProblemTitle": "Strange Light Switches",
+  "ProblemSlug": "strangelightswitches",
+  "ProblemDescription": "You are the best electrician around and are now working on understanding the wiring in a customer’s house. But you aren’t able tomake heads or tails of it, or even turn them all off! You really want to turn them off so you can start rewiring the place. All lights in the customer’s house are arranged in a circle. After working on it for a while, you notice a pattern; whenever you flip a switch, the light may or may not change its on/off status - it depends on it’s direct neighbours. That is, whenever the two neighbours of a light are in different on/off states, the switched light turns on (or reamins on if it was already on), and when the two neighbours are both on or both off, the switched light turns off (or remains off if it was already off). You recall is exactly the exclusive or (XOR) function. Looking for a programmatic solution, you first represent the light switches as a binary string a of length N where each digit corresponds to a light. A 1 at index i means light i is initially on and a 0 at index i means light i is initially off. Now, you can characterize the switching behavior with performing the following operation on the string. For any index 0 <= i < N, when you flip switch i the following update occurs:\\[ a[i] = a[i - 1] \\texttt{ XOR } a[i + 1] \\] Here, the indexing is “wrap-around”, i.e. for i = 0 we have that a[i-1] really means a[N-1] and for i = N-1 we have that a[i+1] really means a[0]. Your task is to write a program to determine if you can zero the string or not, and report the steps of a solution it is possible. Input The first line of input contains the integer N ($3 <= N <= 10^3$), the number of lights in the house. The following line consists of a string of N binary digits the initial on/off state of all the lights. A 1 denotes the light being on, and a 0 denotes the light being off. At least one light will initially be on. Output If it is possible to turn off all lights, you should output two lines. The first contains a single integer M (at most 3 * N) indicating the number of steps in your solution. The second contains the space-separated indices $b_1, b_2, \\ldots , b_M$ of the sequence of switches you flip. It must be that 0 <= b_i <= N-1 for each index b_i you output. This means you first flip b_1, then b_2, then b_3, etc to turn off all lights. You are guaranteed that if there is a solution, there is one that uses at most 3 * N steps. If there are multiple solutions, you may output any. If it is not possible to turn off all lights, you should output just a single line containing the integer -1.",
+  "ProblemDescriptionHtml": "<p>You are the best electrician around and are now working onunderstanding the wiring in a customer’s house. But you aren’table tomake heads or tails of it, or even turn them all off!You really want to turn them off so you can start rewiring theplace.</p><p>All lights in the customer’s house are arranged in a circle.After working on it for a while, you notice a pattern; wheneveryou flip a switch, the light may or may not change its on/offstatus - it depends on it’s direct neighbours. That is,whenever the two neighbours of a light are in different on/offstates, the switched light turns on (or reamins on if it wasalready on), and when the two neighbours are both on or bothoff, the switched light turns off (or remains off if it wasalready off). You recall is exactly the exclusive or(<tt class=\"ttfamily\">XOR</tt>) function.</p><p>Looking for a programmatic solution, you first represent thelight switches as a binary string <span class=\"tex2jax_process\">$a$</span> of length <span class=\"tex2jax_process\">$N$</span> where each digit corresponds to alight. A <tt class=\"ttfamily\">1</tt> at index <span class=\"tex2jax_process\">$i$</span> means light <span class=\"tex2jax_process\">$i$</span> is initially on and a <tt class=\"ttfamily\">0</tt> at index <span class=\"tex2jax_process\">$i$</span> means light <span class=\"tex2jax_process\">$i$</span> is initially off. Now, you cancharacterize the switching behavior with performing thefollowing operation on the string. For any index <span class=\"tex2jax_process\">$0 \\leq i &lt; N$</span>, when you flipswitch <span class=\"tex2jax_process\">$i$</span> the followingupdate occurs:</p><span class=\"tex2jax_process\">\\[ a[i] = a[i -1] \\texttt{ XOR } a[i + 1] \\]</span><p>Here, the indexing is “wrap-around”, i.e. for <span class=\"tex2jax_process\">$i = 0$</span> we have that <span class=\"tex2jax_process\">$a[i-1]$</span> really means <span class=\"tex2jax_process\">$a[N-1]$</span> and for <span class=\"tex2jax_process\">$i = N-1$</span> we have that <span class=\"tex2jax_process\">$a[i+1]$</span> really means <span class=\"tex2jax_process\">$a[0]$</span>.</p><p>Your task is to write a program to determine if you can zerothe string or not, and report the steps of a solution it ispossible.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 10^3$</span>), the number of lights in the house.The following line consists of a string of <span class=\"tex2jax_process\">$N$</span> binary digits the initial on/offstate of all the lights. A <tt class=\"ttfamily\">1</tt> denotesthe light being on, and a <tt class=\"ttfamily\">0</tt> denotesthe light being off. At least one light will initially beon.</p><h2>Output</h2><p>If it is possible to turn off all lights, you should outputtwo lines. The first contains a single integer <span class=\"tex2jax_process\">$M$</span> (at most <span class=\"tex2jax_process\">$3 \\cdot N$</span>) indicating the number ofsteps in your solution. The second contains the space-separatedindices <span class=\"tex2jax_process\">$b_1, b_2, \\ldots ,b_M$</span> of the sequence of switches you flip. It must bethat <span class=\"tex2jax_process\">$0 \\leq b_i \\leq N-1$</span>for each index <span class=\"tex2jax_process\">$b_i$</span> yououtput. This means you first flip <span class=\"tex2jax_process\">$b_1$</span>, then <span class=\"tex2jax_process\">$b_2$</span>, then <span class=\"tex2jax_process\">$b_3$</span>, etc to turn off all lights. Youare guaranteed that if there is a solution, there is one thatuses at most <span class=\"tex2jax_process\">$3 \\cdot N$</span>steps. If there are multiple solutions, you may output any.</p><p>If it is not possible to turn off all lights, you shouldoutput just a single line containing the integer <span class=\"tex2jax_process\">$-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 10^3$</span>), the number of lights in the house.The following line consists of a string of <span class=\"tex2jax_process\">$N$</span> binary digits the initial on/offstate of all the lights. A <tt class=\"ttfamily\">1</tt> denotesthe light being on, and a <tt class=\"ttfamily\">0</tt> denotesthe light being off. At least one light will initially beon.</p>",
+    "text": "The first line of input contains the integer N ($3 <= N <= 10^3$), the number of lights in the house. The following line consists of a string of N binary digits the initial on/off state of all the lights. A 1 denotes the light being on, and a 0 denotes the light being off. At least one light will initially be on."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to turn off all lights, you should outputtwo lines. The first contains a single integer <span class=\"tex2jax_process\">$M$</span> (at most <span class=\"tex2jax_process\">$3 \\cdot N$</span>) indicating the number ofsteps in your solution. The second contains the space-separatedindices <span class=\"tex2jax_process\">$b_1, b_2, \\ldots ,b_M$</span> of the sequence of switches you flip. It must bethat <span class=\"tex2jax_process\">$0 \\leq b_i \\leq N-1$</span>for each index <span class=\"tex2jax_process\">$b_i$</span> yououtput. This means you first flip <span class=\"tex2jax_process\">$b_1$</span>, then <span class=\"tex2jax_process\">$b_2$</span>, then <span class=\"tex2jax_process\">$b_3$</span>, etc to turn off all lights. Youare guaranteed that if there is a solution, there is one thatuses at most <span class=\"tex2jax_process\">$3 \\cdot N$</span>steps. If there are multiple solutions, you may output any.</p><p>If it is not possible to turn off all lights, you shouldoutput just a single line containing the integer <span class=\"tex2jax_process\">$-1$</span>.</p>",
+    "text": "If it is possible to turn off all lights, you should output two lines. The first contains a single integer M (at most 3 * N) indicating the number of steps in your solution. The second contains the space-separated indices $b_1, b_2, \\ldots , b_M$ of the sequence of switches you flip. It must be that 0 <= b_i <= N-1 for each index b_i you output. This means you first flip b_1, then b_2, then b_3, etc to turn off all lights. You are guaranteed that if there is a solution, there is one that uses at most 3 * N steps. If there are multiple solutions, you may output any. If it is not possible to turn off all lights, you should output just a single line containing the integer -1."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n010101",
+      "output": "3\n1\n3\n5"
+    },
+    {
+      "input": "5\n11011",
+      "output": "6\n4\n3\n4\n0\n4\n1"
+    },
+    {
+      "input": "3\n111",
+      "output": "-1"
+    },
+    {
+      "input": "6\n101101",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Noah Gergel"
+    ],
+    "source": "University of Alberta Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "676",
+    "fullSolves": "30",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

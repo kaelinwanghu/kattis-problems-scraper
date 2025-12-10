@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/estimatedendowmentelderliness",
+  "ProblemTitle": "Estimated Endowment Elderliness",
+  "ProblemSlug": "estimatedendowmentelderliness",
+  "ProblemDescription": "After certain customer laws went into effect, all banks in Norway are now required to send you a transparent report on your fund accounts and the costs associated with them. Claudia was rather surprised when she got a letter from Euler Bank, telling her about a fund account named “For Dog” she didn’t know she had! After some digging around, she found out her grandparents put a lump sum into a fund in her name a long time ago. When Claudia was young, she really wanted a dog, and her grandparent thought it made sense to save up some money in a fund until she could take care of one herself. However, the age of the fund account is not present in the account report, and her grandparents don’t remember exactly when they bought the fund shares. The fund is one of the weirder ones over at Euler Bank: Its price is always monotonically increasing or decreasing during a month! Because her grandparent put in a lump sum and the capital has been in the same fund since it was bought, Claudia figures she can compute which month they bought the fund shares. Euler Bank provides monthly rate of returns for all their funds, dating back to the fund’s inception. A monthly rate of return r_ i is defined as\\begin{align*} r_ i & = \\cfrac {C_ i - C_{i-1}}{C_{i-1}} \\\\ C_ i & = \\text {closing price on last day of month } i \\end{align*} For example, if $r_ i = 1.23\\% for February, then if Claudia had 100.00$ NOK in the fund at the end of January, she would’ve had 101.23 NOK at the end of February. And if r_ i = -2.34\\% , she would’ve had 97.66 NOK instead. The fund report tells Claudia, among other things, the total rate of return R_ N for her fund shares. Can you help Claudia figure out how long ago the fund shares were bought? Input The first line contains an integer N and a percentage R_{N}, representing the number of complete months the fund has been available, and the total rate of return of the initial lump sum at the end of last month. Then follows one line with N percentages r_ i, separated by a single whitespace. r_1 is the fund’s first monthly return and r_{N} is the monthly rate of return for the last month. Percentages are written as a real number followed by a percentage sign. Output Output the number of years and months since the initial deposit in the format “x year[s] and y month[s] ago” (without the quotation marks). If there are multiple possible answers, output the answer the furthest back in time. If there are none, output “something fishy is going on” (without the quotation marks). Limits $0 < N < 250$ Percentages in the input will have exactly 2 digits after the decimal point $-50.00\\% < r_{i} < 100.00\\% $ $-100.00\\% < R_{N} < 1\\, 000.00\\% $ The total rate of return for the fund account is never in the interval $[-0.01\\% , 0.01\\% ]$ at the end of a month",
+  "ProblemDescriptionHtml": "<p>After certain customer laws went into effect, all banks inNorway are now required to send you a transparent report onyour fund accounts and the costs associated with them. Claudiawas rather surprised when she got a letter from Euler Bank,telling her about a fund account named “For Dog” she didn’tknow she had!</p><p>After some digging around, she found out her grandparentsput a lump sum into a fund in her name a long time ago. WhenClaudia was young, she really wanted a dog, and her grandparentthought it made sense to save up some money in a fund until shecould take care of one herself. However, the age of the fundaccount is not present in the account report, and hergrandparents don’t remember exactly when they bought the fundshares.</p><p>The fund is one of the weirder ones over at Euler Bank: Itsprice is always monotonically increasing or decreasing during amonth! Because her grandparent put in a lump sum and thecapital has been in the same fund since it was bought, Claudiafigures she can compute which month they bought the fundshares.</p><p>Euler Bank provides monthly rate of returns for all theirfunds, dating back to the fund’s inception. A monthly rate ofreturn <span class=\"tex2jax_process\">$r_ i$</span> is definedas</p><span class=\"tex2jax_process\">\\begin{align*} r_ i &amp; =\\cfrac {C_ i - C_{i-1}}{C_{i-1}} \\\\ C_ i &amp; = \\text {closingprice on last day of month } i \\end{align*}</span><p>For example, if <span class=\"tex2jax_process\">$r_ i = 1.23\\%$</span> for February, then if Claudia had <span class=\"tex2jax_process\">$100.00$</span> NOK in the fund at the end ofJanuary, she would’ve had <span class=\"tex2jax_process\">$101.23$</span> NOK at the end of February.And if <span class=\"tex2jax_process\">$r_ i = -2.34\\% $</span>,she would’ve had <span class=\"tex2jax_process\">$97.66$</span>NOK instead.</p><p>The fund report tells Claudia, among other things, the totalrate of return <span class=\"tex2jax_process\">$R_ N$</span> forher fund shares. Can you help Claudia figure out how long agothe fund shares were bought?</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> and a percentage <span class=\"tex2jax_process\">$R_{N}$</span>, representing the number ofcomplete months the fund has been available, and the total rateof return of the initial lump sum at the end of last month.</p><p>Then follows one line with <span class=\"tex2jax_process\">$N$</span> percentages <span class=\"tex2jax_process\">$r_ i$</span>, separated by a singlewhitespace. <span class=\"tex2jax_process\">$r_1$</span> is thefund’s first monthly return and <span class=\"tex2jax_process\">$r_{N}$</span> is the monthly rate of returnfor the last month.</p><p>Percentages are written as a real number followed by apercentage sign.</p><h2>Output</h2><p>Output the number of years and months since the initialdeposit in the format “<tt class=\"ttfamily\">x year[s] and ymonth[s] ago</tt>” (without the quotation marks).</p><p>If there are multiple possible answers, output the answerthe furthest back in time. If there are none, output“<tt class=\"ttfamily\">something fishy is going on</tt>”(without the quotation marks).</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; N &lt;250$</span></p></li><li><p>Percentages in the input will have exactly 2 digitsafter the decimal point</p></li><li><p><span class=\"tex2jax_process\">$-50.00\\% &lt; r_{i} &lt;100.00\\% $</span></p></li><li><p><span class=\"tex2jax_process\">$-100.00\\% &lt; R_{N} &lt;1\\, 000.00\\% $</span></p></li><li><p>The total rate of return for the fund account is neverin the interval <span class=\"tex2jax_process\">$[-0.01\\% ,0.01\\% ]$</span> at the end of a month</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> and a percentage <span class=\"tex2jax_process\">$R_{N}$</span>, representing the number ofcomplete months the fund has been available, and the total rateof return of the initial lump sum at the end of last month.</p><p>Then follows one line with <span class=\"tex2jax_process\">$N$</span> percentages <span class=\"tex2jax_process\">$r_ i$</span>, separated by a singlewhitespace. <span class=\"tex2jax_process\">$r_1$</span> is thefund’s first monthly return and <span class=\"tex2jax_process\">$r_{N}$</span> is the monthly rate of returnfor the last month.</p><p>Percentages are written as a real number followed by apercentage sign.</p>",
+    "text": "The first line contains an integer N and a percentage R_{N}, representing the number of complete months the fund has been available, and the total rate of return of the initial lump sum at the end of last month. Then follows one line with N percentages r_ i, separated by a single whitespace. r_1 is the fund’s first monthly return and r_{N} is the monthly rate of return for the last month. Percentages are written as a real number followed by a percentage sign."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of years and months since the initialdeposit in the format “<tt class=\"ttfamily\">x year[s] and ymonth[s] ago</tt>” (without the quotation marks).</p><p>If there are multiple possible answers, output the answerthe furthest back in time. If there are none, output“<tt class=\"ttfamily\">something fishy is going on</tt>”(without the quotation marks).</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; N &lt;250$</span></p></li><li><p>Percentages in the input will have exactly 2 digitsafter the decimal point</p></li><li><p><span class=\"tex2jax_process\">$-50.00\\% &lt; r_{i} &lt;100.00\\% $</span></p></li><li><p><span class=\"tex2jax_process\">$-100.00\\% &lt; R_{N} &lt;1\\, 000.00\\% $</span></p></li><li><p>The total rate of return for the fund account is neverin the interval <span class=\"tex2jax_process\">$[-0.01\\% ,0.01\\% ]$</span> at the end of a month</p></li></ul>",
+    "text": "Output the number of years and months since the initial deposit in the format “x year[s] and y month[s] ago” (without the quotation marks). If there are multiple possible answers, output the answer the furthest back in time. If there are none, output “something fishy is going on” (without the quotation marks). Limits $0 < N < 250$ Percentages in the input will have exactly 2 digits after the decimal point $-50.00\\% < r_{i} < 100.00\\% $ $-100.00\\% < R_{N} < 1\\, 000.00\\% $ The total rate of return for the fund account is never in the interval $[-0.01\\% , 0.01\\% ]$ at the end of a month"
+  },
+  "SampleIO": [
+    {
+      "input": "2 10.00%\n0.00%\n20.00%",
+      "output": "0 years and 1 month ago"
+    },
+    {
+      "input": "5 9.60%\n1.41%\n1.62%\n0.69%\n2.72%\n3.14%",
+      "output": "0 years and 5 months ago"
+    },
+    {
+      "input": "6 -10.00%\n-20.00%\n20.00%\n-20.00%\n20.00%\n-20.00%\n20.00%",
+      "output": "0 years and 6 months ago"
+    },
+    {
+      "input": "1 999.99%\n3.00%",
+      "output": "something fishy is going on"
+    },
+    {
+      "input": "20 14.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%\n1.00%",
+      "output": "1 year and 2 months ago"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "486",
+    "fullSolves": "13",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

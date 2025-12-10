@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/floodit",
+  "ProblemTitle": "Flood-It",
+  "ProblemSlug": "floodit",
+  "ProblemDescription": "Flood-It is a popular one player game on many smart phones. The player is given an $n * n$ board of tiles where each tile is given one of 6 colours (numbered 1–6). Each tile is connected to up to 4 adjacent tiles in the North, South, East, and West directions. A tile is connected to the origin (the tile in the upper left corner) if it has the same colour as the origin and there is a path to the origin consisting only of tiles of this colour. A player makes a move by choosing one of the 6 colours. After the choice is made, all tiles that are connected to the origin are changed to the chosen colour. The game proceeds until all tiles have the same colour. The goal of the game is to change all the tiles to the same colour, preferably with the fewest number of moves possible. It has been proven that finding the optimal moves is a very hard problem. For this problem, you will simulate a very simple greedy strategy to see how well it works: for each move, choose the colour that will result in the largest number of tiles connected to the origin; if there is a tie, break ties by choosing the lowest numbered colour. To illustrate this, we look at the first test case in the sample input, the original board is: If we choose colour 3 for the first move, the result will be: where the tiles connected to the origin are shaded. In the next move, we choose colour 4 because we can increase the number of tiles connected to the origin by 5 tiles: Input The input consists of multiple test cases. The first line of input is a single integer, not more than 20, indicating the number of test cases to follow. Each case starts with a line containing the integer n (1 <= n <= 20). The next n lines each contains n characters, giving the initial colours of the $n * n$ board of tiles. Each colour is specified by a digit from 1 to 6. Output For each case, display two lines of output. The first line specifies the number of moves needed to change all the tiles to the same colour. The second line specifies 6 integers separated by a single space. The i-th integer gives the number of times colour i is chosen as a move in the game.",
+  "ProblemDescriptionHtml": "<p>Flood-It is a popular one player game on many smart phones.The player is given an <span class=\"tex2jax_process\">$n \\timesn$</span> board of tiles where each tile is given one of<span class=\"tex2jax_process\">$6$</span> colours (numbered<span class=\"tex2jax_process\">$1$</span>–<span class=\"tex2jax_process\">$6$</span>). Each tile is connected to up to<span class=\"tex2jax_process\">$4$</span> adjacent tiles in theNorth, South, East, and West directions. A tile is connected tothe origin (the tile in the upper left corner) if it has thesame colour as the origin and there is a path to the originconsisting only of tiles of this colour.</p><p>A player makes a move by choosing one of the <span class=\"tex2jax_process\">$6$</span> colours. After the choice is made,all tiles that are connected to the origin are changed to thechosen colour. The game proceeds until all tiles have the samecolour. The goal of the game is to change all the tiles to thesame colour, preferably with the fewest number of movespossible.</p><p>It has been proven that finding the optimal moves is a veryhard problem. For this problem, you will simulate a very simplegreedy strategy to see how well it works:</p><ol class=\"enumerate\"><li><p>for each move, choose the colour that will result in thelargest number of tiles connected to the origin;</p></li><li><p>if there is a tie, break ties by choosing the lowestnumbered colour.</p></li></ol><p>To illustrate this, we look at the first test case in thesample input, the original board is:</p><center><img src=\"/problems/floodit/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{fig1.pdf}\" style=\"width:20.00%\"></center><p>If we choose colour <span class=\"tex2jax_process\">$3$</span>for the first move, the result will be:</p><center><img src=\"/problems/floodit/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{fig2.pdf}\" style=\"width:20.00%\"></center><p>where the tiles connected to the origin are shaded. In thenext move, we choose colour <span class=\"tex2jax_process\">$4$</span> because we can increase the numberof tiles connected to the origin by <span class=\"tex2jax_process\">$5$</span> tiles:</p><center><img src=\"/problems/floodit/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=0.2\\textwidth ]{fig3.pdf}\" style=\"width:20.00%\"></center><h2>Input</h2><p>The input consists of multiple test cases. The first line ofinput is a single integer, not more than <span class=\"tex2jax_process\">$20$</span>, indicating the number of testcases to follow. Each case starts with a line containing theinteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>). The next<span class=\"tex2jax_process\">$n$</span> lines each contains<span class=\"tex2jax_process\">$n$</span> characters, giving theinitial colours of the <span class=\"tex2jax_process\">$n \\timesn$</span> board of tiles. Each colour is specified by a digitfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$6$</span>.</p><h2>Output</h2><p>For each case, display two lines of output. The first linespecifies the number of moves needed to change all the tiles tothe same colour. The second line specifies <span class=\"tex2jax_process\">$6$</span> integers separated by a singlespace. The <span class=\"tex2jax_process\">$i$</span>-th integergives the number of times colour <span class=\"tex2jax_process\">$i$</span> is chosen as a move in thegame.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of multiple test cases. The first line ofinput is a single integer, not more than <span class=\"tex2jax_process\">$20$</span>, indicating the number of testcases to follow. Each case starts with a line containing theinteger <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 20$</span>). The next<span class=\"tex2jax_process\">$n$</span> lines each contains<span class=\"tex2jax_process\">$n$</span> characters, giving theinitial colours of the <span class=\"tex2jax_process\">$n \\timesn$</span> board of tiles. Each colour is specified by a digitfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$6$</span>.</p>",
+    "text": "The input consists of multiple test cases. The first line of input is a single integer, not more than 20, indicating the number of test cases to follow. Each case starts with a line containing the integer n (1 <= n <= 20). The next n lines each contains n characters, giving the initial colours of the $n * n$ board of tiles. Each colour is specified by a digit from 1 to 6."
+  },
+  "OutputSection": {
+    "html": "<p>For each case, display two lines of output. The first linespecifies the number of moves needed to change all the tiles tothe same colour. The second line specifies <span class=\"tex2jax_process\">$6$</span> integers separated by a singlespace. The <span class=\"tex2jax_process\">$i$</span>-th integergives the number of times colour <span class=\"tex2jax_process\">$i$</span> is chosen as a move in thegame.</p>",
+    "text": "For each case, display two lines of output. The first line specifies the number of moves needed to change all the tiles to the same colour. The second line specifies 6 integers separated by a single space. The i-th integer gives the number of times colour i is chosen as a move in the game."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n6\n123423\n334521\n433123\n543621\n324343\n234156\n5\n12121\n21212\n12121\n21212\n12121\n5\n12345\n12345\n12345\n12345\n12345\n5\n11131\n12211\n31311\n21111\n11111",
+      "output": "12\n2 2 4 2 1 1\n8\n4 4 0 0 0 0\n4\n0 1 1 1 1 0\n4\n1 2 1 0 0 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "source": "Rocky Mountain Regional Contest (RMRC) 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1026",
+    "fullSolves": "286",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "381"
+    ]
+  }
+}

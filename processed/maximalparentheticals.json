@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/maximalparentheticals",
+  "ProblemTitle": "Maximal Parentheticals",
+  "ProblemSlug": "maximalparentheticals",
+  "ProblemDescription": "The Association for Curtailing Parentheses in Computations disbanded after last year’s schism regarding exponentiation. You are trying to archive and zombie-proof their documents, and have come across a series of arithmetic expressions. To make the expressions more impressive for the archive, you’ve decided to write valid parentheses into the expression to maximize what each expression evaluates to. Can you design a program to automate this task? You may not write any operators other than parentheses, but you can write as many parentheses as you want, provided that they follow the usual rules, i.e. every opening parenthesis must have a matching closing parenthesis, and everything in between the opening and closing parenthesis must form a valid arithmetic expression. Following mathematical conventions, two adjacent expressions without an operator in between represent an implicit multiplication, i.e. $xy = x * y. A +$ or a - at the beginning of an expression represents unary plus and minus, and the combinations (), +), and -) cannot appear in the parenthesized expression. Input Input consists of two lines. The first line contains a single integer $2 <= N <= 15$. The second line contains an arithmetic expression consisting of N integers each from 0 to 9 inclusive and interleaved with N-1 operators chosen from addition + and subtraction -, with a space separating each integer and operator. Output Output the largest possible integer (meaning closest to +\\infty ) obtainable by writing valid parentheses into the input expression. Explanation of samples In sample input 1, we can write parentheses to obtain the expression $(1+2)(+3) = (1+2) * 3 = 9$. In sample input 2, one possible way to obtain the maximal answer 8 results from writing parentheses as $2(-(0+2))(-2) = 2 * -2 * -2 = 8$.",
+  "ProblemDescriptionHtml": "<p>The Association for Curtailing Parentheses in Computationsdisbanded after last year’s schism regarding exponentiation.You are trying to archive and zombie-proof their documents, andhave come across a series of arithmetic expressions. To makethe expressions more impressive for the archive, you’ve decidedto write valid parentheses into the expression to maximize whateach expression evaluates to. Can you design a program toautomate this task?</p><p>You may not write any operators other than parentheses, butyou can write as many parentheses as you want, provided thatthey follow the usual rules, i.e. every opening parenthesismust have a matching closing parenthesis, and everything inbetween the opening and closing parenthesis must form a validarithmetic expression.</p><p>Following mathematical conventions, two adjacent expressionswithout an operator in between represent an implicitmultiplication, i.e. <span class=\"tex2jax_process\">$xy = x\\cdot y$</span>. A <span class=\"tex2jax_process\">$+$</span> ora <span class=\"tex2jax_process\">$-$</span> at the beginning ofan expression represents unary plus and minus, and thecombinations <span class=\"tex2jax_process\">$()$</span>,<span class=\"tex2jax_process\">$+)$</span>, and <span class=\"tex2jax_process\">$-)$</span> cannot appear in theparenthesized expression.</p><h2>Input</h2><p>Input consists of two lines. The first line contains asingle integer <span class=\"tex2jax_process\">$2 \\leq N \\leq15$</span>. The second line contains an arithmetic expressionconsisting of <span class=\"tex2jax_process\">$N$</span> integerseach from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$9$</span> inclusive andinterleaved with <span class=\"tex2jax_process\">$N-1$</span>operators chosen from addition <tt>+</tt> and subtraction<tt>-</tt>, with a space separating each integer andoperator.</p><h2>Output</h2><p>Output the largest possible integer (meaning closest to<span class=\"tex2jax_process\">$+\\infty $</span>) obtainable bywriting valid parentheses into the input expression.</p><h2>Explanation of samples</h2><p>In sample input 1, we can write parentheses to obtain theexpression <span class=\"tex2jax_process\">$(1+2)(+3) = (1+2)\\cdot 3 = 9$</span>. In sample input 2, one possible way toobtain the maximal answer <span class=\"tex2jax_process\">$8$</span> results from writing parenthesesas <span class=\"tex2jax_process\">$2(-(0+2))(-2) = 2 \\cdot -2\\cdot -2 = 8$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two lines. The first line contains asingle integer <span class=\"tex2jax_process\">$2 \\leq N \\leq15$</span>. The second line contains an arithmetic expressionconsisting of <span class=\"tex2jax_process\">$N$</span> integerseach from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$9$</span> inclusive andinterleaved with <span class=\"tex2jax_process\">$N-1$</span>operators chosen from addition <tt>+</tt> and subtraction<tt>-</tt>, with a space separating each integer andoperator.</p>",
+    "text": "Input consists of two lines. The first line contains a single integer $2 <= N <= 15$. The second line contains an arithmetic expression consisting of N integers each from 0 to 9 inclusive and interleaved with N-1 operators chosen from addition + and subtraction -, with a space separating each integer and operator."
+  },
+  "OutputSection": {
+    "html": "<p>Output the largest possible integer (meaning closest to<span class=\"tex2jax_process\">$+\\infty $</span>) obtainable bywriting valid parentheses into the input expression.</p><h2>Explanation of samples</h2><p>In sample input 1, we can write parentheses to obtain theexpression <span class=\"tex2jax_process\">$(1+2)(+3) = (1+2)\\cdot 3 = 9$</span>. In sample input 2, one possible way toobtain the maximal answer <span class=\"tex2jax_process\">$8$</span> results from writing parenthesesas <span class=\"tex2jax_process\">$2(-(0+2))(-2) = 2 \\cdot -2\\cdot -2 = 8$</span>.</p>",
+    "text": "Output the largest possible integer (meaning closest to +\\infty ) obtainable by writing valid parentheses into the input expression. Explanation of samples In sample input 1, we can write parentheses to obtain the expression $(1+2)(+3) = (1+2) * 3 = 9$. In sample input 2, one possible way to obtain the maximal answer 8 results from writing parentheses as $2(-(0+2))(-2) = 2 * -2 * -2 = 8$."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 + 2 + 3",
+      "output": "9"
+    },
+    {
+      "input": "4\n2 - 0 + 2 - 2",
+      "output": "8"
+    },
+    {
+      "input": "7\n8 + 6 + 7 - 5 + 3 + 0 + 9",
+      "output": "8937"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dante Bencivenga"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "666",
+    "fullSolves": "31",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

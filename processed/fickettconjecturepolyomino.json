@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/fickettconjecturepolyomino",
+  "ProblemTitle": "Fickett's Conjecture for Polyominoes",
+  "ProblemSlug": "fickettconjecturepolyomino",
+  "ProblemDescription": "A polyomino is a connected shape formed by joining finitely many unit squares (which we call cells) along their sides. From now on, we assume all vertices of the component squares have integer coordinates. Figure 1: Some polyominos. Figure 2: A shape that is not a polyomino because it is not edge-connected. A polyomino is called convex when the intersection of any vertical or horizontal lines with it is a connected segment. Figure 3: More polyominos. Blue ones are convex, red ones are not. Within the unit squares that form an polyomino, we say a cell is on the border if not all of its 8 adjacent cells are other squares. Figure 4: Three polyominos. Red cells are on the border, blue ones are not. Consider a convex polyominos A. Place A upon an identical copy of itself A_1 in such a way that they has some overlap (only rotation by multiples of 90^{\\circ } is allowed, and each cell must be overlapped by either a whole cell or nothing i.e. no translation by non-integral offset is allowed). Find the maximum value of\\[ \\frac{\\text{number of cells on A's border and inside A_1}}{\\text{number of cells on A_1's border and inside A}}. \\] Input There are multiple test cases. The first line is a positive integer, the number of test cases T. For each test: The first line consists of two positive integers R\\ C, number of rows and columns representing the polyomino. The remaining R lines each consist of C characters within “#.”, where “#” is a cell that makes up the polyomino, and “.” represents blank space. It is guaranteed that T is no more than 10^5, and the sum of R^3 + C^3 in a file is no more than 10^7. Output For each test case, print the result as a reduced fraction p/q. It can be shown that the result is neither 0 nor \\infty .",
+  "ProblemDescriptionHtml": "<p>A polyomino is a connected shape formed by joining finitelymany unit squares (which we call cells) along their sides. Fromnow on, we assume all vertices of the component squares haveinteger coordinates.</p><div id=\"a0000000007\" class=\"figure\"><center><img src=\"/problems/fickettconjecturepolyomino/file/statement/en/img-0001.png\" alt=\"\\includegraphics{fig1.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Some polyominos.</div></center></div><div id=\"a0000000008\" class=\"figure\"><center><img src=\"/problems/fickettconjecturepolyomino/file/statement/en/img-0002.png\" alt=\"\\includegraphics{fig2.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 2</b>: A shape that is not a polyomino becauseit is not edge-connected.</div></center></div><p>A polyomino is called <em>convex</em> when the intersectionof any vertical or horizontal lines with it is a connectedsegment.</p><div id=\"a0000000009\" class=\"figure\"><center><img src=\"/problems/fickettconjecturepolyomino/file/statement/en/img-0003.png\" alt=\"\\includegraphics{fig3.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 3</b>: More polyominos. Blue ones are convex,red ones are not.</div></center></div><p>Within the unit squares that form an polyomino, we say acell is on the border if not all of its 8 adjacent cells areother squares.</p><div id=\"a0000000010\" class=\"figure\"><center><img src=\"/problems/fickettconjecturepolyomino/file/statement/en/img-0004.png\" alt=\"\\includegraphics{fig4.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 4</b>: Three polyominos. Red cells are on theborder, blue ones are not.</div></center></div><p>Consider a convex polyominos <span class=\"tex2jax_process\">$A$</span>. Place <span class=\"tex2jax_process\">$A$</span> upon an identical copy of itself<span class=\"tex2jax_process\">$A_1$</span> in such a way thatthey has some overlap (only rotation by multiples of<span class=\"tex2jax_process\">$90^{\\circ }$</span> is allowed,and each cell must be overlapped by either a whole cell ornothing i.e. no translation by non-integral offset isallowed).</p><p>Find the maximum value of</p><span class=\"tex2jax_process\">\\[ \\frac{\\text{number of cells on $A$'sborder and inside $A_1$}}{\\text{number of cells on $A_1$'sborder and inside $A$}}. \\]</span><h2>Input</h2><p>There are multiple test cases. The first line is a positiveinteger, the number of test cases <span class=\"tex2jax_process\">$T$</span>.</p><p>For each test: The first line consists of two positiveintegers <span class=\"tex2jax_process\">$R\\ C$</span>, number ofrows and columns representing the polyomino.</p><p>The remaining <span class=\"tex2jax_process\">$R$</span> lineseach consist of <span class=\"tex2jax_process\">$C$</span>characters within “<tt class=\"ttfamily\">#.</tt>”, where“<tt class=\"ttfamily\">#</tt>” is a cell that makes up thepolyomino, and “<tt class=\"ttfamily\">.</tt>” represents blankspace.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$T$</span> is no more than <span class=\"tex2jax_process\">$10^5$</span>, and the sum of <span class=\"tex2jax_process\">$R^3 + C^3$</span> in a file is no more than<span class=\"tex2jax_process\">$10^7$</span>.</p><h2>Output</h2><p>For each test case, print the result as a reduced fraction<span class=\"tex2jax_process\">$p/q$</span>. It can be shownthat the result is neither <span class=\"tex2jax_process\">$0$</span> nor <span class=\"tex2jax_process\">$\\infty $</span>.</p>",
+  "InputSection": {
+    "html": "<p>There are multiple test cases. The first line is a positiveinteger, the number of test cases <span class=\"tex2jax_process\">$T$</span>.</p><p>For each test: The first line consists of two positiveintegers <span class=\"tex2jax_process\">$R\\ C$</span>, number ofrows and columns representing the polyomino.</p><p>The remaining <span class=\"tex2jax_process\">$R$</span> lineseach consist of <span class=\"tex2jax_process\">$C$</span>characters within “<tt class=\"ttfamily\">#.</tt>”, where“<tt class=\"ttfamily\">#</tt>” is a cell that makes up thepolyomino, and “<tt class=\"ttfamily\">.</tt>” represents blankspace.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$T$</span> is no more than <span class=\"tex2jax_process\">$10^5$</span>, and the sum of <span class=\"tex2jax_process\">$R^3 + C^3$</span> in a file is no more than<span class=\"tex2jax_process\">$10^7$</span>.</p>",
+    "text": "There are multiple test cases. The first line is a positive integer, the number of test cases T. For each test: The first line consists of two positive integers R\\ C, number of rows and columns representing the polyomino. The remaining R lines each consist of C characters within “#.”, where “#” is a cell that makes up the polyomino, and “.” represents blank space. It is guaranteed that T is no more than 10^5, and the sum of R^3 + C^3 in a file is no more than 10^7."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print the result as a reduced fraction<span class=\"tex2jax_process\">$p/q$</span>. It can be shownthat the result is neither <span class=\"tex2jax_process\">$0$</span> nor <span class=\"tex2jax_process\">$\\infty $</span>.</p>",
+    "text": "For each test case, print the result as a reduced fraction p/q. It can be shown that the result is neither 0 nor \\infty ."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4 6\n######\n######\n######\n######\n20 20\n.........##.........\n......########......\n....############....\n...##############...\n..################..\n..################..\n.##################.\n.##################.\n.##################.\n####################\n####################\n.##################.\n.##################.\n.##################.\n..################..\n..################..\n...##############...\n....############....\n......########......\n.........##.........",
+      "output": "2/1\n1/1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bui Hong Duc"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.36",
+    "shortest": "2755",
+    "fullSolves": "8",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

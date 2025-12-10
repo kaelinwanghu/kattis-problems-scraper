@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/beachballserve",
+  "ProblemTitle": "Beach Ball Serve",
+  "ProblemSlug": "beachballserve",
+  "ProblemDescription": "Alice is having fun at Wally’s Water Park playing beach volleyball. The park has a challenge to serve the ball as far as possible to win a special pass that will give her free access to the park every 7 days. Alice wants to know the maximum distance she can serve the ball before it hits the ground, and the angle she needs to serve the ball at to achieve that distance. During her serve, Alice knows she can hit the ball at V speed and at any angle, and she hits the ball when it is H height above the ground. Unfortunately Alice is not playing beach volleyball in a vacuum (she needs to breathe!) so the ball experiences some air resistance. Alice has spent the entire day practising, and has collected the following information to help her win the special pass, where \\theta is the angle above the horizon that she serves the ball: The initial position of the ball right after Alice hits the serve is H cm above the ground. The initial velocity of the ball right after Alice hits the serve is V cm/s at any angle. The horizontal velocity V_x of the ball will be V\\cos {\\theta } right after Alice hits the serve. The vertical velocity V_y of the ball will be V\\sin {\\theta } right after Alice hits the serve. The ball accelerates downwards due to gravity at 981 cm/s^2. The ball experiences air resistance, resulting in acceleration equal to $ -0.01 * R * \\vec{v} cm/s^2, where \\vec{v}$ is the current velocity of the ball in cm/s, and R is the air resistance multiplier. Note the negative sign, which means that the acceleration is in the opposite direction as the velocity. Input The input consists of a single line containing three integers $1 <= V <= 1000, 1 <= H <= 300, 1 <= R <= 200$. Output Output two decimal numbers, the maximum distance Alice can serve the ball in cm, and the angle above the horizon, in degrees, she needs to serve the ball to achieve that distance. The angle should be normalized to be between -90 and 90 degrees. Your answers should have an absolute error or relative error of at most 10^{-3}.",
+  "ProblemDescriptionHtml": "<p>Alice is having fun at Wally’s Water Park playing beachvolleyball. The park has a challenge to serve the ball as faras possible to win a special pass that will give her freeaccess to the park every 7 days. Alice wants to know themaximum distance she can serve the ball before it hits theground, and the angle she needs to serve the ball at to achievethat distance. During her serve, Alice knows she can hit theball at <span class=\"tex2jax_process\">$V$</span> speed and atany angle, and she hits the ball when it is <span class=\"tex2jax_process\">$H$</span> height above the ground.</p><p>Unfortunately Alice is not playing beach volleyball in avacuum (she needs to breathe!) so the ball experiences some airresistance.</p><p>Alice has spent the entire day practising, and has collectedthe following information to help her win the special pass,where <span class=\"tex2jax_process\">$\\theta $</span> is theangle above the horizon that she serves the ball:</p><ul class=\"itemize\"><li><p>The initial position of the ball right after Alice hitsthe serve is <span class=\"tex2jax_process\">$H$</span><span class=\"tex2jax_process\">$cm$</span> above theground.</p></li><li><p>The initial velocity of the ball right after Alice hitsthe serve is <span class=\"tex2jax_process\">$V$</span><span class=\"tex2jax_process\">$cm/s$</span> at anyangle.</p></li><li><p>The horizontal velocity <span class=\"tex2jax_process\">$V_x$</span> of the ball will be<span class=\"tex2jax_process\">$V\\cos {\\theta }$</span>right after Alice hits the serve.</p></li><li><p>The vertical velocity <span class=\"tex2jax_process\">$V_y$</span> of the ball will be<span class=\"tex2jax_process\">$V\\sin {\\theta }$</span>right after Alice hits the serve.</p></li><li><p>The ball accelerates downwards due to gravity at<span class=\"tex2jax_process\">$981$</span> <span class=\"tex2jax_process\">$cm/s^2$</span>.</p></li><li><p>The ball experiences air resistance, resulting inacceleration equal to <span class=\"tex2jax_process\">$ -0.01\\times R \\times \\vec{v} $</span> <span class=\"tex2jax_process\">$cm/s^2$</span>, where <span class=\"tex2jax_process\">$\\vec{v}$</span> is the current velocityof the ball in <span class=\"tex2jax_process\">$cm/s$</span>,and <span class=\"tex2jax_process\">$R$</span> is the airresistance multiplier. Note the negative sign, which meansthat the acceleration is in the opposite direction as thevelocity.</p></li></ul><h2>Input</h2><p>The input consists of a single line containing threeintegers <span class=\"tex2jax_process\">$1 \\leq V \\leq1000$</span>, <span class=\"tex2jax_process\">$1 \\leq H \\leq300$</span>, <span class=\"tex2jax_process\">$1 \\leq R \\leq200$</span>.</p><h2>Output</h2><p>Output two decimal numbers, the maximum distance Alice canserve the ball in <span class=\"tex2jax_process\">$cm$</span>,and the angle above the horizon, in degrees, she needs to servethe ball to achieve that distance. The angle should benormalized to be between -90 and 90 degrees. Your answersshould have an absolute error or relative error of at most<span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing threeintegers <span class=\"tex2jax_process\">$1 \\leq V \\leq1000$</span>, <span class=\"tex2jax_process\">$1 \\leq H \\leq300$</span>, <span class=\"tex2jax_process\">$1 \\leq R \\leq200$</span>.</p>",
+    "text": "The input consists of a single line containing three integers $1 <= V <= 1000, 1 <= H <= 300, 1 <= R <= 200$."
+  },
+  "OutputSection": {
+    "html": "<p>Output two decimal numbers, the maximum distance Alice canserve the ball in <span class=\"tex2jax_process\">$cm$</span>,and the angle above the horizon, in degrees, she needs to servethe ball to achieve that distance. The angle should benormalized to be between -90 and 90 degrees. Your answersshould have an absolute error or relative error of at most<span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+    "text": "Output two decimal numbers, the maximum distance Alice can serve the ball in cm, and the angle above the horizon, in degrees, she needs to serve the ball to achieve that distance. The angle should be normalized to be between -90 and 90 degrees. Your answers should have an absolute error or relative error of at most 10^{-3}."
+  },
+  "SampleIO": [
+    {
+      "input": "500 200 1",
+      "output": "406.697090810821 31.8243345303016"
+    },
+    {
+      "input": "100 200 10",
+      "output": "63.22846961192418 8.581789933011834"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Charlie Zheng"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "428",
+    "fullSolves": "10",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

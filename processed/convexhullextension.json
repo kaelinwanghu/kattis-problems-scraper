@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/convexhullextension",
+  "ProblemTitle": "Convex Hull Extension",
+  "ProblemSlug": "convexhullextension",
+  "ProblemDescription": "Dr. Hugh Klidd is a geometry expert who has recently become preoccupied with convex hulls. Recall that for a set of points in the x\\textrm{-}y plane, the convex hull is the smallest convex polygon containing all of those points. (A convex polygon has the property that for any two points on/in the polygon, the line segment connecting those two points lies entirely on/in the polygon.) Dr. Klidd has just computed the convex hull of a set of $\\textrm{points,}~ S, which he denotes H(S),$ and is quite pleased with the result: the convex hull has $n >= 3$ vertices each vertex has integer coordinates no three of the convex hull vertices are collinear, i.e., lie on the same line Dr. Klidd is ambitious, though, so he wants this convex hull to grow. Specifically, he is looking for an extension point, which is a point p=(x,y) satisfying the following conditions: x and y are integers if $S’ = S \\cup \\{ p \\} (S$ with p added), then the convex hull of S’, i.e., H(S’), has n+1 vertices no three of these n+1 vertices are collinear In other words, an extension point increases the number of convex hull vertices \\textrm{by}~ 1, while still keeping all its nice properties. For most convex hulls, H(S), Dr. Klidd can usually find at least one extension point, but he would like to know how many extension points there are to choose from. He postulates that there is an efficient way to count the number of extension points, but having never taken an algorithms course, he turns to you for help.1 Figure 1: Illustration of an extension point for Sample Input 1 Input The first line of input contains an integer, n, the number of vertices of the convex hull that Dr. Klidd starts with (3 <= n <= 50). This is followed by n lines, each of which contains two space-separated integers, the x and y coordinates of one of the n vertices (-1\\, 000 <= x,y <= 1\\, 000). The n points are distinct, no three are collinear, and they are given in counterclockwise order. Output If the number of extension points for the convex hull specified in the input is infinite, output “infinitely many”. Otherwise, output the number of extension points.",
+  "ProblemDescriptionHtml": "<p>Dr. Hugh Klidd is a geometry expert who has recently becomepreoccupied with convex hulls. Recall that for a set of pointsin the <span class=\"tex2jax_process\">$x\\textrm{-}y$</span>plane, the convex hull is the smallest convex polygoncontaining all of those points. (A convex polygon has theproperty that for any two points on/in the polygon, the linesegment connecting those two points lies entirely on/in thepolygon.) Dr.&nbsp;Klidd has just computed the convex hull of aset of <span class=\"tex2jax_process\">$\\textrm{points,}~S,$</span> which he denotes <span class=\"tex2jax_process\">$H(S),$</span> and is quite pleased with theresult:</p><ul class=\"itemize\"><li><p>the convex hull has <span class=\"tex2jax_process\">$n\\geq 3$</span> vertices</p></li><li><p>each vertex has integer coordinates</p></li><li><p>no three of the convex hull vertices are collinear,i.e., lie on the same line</p></li></ul><p>Dr.&nbsp;Klidd is ambitious, though, so he wants this convexhull to grow. Specifically, he is looking for an <em>extensionpoint</em>, which is a point <span class=\"tex2jax_process\">$p=(x,y)$</span> satisfying the followingconditions:</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> are integers</p></li><li><p>if <span class=\"tex2jax_process\">$S’ = S \\cup \\{ p \\}$</span> (<span class=\"tex2jax_process\">$S$</span> with<span class=\"tex2jax_process\">$p$</span> added), then theconvex hull of <span class=\"tex2jax_process\">$S’,$</span>i.e., <span class=\"tex2jax_process\">$H(S’),$</span> has<span class=\"tex2jax_process\">$n+1$</span> vertices</p></li><li><p>no three of these <span class=\"tex2jax_process\">$n+1$</span> vertices are collinear</p></li></ol><p>In other words, an extension point increases the number ofconvex hull vertices <span class=\"tex2jax_process\">$\\textrm{by}~ 1,$</span> while still keepingall its nice properties. For most convex hulls, <span class=\"tex2jax_process\">$H(S),$</span> Dr.&nbsp;Klidd can usuallyfind at least one extension point, but he would like to knowhow many extension points there are to choose from. Hepostulates that there is an efficient way to count the numberof extension points, but having never taken an algorithmscourse, he turns to you for help.<a href=\"#a0000000005\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a></p><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/convexhullextension/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{convex}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of an extension point forSample Input&nbsp;1</div></center></div><h2>Input</h2><p>The first line of input contains an integer, <span class=\"tex2jax_process\">$n,$</span> the number of vertices of theconvex hull that Dr.&nbsp;Klidd starts with <span class=\"tex2jax_process\">$(3 \\leq n \\leq 50).$</span> This is followedby <span class=\"tex2jax_process\">$n$</span> lines, each ofwhich contains two space-separated integers, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of one of the<span class=\"tex2jax_process\">$n$</span> vertices <span class=\"tex2jax_process\">$(-1\\, 000 \\leq x,y \\leq 1\\, 000).$</span>The <span class=\"tex2jax_process\">$n$</span> points aredistinct, no three are collinear, and they are given incounterclockwise order.</p><h2>Output</h2><p>If the number of extension points for the convex hullspecified in the input is infinite, output “<tt class=\"ttfamily\">infinitely many</tt>”. Otherwise, output the numberof extension points.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer, <span class=\"tex2jax_process\">$n,$</span> the number of vertices of theconvex hull that Dr.&nbsp;Klidd starts with <span class=\"tex2jax_process\">$(3 \\leq n \\leq 50).$</span> This is followedby <span class=\"tex2jax_process\">$n$</span> lines, each ofwhich contains two space-separated integers, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of one of the<span class=\"tex2jax_process\">$n$</span> vertices <span class=\"tex2jax_process\">$(-1\\, 000 \\leq x,y \\leq 1\\, 000).$</span>The <span class=\"tex2jax_process\">$n$</span> points aredistinct, no three are collinear, and they are given incounterclockwise order.</p>",
+    "text": "The first line of input contains an integer, n, the number of vertices of the convex hull that Dr. Klidd starts with (3 <= n <= 50). This is followed by n lines, each of which contains two space-separated integers, the x and y coordinates of one of the n vertices (-1\\, 000 <= x,y <= 1\\, 000). The n points are distinct, no three are collinear, and they are given in counterclockwise order."
+  },
+  "OutputSection": {
+    "html": "<p>If the number of extension points for the convex hullspecified in the input is infinite, output “<tt class=\"ttfamily\">infinitely many</tt>”. Otherwise, output the numberof extension points.</p>",
+    "text": "If the number of extension points for the convex hull specified in the input is infinite, output “infinitely many”. Otherwise, output the number of extension points."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0 2\n-2 0\n-1 -3\n1 -3\n2 1",
+      "output": "23"
+    },
+    {
+      "input": "4\n-7 -7\n7 -7\n7 7\n-7 7",
+      "output": "infinitely many"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Liam Keliher"
+    ],
+    "source": "2023 North America East Division Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2004",
+    "fullSolves": "25",
+    "ratio": "35%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

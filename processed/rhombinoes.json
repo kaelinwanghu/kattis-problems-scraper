@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/rhombinoes",
+  "ProblemTitle": "Rhombinoes",
+  "ProblemSlug": "rhombinoes",
+  "ProblemDescription": "In the game of Rhombinoes, you have a board made up entirely of equilateral trianges (see the image), some of which are “live” and some are “dead”. Your goal is to place down as many rhombinoes (“rhombus”-shaped pieces) as possible on the board. Each rhombino should exactly cover two “adjacent” live triangles that have a common side, and no two rhombinoes can use the same triangle. Given the description of the live and dead triangles of a Rhombino board, what is the maximum number of rhombinoes you can simultaneously place down on the board? Each triangle in the board has a pair of coordinates (x, y). The bottom-left triangle has coordinates $(0, 0)$ and will always be a triangle with its tip pointed upward. For any given triangle with coordinates (x, y), the triangle adjacent to it on its right-side (if any) has coordinates (x+1, y), and the triangle adjacent to it on its top-side (if any) has coordinates (x, y+1). Left-side and bottom-side adjacency are defined similarly. Each board has a width W and a height H. A board with width W and height H is the board which consists of all triangles with coordinates $(x, y) such that 0 <= x < W and 0 <= y < H$. For example, the game board in the image has width 6 and height 3. (See Figure 1 for clarification.) Figure 1: Sample input, with cells (1,1), (2,2), (4,1), and (3,0) dead. Input The first line of input contains three space-separated integers W, H, and K. W is the width of the board, H is the height, and K is the number of dead triangles on the board ($1 <= W <= 100, 1 <= H <= 100, 1 <= K <= W* H <= 1000$). Exactly K lines will follow. Each such line will contain a pair of space-separated integers x and y (0 <= x < W, 0 <= y < H), indicating that the triangle with coordinates (x,y) is a dead triangle. All other triangles are live. Output Output a line containing a single integer, the maximum number of rhombinoes you can simultaneously place down on the board.",
+  "ProblemDescriptionHtml": "<p>In the game of <em>Rhombinoes</em>, you have a board made upentirely of equilateral trianges (see the image), some of whichare <em>“live”</em> and some are <em>“dead”</em>. Your goal isto place down as many rhombinoes (“rhombus”-shaped pieces) aspossible on the board. Each rhombino should exactly cover two“adjacent” <em>live</em> triangles that have a common side, andno two rhombinoes can use the same triangle.</p><p>Given the description of the <em>live</em> and <em>dead</em>triangles of a Rhombino board, what is the maximum number ofrhombinoes you can simultaneously place down on the board?</p><p>Each triangle in the board has a pair of coordinates<span class=\"tex2jax_process\">$(x, y)$</span>. The bottom-lefttriangle has coordinates <span class=\"tex2jax_process\">$(0,0)$</span> and will always be a triangle with its tip pointedupward. For any given triangle with coordinates <span class=\"tex2jax_process\">$(x, y)$</span>, the triangle adjacent to iton its right-side (if any) has coordinates <span class=\"tex2jax_process\">$(x+1, y)$</span>, and the triangle adjacentto it on its top-side (if any) has coordinates <span class=\"tex2jax_process\">$(x, y+1)$</span>. Left-side and bottom-sideadjacency are defined similarly.</p><p>Each board has a width <span class=\"tex2jax_process\">$W$</span> and a height <span class=\"tex2jax_process\">$H$</span>. A board with width <span class=\"tex2jax_process\">$W$</span> and height <span class=\"tex2jax_process\">$H$</span> is the board which consists of alltriangles with coordinates <span class=\"tex2jax_process\">$(x,y)$</span> such that <span class=\"tex2jax_process\">$0 \\leq x&lt; W$</span> and <span class=\"tex2jax_process\">$0 \\leq y &lt;H$</span>. For example, the game board in the image has width<span class=\"tex2jax_process\">$6$</span> and height<span class=\"tex2jax_process\">$3$</span>.</p><p><em>(See Figure&nbsp;1 for clarification.)</em></p><div id=\"fig:board\" class=\"figure\"><center><img src=\"/problems/rhombinoes/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{rhombus.pdf}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample input, with cells <span class=\"tex2jax_process\">$(1,1)$</span>, <span class=\"tex2jax_process\">$(2,2)$</span>, <span class=\"tex2jax_process\">$(4,1)$</span>, and <span class=\"tex2jax_process\">$(3,0)$</span> dead.</div></center></div><h2>Input</h2><p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$W$</span>, <span class=\"tex2jax_process\">$H$</span>, and <span class=\"tex2jax_process\">$K$</span>.</p><p><span class=\"tex2jax_process\">$W$</span> is the width of theboard, <span class=\"tex2jax_process\">$H$</span> is the height,and <span class=\"tex2jax_process\">$K$</span> is the number ofdead triangles on the board (<span class=\"tex2jax_process\">$1\\leq W \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leqH \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq K\\leq W\\cdot H \\leq 1000$</span>).</p><p>Exactly <span class=\"tex2jax_process\">$K$</span> lines willfollow. Each such line will contain a pair of space-separatedintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\leq x &lt; W$</span>, <span class=\"tex2jax_process\">$0 \\leq y &lt; H$</span>), indicating thatthe triangle with coordinates <span class=\"tex2jax_process\">$(x,y)$</span> is a <em>dead</em> triangle.All other triangles are <em>live</em>.</p><h2>Output</h2><p>Output a line containing a single integer, the maximumnumber of rhombinoes you can simultaneously place down on theboard.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$W$</span>, <span class=\"tex2jax_process\">$H$</span>, and <span class=\"tex2jax_process\">$K$</span>.</p><p><span class=\"tex2jax_process\">$W$</span> is the width of theboard, <span class=\"tex2jax_process\">$H$</span> is the height,and <span class=\"tex2jax_process\">$K$</span> is the number ofdead triangles on the board (<span class=\"tex2jax_process\">$1\\leq W \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leqH \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq K\\leq W\\cdot H \\leq 1000$</span>).</p><p>Exactly <span class=\"tex2jax_process\">$K$</span> lines willfollow. Each such line will contain a pair of space-separatedintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\leq x &lt; W$</span>, <span class=\"tex2jax_process\">$0 \\leq y &lt; H$</span>), indicating thatthe triangle with coordinates <span class=\"tex2jax_process\">$(x,y)$</span> is a <em>dead</em> triangle.All other triangles are <em>live</em>.</p>",
+    "text": "The first line of input contains three space-separated integers W, H, and K. W is the width of the board, H is the height, and K is the number of dead triangles on the board ($1 <= W <= 100, 1 <= H <= 100, 1 <= K <= W* H <= 1000). Exactly K$ lines will follow. Each such line will contain a pair of space-separated integers x and y (0 <= x < W, 0 <= y < H), indicating that the triangle with coordinates (x,y) is a dead triangle. All other triangles are live."
+  },
+  "OutputSection": {
+    "html": "<p>Output a line containing a single integer, the maximumnumber of rhombinoes you can simultaneously place down on theboard.</p>",
+    "text": "Output a line containing a single integer, the maximum number of rhombinoes you can simultaneously place down on the board."
+  },
+  "SampleIO": [
+    {
+      "input": "6 3 4\n1 1\n2 2\n4 1\n3 0",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Deon Nicholas"
+    ],
+    "source": "Waterloo Programming Contest 2016-10-01",
+    "fastest": "0.00",
+    "shortest": "1098",
+    "fullSolves": "45",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

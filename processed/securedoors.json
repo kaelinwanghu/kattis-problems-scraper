@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/securedoors",
+  "ProblemTitle": "Secure Doors",
+  "ProblemSlug": "securedoors",
+  "ProblemDescription": "You need to write a simple software auditor for tracking employees entering and exiting your building using their access cards (each card uniquely identifies the employee holding the card). Your software needs to look at the access log and determine if there are any anomalies. There are two types of anomalies your software should detect: a user entering the building when, according to the log, they are already supposed to be in the building a user exiting the building when, according to the log, they are not supposed to be in the building When your software sees someone enter a building (even if it’s an anomaly), that person is assumed to be inside the building from that point on, until he exits. Similarly, if your software sees someone exit the building (even if it’s an anomaly), that person is assumed to not be in the building from that point on, until he enters again. At the beginning of the log, everyone is assumed to be outside the building. Input Input starts with a number $1 <= n <= 1000$ indicating the length of the log. This is followed by n lines, each line describing either an entry or exit by an employee. Each description is of the form ‘entry name’ or ‘exit name’, where name is a string of up to 20 uppercase and/or lowercase characters (a-z). Output For each person’s entry or exit, print the name of the person, followed by entered or exited. If the action is anomalous, print (ANOMALY) afterward.",
+  "ProblemDescriptionHtml": "<p>You need to write a simple software auditor for trackingemployees entering and exiting your building using their accesscards (each card uniquely identifies the employee holding thecard). Your software needs to look at the access log anddetermine if there are any anomalies. There are two types ofanomalies your software should detect:</p><ul class=\"itemize\"><li><p>a user entering the building when, according to the log,they are already supposed to be in the building</p></li><li><p>a user exiting the building when, according to the log,they are not supposed to be in the building</p></li></ul><p>When your software sees someone enter a building (even ifit’s an anomaly), that person is assumed to be inside thebuilding from that point on, until he exits. Similarly, if yoursoftware sees someone exit the building (even if it’s ananomaly), that person is assumed to not be in the building fromthat point on, until he enters again. At the beginning of thelog, everyone is assumed to be outside the building.</p><h2>Input</h2><p>Input starts with a number <span class=\"tex2jax_process\">$1\\leq n \\leq 1000$</span> indicating the length of the log. Thisis followed by <span class=\"tex2jax_process\">$n$</span> lines,each line describing either an entry or exit by an employee.Each description is of the form ‘<tt class=\"tt\">entryname</tt>’ or ‘<tt class=\"tt\">exit name</tt>’, where <tt class=\"tt\">name</tt> is a string of up to 20 uppercase and/orlowercase characters (a-z).</p><h2>Output</h2><p>For each person’s entry or exit, print the name of theperson, followed by <tt class=\"tt\">entered</tt> or <tt class=\"tt\">exited</tt>. If the action is anomalous, print <tt class=\"tt\">(ANOMALY)</tt> afterward.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a number <span class=\"tex2jax_process\">$1\\leq n \\leq 1000$</span> indicating the length of the log. Thisis followed by <span class=\"tex2jax_process\">$n$</span> lines,each line describing either an entry or exit by an employee.Each description is of the form ‘<tt class=\"tt\">entryname</tt>’ or ‘<tt class=\"tt\">exit name</tt>’, where <tt class=\"tt\">name</tt> is a string of up to 20 uppercase and/orlowercase characters (a-z).</p>",
+    "text": "Input starts with a number $1 <= n <= 1000$ indicating the length of the log. This is followed by n lines, each line describing either an entry or exit by an employee. Each description is of the form ‘entry name’ or ‘exit name’, where name is a string of up to 20 uppercase and/or lowercase characters (a-z)."
+  },
+  "OutputSection": {
+    "html": "<p>For each person’s entry or exit, print the name of theperson, followed by <tt class=\"tt\">entered</tt> or <tt class=\"tt\">exited</tt>. If the action is anomalous, print <tt class=\"tt\">(ANOMALY)</tt> afterward.</p>",
+    "text": "For each person’s entry or exit, print the name of the person, followed by entered or exited. If the action is anomalous, print (ANOMALY) afterward."
+  },
+  "SampleIO": [
+    {
+      "input": "8\nentry Abbey\nentry Abbey\nexit Abbey\nentry Tyrone\nexit Mason\nentry Demetra\nexit Latonya\nentry Idella",
+      "output": "Abbey entered\nAbbey entered (ANOMALY)\nAbbey exited\nTyrone entered\nMason exited (ANOMALY)\nDemetra entered\nLatonya exited (ANOMALY)\nIdella entered"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "81",
+    "fullSolves": "4097",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

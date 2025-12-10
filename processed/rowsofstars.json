@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/rowsofstars",
+  "ProblemTitle": "Rows of Stars",
+  "ProblemSlug": "rowsofstars",
+  "ProblemDescription": "You’re an amateur astronomer! Lately, you’ve been studying one particular sequence of n stars in the sky observed at n spots. Each star has a fixed brightness value, but their positions rotate counterclockwise by k spots each day and wrap around. For example, if the original sequence of stars had brightness values [1,2,3,4,5] on day 1 and k = 2, then on day 2 the sequence would appear as [3,4,5,1,2]. The image below illustrates how the stars would appear over the next n = 5 days. Figure 1: Illustration of the first sample case. The stars at spots [1,3] over days [2,3] have a maximum sum of brightness of 20. You believe something good will happen on the days when the stars are brightest. Thus, you are planning a d-day trip to observe the stars from s consecutive spots. You want to choose the spots and days so that the sum of brightness of the stars at those spots over those days is maximized. In other words, you want to find the largest possible sum of brightness of the stars at any s consecutive spots across any d consecutive days over the next n days. Note that the s spots you choose cannot wrap around. Input The first line of input contains four integers n, k, d, and s ($1 <= n <= 2 * 10^5, 0 <= k <= 10^9, 1 <= d, s <= n$). The next n lines each contain an integer between -10^7 and 10^7, inclusive. The integer on the ith line is the brightness value of the ith star on the first day. Output Output a single integer, the largest possible sum of brightness of the stars at any s consecutive spots across any d consecutive days over the next n days.",
+  "ProblemDescriptionHtml": "<p>You’re an amateur astronomer! Lately, you’ve been studyingone particular sequence of <span class=\"tex2jax_process\">$n$</span> stars in the sky observed at<span class=\"tex2jax_process\">$n$</span> spots. Each star has afixed brightness value, but their positions rotatecounterclockwise by <span class=\"tex2jax_process\">$k$</span>spots each day and wrap around.</p><p>For example, if the original sequence of stars hadbrightness values <span class=\"tex2jax_process\">$[1,2,3,4,5]$</span> on day <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$k = 2$</span>, then on day <span class=\"tex2jax_process\">$2$</span> the sequence would appear as<span class=\"tex2jax_process\">$[3,4,5,1,2]$</span>. The imagebelow illustrates how the stars would appear over the next<span class=\"tex2jax_process\">$n = 5$</span> days.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/rowsofstars/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\linewidth ]{rowofstars.png}\" style=\"width:0.5\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the first sample case.The stars at spots <span class=\"tex2jax_process\">$[1,3]$</span> over days <span class=\"tex2jax_process\">$[2,3]$</span> have a maximum sum ofbrightness of <span class=\"tex2jax_process\">$20$</span>.</div></center></div><p>You believe something good will happen on the days when thestars are brightest. Thus, you are planning a <span class=\"tex2jax_process\">$d$</span>-day trip to observe the stars from<span class=\"tex2jax_process\">$s$</span> consecutive spots. Youwant to choose the spots and days so that the sum of brightnessof the stars at those spots over those days is maximized. Inother words, you want to find the largest possible sum ofbrightness of the stars at any <span class=\"tex2jax_process\">$s$</span> consecutive spots across any<span class=\"tex2jax_process\">$d$</span> consecutive days overthe next <span class=\"tex2jax_process\">$n$</span> days. Notethat the <span class=\"tex2jax_process\">$s$</span> spots youchoose cannot wrap around.</p><h2>Input</h2><p>The first line of input contains four integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, <span class=\"tex2jax_process\">$d$</span>, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq k \\leq 10^9$</span>, <span class=\"tex2jax_process\">$1 \\leq d, s \\leq n$</span>).</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain an integer between <span class=\"tex2jax_process\">$-10^7$</span> and <span class=\"tex2jax_process\">$10^7$</span>, inclusive. The integer on the<span class=\"tex2jax_process\">$i$</span>th line is thebrightness value of the <span class=\"tex2jax_process\">$i$</span>th star on the first day.</p><h2>Output</h2><p>Output a single integer, the largest possible sum ofbrightness of the stars at any <span class=\"tex2jax_process\">$s$</span> consecutive spots across any<span class=\"tex2jax_process\">$d$</span> consecutive days overthe next <span class=\"tex2jax_process\">$n$</span> days.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains four integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, <span class=\"tex2jax_process\">$d$</span>, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq k \\leq 10^9$</span>, <span class=\"tex2jax_process\">$1 \\leq d, s \\leq n$</span>).</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain an integer between <span class=\"tex2jax_process\">$-10^7$</span> and <span class=\"tex2jax_process\">$10^7$</span>, inclusive. The integer on the<span class=\"tex2jax_process\">$i$</span>th line is thebrightness value of the <span class=\"tex2jax_process\">$i$</span>th star on the first day.</p>",
+    "text": "The first line of input contains four integers n, k, d, and s ($1 <= n <= 2 * 10^5, 0 <= k <= 10^9, 1 <= d, s <= n). The next n$ lines each contain an integer between -10^7 and 10^7, inclusive. The integer on the ith line is the brightness value of the ith star on the first day."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the largest possible sum ofbrightness of the stars at any <span class=\"tex2jax_process\">$s$</span> consecutive spots across any<span class=\"tex2jax_process\">$d$</span> consecutive days overthe next <span class=\"tex2jax_process\">$n$</span> days.</p>",
+    "text": "Output a single integer, the largest possible sum of brightness of the stars at any s consecutive spots across any d consecutive days over the next n days."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2 2 3\n1\n2\n3\n4\n5",
+      "output": "20"
+    },
+    {
+      "input": "4 2 3 2\n6\n-2\n8\n1",
+      "output": "22"
+    },
+    {
+      "input": "5 2 4 4\n-1\n3\n-5\n-7\n-9",
+      "output": "-58"
+    },
+    {
+      "input": "1 1 1 1\n1",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Omkar Bhalerao"
+    ],
+    "source": "2025 ICPC South Central, South East and Mid Atlantic Regional (November 8, 2025)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "860",
+    "fullSolves": "39",
+    "ratio": "55%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Amazing Race &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Amazing Race
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Amazing Race</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Amazing Race</h1>
+                                                                                    
+  <div class="problembody">
+    <div style="width:25.00%" class="illustration">
+      <img src="/problems/race/file/statement/en/img-0001.png" alt=
+      "/problems/race/file/statement/en/img-0001.png" class=
+      "illustration">
+
+      <div class="description"></div>
+    </div>A scavenger hunt is being organized for programming
+    contest participants. In addition to the starting and ending
+    locations of the race, there are <span class=
+    "tex2jax_process">$n$</span> (<span class="tex2jax_process">$n
+    \leq 20$</span>) other locations for competitors to travel to.
+    At each location <span class="tex2jax_process">$i$</span>
+    (<span class="tex2jax_process">$1 \leq i \leq n$</span>), there
+    is a task that must be performed to earn <span class=
+    "tex2jax_process">$p_ i$</span> points. The task at each
+    location takes <span class="tex2jax_process">$t_ i$</span>
+    minutes to complete. However, each task can only be performed
+    once, so a competitor may not travel to the same location more
+    than once. The competitor cannot return to the starting
+    location after the race begins, and the race finishes as soon
+    as the ending location is reached.
+
+    <p>The scavenger hunt must be completed within <span class=
+    "tex2jax_process">$T$</span> minutes. That is, the time between
+    leaving the starting location and arriving at the ending
+    location must be no more than <span class=
+    "tex2jax_process">$T$</span> minutes. In addition, some tasks
+    have a specific deadline <span class="tex2jax_process">$d_
+    i$</span>, meaning that the task must be completed within
+    <span class="tex2jax_process">$d_ i$</span> minutes since
+    leaving the starting location. Again, note that if a competitor
+    arrives at location <span class="tex2jax_process">$i$</span>,
+    the task at location <span class="tex2jax_process">$i$</span>
+    must be performed. If the competitor were to arrive at the
+    location too late and would not finish the task at that
+    location by the deadline, then the competitor would not be
+    allowed to travel to the location at all.</p>
+
+    <p>What is the maximum total number of points that can be
+    obtained from the tasks?</p>
+
+    <h2>Input</h2>
+
+    <p>The input consists of one case. The first line of input
+    contains two positive integers <span class=
+    "tex2jax_process">$n$</span> and <span class=
+    "tex2jax_process">$T$</span> (<span class="tex2jax_process">$T
+    \leq 1440$</span>). Each of the next <span class=
+    "tex2jax_process">$n$</span> lines contains three integers
+    <span class="tex2jax_process">$p_ i$</span> (<span class=
+    "tex2jax_process">$1 \leq p_ i \leq 100$</span>), <span class=
+    "tex2jax_process">$t_ i$</span> (<span class=
+    "tex2jax_process">$1 \leq t_ i \leq 1440$</span>), and
+    <span class="tex2jax_process">$d_ i$</span> (<span class=
+    "tex2jax_process">$-1 \leq d_ i \leq 1440$</span>). If
+    <span class="tex2jax_process">$d_ i = -1$</span> then there is
+    no deadline for task <span class="tex2jax_process">$i$</span>.
+    Finally, the last <span class="tex2jax_process">$n+2$</span>
+    lines each contains <span class="tex2jax_process">$n+2$</span>
+    nonnegative integers. The entry in the <span class=
+    "tex2jax_process">$i$</span>th row and <span class=
+    "tex2jax_process">$j$</span>th column is the number of minutes
+    (<span class="tex2jax_process">$\leq 1440$</span>) it takes to
+    travel from location <span class="tex2jax_process">$i$</span>
+    to location <span class="tex2jax_process">$j$</span>. The
+    indices of the starting and ending locations are <span class=
+    "tex2jax_process">$n+1$</span> and <span class=
+    "tex2jax_process">$n+2$</span>, respectively.</p>
+
+    <p>It is guaranteed that the time to travel from a location to
+    itself is <span class="tex2jax_process">$0$</span>, but the
+    time to travel between two locations in different directions
+    may not be the same (e.g. uphill instead of downhill).</p>
+
+    <h2>Output</h2>
+
+    <p>Print the maximum total number of points that can be
+    obtained on the first line. In the second line, print a set of
+    indices of the tasks that need to be performed to achieve this
+    maximum. The list of tasks should be sorted by the indices of
+    the tasks (not by the order in which they are performed). The
+    indices should be separated by a single space. If there are
+    multiple sets of tasks that can achieve the maximum, print the
+    one that is lexicographically smallest. That is, if two sets of
+    tasks achieve the same maximum, the index of the first task in
+    the set should be as small as possible. If there is a tie, the
+    index of the second task in the set should be as small as
+    possible, and so on.</p>
+
+    <p>If the maximum number of points that can be obtained is
+    <span class="tex2jax_process">$0$</span>, output a blank line
+    for the indices of the tasks to be performed.</p>
+
+    <p>If there is no way of travelling from the starting location
+    to the ending location within <span class=
+    "tex2jax_process">$T$</span> minutes, print <span class=
+    "tex2jax_process">$0$</span>.</p>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+
+        <th>Sample Output 1</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+3 352
+93 82 444
+92 76 436
+99 62 -1
+0 70 66 71 97
+76 0 87 66 74
+62 90 0 60 94
+60 68 68 0 69
+83 78 83 73 0
+</pre>
+        </td>
+
+        <td>
+          <pre>
+99
+3
+</pre>
+        </td>
+      </tr>
+    </table>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+
+        <th>Sample Output 2</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+5 696
+96 88 532
+99 70 519
+96 66 637
+90 92 592
+95 94 -1
+0 67 80 81 60 83 61
+72 0 99 68 85 93 82
+100 91 0 88 99 70 68
+69 65 77 0 65 68 75
+63 65 91 96 0 92 100
+65 76 85 62 89 0 75
+93 83 74 65 88 84 0
+</pre>
+        </td>
+
+        <td>
+          <pre>
+386
+1 2 3 5
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="race"
+                                                                                        data-submit-url="/problems/race/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="3767313800129831239826716955705790338777"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">6 seconds</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">6.3</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/race/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/race/file/statement/samples.zip" class="flex gap-3" download="race.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Howard%20Cheng">Howard Cheng</a></span><span class="flex gap-3"><a href="/problem-sources/Rocky%20Mountain%20Regional%20Contest%20%28RMRC%29%202015">Rocky Mountain Regional Contest (RMRC) 2015</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="e09a26d7f2a5039d025af01ca5c1843af15c0711d9bd98c7653e8da3b0bc226b" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/binarysearch",
+  "ProblemTitle": "Binary Search",
+  "ProblemSlug": "binarysearch",
+  "ProblemDescription": "You are given an undirected graph with n vertices and m edges. Each vertex v has a number a_v written on it. This number is either 0 or 1. A walk is a sequence v_1v_2 \\dots v_k of vertices in the graph such that any two consecutive vertices are connected by an edge. We call a binary sequence\\[ s = s_1s_2 \\dots s_k \\] walkable if there is a walk v_1v_2 \\dots v_k in the graph that satisfies $a_{v_1} a_{v_2} \\dots a_{v_k} = s$. In other words, a binary sequence is walkable if it is possible to obtain s by walking in the graph and writing down the binary numbers in the order that they are visited. An example is visualized in Figure 1. Figure 1: Illustration of Sample Input 1. Every binary sequence of length at most 3 is walkable. Your task is to find the length of a shortest binary sequence that is not walkable. Input The input consists of: One line with two integers n and m (1 <= n <= 3 * 10^5, $0 <= m <= 3 * 10^5$), the number of vertices and the number of edges. One line with n integers $a_1,\\dots , a_n (a_v \\in \\{ 0, 1\\} for each v), where a_v$ is the number written on vertex v. m lines, each with two integers u and v (1 <= u,v <= n, u != v), denoting that the vertices u and v are connected by an edge. It is guaranteed that every pair of vertices is connected by at most one edge. Output If every binary sequence is walkable, output “infinity”. Otherwise, output the length of a shortest binary sequence that is not walkable.",
+  "ProblemDescriptionHtml": "<p>You are given an undirected graph with <span class=\"tex2jax_process\">$n$</span> vertices and <span class=\"tex2jax_process\">$m$</span> edges. Each vertex <span class=\"tex2jax_process\">$v$</span> has a number <span class=\"tex2jax_process\">$a_v$</span> written on it. This number iseither <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>. A <em>walk</em> is a sequence<span class=\"tex2jax_process\">$v_1v_2 \\dots v_k$</span> ofvertices in the graph such that any two consecutive verticesare connected by an edge. We call a binarysequence</p><span class=\"tex2jax_process\">\\[ s = s_1s_2 \\dotss_k \\]</span><p><i class=\"itshape\">walkable</i> if there is a walk<span class=\"tex2jax_process\">$v_1v_2 \\dots v_k$</span> in thegraph that satisfies <span class=\"tex2jax_process\">$a_{v_1}a_{v_2} \\dots a_{v_k} = s$</span>.</p><p>In other words, a binary sequence is walkable if it ispossible to obtain <span class=\"tex2jax_process\">$s$</span> bywalking in the graph and writing down the binary numbers in theorder that they are visited. An example is visualized inFigure&nbsp;1.</p><div id=\"fig:sample_bs\" class=\"figure\"><center><img src=\"/problems/binarysearch/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{sample.pdf}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1. Everybinary sequence of length at most <span class=\"tex2jax_process\">$3$</span> is walkable.</div></center></div><p>Your task is to find the length of a shortest binarysequence that is not walkable.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 3 \\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\leq m \\leq 3 \\cdot10^5$</span>), the number of vertices and the number ofedges.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1,\\dots ,a_n$</span> (<span class=\"tex2jax_process\">$a_v \\in \\{ 0,1\\} $</span> for each <span class=\"tex2jax_process\">$v$</span>), where <span class=\"tex2jax_process\">$a_v$</span> is the number written onvertex <span class=\"tex2jax_process\">$v$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u,v \\leq n$</span>, <span class=\"tex2jax_process\">$u \\neq v$</span>), denoting that thevertices <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span> are connected byan edge. It is guaranteed that every pair of vertices isconnected by at most one edge.</p></li></ul><h2>Output</h2><p>If every binary sequence is walkable, output “<tt class=\"ttfamily\">infinity</tt>”. Otherwise, output the length of ashortest binary sequence that is not walkable.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 3 \\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\leq m \\leq 3 \\cdot10^5$</span>), the number of vertices and the number ofedges.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1,\\dots ,a_n$</span> (<span class=\"tex2jax_process\">$a_v \\in \\{ 0,1\\} $</span> for each <span class=\"tex2jax_process\">$v$</span>), where <span class=\"tex2jax_process\">$a_v$</span> is the number written onvertex <span class=\"tex2jax_process\">$v$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u,v \\leq n$</span>, <span class=\"tex2jax_process\">$u \\neq v$</span>), denoting that thevertices <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span> are connected byan edge. It is guaranteed that every pair of vertices isconnected by at most one edge.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and m (1 <= n <= 3 * 10^5, $0 <= m <= 3 * 10^5$), the number of vertices and the number of edges. One line with n integers $a_1,\\dots , a_n (a_v \\in \\{ 0, 1\\} for each v), where a_v$ is the number written on vertex v. m lines, each with two integers u and v (1 <= u,v <= n, u != v), denoting that the vertices u and v are connected by an edge. It is guaranteed that every pair of vertices is connected by at most one edge."
+  },
+  "OutputSection": {
+    "html": "<p>If every binary sequence is walkable, output “<tt class=\"ttfamily\">infinity</tt>”. Otherwise, output the length of ashortest binary sequence that is not walkable.</p>",
+    "text": "If every binary sequence is walkable, output “infinity”. Otherwise, output the length of a shortest binary sequence that is not walkable."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n0 0 1 1\n1 2\n1 3\n2 3\n3 4",
+      "output": "4"
+    },
+    {
+      "input": "6 7\n0 0 1 1 0 1\n1 2\n3 1\n1 4\n2 3\n4 2\n3 4\n5 6",
+      "output": "infinity"
+    },
+    {
+      "input": "1 0\n0",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.17",
+    "shortest": "698",
+    "fullSolves": "11",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

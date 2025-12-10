@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/cupid",
+  "ProblemTitle": "Curious Cupid",
+  "ProblemSlug": "cupid",
+  "ProblemDescription": "There are K different languages in the world. Each person speaks one and only one language. There are exactly N single men and N single women. Cupid, the god of love, wants to match every single man to a single woman, and vice versa. Everybody wants to find a partner who speaks the same language as s/he does. Communication between the couple is very important! Cupid asks these N men to stand in a line, and likewise for the N women. Cupid knows that the ith man speaks language a_ i and the ith woman speaks language b_ i. It is too hard for Cupid to match all people at the same time. What Cupid does is to repeatedly look at some specific interval in these two lines, pick the men and women in that interval and find the maximum number of man-woman pairs who speak the same language and can be matched. Input The first line contains three integers N, M and K $(1 <= N <= 50\\, 000, 1 <= M <= 50\\, 000, 1 <= K <= 1\\, 000\\, 000)$. The second line contains N integers a_0, a_1, a_2, \\dots , a_{N-1}, where a_ i (0 <= a_ i < K) is the language spoken by the ith man. The third line contains N integers b_0, b_1, b_2, \\dots , b_{N-1}, where b_ i (0 <= b_ i < K) is the language spoken by the ith woman. In the next M lines, each line contains two integers L and R (0 <= L <= R < N), representing the starting and ending index of the interval. That is, Cupid is looking at men L, L+1, \\dots , R and women $L, L+1, \\dots , R$. Output For each interval, print the maximum number of couples Cupid could match.",
+  "ProblemDescriptionHtml": "<p>There are <span class=\"tex2jax_process\">$K$</span> differentlanguages in the world. Each person speaks one and only onelanguage. There are exactly <span class=\"tex2jax_process\">$N$</span> single men and <span class=\"tex2jax_process\">$N$</span> single women.</p><p>Cupid, the god of love, wants to match every single man to asingle woman, and vice versa. Everybody wants to find a partnerwho speaks the same language as s/he does. Communicationbetween the couple is very important! Cupid asks these<span class=\"tex2jax_process\">$N$</span> men to stand in aline, and likewise for the <span class=\"tex2jax_process\">$N$</span> women. Cupid knows that the<span class=\"tex2jax_process\">$i$</span>th man speaks language<span class=\"tex2jax_process\">$a_ i$</span> and the<span class=\"tex2jax_process\">$i$</span>th woman speakslanguage <span class=\"tex2jax_process\">$b_ i$</span>.</p><p>It is too hard for Cupid to match all people at the sametime. What Cupid does is to repeatedly look at some specificinterval in these two lines, pick the men and women in thatinterval and find the maximum number of man-woman pairs whospeak the same language and can be matched.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 50\\, 000, 1 \\leq M \\leq50\\, 000, 1 \\leq K \\leq 1\\, 000\\, 000)$</span>.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_0, a_1, a_2, \\dots , a_{N-1}$</span>,where <span class=\"tex2jax_process\">$a_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; K$</span>)is the language spoken by the <span class=\"tex2jax_process\">$i$</span>th man.</p></li><li><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_0, b_1, b_2, \\dots , b_{N-1}$</span>,where <span class=\"tex2jax_process\">$b_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq b_ i &lt; K$</span>)is the language spoken by the <span class=\"tex2jax_process\">$i$</span>th woman.</p></li><li><p>In the next <span class=\"tex2jax_process\">$M$</span>lines, each line contains two integers <span class=\"tex2jax_process\">$L$</span> and <span class=\"tex2jax_process\">$R$</span> (<span class=\"tex2jax_process\">$0 \\leq L \\leq R &lt; N$</span>),representing the starting and ending index of the interval.That is, Cupid is looking at men <span class=\"tex2jax_process\">$L, L+1, \\dots , R$</span> and women<span class=\"tex2jax_process\">$L, L+1, \\dots ,R$</span>.</p></li></ul><h2>Output</h2><p>For each interval, print the maximum number of couples Cupidcould match.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 50\\, 000, 1 \\leq M \\leq50\\, 000, 1 \\leq K \\leq 1\\, 000\\, 000)$</span>.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_0, a_1, a_2, \\dots , a_{N-1}$</span>,where <span class=\"tex2jax_process\">$a_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq a_ i &lt; K$</span>)is the language spoken by the <span class=\"tex2jax_process\">$i$</span>th man.</p></li><li><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_0, b_1, b_2, \\dots , b_{N-1}$</span>,where <span class=\"tex2jax_process\">$b_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq b_ i &lt; K$</span>)is the language spoken by the <span class=\"tex2jax_process\">$i$</span>th woman.</p></li><li><p>In the next <span class=\"tex2jax_process\">$M$</span>lines, each line contains two integers <span class=\"tex2jax_process\">$L$</span> and <span class=\"tex2jax_process\">$R$</span> (<span class=\"tex2jax_process\">$0 \\leq L \\leq R &lt; N$</span>),representing the starting and ending index of the interval.That is, Cupid is looking at men <span class=\"tex2jax_process\">$L, L+1, \\dots , R$</span> and women<span class=\"tex2jax_process\">$L, L+1, \\dots ,R$</span>.</p></li></ul>",
+    "text": "The first line contains three integers N, M and K $(1 <= N <= 50\\, 000, 1 <= M <= 50\\, 000, 1 <= K <= 1\\, 000\\, 000)$. The second line contains N integers a_0, a_1, a_2, \\dots , a_{N-1}, where a_ i (0 <= a_ i < K) is the language spoken by the ith man. The third line contains N integers b_0, b_1, b_2, \\dots , b_{N-1}, where b_ i (0 <= b_ i < K) is the language spoken by the ith woman. In the next M lines, each line contains two integers L and R (0 <= L <= R < N), representing the starting and ending index of the interval. That is, Cupid is looking at men L, L+1, \\dots , R and women $L, L+1, \\dots , R$."
+  },
+  "OutputSection": {
+    "html": "<p>For each interval, print the maximum number of couples Cupidcould match.</p>",
+    "text": "For each interval, print the maximum number of couples Cupid could match."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4 2\n0 0 1\n0 0 0\n0 0\n2 2\n0 1\n1 2",
+      "output": "1\n0\n2\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Law Wai Hon"
+    ],
+    "source": "Hong Kong Regional Online Preliminary 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "955",
+    "fullSolves": "152",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

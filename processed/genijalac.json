@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/genijalac",
+  "ProblemTitle": "Genijalac",
+  "ProblemSlug": "genijalac",
+  "ProblemDescription": "Mirko is a genius. But the purpose of his inventions is not always obvious. His latest invention, the Shuffle-o-matic 3175, is one of those. The Shuffle-o-matic is used in a very special way. First Mirko places N paper cards, with numbers 1 to N printed on them, on the Shuffle-o-matic working surface. Then he inputs the shuffle sequence in the special input console and hits the go button. The machine than reads the paper cards and outputs the read sequence of numbers on its output tape. It than shuffles the cards according to the shuffle sequence. After that it reads the newly obtaind sequence and writes it onto a new line on its output tape. Then it procedes to shuffle the cards again acording to the same shuffle sequence, scans and writes the output to the tape. The machine does this until it runs out of tape. After experimenting with the machine Mirko decided to rest a bit on the floor. There he noticed a piece of output tape. The piece is neatly cut just before the A-th output row and just after the B-th output row. It is also missing the first C numbers and the last D numbers in all rows. He now wonders how many rows on that piece of paper have the property that all numbers in the row, that are still on the paper, are in the exact same spot they were before all the shuffling began. Case 1 Shuffle-o-matic outputs: 1 2 3 4 1 3 4 2 1 2 3 4 1 3 4 2 1 4 2 3 1 2 3 4 Mirko finds: 1 2 3 1 3 4 1 4 2 1 2 3 1 3 4 The first and fourth rows are interesting to Mirko. Case 2 Shuffle-o-matic outputs: 1 2 3 4 5 6 7 2 3 1 6 4 7 5 3 1 2 7 6 5 4 1 2 3 5 7 4 6 2 3 1 4 5 6 7 3 1 2 6 4 7 5 1 2 3 7 6 5 4 2 3 1 5 7 4 6 3 1 2 4 5 6 7 1 2 3 6 4 7 5 Case 3 Shuffle-o-matic outputs: 1 2 3 4 5 6 6 3 5 4 2 1 1 5 2 4 3 6 6 2 3 4 5 1 1 3 5 4 2 6 6 5 2 4 3 1 1 2 3 4 5 6 6 3 5 4 2 1 1 5 2 4 3 6 6 2 3 4 5 1 1 3 5 4 2 6 Figure 1: Sample tests description Input The first line of input contains integers N, A, B, C and D in that order (1 <= N <= 500\\, 000, A <= B <= 10^{12}, 0 <= C, D <= N, C + D < N). The second line contains the shuffle sequence. The sequence is given as a permutation of numbers 1 to N. If the k-th number in the shuffle sequence is x, after each shuffle the k-th element in the resulting sequence is the x-th element in the previous sequence. Output In the first and only line of input print the number of rows that have the property Mirko is looking for.",
+  "ProblemDescriptionHtml": "<p>Mirko is a genius. But the purpose of his inventions is notalways obvious. His latest invention, the Shuffle-o-matic 3175,is one of those. The Shuffle-o-matic is used in a very specialway. First Mirko places <span class=\"tex2jax_process\">$N$</span> paper cards, with numbers 1 to<span class=\"tex2jax_process\">$N$</span> printed on them, onthe Shuffle-o-matic working surface. Then he inputs the<em>shuffle sequence</em> in the special input console and hitsthe go button. The machine than reads the paper cards andoutputs the read sequence of numbers on its output tape. Itthan shuffles the cards according to the shuffle sequence.After that it reads the newly obtaind sequence and writes itonto a new line on its output tape. Then it procedes to shufflethe cards again <em>acording to the same shuffle sequence</em>,scans and writes the output to the tape. The machine does thisuntil it runs out of tape.</p><p>After experimenting with the machine Mirko decided to rest abit on the floor. There he noticed a piece of output tape. Thepiece is neatly cut just before the <span class=\"tex2jax_process\">$A$</span>-th output row and just after the<span class=\"tex2jax_process\">$B$</span>-th output row. It isalso missing the first <span class=\"tex2jax_process\">$C$</span>numbers and the last <span class=\"tex2jax_process\">$D$</span>numbers in all rows.</p><p>He now wonders how many rows on that piece of paper have theproperty that <em>all numbers in the row, that are still on thepaper, are in the exact same spot they were before all theshuffling began</em>.</p><div class=\"figure\"></div><h5>Case 1</h5><p>Shuffle-o-matic outputs:<br><tt class=\"ttfamily\"><b class=\"bfseries\">1 2 3</b> 4<br><b class=\"bfseries\">1 3 4</b> 2<br><b class=\"bfseries\">1 2 3</b> 4<br><b class=\"bfseries\">1 3 4</b> 2<br>1 4 2 3<br>1 2 3 4</tt></p><p>Mirko finds:<br><tt class=\"ttfamily\"><b class=\"bfseries\">1 2 3</b><br>1 3 4<br>1 4 2<br><b class=\"bfseries\">1 2 3</b><br>1 3 4</tt></p><p>The first and fourth rows are interesting to Mirko.</p><h5>Case 2</h5><p>Shuffle-o-matic outputs:<br><tt class=\"ttfamily\">1 2 3 4 5 6 7<br>2 3 1 6 4 7 5<br>3 <b class=\"bfseries\">1 2 7 6</b> 5 4<br>1 <b class=\"bfseries\">2 3 5 7</b> 4 6<br>2 <b class=\"bfseries\">3 1 4 5</b> 6 7<br>3 <b class=\"bfseries\">1 2 6 4</b> 7 5<br>1 <b class=\"bfseries\">2 3 7 6</b> 5 4<br>2 <b class=\"bfseries\">3 1 5 7</b> 4 6<br>3 1 2 4 5 6 7<br>1 2 3 6 4 7 5</tt></p><h5>Case 3</h5><p>Shuffle-o-matic outputs:<br><tt class=\"ttfamily\">1 2 3 4 5 6<br>6 3 5 <b class=\"bfseries\">4 2 1</b><br>1 5 2 <b class=\"bfseries\">4 3 6</b><br>6 2 3 <b class=\"bfseries\">4 5 1</b><br>1 3 5 <b class=\"bfseries\">4 2 6</b><br>6 5 2 <b class=\"bfseries\">4 3 1</b><br>1 2 3 <b class=\"bfseries\"><i class=\"itshape\">4 5 6</i></b><br>6 3 5 <b class=\"bfseries\">4 2 1</b><br>1 5 2 <b class=\"bfseries\">4 3 6</b><br>6 2 3 <b class=\"bfseries\">4 5 1</b><br>1 3 5 <b class=\"bfseries\">4 2 6</b></tt></p><div class=\"caption\"><b>Figure 1</b>: Sample tests description</div><div class=\"figure\"></div><h2>Input</h2><p>The first line of input contains integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$C$</span> and <span class=\"tex2jax_process\">$D$</span> in that order (<span class=\"tex2jax_process\">$1 \\leq N \\leq 500\\, 000$</span>,<span class=\"tex2jax_process\">$A \\leq B \\leq 10^{12}$</span>,<span class=\"tex2jax_process\">$0 \\leq C, D \\leq N$</span>,<span class=\"tex2jax_process\">$C + D &lt; N$</span>).</p><p>The second line contains the shuffle sequence. The sequenceis given as a permutation of numbers 1 to <span class=\"tex2jax_process\">$N$</span>. If the <span class=\"tex2jax_process\">$k$</span>-th number in the shuffle sequenceis <span class=\"tex2jax_process\">$x$</span>, after each shufflethe <span class=\"tex2jax_process\">$k$</span>-th element in theresulting sequence is the <span class=\"tex2jax_process\">$x$</span>-th element in the previoussequence.</p><h2>Output</h2><p>In the first and only line of input print the number of rowsthat have the property Mirko is looking for.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$C$</span> and <span class=\"tex2jax_process\">$D$</span> in that order (<span class=\"tex2jax_process\">$1 \\leq N \\leq 500\\, 000$</span>,<span class=\"tex2jax_process\">$A \\leq B \\leq 10^{12}$</span>,<span class=\"tex2jax_process\">$0 \\leq C, D \\leq N$</span>,<span class=\"tex2jax_process\">$C + D &lt; N$</span>).</p><p>The second line contains the shuffle sequence. The sequenceis given as a permutation of numbers 1 to <span class=\"tex2jax_process\">$N$</span>. If the <span class=\"tex2jax_process\">$k$</span>-th number in the shuffle sequenceis <span class=\"tex2jax_process\">$x$</span>, after each shufflethe <span class=\"tex2jax_process\">$k$</span>-th element in theresulting sequence is the <span class=\"tex2jax_process\">$x$</span>-th element in the previoussequence.</p>",
+    "text": "The first line of input contains integers N, A, B, C and D in that order (1 <= N <= 500\\, 000, A <= B <= 10^{12}, 0 <= C, D <= N, C + D < N). The second line contains the shuffle sequence. The sequence is given as a permutation of numbers 1 to N. If the k-th number in the shuffle sequence is x, after each shuffle the k-th element in the resulting sequence is the x-th element in the previous sequence."
+  },
+  "OutputSection": {
+    "html": "<p>In the first and only line of input print the number of rowsthat have the property Mirko is looking for.</p>",
+    "text": "In the first and only line of input print the number of rows that have the property Mirko is looking for."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1 5 0 1\n1 3 4 2",
+      "output": "2"
+    },
+    {
+      "input": "7 3 8 1 2\n2 3 1 6 4 7 5",
+      "output": "0"
+    },
+    {
+      "input": "6 2 11 3 0\n6 3 5 4 2 1",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Marko Ivanković",
+      "Goran Žužić",
+      "Filip Barl"
+    ],
+    "source": "Croatian Open Competition in Informatics 2009/2010, contest #1",
+    "fastest": "0.01",
+    "shortest": "322",
+    "fullSolves": "37",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

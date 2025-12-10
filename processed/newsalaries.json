@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/newsalaries",
+  "ProblemTitle": "New Salaries",
+  "ProblemSlug": "newsalaries",
+  "ProblemDescription": "Oh no! As a result of recent elections the “Random Laws” party took control of the government. This is going to have bad consequences for Mr. Bourgeois’ company, which just approved the way new salaries will be calculated. The company has N workers and the salary for worker i is going to be determined as a number drawn uniformly from the range [L_ i, R_ i]. Since the company already figured out which workers are the most efficient ones, for each i in [2, N], we know that L_{i-1} <= L_ i and R_{i-1} <= R_ i, but note that as a result of chance, worker i-1 might still end up with a larger salary than worker i. The new government introduced a law, where any worker who got a smaller salary than a coworker can sue the company for the amount of their difference. What’s even more atrocious is that they can do it for every worker who got a larger salary. So if there were three employees: Alice, Bob, and Charlie, who got salaries of 1, 3, and 7 coins respectively, then employee Bob can sue with regards to Charlie for 4 coins, while Alice can sue for 2 coins because of Bob and for 6 coins because of Charlie. The total amount of damages the company will have to pay is 12. While the exact salary amounts are not known yet, Mr. Bourgeois would like to find out the expected amount of damages that his company will have to pay. Since the answer can be very big, output the answer divided by N^2. Input The first line contains N, ($1 <= N <= 100\\, 000). The next N$ lines each contain two real numbers L_ i and R_ i (1 <= L_ i <= R_ i <= 10^6). All real numbers in the input have at most 6 digits after the decimal point. Output Output one number: expected payment divided by N^2. Your answer will be considered correct if its absolute or relative error is less than 10^{-4}.",
+  "ProblemDescriptionHtml": "<p>Oh no! As a result of recent elections the “Random Laws”party took control of the government. This is going to have badconsequences for Mr. Bourgeois’ company, which just approvedthe way new salaries will be calculated. The company has<span class=\"tex2jax_process\">$N$</span> workers and the salaryfor worker <span class=\"tex2jax_process\">$i$</span> is going tobe determined as a number drawn uniformly from the range<span class=\"tex2jax_process\">$[L_ i, R_ i]$</span>. Since thecompany already figured out which workers are the mostefficient ones, for each <span class=\"tex2jax_process\">$i$</span> in <span class=\"tex2jax_process\">$[2, N]$</span>, we know that <span class=\"tex2jax_process\">$L_{i-1} \\leq L_ i$</span> and <span class=\"tex2jax_process\">$R_{i-1} \\leq R_ i$</span>, but note that asa result of chance, worker <span class=\"tex2jax_process\">$i-1$</span> might still end up with a largersalary than worker <span class=\"tex2jax_process\">$i$</span>.</p><p>The new government introduced a law, where any worker whogot a smaller salary than a coworker can sue the company forthe amount of their difference. What’s even more atrocious isthat they can do it for every worker who got a larger salary.So if there were three employees: Alice, Bob, and Charlie, whogot salaries of <span class=\"tex2jax_process\">$1$</span>,<span class=\"tex2jax_process\">$3$</span>, and <span class=\"tex2jax_process\">$7$</span> coins respectively, then employeeBob can sue with regards to Charlie for <span class=\"tex2jax_process\">$4$</span> coins, while Alice can sue for<span class=\"tex2jax_process\">$2$</span> coins because of Boband for <span class=\"tex2jax_process\">$6$</span> coins becauseof Charlie. The total amount of damages the company will haveto pay is <span class=\"tex2jax_process\">$12$</span>.</p><p>While the exact salary amounts are not known yet, Mr.Bourgeois would like to find out the expected amount of damagesthat his company will have to pay. Since the answer can be verybig, output the answer divided by <span class=\"tex2jax_process\">$N^2$</span>.</p><h2>Input</h2><p>The first line contains <span class=\"tex2jax_process\">$N$</span>, (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>). The next <span class=\"tex2jax_process\">$N$</span> lines each contain two realnumbers <span class=\"tex2jax_process\">$L_ i$</span> and<span class=\"tex2jax_process\">$R_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq L_ i \\leq R_ i \\leq 10^6$</span>).All real numbers in the input have at most <span class=\"tex2jax_process\">$6$</span> digits after the decimalpoint.</p><h2>Output</h2><p>Output one number: expected payment divided by <span class=\"tex2jax_process\">$N^2$</span>. Your answer will be consideredcorrect if its absolute or relative error is less than<span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains <span class=\"tex2jax_process\">$N$</span>, (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>). The next <span class=\"tex2jax_process\">$N$</span> lines each contain two realnumbers <span class=\"tex2jax_process\">$L_ i$</span> and<span class=\"tex2jax_process\">$R_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq L_ i \\leq R_ i \\leq 10^6$</span>).All real numbers in the input have at most <span class=\"tex2jax_process\">$6$</span> digits after the decimalpoint.</p>",
+    "text": "The first line contains N, ($1 <= N <= 100\\, 000). The next N$ lines each contain two real numbers L_ i and R_ i (1 <= L_ i <= R_ i <= 10^6). All real numbers in the input have at most 6 digits after the decimal point."
+  },
+  "OutputSection": {
+    "html": "<p>Output one number: expected payment divided by <span class=\"tex2jax_process\">$N^2$</span>. Your answer will be consideredcorrect if its absolute or relative error is less than<span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+    "text": "Output one number: expected payment divided by N^2. Your answer will be considered correct if its absolute or relative error is less than 10^{-4}."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1.2 10.2\n2.2 15.2",
+      "output": "1.114672365"
+    },
+    {
+      "input": "3\n1 3\n3 5\n100 120",
+      "output": "24"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Volodymyr Lyubinets"
+    ],
+    "source": "2018 ACM-ICPC North Central North America Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.04",
+    "shortest": "1024",
+    "fullSolves": "34",
+    "ratio": "47%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

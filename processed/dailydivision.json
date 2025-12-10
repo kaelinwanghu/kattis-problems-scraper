@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/dailydivision",
+  "ProblemTitle": "Daily Division",
+  "ProblemSlug": "dailydivision",
+  "ProblemDescription": "Photo by biskyt30. Oostende Beach is a very long beach located in the north of Belgium. On this beach, there are n huts located along a straight line. People can rent a room in one of those huts to spend their beach vacations together with the other tenants. Every day at lunch time, a food truck drives by to serve fries to the guests. The truck parks in front of one of the huts and people form two queues. The people staying in huts to the left of the food truck queue on the left, and the people to the right of the food truck queue on the right. The people staying in the hut in front of the food truck split their group in half, one half going to the left queue and the other half going to the right queue. If this is an odd number of people, the remaining person will go to the queue with fewer people, or choose one randomly if the queues have the same length. The food truck always positions itself so that the difference between the number of people in the left queue and the number of people in the right queue is as small as possible. Each night the number of guests in exactly one of the huts changes. Can you help the food truck find the best position for each day? Input The first line of the input consists of two integers 1<= n <= 10^5, the number of huts, and 1<= q<= 10^5, the number of days. The second line has n integers a_0, \\dots , a_{n-1} satisfying 1<= a_ i <= 10^6 for 0<= i < n, where a_ i is the current number of people in hut i. Then follow q lines with two integers 0<= i<n and 1<= x <= 10^6. The j^\\textrm {th} of these lines indicates that at day j the number of people in hut i changes to x. Output Print q lines: the optimal position of the food truck after each of the q nights. If there are multiple optimal positions, print the smallest one.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/dailydivision/file/statement/en/img-0001.jpg\" alt=\"/problems/dailydivision/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://www.flickr.com/photos/biskyt30/4236217625/\">biskyt30</a>.</div></div><p>Oostende Beach is a very long beach located in the north ofBelgium. On this beach, there are <span class=\"tex2jax_process\">$n$</span> huts located along a straightline. People can rent a room in one of those huts to spendtheir beach vacations together with the other tenants.</p><p>Every day at lunch time, a food truck drives by to servefries to the guests. The truck parks in front of one of thehuts and people form two queues. The people staying in huts tothe left of the food truck queue on the left, and the people tothe right of the food truck queue on the right. The peoplestaying in the hut in front of the food truck split their groupin half, one half going to the left queue and the other halfgoing to the right queue. If this is an odd number of people,the remaining person will go to the queue with fewer people, orchoose one randomly if the queues have the same length. Thefood truck always positions itself so that the differencebetween the number of people in the left queue and the numberof people in the right queue is as small as possible.</p><p>Each night the number of guests in exactly one of the hutschanges. Can you help the food truck find the best position foreach day?</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line of the input consists of two integers<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>,the number of huts, and <span class=\"tex2jax_process\">$1\\leq q\\leq 10^5$</span>, the number ofdays.</p></li><li><p>The second line has <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_0$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$a_{n-1}$</span> satisfying <span class=\"tex2jax_process\">$1\\leq a_ i \\leq 10^6$</span> for<span class=\"tex2jax_process\">$0\\leq i &lt; n$</span>,where <span class=\"tex2jax_process\">$a_ i$</span> is thecurrent number of people in hut <span class=\"tex2jax_process\">$i$</span>.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$q$</span>lines with two integers <span class=\"tex2jax_process\">$0\\leq i&lt;n$</span> and <span class=\"tex2jax_process\">$1\\leq x \\leq 10^6$</span>. The<span class=\"tex2jax_process\">$j^\\textrm {th}$</span> ofthese lines indicates that at day <span class=\"tex2jax_process\">$j$</span> the number of people in hut<span class=\"tex2jax_process\">$i$</span> changes to<span class=\"tex2jax_process\">$x$</span>.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Print <span class=\"tex2jax_process\">$q$</span> lines:the optimal position of the food truck after each of the<span class=\"tex2jax_process\">$q$</span> nights. If thereare multiple optimal positions, print the smallest one.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line of the input consists of two integers<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>,the number of huts, and <span class=\"tex2jax_process\">$1\\leq q\\leq 10^5$</span>, the number ofdays.</p></li><li><p>The second line has <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_0$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$a_{n-1}$</span> satisfying <span class=\"tex2jax_process\">$1\\leq a_ i \\leq 10^6$</span> for<span class=\"tex2jax_process\">$0\\leq i &lt; n$</span>,where <span class=\"tex2jax_process\">$a_ i$</span> is thecurrent number of people in hut <span class=\"tex2jax_process\">$i$</span>.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$q$</span>lines with two integers <span class=\"tex2jax_process\">$0\\leq i&lt;n$</span> and <span class=\"tex2jax_process\">$1\\leq x \\leq 10^6$</span>. The<span class=\"tex2jax_process\">$j^\\textrm {th}$</span> ofthese lines indicates that at day <span class=\"tex2jax_process\">$j$</span> the number of people in hut<span class=\"tex2jax_process\">$i$</span> changes to<span class=\"tex2jax_process\">$x$</span>.</p></li></ul>",
+    "text": "The first line of the input consists of two integers 1<= n <= 10^5, the number of huts, and 1<= q<= 10^5, the number of days. The second line has n integers a_0, \\dots , a_{n-1} satisfying 1<= a_ i <= 10^6 for 0<= i < n, where a_ i is the current number of people in hut i. Then follow q lines with two integers 0<= i<n and 1<= x <= 10^6. The j^\\textrm {th} of these lines indicates that at day j the number of people in hut i changes to x."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Print <span class=\"tex2jax_process\">$q$</span> lines:the optimal position of the food truck after each of the<span class=\"tex2jax_process\">$q$</span> nights. If thereare multiple optimal positions, print the smallest one.</p></li></ul>",
+    "text": "Print q lines: the optimal position of the food truck after each of the q nights. If there are multiple optimal positions, print the smallest one."
+  },
+  "SampleIO": [
+    {
+      "input": "5 4\n3 1 3 4 2\n0 5\n0 9\n4 5\n2 1",
+      "output": "2\n1\n2\n1"
+    },
+    {
+      "input": "4 8\n1 1 1 1\n2 2\n1 2\n2 1\n1 1\n3 2\n2 2\n1 2\n2 1",
+      "output": "1\n1\n1\n1\n1\n2\n2\n2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "847",
+    "fullSolves": "83",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

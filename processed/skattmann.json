@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/skattmann",
+  "ProblemTitle": "Skattmann",
+  "ProblemSlug": "skattmann",
+  "ProblemDescription": "Image taken from commons.wikimedia.org You just got paid, all numbers from 1 to n are now in your possession after a hard month. But unfortunately things aren’t quite so simple, because now you have to pay tax. You sit down across from the Skattmann, and the game begins. You may take one of the numbers from 1 to n to keep. If you take the number m the Skattmann takes all numbers d that divide m, and if there is no such number d you aren’t allowed to take m since everything has to be taxed. For example you are not allowed to start by taking 1. At the end the Skattmann takes all remaining numbers. Your goal is to pay the minimum tax possible, at least strictly less than $50\\% . For example if n = 13 we can start by taking 13$ and the Skattmann takes 1. If we then take 9 the Skattmann takes 3. Next we could take 10 and then the Skattmann takes both 2 and 5. If we then take 8 the Skattmann takes 4. Finally if we take 12 the Skattmann takes 6, and then both 7 and 11 because we can’t take either of them so the game is over. In total we get 52 and the Skattmann gets 39, so we got more than half. Input The input contains a single integer 4 <= n <= 10\\, 000. Output First print the number of numbers you intend to take on its own line. On the next line print the numbers you intend to take, in the order you intend to take them, with a single space between numbers. Scoring The solution will be run on 100 different test cases. If if the solution returns an invalid answer, no points are given. If the judge solution gets s and you get x you get $(4x - n(n + 1)) / (4s - n(n + 1)) points for that test case, at least 0 points and at most 1$ points though. This means that if you pay 50\\% tax you get 0 points, increasing linearly to 1 point as you get closer to the judge solution. The test cases are divided into two 50 test groups, one has n <= 1\\, 000 and the other has $1\\, 000 < n <= 10\\, 000$.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/skattmann/file/statement/en/img-0001.jpg\" alt=\"/problems/skattmann/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image taken from <a href=\"https://commons.wikimedia.org/wiki/File:RISD_Tax_Collectors.jpg\">commons.wikimedia.org</a></div></div><p>You just got paid, all numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> are now in your possession after ahard month. But unfortunately things aren’t quite so simple,because now you have to pay tax. You sit down across from theSkattmann, and the game begins. You may take one of the numbersfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> to keep. If you take the number<span class=\"tex2jax_process\">$m$</span> the Skattmann takesall numbers <span class=\"tex2jax_process\">$d$</span> thatdivide <span class=\"tex2jax_process\">$m$</span>, and if thereis no such number <span class=\"tex2jax_process\">$d$</span> youaren’t allowed to take <span class=\"tex2jax_process\">$m$</span>since everything has to be taxed. For example you are notallowed to start by taking <span class=\"tex2jax_process\">$1$</span>. At the end the Skattmann takesall remaining numbers.</p><p>Your goal is to pay the minimum tax possible, at leaststrictly less than <span class=\"tex2jax_process\">$50\\%$</span>. For example if <span class=\"tex2jax_process\">$n =13$</span> we can start by taking <span class=\"tex2jax_process\">$13$</span> and the Skattmann takes<span class=\"tex2jax_process\">$1$</span>. If we then take<span class=\"tex2jax_process\">$9$</span> the Skattmann takes<span class=\"tex2jax_process\">$3$</span>. Next we could take<span class=\"tex2jax_process\">$10$</span> and then theSkattmann takes both <span class=\"tex2jax_process\">$2$</span>and <span class=\"tex2jax_process\">$5$</span>. If we then take<span class=\"tex2jax_process\">$8$</span> the Skattmann takes<span class=\"tex2jax_process\">$4$</span>. Finally if we take<span class=\"tex2jax_process\">$12$</span> the Skattmann takes<span class=\"tex2jax_process\">$6$</span>, and then both<span class=\"tex2jax_process\">$7$</span> and <span class=\"tex2jax_process\">$11$</span> because we can’t take either ofthem so the game is over. In total we get <span class=\"tex2jax_process\">$52$</span> and the Skattmann gets<span class=\"tex2jax_process\">$39$</span>, so we got more thanhalf.</p><h2>Input</h2><p>The input contains a single integer <span class=\"tex2jax_process\">$4 \\leq n \\leq 10\\, 000$</span>.</p><h2>Output</h2><p>First print the number of numbers you intend to take on itsown line. On the next line print the numbers you intend totake, in the order you intend to take them, with a single spacebetween numbers.</p><h2>Scoring</h2><p>The solution will be run on <span class=\"tex2jax_process\">$100$</span> different test cases. If if thesolution returns an invalid answer, no points are given. If thejudge solution gets <span class=\"tex2jax_process\">$s$</span>and you get <span class=\"tex2jax_process\">$x$</span> you get<span class=\"tex2jax_process\">$(4x - n(n + 1)) / (4s - n(n +1))$</span> points for that test case, at least <span class=\"tex2jax_process\">$0$</span> points and at most <span class=\"tex2jax_process\">$1$</span> points though. This means that ifyou pay <span class=\"tex2jax_process\">$50\\% $</span> tax youget <span class=\"tex2jax_process\">$0$</span> points, increasinglinearly to <span class=\"tex2jax_process\">$1$</span> point asyou get closer to the judge solution.</p><p>The test cases are divided into two <span class=\"tex2jax_process\">$50$</span> test groups, one has <span class=\"tex2jax_process\">$n \\leq 1\\, 000$</span> and the other has<span class=\"tex2jax_process\">$1\\, 000 &lt; n \\leq 10\\,000$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a single integer <span class=\"tex2jax_process\">$4 \\leq n \\leq 10\\, 000$</span>.</p>",
+    "text": "The input contains a single integer 4 <= n <= 10\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>First print the number of numbers you intend to take on itsown line. On the next line print the numbers you intend totake, in the order you intend to take them, with a single spacebetween numbers.</p><h2>Scoring</h2><p>The solution will be run on <span class=\"tex2jax_process\">$100$</span> different test cases. If if thesolution returns an invalid answer, no points are given. If thejudge solution gets <span class=\"tex2jax_process\">$s$</span>and you get <span class=\"tex2jax_process\">$x$</span> you get<span class=\"tex2jax_process\">$(4x - n(n + 1)) / (4s - n(n +1))$</span> points for that test case, at least <span class=\"tex2jax_process\">$0$</span> points and at most <span class=\"tex2jax_process\">$1$</span> points though. This means that ifyou pay <span class=\"tex2jax_process\">$50\\% $</span> tax youget <span class=\"tex2jax_process\">$0$</span> points, increasinglinearly to <span class=\"tex2jax_process\">$1$</span> point asyou get closer to the judge solution.</p><p>The test cases are divided into two <span class=\"tex2jax_process\">$50$</span> test groups, one has <span class=\"tex2jax_process\">$n \\leq 1\\, 000$</span> and the other has<span class=\"tex2jax_process\">$1\\, 000 &lt; n \\leq 10\\,000$</span>.</p>",
+    "text": "First print the number of numbers you intend to take on its own line. On the next line print the numbers you intend to take, in the order you intend to take them, with a single space between numbers. Scoring The solution will be run on 100 different test cases. If if the solution returns an invalid answer, no points are given. If the judge solution gets s and you get x you get $(4x - n(n + 1)) / (4s - n(n + 1)) points for that test case, at least 0 points and at most 1$ points though. This means that if you pay 50\\% tax you get 0 points, increasing linearly to 1 point as you get closer to the judge solution. The test cases are divided into two 50 test groups, one has n <= 1\\, 000 and the other has $1\\, 000 < n <= 10\\, 000$."
+  },
+  "SampleIO": [
+    {
+      "input": "7",
+      "output": "3\n7 4 6"
+    },
+    {
+      "input": "13",
+      "output": "5\n13 9 10 8 12"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0 - 9.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Forritunarkeppni Framhaldsskólanna 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "58158",
+    "fullSolves": "2",
+    "ratio": "4%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

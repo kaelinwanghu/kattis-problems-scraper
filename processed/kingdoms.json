@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/kingdoms",
+  "ProblemTitle": "Kingdoms",
+  "ProblemSlug": "kingdoms",
+  "ProblemDescription": "Several kingdoms got into serious financial troubles. For many years, they have been secretly borrowing more and more money from each other. Now, with their liabilities exposed, the crash is inevitable… There are n kingdoms. For each pair (A, B) of kingdoms, the amount of gold that kingdom A owes to kingdom B is expressed by an integer number d_{AB} (we assume that d_{BA} = -d_{AB}). If a kingdom has negative balance (has to pay more than it can receive), it may bankrupt. Bankruptcy removes all liabilities, both positive and negative, as if the kingdom ceased to exist. The next kingdom may then bankrupt, and so on, until all remaining kingdoms are financially stable. Depending on who falls first, different scenarios may occur—in particular, sometimes only one kingdom might remain. Determine, for every kingdom, whether it can become the only survivor. Input The first line of the input contains the number of test cases T, where 1 \\le T \\le 10\\, 000. The descriptions of the test cases follow: The description of each test case starts with a line containing the number of the kingdoms n, $1 <= n <= 20. Then n$ lines follow, each containing n space-separated numbers. The j-th number in the i-th line is the number d_{ij} of gold coins that the i-th kingdom owes to the j-th one. You may assume that $d_{ii} = 0 and d_{ij} = -d_{ji} for every 1 <= i, j <= n. Also, |d_{ij}| <= 10^{10}$ for all possible i, j. Output Print the answers to the test cases in the order in which they appear in the input. For each test case, print a single line containing the indices of the kingdoms that can become the sole survivors, in increasing order. If there are no such kingdoms, print a single number 0.",
+  "ProblemDescriptionHtml": "<p>Several kingdoms got into serious financial troubles. Formany years, they have been secretly borrowing more and moremoney from each other. Now, with their liabilities exposed, thecrash is inevitable…</p><p>There are <span class=\"tex2jax_process\">$n$</span> kingdoms.For each pair <span class=\"tex2jax_process\">$(A, B)$</span> ofkingdoms, the amount of gold that kingdom <span class=\"tex2jax_process\">$A$</span> owes to kingdom <span class=\"tex2jax_process\">$B$</span> is expressed by an integer number<span class=\"tex2jax_process\">$d_{AB}$</span> (we assume that<span class=\"tex2jax_process\">$d_{BA}$</span> = <span class=\"tex2jax_process\">$-d_{AB}$</span>). If a kingdom has negativebalance (has to pay more than it can receive), it may bankrupt.Bankruptcy removes all liabilities, both positive and negative,as if the kingdom ceased to exist. The next kingdom may thenbankrupt, and so on, until all remaining kingdoms arefinancially stable.</p><p>Depending on who falls first, different scenarios mayoccur—in particular, sometimes only one kingdom might remain.Determine, for every kingdom, whether it can become the onlysurvivor.</p><h2>Input</h2><p>The first line of the input contains the number of testcases <span class=\"tex2jax_process\">$T$</span>, where<span class=\"tex2jax_process\">$1 \\le T \\le 10\\, 000$</span>.The descriptions of the test cases follow:</p><p>The description of each test case starts with a linecontaining the number of the kingdoms <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span>. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each containing<span class=\"tex2jax_process\">$n$</span> space-separatednumbers. The <span class=\"tex2jax_process\">$j$</span>-th numberin the <span class=\"tex2jax_process\">$i$</span>-th line is thenumber <span class=\"tex2jax_process\">$d_{ij}$</span> of goldcoins that the <span class=\"tex2jax_process\">$i$</span>-thkingdom owes to the <span class=\"tex2jax_process\">$j$</span>-thone. You may assume that <span class=\"tex2jax_process\">$d_{ii}= 0$</span> and <span class=\"tex2jax_process\">$d_{ij} =-d_{ji}$</span> for every <span class=\"tex2jax_process\">$1 \\leqi, j \\leq n$</span>. Also, <span class=\"tex2jax_process\">$|d_{ij}| \\leq 10^{10}$</span> for allpossible <span class=\"tex2jax_process\">$i, j$</span>.</p><h2>Output</h2><p>Print the answers to the test cases in the order in whichthey appear in the input. For each test case, print a singleline containing the indices of the kingdoms that can become thesole survivors, in increasing order. If there are no suchkingdoms, print a single number 0.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the number of testcases <span class=\"tex2jax_process\">$T$</span>, where<span class=\"tex2jax_process\">$1 \\le T \\le 10\\, 000$</span>.The descriptions of the test cases follow:</p><p>The description of each test case starts with a linecontaining the number of the kingdoms <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span>. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each containing<span class=\"tex2jax_process\">$n$</span> space-separatednumbers. The <span class=\"tex2jax_process\">$j$</span>-th numberin the <span class=\"tex2jax_process\">$i$</span>-th line is thenumber <span class=\"tex2jax_process\">$d_{ij}$</span> of goldcoins that the <span class=\"tex2jax_process\">$i$</span>-thkingdom owes to the <span class=\"tex2jax_process\">$j$</span>-thone. You may assume that <span class=\"tex2jax_process\">$d_{ii}= 0$</span> and <span class=\"tex2jax_process\">$d_{ij} =-d_{ji}$</span> for every <span class=\"tex2jax_process\">$1 \\leqi, j \\leq n$</span>. Also, <span class=\"tex2jax_process\">$|d_{ij}| \\leq 10^{10}$</span> for allpossible <span class=\"tex2jax_process\">$i, j$</span>.</p>",
+    "text": "The first line of the input contains the number of test cases T, where 1 \\le T \\le 10\\, 000. The descriptions of the test cases follow: The description of each test case starts with a line containing the number of the kingdoms n, $1 <= n <= 20. Then n$ lines follow, each containing n space-separated numbers. The j-th number in the i-th line is the number d_{ij} of gold coins that the i-th kingdom owes to the j-th one. You may assume that $d_{ii} = 0 and d_{ij} = -d_{ji} for every 1 <= i, j <= n. Also, |d_{ij}| <= 10^{10}$ for all possible i, j."
+  },
+  "OutputSection": {
+    "html": "<p>Print the answers to the test cases in the order in whichthey appear in the input. For each test case, print a singleline containing the indices of the kingdoms that can become thesole survivors, in increasing order. If there are no suchkingdoms, print a single number 0.</p>",
+    "text": "Print the answers to the test cases in the order in which they appear in the input. For each test case, print a single line containing the indices of the kingdoms that can become the sole survivors, in increasing order. If there are no such kingdoms, print a single number 0."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n3\n0 -3 1\n3 0 -2\n-1 2 0",
+      "output": "1 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "12 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Leszek Horwath"
+    ],
+    "source": "Central Europe Regional Contest (CERC) 2012",
+    "fastest": "0.29",
+    "shortest": "712",
+    "fullSolves": "58",
+    "ratio": "58%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

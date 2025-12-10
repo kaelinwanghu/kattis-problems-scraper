@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/burglary",
+  "ProblemTitle": "Burglary",
+  "ProblemSlug": "burglary",
+  "ProblemDescription": "The giant Candy-Bar Wall in the Royal Kitchen is used to store…well, candy bars. These are placed in jars on N equal-length shelves. The shelves are positioned in a vertical progression from the ground up, and perfectly aligned horizontally on their rightmost and leftmost edges. Each shelf is partitioned into M equal-sized slots, which can either be empty or occupied by a jar. A jar contains between 1 and 9 candy bars. Every shelf is connected to the one directly below (or to the floor, for the bottommost shelf) by one or more vertical ladders. A ladder connects a slot to the corresponding slot on the shelf below, or to the floor. There is at most one ladder directly under any given slot. The topmost shelf does not contain any jars, but just above it there is a huge open window leading to the Royal Kitchen rooftop. Mini-Fierce-And-Hungry Bandit has surprisingly managed to get into the Royal Kitchen via this top window and now plans a massive candy-bar burglary. More precisely, he intends to do a fun-and-profit “round trip” across the wall, that is: start from the topmost shelf; move down 0 or more shelves, possibly until reaching the floor; and then move up again, to the top window through which he will gracefully exit; while of course grabbing as many candy bars as possible during this trip. The major issue the bandit faces however is that he cannot enter a slot containing a candy jar more than once, since this would trigger a dreadful Candy Alarm. Your mission: help the bandit carefully plan his round trip across the Candy-Bar Wall so as to maximize the number of candy bars he grabs, without triggering any alarm. Input The first line consists of two integers: N (number of shelves) and M (number of slots on a shelf), separated by a space. The following 2N lines each consist of strings of length M depicting, in an ASCII art manner, the shelf and ladder configuration: Line 2k, for 1<= k<= N, comprises the characters ‘-’, ‘1’, …, ‘9’, where a digit x represents a jar containing x candy bars, and ‘-’ denotes an empty slot. Line 2k+1, for 1<= k<= N, comprises the characters ‘.’ and ‘|’, where ‘|’ represents a ladder, and ‘.’ means empty wall space. Limits $1<= N<= 1\\, 000$; $1<= M<= 5\\, 000$; there are between 1 and 10 ladders directly under any shelf. Output The output consists of an integer on a single line, representing the maximum number of candy bars the bandit can collect without triggering any alarm. Notes Slots corresponding to ladder endpoints may contain jars. A slot may be entered either by walking (left to right or right to left) on a shelf, or by reaching the endpoint of a ladder. Slots corresponding to a ladder’s endpoints are necessarily entered if the ladder is used. There are no candy jars on the topmost shelf and on the floor. Example",
+  "ProblemDescriptionHtml": "<p>The giant Candy-Bar Wall in the Royal Kitchen is used tostore…well, candy bars. These are placed in jars on<span class=\"tex2jax_process\">$N$</span> equal-length shelves.The shelves are positioned in a vertical progression from theground up, and perfectly aligned horizontally on theirrightmost and leftmost edges. Each shelf is partitioned into<span class=\"tex2jax_process\">$M$</span> equal-sized slots,which can either be empty or occupied by a jar. A jar containsbetween <span class=\"tex2jax_process\">$1$</span>and&nbsp;<span class=\"tex2jax_process\">$9$</span> candybars.</p><p>Every shelf is connected to the one directly below (or tothe floor, for the bottommost shelf) by one or more verticalladders. A ladder connects a slot to the corresponding slot onthe shelf below, or to the floor. There is at most one ladderdirectly under any given slot.</p><p>The topmost shelf does not contain any jars, but just aboveit there is a huge open window leading to the Royal Kitchenrooftop. Mini-Fierce-And-Hungry Bandit has surprisingly managedto get into the Royal Kitchen via this top window and now plansa massive candy-bar burglary. More precisely, he intends to doa fun-and-profit “round trip” across the wall, that is:</p><ul class=\"itemize\"><li><p>start from the topmost shelf;</p></li><li><p>move down <span class=\"tex2jax_process\">$0$</span> ormore shelves, possibly until reaching the floor;</p></li><li><p>and then move up again, to the top window through whichhe will gracefully exit;</p></li></ul><p>while of course grabbing as many candy bars as possibleduring this trip.</p><p>The major issue the bandit faces however is that he cannotenter a slot containing a candy jar more than once, since thiswould trigger a dreadful Candy Alarm.</p><p>Your mission: help the bandit carefully plan his round tripacross the Candy-Bar Wall so as to maximize the number of candybars he grabs, without triggering any alarm.</p><h3>Input</h3><p>The first line consists of two integers: <span class=\"tex2jax_process\">$N$</span> (number of shelves) and<span class=\"tex2jax_process\">$M$</span> (number of slots on ashelf), separated by a space. The following <span class=\"tex2jax_process\">$2N$</span> lines each consist of strings oflength <span class=\"tex2jax_process\">$M$</span> depicting, inan ASCII art manner, the shelf and ladder configuration:</p><ul class=\"itemize\"><li><p>Line <span class=\"tex2jax_process\">$2k$</span>, for<span class=\"tex2jax_process\">$1\\leq k\\leq N$</span>,comprises the characters ‘<tt class=\"ttfamily\">-</tt>’,‘<tt class=\"ttfamily\">1</tt>’, …, ‘<tt class=\"ttfamily\">9</tt>’, where a digit <span class=\"tex2jax_process\">$x$</span> represents a jar containing<span class=\"tex2jax_process\">$x$</span> candy bars, and‘<tt class=\"ttfamily\">-</tt>’ denotes an empty slot.</p></li><li><p>Line <span class=\"tex2jax_process\">$2k+1$</span>, for<span class=\"tex2jax_process\">$1\\leq k\\leq N$</span>,comprises the characters ‘<tt class=\"ttfamily\">.</tt>’ and‘<tt class=\"ttfamily\">|</tt>’, where ‘<tt class=\"ttfamily\">|</tt>’ represents a ladder, and ‘<tt class=\"ttfamily\">.</tt>’ means empty wall space.</p></li></ul><h3>Limits</h3><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1\\leq N\\leq 1\\,000$</span>;</p></li><li><p><span class=\"tex2jax_process\">$1\\leq M\\leq 5\\,000$</span>;</p></li><li><p>there are between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10$</span> ladders directly under anyshelf.</p></li></ul><h3>Output</h3><p>The output consists of an integer on a single line,representing the maximum number of candy bars the bandit cancollect without triggering any alarm.</p><h3>Notes</h3><ul class=\"itemize\"><li><p>Slots corresponding to ladder endpoints may containjars.</p></li><li><p>A slot may be entered either by walking (left to rightor right to left) on a shelf, or by reaching the endpointof a ladder. Slots corresponding to a ladder’s endpointsare necessarily entered if the ladder is used.</p></li><li><p>There are no candy jars on the topmost shelf and on thefloor.</p></li></ul><h3>Example</h3><center><img src=\"/problems/burglary/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.35\\textwidth ]{burglary.png}\" style=\"width:35.00%\"></center>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "5 20\n--------------------\n.|.....|...|......|.\n1-1--1115-3-1-1--1-1\n....|.........|.....\n---1-11-1-11---1--3-\n.......|.........|..\n-7----9-4-----------\n..|.................\n--------9-----------\n.|.................|",
+      "output": "38"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ioana Ilena"
+    ],
+    "source": "Southwestern Europe Regional Contest (SWERC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "2339",
+    "fullSolves": "26",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

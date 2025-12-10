@@ -1,0 +1,66 @@
+{
+  "URL": "https://open.kattis.com/problems/basicprogramming1",
+  "ProblemTitle": "Basic Programming 1",
+  "ProblemSlug": "basicprogramming1",
+  "ProblemDescription": "You think you can code? This problem will test you on various basic programming techniques. You are given two integers N and t; and then an array A of N integers (0-based indexing). Based on the value of t, you will perform an action on A. t Action Needed 1 Print 7, regardless of the content of A 2 Print “Bigger” if $A[0] > A[1]$, or Print “Equal” if A[0] == A[1], or Print “Smaller” otherwise (without the quotes); Ignore other indices of A, if any 3 Print the median of three integers {A[0], A[1], and A[2]}; Ignore other indices of A, if any 4 Print the sum of all integers in A 5 Print the sum of all even integers in A 6 Apply modulo (%) 26 to each integer in A, Map integer 0/1/\\ldots /25 to character ‘a’/‘b’/$\\ldots $/‘z’, Finally, print the sequence of characters as a string (without the spaces) 7 a. Start from index i = 0; b. Jump to index $i = A[i]$; c. If the current index i is outside the valid bound of [0..N-1], print “Out” and stop; d. Else if the current index i is index N-1, print “Done” and stop; e1. Otherwise, go back to step b; e2. If doing this leads to an infinite loop, print “Cyclic” and stop; (all output are without the quotes) Input The first line of the input contains an integer N and t ($3 <= N <= 200\\, 000; 1 <= t <= 7$). The second line of the input contains N non-negative 32-bit signed integers. Output For each test case, output the required answer based on the value of t. Scoring There are 20 hidden test cases that test various requirements of this problem. All 20 test cases will be tested. Each hidden test case worth 5 points (the 7 sample test cases below worth 0 point).",
+  "ProblemDescriptionHtml": "<p>You think you can code?<br>This problem will test you on various basic programmingtechniques.<br>You are given two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$t$</span>; and then an array <span class=\"tex2jax_process\">$A$</span> of <span class=\"tex2jax_process\">$N$</span> integers (<span class=\"tex2jax_process\">$0$</span>-based indexing).<br>Based on the value of <span class=\"tex2jax_process\">$t$</span>,you will perform an action on <span class=\"tex2jax_process\">$A$</span>.</p><div class=\"table\"><center><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$t$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p>Action Needed</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p>Print <span class=\"tex2jax_process\">$7$</span>,regardless of the content of <span class=\"tex2jax_process\">$A$</span></p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p>Print “<tt class=\"ttfamily\">Bigger</tt>” if<span class=\"tex2jax_process\">$A[0] &gt;A[1]$</span>, or</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Print “<tt class=\"ttfamily\">Equal</tt>” if<span class=\"tex2jax_process\">$A[0] == A[1]$</span>,or</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Print “<tt class=\"ttfamily\">Smaller</tt>”otherwise (without the quotes);</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Ignore other indices of <span class=\"tex2jax_process\">$A$</span>, if any</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p>Print the median of three integers {<span class=\"tex2jax_process\">$A[0]$</span>, <span class=\"tex2jax_process\">$A[1]$</span>, and <span class=\"tex2jax_process\">$A[2]$</span>};</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Ignore other indices of <span class=\"tex2jax_process\">$A$</span>, if any</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p>Print the sum of all integers in <span class=\"tex2jax_process\">$A$</span></p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p>Print the sum of all even integers in <span class=\"tex2jax_process\">$A$</span></p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p>Apply modulo (%) <span class=\"tex2jax_process\">$26$</span> to each integer in<span class=\"tex2jax_process\">$A$</span>,</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Map integer <span class=\"tex2jax_process\">$0$</span>/<span class=\"tex2jax_process\">$1$</span>/<span class=\"tex2jax_process\">$\\ldots $</span>/<span class=\"tex2jax_process\">$25$</span> to character‘a’/‘b’/<span class=\"tex2jax_process\">$\\ldots$</span>/‘z’,</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>Finally, print the sequence of characters as astring (without the spaces)</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p>a. Start from index <span class=\"tex2jax_process\">$i = 0$</span>;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>b. Jump to index <span class=\"tex2jax_process\">$i= A[i]$</span>;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>c. If the current index <span class=\"tex2jax_process\">$i$</span> is outside the validbound of [0..<span class=\"tex2jax_process\">$N$</span>-1], print “<tt class=\"ttfamily\">Out</tt>” and stop;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>d. Else if the current index <span class=\"tex2jax_process\">$i$</span> is index <span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span>, print “<tt class=\"ttfamily\">Done</tt>” and stop;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>e1. Otherwise, go back to step b;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black\">&nbsp;</td><td style=\"text-align:left\"><p>e2. If doing this leads to an infinite loop, print“<tt class=\"ttfamily\">Cyclic</tt>” and stop;</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\">&nbsp;</td><td style=\"text-align:left; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>(all output are without the quotes)</p></td></tr></tbody></table></center></div><h2>Input</h2><p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 200\\, 000$</span>; <span class=\"tex2jax_process\">$1\\leq t \\leq 7$</span>).<br>The second line of the input contains <span class=\"tex2jax_process\">$N$</span> non-negative <span class=\"tex2jax_process\">$32$</span>-bit signed integers.</p><h2>Output</h2><p>For each test case, output the required answer based on thevalue of <span class=\"tex2jax_process\">$t$</span>.</p><h2>Scoring</h2><p>There are <span class=\"tex2jax_process\">$20$</span> hiddentest cases that test various requirements of this problem.<br>All <span class=\"tex2jax_process\">$20$</span> test cases willbe tested.<br>Each hidden test case worth <span class=\"tex2jax_process\">$5$</span> points (the <span class=\"tex2jax_process\">$7$</span> sample test cases below worth<span class=\"tex2jax_process\">$0$</span> point).</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 200\\, 000$</span>; <span class=\"tex2jax_process\">$1\\leq t \\leq 7$</span>).<br>The second line of the input contains <span class=\"tex2jax_process\">$N$</span> non-negative <span class=\"tex2jax_process\">$32$</span>-bit signed integers.</p>",
+    "text": "The first line of the input contains an integer N and t ($3 <= N <= 200\\, 000; 1 <= t <= 7$). The second line of the input contains N non-negative 32-bit signed integers."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output the required answer based on thevalue of <span class=\"tex2jax_process\">$t$</span>.</p><h2>Scoring</h2><p>There are <span class=\"tex2jax_process\">$20$</span> hiddentest cases that test various requirements of this problem.<br>All <span class=\"tex2jax_process\">$20$</span> test cases willbe tested.<br>Each hidden test case worth <span class=\"tex2jax_process\">$5$</span> points (the <span class=\"tex2jax_process\">$7$</span> sample test cases below worth<span class=\"tex2jax_process\">$0$</span> point).</p>",
+    "text": "For each test case, output the required answer based on the value of t. Scoring There are 20 hidden test cases that test various requirements of this problem. All 20 test cases will be tested. Each hidden test case worth 5 points (the 7 sample test cases below worth 0 point)."
+  },
+  "SampleIO": [
+    {
+      "input": "7 1\n1 2 3 4 5 6 7",
+      "output": "7"
+    },
+    {
+      "input": "7 2\n1 2 3 4 5 6 7",
+      "output": "Smaller"
+    },
+    {
+      "input": "7 3\n1 2 3 4 5 6 7",
+      "output": "2"
+    },
+    {
+      "input": "7 4\n1 2 3 4 5 6 7",
+      "output": "28"
+    },
+    {
+      "input": "7 5\n1 2 3 4 5 6 7",
+      "output": "12"
+    },
+    {
+      "input": "10 6\n7 4 11 37 14 22 40 17 11 3",
+      "output": "helloworld"
+    },
+    {
+      "input": "3 7\n1 0 2",
+      "output": "Cyclic"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.2 - 4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Steven Halim"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "253",
+    "fullSolves": "3013",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

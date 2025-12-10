@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/perfectsquares",
+  "ProblemTitle": "Perfect Squares",
+  "ProblemSlug": "perfectsquares",
+  "ProblemDescription": "A famous theorem in number theory states that every positive integer can be written as the sum of four perfect squares. You have noticed, though, that usually fewer squares are enough. For example, 27 only requires three perfect squares: 27 = 5^2 + 1^2 + 1^2. You share your observations with a mathematician friend, who rattles off the following perfect squares facts: An odd prime p can be written as the sum of two squares if and only if $p \\equiv 1 \\pmod{4}$. If two positive integers a and b can be written as the sum of two squares, then so can their product ab. Every positive integer can be written as the sum of three perfect squares, unless it is of the form 4^a * (8b+7), where a and b are some non-negative integers. This last fact about sums of three squares intrigues you, and so you would like to write a program that verifies the claim is true by producing the actual squares. Input Input contains a single integer n ($1 <= n <= 10^{12}$). Output If n can be expressed as the sum of three squares, output three integers x, y, and z. Your answer will be judged correct if $0<= x,y,z <= \\sqrt{n} and n = x^2 + y^2 + z^2$. If there are multiple valid choices for x, y, and z you may output any of them. You must output exactly three integers, even if n can be expressed as the sum of two or fewer squares. If n cannot be expressed as the sum of three squares, output -1 and no further output.",
+  "ProblemDescriptionHtml": "<p>A famous theorem in number theory states that every positiveinteger can be written as the sum of four perfect squares. Youhave noticed, though, that usually fewer squares are enough.For example, <span class=\"tex2jax_process\">$27$</span> onlyrequires three perfect squares: <span class=\"tex2jax_process\">$27 = 5^2 + 1^2 + 1^2$</span>.</p><p>You share your observations with a mathematician friend, whorattles off the following perfect squares facts:</p><ul class=\"itemize\"><li><p>An odd prime <span class=\"tex2jax_process\">$p$</span>can be written as the sum of <em>two</em> squares if andonly if <span class=\"tex2jax_process\">$p \\equiv 1\\pmod{4}$</span>.</p></li><li><p>If two positive integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> can be written as the sum oftwo squares, then so can their product <span class=\"tex2jax_process\">$ab$</span>.</p></li><li><p>Every positive integer can be written as the sum of<em>three</em> perfect squares, unless it is of the form<span class=\"tex2jax_process\">$4^a \\cdot (8b+7)$</span>,where <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are somenon-negative integers.</p></li></ul><p>This last fact about sums of three squares intrigues you,and so you would like to write a program that verifies theclaim is true by producing the actual squares.</p><h2>Input</h2><p>Input contains a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^{12}$</span>).</p><h2>Output</h2><p>If <span class=\"tex2jax_process\">$n$</span> can be expressedas the sum of three squares, output three integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span>. Your answer will be judgedcorrect if <span class=\"tex2jax_process\">$0\\leq x,y,z \\leq\\sqrt{n}$</span> and <span class=\"tex2jax_process\">$n = x^2 +y^2 + z^2$</span>. If there are multiple valid choices for<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> you may output any of them. Youmust output exactly three integers, even if <span class=\"tex2jax_process\">$n$</span> can be expressed as the sum of twoor fewer squares.</p><p>If <span class=\"tex2jax_process\">$n$</span> cannot beexpressed as the sum of three squares, output <span class=\"tex2jax_process\">$-1$</span> and no further output.</p>",
+  "InputSection": {
+    "html": "<p>Input contains a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^{12}$</span>).</p>",
+    "text": "Input contains a single integer n ($1 <= n <= 10^{12}$)."
+  },
+  "OutputSection": {
+    "html": "<p>If <span class=\"tex2jax_process\">$n$</span> can be expressedas the sum of three squares, output three integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span>. Your answer will be judgedcorrect if <span class=\"tex2jax_process\">$0\\leq x,y,z \\leq\\sqrt{n}$</span> and <span class=\"tex2jax_process\">$n = x^2 +y^2 + z^2$</span>. If there are multiple valid choices for<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> you may output any of them. Youmust output exactly three integers, even if <span class=\"tex2jax_process\">$n$</span> can be expressed as the sum of twoor fewer squares.</p><p>If <span class=\"tex2jax_process\">$n$</span> cannot beexpressed as the sum of three squares, output <span class=\"tex2jax_process\">$-1$</span> and no further output.</p>",
+    "text": "If n can be expressed as the sum of three squares, output three integers x, y, and z. Your answer will be judged correct if $0<= x,y,z <= \\sqrt{n} and n = x^2 + y^2 + z^2$. If there are multiple valid choices for x, y, and z you may output any of them. You must output exactly three integers, even if n can be expressed as the sum of two or fewer squares. If n cannot be expressed as the sum of three squares, output -1 and no further output."
+  },
+  "SampleIO": [
+    {
+      "input": "22",
+      "output": "3 3 2"
+    },
+    {
+      "input": "23",
+      "output": "-1"
+    },
+    {
+      "input": "999999999989",
+      "output": "471545 0 881842"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Etienne Vouga"
+    ],
+    "source": "2024 ICPC South Central, South East and Mid Atlantic Regional (November 16, 2024)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "206",
+    "fullSolves": "75",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

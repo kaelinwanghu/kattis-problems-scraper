@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/monorail",
+  "ProblemTitle": "Monorail",
+  "ProblemSlug": "monorail",
+  "ProblemDescription": "A train about to enter the tunnel. From pxfuel.com You were just about to go on a nice long holiday to the south, but as always, the trains are delayed. This time, a cargo train derailed in the Gotthard Base Tunnel through the Alps, completely taking one of the two tubes out of service for several months. Luckily, after some initial repairs, the other tube is in service again for cargo traffic. Since it is now only a one-track connection, multiple trains in the same direction can closely follow each other, but trains in opposite directions can not pass each other. This also means that trains going north can only enter once all trains going south have exited the tunnel, and vice versa. Today, there are n cargo trains that want to drive through the tunnel. Each train arrives at one of the ends at a given time, and takes exactly d minutes to drive through the tunnel at a constant speed. Even though this is not your responsibility, you decide to make a schedule for today’s trains. You will decide for each train how long is has to wait at its entrance portal before it can enter the tunnel. Your goal is to minimize the sum of waiting times at the entrance portals over all trains. For simplicity, you assume that trains are short compared to the length of the tunnel and can be approximated by points travelling over a line segment. Input The input consists of: One line with an integer n and d (1<= n<= 500, 1 <= d <= 10^9), the number of cargo trains and the duration that each train needs to drive through the tunnel, in minutes. n lines, each containing a character s and an integer t ($s \\in \\{ \\text{`\\texttt{N}'},\\text{`\\texttt{S}'}\\} $, 0 <= t <= 10^9), indicating whether this train starts at the north or south portal, and the number of minutes after the start time at which this train arrives. It is guaranteed that trains are sorted by arrival time. For trains with equal arrival time, the trains coming from the north are listed before the trains coming from the south. Output Output the minimal sum of waiting times at the tunnel entrance portals over all trains, in minutes.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/monorail/file/statement/en/img-0001.jpg\" alt=\"/problems/monorail/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A train about to enter the tunnel. From <a href=\"https://www.pxfuel.com/en/free-photo-otaqw\">pxfuel.com</a></div></div><p>You were just about to go on a nice long holiday to thesouth, but as always, the trains are delayed. This time, acargo train derailed in the Gotthard Base Tunnel through theAlps, completely taking one of the two tubes out of service forseveral months. Luckily, after some initial repairs, the othertube is in service again for cargo traffic.</p><p>Since it is now only a one-track connection, multiple trainsin the same direction can closely follow each other, but trainsin opposite directions can not pass each other. This also meansthat trains going north can only enter once all trains goingsouth have exited the tunnel, and vice versa.</p><p>Today, there are <span class=\"tex2jax_process\">$n$</span>cargo trains that want to drive through the tunnel. Each trainarrives at one of the ends at a given time, and takes exactly<span class=\"tex2jax_process\">$d$</span> minutes to drivethrough the tunnel at a constant speed.</p><p>Even though this is not your responsibility, you decide tomake a schedule for today’s trains. You will decide for eachtrain how long is has to wait at its entrance portal before itcan enter the tunnel. Your goal is to minimize the sum ofwaiting times at the entrance portals over all trains.</p><p>For simplicity, you assume that trains are short compared tothe length of the tunnel and can be approximated by pointstravelling over a line segment.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 500$</span>, <span class=\"tex2jax_process\">$1 \\leq d \\leq 10^9$</span>), the numberof cargo trains and the duration that each train needs todrive through the tunnel, in minutes.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining a character <span class=\"tex2jax_process\">$s$</span> and an integer <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$s \\in \\{\\text{`\\texttt{N}'},\\text{`\\texttt{S}'}\\} $</span>,<span class=\"tex2jax_process\">$0 \\leq t \\leq 10^9$</span>),indicating whether this train starts at the north or southportal, and the number of minutes after the start time atwhich this train arrives.</p></li></ul><p>It is guaranteed that trains are sorted by arrival time. Fortrains with equal arrival time, the trains coming from thenorth are listed before the trains coming from the south.</p><h2>Output</h2><p>Output the minimal sum of waiting times at the tunnelentrance portals over all trains, in minutes.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 500$</span>, <span class=\"tex2jax_process\">$1 \\leq d \\leq 10^9$</span>), the numberof cargo trains and the duration that each train needs todrive through the tunnel, in minutes.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining a character <span class=\"tex2jax_process\">$s$</span> and an integer <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$s \\in \\{\\text{`\\texttt{N}'},\\text{`\\texttt{S}'}\\} $</span>,<span class=\"tex2jax_process\">$0 \\leq t \\leq 10^9$</span>),indicating whether this train starts at the north or southportal, and the number of minutes after the start time atwhich this train arrives.</p></li></ul><p>It is guaranteed that trains are sorted by arrival time. Fortrains with equal arrival time, the trains coming from thenorth are listed before the trains coming from the south.</p>",
+    "text": "The input consists of: One line with an integer n and d (1<= n<= 500, 1 <= d <= 10^9), the number of cargo trains and the duration that each train needs to drive through the tunnel, in minutes. n lines, each containing a character s and an integer t ($s \\in \\{ \\text{`\\texttt{N}'},\\text{`\\texttt{S}'}\\} $, 0 <= t <= 10^9), indicating whether this train starts at the north or south portal, and the number of minutes after the start time at which this train arrives. It is guaranteed that trains are sorted by arrival time. For trains with equal arrival time, the trains coming from the north are listed before the trains coming from the south."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimal sum of waiting times at the tunnelentrance portals over all trains, in minutes.</p>",
+    "text": "Output the minimal sum of waiting times at the tunnel entrance portals over all trains, in minutes."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5\nN 0\nS 4\nN 8",
+      "output": "3"
+    },
+    {
+      "input": "4 10\nN 5\nN 10\nS 10\nN 15",
+      "output": "15"
+    },
+    {
+      "input": "4 10\nS 0\nN 10\nN 10\nS 20",
+      "output": "0"
+    },
+    {
+      "input": "4 10\nN 0\nS 5\nS 5\nS 5",
+      "output": "15"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "2011",
+    "fullSolves": "4",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

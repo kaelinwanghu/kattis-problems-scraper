@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/takeabreak",
+  "ProblemTitle": "Take a break!",
+  "ProblemSlug": "takeabreak",
+  "ProblemDescription": "Young Woman Resting in a Music Room, Alfred Stevens, 1932. Some call you lazy, others (yourself included) call you a break optimizer. You have been tasked with a large number of chores around your house. The tasks vary greatly in difficulty—some literally only take a second, like putting a fork the dishwasher; others require a lot more effort, like cleaning the drain. Each task has a difficulty, which is the number of seconds it takes you to complete the task when you are fully rested. Whenever you complete a task and directly start another, its completion time doubles. Formally, completing a task with difficulty d after i tasks before it, without any intervening breaks, takes d * 2^ i seconds. However, whenever you take a solid break of at least one hour, you become fully rested. (Shorter breaks don’t do anything for you.) For instance, here are two (suboptimal) ways of scheduling the four tasks in sample 3: In both schedules, task 3 takes 2^2* 1000=4000 seconds. You have to complete all tasks, in any order. You begin fully rested. What is the shortest time to complete all tasks, including breaks? Input The first line contains the number 1 <= n <= 100\\, 000 of tasks to complete. The second line consists of n integers d_1, \\ldots , d_ n, the difficulty of each task in seconds, where $1 <= d_ i <= 28\\, 800$. There are three different test groups. Group Points Additional constraints 1 25 $n<= 1\\, 000$ 2 10 $d_1=*s = d_ n$ 3 65 none Output Output a single integer, the minimal time in seconds it takes for you to complete all tasks, including your breaks.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/takeabreak/file/statement/en/img-0001.jpg\" alt=\"/problems/takeabreak/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Young Woman Resting in a Music Room, Alfred Stevens, 1932.</div></div><p>Some call you lazy, others (yourself included) call you abreak optimizer.</p><p>You have been tasked with a large number of chores aroundyour house. The tasks vary greatly in difficulty—some literallyonly take a second, like putting a fork the dishwasher; othersrequire a lot more effort, like cleaning the drain.</p><p>Each task has a <em>difficulty</em>, which is the number ofseconds it takes you to complete the task when you are fullyrested. Whenever you complete a task and directly startanother, its completion time doubles. Formally, completing atask with difficulty <span class=\"tex2jax_process\">$d$</span>after <span class=\"tex2jax_process\">$i$</span> tasks before it,without any intervening breaks, takes <span class=\"tex2jax_process\">$ d \\cdot 2^ i $</span>&nbsp;seconds.</p><p>However, whenever you take a solid break of at least onehour, you become fully rested. (Shorter breaks don’t doanything for you.)</p><p>For instance, here are two (suboptimal) ways of schedulingthe four tasks in sample&nbsp;<span class=\"tex2jax_process\">$3$</span>:</p><p><img src=\"/problems/takeabreak/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.8\\textwidth ]{img/sample-3.pdf}\" style=\"width:80.00%\"></p><p>In both schedules, task&nbsp;3 takes <span class=\"tex2jax_process\">$2^2\\cdot 1000=4000$</span> seconds.</p><p>You have to complete all tasks, in any order. You beginfully rested. What is the shortest time to complete all tasks,including breaks?</p><h3>Input</h3><p>The first line contains the number <span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span> of tasks tocomplete. The second line consists of <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$d_1, \\ldots , d_ n$</span>, the difficultyof each task in seconds, where <span class=\"tex2jax_process\">$1\\leq d_ i \\leq 28\\, 800$</span>.</p><p>There are three different test groups.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Additional constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p>1</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$25$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 1\\,000$</span></p></td></tr><tr><td style=\"text-align:left\"><p>2</p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$10$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$d_1=\\cdots = d_n$</span></p></td></tr><tr><td style=\"text-align:left\"><p>3</p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$65$</span></p></td><td style=\"text-align:left\"><p>none</p></td></tr></tbody></table><h3>Output</h3><p>Output a single integer, the minimal time in seconds ittakes for you to complete all tasks, including your breaks.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "2\n300 400",
+      "output": "1000"
+    },
+    {
+      "input": "3\n1000 1100 1000",
+      "output": "7100"
+    },
+    {
+      "input": "4\n1000 1100 1000 800",
+      "output": "9300"
+    },
+    {
+      "input": "12\n1 1 1 1 1 1 1 1 1 1 1 1",
+      "output": "3726"
+    },
+    {
+      "input": "13\n1 1 1 1 1 1 1 1 1 1 1 1 1",
+      "output": "3790"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6 - 7.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Måns Magnusson"
+    ],
+    "source": "LTH Challenge 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "278",
+    "fullSolves": "15",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

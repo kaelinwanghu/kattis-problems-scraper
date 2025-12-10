@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/replacementroads",
+  "ProblemTitle": "Replacement roads",
+  "ProblemSlug": "replacementroads",
+  "ProblemDescription": "The city A has n junctions and m bidirectional roads between two junctions. The junctions are labeled from 1 to n. Each road has its own length that is a positive integer. Roads usually become heavily congested in rush hours. Therefore, city council uses a metric called replacement value for each road (x, y) to estimate its connectivity. The replacement value is calculated as follows: $r_{xy} = \\max _{u,v} \\frac{f(u,v,x,y)}{g(u,v)}, \\forall u,v = 1,\\ldots ,n,$ where: f(u,v,x,y) is the length of the shortest path from u to v when the (x,y) road is blocked. g(u,v) is the length of the shortest path from u to v. Set r_{xy} = -1 if there is no path from any u to any v when the road (x,y) is blocked. It is noted that the length of a path from u to v is the sum of all lengths of the roads in this path. Your task is to find the road that has the maximum replacement value. Input The input file consists of following lines: The first line contains two integers n, m $(2 <= n <= 200, 1 <= m <= 2000)$; The {i}^{th} line in the following m lines contains three positive integers ${x}_{i}, {y}_{i}, {d}_{i}, (1 <= {x}_{i}, {y}_{i} <= n, {d}_{i} <= 10^6$ for i = 1, 2,..., m) - describing a bidirectional road whose endpoints are x_ i and y_ i with distance d_ i. Output Write in one line r_{max} with absolute error less than 10^{-6} that is the highest replacement value of city roads.",
+  "ProblemDescriptionHtml": "<p>The city A has <span class=\"tex2jax_process\">$n$</span>junctions and <span class=\"tex2jax_process\">$m$</span>bidirectional roads between two junctions. The junctions arelabeled from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. Each road has its ownlength that is a positive integer. Roads usually become heavilycongested in rush hours. Therefore, city council uses a metriccalled <b class=\"bfseries\">replacement value</b> for each road<span class=\"tex2jax_process\">$(x, y)$</span> to estimate itsconnectivity. The replacement value is calculated asfollows:</p><center><big class=\"xlarge\"><span class=\"tex2jax_process\">$r_{xy} =\\max _{u,v} \\frac{f(u,v,x,y)}{g(u,v)}, \\forall u,v = 1,\\ldots,n,$</span></big></center><p>where:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$f(u,v,x,y)$</span> is thelength of the shortest path from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> when the <span class=\"tex2jax_process\">$(x,y)$</span> road is blocked.</p></li><li><p><span class=\"tex2jax_process\">$g(u,v)$</span> is thelength of the shortest path from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>.</p></li></ul><p>Set <span class=\"tex2jax_process\">$r_{xy} = -1$</span> ifthere is no path from any <span class=\"tex2jax_process\">$u$</span> to any <span class=\"tex2jax_process\">$v$</span> when the road <span class=\"tex2jax_process\">$(x,y)$</span> is blocked. It is noted thatthe length of a path from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> is the sum of all lengths of theroads in this path.</p><p>Your task is to find the road that has the maximumreplacement value.</p><h2>Input</h2><p>The input file consists of following lines:</p><ul class=\"itemize\"><li><p>The first line contains two integers <span class=\"tex2jax_process\">$n, m$</span> <span class=\"tex2jax_process\">$(2 \\leq n \\leq 200, 1 \\leq m \\leq2000)$</span>;</p></li><li><p>The <span class=\"tex2jax_process\">${i}^{th}$</span> linein the following <span class=\"tex2jax_process\">$m$</span>lines contains three positive integers <span class=\"tex2jax_process\">${x}_{i}, {y}_{i}, {d}_{i}, (1 \\leq{x}_{i}, {y}_{i} \\leq n, {d}_{i} \\leq 10^6$</span> for<span class=\"tex2jax_process\">$i = 1, 2,..., m$</span>) -describing a bidirectional road whose endpoints are<span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> with distance<span class=\"tex2jax_process\">$d_ i$</span>.</p></li></ul><h2>Output</h2><p>Write in one line <span class=\"tex2jax_process\">$r_{max}$</span> with absolute error lessthan <span class=\"tex2jax_process\">$10^{-6}$</span> that is thehighest replacement value of city roads.</p>",
+  "InputSection": {
+    "html": "<p>The input file consists of following lines:</p><ul class=\"itemize\"><li><p>The first line contains two integers <span class=\"tex2jax_process\">$n, m$</span> <span class=\"tex2jax_process\">$(2 \\leq n \\leq 200, 1 \\leq m \\leq2000)$</span>;</p></li><li><p>The <span class=\"tex2jax_process\">${i}^{th}$</span> linein the following <span class=\"tex2jax_process\">$m$</span>lines contains three positive integers <span class=\"tex2jax_process\">${x}_{i}, {y}_{i}, {d}_{i}, (1 \\leq{x}_{i}, {y}_{i} \\leq n, {d}_{i} \\leq 10^6$</span> for<span class=\"tex2jax_process\">$i = 1, 2,..., m$</span>) -describing a bidirectional road whose endpoints are<span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> with distance<span class=\"tex2jax_process\">$d_ i$</span>.</p></li></ul>",
+    "text": "The input file consists of following lines: The first line contains two integers n, m $(2 <= n <= 200, 1 <= m <= 2000)$; The {i}^{th} line in the following m lines contains three positive integers ${x}_{i}, {y}_{i}, {d}_{i}, (1 <= {x}_{i}, {y}_{i} <= n, {d}_{i} <= 10^6$ for i = 1, 2,..., m) - describing a bidirectional road whose endpoints are x_ i and y_ i with distance d_ i."
+  },
+  "OutputSection": {
+    "html": "<p>Write in one line <span class=\"tex2jax_process\">$r_{max}$</span> with absolute error lessthan <span class=\"tex2jax_process\">$10^{-6}$</span> that is thehighest replacement value of city roads.</p>",
+    "text": "Write in one line r_{max} with absolute error less than 10^{-6} that is the highest replacement value of city roads."
+  },
+  "SampleIO": [
+    {
+      "input": "5 7\n1 2 1\n1 3 2\n1 4 1\n2 3 5\n2 5 1\n5 3 1\n3 4 6",
+      "output": "8.000000"
+    },
+    {
+      "input": "3 2\n1 2 8\n2 3 5",
+      "output": "1.000000"
+    },
+    {
+      "input": "2 1\n1 2 10",
+      "output": "-1.000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "256 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "source": "The 2017 ACM-ICPC Vietnam Northern Provincial Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "1405",
+    "fullSolves": "32",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "44"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/greatgeekgameshow",
+  "ProblemTitle": "Great Geek Game-show 3000!",
+  "ProblemSlug": "greatgeekgameshow",
+  "ProblemDescription": "Yes! You’ve finally been chosen to participate in the \"Great Geek Game-show 3000\". This is the moment you’ve been waiting for, ever since you puzzled out how to maximise your chances of winning. You will finally be rich, and able to buy all the algorithm books you want! Of course you will have to share the winnings with the other contestants, but since your algorithm is vastly superior to the randomness of all the other numb-skulls you are certain you will be able to keep most of the prize money for yourself, in exchange for telling them how you can all maximise your chances of winning. The rules of the game are the following: There is a stage with N boxes, each containing the name of one of the N contestants, and such that each contestant has their name in exactly one box. The contestants enter the stage one at a time, and each one is allowed to peek inside K of the boxes. If they find their own name inside one of these boxes they can get off the stage, and the game continues with the next contestant. If all contestants find their own name, everyone wins. But if one contestant fails to find theirs, everyone loses. After the game has begun, no communication between the contestants is allowed. However you are all allowed to agree upon a strategy before the game begins, and this is where you explain to all the others that the algorithm of everyone choosing K boxes at random is a very bad one, since it gives a chance of winning only equal to \\left(\\frac{K}{N}\\right)^ N. Instead you suggest the following algorithm: Assign to each player and each box a unique number in the range $1, \\dots , N$. Then each player starts with opening the box with the same number as themselves. The next box the player opens is the box whose number is found inside the first box, then the box whose number is found inside the second box, and so on. The process goes on until the player has opened K boxes, or found their own number. Now to bring home your point of how superior your algorithm is, you will need to calculate the exact odds of winning if all the contestants follow your directions. Unfortunately, this is the only thing you haven’t figured out yet Input One line with the following integers: 1 <= N <= 10000000 – the number of contestants. 1 <= K <= N – the number of boxes each contestant may check. Output The chances you have of winning if everyone follows your algorithm. The answer should be accurate to an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/greatgeekgameshow/file/statement/en/img-0001.jpg\" alt=\"/problems/greatgeekgameshow/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>Yes! You’ve finally been chosen to participate in the\"Great Geek Game-show 3000\". This is the moment you’ve beenwaiting for, ever since you puzzled out how to maximise yourchances of winning. You will finally be rich, and able to buyall the algorithm books you want! Of course you will have toshare the winnings with the other contestants, but since youralgorithm is vastly superior to the randomness of all the othernumb-skulls you are certain you will be able to keep most ofthe prize money for yourself, in exchange for telling them howyou can all maximise your chances of winning.<p>The rules of the game are the following: There is a stagewith <span class=\"tex2jax_process\">$N$</span> boxes, eachcontaining the name of one of the <span class=\"tex2jax_process\">$N$</span> contestants, and such that eachcontestant has their name in exactly one box. The contestantsenter the stage one at a time, and each one is allowed to peekinside <span class=\"tex2jax_process\">$K$</span> of the boxes.If they find their own name inside one of these boxes they canget off the stage, and the game continues with the nextcontestant. If all contestants find their own name, everyonewins. But if one contestant fails to find theirs, everyoneloses. After the game has begun, no communication between thecontestants is allowed. However you are all allowed to agreeupon a strategy before the game begins, and this is where youexplain to all the others that the algorithm of everyonechoosing <span class=\"tex2jax_process\">$K$</span> boxes atrandom is a very bad one, since it gives a chance of winningonly equal to <span class=\"tex2jax_process\">$\\left(\\frac{K}{N}\\right)^ N$</span>. Insteadyou suggest the following algorithm:</p><p><i class=\"itshape\">Assign to each player and each box aunique number in the range <span class=\"tex2jax_process\">$1,\\dots , N$</span>. Then each player starts with opening the boxwith the same number as themselves. The next box the playeropens is the box whose number is found inside the first box,then the box whose number is found inside the second box, andso on. The process goes on until the player has opened<span class=\"tex2jax_process\">$K$</span> boxes, or found theirown number.</i></p><p>Now to bring home your point of how superior your algorithmis, you will need to calculate the exact odds of winning if allthe contestants follow your directions. Unfortunately, this isthe only thing you haven’t figured out yet</p><h2>Input</h2><p>One line with the following integers:<br><span class=\"tex2jax_process\">$1 \\leq N \\leq 10000000$</span> –the number of contestants.<br><span class=\"tex2jax_process\">$1 \\leq K \\leq N$</span> – thenumber of boxes each contestant may check.</p><h2>Output</h2><p>The chances you have of winning if everyone follows youralgorithm. The answer should be accurate to an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>One line with the following integers:<br><span class=\"tex2jax_process\">$1 \\leq N \\leq 10000000$</span> –the number of contestants.<br><span class=\"tex2jax_process\">$1 \\leq K \\leq N$</span> – thenumber of boxes each contestant may check.</p>",
+    "text": "One line with the following integers: 1 <= N <= 10000000 – the number of contestants. 1 <= K <= N – the number of boxes each contestant may check."
+  },
+  "OutputSection": {
+    "html": "<p>The chances you have of winning if everyone follows youralgorithm. The answer should be accurate to an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "The chances you have of winning if everyone follows your algorithm. The answer should be accurate to an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2",
+      "output": "0.416667"
+    },
+    {
+      "input": "6 5",
+      "output": "0.833333"
+    },
+    {
+      "input": "137 42",
+      "output": "0.029351"
+    },
+    {
+      "input": "2 1",
+      "output": "0.500000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jon Marius Venstad"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "98",
+    "fullSolves": "54",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

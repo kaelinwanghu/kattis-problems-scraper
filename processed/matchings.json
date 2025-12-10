@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/matchings",
+  "ProblemTitle": "Matchings",
+  "ProblemSlug": "matchings",
+  "ProblemDescription": "Yraglac has just finished building a robot! It’s fancy: two wheels, with an auto-balancing system, several cameras, wireless connectivity, and a sattelite dish. There’s just one little problem… He powered it up, sent it off for a test, and now it’s not responding to any inputs. All he has is a photograph of the floor below it, acquired during an attempted rendition of Robot Ballet. Yraglac wasn’t really paying attention to where it was, though, as he was too excited. Thankfully, one of Yraglac’s classmates has produced a huge stitched-together image of all of the floors in the University. Now all Yraglac has to do is figure out where this image of the floor is, and then he can just go and pick up the robot directly. Unfortunately, Yraglac doesn’t have the patience to look through the entire huge image for anything that matches, so he wants to write a program that will find an initial set of locations that seem like candidates. Thankfully, due to …cough …the fact that this is a competitive programming problem …cough …the images are of exactly the same scale, so Yraglac should be able to figure out where the robot is simply by checking how closely the robot’s image matches the floor image at each possible place to overlay the robot’s image on the floor image. Yraglac will consider a location as a candidate if it is tied for having the most number of pixels the same between the two images. Input The input consists of two images, the first of which is the last image seen from the robot, and the second is the entire floor of the university. Each image begins with a line consisting of two integers, W and H, the width and height, respectively. You may assume that W, H <= 1000, and that the floor image is at least as large as the robot’s image. Following on the next H lines are W space-separated integers, either 0 or 1, denoting the colour at the given pixel. Output The output should consist of at least one line, one each for a candidate location, each containing a coordinate (x,y) as two numbers separated by a single space, with x first and y second. The coordinates should be sorted by x-coordinate, and then by y-coordinate.",
+  "ProblemDescriptionHtml": "<p>Yraglac has just finished building a robot! It’s fancy: twowheels, with an auto-balancing system, several cameras,wireless connectivity, and a sattelite dish. There’s just onelittle problem…</p><p>He powered it up, sent it off for a test, and now it’s notresponding to any inputs. All he has is a photograph of thefloor below it, acquired during an attempted rendition of RobotBallet. Yraglac wasn’t really paying attention to where it was,though, as he was too excited.</p><p>Thankfully, one of Yraglac’s classmates has produced a hugestitched-together image of all of the floors in the University.Now all Yraglac has to do is figure out where this image of thefloor is, and then he can just go and pick up the robotdirectly.</p><p>Unfortunately, Yraglac doesn’t have the patience to lookthrough the entire huge image for anything that matches, so hewants to write a program that will find an initial set oflocations that seem like candidates.</p><p>Thankfully, due to …<em>cough</em> …the fact that this is acompetitive programming problem …<em>cough</em> …the images areof exactly the same scale, so Yraglac should be able to figureout where the robot is simply by checking how closely therobot’s image matches the floor image at each possible place tooverlay the robot’s image on the floor image.</p><p>Yraglac will consider a location as a candidate if it istied for having the most number of pixels the same between thetwo images.</p><h2>Input</h2><p>The input consists of two images, the first of which is thelast image seen from the robot, and the second is the entirefloor of the university.</p><p>Each image begins with a line consisting of two integers,<span class=\"tex2jax_process\">$W$</span> and <span class=\"tex2jax_process\">$H$</span>, the width and height,respectively. You may assume that <span class=\"tex2jax_process\">$W, H \\leq 1000$</span>, and that the floorimage is at least as large as the robot’s image.</p><p>Following on the next <span class=\"tex2jax_process\">$H$</span> lines are <span class=\"tex2jax_process\">$W$</span> space-separated integers, either 0or 1, denoting the colour at the given pixel.</p><h2>Output</h2><p>The output should consist of at least one line, one each fora candidate location, each containing a coordinate <span class=\"tex2jax_process\">$(x,y)$</span> as two numbers separated by asingle space, with <span class=\"tex2jax_process\">$x$</span>first and <span class=\"tex2jax_process\">$y$</span> second. Thecoordinates should be sorted by x-coordinate, and then byy-coordinate.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two images, the first of which is thelast image seen from the robot, and the second is the entirefloor of the university.</p><p>Each image begins with a line consisting of two integers,<span class=\"tex2jax_process\">$W$</span> and <span class=\"tex2jax_process\">$H$</span>, the width and height,respectively. You may assume that <span class=\"tex2jax_process\">$W, H \\leq 1000$</span>, and that the floorimage is at least as large as the robot’s image.</p><p>Following on the next <span class=\"tex2jax_process\">$H$</span> lines are <span class=\"tex2jax_process\">$W$</span> space-separated integers, either 0or 1, denoting the colour at the given pixel.</p>",
+    "text": "The input consists of two images, the first of which is the last image seen from the robot, and the second is the entire floor of the university. Each image begins with a line consisting of two integers, W and H, the width and height, respectively. You may assume that W, H <= 1000, and that the floor image is at least as large as the robot’s image. Following on the next H lines are W space-separated integers, either 0 or 1, denoting the colour at the given pixel."
+  },
+  "OutputSection": {
+    "html": "<p>The output should consist of at least one line, one each fora candidate location, each containing a coordinate <span class=\"tex2jax_process\">$(x,y)$</span> as two numbers separated by asingle space, with <span class=\"tex2jax_process\">$x$</span>first and <span class=\"tex2jax_process\">$y$</span> second. Thecoordinates should be sorted by x-coordinate, and then byy-coordinate.</p>",
+    "text": "The output should consist of at least one line, one each for a candidate location, each containing a coordinate (x,y) as two numbers separated by a single space, with x first and y second. The coordinates should be sorted by x-coordinate, and then by y-coordinate."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n1 0\n0 1\n3 3\n1 0 0\n0 1 0\n0 0 1",
+      "output": "0 0\n1 1"
+    },
+    {
+      "input": "2 2\n1 0\n0 1\n3 3\n0 0 0\n0 1 0\n0 0 1",
+      "output": "1 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Kent Williams-King"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "1416",
+    "fullSolves": "81",
+    "ratio": "45%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

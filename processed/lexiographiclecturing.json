@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/lexiographiclecturing",
+  "ProblemTitle": "Lexicographical Lecturing",
+  "ProblemSlug": "lexiographiclecturing",
+  "ProblemDescription": "Unsorted strings by bethrosengard on Pixabay The OUG (“Ordered University of Germany\") is a renowned German university. Since it has a lot of students, student IDs are quite long strings of equal length \\ell , where each student ID only contains lowercase letters of the English alphabet. Unfortunately for the students, the university’s president hates chaos and expects students to always enter lecture halls in ascending lexicographic order of their IDs. As you can imagine, the process of sorting themselves in front of the lecture hall takes quite a lot of time for the students. Georgina, a computer science student, has the following idea to accelerate this process: She plans to fix two integers i,j with 1 <= i <= j <= \\ell denoting a substring of the student ID starting at the ith letter and ending in the jth letter. Students then sort themselves lexicographically with respect to this substring of their student ID. Of course, i and j must be chosen in a way such that this new ordering is equal to the lexicographic ordering with respect to their complete IDs. In order to make the process as fast as possible, the length of the substring should be minimal. Can you help Georgina to solve this problem? Input The input consists of: One line with two integers n and \\ell , where n ($2 <= n <= 500$) is the number of student IDs; \\ell ($1 <= \\ell <= 2 * 10^4$) is the length of each student ID. n lines, the ith of which contains the student ID of the ith student. All student IDs only contain lowercase letters of the English alphabet, they are pairwise distinct and appear in ascending lexicographic order. Output Output two integers denoting the indices of the first and last letter of the shortest substring so that when students sort themselves lexicographically with respect to this substring of their student ID, the same order establishes as if students sorted themselves lexicographically with respect to their complete student ID. If there are multiple shortest substrings, you may output any one of them.",
+  "ProblemDescriptionHtml": "<p><span style=\"float:right\"><img src=\"/problems/lexiographiclecturing/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width = 0.4\\textwidth ]{unsorted.jpg}\" style=\"width:40.00%\"></span></p><div style=\"text-align:right\"><span style=\"float:right\"><small class=\"tiny\"><a href=\"https://pixabay.com/de/photos/scrabblefliesen-w%C3%B6rter-buchstaben-906404/\">Unsorted strings</a> by <a href=\"https://pixabay.com/de/users/bethrosengard-1310636/\">bethrosengard</a>on Pixabay</small></span></div><p>The OUG (“Ordered University of Germany\") is a renownedGerman university. Since it has a lot of students, student IDsare quite long strings of equal length <span class=\"tex2jax_process\">$\\ell $</span>, where each student ID onlycontains lowercase letters of the English alphabet.Unfortunately for the students, the university’s presidenthates chaos and expects students to always enter lecture hallsin ascending lexicographic order of their IDs. As you canimagine, the process of sorting themselves in front of thelecture hall takes quite a lot of time for the students.Georgina, a computer science student, has the following idea toaccelerate this process: She plans to fix two integers<span class=\"tex2jax_process\">$i,j$</span> with <span class=\"tex2jax_process\">$1 \\leq i \\leq j \\leq \\ell $</span> denotinga substring of the student ID starting at the <span class=\"tex2jax_process\">$i$</span>th letter and ending in the<span class=\"tex2jax_process\">$j$</span>th letter. Studentsthen sort themselves lexicographically with respect to thissubstring of their student ID. Of course, <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> must be chosen in a way such thatthis new ordering is equal to the lexicographic ordering withrespect to their complete IDs. In order to make the process asfast as possible, the length of the substring should beminimal. Can you help Georgina to solve this problem?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$\\ell $</span>, where</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$2 \\leq n \\leq500$</span>) is the number of student IDs;</p></li><li><p><span class=\"tex2jax_process\">$\\ell $</span>(<span class=\"tex2jax_process\">$1 \\leq \\ell \\leq 2\\cdot 10^4$</span>) is the length of each studentID.</p></li></ul></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains the student ID of the <span class=\"tex2jax_process\">$i$</span>th student.</p></li></ul><p>All student IDs only contain lowercase letters of theEnglish alphabet, they are pairwise distinct and appear inascending lexicographic order.</p><h2>Output</h2><p>Output two integers denoting the indices of the first andlast letter of the shortest substring so that when studentssort themselves lexicographically with respect to thissubstring of their student ID, the same order establishes as ifstudents sorted themselves lexicographically with respect totheir complete student ID.</p><p>If there are multiple shortest substrings, you may outputany one of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$\\ell $</span>, where</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$2 \\leq n \\leq500$</span>) is the number of student IDs;</p></li><li><p><span class=\"tex2jax_process\">$\\ell $</span>(<span class=\"tex2jax_process\">$1 \\leq \\ell \\leq 2\\cdot 10^4$</span>) is the length of each studentID.</p></li></ul></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains the student ID of the <span class=\"tex2jax_process\">$i$</span>th student.</p></li></ul><p>All student IDs only contain lowercase letters of theEnglish alphabet, they are pairwise distinct and appear inascending lexicographic order.</p>",
+    "text": "The input consists of: One line with two integers n and \\ell , where n ($2 <= n <= 500$) is the number of student IDs; \\ell ($1 <= \\ell <= 2 * 10^4$) is the length of each student ID. n lines, the ith of which contains the student ID of the ith student. All student IDs only contain lowercase letters of the English alphabet, they are pairwise distinct and appear in ascending lexicographic order."
+  },
+  "OutputSection": {
+    "html": "<p>Output two integers denoting the indices of the first andlast letter of the shortest substring so that when studentssort themselves lexicographically with respect to thissubstring of their student ID, the same order establishes as ifstudents sorted themselves lexicographically with respect totheir complete student ID.</p><p>If there are multiple shortest substrings, you may outputany one of them.</p>",
+    "text": "Output two integers denoting the indices of the first and last letter of the shortest substring so that when students sort themselves lexicographically with respect to this substring of their student ID, the same order establishes as if students sorted themselves lexicographically with respect to their complete student ID. If there are multiple shortest substrings, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4 6\naaaaaa\naaabbb\naaacaa\naaacac",
+      "output": "4 6"
+    },
+    {
+      "input": "3 5\ncccca\nccgda\nccgia",
+      "output": "4 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Maximilian Fichtl"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "412",
+    "fullSolves": "41",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

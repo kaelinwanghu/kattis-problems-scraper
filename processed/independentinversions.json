@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/independentinversions",
+  "ProblemTitle": "Independent Inversions",
+  "ProblemSlug": "independentinversions",
+  "ProblemDescription": "Along Seabreak Path, there are N = 3^K rows of flowers, with each row containing exactly K flowers. In the i-th row (0 <= i <= N - 1), the color of the flowers is denoted by the ternary representation of i, with 0 representing red, 1 representing green, and 2 representing blue. E.g., if K = 4 and i = 38 = 1102_{3}. Then, the flowers in the 38th (0-indexed) row are green, green, red, and blue, in that order. Shaymin likes each row of flowers a different amount, so they assign a beauty value B_{i} to each row, where B is a permutation from 0 to N - 1. Two rows i and j are considered independent if they do not have any identical flowers in the same column. E.g., row $i = 3 = 0010_{3} and row j = 38 = 1102_{3} are independent, while row i = 3 = 0010_{3}$ and row j = 22 = 0211_{3} are not independent because the first flowers are both red, and the third flowers are both green. Two rows i and j are considered an independent inversion if: i < j $B_{i} > B_{j}$ Rows i and j are independent. Help Shaymin count the number of independent inversions in Seabreak Path! Input The first line of the input contains two integers N and K ($3 <= N <= 177\\, 147, 1 <= K <= 11), it is guaranteed N = 3^{K}$. The second line of the input contains N integers, where the i-th (0-indexed) integer denotes B_{i}. It is guaranteed that B_{i} is a permutation from 0 to N - 1. Output Output a single integer denoting the number of independent inversions in Seabreak Path. Explanation of Sample Input 1 The 2 indepedent inversions are (0, 4) and (0, 5). Note that while (0, 1), (0, 2), and (0, 3) are inversions, they are not independent.",
+  "ProblemDescriptionHtml": "<p>Along Seabreak Path, there are <span class=\"tex2jax_process\">$N = 3^K$</span> rows of flowers, with eachrow containing exactly <span class=\"tex2jax_process\">$K$</span>flowers. In the <span class=\"tex2jax_process\">$i$</span>-th row(<span class=\"tex2jax_process\">$0 \\leq i \\leq N - 1$</span>),the color of the flowers is denoted by the ternaryrepresentation of <span class=\"tex2jax_process\">$i$</span>,with <span class=\"tex2jax_process\">$0$</span> representing red,<span class=\"tex2jax_process\">$1$</span> representing green,and <span class=\"tex2jax_process\">$2$</span> representingblue.</p><p>E.g., if <span class=\"tex2jax_process\">$K = 4$</span> and<span class=\"tex2jax_process\">$i = 38 = 1102_{3}$</span>. Then,the flowers in the <span class=\"tex2jax_process\">$38$</span>th(<span class=\"tex2jax_process\">$0$</span>-indexed) row aregreen, green, red, and blue, in that order.</p><p>Shaymin likes each row of flowers a different amount, sothey assign a beauty value <span class=\"tex2jax_process\">$B_{i}$</span> to each row, where<span class=\"tex2jax_process\">$B$</span> is a permutation from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N - 1$</span>.</p><p>Two rows <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span> are considered<em>independent</em> if they do not have any identical flowersin the same column.</p><p>E.g., row <span class=\"tex2jax_process\">$i = 3 =0010_{3}$</span> and row <span class=\"tex2jax_process\">$j = 38= 1102_{3}$</span> are independent, while row <span class=\"tex2jax_process\">$i = 3 = 0010_{3}$</span> and row<span class=\"tex2jax_process\">$j = 22 = 0211_{3}$</span> arenot independent because the first flowers are both red, and thethird flowers are both green.</p><p>Two rows <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span> are considered an<em>independent inversion</em> if:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$i &lt; j$</span></p></li><li><p><span class=\"tex2jax_process\">$B_{i} &gt;B_{j}$</span></p></li><li><p>Rows <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span> are<em>independent</em>.</p></li></ul><p>Help Shaymin count the number of <em>independentinversions</em> in Seabreak Path!</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 177\\, 147$</span>, <span class=\"tex2jax_process\">$1\\leq K \\leq 11$</span>), it is guaranteed <span class=\"tex2jax_process\">$N = 3^{K}$</span>.</p><p>The second line of the input contains <span class=\"tex2jax_process\">$N$</span> integers, where the <span class=\"tex2jax_process\">$i$</span>-th (<span class=\"tex2jax_process\">$0$</span>-indexed) integer denotes<span class=\"tex2jax_process\">$B_{i}$</span>. It is guaranteedthat <span class=\"tex2jax_process\">$B_{i}$</span> is apermutation from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$N - 1$</span>.</p><h2>Output</h2><p>Output a single integer denoting the number of<em>independent inversions</em> in Seabreak Path.</p><h2>Explanation of Sample Input 1</h2><p>The 2 <em>indepedent inversions</em> are (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$4$</span>) and (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$5$</span>). Note that while (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$1$</span>), (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$2$</span>), and (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$3$</span>) are inversions, they are notindependent.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$3\\leq N \\leq 177\\, 147$</span>, <span class=\"tex2jax_process\">$1\\leq K \\leq 11$</span>), it is guaranteed <span class=\"tex2jax_process\">$N = 3^{K}$</span>.</p><p>The second line of the input contains <span class=\"tex2jax_process\">$N$</span> integers, where the <span class=\"tex2jax_process\">$i$</span>-th (<span class=\"tex2jax_process\">$0$</span>-indexed) integer denotes<span class=\"tex2jax_process\">$B_{i}$</span>. It is guaranteedthat <span class=\"tex2jax_process\">$B_{i}$</span> is apermutation from <span class=\"tex2jax_process\">$0$</span> to<span class=\"tex2jax_process\">$N - 1$</span>.</p>",
+    "text": "The first line of the input contains two integers N and K ($3 <= N <= 177\\, 147, 1 <= K <= 11), it is guaranteed N = 3^{K}. The second line of the input contains N integers, where the i-th (0$-indexed) integer denotes B_{i}. It is guaranteed that B_{i} is a permutation from 0 to N - 1."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer denoting the number of<em>independent inversions</em> in Seabreak Path.</p><h2>Explanation of Sample Input 1</h2><p>The 2 <em>indepedent inversions</em> are (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$4$</span>) and (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$5$</span>). Note that while (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$1$</span>), (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$2$</span>), and (<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$3$</span>) are inversions, they are notindependent.</p>",
+    "text": "Output a single integer denoting the number of independent inversions in Seabreak Path. Explanation of Sample Input 1 The 2 indepedent inversions are (0, 4) and (0, 5). Note that while (0, 1), (0, 2), and (0, 3) are inversions, they are not independent."
+  },
+  "SampleIO": [
+    {
+      "input": "9 2\n5 0 1 2 3 4 6 7 8",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Huang Xing Chen"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.70",
+    "shortest": "367",
+    "fullSolves": "11",
+    "ratio": "61%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

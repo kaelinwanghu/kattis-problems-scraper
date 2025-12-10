@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/hiddenart",
+  "ProblemTitle": "Hidden Art",
+  "ProblemSlug": "hiddenart",
+  "ProblemDescription": "You have recently moved to a new home, and you are almost done decorating it. However, you still feel like something is missing: you need some art on the wall! Since you have already spent most of your budget on the furniture, you decide to go to the cheapest art shop there is: the Budget Art Printing Company (BAPC). At the BAPC, you can buy infinitely large sheets of paper on which a decoration is printed. Such a decoration consists of a rectangular pattern which is repeated in all directions. This pattern in turn consists of square pixels that are colored white, red, green or blue. After buying a sheet of paper, customers may then cut out a part of the sheet to create their very own artwork. You have just found a pattern of pixels you like, but before you have it printed you decide to check whether it is possible to cut a beautiful artwork from it. You consider an artwork beautiful if it satisfies the following properties: It is cut out along pixel boundaries. It is a square. The pixels in the four corners of the square have four different colors. Is there a beautiful artwork hidden in this infinite sheet printed with the selected pattern? As an example, consider the first sample input, visualized in Figure 1. In the infinitely repeated pattern, it is possible to find several beautiful artworks. Figure 1: Visualization of the first sample input. The pattern is shown repeated five times in the horizontal direction and two times in the vertical direction, but remember that it repeats indefinitely in all directions. The three bold outlined squares indicate some possible beautiful artworks. Input The input consists of: One line with two integers h and w (1 <= h <= 4000, 1 <= w <= 50), the height and width of the chosen pattern. h lines, each with a string of w characters c ($c \\in \\{ \\texttt{w}, \\texttt{r}, \\texttt{g}, \\texttt{b}\\} $), describing the pattern. Output If it is possible to cut out a beautiful artwork from the sheet with the selected pattern, output “possible”, otherwise output “impossible”.",
+  "ProblemDescriptionHtml": "<p>You have recently moved to a new home, and you are almostdone decorating it. However, you still feel like something ismissing: you need some art on the wall! Since you have alreadyspent most of your budget on the furniture, you decide to go tothe cheapest art shop there is: the Budget Art Printing Company(BAPC).</p><p>At the BAPC, you can buy infinitely large sheets of paper onwhich a decoration is printed. Such a decoration consists of arectangular pattern which is repeated in all directions. Thispattern in turn consists of square pixels that are coloredwhite, red, green or blue. After buying a sheet of paper,customers may then cut out a part of the sheet to create theirvery own artwork.</p><p>You have just found a pattern of pixels you like, but beforeyou have it printed you decide to check whether it is possibleto cut a <em>beautiful</em> artwork from it. You consider anartwork beautiful if it satisfies the following properties:</p><ul class=\"itemize\"><li><p>It is cut out along pixel boundaries.</p></li><li><p>It is a square.</p></li><li><p>The pixels in the four corners of the square have fourdifferent colors.</p></li></ul><p>Is there a beautiful artwork hidden in this infinite sheetprinted with the selected pattern?</p><p>As an example, consider the first sample input, visualizedin Figure&nbsp;1. In the infinitely repeated pattern, it ispossible to find several beautiful artworks.</p><div id=\"fig:art\" class=\"figure\"><center><img src=\"/problems/hiddenart/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{figure.pdf}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualization of the first sample input.The pattern is shown repeated five times in thehorizontal direction and two times in the verticaldirection, but remember that it repeats indefinitely inall directions. The three bold outlined squares indicatesome possible beautiful artworks.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq h \\leq 4000$</span>, <span class=\"tex2jax_process\">$1 \\leq w \\leq 50$</span>), the heightand width of the chosen pattern.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, eachwith a string of <span class=\"tex2jax_process\">$w$</span>characters <span class=\"tex2jax_process\">$c$</span>(<span class=\"tex2jax_process\">$c \\in \\{ \\texttt{w},\\texttt{r}, \\texttt{g}, \\texttt{b}\\} $</span>), describingthe pattern.</p></li></ul><h2>Output</h2><p>If it is possible to cut out a beautiful artwork from thesheet with the selected pattern, output “<tt class=\"ttfamily\">possible</tt>”, otherwise output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq h \\leq 4000$</span>, <span class=\"tex2jax_process\">$1 \\leq w \\leq 50$</span>), the heightand width of the chosen pattern.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines, eachwith a string of <span class=\"tex2jax_process\">$w$</span>characters <span class=\"tex2jax_process\">$c$</span>(<span class=\"tex2jax_process\">$c \\in \\{ \\texttt{w},\\texttt{r}, \\texttt{g}, \\texttt{b}\\} $</span>), describingthe pattern.</p></li></ul>",
+    "text": "The input consists of: One line with two integers h and w (1 <= h <= 4000, 1 <= w <= 50), the height and width of the chosen pattern. h lines, each with a string of w characters c ($c \\in \\{ \\texttt{w}, \\texttt{r}, \\texttt{g}, \\texttt{b}\\} $), describing the pattern."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to cut out a beautiful artwork from thesheet with the selected pattern, output “<tt class=\"ttfamily\">possible</tt>”, otherwise output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "If it is possible to cut out a beautiful artwork from the sheet with the selected pattern, output “possible”, otherwise output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\nwr\nwg\nbg",
+      "output": "possible"
+    },
+    {
+      "input": "2 4\ngbrw\nwbgr",
+      "output": "impossible"
+    },
+    {
+      "input": "6 6\nbwwrrr\nbbbrrr\nbbbrwr\nrrrggg\nrrrgww\nrwwggg",
+      "output": "possible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "491",
+    "fullSolves": "18",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/magicaldistances",
+  "ProblemTitle": "Magical Distances",
+  "ProblemSlug": "magicaldistances",
+  "ProblemDescription": "Photo by TVZ Design There are n cities in the Magical Island, numbered from 1 to n. These cities are connected by m bi-directional roads such that there exists a path between every pair of cities. There may be multiple roads between two cities. Each road has a positive length. Magical crystals are the most important resources transported between the cities in the Magical Island. The cost of sending one magical crystal from city s to city t equals the smallest distance of any path between city s and city t. The distance of a path in the Magical Island is a bit special though: It is the bitwise OR value of all the road lengths on this path. In each of the next q days, exactly one magical crystal will be transported between a pair of cities. Help the Magical Island figure out the transportation cost for each day. Input The first line contains two integers n, m (2<= n<= 10^5,1<= m<= n+200). Each of the next m lines contains three integers $a, b, w that describe a road connecting city a and city b with length w (1<= a, b<= n, a != b, 1<= w <= 10^9$). In the next line, there is a single integer q (1<= q<= 10\\, 000), the number of days to consider. The next q lines each have two integers s and t (1<= s, t<= n, s != t). The ith line indicates that on day i a crystal is sent from city s to city t. Output For each of the q days, output the cost of sending the crystal from s to t for that day.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/magicaldistances/file/statement/en/img-0001.png\" alt=\"/problems/magicaldistances/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://flic.kr/p/5SnA8Y\">TVZ Design</a></div></div><p>There are <span class=\"tex2jax_process\">$n$</span> cities inthe Magical Island, numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>. These cities are connected by<span class=\"tex2jax_process\">$m$</span> bi-directional roadssuch that there exists a path between every pair of cities.There may be multiple roads between two cities. Each road has apositive length.</p><p>Magical crystals are the most important resourcestransported between the cities in the Magical Island. The costof sending one magical crystal from city <span class=\"tex2jax_process\">$s$</span> to city <span class=\"tex2jax_process\">$t$</span> equals the smallest distance ofany path between city <span class=\"tex2jax_process\">$s$</span>and city <span class=\"tex2jax_process\">$t$</span>. The distanceof a path in the Magical Island is a bit special though: It isthe bitwise OR value of all the road lengths on this path.</p><p>In each of the next <span class=\"tex2jax_process\">$q$</span>days, exactly one magical crystal will be transported between apair of cities. Help the Magical Island figure out thetransportation cost for each day.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$n, m$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 10^5,1\\leq m\\leq n+200$</span>).Each of the next <span class=\"tex2jax_process\">$m$</span> linescontains three integers <span class=\"tex2jax_process\">$a, b,w$</span> that describe a road connecting city <span class=\"tex2jax_process\">$a$</span> and city <span class=\"tex2jax_process\">$b$</span> with length <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq a, b\\leq n, a \\neq b, 1\\leq w \\leq10^9$</span>). In the next line, there is a single integer<span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1\\leq q\\leq 10\\, 000)$</span>, the numberof days to consider. The next <span class=\"tex2jax_process\">$q$</span> lines each have two integers<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\leq s, t\\leq n, s \\neq t$</span>). The<span class=\"tex2jax_process\">$i$</span>th line indicates thaton day <span class=\"tex2jax_process\">$i$</span> a crystal issent from city <span class=\"tex2jax_process\">$s$</span> to city<span class=\"tex2jax_process\">$t$</span>.</p><h2>Output</h2><p>For each of the <span class=\"tex2jax_process\">$q$</span>days, output the cost of sending the crystal from <span class=\"tex2jax_process\">$s$</span> to <span class=\"tex2jax_process\">$t$</span> for that day.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$n, m$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 10^5,1\\leq m\\leq n+200$</span>).Each of the next <span class=\"tex2jax_process\">$m$</span> linescontains three integers <span class=\"tex2jax_process\">$a, b,w$</span> that describe a road connecting city <span class=\"tex2jax_process\">$a$</span> and city <span class=\"tex2jax_process\">$b$</span> with length <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq a, b\\leq n, a \\neq b, 1\\leq w \\leq10^9$</span>). In the next line, there is a single integer<span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1\\leq q\\leq 10\\, 000)$</span>, the numberof days to consider. The next <span class=\"tex2jax_process\">$q$</span> lines each have two integers<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\leq s, t\\leq n, s \\neq t$</span>). The<span class=\"tex2jax_process\">$i$</span>th line indicates thaton day <span class=\"tex2jax_process\">$i$</span> a crystal issent from city <span class=\"tex2jax_process\">$s$</span> to city<span class=\"tex2jax_process\">$t$</span>.</p>",
+    "text": "The first line contains two integers n, m (2<= n<= 10^5,1<= m<= n+200). Each of the next m lines contains three integers $a, b, w that describe a road connecting city a and city b with length w (1<= a, b<= n, a != b, 1<= w <= 10^9$). In the next line, there is a single integer q (1<= q<= 10\\, 000), the number of days to consider. The next q lines each have two integers s and t (1<= s, t<= n, s != t). The ith line indicates that on day i a crystal is sent from city s to city t."
+  },
+  "OutputSection": {
+    "html": "<p>For each of the <span class=\"tex2jax_process\">$q$</span>days, output the cost of sending the crystal from <span class=\"tex2jax_process\">$s$</span> to <span class=\"tex2jax_process\">$t$</span> for that day.</p>",
+    "text": "For each of the q days, output the cost of sending the crystal from s to t for that day."
+  },
+  "SampleIO": [
+    {
+      "input": "4 7\n1 2 1\n1 2 3\n1 3 2\n1 4 1\n2 3 4\n2 4 4\n3 4 4\n3\n1 2\n1 3\n3 4",
+      "output": "1\n2\n3"
+    },
+    {
+      "input": "6 6\n1 2 1\n2 3 2\n3 4 3\n4 5 4\n5 6 5\n6 1 6\n3\n1 4\n2 5\n3 6",
+      "output": "3\n7\n7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "8 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Peilin Zhong"
+    ],
+    "source": "The 5th ProgNova Programming Contest (2020)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "1.42",
+    "shortest": "3300",
+    "fullSolves": "12",
+    "ratio": "32%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

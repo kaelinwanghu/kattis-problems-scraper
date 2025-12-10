@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/han",
+  "ProblemTitle": "Han",
+  "ProblemSlug": "han",
+  "ProblemDescription": "Han didn’t want to study solo so he invited his friend Dominik to come over. After an eventful evening that will be remembered for a record number of solved tasks from the field of electronics, Dominik went home. To his surprise, the police stopped him thinking he was drunk. It is known that in these situations sobriety is proven by solving a series of carefully crafted tasks that test a man’s cognitive abilities. If we can trust Dominik, the conversation went something like this: Policeman Something easy to begin with… What is the complexity of bubble sort? Dominik That is really easy, \\mathrm{O}(n^2). Policeman Say the English alphabet in reverse. Dominik Trivial, zyxwvutsrqponmlkjihgfedcba. Policeman You learned that by heart. Now imagine that all the letters of the English alphabet from ‘a’ to ‘z’ are respectively written clockwise in a circle. Begin with the letter ‘a’ and say the letters clockwise. After each spoken letter, I can tell you to continue saying the alphabet in reverse order or I can ask you how many times so far you’ve said a certain letter. Are you ready? 3, 2, 1, Go! Dominik Um… a, b, c… Write a programme that solves Dominik’s problem. Input The first line of input contains the integer Q ($1 <= Q <= 100\\, 000$), the number of policeman’s orders. Each of the following Q lines contains one of the policeman’s order in the form of “SMJER n” (Croatian for direction) or “UPIT n x” (Croatian for query). The order in the form “SMJER n” means that, after the nth spoken letter, Dominik must start saying the alphabet in reverse, whereas the order in the form “UPIT n x” means that Dominik must say how many times so far he’s said the letter x in the first n spoken letters. The policeman’s order will be given chronologically in the input, or, the numbers n (1 <= n <= 10^9 ) from the orders will be strictly ascending. The character x from the order in the form of “UPIT n x” is a lowercase letter of the English alphabet. Output For each order in the form of “UPIT n x”, output how many times Dominik has said the letter x in the first n spoken letters. The answer to each query needs to be written in a separate line, and the queries need to be answered in the order given in the input.",
+  "ProblemDescriptionHtml": "<p>Han didn’t want to study solo so he invited his friendDominik to come over. After an eventful evening that will beremembered for a record number of solved tasks from the fieldof electronics, Dominik went home. To his surprise, the policestopped him thinking he was drunk. It is known that in thesesituations sobriety is proven by solving a series of carefullycrafted tasks that test a man’s cognitive abilities. If we cantrust Dominik, the conversation went something like this:</p><dl class=\"description\"><dt>Policeman</dt><dd><p>Something easy to begin with…&nbsp;What is thecomplexity of bubble sort?</p></dd><dt>Dominik</dt><dd><p>That is really easy, <span class=\"tex2jax_process\">$\\mathrm{O}(n^2)$</span>.</p></dd><dt>Policeman</dt><dd><p>Say the English alphabet in reverse.</p></dd><dt>Dominik</dt><dd><p>Trivial, zyxwvutsrqponmlkjihgfedcba.</p></dd><dt>Policeman</dt><dd><p>You learned that by heart. Now imagine that all theletters of the English alphabet from ‘a’ to ‘z’ arerespectively written clockwise in a circle. Begin with theletter ‘a’ and say the letters clockwise. After each spokenletter, I can tell you to continue saying the alphabet inreverse order or I can ask you how many times so far you’vesaid a certain letter. Are you ready? 3, 2, 1, Go!</p></dd><dt>Dominik</dt><dd><p>Um…&nbsp;a, b, c…</p></dd></dl><p>Write a programme that solves Dominik’s problem.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 100\\, 000$</span>), the number of policeman’sorders. Each of the following <span class=\"tex2jax_process\">$Q$</span> lines contains one of thepoliceman’s order in the form of “<tt class=\"ttfamily\">SMJER</tt> <span class=\"tex2jax_process\">$n$</span>”(Croatian for direction) or “<tt class=\"ttfamily\">UPIT</tt><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” (Croatian for query). The orderin the form “<tt class=\"ttfamily\">SMJER</tt> <span class=\"tex2jax_process\">$n$</span>” means that, after the nth spokenletter, Dominik must start saying the alphabet in reverse,whereas the order in the form “<tt class=\"ttfamily\">UPIT</tt><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” means that Dominik must say howmany times so far he’s said the letter <span class=\"tex2jax_process\">$x$</span> in the first <span class=\"tex2jax_process\">$n$</span> spoken letters.</p><p>The policeman’s order will be given chronologically in theinput, or, the numbers <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^9 $</span>)from the orders will be strictly ascending. The character<span class=\"tex2jax_process\">$x$</span> from the order in theform of “<tt class=\"ttfamily\">UPIT</tt> <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” is a lowercase letter of theEnglish alphabet.</p><h2>Output</h2><p>For each order in the form of “<tt class=\"ttfamily\">UPIT</tt> <span class=\"tex2jax_process\">$n$</span><span class=\"tex2jax_process\">$x$</span>”, output how manytimes Dominik has said the letter <span class=\"tex2jax_process\">$x$</span> in the first <span class=\"tex2jax_process\">$n$</span> spoken letters. The answer to eachquery needs to be written in a separate line, and the queriesneed to be answered in the order given in the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 100\\, 000$</span>), the number of policeman’sorders. Each of the following <span class=\"tex2jax_process\">$Q$</span> lines contains one of thepoliceman’s order in the form of “<tt class=\"ttfamily\">SMJER</tt> <span class=\"tex2jax_process\">$n$</span>”(Croatian for direction) or “<tt class=\"ttfamily\">UPIT</tt><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” (Croatian for query). The orderin the form “<tt class=\"ttfamily\">SMJER</tt> <span class=\"tex2jax_process\">$n$</span>” means that, after the nth spokenletter, Dominik must start saying the alphabet in reverse,whereas the order in the form “<tt class=\"ttfamily\">UPIT</tt><span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” means that Dominik must say howmany times so far he’s said the letter <span class=\"tex2jax_process\">$x$</span> in the first <span class=\"tex2jax_process\">$n$</span> spoken letters.</p><p>The policeman’s order will be given chronologically in theinput, or, the numbers <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^9 $</span>)from the orders will be strictly ascending. The character<span class=\"tex2jax_process\">$x$</span> from the order in theform of “<tt class=\"ttfamily\">UPIT</tt> <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$x$</span>” is a lowercase letter of theEnglish alphabet.</p>",
+    "text": "The first line of input contains the integer Q ($1 <= Q <= 100\\, 000$), the number of policeman’s orders. Each of the following Q lines contains one of the policeman’s order in the form of “SMJER n” (Croatian for direction) or “UPIT n x” (Croatian for query). The order in the form “SMJER n” means that, after the nth spoken letter, Dominik must start saying the alphabet in reverse, whereas the order in the form “UPIT n x” means that Dominik must say how many times so far he’s said the letter x in the first n spoken letters. The policeman’s order will be given chronologically in the input, or, the numbers n (1 <= n <= 10^9 ) from the orders will be strictly ascending. The character x from the order in the form of “UPIT n x” is a lowercase letter of the English alphabet."
+  },
+  "OutputSection": {
+    "html": "<p>For each order in the form of “<tt class=\"ttfamily\">UPIT</tt> <span class=\"tex2jax_process\">$n$</span><span class=\"tex2jax_process\">$x$</span>”, output how manytimes Dominik has said the letter <span class=\"tex2jax_process\">$x$</span> in the first <span class=\"tex2jax_process\">$n$</span> spoken letters. The answer to eachquery needs to be written in a separate line, and the queriesneed to be answered in the order given in the input.</p>",
+    "text": "For each order in the form of “UPIT n x”, output how many times Dominik has said the letter x in the first n spoken letters. The answer to each query needs to be written in a separate line, and the queries need to be answered in the order given in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "5\nUPIT 1 b\nUPIT 3 b\nSMJER 4\nUPIT 7 a\nUPIT 10 z",
+      "output": "0\n1\n2\n1"
+    },
+    {
+      "input": "5\nSMJER 1\nSMJER 2\nSMJER 3\nUPIT 5 a\nUPIT 7 w",
+      "output": "2\n1"
+    },
+    {
+      "input": "4\nUPIT 100 a\nUPIT 200 c\nUPIT 300 a\nUPIT 400 b",
+      "output": "4\n8\n12\n16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ivan Paljak"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #4",
+    "fastest": "0.02",
+    "shortest": "331",
+    "fullSolves": "78",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

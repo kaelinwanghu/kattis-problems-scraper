@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/protectingthecollection",
+  "ProblemTitle": "Protecting the Collection",
+  "ProblemSlug": "protectingthecollection",
+  "ProblemDescription": "Nathaniel collects rare gems and minerals, and has decided he has to protect his valuable collection from thieves. He is installing an electric eye system, in which he shines a laser into the room with his collection, and the laser will hit a sensor as long as no one steps in a spot that the laser crosses. Unfortunately, he spent most of his money on his collection, so he has only one laser and one sensor, and some mirrors. He has installed the mirrors at various locations in the room, at 45 degree angles to the walls. At the point you have been called in to help, he has only one more mirror left to install, and he wants to know if there is any way to place it such that the laser will reach the sensor (as long as no one is in its way). We will assume that the room is always square, the laser is always in the northern wall pointing south, and the sensor is mounted on the eastern wall, such that the laser must hit it from the west. We will also assume that the interior of the room can be represented by a grid, and that all mirrors (including the one to be added) are placed at the center of grid cells, at 45 degrees with respect to the grid axis, and that the laser and sensor are at the center of their respective column/row of the grid. Input The first line of the input contains three integers: n, the size of the room, c, the column number of the laser ($1<= c<= n), and r$, the row number of the sensor ($1<= r<= n). This is followed by n$ lines, each containing n characters separated by spaces. The character . represents an empty space, the character \\ represents a mirror oriented NW/SE and the character / represents a mirror oriented NE/SW. You may assume 1<= n<= 2\\, 000 and 1<= r,c<= n. Output The output should consist of the string YES if the laser can be made to hit the sensor with the addition of at most one mirror, or the string NO otherwise.",
+  "ProblemDescriptionHtml": "<p>Nathaniel collects rare gems and minerals, and has decidedhe has to protect his valuable collection from thieves. He isinstalling an electric eye system, in which he shines a laserinto the room with his collection, and the laser will hit asensor as long as no one steps in a spot that the lasercrosses. Unfortunately, he spent most of his money on hiscollection, so he has only one laser and one sensor, and somemirrors. He has installed the mirrors at various locations inthe room, at <span class=\"tex2jax_process\">$45$</span> degreeangles to the walls. At the point you have been called in tohelp, he has only one more mirror left to install, and he wantsto know if there is any way to place it such that the laserwill reach the sensor (as long as no one is in its way).</p><p>We will assume that the room is always square, the laser isalways in the northern wall pointing south, and the sensor ismounted on the eastern wall, such that the laser must hit itfrom the west. We will also assume that the interior of theroom can be represented by a grid, and that all mirrors(including the one to be added) are placed at the center ofgrid cells, at <span class=\"tex2jax_process\">$45$</span>degrees with respect to the grid axis, and that the laser andsensor are at the center of their respective column/row of thegrid.</p><h2>Input</h2><p>The first line of the input contains three integers:<span class=\"tex2jax_process\">$n$</span>, the size of the room,<span class=\"tex2jax_process\">$c$</span>, the column number ofthe laser (<span class=\"tex2jax_process\">$1\\leq c\\leqn$</span>), and <span class=\"tex2jax_process\">$r$</span>, therow number of the sensor (<span class=\"tex2jax_process\">$1\\leqr\\leq n$</span>). This is followed by <span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> characters separatedby spaces. The character <tt class=\"tt\">.</tt> represents anempty space, the character <tt class=\"tt\">\\</tt> represents amirror oriented NW/SE and the character <tt class=\"tt\">/</tt>represents a mirror oriented NE/SW. You may assume <span class=\"tex2jax_process\">$1\\leq n\\leq 2\\, 000$</span> and <span class=\"tex2jax_process\">$1\\leq r,c\\leq n$</span>.</p><h2>Output</h2><p>The output should consist of the string <tt class=\"tt\">YES</tt> if the laser can be made to hit the sensor withthe addition of at most one mirror, or the string <tt class=\"tt\">NO</tt> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains three integers:<span class=\"tex2jax_process\">$n$</span>, the size of the room,<span class=\"tex2jax_process\">$c$</span>, the column number ofthe laser (<span class=\"tex2jax_process\">$1\\leq c\\leqn$</span>), and <span class=\"tex2jax_process\">$r$</span>, therow number of the sensor (<span class=\"tex2jax_process\">$1\\leqr\\leq n$</span>). This is followed by <span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> characters separatedby spaces. The character <tt class=\"tt\">.</tt> represents anempty space, the character <tt class=\"tt\">\\</tt> represents amirror oriented NW/SE and the character <tt class=\"tt\">/</tt>represents a mirror oriented NE/SW. You may assume <span class=\"tex2jax_process\">$1\\leq n\\leq 2\\, 000$</span> and <span class=\"tex2jax_process\">$1\\leq r,c\\leq n$</span>.</p>",
+    "text": "The first line of the input contains three integers: n, the size of the room, c, the column number of the laser ($1<= c<= n), and r$, the row number of the sensor ($1<= r<= n). This is followed by n$ lines, each containing n characters separated by spaces. The character . represents an empty space, the character \\ represents a mirror oriented NW/SE and the character / represents a mirror oriented NE/SW. You may assume 1<= n<= 2\\, 000 and 1<= r,c<= n."
+  },
+  "OutputSection": {
+    "html": "<p>The output should consist of the string <tt class=\"tt\">YES</tt> if the laser can be made to hit the sensor withthe addition of at most one mirror, or the string <tt class=\"tt\">NO</tt> otherwise.</p>",
+    "text": "The output should consist of the string YES if the laser can be made to hit the sensor with the addition of at most one mirror, or the string NO otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2 3\n. . . . .\n. . . . .\n. . \\ . .\n. \\ . . .\n. . . . .",
+      "output": "NO"
+    },
+    {
+      "input": "5 2 3\n. . . . .\n/ / . \\ .\n. . . \\ .\n\\ . . . .\n. . . . .",
+      "output": "YES"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zack Butler"
+    ],
+    "source": "NENA 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "378",
+    "fullSolves": "150",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/efficienteating",
+  "ProblemTitle": "Efficient Eating",
+  "ProblemSlug": "efficienteating",
+  "ProblemDescription": "Photo by Bev Sykes, CC-BY 2.0 After your daring dash through the city in the previous problem, you’ve finally arrived at the human base. Relief! You’re totally ready for a lukewarm shower and some mediocre cafeteria food. Alas, there are many other humans in the base with you, and they all want to eat at the same time. You get your food, and at time t = 0 you go to the checkout area to find n lines, one for each cashier. (Capitalism is still alive and well in the post-zombie-apocalypse world, so the cafeteria charges a nominal fee for food.) Each line i contains n_ i people. Each person j will need t_ j time to complete their transaction once they arrive at the cashier. People are also impatient, and will leave after waiting in line for w_ j time (from t = 0) or more, if they haven’t yet reached the front of the line. People who leave don’t rejoin another line—they just give up on this meal and decide to come back to the cafeteria much later. Note that someone who reaches the front of the line at time w_ j exactly will stay to complete their transaction. Which line should you join in order to get to a cashier as quickly as possible? Input Input begins with one line containing a single integer 1 <= n <= 10 indicating the number of checkout lines. There follow n lines, each of which begins with an integer $0 <= n_ i <= 10^5$ indicating the number of people in the line. If n_ i > 0, it is followed by one space and then 2n_ i space-separated integers. Every adjacent pair of these integers corresponds to one person in the line, starting with the person at the front of the line and continuing in order. Each pair of integers consists of 1 <= t_ j <= 20, the transaction time of the person, and 0 <= w_ j <= 10^6, the time at which the person will leave the line if they haven’t yet made it to the front. A value of $w_ j = 0$ indicates the person is willing to wait indefinitely. Output Output a single line containing one integer: the index of the line that will get you to a cashier in the minimum possible time. Indices start from 0. If more than one line gives you the minimum possible time, output the lowest index.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/efficienteating/file/statement/en/img-0001.jpg\" alt=\"/problems/efficienteating/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://www.flickr.com/photos/basykes/3703694278\">Photo byBev Sykes</a>, CC-BY 2.0</div></div><p>After your daring dash through the city in the previousproblem, you’ve finally arrived at the human base. Relief!You’re totally ready for a lukewarm shower and some mediocrecafeteria food. Alas, there are many other humans in the basewith you, and they all want to eat at the same time.</p><p>You get your food, and at time <span class=\"tex2jax_process\">$t = 0$</span> you go to the checkout area tofind <span class=\"tex2jax_process\">$n$</span> lines, one foreach cashier. (Capitalism is still alive and well in thepost-zombie-apocalypse world, so the cafeteria charges anominal fee for food.)</p><p>Each line <span class=\"tex2jax_process\">$i$</span> contains<span class=\"tex2jax_process\">$n_ i$</span> people. Each person<span class=\"tex2jax_process\">$j$</span> will need <span class=\"tex2jax_process\">$t_ j$</span> time to complete theirtransaction once they arrive at the cashier. People are alsoimpatient, and will leave after waiting in line for<span class=\"tex2jax_process\">$w_ j$</span> time (from<span class=\"tex2jax_process\">$t = 0$</span>) or more, if theyhaven’t yet reached the front of the line. People who leavedon’t rejoin another line—they just give up on this meal anddecide to come back to the cafeteria much later. Note thatsomeone who reaches the front of the line at time <span class=\"tex2jax_process\">$w_ j$</span> exactly will stay to completetheir transaction.</p><p>Which line should you join in order to get to a cashier asquickly as possible?</p><h2>Input</h2><p>Input begins with one line containing a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10$</span>indicating the number of checkout lines. There follow<span class=\"tex2jax_process\">$n$</span> lines, each of whichbegins with an integer <span class=\"tex2jax_process\">$0 \\leq n_i \\leq 10^5$</span> indicating the number of people in theline. If <span class=\"tex2jax_process\">$n_ i &gt; 0$</span>, itis followed by one space and then <span class=\"tex2jax_process\">$2n_ i$</span> space-separated integers.Every adjacent pair of these integers corresponds to one personin the line, starting with the person at the front of the lineand continuing in order. Each pair of integers consists of<span class=\"tex2jax_process\">$1 \\leq t_ j \\leq 20$</span>, thetransaction time of the person, and <span class=\"tex2jax_process\">$0 \\leq w_ j \\leq 10^6$</span>, the time atwhich the person will leave the line if they haven’t yet madeit to the front. A value of <span class=\"tex2jax_process\">$w_ j= 0$</span> indicates the person is willing to waitindefinitely.</p><h2>Output</h2><p>Output a single line containing one integer: the index ofthe line that will get you to a cashier in the minimum possibletime. Indices start from <span class=\"tex2jax_process\">$0$</span>. If more than one line gives youthe minimum possible time, output the lowest index.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with one line containing a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10$</span>indicating the number of checkout lines. There follow<span class=\"tex2jax_process\">$n$</span> lines, each of whichbegins with an integer <span class=\"tex2jax_process\">$0 \\leq n_i \\leq 10^5$</span> indicating the number of people in theline. If <span class=\"tex2jax_process\">$n_ i &gt; 0$</span>, itis followed by one space and then <span class=\"tex2jax_process\">$2n_ i$</span> space-separated integers.Every adjacent pair of these integers corresponds to one personin the line, starting with the person at the front of the lineand continuing in order. Each pair of integers consists of<span class=\"tex2jax_process\">$1 \\leq t_ j \\leq 20$</span>, thetransaction time of the person, and <span class=\"tex2jax_process\">$0 \\leq w_ j \\leq 10^6$</span>, the time atwhich the person will leave the line if they haven’t yet madeit to the front. A value of <span class=\"tex2jax_process\">$w_ j= 0$</span> indicates the person is willing to waitindefinitely.</p>",
+    "text": "Input begins with one line containing a single integer 1 <= n <= 10 indicating the number of checkout lines. There follow n lines, each of which begins with an integer $0 <= n_ i <= 10^5$ indicating the number of people in the line. If n_ i > 0, it is followed by one space and then 2n_ i space-separated integers. Every adjacent pair of these integers corresponds to one person in the line, starting with the person at the front of the line and continuing in order. Each pair of integers consists of 1 <= t_ j <= 20, the transaction time of the person, and 0 <= w_ j <= 10^6, the time at which the person will leave the line if they haven’t yet made it to the front. A value of $w_ j = 0$ indicates the person is willing to wait indefinitely."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing one integer: the index ofthe line that will get you to a cashier in the minimum possibletime. Indices start from <span class=\"tex2jax_process\">$0$</span>. If more than one line gives youthe minimum possible time, output the lowest index.</p>",
+    "text": "Output a single line containing one integer: the index of the line that will get you to a cashier in the minimum possible time. Indices start from 0. If more than one line gives you the minimum possible time, output the lowest index."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 15 2\n2 4 7 8 17\n2 10 1 4 18",
+      "output": "1"
+    },
+    {
+      "input": "3\n1 15 2\n2 4 7 8 17\n2 10 1 4 8",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Kriangsiri Malasri"
+    ],
+    "source": "Consortium for Computing Sciences in Colleges Mid-South Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "153",
+    "fullSolves": "19",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

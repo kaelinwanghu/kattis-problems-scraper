@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/adolescentarchitecture2",
+  "ProblemTitle": "Adolescent Architecture 2",
+  "ProblemSlug": "adolescentarchitecture2",
+  "ProblemDescription": "Three years ago, you helped little Peter stack his toy blocks into a tower. Since then, he has extended his collection of toy blocks, which now features the following base shapes: circle a – a circle of radius a; square a – a square with side length a; triangle a – an equilateral triangle with side length a. Here, a may be any positive integer. The top shapes of each block are the same as their bottom shapes, so the blocks are cuboids, cylinders, and triangular prisms, respectively. Peter has an infinite supply of blocks of each shape and size. Figure 1: A game in progress. Peter and his friend Amy are playing a two-player game, where the blocks need to be stacked on top of each other. Initially, some blocks are already placed on the floor. In each move, the current player must take a toy block from the infinite supply and put it on top of one of the existing stacks of blocks. The block may be rotated around its vertical axis before placing it. The outline of the new block must be strictly within the outline of the old block; the outlines are not allowed to touch. The first player who is unable to make a move loses the game. Given the initial configuration, determine the number of winning moves for the first player. Input The input consists of: One line with an integer n (1 \\le n \\le 1000), the number of initial stacks. n lines, each with a string s (s is one of “circle”, “square” or “triangle”) and an integer a (1 \\le a \\le 10^9), giving the topmost blocks of the initial stacks as described above. Output Output the number of winning moves for the first player. Notes Figure 2: Illustration of Sample Input 2, showing all possible end configurations of the game when Peter went first and played optimally to win. The blue blocks are the initial configuration. Peter needs to put one of circle 1, square 2 or triangle 3 on top of circle 2 in order to win. Each of these options corresponds to one row of the figure. Blocks placed by Peter are coloured in red, and blocks placed by Amy are coloured in yellow. As the last two blocks are always of type triangle 1, they are shown in grey. If, for instance, Peter first puts circle 1 (as depicted in the first row), then Peter can win by mirroring the following moves by Amy.",
+  "ProblemDescriptionHtml": "<p>Three years ago, you helped little Peter stack his toyblocks into a tower. Since then, he has extended his collectionof toy blocks, which now features the following baseshapes:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">circle</tt> <span class=\"tex2jax_process\">$a$</span> – a circle of radius<span class=\"tex2jax_process\">$a$</span>;</p></li><li><p><tt class=\"ttfamily\">square</tt> <span class=\"tex2jax_process\">$a$</span> – a square with side length<span class=\"tex2jax_process\">$a$</span>;</p></li><li><p><tt class=\"ttfamily\">triangle</tt> <span class=\"tex2jax_process\">$a$</span> – an equilateral triangle withside length <span class=\"tex2jax_process\">$a$</span>.</p></li></ul><p>Here, <span class=\"tex2jax_process\">$a$</span> may be anypositive integer. The top shapes of each block are the same astheir bottom shapes, so the blocks are cuboids, cylinders, andtriangular prisms, respectively. Peter has an infinite supplyof blocks of each shape and size.</p><div id=\"a0000000005\" class=\"figure\"><center><img src=\"/problems/adolescentarchitecture2/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{image}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: A game in progress.</div></center></div><p>Peter and his friend Amy are playing a two-player game,where the blocks need to be stacked on top of each other.Initially, some blocks are already placed on the floor. In eachmove, the current player must take a toy block from theinfinite supply and put it on top of one of the existing stacksof blocks. The block may be rotated around its vertical axisbefore placing it. The outline of the new block must bestrictly within the outline of the old block; the outlines arenot allowed to touch. The first player who is unable to make amove loses the game.</p><p>Given the initial configuration, determine the number ofwinning moves for the first player.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 1000$</span>), the number ofinitial stacks.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string&nbsp;<span class=\"tex2jax_process\">$s$</span>(<span class=\"tex2jax_process\">$s$</span> is one of“<tt class=\"ttfamily\">circle</tt>”, “<tt class=\"ttfamily\">square</tt>” or “<tt class=\"ttfamily\">triangle</tt>”) and an integer&nbsp;<span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1 \\le a \\le 10^9$</span>), giving thetopmost blocks of the initialstacks&nbsp;as&nbsp;described&nbsp;above.</p></li></ul><h2>Output</h2><p>Output the number of winning moves for the first player.</p><h2>Notes</h2><div id=\"a0000000006\" class=\"figure\"><p><img src=\"/problems/adolescentarchitecture2/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=\\textwidth ]{sample2}\"></p><div class=\"caption\"><b>Figure 2</b>: Illustration of Sample Input 2, showingall possible end configurations of the game when Peter wentfirst and played optimally to win. The blue blocks are theinitial configuration. Peter needs to put one of <tt class=\"ttfamily\">circle 1</tt>, <tt class=\"ttfamily\">square2</tt> or <tt class=\"ttfamily\">triangle 3</tt> on top of<tt class=\"ttfamily\">circle 2</tt> in order to win. Each ofthese options corresponds to one row of the figure. Blocksplaced by Peter are coloured in red, and blocks placed byAmy are coloured in yellow. As the last two blocks arealways of type <tt class=\"ttfamily\">triangle 1</tt>, theyare shown in grey. If, for instance, Peter first puts<tt class=\"ttfamily\">circle 1</tt> (as depicted in thefirst row), then Peter can win by mirroring the followingmoves by Amy.</div></div>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 1000$</span>), the number ofinitial stacks.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string&nbsp;<span class=\"tex2jax_process\">$s$</span>(<span class=\"tex2jax_process\">$s$</span> is one of“<tt class=\"ttfamily\">circle</tt>”, “<tt class=\"ttfamily\">square</tt>” or “<tt class=\"ttfamily\">triangle</tt>”) and an integer&nbsp;<span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1 \\le a \\le 10^9$</span>), giving thetopmost blocks of the initialstacks&nbsp;as&nbsp;described&nbsp;above.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (1 \\le n \\le 1000), the number of initial stacks. n lines, each with a string s (s is one of “circle”, “square” or “triangle”) and an integer a (1 \\le a \\le 10^9), giving the topmost blocks of the initial stacks as described above."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of winning moves for the first player.</p><h2>Notes</h2><div id=\"a0000000006\" class=\"figure\"><p><img src=\"/problems/adolescentarchitecture2/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=\\textwidth ]{sample2}\"></p><div class=\"caption\"><b>Figure 2</b>: Illustration of Sample Input 2, showingall possible end configurations of the game when Peter wentfirst and played optimally to win. The blue blocks are theinitial configuration. Peter needs to put one of <tt class=\"ttfamily\">circle 1</tt>, <tt class=\"ttfamily\">square2</tt> or <tt class=\"ttfamily\">triangle 3</tt> on top of<tt class=\"ttfamily\">circle 2</tt> in order to win. Each ofthese options corresponds to one row of the figure. Blocksplaced by Peter are coloured in red, and blocks placed byAmy are coloured in yellow. As the last two blocks arealways of type <tt class=\"ttfamily\">triangle 1</tt>, theyare shown in grey. If, for instance, Peter first puts<tt class=\"ttfamily\">circle 1</tt> (as depicted in thefirst row), then Peter can win by mirroring the followingmoves by Amy.</div></div>",
+    "text": "Output the number of winning moves for the first player. Notes Figure 2: Illustration of Sample Input 2, showing all possible end configurations of the game when Peter went first and played optimally to win. The blue blocks are the initial configuration. Peter needs to put one of circle 1, square 2 or triangle 3 on top of circle 2 in order to win. Each of these options corresponds to one row of the figure. Blocks placed by Peter are coloured in red, and blocks placed by Amy are coloured in yellow. As the last two blocks are always of type triangle 1, they are shown in grey. If, for instance, Peter first puts circle 1 (as depicted in the first row), then Peter can win by mirroring the following moves by Amy."
+  },
+  "SampleIO": [
+    {
+      "input": "2\ncircle 2\ntriangle 2",
+      "output": "2"
+    },
+    {
+      "input": "2\ncircle 1\ncircle 2",
+      "output": "3"
+    },
+    {
+      "input": "5\ncircle 123\ntriangle 456\nsquare 789\nsquare 789\ntriangle 555",
+      "output": "7"
+    },
+    {
+      "input": "3\ncircle 299303201\nsquare 79724391\ntriangle 437068198",
+      "output": "3"
+    },
+    {
+      "input": "3\nsquare 539715887\ncircle 518408351\ntriangle 348712924",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "786",
+    "fullSolves": "7",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

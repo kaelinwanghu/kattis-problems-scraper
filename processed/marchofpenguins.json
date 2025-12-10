@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/marchofpenguins",
+  "ProblemTitle": "March of the Penguins",
+  "ProblemSlug": "marchofpenguins",
+  "ProblemDescription": "Somewhere near the south pole, a number of penguins are standing on a number of ice floes. Being social animals, the penguins would like to get together, all on the same floe. The penguins do not want to get wet, so they have use their limited jump distance to get together by jumping from piece to piece. However, temperatures have been high lately, and the floes are showing cracks, and they get damaged further by the force needed to jump to another floe. Fortunately the penguins are real experts on cracking ice floes, and know exactly how many times a penguin can jump off each floe before it disintegrates and disappears. Landing on an ice floe does not damage it. You have to help the penguins find all floes where they can meet. Figure 1: Illustration of the first sample input, 5 ice floes with 3 penguins on them. Input Input contains a single test case, consisting of: One line with the integer N (1 \\le N \\le 100) and a real number D ($0 \\le D \\le 100\\, 000, at most 2$ decimals after the decimal point), denoting the number of ice pieces and the maximum distance a penguin can jump. N lines, each line containing four integers x_ i, y_ i, n_ i and m_ i, denoting for each ice piece its X and Y coordinate, the number of penguins on it and the maximum number of times a penguin can jump off this piece before it disappears ($-10\\, 000 \\le x_ i, y_ i \\le 10\\, 000, 0 \\le n_ i \\le 10, 1 \\le m_ i \\le 200$). Output One line containing a space-separated list of 0-based indices of the pieces on which all penguins can meet. If no such piece exists, output a line with the single number -1.",
+  "ProblemDescriptionHtml": "<p>Somewhere near the south pole, a number of penguins arestanding on a number of ice floes. Being social animals, thepenguins would like to get together, all on the same floe. Thepenguins do not want to get wet, so they have use their limitedjump distance to get together by jumping from piece to piece.However, temperatures have been high lately, and the floes areshowing cracks, and they get damaged further by the forceneeded to jump to another floe. Fortunately the penguins arereal experts on cracking ice floes, and know exactly how manytimes a penguin can jump off each floe before it disintegratesand disappears. Landing on an ice floe does not damage it. Youhave to help the penguins find all floes where they canmeet.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/marchofpenguins/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{penguins}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the first sample input,<span class=\"tex2jax_process\">$5$</span> ice floes with<span class=\"tex2jax_process\">$3$</span> penguins onthem.</div></center></div><h2>Input</h2><p>Input contains a single test case, consisting of:</p><ul class=\"itemize\"><li><p>One line with the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 100$</span>) and a realnumber <span class=\"tex2jax_process\">$D$</span>(<span class=\"tex2jax_process\">$0 \\le D \\le 100\\,000$</span>, at most <span class=\"tex2jax_process\">$2$</span> decimals after the decimalpoint), denoting the number of ice pieces and the maximumdistance a penguin can jump.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> lines, eachline containing four integers <span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span>, <span class=\"tex2jax_process\">$n_ i$</span> and <span class=\"tex2jax_process\">$m_ i$</span>, denoting for each icepiece its <span class=\"tex2jax_process\">$X$</span> and<span class=\"tex2jax_process\">$Y$</span> coordinate, thenumber of penguins on it and the maximum number of times apenguin can jump off this piece before it disappears(<span class=\"tex2jax_process\">$-10\\, 000 \\le x_ i, y_ i\\le 10\\, 000$</span>, <span class=\"tex2jax_process\">$0 \\len_ i \\le 10$</span>, <span class=\"tex2jax_process\">$1 \\lem_ i \\le 200$</span>).</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>One line containing a space-separated list of<span class=\"tex2jax_process\">$0$</span>-based indices ofthe pieces on which all penguins can meet. If no such pieceexists, output a line with the single number <span class=\"tex2jax_process\">$-1$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>Input contains a single test case, consisting of:</p><ul class=\"itemize\"><li><p>One line with the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 100$</span>) and a realnumber <span class=\"tex2jax_process\">$D$</span>(<span class=\"tex2jax_process\">$0 \\le D \\le 100\\,000$</span>, at most <span class=\"tex2jax_process\">$2$</span> decimals after the decimalpoint), denoting the number of ice pieces and the maximumdistance a penguin can jump.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> lines, eachline containing four integers <span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span>, <span class=\"tex2jax_process\">$n_ i$</span> and <span class=\"tex2jax_process\">$m_ i$</span>, denoting for each icepiece its <span class=\"tex2jax_process\">$X$</span> and<span class=\"tex2jax_process\">$Y$</span> coordinate, thenumber of penguins on it and the maximum number of times apenguin can jump off this piece before it disappears(<span class=\"tex2jax_process\">$-10\\, 000 \\le x_ i, y_ i\\le 10\\, 000$</span>, <span class=\"tex2jax_process\">$0 \\len_ i \\le 10$</span>, <span class=\"tex2jax_process\">$1 \\lem_ i \\le 200$</span>).</p></li></ul>",
+    "text": "Input contains a single test case, consisting of: One line with the integer N (1 \\le N \\le 100) and a real number D ($0 \\le D \\le 100\\, 000, at most 2$ decimals after the decimal point), denoting the number of ice pieces and the maximum distance a penguin can jump. N lines, each line containing four integers x_ i, y_ i, n_ i and m_ i, denoting for each ice piece its X and Y coordinate, the number of penguins on it and the maximum number of times a penguin can jump off this piece before it disappears ($-10\\, 000 \\le x_ i, y_ i \\le 10\\, 000, 0 \\le n_ i \\le 10, 1 \\le m_ i \\le 200$)."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing a space-separated list of<span class=\"tex2jax_process\">$0$</span>-based indices ofthe pieces on which all penguins can meet. If no such pieceexists, output a line with the single number <span class=\"tex2jax_process\">$-1$</span>.</p></li></ul>",
+    "text": "One line containing a space-separated list of 0-based indices of the pieces on which all penguins can meet. If no such piece exists, output a line with the single number -1."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3.5\n1 1 1 1\n2 3 0 1\n3 5 1 1\n5 1 1 1\n5 4 0 1",
+      "output": "1 2 4"
+    },
+    {
+      "input": "3 1.1\n-1 0 5 10\n0 0 3 9\n2 0 1 1",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "source": "Northwestern European Programming Contest (NWERC) 2007",
+    "fastest": "0.03",
+    "shortest": "1327",
+    "fullSolves": "135",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "153"
+    ]
+  }
+}

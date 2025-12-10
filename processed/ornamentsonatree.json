@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/ornamentsonatree",
+  "ProblemTitle": "Ornaments on a Tree",
+  "ProblemSlug": "ornamentsonatree",
+  "ProblemDescription": "You’re helping your friend decorate their Christmas tree! Funnily enough, the places to put your ornaments on their Christmas tree can be represented by a (graph-theoretic) tree with nodes labeled 1 to N, with node 1 being the root of the tree and other nodes numbered arbitrarily. You have an infinite supply of ornaments of every non-negative integer weight (including 0), and you must place exactly one ornament on each node of the tree. However, your friend has some restrictions on how they want their tree decorated. First, they have strong opinions about which ornament must go on some of the tree nodes; you are only allowed to choose decorations on the other nodes. Second, each region of their tree can support only so much weight: if the sum of the weights of the ornaments on a node and all of its immediate children exceeds a constant K, the whole tree will come crashing down! Your friend wants to know the largest possible total weight of ornaments on their tree, given the above restrictions. Can you help them find out? Input The first line of input has two space-separated integers N and K ($1 <= N <= 2 * 10^5, 0 <= K <= 10^9$), the number of nodes in the tree and the weight constant, respectively. The next line contains N space-separated integers. The i^\\text {th} integer (starting at i=1) is either -1 or a non-negative integer. If it is -1, you are free to choose any ornament for node i. If it is a non-negative integer w_i (0 <= w_i <= 10^9), your friend insists you place an ornament with weight w_i on node i. The next N-1 lines each contain two space-separated integers a and b ($1 <= a, b <= N), indicating that nodes a and b$ are connected by an edge. The input graph is guaranteed to be a tree: there is a unique path of edges between every pair of nodes in the graph. Output If it is impossible to place ornaments on the tree in a way that satisfies all of the constraints described above, print -1. Otherwise, print the maximum possible total weight of the ornaments on the tree, subject to the constraints.",
+  "ProblemDescriptionHtml": "<p>You’re helping your friend decorate their Christmas tree!Funnily enough, the places to put your ornaments on theirChristmas tree can be represented by a (graph-theoretic) treewith nodes labeled <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$N$</span>, with node<span class=\"tex2jax_process\">$1$</span> being the root of thetree and other nodes numbered arbitrarily. You have an infinitesupply of ornaments of every non-negative integer weight(including <span class=\"tex2jax_process\">$0$</span>), and youmust place exactly one ornament on each node of the tree.</p><p>However, your friend has some restrictions on how they wanttheir tree decorated. First, they have strong opinions aboutwhich ornament must go on some of the tree nodes; you are onlyallowed to choose decorations on the other nodes. Second, eachregion of their tree can support only so much weight: if thesum of the weights of the ornaments on a node and all of itsimmediate children exceeds a constant <span class=\"tex2jax_process\">$K$</span>, the whole tree will come crashingdown!</p><p>Your friend wants to know the largest possible total weightof ornaments on their tree, given the above restrictions. Canyou help them find out?</p><h2>Input</h2><p>The first line of input has two space-separated integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 2 \\cdot 10^5, 0 \\leq K \\leq 10^9$</span>), thenumber of nodes in the tree and the weight constant,respectively.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> space-separated integers. The<span class=\"tex2jax_process\">$i^\\text {th}$</span> integer(starting at <span class=\"tex2jax_process\">$i=1$</span>) iseither <span class=\"tex2jax_process\">$-1$</span> or anon-negative integer. If it is <span class=\"tex2jax_process\">$-1$</span>, you are free to choose anyornament for node <span class=\"tex2jax_process\">$i$</span>. Ifit is a non-negative integer <span class=\"tex2jax_process\">$w_i$</span> (<span class=\"tex2jax_process\">$0 \\leq w_i \\leq 10^9$</span>), your friendinsists you place an ornament with weight <span class=\"tex2jax_process\">$w_i$</span> on node <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$N-1$</span> lineseach contain two space-separated integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a, b \\leq N$</span>), indicating that nodes <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are connected by an edge. Theinput graph is guaranteed to be a tree: there is a unique pathof edges between every pair of nodes in the graph.</p><h2>Output</h2><p>If it is impossible to place ornaments on the tree in a waythat satisfies all of the constraints described above, print<span class=\"tex2jax_process\">$-1$</span>. Otherwise, print themaximum possible total weight of the ornaments on the tree,subject to the constraints.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input has two space-separated integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 2 \\cdot 10^5, 0 \\leq K \\leq 10^9$</span>), thenumber of nodes in the tree and the weight constant,respectively.</p><p>The next line contains <span class=\"tex2jax_process\">$N$</span> space-separated integers. The<span class=\"tex2jax_process\">$i^\\text {th}$</span> integer(starting at <span class=\"tex2jax_process\">$i=1$</span>) iseither <span class=\"tex2jax_process\">$-1$</span> or anon-negative integer. If it is <span class=\"tex2jax_process\">$-1$</span>, you are free to choose anyornament for node <span class=\"tex2jax_process\">$i$</span>. Ifit is a non-negative integer <span class=\"tex2jax_process\">$w_i$</span> (<span class=\"tex2jax_process\">$0 \\leq w_i \\leq 10^9$</span>), your friendinsists you place an ornament with weight <span class=\"tex2jax_process\">$w_i$</span> on node <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$N-1$</span> lineseach contain two space-separated integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a, b \\leq N$</span>), indicating that nodes <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are connected by an edge. Theinput graph is guaranteed to be a tree: there is a unique pathof edges between every pair of nodes in the graph.</p>",
+    "text": "The first line of input has two space-separated integers N and K ($1 <= N <= 2 * 10^5, 0 <= K <= 10^9$), the number of nodes in the tree and the weight constant, respectively. The next line contains N space-separated integers. The i^\\text {th} integer (starting at i=1) is either -1 or a non-negative integer. If it is -1, you are free to choose any ornament for node i. If it is a non-negative integer w_i (0 <= w_i <= 10^9), your friend insists you place an ornament with weight w_i on node i. The next N-1 lines each contain two space-separated integers a and b ($1 <= a, b <= N), indicating that nodes a and b$ are connected by an edge. The input graph is guaranteed to be a tree: there is a unique path of edges between every pair of nodes in the graph."
+  },
+  "OutputSection": {
+    "html": "<p>If it is impossible to place ornaments on the tree in a waythat satisfies all of the constraints described above, print<span class=\"tex2jax_process\">$-1$</span>. Otherwise, print themaximum possible total weight of the ornaments on the tree,subject to the constraints.</p>",
+    "text": "If it is impossible to place ornaments on the tree in a way that satisfies all of the constraints described above, print -1. Otherwise, print the maximum possible total weight of the ornaments on the tree, subject to the constraints."
+  },
+  "SampleIO": [
+    {
+      "input": "5 10\n-1 2 3 -1 -1\n1 2\n1 3\n2 4\n2 5",
+      "output": "18"
+    },
+    {
+      "input": "1 5\n-1",
+      "output": "5"
+    },
+    {
+      "input": "2 5\n5 5\n1 2",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Omkar Bhalerao"
+    ],
+    "source": "2025 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "242",
+    "fullSolves": "72",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

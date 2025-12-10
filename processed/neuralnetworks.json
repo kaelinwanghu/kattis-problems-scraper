@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/neuralnetworks",
+  "ProblemTitle": "Neural Networks",
+  "ProblemSlug": "neuralnetworks",
+  "ProblemDescription": "Art is a computer science student at UT. Over the last two semesters, he has applied for dozens of internships, and he’s finally landed his dream job: designing neural networks for a hot new machine learning startup in Austin. A neural network is a directed graph whose nodes are partitioned into layers. If A_ i is the number of nodes in the i-th layer and there are N layers in total, then the graph has $\\sum _{i=1}^ N A_ i$ nodes. All the edges in the graph go from a node in the i-th layer to a node in the (i+1)-th layer. These graphs are used for computation in the following manner: input is provided to the nodes in layer 1, information flows magically along the edges of the graph, and output is read from the nodes in layer N. On Art’s first day of work, his manager gives him an array A of length N specifying the number of nodes in each layer of a neural network, and asks him to add some edges to make it interesting. A neural network is said to be interesting if, for every node u in the graph (including those in layer 1 and layer N), there exists a path along which information can flow from layer 1 to layer N that passes through u. Art realizes that there may be many possible interesting networks he could build using the given specification. Before he complains to his manager about the ill-defined nature of his task, though, he wants you to help him determine just how many such networks there are. Since the answer may be very large, output its remainder modulo the prime 998\\, 244\\, 353. Note that the nodes in the graph are labeled. Nodes 1, \\dots , A_1 belong to layer 1; nodes A_1+1,\\dots ,A_1+A_2 belong to layer 2, and so on. Two networks are considered different if there is an edge that exists in one network but not in the other. Input The first line of input contains a single integer N (2 <= N <= 5 * 10^5), the number of layers in the network. The second line of input contains N space-separated integers: the i-th integer is A_ i, the number of nodes in layer i. (For each i, 1 <= A_ i <= 5 * 10^5; futhermore, $\\sum _{i=1}^ N A_ i <= 5 * 10^5$. That is, the total number of nodes is at most 5 * 10^5, and each layer has at least one node.) Output Output a single integer, the number of distinct interesting neural networks corresponding to the given specification modulo 998\\, 244\\, 353.",
+  "ProblemDescriptionHtml": "<p>Art is a computer science student at UT. Over the last twosemesters, he has applied for dozens of internships, and he’sfinally landed his dream job: designing neural networks for ahot new machine learning startup in Austin.</p><p>A neural network is a directed graph whose nodes arepartitioned into <i class=\"itshape\">layers</i>. If <span class=\"tex2jax_process\">$A_ i$</span> is the number of nodes in the<span class=\"tex2jax_process\">$i$</span>-th layer and there are<span class=\"tex2jax_process\">$N$</span> layers in total, thenthe graph has <span class=\"tex2jax_process\">$\\sum _{i=1}^ N A_i$</span> nodes. All the edges in the graph go from a node inthe <span class=\"tex2jax_process\">$i$</span>-th layer to a nodein the <span class=\"tex2jax_process\">$(i+1)$</span>-th layer.These graphs are used for computation in the following manner:input is provided to the nodes in layer <span class=\"tex2jax_process\">$1$</span>, information flows magically alongthe edges of the graph, and output is read from the nodes inlayer <span class=\"tex2jax_process\">$N$</span>.</p><p>On Art’s first day of work, his manager gives him an array<span class=\"tex2jax_process\">$A$</span> of length <span class=\"tex2jax_process\">$N$</span> specifying the number of nodes ineach layer of a neural network, and asks him to add some edgesto make it <i class=\"itshape\">interesting</i>. A neural networkis said to be interesting if, for every node <span class=\"tex2jax_process\">$u$</span> in the graph (including those inlayer <span class=\"tex2jax_process\">$1$</span> and layer<span class=\"tex2jax_process\">$N$</span>), there exists a pathalong which information can flow from layer <span class=\"tex2jax_process\">$1$</span> to layer <span class=\"tex2jax_process\">$N$</span> that passes through <span class=\"tex2jax_process\">$u$</span>.</p><p>Art realizes that there may be many possible interestingnetworks he could build using the given specification. Beforehe complains to his manager about the ill-defined nature of histask, though, he wants you to help him determine just how manysuch networks there are. Since the answer may be very large,output its remainder modulo the prime <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p><p>Note that the nodes in the graph are labeled. Nodes<span class=\"tex2jax_process\">$1, \\dots , A_1$</span> belong tolayer <span class=\"tex2jax_process\">$1$</span>; nodes<span class=\"tex2jax_process\">$A_1+1,\\dots ,A_1+A_2$</span>belong to layer <span class=\"tex2jax_process\">$2$</span>, andso on. Two networks are considered different if there is anedge that exists in one network but not in the other.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 5 \\cdot 10^5$</span>), thenumber of layers in the network. The second line of inputcontains <span class=\"tex2jax_process\">$N$</span>space-separated integers: the <span class=\"tex2jax_process\">$i$</span>-th integer is <span class=\"tex2jax_process\">$A_ i$</span>, the number of nodes in layer<span class=\"tex2jax_process\">$i$</span>. (For each<span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$1 \\leq A_ i \\leq 5 \\cdot 10^5$</span>;futhermore, <span class=\"tex2jax_process\">$\\sum _{i=1}^ N A_ i\\leq 5 \\cdot 10^5$</span>. That is, the total number of nodesis at most <span class=\"tex2jax_process\">$5 \\cdot 10^5$</span>,and each layer has at least one node.)</p><h2>Output</h2><p>Output a single integer, the number of distinct interestingneural networks corresponding to the given specification modulo<span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 5 \\cdot 10^5$</span>), thenumber of layers in the network. The second line of inputcontains <span class=\"tex2jax_process\">$N$</span>space-separated integers: the <span class=\"tex2jax_process\">$i$</span>-th integer is <span class=\"tex2jax_process\">$A_ i$</span>, the number of nodes in layer<span class=\"tex2jax_process\">$i$</span>. (For each<span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$1 \\leq A_ i \\leq 5 \\cdot 10^5$</span>;futhermore, <span class=\"tex2jax_process\">$\\sum _{i=1}^ N A_ i\\leq 5 \\cdot 10^5$</span>. That is, the total number of nodesis at most <span class=\"tex2jax_process\">$5 \\cdot 10^5$</span>,and each layer has at least one node.)</p>",
+    "text": "The first line of input contains a single integer N (2 <= N <= 5 * 10^5), the number of layers in the network. The second line of input contains N space-separated integers: the i-th integer is A_ i, the number of nodes in layer i. (For each i, 1 <= A_ i <= 5 * 10^5; futhermore, $\\sum _{i=1}^ N A_ i <= 5 * 10^5$. That is, the total number of nodes is at most 5 * 10^5, and each layer has at least one node.)"
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the number of distinct interestingneural networks corresponding to the given specification modulo<span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+    "text": "Output a single integer, the number of distinct interesting neural networks corresponding to the given specification modulo 998\\, 244\\, 353."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 3 2",
+      "output": "625"
+    },
+    {
+      "input": "3\n1 2 1",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ethan Arnold"
+    ],
+    "source": "2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "689",
+    "fullSolves": "23",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

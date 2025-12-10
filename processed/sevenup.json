@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/sevenup",
+  "ProblemTitle": "Seven Up",
+  "ProblemSlug": "sevenup",
+  "ProblemDescription": "The one-player game of Seven Up is played with a standard deck of 52 cards - each card has one of thirteen possible faces which we denote by A, 2, 3, 4, 5, 6, 7, 8, 9, T, J, Q, and K. There are exactly four cards of each face. Initially, seven cards are dealt face down in positions numbered 1 through 7. The ace (A) has value 1, the cards with faces 2–7 have corresponding values 2 through 7, and the remaining cards do not have any value. A single turn consists of the player drawing a card from the top of the deck (initially having 52-7 = 45 cards). The following steps are repeated until the turn is ended: if the card has no value (i.e. the face is not one of A, 2, 3, 4, 5, 6, or 7), the turn has ended, otherwise if the card in the position corresponding to the value of the card held by the player is already face up, the turn has ended, otherwise the player swaps the card they are holding with the card in the corresponding position except the card they placed in this position is now face up, the current turn continues At the end of a turn, if all seven positions have a face-up card, the game ends. If the remaining 45 cards are randomly permuted so each ordering is equally likely, what is the expected number of turns until the game completes? More specifically, if for any 1 <= k <= 45 we let p_ k denote the probability (over the random ordering of the remaining 45 cards) the game finishes after k turns are completed. You should compute $\\sum _{k = 1}^{45} k * p_ k$. Input Input consists of a single string consisting of exactly 7 characters from A23456789TJQK denoting the faces of the 7 cards that were dealt face down into their corresponding positions. No face will appear more than four times in this string. Output Output a single value giving the expected number of turns until the game completes. Your answer should have an absolute or relative error of less than 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>The one-player game of <em>Seven Up</em> is played with astandard deck of 52 cards - each card has one of thirteenpossible <em>faces</em> which we denote by <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">2</tt>, <tt class=\"ttfamily\">3</tt>, <tt class=\"ttfamily\">4</tt>, <tt class=\"ttfamily\">5</tt>, <tt class=\"ttfamily\">6</tt>, <tt class=\"ttfamily\">7</tt>, <tt class=\"ttfamily\">8</tt>, <tt class=\"ttfamily\">9</tt>, <tt class=\"ttfamily\">T</tt>, <tt class=\"ttfamily\">J</tt>, <tt class=\"ttfamily\">Q</tt>, and <tt class=\"ttfamily\">K</tt>. There are exactly four cards of eachface.</p><p>Initially, seven cards are dealt face down in positionsnumbered 1 through 7. The ace (<tt class=\"ttfamily\">A</tt>) hasvalue <span class=\"tex2jax_process\">$1$</span>, the cards withfaces <tt class=\"ttfamily\">2</tt>–<tt class=\"ttfamily\">7</tt>have corresponding values <span class=\"tex2jax_process\">$2$</span> through <span class=\"tex2jax_process\">$7$</span>, and the remaining cards do nothave any value.</p><p>A single turn consists of the player drawing a card from thetop of the deck (initially having <span class=\"tex2jax_process\">$52-7 = 45$</span> cards). The followingsteps are repeated until the turn is <b class=\"bf\">ended</b>:</p><ul class=\"itemize\"><li><p>if the card has no value (i.e. the face is not one of<tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">2</tt>,<tt class=\"ttfamily\">3</tt>, <tt class=\"ttfamily\">4</tt>,<tt class=\"ttfamily\">5</tt>, <tt class=\"ttfamily\">6</tt>,or <tt class=\"ttfamily\">7</tt>), the turn has <b class=\"bf\">ended</b>,</p></li><li><p>otherwise if the card in the position corresponding tothe value of the card held by the player is already faceup, the turn has <b class=\"bf\">ended</b>,</p></li><li><p>otherwise the player swaps the card they are holdingwith the card in the corresponding position except the cardthey placed in this position is now face up, the currentturn continues</p></li></ul><p>At the end of a turn, if all seven positions have a face-upcard, the game ends.</p><p>If the remaining <span class=\"tex2jax_process\">$45$</span>cards are randomly permuted so each ordering is equally likely,what is the expected number of turns until the gamecompletes?</p><p>More specifically, if for any <span class=\"tex2jax_process\">$1 \\leq k \\leq 45$</span> we let <span class=\"tex2jax_process\">$p_ k$</span> denote the probability (overthe random ordering of the remaining <span class=\"tex2jax_process\">$45$</span> cards) the game finishes after<span class=\"tex2jax_process\">$k$</span> turns are completed.You should compute <span class=\"tex2jax_process\">$\\sum _{k =1}^{45} k \\cdot p_ k$</span>.</p><h2>Input</h2><p>Input consists of a single string consisting of exactly 7characters from <tt class=\"ttfamily\">A23456789TJQK</tt>denoting the faces of the 7 cards that were dealt face downinto their corresponding positions. No face will appear morethan four times in this string.</p><h2>Output</h2><p>Output a single value giving the expected number of turnsuntil the game completes. Your answer should have an absoluteor relative error of less than <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single string consisting of exactly 7characters from <tt class=\"ttfamily\">A23456789TJQK</tt>denoting the faces of the 7 cards that were dealt face downinto their corresponding positions. No face will appear morethan four times in this string.</p>",
+    "text": "Input consists of a single string consisting of exactly 7 characters from A23456789TJQK denoting the faces of the 7 cards that were dealt face down into their corresponding positions. No face will appear more than four times in this string."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single value giving the expected number of turnsuntil the game completes. Your answer should have an absoluteor relative error of less than <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output a single value giving the expected number of turns until the game completes. Your answer should have an absolute or relative error of less than 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "A9Q22T5",
+      "output": "19.88129713423831"
+    },
+    {
+      "input": "JQQQKKK",
+      "output": "20.91314505643106"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "13 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad",
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "409",
+    "fullSolves": "45",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

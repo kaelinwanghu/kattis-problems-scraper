@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/gluedgrid",
+  "ProblemTitle": "Glued Grid",
+  "ProblemSlug": "gluedgrid",
+  "ProblemDescription": "A sliding puzzle consists of square tiles on a rectangular grid. Exactly one of the grid positions is empty, so that you can move the tile above, below, to its left, or to its right into the empty square and back. Each tile is labelled with a unique number, as shown in Figure 1. To solve a sliding puzzle, you need to find a sequence of moves that puts the tile numbers in ascending order, from left to right and top to bottom, such that the empty square ends up at the bottom right position in the grid, as shown in Figure 2. Such a sequence of moves does not exist for all sliding puzzles. Figure 1: Example of a 3-by-4 sliding puzzle, corresponding to Sample Input 1. Figure 2: The sliding puzzle of Figure 1 after solving. Figure 3: Example of a sliding puzzle with glued tiles, covered in green goo. This example is possible to solve, corresponding to Sample Input 3. While cleaning out your garage, you grapple with the garage goblins over a glowing box full of goodies. They offer a gamble: the box is yours if you can solve all their sliding puzzles. You accept to give it a go, only to find out that the garage goblins have glued some tiles in place! The glued tiles no longer move, as shown in Figure 3. However, all sliding puzzles share the following properties: The empty square is at the bottom right position. Every glued tile is in its correct position. For each tile that can move, there is a sequence of moves that leaves the empty square in its position instead. From any glued tile, there is a path to the border of the sliding puzzle across glued tiles only, when stepping to the tile above, below, to the left, or to the right at each step. That is, no glued tiles are encircled by tiles that can move. Determine whether it is possible to solve a given sliding puzzle. Input The input consists of: One line with two integers h and w (1 \\le h,w \\le 500), the height and width of the sliding puzzle’s grid. h lines with w characters, each character being either ‘.’ or ‘#’. The bottom right character, at the position of the empty square, is ‘.’. Otherwise, ‘.’ denotes a tile that can move, and ‘#’ denotes a glued tile. h lines with w integers a_{i,j} (1 \\le i \\le h, 1 \\le j \\le w, $0 \\le a_{i,j} \\le h * w - 1). The bottom right integer is a_{h,w} = 0$, representing the empty square. Otherwise, a_{i,j} is the label on the tile at position (i,j). The set of all a_{i,j} (1 \\le i \\le h, 1 \\le j \\le w) contains each of the numbers $0, 1, \\dots , h * w - 1$ once. Output Output possible if the sliding puzzle can be solved, or impossible if not.",
+  "ProblemDescriptionHtml": "<p>A sliding puzzle consists of square tiles on a rectangulargrid. Exactly one of the grid positions is empty, so that youcan move the tile above, below, to its left, or to its rightinto the empty square and back.</p><p>Each tile is labelled with a unique number, as shown inFigure&nbsp;1. To solve a sliding puzzle, you need to find asequence of moves that puts the tile numbers in ascendingorder, from left to right and top to bottom, such that theempty square ends up at the bottom right position in the grid,as shown in Figure&nbsp;2. Such a sequence of moves does notexist for all sliding puzzles.</p><div class=\"figure\"><div style=\"width:180.0pt\" class=\"minipage\"><center><img src=\"/problems/gluedgrid/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=\\textwidth ]{puzzle.pdf}\"><div class=\"caption\"><b>Figure 1</b>: Example of a 3-by-4 sliding puzzle,corresponding to Sample Input 1.</div></center></div><div style=\"width:180.0pt\" class=\"minipage\"><center><img src=\"/problems/gluedgrid/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=\\textwidth ]{solvedpuzzle.pdf}\"><div class=\"caption\"><b>Figure 2</b>: The sliding puzzle of Figure&nbsp;1after solving.</div></center></div><div style=\"width:180.0pt\" class=\"minipage\"><center><img src=\"/problems/gluedgrid/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=\\textwidth ]{gluedpossible.pdf}\"><div class=\"caption\"><b>Figure 3</b>: Example of a sliding puzzle with gluedtiles, covered in green goo. This example is possibleto solve, corresponding to Sample Input 3.</div></center></div></div><p>While cleaning out your garage, you grapple with the garagegoblins over a glowing box full of goodies. They offer agamble: the box is yours if you can solve all their slidingpuzzles. You accept to give it a go, only to find out that thegarage goblins have glued some tiles in place! The glued tilesno longer move, as shown in Figure&nbsp;3.</p><p>However, all sliding puzzles share the followingproperties:</p><ul class=\"itemize\"><li><p>The empty square is at the bottom right position.</p></li><li><p>Every glued tile is in its correct position.</p></li><li><p>For each tile that can move, there is a sequence ofmoves that leaves the empty square in its positioninstead.</p></li><li><p>From any glued tile, there is a path to the border ofthe sliding puzzle across glued tiles only, when steppingto the tile above, below, to the left, or to the right ateach step. That is, no glued tiles are encircled by tilesthat can move.</p></li></ul><p>Determine whether it is possible to solve a given slidingpuzzle.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\le h,w \\le 500$</span>), the heightand width of the sliding puzzle’s grid.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines with<span class=\"tex2jax_process\">$w$</span> characters, eachcharacter being either ‘<tt class=\"ttfamily\">.</tt>’ or‘<tt class=\"ttfamily\">#</tt>’. The bottom right character,at the position of the empty square, is ‘<tt class=\"ttfamily\">.</tt>’. Otherwise, ‘<tt class=\"ttfamily\">.</tt>’ denotes a tile that can move, and‘<tt class=\"ttfamily\">#</tt>’ denotes a glued tile.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines with<span class=\"tex2jax_process\">$w$</span> integers<span class=\"tex2jax_process\">$a_{i,j}$</span>(<span class=\"tex2jax_process\">$1 \\le i \\le h$</span>,<span class=\"tex2jax_process\">$1 \\le j \\le w$</span>,<span class=\"tex2jax_process\">$0 \\le a_{i,j} \\le h \\cdot w- 1$</span>). The bottom right integer is <span class=\"tex2jax_process\">$a_{h,w} = 0$</span>, representing theempty square. Otherwise, <span class=\"tex2jax_process\">$a_{i,j}$</span> is the label on the tileat position <span class=\"tex2jax_process\">$(i,j)$</span>.</p></li></ul><p>The set of all <span class=\"tex2jax_process\">$a_{i,j}$</span> (<span class=\"tex2jax_process\">$1 \\le i \\le h, 1 \\le j \\le w$</span>)contains each of the numbers <span class=\"tex2jax_process\">$0,1, \\dots , h \\cdot w - 1$</span> once.</p><h2>Output</h2><p>Output <tt class=\"ttfamily\">possible</tt> if the slidingpuzzle can be solved, or <tt class=\"ttfamily\">impossible</tt>if not.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\le h,w \\le 500$</span>), the heightand width of the sliding puzzle’s grid.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines with<span class=\"tex2jax_process\">$w$</span> characters, eachcharacter being either ‘<tt class=\"ttfamily\">.</tt>’ or‘<tt class=\"ttfamily\">#</tt>’. The bottom right character,at the position of the empty square, is ‘<tt class=\"ttfamily\">.</tt>’. Otherwise, ‘<tt class=\"ttfamily\">.</tt>’ denotes a tile that can move, and‘<tt class=\"ttfamily\">#</tt>’ denotes a glued tile.</p></li><li><p><span class=\"tex2jax_process\">$h$</span> lines with<span class=\"tex2jax_process\">$w$</span> integers<span class=\"tex2jax_process\">$a_{i,j}$</span>(<span class=\"tex2jax_process\">$1 \\le i \\le h$</span>,<span class=\"tex2jax_process\">$1 \\le j \\le w$</span>,<span class=\"tex2jax_process\">$0 \\le a_{i,j} \\le h \\cdot w- 1$</span>). The bottom right integer is <span class=\"tex2jax_process\">$a_{h,w} = 0$</span>, representing theempty square. Otherwise, <span class=\"tex2jax_process\">$a_{i,j}$</span> is the label on the tileat position <span class=\"tex2jax_process\">$(i,j)$</span>.</p></li></ul><p>The set of all <span class=\"tex2jax_process\">$a_{i,j}$</span> (<span class=\"tex2jax_process\">$1 \\le i \\le h, 1 \\le j \\le w$</span>)contains each of the numbers <span class=\"tex2jax_process\">$0,1, \\dots , h \\cdot w - 1$</span> once.</p>",
+    "text": "The input consists of: One line with two integers h and w (1 \\le h,w \\le 500), the height and width of the sliding puzzle’s grid. h lines with w characters, each character being either ‘.’ or ‘#’. The bottom right character, at the position of the empty square, is ‘.’. Otherwise, ‘.’ denotes a tile that can move, and ‘#’ denotes a glued tile. h lines with w integers a_{i,j} (1 \\le i \\le h, 1 \\le j \\le w, $0 \\le a_{i,j} \\le h * w - 1). The bottom right integer is a_{h,w} = 0$, representing the empty square. Otherwise, a_{i,j} is the label on the tile at position (i,j). The set of all a_{i,j} (1 \\le i \\le h, 1 \\le j \\le w) contains each of the numbers $0, 1, \\dots , h * w - 1$ once."
+  },
+  "OutputSection": {
+    "html": "<p>Output <tt class=\"ttfamily\">possible</tt> if the slidingpuzzle can be solved, or <tt class=\"ttfamily\">impossible</tt>if not.</p>",
+    "text": "Output possible if the sliding puzzle can be solved, or impossible if not."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\n....\n....\n....\n10 8 2 3\n6 7 5 9\n11 1 4 0",
+      "output": "possible"
+    },
+    {
+      "input": "2 4\n....\n....\n2 1 3 4\n5 6 7 0",
+      "output": "impossible"
+    },
+    {
+      "input": "3 4\n..#.\n....\n#...\n5 1 3 4\n2 6 7 8\n9 10 11 0",
+      "output": "possible"
+    },
+    {
+      "input": "3 4\n..#.\n....\n#...\n7 1 3 4\n5 6 2 8\n9 10 11 0",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.19",
+    "shortest": "2614",
+    "fullSolves": "6",
+    "ratio": "55%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

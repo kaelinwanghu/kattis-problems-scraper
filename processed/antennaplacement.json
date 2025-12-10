@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/antennaplacement",
+  "ProblemTitle": "Antenna Placement",
+  "ProblemSlug": "antennaplacement",
+  "ProblemDescription": "The Global Aerial Research Centre has been allotted the task of building the fifth generation of mobile phone nets in Sweden. The most striking reason why they got the job, is their discovery of a new, highly noise resistant, antenna. It is called 4DAir, and comes in four types. Each type can only transmit and receive signals in a direction aligned with a (slightly skewed) latitudinal and longitudinal grid, because of the interacting electromagnetic field of the earth. The four types correspond to antennas operating in the directions north, west, south, and east, respectively. Below is an example picture of places of interest, depicted by twelve small rings, and nine 4DAir antennas depicted by ellipses covering them. Obviously, it is desirable to use as few antennas as possible, but still provide coverage for each place of interest. We model the problem as follows: Let A be a rectangular matrix describing the surface of Sweden, where an entry of A either is a point of interest, which must be covered by at least one antenna, or empty space. Antennas can only be positioned at an entry in A. When an antenna is placed at row r and column c, this entry is considered covered, but also one of the neighbouring entries (c+1,r), (c,r+1), (c-1,r), or (c,r-1), is covered depending on the type chosen for this particular antenna. What is the least number of antennas for which there exists a placement in A such that all points of interest are covered? Input On the first row of input is a single positive integer 1 \\le n \\le 20, specifying the number of scenarios that follow. Each scenario begins with a row containing two positive integers h and w, with 2 \\le h \\le 50 and 1 \\le w \\le 10. Thereafter is a matrix presented, describing the points of interest in Sweden in the form of h lines, each containing w characters from the set $\\{ \\texttt{*}, \\texttt{o}\\} $. A ‘*’-character symbolises a point of interest, whereas a ‘o’-character represents open space. Output For each scenario, output the minimum number of antennas necessary to cover all ‘*’-entries in the scenario’s matrix, on a row of its own.",
+  "ProblemDescriptionHtml": "<p>The Global Aerial Research Centre has been allotted the taskof building the fifth generation of mobile phone nets inSweden. The most striking reason why they got the job, is theirdiscovery of a new, highly noise resistant, antenna. It iscalled 4DAir, and comes in four types. Each type can onlytransmit and receive signals in a direction aligned with a(slightly skewed) latitudinal and longitudinal grid, because ofthe interacting electromagnetic field of the earth. The fourtypes correspond to antennas operating in the directions north,west, south, and east, respectively. Below is an examplepicture of places of interest, depicted by twelve small rings,and nine 4DAir antennas depicted by ellipses covering them.</p><div class=\"figure\"><center><img src=\"/problems/antennaplacement/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{antenna}\" style=\"width:75.00%\"></center></div><p>Obviously, it is desirable to use as few antennas aspossible, but still provide coverage for each place ofinterest. We model the problem as follows: Let <span class=\"tex2jax_process\">$A$</span> be a rectangular matrix describingthe surface of Sweden, where an entry of <span class=\"tex2jax_process\">$A$</span> either is a point of interest,which must be covered by at least one antenna, or empty space.Antennas can only be positioned at an entry in <span class=\"tex2jax_process\">$A$</span>. When an antenna is placed at row<span class=\"tex2jax_process\">$r$</span> and column<span class=\"tex2jax_process\">$c$</span>, this entry isconsidered covered, but also one of the neighbouring entries<span class=\"tex2jax_process\">$(c+1,r)$</span>, <span class=\"tex2jax_process\">$(c,r+1)$</span>, <span class=\"tex2jax_process\">$(c-1,r)$</span>, or <span class=\"tex2jax_process\">$(c,r-1)$</span>, is covered depending on thetype chosen for this particular antenna. What is the leastnumber of antennas for which there exists a placement in<span class=\"tex2jax_process\">$A$</span> such that all pointsof interest are covered?</p><h2>Input</h2><p>On the first row of input is a single positive integer<span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>,specifying the number of scenarios that follow. Each scenariobegins with a row containing two positive integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span>, with <span class=\"tex2jax_process\">$2 \\le h \\le 50$</span> and <span class=\"tex2jax_process\">$1 \\le w \\le 10$</span>. Thereafter is amatrix presented, describing the points of interest in Swedenin the form of <span class=\"tex2jax_process\">$h$</span> lines,each containing <span class=\"tex2jax_process\">$w$</span>characters from the set <span class=\"tex2jax_process\">$\\{\\texttt{*}, \\texttt{o}\\} $</span>. A ‘<tt class=\"ttfamily\">*</tt>’-character symbolises a point of interest,whereas a ‘<tt class=\"ttfamily\">o</tt>’-character representsopen space.</p><h2>Output</h2><p>For each scenario, output the minimum number of antennasnecessary to cover all ‘<tt class=\"ttfamily\">*</tt>’-entries inthe scenario’s matrix, on a row of its own.</p>",
+  "InputSection": {
+    "html": "<p>On the first row of input is a single positive integer<span class=\"tex2jax_process\">$1 \\le n \\le 20$</span>,specifying the number of scenarios that follow. Each scenariobegins with a row containing two positive integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span>, with <span class=\"tex2jax_process\">$2 \\le h \\le 50$</span> and <span class=\"tex2jax_process\">$1 \\le w \\le 10$</span>. Thereafter is amatrix presented, describing the points of interest in Swedenin the form of <span class=\"tex2jax_process\">$h$</span> lines,each containing <span class=\"tex2jax_process\">$w$</span>characters from the set <span class=\"tex2jax_process\">$\\{\\texttt{*}, \\texttt{o}\\} $</span>. A ‘<tt class=\"ttfamily\">*</tt>’-character symbolises a point of interest,whereas a ‘<tt class=\"ttfamily\">o</tt>’-character representsopen space.</p>",
+    "text": "On the first row of input is a single positive integer 1 \\le n \\le 20, specifying the number of scenarios that follow. Each scenario begins with a row containing two positive integers h and w, with 2 \\le h \\le 50 and 1 \\le w \\le 10. Thereafter is a matrix presented, describing the points of interest in Sweden in the form of h lines, each containing w characters from the set $\\{ \\texttt{*}, \\texttt{o}\\} $. A ‘*’-character symbolises a point of interest, whereas a ‘o’-character represents open space."
+  },
+  "OutputSection": {
+    "html": "<p>For each scenario, output the minimum number of antennasnecessary to cover all ‘<tt class=\"ttfamily\">*</tt>’-entries inthe scenario’s matrix, on a row of its own.</p>",
+    "text": "For each scenario, output the minimum number of antennas necessary to cover all ‘*’-entries in the scenario’s matrix, on a row of its own."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n7 9\nooo**oooo\n**oo*ooo*\no*oo**o**\nooooooooo\n*******oo\no*o*oo*oo\n*******oo\n10 1\n*\n*\n*\no\n*\n*\n*\n*\n*\n*",
+      "output": "17\n5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "source": "Swedish Championships 2001",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "808",
+    "fullSolves": "137",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "171"
+    ]
+  }
+}

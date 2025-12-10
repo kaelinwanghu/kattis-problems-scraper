@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/thisissparta",
+  "ProblemTitle": "This Is Sparta!",
+  "ProblemSlug": "thisissparta",
+  "ProblemDescription": "King Primonidas is putting together a tournament to find the strongest gladiator in all the lands. In total N gladiators have made their way to the Coliseum to bring back honor and glory to their hometowns. Each gladiator starts with a certain amount of vitality. Vitality is similar to health points in that it reflects the amount of damage a gladiator can take, but it also represents the amount of damage they can deal (since energy is needed for strong blows). The tournament consists of K rounds. Every round, the king arranges the gladiators in a line from least to most remaining vitality, breaking ties randomly. King Primonidas believes that the true strength of a gladiator lies in their ability to take a beating, so he orders the first gladiator (the one with the lowest remaining vitality) to deal their strongest blow to the second gladiator. This blow subtracts the first gladiator’s vitality from the second gladiator’s vitality. After the second gladiator takes the hit, they deal their strongest blow (using their new, lowered vitality) to the third gladiator, and so on. This process repeats until the second-to-last gladiator deals their strongest blow to the last gladiator (who doesn’t get to attack anybody). Notice that in the above process, a gladiator’s vitality can never go below zero. (A gladiator with zero vitality deals a feeble blow of no damage to the next gladiator.) Print the vitality of each gladiator after K tournament rounds, in order from the first to the last gladiator in line. Input The first line of input contains two space-separated integers N (2 <= N <= 10^5) and K ($1 <= K <= 10^{18}$): the number of gladiators and the number of rounds in the tournament. The next line of input contains N space-separated integers v_1 \\; v_2 \\; \\ldots v_N ($0 <= v_i <= 10^{18}$): the starting vitality of the gladiators. Output Print N space-separated integers: the vitality of the gladiators at the end of the Kth round of the tournament, in the order that the gladiators currently stand in line.",
+  "ProblemDescriptionHtml": "<p>King Primonidas is putting together a tournament to find thestrongest gladiator in all the lands. In total <span class=\"tex2jax_process\">$N$</span> gladiators have made their way tothe Coliseum to bring back honor and glory to their hometowns.Each gladiator starts with a certain amount of vitality.Vitality is similar to health points in that it reflects theamount of damage a gladiator can take, but it also representsthe amount of damage they can deal (since energy is needed forstrong blows).</p><p>The tournament consists of <span class=\"tex2jax_process\">$K$</span> rounds. Every round, the kingarranges the gladiators in a line from least to most remainingvitality, breaking ties randomly. King Primonidas believes thatthe true strength of a gladiator lies in their ability to takea beating, so he orders the first gladiator (the one with thelowest remaining vitality) to deal their strongest blow to thesecond gladiator. This blow subtracts the first gladiator’svitality from the second gladiator’s vitality. After the secondgladiator takes the hit, they deal their strongest blow (usingtheir new, lowered vitality) to the third gladiator, and so on.This process repeats until the second-to-last gladiator dealstheir strongest blow to the last gladiator (who doesn’t get toattack anybody).</p><p>Notice that in the above process, a gladiator’s vitality cannever go below zero. (A gladiator with zero vitality deals afeeble blow of no damage to the next gladiator.)</p><p>Print the vitality of each gladiator after <span class=\"tex2jax_process\">$K$</span> tournament rounds, in order fromthe first to the last gladiator in line.</p><h2>Input</h2><p>The first line of input contains two space-separatedintegers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 10^5$</span>) and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq 10^{18}$</span>): the number of gladiators and thenumber of rounds in the tournament.</p><p>The next line of input contains <span class=\"tex2jax_process\">$N$</span> space-separated integers<span class=\"tex2jax_process\">$v_1 \\; v_2 \\; \\ldots v_N$</span>(<span class=\"tex2jax_process\">$0 \\leq v_i \\leq10^{18}$</span>): the starting vitality of the gladiators.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$N$</span>space-separated integers: the vitality of the gladiators at theend of the <span class=\"tex2jax_process\">$K$</span>th round ofthe tournament, in the order that the gladiators currentlystand in line.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two space-separatedintegers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\leq N \\leq 10^5$</span>) and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq 10^{18}$</span>): the number of gladiators and thenumber of rounds in the tournament.</p><p>The next line of input contains <span class=\"tex2jax_process\">$N$</span> space-separated integers<span class=\"tex2jax_process\">$v_1 \\; v_2 \\; \\ldots v_N$</span>(<span class=\"tex2jax_process\">$0 \\leq v_i \\leq10^{18}$</span>): the starting vitality of the gladiators.</p>",
+    "text": "The first line of input contains two space-separated integers N (2 <= N <= 10^5) and K ($1 <= K <= 10^{18}$): the number of gladiators and the number of rounds in the tournament. The next line of input contains N space-separated integers v_1 \\; v_2 \\; \\ldots v_N ($0 <= v_i <= 10^{18}$): the starting vitality of the gladiators."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$N$</span>space-separated integers: the vitality of the gladiators at theend of the <span class=\"tex2jax_process\">$K$</span>th round ofthe tournament, in the order that the gladiators currentlystand in line.</p>",
+    "text": "Print N space-separated integers: the vitality of the gladiators at the end of the Kth round of the tournament, in the order that the gladiators currently stand in line."
+  },
+  "SampleIO": [
+    {
+      "input": "6 3\n21 28 24 23 1 12",
+      "output": "1 1 3 6 3 10"
+    },
+    {
+      "input": "3 1000\n8 2 10",
+      "output": "0 0 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "skylinebaby",
+      "Suhas Nagar"
+    ],
+    "source": "2025 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "582",
+    "fullSolves": "23",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

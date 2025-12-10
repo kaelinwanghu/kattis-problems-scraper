@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/countingtrees",
+  "ProblemTitle": "Counting Trees",
+  "ProblemSlug": "countingtrees",
+  "ProblemDescription": "The Great Lord Pooty likes trees and orders his subordinates to have them colored black and white. The trees have n vertices labeled from 0 to n-1, are rooted at vertex 0, and have a peculiar structure elaborated on below. A tree has a fixed branching factor k >= 1, meaning that every vertex labeled v that is not the root (v > 0) will have vertex $\\lfloor \\frac{v-1}{k}\\rfloor $ as its parent. For example, if k = 2, the tree is a complete binary tree. Then, the tree would have its vertices colored either black or white. After every vertex is colored, all edges connecting vertices of different colors will be removed, resulting in a forest with many trees. We call a coloring c-good, if the final result is a forest with exactly c trees. The Great Lord would like to ask you: given a tree of n vertices with branching factor k, how many c-good coloring is possible? Note that two colorings are considered different if and only if there exists a vertex that is colored differently. Since the answer can be huge, output it modulo $10^{10} + 3233 = 10\\, 000\\, 003\\, 233$. Of course, one tree is too simple. Since you had boldly claimed you are the smartest one in His Empire, Lord Pooty, in all his magnificent glory, demands you to answer for C trees or face a gruesome end under his fist of absolute terror. Input The input starts with a line containing an integer C, denoting the number of test cases ($1 <= C <= 200\\, 000$). Each test case consists of three integers n, k, and c, denoting the number of vertices of the tree, the branching factor, and the number of trees in the resulting forest ($1 <= n,k,c <= 10^{18}$). Output For each test case, output a line containing the number of c-good colorings of the tree, modulo $10\\, 000\\, 003\\, 233$.",
+  "ProblemDescriptionHtml": "<p>The Great Lord Pooty likes trees and orders his subordinatesto have them colored black and white. The trees have<span class=\"tex2jax_process\">$n$</span> vertices labeled from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>, are rooted at vertex<span class=\"tex2jax_process\">$0$</span>, and have a peculiarstructure elaborated on below.</p><p>A tree has a fixed branching factor <span class=\"tex2jax_process\">$k \\geq 1$</span>, meaning that every vertexlabeled <span class=\"tex2jax_process\">$v$</span> that is notthe root (<span class=\"tex2jax_process\">$v &gt; 0$</span>) willhave vertex <span class=\"tex2jax_process\">$\\lfloor\\frac{v-1}{k}\\rfloor $</span> as its parent. For example, if<span class=\"tex2jax_process\">$k = 2$</span>, the tree is acomplete binary tree.</p><p>Then, the tree would have its vertices colored either blackor white. After every vertex is colored, <b class=\"bfseries\">all edges connecting vertices of different colorswill be removed</b>, resulting in a forest with many trees. Wecall a coloring <span class=\"tex2jax_process\">$c$</span>-good,if the final result is a forest with <em>exactly</em><span class=\"tex2jax_process\">$c$</span> trees.</p><p>The Great Lord would like to ask you: given a tree of<span class=\"tex2jax_process\">$n$</span> vertices withbranching factor <span class=\"tex2jax_process\">$k$</span>, howmany <span class=\"tex2jax_process\">$c$</span>-good coloring ispossible? Note that two colorings are considered different ifand only if there exists a vertex that is coloreddifferently.</p><p>Since the answer can be huge, output it modulo <span class=\"tex2jax_process\">$10^{10} + 3233 = 10\\, 000\\, 003\\,233$</span>.</p><p>Of course, one tree is too simple. Since you had boldlyclaimed you are the smartest one in His Empire, Lord Pooty, inall his magnificent glory, demands you to answer for<span class=\"tex2jax_process\">$C$</span> trees or face agruesome end under his fist of absolute terror.</p><h2>Input</h2><p>The input starts with a line containing an integer<span class=\"tex2jax_process\">$C$</span>, denoting the numberof test cases (<span class=\"tex2jax_process\">$1 \\leq C \\leq200\\, 000$</span>).</p><p>Each test case consists of three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$c$</span>, denoting the number of verticesof the tree, the branching factor, and the number of trees inthe resulting forest (<span class=\"tex2jax_process\">$1 \\leqn,k,c \\leq 10^{18}$</span>).</p><h2>Output</h2><p>For each test case, output a line containing the number of<span class=\"tex2jax_process\">$c$</span>-good colorings of thetree, modulo <span class=\"tex2jax_process\">$10\\, 000\\, 003\\,233$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a line containing an integer<span class=\"tex2jax_process\">$C$</span>, denoting the numberof test cases (<span class=\"tex2jax_process\">$1 \\leq C \\leq200\\, 000$</span>).</p><p>Each test case consists of three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$c$</span>, denoting the number of verticesof the tree, the branching factor, and the number of trees inthe resulting forest (<span class=\"tex2jax_process\">$1 \\leqn,k,c \\leq 10^{18}$</span>).</p>",
+    "text": "The input starts with a line containing an integer C, denoting the number of test cases ($1 <= C <= 200\\, 000). Each test case consists of three integers n, k, and c$, denoting the number of vertices of the tree, the branching factor, and the number of trees in the resulting forest ($1 <= n,k,c <= 10^{18}$)."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a line containing the number of<span class=\"tex2jax_process\">$c$</span>-good colorings of thetree, modulo <span class=\"tex2jax_process\">$10\\, 000\\, 003\\,233$</span>.</p>",
+    "text": "For each test case, output a line containing the number of c-good colorings of the tree, modulo $10\\, 000\\, 003\\, 233$."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 2 1\n7 6 4\n5 7 3\n4 2 4\n1000000000000000000 3233 3233",
+      "output": "2\n40\n12\n2\n8112035382"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Aloysius Lim Dewen"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.26",
+    "shortest": "438",
+    "fullSolves": "57",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

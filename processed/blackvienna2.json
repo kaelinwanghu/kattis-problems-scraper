@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/blackvienna2",
+  "ProblemTitle": "Black Vienna",
+  "ProblemSlug": "blackvienna2",
+  "ProblemDescription": "This problem is based on the game of Black Vienna. In this version, there are three players and 18 cards labeled A–R. Three of the cards are set aside (hidden) and form the “Black Vienna” gang. The remaining cards are shuffled and dealt to the players so that each player has 5 cards. Players never reveal their cards to each other. There is a separate deck of “interrogation cards” which contain three distinct letters in ascending order, like ACG or BHR. Turns rotate through players 1, 2, and 3. On each player’s turn, that player selects an interrogation card, puts it face up in front of another player, and that other player must indicate the total number of these cards being held, without saying which ones. All players see the result of the “interrogation”. The play continues until a player deduces the three cards in the “gang”. Input The input will consist of one to twelve data sets, followed by a line containing only 0. The first line of a dataset contains the number, t , of turns reported, $ 2 <= t <= 15 $. The next line contains four blank-separated strings for the hands of players 1, 2, and 3, followed by the cards for the gang. The remaining t lines of the data set contain the data for each turn in order. Each line contains three blank-separated tokens: the number of the player interrogated, the string of interrogation letters, and the answer provided. All letter strings will contain only capital letters from A to R, in strictly increasing alphabetical order. The same interrogation string may appear in more than one turn of a game. Output For each data set, output one line. The line contains the single character “?” if no player can be sure of the gang after all the turns listed. If a player can determine the gang, the line contains the earliest turn after which one or more players can be sure of the answer.",
+  "ProblemDescriptionHtml": "<p>This problem is based on the game of Black Vienna. In thisversion, there are three players and 18 cards labeled A–R.Three of the cards are set aside (hidden) and form the “BlackVienna” gang. The remaining cards are shuffled and dealt to theplayers so that each player has 5 cards. Players never revealtheir cards to each other. There is a separate deck of“interrogation cards” which contain three distinct letters inascending order, like ACG or BHR. Turns rotate through players1, 2, and 3. On each player’s turn, that player selects aninterrogation card, puts it face up in front of another player,and that other player must indicate the total number of thesecards being held, without saying which ones. All players seethe result of the “interrogation”. The play continues until aplayer deduces the three cards in the “gang”.</p><h2>Input</h2><p>The input will consist of one to twelve data sets, followedby a line containing only 0.</p><ul class=\"itemize\"><li><p>The first line of a dataset contains the number,<span class=\"tex2jax_process\">$ t $</span>, of turnsreported, <span class=\"tex2jax_process\">$ 2 \\leq t \\leq 15$</span>.</p></li><li><p>The next line contains four blank-separated strings forthe hands of players 1, 2, and 3, followed by the cards forthe gang.</p></li><li><p>The remaining <span class=\"tex2jax_process\">$ t $</span>lines of the data set contain the data for each turn inorder. Each line contains three blank-separated tokens: thenumber of the player interrogated, the string ofinterrogation letters, and the answer provided.</p></li></ul><p>All letter strings will contain only capital letters from Ato R, in strictly increasing alphabetical order. The sameinterrogation string may appear in more than one turn of agame.</p><h2>Output</h2><p>For each data set, output one line. The line contains thesingle character “?” if no player can be sure of the gang afterall the turns listed. If a player can determine the gang, theline contains the earliest turn after which one or more playerscan be sure of the answer.</p>",
+  "InputSection": {
+    "html": "<p>The input will consist of one to twelve data sets, followedby a line containing only 0.</p><ul class=\"itemize\"><li><p>The first line of a dataset contains the number,<span class=\"tex2jax_process\">$ t $</span>, of turnsreported, <span class=\"tex2jax_process\">$ 2 \\leq t \\leq 15$</span>.</p></li><li><p>The next line contains four blank-separated strings forthe hands of players 1, 2, and 3, followed by the cards forthe gang.</p></li><li><p>The remaining <span class=\"tex2jax_process\">$ t $</span>lines of the data set contain the data for each turn inorder. Each line contains three blank-separated tokens: thenumber of the player interrogated, the string ofinterrogation letters, and the answer provided.</p></li></ul><p>All letter strings will contain only capital letters from Ato R, in strictly increasing alphabetical order. The sameinterrogation string may appear in more than one turn of agame.</p>",
+    "text": "The input will consist of one to twelve data sets, followed by a line containing only 0. The first line of a dataset contains the number, t , of turns reported, $ 2 <= t <= 15 $. The next line contains four blank-separated strings for the hands of players 1, 2, and 3, followed by the cards for the gang. The remaining t lines of the data set contain the data for each turn in order. Each line contains three blank-separated tokens: the number of the player interrogated, the string of interrogation letters, and the answer provided. All letter strings will contain only capital letters from A to R, in strictly increasing alphabetical order. The same interrogation string may appear in more than one turn of a game."
+  },
+  "OutputSection": {
+    "html": "<p>For each data set, output one line. The line contains thesingle character “?” if no player can be sure of the gang afterall the turns listed. If a player can determine the gang, theline contains the earliest turn after which one or more playerscan be sure of the answer.</p>",
+    "text": "For each data set, output one line. The line contains the single character “?” if no player can be sure of the gang after all the turns listed. If a player can determine the gang, the line contains the earliest turn after which one or more players can be sure of the answer."
+  },
+  "SampleIO": [
+    {
+      "input": "9\nDGJLP EFOQR ACHMN BIK\n2 BJK 0\n3 ABK 1\n2 DEF 2\n2 EIL 1\n3 FIP 0\n1 GMO 1\n2 OQR 3\n3 ADQ 1\n1 EGJ 2\n0",
+      "output": "8"
+    },
+    {
+      "input": "3\nABCDE FGHIJ KLMNO PQR\n3 BKQ 1\n1 ADE 3\n2 CHJ 2\n0",
+      "output": "?"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andy Harrington"
+    ],
+    "source": "2009 ACM Mid-Central USA Regional Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.16",
+    "shortest": "2366",
+    "fullSolves": "2",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

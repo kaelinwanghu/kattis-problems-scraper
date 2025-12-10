@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/similarspacing",
+  "ProblemTitle": "Similar Spacing",
+  "ProblemSlug": "similarspacing",
+  "ProblemDescription": "Finally, your dream of owning a restaurant chain has come true! You have consulted a marketing firm and received instructions on how to best place your restaurants in the city. The firm has identified potential restaurant sites along a single road, each of which can house a single restaurant. To maximize influencer media impact, you have been advised to build some restaurants along this road and open them all at the same time. Apparently, the best way to attract customers to your chain is to build all of your restaurants with similar spacing along the road; such placement maximizes pedestrian recall coherence, which is all the rage in marketing. Specifically, if a is the maximum distance between any two adjacent restaurants and b is the minimum distance between any two adjacent restaurants, place your restaurants such that a-b is minimized. Input The first line of input contains two integers N and K (with 2 <= N <= 100 and 2 <= K <= N) where N is the number of potential restaurant sites, and K is the number of restaurants to build. The second line of input contains N-1 integers d_1, \\ldots , d_{N-1} (with $0 <= d_ i < 2^{31}) where d_ i is the distance between restaurant site i and i+1$. Output Display the number a-b. Explanation In Sample Input 2, an optimal solution could place restaurants at sites 1, 3, 5, and 6. With this placement the distances between adjacent restaurants are d_1+d_2, d_3+d_4, and d_5, respectively. So, a=10 (the maximum of these), b=8 (the minimum), and a-b=2. In Sample Input 3, an optimal solution could place restaurants at sites 3, 4, 6, 7, and 8. With this placement the distances between adjacent restaurants are d_3, d_4+d_5, d_6, and d_7, respectively. So, a=32, b=18, and a-b=14.",
+  "ProblemDescriptionHtml": "<p>Finally, your dream of owning a restaurant chain has cometrue! You have consulted a marketing firm and receivedinstructions on how to best place your restaurants in thecity.</p><p>The firm has identified potential restaurant sites along asingle road, each of which can house a single restaurant. Tomaximize <i class=\"it\">influencer media impact</i>, you havebeen advised to build some restaurants along this road and openthem all at the same time. Apparently, the best way to attractcustomers to your chain is to build all of your restaurantswith similar spacing along the road; such placement maximizes<i class=\"it\">pedestrian recall coherence</i>, which is all therage in marketing.</p><p>Specifically, if <span class=\"tex2jax_process\">$a$</span> isthe maximum distance between any two adjacent restaurants and<span class=\"tex2jax_process\">$b$</span> is the minimumdistance between any two adjacent restaurants, place yourrestaurants such that <span class=\"tex2jax_process\">$a-b$</span> is minimized.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (with <span class=\"tex2jax_process\">$2 \\leq N \\leq 100$</span> and <span class=\"tex2jax_process\">$2 \\leq K \\leq N$</span>) where <span class=\"tex2jax_process\">$N$</span> is the number of potentialrestaurant sites, and <span class=\"tex2jax_process\">$K$</span>is the number of restaurants to build. The second line of inputcontains <span class=\"tex2jax_process\">$N-1$</span> integers<span class=\"tex2jax_process\">$d_1, \\ldots , d_{N-1}$</span>(with <span class=\"tex2jax_process\">$0 \\leq d_ i &lt;2^{31}$</span>) where <span class=\"tex2jax_process\">$d_i$</span> is the distance between restaurant site <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$i+1$</span>.</p><h2>Output</h2><p>Display the number <span class=\"tex2jax_process\">$a-b$</span>.</p><h2>Explanation</h2><p>In Sample Input 2, an optimal solution could placerestaurants at sites <span class=\"tex2jax_process\">$1$</span>,<span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, and <span class=\"tex2jax_process\">$6$</span>. With this placement the distancesbetween adjacent restaurants are <span class=\"tex2jax_process\">$d_1+d_2$</span>, <span class=\"tex2jax_process\">$d_3+d_4$</span>, and <span class=\"tex2jax_process\">$d_5$</span>, respectively. So, <span class=\"tex2jax_process\">$a=10$</span> (the maximum of these),<span class=\"tex2jax_process\">$b=8$</span> (the minimum), and<span class=\"tex2jax_process\">$a-b=2$</span>.</p><p>In Sample Input 3, an optimal solution could placerestaurants at sites <span class=\"tex2jax_process\">$3$</span>,<span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$7$</span>, and <span class=\"tex2jax_process\">$8$</span>. With this placement the distancesbetween adjacent restaurants are <span class=\"tex2jax_process\">$d_3$</span>, <span class=\"tex2jax_process\">$d_4+d_5$</span>, <span class=\"tex2jax_process\">$d_6$</span>, and <span class=\"tex2jax_process\">$d_7$</span>, respectively. So, <span class=\"tex2jax_process\">$a=32$</span>, <span class=\"tex2jax_process\">$b=18$</span>, and <span class=\"tex2jax_process\">$a-b=14$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (with <span class=\"tex2jax_process\">$2 \\leq N \\leq 100$</span> and <span class=\"tex2jax_process\">$2 \\leq K \\leq N$</span>) where <span class=\"tex2jax_process\">$N$</span> is the number of potentialrestaurant sites, and <span class=\"tex2jax_process\">$K$</span>is the number of restaurants to build. The second line of inputcontains <span class=\"tex2jax_process\">$N-1$</span> integers<span class=\"tex2jax_process\">$d_1, \\ldots , d_{N-1}$</span>(with <span class=\"tex2jax_process\">$0 \\leq d_ i &lt;2^{31}$</span>) where <span class=\"tex2jax_process\">$d_i$</span> is the distance between restaurant site <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$i+1$</span>.</p>",
+    "text": "The first line of input contains two integers N and K (with 2 <= N <= 100 and 2 <= K <= N) where N is the number of potential restaurant sites, and K is the number of restaurants to build. The second line of input contains N-1 integers d_1, \\ldots , d_{N-1} (with $0 <= d_ i < 2^{31}) where d_ i is the distance between restaurant site i and i+1$."
+  },
+  "OutputSection": {
+    "html": "<p>Display the number <span class=\"tex2jax_process\">$a-b$</span>.</p><h2>Explanation</h2><p>In Sample Input 2, an optimal solution could placerestaurants at sites <span class=\"tex2jax_process\">$1$</span>,<span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, and <span class=\"tex2jax_process\">$6$</span>. With this placement the distancesbetween adjacent restaurants are <span class=\"tex2jax_process\">$d_1+d_2$</span>, <span class=\"tex2jax_process\">$d_3+d_4$</span>, and <span class=\"tex2jax_process\">$d_5$</span>, respectively. So, <span class=\"tex2jax_process\">$a=10$</span> (the maximum of these),<span class=\"tex2jax_process\">$b=8$</span> (the minimum), and<span class=\"tex2jax_process\">$a-b=2$</span>.</p><p>In Sample Input 3, an optimal solution could placerestaurants at sites <span class=\"tex2jax_process\">$3$</span>,<span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$7$</span>, and <span class=\"tex2jax_process\">$8$</span>. With this placement the distancesbetween adjacent restaurants are <span class=\"tex2jax_process\">$d_3$</span>, <span class=\"tex2jax_process\">$d_4+d_5$</span>, <span class=\"tex2jax_process\">$d_6$</span>, and <span class=\"tex2jax_process\">$d_7$</span>, respectively. So, <span class=\"tex2jax_process\">$a=32$</span>, <span class=\"tex2jax_process\">$b=18$</span>, and <span class=\"tex2jax_process\">$a-b=14$</span>.</p>",
+    "text": "Display the number a-b. Explanation In Sample Input 2, an optimal solution could place restaurants at sites 1, 3, 5, and 6. With this placement the distances between adjacent restaurants are d_1+d_2, d_3+d_4, and d_5, respectively. So, a=10 (the maximum of these), b=8 (the minimum), and a-b=2. In Sample Input 3, an optimal solution could place restaurants at sites 3, 4, 6, 7, and 8. With this placement the distances between adjacent restaurants are d_3, d_4+d_5, d_6, and d_7, respectively. So, a=32, b=18, and a-b=14."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n1 2 3 4",
+      "output": "0"
+    },
+    {
+      "input": "8 4\n3 7 3 5 10 4 5",
+      "output": "2"
+    },
+    {
+      "input": "10 5\n24 48 26 2 16 32 31 25 50",
+      "output": "14"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Noah Weninger"
+    ],
+    "source": "University of Alberta Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "821",
+    "fullSolves": "23",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

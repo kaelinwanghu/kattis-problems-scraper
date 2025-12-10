@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/greatestpair",
+  "ProblemTitle": "Greatest Pair",
+  "ProblemSlug": "greatestpair",
+  "ProblemDescription": "You are given a tree with n vertices. Each edge has a weight, and each vertex has a label. We denote the label of vertex i as label(i). A simple path from vertex s to vertex t is defined as an ordered sequence of vertices $v_0 \\rightarrow v_1 \\rightarrow v_2 \\rightarrow \\ldots \\rightarrow v_ k$, where v_0 = s, v_ k = t, and all v_ i are unique. For each valid index i, v_ i and v_{i+1} are connected directly by an edge. Note that there exists a simple path between every pair of vertices in a tree. We define: dist(u, v) as the sum of the weight of all edges on the simple path from u to v. $greatness(u, v) = dist(u, v) * gcd(label(u), label(v))$. Please find the two different vertices u and v with maximum greatness(u, v). Input The input contains multiple test cases, each test case is presented as below: The first line contains a single integer n (2 \\le n \\le 10^5). The sum of n among all test cases does not exceed 10^5. The second line contains n integers, the i-th integer is label(i) $(1 \\le label(i) \\le 5 * 10^5)$. In the next n-1 lines, each line contains three integers u, v and w $(1 \\le u, v \\le n, 1 \\le w \\le 10^6) describing an edge of weight w$ connecting two vertices u and v. The input ends with a line containing a single 0 which is not a test case. Output For each test case, print a single line containing the maximum value of $greatness(u, v)$.",
+  "ProblemDescriptionHtml": "<p>You are given a tree with <span class=\"tex2jax_process\">$n$</span> vertices. Each edge has a<b class=\"bfseries\">weight</b>, and each vertex has a <b class=\"bfseries\">label</b>. We denote the label of vertex<span class=\"tex2jax_process\">$i$</span> as <span class=\"tex2jax_process\">$label(i)$</span>.</p><p>A simple path from vertex <span class=\"tex2jax_process\">$s$</span> to vertex <span class=\"tex2jax_process\">$t$</span> is defined as an ordered sequenceof vertices <span class=\"tex2jax_process\">$v_0 \\rightarrow v_1\\rightarrow v_2 \\rightarrow \\ldots \\rightarrow v_ k$</span>,where <span class=\"tex2jax_process\">$v_0 = s, v_ k = t$</span>,and all <span class=\"tex2jax_process\">$v_ i$</span> are unique.For each valid index <span class=\"tex2jax_process\">$i$</span>,<span class=\"tex2jax_process\">$v_ i$</span> and <span class=\"tex2jax_process\">$v_{i+1}$</span> are connected directly by anedge. Note that there exists a simple path between every pairof vertices in a tree.</p><p>We define:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$dist(u, v)$</span> as thesum of the <b class=\"bfseries\">weight</b> of all edges onthe simple path from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>.</p></li><li><p><span class=\"tex2jax_process\">$greatness(u, v) = dist(u,v) \\cdot gcd(label(u), label(v))$</span>.</p></li></ul><p>Please find the two different vertices <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> with maximum <span class=\"tex2jax_process\">$greatness(u, v)$</span>.</p><h2>Input</h2><p>The input contains multiple test cases, each test case ispresented as below:</p><ul class=\"itemize\"><li><p>The first line contains a single integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(2 \\le n \\le 10^5)$</span>. The sum of<span class=\"tex2jax_process\">$n$</span> among all testcases does not exceed <span class=\"tex2jax_process\">$10^5$</span>.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers, the <span class=\"tex2jax_process\">$i$</span>-th integer is <span class=\"tex2jax_process\">$label(i)$</span> <span class=\"tex2jax_process\">$(1 \\le label(i) \\le 5 \\cdot10^5)$</span>.</p></li><li><p>In the next <span class=\"tex2jax_process\">$n-1$</span>lines, each line contains three integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$w$</span> <span class=\"tex2jax_process\">$(1 \\le u, v \\le n, 1 \\le w \\le10^6)$</span> describing an edge of weight <span class=\"tex2jax_process\">$w$</span> connecting two vertices<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>.</p></li></ul><p>The input ends with a line containing a single <span class=\"tex2jax_process\">$0$</span> which is not a test case.</p><h2>Output</h2><p>For each test case, print a single line containing themaximum value of <span class=\"tex2jax_process\">$greatness(u,v)$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains multiple test cases, each test case ispresented as below:</p><ul class=\"itemize\"><li><p>The first line contains a single integer <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(2 \\le n \\le 10^5)$</span>. The sum of<span class=\"tex2jax_process\">$n$</span> among all testcases does not exceed <span class=\"tex2jax_process\">$10^5$</span>.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$n$</span> integers, the <span class=\"tex2jax_process\">$i$</span>-th integer is <span class=\"tex2jax_process\">$label(i)$</span> <span class=\"tex2jax_process\">$(1 \\le label(i) \\le 5 \\cdot10^5)$</span>.</p></li><li><p>In the next <span class=\"tex2jax_process\">$n-1$</span>lines, each line contains three integers <span class=\"tex2jax_process\">$u$</span>, <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$w$</span> <span class=\"tex2jax_process\">$(1 \\le u, v \\le n, 1 \\le w \\le10^6)$</span> describing an edge of weight <span class=\"tex2jax_process\">$w$</span> connecting two vertices<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>.</p></li></ul><p>The input ends with a line containing a single <span class=\"tex2jax_process\">$0$</span> which is not a test case.</p>",
+    "text": "The input contains multiple test cases, each test case is presented as below: The first line contains a single integer n (2 \\le n \\le 10^5). The sum of n among all test cases does not exceed 10^5. The second line contains n integers, the i-th integer is label(i) $(1 \\le label(i) \\le 5 * 10^5)$. In the next n-1 lines, each line contains three integers u, v and w $(1 \\le u, v \\le n, 1 \\le w \\le 10^6) describing an edge of weight w$ connecting two vertices u and v. The input ends with a line containing a single 0 which is not a test case."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print a single line containing themaximum value of <span class=\"tex2jax_process\">$greatness(u,v)$</span>.</p>",
+    "text": "For each test case, print a single line containing the maximum value of $greatness(u, v)$."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n10 10\n1 2 10\n0",
+      "output": "100"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "source": "The 2020 ICPC Vietnam National Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.47",
+    "shortest": "1434",
+    "fullSolves": "81",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "115"
+    ]
+  }
+}

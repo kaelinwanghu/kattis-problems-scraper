@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/causal",
+  "ProblemTitle": "Advanced Causal Measurements",
+  "ProblemSlug": "causal",
+  "ProblemDescription": "Causality is a very important concept in theoretical physics. The basic elements in a discussion of causality are events. An event e is described by its time of occurrence t, and its location, x, and we write e = (t,x). For our concerns, all events happen in the one dimensional geometric space and thus locations are given by a single real number x as a coordinate on x-axis. Usually, theoretical physicists like to define the speed of light to be 1, so that time and space have the same units (actual physical units frighten and confuse theorists). One event ${e_{1}} = ({t_{1}},{x_{1}})$ is a possible cause for a second event ${e_{2}} = ({t_{2}},{x_{2}}) if a signal emitted at {e_{1}} could arrive at {e_{2}}$. Signals can’t travel faster than the speed of light, so this condition can be stated as:\\[ {e_{1}} \\text { is a possible cause for } {e_{2}} \\textbf{ iff } {t_{2}} \\ge {t_{1}}+|{x_{2}}-{x_{1}}| \\] Thus an event at (-1,1) could cause events at (0,0), (1,2), and (1,3), for example, but could not have caused events at (1,4) or (-2,1). Note that one event can cause several others. Recently, scientists have observed several unusual events in the geometrically one dimensional universe, and using current theories, they know how many causes were responsible for these observations, but they know nothing about the time and space coordinates of the causes. You asked to write a program to determine the latest time at which the earliest cause could have occurred (i.e. the time such that at least one cause must have occurred on or before this time). Somewhat surprisingly, all the observed events have both space and time coordinates expressed by integer numbers in the range $-1\\, 000\\, 000 \\le t, x \\le 1\\, 000\\, 000$. The figure above illustrates the first case from input: the earliest single event as a possible cause of all four events. Input The first line of input is the number of cases which follow, at most 5. Each case begins with a line containing the number n of events and the number m of causes, $1 \\le n, m \\le 100\\, 000. Next follows n lines containing the t and x$ coordinates for each event. Output Output consists of a single line for each case in the format as in the sample output, giving the latest time at which the earliest cause could have occurred, this will be an integer as our time units are not divisible.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/causal/file/statement/en/img-0001.jpg\" alt=\"/problems/causal/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Causality is a very important concept in theoreticalphysics. The basic elements in a discussion of causality are<em>events</em>. An event <span class=\"tex2jax_process\">$e$</span> is described by its time ofoccurrence <span class=\"tex2jax_process\">$t$</span>, and itslocation, <span class=\"tex2jax_process\">$x$</span>, and wewrite <span class=\"tex2jax_process\">$e = (t,x)$</span>. For ourconcerns, all events happen in the one dimensional geometricspace and thus locations are given by a single real number<span class=\"tex2jax_process\">$x$</span> as a coordinate on<span class=\"tex2jax_process\">$x$</span>-axis. Usually,theoretical physicists like to define the speed of light to be<span class=\"tex2jax_process\">$1$</span>, so that time andspace have the same units (actual physical units frighten andconfuse theorists).</p><p>One event <span class=\"tex2jax_process\">${e_{1}} =({t_{1}},{x_{1}})$</span> is a <em>possible cause</em> for asecond event <span class=\"tex2jax_process\">${e_{2}} =({t_{2}},{x_{2}})$</span> if a signal emitted at <span class=\"tex2jax_process\">${e_{1}}$</span> could arrive at <span class=\"tex2jax_process\">${e_{2}}$</span>. Signals can’t travel fasterthan the speed of light, so this condition can be statedas:</p><span class=\"tex2jax_process\">\\[ {e_{1}} \\text { is apossible cause for } {e_{2}} \\textbf{ iff } {t_{2}} \\ge{t_{1}}+|{x_{2}}-{x_{1}}| \\]</span><p>Thus an event at <span class=\"tex2jax_process\">$(-1,1)$</span> could cause events at<span class=\"tex2jax_process\">$(0,0), (1,2)$</span>, and<span class=\"tex2jax_process\">$(1,3)$</span>, for example, butcould not have caused events at <span class=\"tex2jax_process\">$(1,4)$</span> or <span class=\"tex2jax_process\">$(-2,1)$</span>. Note that one event cancause several others.</p><p>Recently, scientists have observed several unusual events inthe geometrically one dimensional universe, and using currenttheories, they know how many causes were responsible for theseobservations, but they know nothing about the time and spacecoordinates of the causes. You asked to write a program todetermine the latest time at which the earliest cause couldhave occurred (i.e. the time such that at least one cause musthave occurred on or before this time). Somewhat surprisingly,all the observed events have both space and time coordinatesexpressed by integer numbers in the range <span class=\"tex2jax_process\">$-1\\, 000\\, 000 \\le t, x \\le 1\\, 000\\,000$</span>.</p><p>The figure above illustrates the first case from input: theearliest single event as a possible cause of all fourevents.</p><h2>Input</h2><p>The first line of input is the number of cases which follow,at most <span class=\"tex2jax_process\">$5$</span>. Each casebegins with a line containing the number <span class=\"tex2jax_process\">$n$</span> of events and the number<span class=\"tex2jax_process\">$m$</span> of causes,<span class=\"tex2jax_process\">$1 \\le n, m \\le 100\\,000$</span>. Next follows <span class=\"tex2jax_process\">$n$</span> lines containing the <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$x$</span> coordinates for each event.</p><h2>Output</h2><p>Output consists of a single line for each case in the formatas in the sample output, giving the latest time at which theearliest cause could have occurred, this will be an integer asour time units are not divisible.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input is the number of cases which follow,at most <span class=\"tex2jax_process\">$5$</span>. Each casebegins with a line containing the number <span class=\"tex2jax_process\">$n$</span> of events and the number<span class=\"tex2jax_process\">$m$</span> of causes,<span class=\"tex2jax_process\">$1 \\le n, m \\le 100\\,000$</span>. Next follows <span class=\"tex2jax_process\">$n$</span> lines containing the <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$x$</span> coordinates for each event.</p>",
+    "text": "The first line of input is the number of cases which follow, at most 5. Each case begins with a line containing the number n of events and the number m of causes, $1 \\le n, m \\le 100\\, 000. Next follows n lines containing the t and x$ coordinates for each event."
+  },
+  "OutputSection": {
+    "html": "<p>Output consists of a single line for each case in the formatas in the sample output, giving the latest time at which theearliest cause could have occurred, this will be an integer asour time units are not divisible.</p>",
+    "text": "Output consists of a single line for each case in the format as in the sample output, giving the latest time at which the earliest cause could have occurred, this will be an integer as our time units are not divisible."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n4 1\n1 -1\n1 3\n1 4\n2 6\n4 2\n1 -1\n1 3\n1 4\n2 6\n4 3\n1 -1\n1 3\n1 4\n2 6\n4 4\n1 -1\n1 3\n1 4\n2 6",
+      "output": "Case 1: -2\nCase 2: 0\nCase 3: 0\nCase 4: 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Daniel Robbins"
+    ],
+    "source": "Waterloo Programming Contest 2004-01-31",
+    "fastest": "0.06",
+    "shortest": "586",
+    "fullSolves": "52",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

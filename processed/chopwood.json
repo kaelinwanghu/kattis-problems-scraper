@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/chopwood",
+  "ProblemTitle": "Chopping Wood",
+  "ProblemSlug": "chopwood",
+  "ProblemDescription": "Given an unrooted tree structure as in the picture below, we chop it into pieces in the following way: pick the smallest numbered leaf, and remove the edge connecting that leaf to the tree. Then repeat this process until nothing is left of the tree. Figure 1: An unrooted tree To record this process, we write list the edges of the tree in the order they were chopped off, and write each edge as “u v” where u is the leaf and v is its connecting vertex. So for the figure above we get: u v 3 5 4 1 5 1 1 2 6 2 2 7 Unfortunately, we lost the first column of data of this extremely important list so we only have the “v” column. Can you help us reconstruct the “u” column? The vertices of the tree are always numbered from 1 up to the number of vertices. Input The first line of input contains an integer n ($1 \\le n \\le 200\\, 000$) giving the length of the list. The next n lines each contain an integer between 1 and n+1 (inclusive), describing the v column of the list. Output If the u column can be uniquely determined, write n lines of integers giving the u column of the list. If the u column can not be uniquely determined (either because no tree exists which results in the given v column, or because many different such trees exist), write a single line containing the word “Error”. Warning This problem has somewhat large amounts of input and output. We recommend you to make sure that your output is properly buffered, otherwise your solution may be too slow.",
+  "ProblemDescriptionHtml": "<p>Given an unrooted tree structure as in the picture below, wechop it into pieces in the following way: pick the smallestnumbered leaf, and remove the edge connecting that leaf to thetree. Then repeat this process until nothing is left of thetree.</p><div id=\"a0000000338\" class=\"figure\"><center><img src=\"/problems/chopwood/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{tree}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: An unrooted tree</div></center></div><p>To record this process, we write list the edges of the treein the order they were chopped off, and write each edge as“<tt class=\"ttfamily\">u</tt> <tt class=\"ttfamily\">v</tt>” where<tt class=\"ttfamily\">u</tt> is the leaf and <tt class=\"ttfamily\">v</tt> is its connecting vertex. So for the figureabove we get:</p><pre>u    v3    54    15    11    26    22    7</pre><p>Unfortunately, we lost the first column of data of thisextremely important list so we only have the “<tt class=\"ttfamily\">v</tt>” column. Can you help us reconstruct the“<tt class=\"ttfamily\">u</tt>” column? The vertices of the treeare always numbered from 1 up to the number of vertices.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 200\\, 000$</span>) giving the length of the list. Thenext <span class=\"tex2jax_process\">$n$</span> lines eachcontain an integer between 1 and <span class=\"tex2jax_process\">$n+1$</span> (inclusive), describing the<tt class=\"ttfamily\">v</tt> column of the list.</p><h2>Output</h2><p>If the <tt class=\"ttfamily\">u</tt> column can be uniquelydetermined, write <span class=\"tex2jax_process\">$n$</span>lines of integers giving the <tt class=\"ttfamily\">u</tt> columnof the list. If the <tt class=\"ttfamily\">u</tt> column can notbe uniquely determined (either because no tree exists whichresults in the given <tt class=\"ttfamily\">v</tt> column, orbecause many different such trees exist), write a single linecontaining the word “<tt class=\"ttfamily\">Error</tt>”.</p><h3>Warning</h3><p>This problem has somewhat large amounts of input and output.We recommend you to make sure that your output is properlybuffered, otherwise your solution may be too slow.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 200\\, 000$</span>) giving the length of the list. Thenext <span class=\"tex2jax_process\">$n$</span> lines eachcontain an integer between 1 and <span class=\"tex2jax_process\">$n+1$</span> (inclusive), describing the<tt class=\"ttfamily\">v</tt> column of the list.</p>",
+    "text": "The first line of input contains an integer n ($1 \\le n \\le 200\\, 000$) giving the length of the list. The next n lines each contain an integer between 1 and n+1 (inclusive), describing the v column of the list."
+  },
+  "OutputSection": {
+    "html": "<p>If the <tt class=\"ttfamily\">u</tt> column can be uniquelydetermined, write <span class=\"tex2jax_process\">$n$</span>lines of integers giving the <tt class=\"ttfamily\">u</tt> columnof the list. If the <tt class=\"ttfamily\">u</tt> column can notbe uniquely determined (either because no tree exists whichresults in the given <tt class=\"ttfamily\">v</tt> column, orbecause many different such trees exist), write a single linecontaining the word “<tt class=\"ttfamily\">Error</tt>”.</p><h3>Warning</h3><p>This problem has somewhat large amounts of input and output.We recommend you to make sure that your output is properlybuffered, otherwise your solution may be too slow.</p>",
+    "text": "If the u column can be uniquely determined, write n lines of integers giving the u column of the list. If the u column can not be uniquely determined (either because no tree exists which results in the given v column, or because many different such trees exist), write a single line containing the word “Error”. Warning This problem has somewhat large amounts of input and output. We recommend you to make sure that your output is properly buffered, otherwise your solution may be too slow."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n5\n1\n1\n2\n2\n7",
+      "output": "3\n4\n5\n1\n6\n2"
+    },
+    {
+      "input": "2\n1\n2",
+      "output": "Error"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "Spotify Challenge 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "252",
+    "fullSolves": "924",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

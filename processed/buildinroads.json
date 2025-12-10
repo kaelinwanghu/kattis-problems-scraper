@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/buildinroads",
+  "ProblemTitle": "Buildin' Roads",
+  "ProblemSlug": "buildinroads",
+  "ProblemDescription": "Old Man Joe has been tasked with building bidirectional roads to connect N locations. Each road requires some quantity of two different materials to build, pitch and gravel. On one hand, pitch is in short supply from all the tarring-and-feathering that has recently happened. On the other hand, the county has a surplus of gravel just sitting around and needs to be used. Joe is less worried about the total material spent creating the roads and is more concerned with being efficient with the scarce supply of pitch and ample supply of gravel. He wants to build roads to minimize the ratio between the total pitch used to the total gravel used to give the appearance of being efficient. But one thing is certain, he will get tarred and feathered himself if he builds more than N-1 roads in total. Help Old Man Joe come up with the best solutions. Input The first line of input contains two integers N ($2 <= N <= 2 * 10^4) and M (N-1 <= M <= 2 * 10^5$). Here, N is the number of locations (numbered from 1 to N) and M is the number of possible bidirectional roads that can be built. Then M lines follow, the ith such line consists of four integers $u_ i, v_ i, p_ i and g_ i. This means the i$th road would run between locations u_ i and v_ i and would require both p_ i pounds of pitch and g_ i pounds of gravel. These values satisfy $1 <= u_ i, v_ i <= N and u_ i != v_ i and also 1 <= p_ i, g_ i <= 10^5$. Note, there may be multiple edges connecting two different locations. You may assume that it is possible to build N-1 roads to connect the N locations. Output Print a single fraction giving the minimum possible ratio P/G pounds of pitch used (P) to pounds of gravel used (G) to connect the locations using exactly n-1 roads. This fraction should be printed in reduced form with the numerator and denominator being separated by a single / character. Even if the answer is an integer, you should still print a 1 for the denominator. Do not include any spaces between the numerator, / character, or denominator.",
+  "ProblemDescriptionHtml": "<p>Old Man Joe has been tasked with building bidirectionalroads to connect <span class=\"tex2jax_process\">$N$</span>locations. Each road requires some quantity of two differentmaterials to build, pitch and gravel. On one hand, pitch is inshort supply from all the tarring-and-feathering that hasrecently happened. On the other hand, the county has a surplusof gravel just sitting around and needs to be used.</p><p>Joe is less worried about the total material spent creatingthe roads and is more concerned with being efficient with thescarce supply of pitch and ample supply of gravel. He wants tobuild roads to minimize the ratio between the total pitch usedto the total gravel used to give the appearance of beingefficient. But one thing is certain, he will get tarred andfeathered himself if he builds more than <span class=\"tex2jax_process\">$N-1$</span> roads in total. Help Old Man Joecome up with the best solutions.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 2 \\cdot 10^4$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$N-1 \\leq M \\leq 2 \\cdot 10^5$</span>). Here,<span class=\"tex2jax_process\">$N$</span> is the number oflocations (numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>) and <span class=\"tex2jax_process\">$M$</span> is the number of possiblebidirectional roads that can be built.</p><p>Then <span class=\"tex2jax_process\">$M$</span> lines follow,the <span class=\"tex2jax_process\">$i$</span>th such lineconsists of four integers <span class=\"tex2jax_process\">$u_ i,v_ i, p_ i$</span> and <span class=\"tex2jax_process\">$g_i$</span>. This means the <span class=\"tex2jax_process\">$i$</span>th road would run between locations<span class=\"tex2jax_process\">$u_ i$</span> and <span class=\"tex2jax_process\">$v_ i$</span> and would require both<span class=\"tex2jax_process\">$p_ i$</span> pounds of pitch and<span class=\"tex2jax_process\">$g_ i$</span> pounds of gravel.These values satisfy <span class=\"tex2jax_process\">$1 \\leq u_i, v_ i \\leq N$</span> and <span class=\"tex2jax_process\">$u_ i\\neq v_ i$</span> and also <span class=\"tex2jax_process\">$1\\leq p_ i, g_ i \\leq 10^5$</span>. Note, there may be multipleedges connecting two different locations. You may assume thatit is possible to build <span class=\"tex2jax_process\">$N-1$</span> roads to connect the<span class=\"tex2jax_process\">$N$</span> locations.</p><h2>Output</h2><p>Print a single fraction giving the minimum possible ratio<span class=\"tex2jax_process\">$P/G$</span> pounds of pitch used<span class=\"tex2jax_process\">$(P)$</span> to pounds of gravelused <span class=\"tex2jax_process\">$(G)$</span> to connect thelocations using exactly <span class=\"tex2jax_process\">$n-1$</span> roads.</p><p>This fraction should be printed in reduced form with thenumerator and denominator being separated by a single<tt>/</tt> character. Even if the answer is an integer, youshould still print a <span class=\"tex2jax_process\">$1$</span>for the denominator. Do not include any spaces between thenumerator, <tt>/</tt> character, or denominator.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 2 \\cdot 10^4$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$N-1 \\leq M \\leq 2 \\cdot 10^5$</span>). Here,<span class=\"tex2jax_process\">$N$</span> is the number oflocations (numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>) and <span class=\"tex2jax_process\">$M$</span> is the number of possiblebidirectional roads that can be built.</p><p>Then <span class=\"tex2jax_process\">$M$</span> lines follow,the <span class=\"tex2jax_process\">$i$</span>th such lineconsists of four integers <span class=\"tex2jax_process\">$u_ i,v_ i, p_ i$</span> and <span class=\"tex2jax_process\">$g_i$</span>. This means the <span class=\"tex2jax_process\">$i$</span>th road would run between locations<span class=\"tex2jax_process\">$u_ i$</span> and <span class=\"tex2jax_process\">$v_ i$</span> and would require both<span class=\"tex2jax_process\">$p_ i$</span> pounds of pitch and<span class=\"tex2jax_process\">$g_ i$</span> pounds of gravel.These values satisfy <span class=\"tex2jax_process\">$1 \\leq u_i, v_ i \\leq N$</span> and <span class=\"tex2jax_process\">$u_ i\\neq v_ i$</span> and also <span class=\"tex2jax_process\">$1\\leq p_ i, g_ i \\leq 10^5$</span>. Note, there may be multipleedges connecting two different locations. You may assume thatit is possible to build <span class=\"tex2jax_process\">$N-1$</span> roads to connect the<span class=\"tex2jax_process\">$N$</span> locations.</p>",
+    "text": "The first line of input contains two integers N ($2 <= N <= 2 * 10^4) and M (N-1 <= M <= 2 * 10^5$). Here, N is the number of locations (numbered from 1 to N) and M is the number of possible bidirectional roads that can be built. Then M lines follow, the ith such line consists of four integers $u_ i, v_ i, p_ i and g_ i. This means the i$th road would run between locations u_ i and v_ i and would require both p_ i pounds of pitch and g_ i pounds of gravel. These values satisfy $1 <= u_ i, v_ i <= N and u_ i != v_ i and also 1 <= p_ i, g_ i <= 10^5$. Note, there may be multiple edges connecting two different locations. You may assume that it is possible to build N-1 roads to connect the N locations."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single fraction giving the minimum possible ratio<span class=\"tex2jax_process\">$P/G$</span> pounds of pitch used<span class=\"tex2jax_process\">$(P)$</span> to pounds of gravelused <span class=\"tex2jax_process\">$(G)$</span> to connect thelocations using exactly <span class=\"tex2jax_process\">$n-1$</span> roads.</p><p>This fraction should be printed in reduced form with thenumerator and denominator being separated by a single<tt>/</tt> character. Even if the answer is an integer, youshould still print a <span class=\"tex2jax_process\">$1$</span>for the denominator. Do not include any spaces between thenumerator, <tt>/</tt> character, or denominator.</p>",
+    "text": "Print a single fraction giving the minimum possible ratio P/G pounds of pitch used (P) to pounds of gravel used (G) to connect the locations using exactly n-1 roads. This fraction should be printed in reduced form with the numerator and denominator being separated by a single / character. Even if the answer is an integer, you should still print a 1 for the denominator. Do not include any spaces between the numerator, / character, or denominator."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1 2 1 2\n2 3 2 4\n1 3 3 7",
+      "output": "4/9"
+    },
+    {
+      "input": "6 7\n1 2 10 10\n2 3 10 50\n1 3 50 50\n4 5 10 10\n5 6 10 50\n4 6 50 200\n1 6 1 1",
+      "output": "81/311"
+    },
+    {
+      "input": "2 3\n1 2 20 18\n1 2 5 4\n1 2 2001 1000",
+      "output": "10/9"
+    },
+    {
+      "input": "3 3\n1 2 12 6\n2 3 14 7\n3 1 22 11",
+      "output": "2/1"
+    },
+    {
+      "input": "4 4\n1 2 2 7\n1 3 1 1\n1 4 99 100\n4 3 10 20",
+      "output": "13/28"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "969",
+    "fullSolves": "19",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/bats",
+  "ProblemTitle": "Bats!",
+  "ProblemSlug": "bats",
+  "ProblemDescription": "Sweet Apple Acres has been infested by evil fruit-hungry bats! The Apple family has called for Twilight Sparkle’s help to get rid of them. Twilight needs to use a powerful spell to eliminate the threat the bats pose. Poring through the volumes of magic books, she found an ancient spell by the legendary Star Swirl the Bearded that, if executed, can increase her power enough to drive the bats out. This spell has M steps, which must be performed in order. Each step is either: a + step, which adds 1 to the power of the caster, or a x step, which multiplies the power of the caster by 2. Twilight starts with power 1. Unfortunately, since Twilight is not very strong, the power that she can actually discharge is limited by her strength S. If she has power p, the amount of power she can discharge is equal to the remainder after dividing p by 2^ S. It is therefore clear that the amount of power she has is not necessarily equal to the amount of power she can actually discharge. She wants to maximize the amount of power she can discharge; to this end, she realized that she can transform some—possibly none, possibly all—of the steps in the spell into no-op o steps, which do not affect her power. Which steps should she turn into no-op steps to maximize the amount of power she can discharge? Input The first line of input contains two integers, M ($1 <= M <= 10^6) and S (1 <= S <= 10^9$), the number of steps in the spells and Twilight’s strength. The second line of input contains a string of M characters. In particular, the i^\\text {th} of these characters is either + or x, the type of the i^\\text {th} step. Output Output on a line by itself the same string with some—possibly none, possibly all—of the characters replaced with o, representing a way of replacing some steps with no-ops that maximizes the amount of power she can discharge. If there are multiple correct answers, you can output any of them.",
+  "ProblemDescriptionHtml": "<p>Sweet Apple Acres has been infested by evil fruit-hungrybats! The Apple family has called for Twilight Sparkle’s helpto get rid of them.</p><p>Twilight needs to use a powerful spell to eliminate thethreat the bats pose. Poring through the volumes of magicbooks, she found an ancient spell by the legendary Star Swirlthe Bearded that, if executed, can increase her power enough todrive the bats out.</p><p>This spell has <span class=\"tex2jax_process\">$M$</span>steps, which must be performed in order. Each step iseither:</p><ul class=\"itemize\"><li><p>a <tt class=\"ttfamily\">+</tt> step, which <i class=\"itshape\">adds</i> <span class=\"tex2jax_process\">$1$</span>to the power of the caster, or</p></li><li><p>a <tt class=\"ttfamily\">x</tt> step, which <i class=\"itshape\">multiplies</i> the power of the caster by<span class=\"tex2jax_process\">$2$</span>.</p></li></ul><p>Twilight starts with power <span class=\"tex2jax_process\">$1$</span>.</p><p>Unfortunately, since Twilight is not very strong, the powerthat she can actually discharge is limited by her strength<span class=\"tex2jax_process\">$S$</span>. If she has power<span class=\"tex2jax_process\">$p$</span>, the amount of powershe can discharge is equal to the remainder after dividing<span class=\"tex2jax_process\">$p$</span> by <span class=\"tex2jax_process\">$2^ S$</span>.</p><p>It is therefore clear that the amount of power she has isnot necessarily equal to the amount of power she can actuallydischarge. She wants to maximize the amount of power she candischarge; to this end, she realized that she can transformsome—possibly none, possibly all—of the steps in the spell intono-op <tt class=\"ttfamily\">o</tt> steps, which do not affecther power.</p><p>Which steps should she turn into no-op steps to maximize theamount of power she can discharge?</p><h2>Input</h2><p>The first line of input contains two integers, <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 10^6$</span>) and <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1\\leq S \\leq 10^9$</span>), the number of steps in the spellsand Twilight’s strength.</p><p>The second line of input contains a string of <span class=\"tex2jax_process\">$M$</span> characters. In particular, the<span class=\"tex2jax_process\">$i^\\text {th}$</span> of thesecharacters is either <tt class=\"ttfamily\">+</tt> or <tt class=\"ttfamily\">x</tt>, the type of the <span class=\"tex2jax_process\">$i^\\text {th}$</span> step.</p><h2>Output</h2><p>Output on a line by itself the same string withsome—possibly none, possibly all—of the characters replacedwith <tt class=\"ttfamily\">o</tt>, representing a way ofreplacing some steps with no-ops that maximizes the amount ofpower she can discharge.</p><p>If there are multiple correct answers, you can output any ofthem.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers, <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 10^6$</span>) and <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1\\leq S \\leq 10^9$</span>), the number of steps in the spellsand Twilight’s strength.</p><p>The second line of input contains a string of <span class=\"tex2jax_process\">$M$</span> characters. In particular, the<span class=\"tex2jax_process\">$i^\\text {th}$</span> of thesecharacters is either <tt class=\"ttfamily\">+</tt> or <tt class=\"ttfamily\">x</tt>, the type of the <span class=\"tex2jax_process\">$i^\\text {th}$</span> step.</p>",
+    "text": "The first line of input contains two integers, M ($1 <= M <= 10^6) and S (1 <= S <= 10^9$), the number of steps in the spells and Twilight’s strength. The second line of input contains a string of M characters. In particular, the i^\\text {th} of these characters is either + or x, the type of the i^\\text {th} step."
+  },
+  "OutputSection": {
+    "html": "<p>Output on a line by itself the same string withsome—possibly none, possibly all—of the characters replacedwith <tt class=\"ttfamily\">o</tt>, representing a way ofreplacing some steps with no-ops that maximizes the amount ofpower she can discharge.</p><p>If there are multiple correct answers, you can output any ofthem.</p>",
+    "text": "Output on a line by itself the same string with some—possibly none, possibly all—of the characters replaced with o, representing a way of replacing some steps with no-ops that maximizes the amount of power she can discharge. If there are multiple correct answers, you can output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "8 3\n++xx+x++",
+      "output": "++xx+o++"
+    },
+    {
+      "input": "8 3\nxxxxxxxx",
+      "output": "xxoooooo"
+    },
+    {
+      "input": "10 1\nxx+x+x++xx",
+      "output": "oooooooooo"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Christopher Yu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "2376",
+    "fullSolves": "9",
+    "ratio": "22%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

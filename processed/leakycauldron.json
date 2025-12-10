@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/leakycauldron",
+  "ProblemTitle": "Leaky Cauldron",
+  "ProblemSlug": "leakycauldron",
+  "ProblemDescription": "In a faraway magical land, there exists a very large cauldron. Unfortunately, it is leaking today! The cauldron holds a massive amount of water, but is leaking onto a rectangular stone area. The cauldron is floating right above the center square of the stone area, and over time, the leaked water will spread from the center square outward. Different parts of the rectangular stone area vary in height. The stone area can be broken up into an N by M grid, with each square in the grid potentially having a different height. The water flows down into the center square of the grid (which is guaranteed to have the lowest height). After h seconds, the water level in the center square will be at height h. Once the water level reaches height h, any squares that have height h or below that are connected to the center square by already submerged squares will be covered with water. Thus, as the water level gradually rises, more squares become submerged. This water is magic; it will instantly expand to submerge adjacent squares with height less than the height of the water, so don’t worry about the rate of flow from the cauldron. At every second up until H seconds, find the area of the largest sub-rectangle in the N by M grid that is completely submerged by water. That is, every square of the rectangle should be covered by water for the rectangle to qualify. Input On the first line, there will be 3 integers N, M, and H respectively, with 1 \\le N, M < 200 and 1 \\le H \\le 2\\, 500. Then, the following N lines will each contain M space separated integers, each with a single height h, where 0 \\le h \\le H, giving the heights of the N by M grid. It is guaranteed that N, M are odd. The height of the center square will always be 0, and it will always be the lowest in the grid. Output h + 1 lines, where the i^\\textrm {th} line is the area of the largest rectangle of water when the water height has reached height i in the middle square.",
+  "ProblemDescriptionHtml": "<p>In a faraway magical land, there exists a very largecauldron. Unfortunately, it is leaking today! The cauldronholds a massive amount of water, but is leaking onto arectangular stone area. The cauldron is floating right abovethe center square of the stone area, and over time, the leakedwater will spread from the center square outward.</p><p>Different parts of the rectangular stone area vary inheight. The stone area can be broken up into an <span class=\"tex2jax_process\">$N$</span> by <span class=\"tex2jax_process\">$M$</span> grid, with each square in the gridpotentially having a different height. The water flows downinto the center square of the grid (which is guaranteed to havethe lowest height). After <span class=\"tex2jax_process\">$h$</span> seconds, the water level in thecenter square will be at height <span class=\"tex2jax_process\">$h$</span>. Once the water level reachesheight <span class=\"tex2jax_process\">$h$</span>, any squaresthat have height <span class=\"tex2jax_process\">$h$</span> orbelow that are connected to the center square by alreadysubmerged squares will be covered with water. Thus, as thewater level gradually rises, more squares become submerged.This water is magic; it will instantly expand to submergeadjacent squares with height less than the height of the water,so don’t worry about the rate of flow from the cauldron.</p><p>At every second up until <span class=\"tex2jax_process\">$H$</span> seconds, find the area of thelargest sub-rectangle in the <span class=\"tex2jax_process\">$N$</span> by <span class=\"tex2jax_process\">$M$</span> grid that is completely submergedby water. That is, every square of the rectangle should becovered by water for the rectangle to qualify.</p><h2>Input</h2><p>On the first line, there will be <span class=\"tex2jax_process\">$3$</span> integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$H$</span> respectively, with <span class=\"tex2jax_process\">$1 \\le N, M &lt; 200$</span> and <span class=\"tex2jax_process\">$1 \\le H \\le 2\\, 500$</span>. Then, thefollowing <span class=\"tex2jax_process\">$N$</span> lines willeach contain <span class=\"tex2jax_process\">$M$</span> spaceseparated integers, each with a single height <span class=\"tex2jax_process\">$h$</span>, where <span class=\"tex2jax_process\">$0 \\le h \\le H$</span>, giving the heights ofthe <span class=\"tex2jax_process\">$N$</span> by <span class=\"tex2jax_process\">$M$</span> grid. It is guaranteed that<span class=\"tex2jax_process\">$N, M$</span> are odd. The heightof the center square will always be <span class=\"tex2jax_process\">$0$</span>, and it will always be the lowestin the grid.</p><h2>Output</h2><p><span class=\"tex2jax_process\">$h + 1$</span> lines, wherethe <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> lineis the area of the largest rectangle of water when the waterheight has reached height <span class=\"tex2jax_process\">$i$</span> in the middle square.</p>",
+  "InputSection": {
+    "html": "<p>On the first line, there will be <span class=\"tex2jax_process\">$3$</span> integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$H$</span> respectively, with <span class=\"tex2jax_process\">$1 \\le N, M &lt; 200$</span> and <span class=\"tex2jax_process\">$1 \\le H \\le 2\\, 500$</span>. Then, thefollowing <span class=\"tex2jax_process\">$N$</span> lines willeach contain <span class=\"tex2jax_process\">$M$</span> spaceseparated integers, each with a single height <span class=\"tex2jax_process\">$h$</span>, where <span class=\"tex2jax_process\">$0 \\le h \\le H$</span>, giving the heights ofthe <span class=\"tex2jax_process\">$N$</span> by <span class=\"tex2jax_process\">$M$</span> grid. It is guaranteed that<span class=\"tex2jax_process\">$N, M$</span> are odd. The heightof the center square will always be <span class=\"tex2jax_process\">$0$</span>, and it will always be the lowestin the grid.</p>",
+    "text": "On the first line, there will be 3 integers N, M, and H respectively, with 1 \\le N, M < 200 and 1 \\le H \\le 2\\, 500. Then, the following N lines will each contain M space separated integers, each with a single height h, where 0 \\le h \\le H, giving the heights of the N by M grid. It is guaranteed that N, M are odd. The height of the center square will always be 0, and it will always be the lowest in the grid."
+  },
+  "OutputSection": {
+    "html": "<p><span class=\"tex2jax_process\">$h + 1$</span> lines, wherethe <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> lineis the area of the largest rectangle of water when the waterheight has reached height <span class=\"tex2jax_process\">$i$</span> in the middle square.</p>",
+    "text": "h + 1 lines, where the i^\\textrm {th} line is the area of the largest rectangle of water when the water height has reached height i in the middle square."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5 5\n5 2 4 2 5\n2 3 2 3 2\n3 2 0 2 3\n4 2 2 2 4\n5 2 3 2 5",
+      "output": "1\n1\n6\n12\n15\n25"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Kevin Li"
+    ],
+    "source": "Fall 2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.22",
+    "shortest": "1614",
+    "fullSolves": "18",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

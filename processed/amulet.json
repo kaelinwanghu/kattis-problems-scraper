@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/amulet",
+  "ProblemTitle": "The Amulet",
+  "ProblemSlug": "amulet",
+  "ProblemDescription": "Caitlyn is on another case. Her biggest clue this time is a small amulet containing an $R * C$ grid of characters. From an informant, she learned that the amulet has a secret code. She’s not sure what the code is yet, but knows it satisfies the following properties: The code appears as a substring in exactly x rows, and does not appear in any other rows. The code appears as a substring in exactly y columns, and does not appear in any other columns. The code is maximal length of all strings that satisfy the first two conditions. The code is lexicographically smallest of all strings that satisfy the first three conditions. The code has length greater than zero. A string appears as a substring in a row if it appears as a contiguous sequence of characters in that row when read from left to right. A string appears as a substring in a column if it appears as a contiguous sequence of characters in that column when read from top to bottom. For two strings of equal length, S and T, S is lexicographically smaller than T if there exists an index k such that for all i < k, S_i = T_i, and S_k precedes T_k in alphabetical order. Caitlyn knows x and y, but she still can’t spot the code, and she’s starting to suspect that the informant was just wasting her time. Can you create an algorithm to help Caitlyn crack the code? Input The first line contains four integers R, C, x, and y ($1 <= R * C <= 2 * 10^5, 0 <= x <= R, 0 <= y <= C, x + y > 0). The next R$ lines each contain a string of length C consisting of lowercase letters a-z, representing the amulet. Output Output a single line containing the secret code as described above. If no such code exists, output -1 instead.",
+  "ProblemDescriptionHtml": "<p>Caitlyn is on another case. Her biggest clue this time is asmall amulet containing an <span class=\"tex2jax_process\">$R\\times C$</span> grid of characters. From an informant, shelearned that the amulet has a secret code. She’s not sure whatthe code is yet, but knows it satisfies the followingproperties:</p><ul class=\"itemize\"><li><p>The code appears as a substring in exactly <span class=\"tex2jax_process\">$x$</span> rows, and does not appear inany other rows.</p></li><li><p>The code appears as a substring in exactly <span class=\"tex2jax_process\">$y$</span> columns, and does not appearin any other columns.</p></li><li><p>The code is maximal length of all strings that satisfythe first two conditions.</p></li><li><p>The code is lexicographically smallest of all stringsthat satisfy the first three conditions.</p></li><li><p>The code has length greater than zero.</p></li></ul><p>A string appears as a substring in a row if it appears as acontiguous sequence of characters in that row when read fromleft to right. A string appears as a substring in a column ifit appears as a contiguous sequence of characters in thatcolumn when read from top to bottom. For two strings of equallength, <span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$T$</span>, <span class=\"tex2jax_process\">$S$</span> is lexicographically smaller than<span class=\"tex2jax_process\">$T$</span> if there exists anindex <span class=\"tex2jax_process\">$k$</span> such that forall <span class=\"tex2jax_process\">$i &lt; k$</span>,<span class=\"tex2jax_process\">$S_i = T_i$</span>, and<span class=\"tex2jax_process\">$S_k$</span> precedes<span class=\"tex2jax_process\">$T_k$</span> in alphabeticalorder.</p><p>Caitlyn knows <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span>, but she still can’tspot the code, and she’s starting to suspect that the informantwas just wasting her time. Can you create an algorithm to helpCaitlyn crack the code?</p><h2>Input</h2><p>The first line contains four integers <span class=\"tex2jax_process\">$R$</span>, <span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1\\leq R \\times C \\leq 2 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq x \\leq R$</span>, <span class=\"tex2jax_process\">$0 \\leq y \\leq C$</span>, <span class=\"tex2jax_process\">$x + y &gt; 0$</span>). The next <span class=\"tex2jax_process\">$R$</span> lines each contain a string oflength <span class=\"tex2jax_process\">$C$</span> consisting oflowercase letters <tt class=\"ttfamily\">a-z</tt>, representingthe amulet.</p><h2>Output</h2><p>Output a single line containing the secret code as describedabove. If no such code exists, output <tt class=\"ttfamily\">-1</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains four integers <span class=\"tex2jax_process\">$R$</span>, <span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1\\leq R \\times C \\leq 2 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq x \\leq R$</span>, <span class=\"tex2jax_process\">$0 \\leq y \\leq C$</span>, <span class=\"tex2jax_process\">$x + y &gt; 0$</span>). The next <span class=\"tex2jax_process\">$R$</span> lines each contain a string oflength <span class=\"tex2jax_process\">$C$</span> consisting oflowercase letters <tt class=\"ttfamily\">a-z</tt>, representingthe amulet.</p>",
+    "text": "The first line contains four integers R, C, x, and y ($1 <= R * C <= 2 * 10^5, 0 <= x <= R, 0 <= y <= C, x + y > 0). The next R$ lines each contain a string of length C consisting of lowercase letters a-z, representing the amulet."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing the secret code as describedabove. If no such code exists, output <tt class=\"ttfamily\">-1</tt> instead.</p>",
+    "text": "Output a single line containing the secret code as described above. If no such code exists, output -1 instead."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 2 2\nxba\nbab\nacc",
+      "output": "ba"
+    },
+    {
+      "input": "3 3 2 2\naba\nbab\nacc",
+      "output": "ab"
+    },
+    {
+      "input": "3 3 2 2\naba\nbab\nabc",
+      "output": "ba"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Polizzotto"
+    ],
+    "source": "CodeSprint LA 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.21",
+    "shortest": "5607",
+    "fullSolves": "15",
+    "ratio": "38%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

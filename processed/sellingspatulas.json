@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/sellingspatulas",
+  "ProblemTitle": "Selling Spatulas",
+  "ProblemSlug": "sellingspatulas",
+  "ProblemDescription": "Photo by Evan-Amos You have finally realized your life-long dream: you opened your own chain of retail stores specializing in hard-to-find spatulas. Being your own boss is great – but you have to make all the decisions, like when your stores should be open. Being somewhat methodical, you decided to spend the first several days with the stores open all day and all night to see when the most profitable times are at each store. As a result, you have a lot of data on when people like to buy spatulas. In fact, you have recorded each sale and its timestamp. Now you have to analyze the data. A store should be open when it is most profitable, so you want to write a program that determines the single period that is most profitable for each store individually. There is a constant cost of $0.08 per minute to keep each store running while it is open, and you assume there are no costs associated with keeping a store closed. Input Input consists of several (up to 150) stores’ sales records. Each record starts with a line containing an integer 1 \\le n \\le 1\\, 000. The next n lines each contain a sale from that store. Each sale has the number of minutes after opening (in the range 0 to 1\\, 439) and the profit (a real number in the range [-100,100] with two digits after the decimal). The profit can be negative because sometimes you have loss-leader sales where your store actually loses money. Transactions are ordered by time, and there are never two sales in the same minute. Input ends when n=0. Output For each store, print the maximum profit (as a real number with two digits past the decimal point), followed by the beginning and ending minutes when the profit is realized. If two different periods both have the maximum profit, then choose the shortest one, and if there are still ties, choose the period that starts earliest. If the store never can turn a profit, print no profit. Stores must open and close on minute boundaries.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/sellingspatulas/file/statement/en/img-0001.jpg\" alt=\"/problems/sellingspatulas/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://commons.wikimedia.org/wiki/File:Kitchen-spatula.jpg\">Evan-Amos</a></div></div><p>You have finally realized your life-long dream: you openedyour own chain of retail stores specializing in hard-to-findspatulas. Being your own boss is great – but you have to makeall the decisions, like when your stores should be open. Beingsomewhat methodical, you decided to spend the first severaldays with the stores open all day and all night to see when themost profitable times are at each store. As a result, you havea lot of data on when people like to buy spatulas. In fact, youhave recorded each sale and its timestamp. Now you have toanalyze the data.</p><p>A store should be open when it is most profitable, so youwant to write a program that determines the single period thatis most profitable for each store individually. There is aconstant cost of $0.08 per minute to keep each store runningwhile it is open, and you assume there are no costs associatedwith keeping a store closed.</p><h2>Input</h2><p>Input consists of several (up to <span class=\"tex2jax_process\">$150$</span>) stores’ sales records. Eachrecord starts with a line containing an integer <span class=\"tex2jax_process\">$1 \\le n \\le 1\\, 000$</span>. The next<span class=\"tex2jax_process\">$n$</span> lines each contain asale from that store. Each sale has the number of minutes afteropening (in the range <span class=\"tex2jax_process\">$0$</span>to <span class=\"tex2jax_process\">$1\\, 439$</span>) and theprofit (a real number in the range <span class=\"tex2jax_process\">$[-100,100]$</span> with two digits after thedecimal). The profit can be negative because sometimes you haveloss-leader sales where your store actually loses money.Transactions are ordered by time, and there are never two salesin the same minute. Input ends when <span class=\"tex2jax_process\">$n=0$</span>.</p><h2>Output</h2><p>For each store, print the maximum profit (as a real numberwith two digits past the decimal point), followed by thebeginning and ending minutes when the profit is realized. Iftwo different periods both have the maximum profit, then choosethe shortest one, and if there are still ties, choose theperiod that starts earliest. If the store never can turn aprofit, print <tt class=\"tt\">no profit</tt>. Stores must openand close on minute boundaries.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of several (up to <span class=\"tex2jax_process\">$150$</span>) stores’ sales records. Eachrecord starts with a line containing an integer <span class=\"tex2jax_process\">$1 \\le n \\le 1\\, 000$</span>. The next<span class=\"tex2jax_process\">$n$</span> lines each contain asale from that store. Each sale has the number of minutes afteropening (in the range <span class=\"tex2jax_process\">$0$</span>to <span class=\"tex2jax_process\">$1\\, 439$</span>) and theprofit (a real number in the range <span class=\"tex2jax_process\">$[-100,100]$</span> with two digits after thedecimal). The profit can be negative because sometimes you haveloss-leader sales where your store actually loses money.Transactions are ordered by time, and there are never two salesin the same minute. Input ends when <span class=\"tex2jax_process\">$n=0$</span>.</p>",
+    "text": "Input consists of several (up to 150) stores’ sales records. Each record starts with a line containing an integer 1 \\le n \\le 1\\, 000. The next n lines each contain a sale from that store. Each sale has the number of minutes after opening (in the range 0 to 1\\, 439) and the profit (a real number in the range [-100,100] with two digits after the decimal). The profit can be negative because sometimes you have loss-leader sales where your store actually loses money. Transactions are ordered by time, and there are never two sales in the same minute. Input ends when n=0."
+  },
+  "OutputSection": {
+    "html": "<p>For each store, print the maximum profit (as a real numberwith two digits past the decimal point), followed by thebeginning and ending minutes when the profit is realized. Iftwo different periods both have the maximum profit, then choosethe shortest one, and if there are still ties, choose theperiod that starts earliest. If the store never can turn aprofit, print <tt class=\"tt\">no profit</tt>. Stores must openand close on minute boundaries.</p>",
+    "text": "For each store, print the maximum profit (as a real number with two digits past the decimal point), followed by the beginning and ending minutes when the profit is realized. If two different periods both have the maximum profit, then choose the shortest one, and if there are still ties, choose the period that starts earliest. If the store never can turn a profit, print no profit. Stores must open and close on minute boundaries."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n15 0.37\n36 3.51\n65 3.72\n72 1.89\n120 0.20\n6\n28 0.38\n140 4.90\n313 2.77\n400 4.32\n446 2.54\n485 1.97\n2\n1 0.08\n2 0.03\n0",
+      "output": "6.16 36 72\n4.82 140 140\nno profit"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "458",
+    "fullSolves": "383",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

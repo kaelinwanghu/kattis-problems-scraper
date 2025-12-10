@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kinkywordsearch",
+  "ProblemTitle": "Kinky Word Search",
+  "ProblemSlug": "kinkywordsearch",
+  "ProblemDescription": "You’re probably familiar with regular word searches, where you’re presented with a grid of letters and a word to find. The word can be in a straight line horizontally, vertically, or diagonally (and perhaps backwards in any of those directions). For example, here is a grid of letters: Figure 1: A word search grid The word “JAVA” can be found going from the bottom right corner diagonally upwards. In a kinky word search the path that spells out the word can have one or more “kinks” – places where the path changes direction. For example, in the given grid you can spell the word “PYTHON” with 3 kinks (one each at the T, H and O): Figure 2: A kinky spelling of “PYTHON” Adding kinks allows letters to be reused – the word “CPLUSPLUS” can be found in the upper right corner of the grid (with 5 kinks). However you cannot stay on a letter twice in a row, so you cannot spell the word “HASKELL” in this grid (though you can find at least 11 more common programming languages). Your task is to see if the spelling of a word with a certain number of kinks is possible or not. Input Input begins with a line containing two positive integers r and c ($r, c <= 10)$, the number of rows and columns in the grid. After this are r rows of c uppercase English characters. Letters are separated by a space. After the grid are two lines: The first line is an integer 0 \\le k \\le 10\\, 000, the number of kinks. The second line contains an uppercase word to look for, with maximum length 100. Output Output either the word Yes if it is possible to spell the given word with exactly k kinks on the grid provided, or No if it is not.",
+  "ProblemDescriptionHtml": "<p>You’re probably familiar with regular word searches, whereyou’re presented with a grid of letters and a word to find. Theword can be in a straight line horizontally, vertically, ordiagonally (and perhaps backwards in any of those directions).For example, here is a grid of letters:</p><div id=\"a0000000005\" class=\"figure\"><center><img src=\"/problems/kinkywordsearch/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.25\\textwidth ]{kinky1.png}\" style=\"width:25.00%\"><div class=\"caption\"><b>Figure 1</b>: A word search grid</div></center></div><p>The word “JAVA” can be found going from the bottom rightcorner diagonally upwards.</p><p>In a <em>kinky word search </em> the path that spells outthe word can have one or more “kinks” – places where the pathchanges direction. For example, in the given grid you can spellthe word “PYTHON” with <span class=\"tex2jax_process\">$3$</span>kinks (one each at the T, H and O):</p><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/kinkywordsearch/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.25\\textwidth ]{kinky2.png}\" style=\"width:25.00%\"><div class=\"caption\"><b>Figure 2</b>: A kinky spelling of “PYTHON”</div></center></div><p>Adding kinks allows letters to be reused – the word“CPLUSPLUS” can be found in the upper right corner of the grid(with <span class=\"tex2jax_process\">$5$</span> kinks). Howeveryou cannot stay on a letter twice in a row, so you cannot spellthe word “HASKELL” in this grid (though you can find at least<span class=\"tex2jax_process\">$11$</span> more commonprogramming languages). Your task is to see if the spelling ofa word with a certain number of kinks is possible or not.</p><h2>Input</h2><p>Input begins with a line containing two positive integers<span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$r,c \\leq 10)$</span>, the number of rows and columns in the grid.After this are <span class=\"tex2jax_process\">$r$</span> rows of<span class=\"tex2jax_process\">$c$</span> uppercase Englishcharacters. Letters are separated by a space. After the gridare two lines: The first line is an integer <span class=\"tex2jax_process\">$0 \\le k \\le 10\\, 000$</span>, the number ofkinks. The second line contains an uppercase word to look for,with maximum length <span class=\"tex2jax_process\">$100$</span>.</p><h2>Output</h2><p>Output either the word <tt class=\"tt\">Yes</tt> if it ispossible to spell the given word with exactly <span class=\"tex2jax_process\">$k$</span> kinks on the grid provided, or<tt class=\"tt\">No</tt> if it is not.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a line containing two positive integers<span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$r,c \\leq 10)$</span>, the number of rows and columns in the grid.After this are <span class=\"tex2jax_process\">$r$</span> rows of<span class=\"tex2jax_process\">$c$</span> uppercase Englishcharacters. Letters are separated by a space. After the gridare two lines: The first line is an integer <span class=\"tex2jax_process\">$0 \\le k \\le 10\\, 000$</span>, the number ofkinks. The second line contains an uppercase word to look for,with maximum length <span class=\"tex2jax_process\">$100$</span>.</p>",
+    "text": "Input begins with a line containing two positive integers r and c ($r, c <= 10)$, the number of rows and columns in the grid. After this are r rows of c uppercase English characters. Letters are separated by a space. After the grid are two lines: The first line is an integer 0 \\le k \\le 10\\, 000, the number of kinks. The second line contains an uppercase word to look for, with maximum length 100."
+  },
+  "OutputSection": {
+    "html": "<p>Output either the word <tt class=\"tt\">Yes</tt> if it ispossible to spell the given word with exactly <span class=\"tex2jax_process\">$k$</span> kinks on the grid provided, or<tt class=\"tt\">No</tt> if it is not.</p>",
+    "text": "Output either the word Yes if it is possible to spell the given word with exactly k kinks on the grid provided, or No if it is not."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\nL M E L C\nC A K U P\nD O V S Y\nR N L A T\nP G O H J\n0\nJAVA",
+      "output": "Yes"
+    },
+    {
+      "input": "5 5\nL M E L C\nC A K U P\nD O V S Y\nR N L A T\nP G O H J\n3\nPYTHON",
+      "output": "Yes"
+    },
+    {
+      "input": "5 5\nL M E L C\nC A K U P\nD O V S Y\nR N L A T\nP G O H J\n4\nPYTHON",
+      "output": "No"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2020 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "871",
+    "fullSolves": "113",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

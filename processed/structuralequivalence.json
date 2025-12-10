@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/structuralequivalence",
+  "ProblemTitle": "Structural Equivalence",
+  "ProblemSlug": "structuralequivalence",
+  "ProblemDescription": "In programming language design circles, there has been much debate about the merits of “structural equivalence” vs. “name equivalence” for type matching. Pascal purports to have “name equivalence”, but it doesn’t; C purports to have structural equivalence, but it doesn’t. Algol 68, the Latin of programming languages, has pure structural equivalence. A simplified syntax for an Algol 68 type definition is as follows: Type_def -> type T = Type_expr Type_expr -> T | int | real | char | struct(Field_defs) Field_defs -> T | Field_defs T In this syntax, T is a programmer-defined type name (in this problem, for simplicity, a single upper case letter). Plain text symbols appear literally in the input, and exactly one space appears where there are spaces in the syntax. Algol 68 type equivalence says that two types are equivalent if they are the same primitive type or they are both structures containing equivalent types in the same order. Input Input consists of several test cases, at most 10. Each test case is a sequence of Algol 68 definitions, as described above, one per line. Each type appears as the left hand side of a definition at most once within a test case. Each “struct(...)” definition contains at most 30 fields. A line containing “-” separates test cases. A line containing “--” follows the last test case. Output The output for each case will consist of several lines; each line should contain a list of type names, all of which represent equivalent types. Each type name should appear on exactly one line of output, and the number of output lines should be minimized. The names in each list should be in alphabetical order; the lines of output should also be in alphabetical order. Output an empty line between test cases.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/structuralequivalence/file/statement/en/img-0001.jpg\" alt=\"/problems/structuralequivalence/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>In programming language design circles, there has been muchdebate about the merits of “structural equivalence” vs. “nameequivalence” for type matching. Pascal purports to have “nameequivalence”, but it doesn’t; C purports to have structuralequivalence, but it doesn’t. Algol 68, the <em>Latin</em> ofprogramming languages, has pure structural equivalence.</p><p>A simplified syntax for an Algol 68 type definition is asfollows:</p><pre>   Type_def -&gt; type T = Type_exprType_expr -&gt; T | int | real | char | struct(Field_defs)Field_defs -&gt; T | Field_defs T</pre><p>In this syntax, T is a programmer-defined type name (in thisproblem, for simplicity, a single upper case letter). Plaintext symbols appear literally in the input, and exactly onespace appears where there are spaces in the syntax.</p><p>Algol 68 type equivalence says that two types are equivalentif they are the same primitive type or they are both structurescontaining equivalent types in the same order.</p><h2>Input</h2><p>Input consists of several test cases, at most <span class=\"tex2jax_process\">$10$</span>. Each test case is a sequence ofAlgol 68 definitions, as described above, one per line. Eachtype appears as the left hand side of a definition at most oncewithin a test case. Each “<tt class=\"ttfamily\">struct(...)</tt>” definition contains at most<span class=\"tex2jax_process\">$30$</span> fields. A linecontaining “<tt class=\"ttfamily\">-</tt>” separates test cases.A line containing “<tt class=\"ttfamily\">--</tt>” follows thelast test case.</p><h2>Output</h2><p>The output for each case will consist of several lines; eachline should contain a list of type names, all of whichrepresent equivalent types. Each type name should appear onexactly one line of output, and the number of output linesshould be minimized. The names in each list should be inalphabetical order; the lines of output should also be inalphabetical order. Output an empty line between testcases.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of several test cases, at most <span class=\"tex2jax_process\">$10$</span>. Each test case is a sequence ofAlgol 68 definitions, as described above, one per line. Eachtype appears as the left hand side of a definition at most oncewithin a test case. Each “<tt class=\"ttfamily\">struct(...)</tt>” definition contains at most<span class=\"tex2jax_process\">$30$</span> fields. A linecontaining “<tt class=\"ttfamily\">-</tt>” separates test cases.A line containing “<tt class=\"ttfamily\">--</tt>” follows thelast test case.</p>",
+    "text": "Input consists of several test cases, at most 10. Each test case is a sequence of Algol 68 definitions, as described above, one per line. Each type appears as the left hand side of a definition at most once within a test case. Each “struct(...)” definition contains at most 30 fields. A line containing “-” separates test cases. A line containing “--” follows the last test case."
+  },
+  "OutputSection": {
+    "html": "<p>The output for each case will consist of several lines; eachline should contain a list of type names, all of whichrepresent equivalent types. Each type name should appear onexactly one line of output, and the number of output linesshould be minimized. The names in each list should be inalphabetical order; the lines of output should also be inalphabetical order. Output an empty line between testcases.</p>",
+    "text": "The output for each case will consist of several lines; each line should contain a list of type names, all of which represent equivalent types. Each type name should appear on exactly one line of output, and the number of output lines should be minimized. The names in each list should be in alphabetical order; the lines of output should also be in alphabetical order. Output an empty line between test cases."
+  },
+  "SampleIO": [
+    {
+      "input": "type A = int\ntype B = A\ntype C = int\ntype X = struct(A B)\ntype Y = struct(B A)\ntype Z = struct(A Z)\ntype S = struct(A S)\ntype W = struct(B R)\ntype R = struct(C W)\n--",
+      "output": "A B C\nR S W Z\nX Y"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Gordon V. Cormack"
+    ],
+    "source": "Waterloo Programming Contest 2005-09-17",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "1193",
+    "fullSolves": "6",
+    "ratio": "40%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

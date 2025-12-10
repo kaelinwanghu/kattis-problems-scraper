@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/fractions",
+  "ProblemTitle": "Treating Fractions Irrationally",
+  "ProblemSlug": "fractions",
+  "ProblemDescription": "Anna has a big report to write concerning the voting habits of left-handed Democrats who own one or more kitchen blenders. She has a lot of statistics to report. For example, did you know that 56 out of every 87 left-handed Democrats who own one or more kitchen blenders can not name any of the current Supreme Court justices (yes, we were a bit shocked by this too.) Now Anna is a bit irrational when it comes to fractions. She hates writing them as “56/87” but prefers the floating point version “0.64367816091954022\\ldots ” But this presents two problems. The first is that for most fractions, the floating point version will have to be truncated at some point. And this leads to the second problem: this truncated version is never equal to the original fraction. To minimize this second problem, Anna has decided that she will print the floating point version up to (but not including) the first 0 or 9 encountered, rounding down or up appropriately. So the above fraction would be written as “0.64367816”, while the fraction 55/87 (which is equal to $0.6321839080459\\ldots ) would be written as “0.632184$”. If the very first digit after the decimal point is 0 (as with the fraction 1/87) then Anna just writes “0”; if the first digit after the decimal point is 9 (as with the fraction 86/87) then Anna just writes “1”. Finally if a 0 or 9 never appears in the floating point version (as with the fraction 58/87) then Anna just throws out that data (so the world will never know, for example, that 58 out of every 87 left-handed Democrats who own one or more kitchen blenders make great fruit smoothies). Input Input consists of a single line containing two positive integers n d, where n < d <= 100\\, 000. Output Display Anna’s truncated version of the fraction n/d. If the floating point version of n/d does not contain a 0 or 9, display the phrase throw out.",
+  "ProblemDescriptionHtml": "<p>Anna has a big report to write concerning the voting habitsof left-handed Democrats who own one or more kitchen blenders.She has a lot of statistics to report. For example, did youknow that <span class=\"tex2jax_process\">$56$</span> out ofevery <span class=\"tex2jax_process\">$87$</span> left-handedDemocrats who own one or more kitchen blenders can not name anyof the current Supreme Court justices (yes, we were a bitshocked by this too.)</p><p>Now Anna is a bit irrational when it comes to fractions. Shehates writing them as “<span class=\"tex2jax_process\">$56/87$</span>” but prefers the floatingpoint version “<span class=\"tex2jax_process\">$0.64367816091954022\\ldots $</span>”</p><p>But this presents two problems. The first is that for mostfractions, the floating point version will have to be truncatedat some point. And this leads to the second problem: thistruncated version is never equal to the original fraction. Tominimize this second problem, Anna has decided that she willprint the floating point version up to (but not including) thefirst <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$9$</span> encountered, rounding down or upappropriately. So the above fraction would be written as“<span class=\"tex2jax_process\">$0.64367816$</span>”, while thefraction <span class=\"tex2jax_process\">$55/87$</span> (which isequal to <span class=\"tex2jax_process\">$0.6321839080459\\ldots$</span>) would be written as “<span class=\"tex2jax_process\">$0.632184$</span>”. If the very first digitafter the decimal point is <span class=\"tex2jax_process\">$0$</span> (as with the fraction <span class=\"tex2jax_process\">$1/87$</span>) then Anna just writes“<span class=\"tex2jax_process\">$0$</span>”; if the first digitafter the decimal point is <span class=\"tex2jax_process\">$9$</span> (as with the fraction <span class=\"tex2jax_process\">$86/87$</span>) then Anna just writes“<span class=\"tex2jax_process\">$1$</span>”. Finally if a<span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$9$</span> never appears in the floatingpoint version (as with the fraction <span class=\"tex2jax_process\">$58/87$</span>) then Anna just throws outthat data (so the world will never know, for example, that<span class=\"tex2jax_process\">$58$</span> out of every<span class=\"tex2jax_process\">$87$</span> left-handed Democratswho own one or more kitchen blenders make great fruitsmoothies).</p><h2>Input</h2><p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$d$</span>, where <span class=\"tex2jax_process\">$n &lt; d \\leq 100\\, 000$</span>.</p><h2>Output</h2><p>Display Anna’s truncated version of the fraction<span class=\"tex2jax_process\">$n/d$</span>. If the floatingpoint version of <span class=\"tex2jax_process\">$n/d$</span>does not contain a <span class=\"tex2jax_process\">$0$</span> or<span class=\"tex2jax_process\">$9$</span>, display the phrase<tt class=\"tt\">throw out</tt>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$d$</span>, where <span class=\"tex2jax_process\">$n &lt; d \\leq 100\\, 000$</span>.</p>",
+    "text": "Input consists of a single line containing two positive integers n d, where n < d <= 100\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>Display Anna’s truncated version of the fraction<span class=\"tex2jax_process\">$n/d$</span>. If the floatingpoint version of <span class=\"tex2jax_process\">$n/d$</span>does not contain a <span class=\"tex2jax_process\">$0$</span> or<span class=\"tex2jax_process\">$9$</span>, display the phrase<tt class=\"tt\">throw out</tt>.</p>",
+    "text": "Display Anna’s truncated version of the fraction n/d. If the floating point version of n/d does not contain a 0 or 9, display the phrase throw out."
+  },
+  "SampleIO": [
+    {
+      "input": "56 87",
+      "output": "0.64367816"
+    },
+    {
+      "input": "55 87",
+      "output": "0.632184"
+    },
+    {
+      "input": "58 87",
+      "output": "throw out"
+    },
+    {
+      "input": "1 87",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2017 ICPC East-Central NA Regional Practice Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "416",
+    "fullSolves": "7",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

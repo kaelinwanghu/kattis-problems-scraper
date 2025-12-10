@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/paintbysine",
+  "ProblemTitle": "Paint By Sine",
+  "ProblemSlug": "paintbysine",
+  "ProblemDescription": "Paint By Sine “Paint-by-Sine” has become the latest craze in the world of Modern Art. To create a “Paint-by-Sine” painting, all that’s needed are two sinusoidal functions B(x) = \\sin (a x + b) and R(x) = \\sin (c x + d) called the blue function and red function, respectively. To complete a “paint-by-sine” painting, add the rectangle on the Cartesian plane whose corners are (L, 1), (R, 1), (R, -1), and (L, -1) for some values L, R with L < R. Now floodfill with four colors: everything that is inside the rectangle and above both functions is filled green, everything that is below both functions is filled yellow, and those areas that are between the 2 functions are filled with red or blue, depending on which of the two functions forms the upper boundary of such a region. To help better plan for the expected onslaught in demand for paint in the age of supply chain shortages, write a program that computes how much green, yellow, red, and blue paint is necessary to complete a painting. Input The first line of input contains an integer n ($1 \\le n \\le 25$), which is the number of test cases to follow. Each test case consists of six space-separated real numbers a, b, c, d, L, and R with no more than 3 digits after the decimal point. You may assume that $-\\pi \\le b, d \\le \\pi , -10 \\le a, c \\le 10, a \\ne 0$, c \\ne 0, (a, b) \\ne (c, d), and -1\\, 000 \\le L, R \\le 1\\, 000. Output Process each test case separately and output n lines. On each line, output the total size of the areas that are painted in green, yellow, red, and blue, in this order, for the respective test case. Assume that the functions themselves and the border of the rectangle have zero width, i.e., occupy zero area. Your answer will be considered correct if it is within an absolute error of 10^{-6} of the real answer.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/paintbysine/file/statement/en/img-0001.png\" alt=\"/problems/paintbysine/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Paint By Sine</div></div><p>“Paint-by-Sine” has become the latest craze in the world ofModern Art. To create a “Paint-by-Sine” painting, all that’sneeded are two sinusoidal functions <span class=\"tex2jax_process\">$B(x) = \\sin (a x + b)$</span> and<span class=\"tex2jax_process\">$R(x) = \\sin (c x + d)$</span>called the blue function and red function, respectively. Tocomplete a “paint-by-sine” painting, add the rectangle on theCartesian plane whose corners are <span class=\"tex2jax_process\">$(L, 1)$</span>, <span class=\"tex2jax_process\">$(R, 1)$</span>, <span class=\"tex2jax_process\">$(R, -1)$</span>, and <span class=\"tex2jax_process\">$(L, -1)$</span> for some values <span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$R$</span> with <span class=\"tex2jax_process\">$L &lt; R$</span>.</p><p>Now floodfill with four colors: everything that is insidethe rectangle and <em>above</em> both functions is filledgreen, everything that is <em>below</em> both functions isfilled yellow, and those areas that are between the<span class=\"tex2jax_process\">$2$</span> functions are filledwith red or blue, depending on which of the two functions formsthe upper boundary of such a region.</p><p>To help better plan for the expected onslaught in demand forpaint in the age of supply chain shortages, write a programthat computes how much green, yellow, red, and blue paint isnecessary to complete a painting.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 25$</span>), which is the number of test cases tofollow. Each test case consists of six space-separated realnumbers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$L$</span>, and <span class=\"tex2jax_process\">$R$</span> with no more than <span class=\"tex2jax_process\">$3$</span> digits after the decimal point.You may assume that <span class=\"tex2jax_process\">$-\\pi \\le b,d \\le \\pi $</span>, <span class=\"tex2jax_process\">$-10 \\le a, c\\le 10$</span>, <span class=\"tex2jax_process\">$a \\ne 0$</span>,<span class=\"tex2jax_process\">$c \\ne 0$</span>, <span class=\"tex2jax_process\">$(a, b) \\ne (c, d)$</span>, and <span class=\"tex2jax_process\">$-1\\, 000 \\le L, R \\le 1\\, 000$</span>.</p><h2>Output</h2><p>Process each test case separately and output <span class=\"tex2jax_process\">$n$</span> lines. On each line, output thetotal size of the areas that are painted in green, yellow, red,and blue, in this order, for the respective test case. Assumethat the functions themselves and the border of the rectanglehave zero width, i.e., occupy zero area. Your answer will beconsidered correct if it is within an absolute error of<span class=\"tex2jax_process\">$10^{-6}$</span> of the realanswer.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 25$</span>), which is the number of test cases tofollow. Each test case consists of six space-separated realnumbers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$L$</span>, and <span class=\"tex2jax_process\">$R$</span> with no more than <span class=\"tex2jax_process\">$3$</span> digits after the decimal point.You may assume that <span class=\"tex2jax_process\">$-\\pi \\le b,d \\le \\pi $</span>, <span class=\"tex2jax_process\">$-10 \\le a, c\\le 10$</span>, <span class=\"tex2jax_process\">$a \\ne 0$</span>,<span class=\"tex2jax_process\">$c \\ne 0$</span>, <span class=\"tex2jax_process\">$(a, b) \\ne (c, d)$</span>, and <span class=\"tex2jax_process\">$-1\\, 000 \\le L, R \\le 1\\, 000$</span>.</p>",
+    "text": "The first line of input contains an integer n ($1 \\le n \\le 25$), which is the number of test cases to follow. Each test case consists of six space-separated real numbers a, b, c, d, L, and R with no more than 3 digits after the decimal point. You may assume that $-\\pi \\le b, d \\le \\pi , -10 \\le a, c \\le 10, a \\ne 0$, c \\ne 0, (a, b) \\ne (c, d), and -1\\, 000 \\le L, R \\le 1\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>Process each test case separately and output <span class=\"tex2jax_process\">$n$</span> lines. On each line, output thetotal size of the areas that are painted in green, yellow, red,and blue, in this order, for the respective test case. Assumethat the functions themselves and the border of the rectanglehave zero width, i.e., occupy zero area. Your answer will beconsidered correct if it is within an absolute error of<span class=\"tex2jax_process\">$10^{-6}$</span> of the realanswer.</p>",
+    "text": "Process each test case separately and output n lines. On each line, output the total size of the areas that are painted in green, yellow, red, and blue, in this order, for the respective test case. Assume that the functions themselves and the border of the rectangle have zero width, i.e., occupy zero area. Your answer will be considered correct if it is within an absolute error of 10^{-6} of the real answer."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 -0.1 1.2 1.7 -1 7\n10 1 9 2 -1000 1000",
+      "output": "2.996450597881646 4.0161139042314975 5.365678380818133 3.6217571170687237\n1189.2078507051312 1189.280778479288 810.8435824230145 810.6677883925526"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Godmar Back"
+    ],
+    "source": "2021 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.15",
+    "shortest": "3076",
+    "fullSolves": "1",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

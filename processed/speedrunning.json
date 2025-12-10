@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/speedrunning",
+  "ProblemTitle": "Speedrunning",
+  "ProblemSlug": "speedrunning",
+  "ProblemDescription": "Mario has recently discovered that the physics engine has gotten an update: he can now run faster when he’s in Small Mario form. This has caused quite the headache for speedrunners. For simplicity, we consider the level to be a 1* N grid of tiles. Mario starts at the first tile, and completes the level when he reaches the N-th tile. On each tile, there can be either a question block (denoted ‘?’), a saw (denoted ‘S’), or neither (denoted by ‘.’). It is guaranteed that the first tile and N-th tile are empty. Mario can take one of three forms: Small Mario, Super Mario, or Fire Mario. To move one tile forward, the movement takes Small Mario 1 game tick, but it takes Super Mario and Fire Mario 2 game ticks. Mario is not considered to have reached a tile until the end of his movement and Mario is unable to move backwards (it wouldn’t be a speedrun if he was moving backwards). When Mario reaches a tile with a saw on it, he activates the saw and takes damage (the saws are unavoidable). This causes the following behavior: If Mario is in Small Mario form, he dies. If Mario is in Super Mario form, he becomes Small Mario. If Mario is in Fire Mario form, he becomes Super Mario. When Mario reaches a question block, he can choose to activate it, causing the following behavior if he activates it: If Mario is in Small Mario form, he becomes Super Mario. If Mario is in Super Mario form, he becomes Fire Mario. If Mario is in Fire Mario form, nothing happens. Interactions with saws and question blocks both take 0 game ticks. That is, when Mario reaches and activates them, Mario will instantly change his form and update his speed. It is impossible for Mario to activate the same saw twice, or the same question block twice. Speedrunners now face the difficult choice of min-maxing whether or not they should activate each question block. To make matters even more complicated, players are allowed to start in any of the 3 Mario forms. Being in Small Mario form allows them to run faster, but running faster won’t matter if they die before reaching the end. Given optimal play, is it possible to complete the level, and if so, what is the minimum amount of game ticks required to successfully complete the level? Input The first line of input is an integer 2 <= N <= 200\\, 000. The second line of input is a string of length N, consisting of only the characters ‘.’, ‘?’, and ‘S’. The first and last characters are guaranteed to be ‘.’. Output Output a single integer denoting the minimum amount of game ticks required to successfully complete the level, or -1 if it is impossible to complete the level. Explanation for Sample Input 1: Mario should start the level on the 1st tile as Super Mario. In this form, it takes 2 ticks for a movement. Thus, Mario reaches the 2nd tile after 2 ticks. The saw instantly activates, and Mario becomes Small Mario. It now takes him only 1 tick to complete a movement. He reaches the 3rd tile in one additional tick, and reaches the 4th and final tile in one more tick. Thus, it takes him a total of 2+1+1 = 4 ticks.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/speedrunning/file/statement/en/img-0001.jpeg\" alt=\"/problems/speedrunning/file/statement/en/img-0001.jpeg\" class=\"illustration\"><div class=\"description\"></div></div><p>Mario has recently discovered that the physics engine hasgotten an update: he can now run faster when he’s in SmallMario form. This has caused quite the headache forspeedrunners.</p><p>For simplicity, we consider the level to be a <span class=\"tex2jax_process\">$1\\times N$</span> grid of tiles. Mariostarts at the first tile, and completes the level when hereaches the <span class=\"tex2jax_process\">$N$</span>-thtile.</p><p>On each tile, there can be either a question block (denoted‘?’), a saw (denoted ‘S’), or neither (denoted by ‘.’). It isguaranteed that the first tile and <span class=\"tex2jax_process\">$N$</span>-th tile are empty.</p><p>Mario can take one of three forms: Small Mario, Super Mario,or Fire Mario. To move one tile forward, the movement takesSmall Mario <span class=\"tex2jax_process\">$1$</span> game tick,but it takes Super Mario and Fire Mario <span class=\"tex2jax_process\">$2$</span> game ticks. Mario is notconsidered to have reached a tile until the end of his movementand Mario is unable to move backwards (it wouldn’t be aspeedrun if he was moving backwards).</p><p>When Mario reaches a tile with a saw on it, he activates thesaw and takes damage (the saws are unavoidable). This causesthe following behavior:</p><ol class=\"enumerate\"><li><p>If Mario is in Small Mario form, he dies.</p></li><li><p>If Mario is in Super Mario form, he becomes SmallMario.</p></li><li><p>If Mario is in Fire Mario form, he becomes SuperMario.</p></li></ol><p>When Mario reaches a question block, he can choose toactivate it, causing the following behavior if he activatesit:</p><ol class=\"enumerate\"><li><p>If Mario is in Small Mario form, he becomes SuperMario.</p></li><li><p>If Mario is in Super Mario form, he becomes FireMario.</p></li><li><p>If Mario is in Fire Mario form, nothing happens.</p></li></ol><p>Interactions with saws and question blocks both take<span class=\"tex2jax_process\">$0$</span> game ticks. That is,when Mario reaches and activates them, Mario will instantlychange his form and update his speed. It is impossible forMario to activate the same saw twice, or the same questionblock twice.</p><p>Speedrunners now face the difficult choice of min-maxingwhether or not they should activate each question block. Tomake matters even more complicated, players are allowed tostart in any of the <span class=\"tex2jax_process\">$3$</span>Mario forms. Being in Small Mario form allows them to runfaster, but running faster won’t matter if they die beforereaching the end.</p><p>Given optimal play, is it possible to complete the level,and if so, what is the minimum amount of game ticks required tosuccessfully complete the level?</p><h2>Input</h2><p>The first line of input is an integer <span class=\"tex2jax_process\">$2 \\leq N \\leq 200\\, 000$</span>.</p><p>The second line of input is a string of length <span class=\"tex2jax_process\">$N$</span>, consisting of only the characters‘.’, ‘?’, and ‘S’. The first and last characters are guaranteedto be ‘.’.</p><h2>Output</h2><p>Output a single integer denoting the minimum amount of gameticks required to successfully complete the level, or<span class=\"tex2jax_process\">$-1$</span> if it is impossibleto complete the level.</p><p>Explanation for Sample Input 1: Mario should start the levelon the 1st tile as Super Mario. In this form, it takes 2 ticksfor a movement. Thus, Mario reaches the 2nd tile after 2 ticks.The saw instantly activates, and Mario becomes Small Mario. Itnow takes him only 1 tick to complete a movement. He reachesthe 3rd tile in one additional tick, and reaches the 4th andfinal tile in one more tick. Thus, it takes him a total of2+1+1 = 4 ticks.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input is an integer <span class=\"tex2jax_process\">$2 \\leq N \\leq 200\\, 000$</span>.</p><p>The second line of input is a string of length <span class=\"tex2jax_process\">$N$</span>, consisting of only the characters‘.’, ‘?’, and ‘S’. The first and last characters are guaranteedto be ‘.’.</p>",
+    "text": "The first line of input is an integer 2 <= N <= 200\\, 000. The second line of input is a string of length N, consisting of only the characters ‘.’, ‘?’, and ‘S’. The first and last characters are guaranteed to be ‘.’."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer denoting the minimum amount of gameticks required to successfully complete the level, or<span class=\"tex2jax_process\">$-1$</span> if it is impossibleto complete the level.</p><p>Explanation for Sample Input 1: Mario should start the levelon the 1st tile as Super Mario. In this form, it takes 2 ticksfor a movement. Thus, Mario reaches the 2nd tile after 2 ticks.The saw instantly activates, and Mario becomes Small Mario. Itnow takes him only 1 tick to complete a movement. He reachesthe 3rd tile in one additional tick, and reaches the 4th andfinal tile in one more tick. Thus, it takes him a total of2+1+1 = 4 ticks.</p>",
+    "text": "Output a single integer denoting the minimum amount of game ticks required to successfully complete the level, or -1 if it is impossible to complete the level. Explanation for Sample Input 1: Mario should start the level on the 1st tile as Super Mario. In this form, it takes 2 ticks for a movement. Thus, Mario reaches the 2nd tile after 2 ticks. The saw instantly activates, and Mario becomes Small Mario. It now takes him only 1 tick to complete a movement. He reaches the 3rd tile in one additional tick, and reaches the 4th and final tile in one more tick. Thus, it takes him a total of 2+1+1 = 4 ticks."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n.S..",
+      "output": "4"
+    },
+    {
+      "input": "6\n.?.?S.",
+      "output": "6"
+    },
+    {
+      "input": "7\n.SS?SS.",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jason Liu"
+    ],
+    "source": "CodeSprint LA 2023 Beginner",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "79",
+    "fullSolves": "121",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

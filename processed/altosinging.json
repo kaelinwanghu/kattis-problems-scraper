@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/altosinging",
+  "ProblemTitle": "Alto Singing",
+  "ProblemSlug": "altosinging",
+  "ProblemDescription": "Sheet music, public domain Anton is a famous choir singer in the Kongliga Teknologkören, the KTH choir. After years of careful political maneuvering, he managed to become the chairman of the choir. As such he has absolute power of what the choir does – including what pieces to rehearse. Anton has chosen a particular song he likes very much that he wants the choir to sing. There is only a slight problem – the song is not at all suited for his particular vocal range. Anton has the alto vocal range, and wants to make sure that the most important part of the piece is perfect for his voice. The piece is currently written down using the 12 standard tones, in ascending order C, C#, D, D#, E, F, F#, G, G#, A, A#, B, each followed by an integer denoting the octave the tone appears in. The lowest octave is 1. Immediately after the B tone of octave i, the C tone of octave i + 1 follows. Now, Anton wants to transpose the piece so that all tones in the part are within his vocal range, which is given by the lowest and highest tone he can sing. Transposing means that all tones are shifted either up or down by some fixed number of tones. For example, C#4 (C# in the fourth octave) transposed 5 tones down would be G#3. Furthermore, Anton is not very good at reading sheet music. Among all valid transpositions, he is only interested in the ones that minimize the number of tones with accidentals (that is, those with a # sign)1. Given the piece and Anton’s vocal range, can you determine how many such transpositions there are? Input The first line of input contains the number of tones n (1 \\le n \\le 1000) in the piece. Then follows a line containing two tones, the lowest and the highest tone that Anton can sing (in that order). The third and final line contains the tones that Anton’s piece consists of. The same tone may appear multiple times in the piece. It is guaranteed that Anton can sing at least one transposition of the piece. Each tone is written as one of the 12 tones C, C#, D, D#, E, F, F#, G, G#, A, A#, B followed immediately by its octave without any space in between. Only octaves between 1 and 10^9 are used2. Output Output a single line with two integers – the minimum number of accidentals (notes with #) among all transpositions, and the number of transpositions that keeps the piece in Anton’s vocal range and has the minimum number of accidentals. If the piece is already in Anton’s vocal range, the transposition of 0 tones should be counted as well (if that minimizes accidentals).",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/altosinging/file/statement/en/img-0001.jpg\" alt=\"/problems/altosinging/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Sheet music, public domain</div></div>Anton is a famous choir singer in the <em>KongligaTeknologkören</em>, the KTH choir. After years of carefulpolitical maneuvering, he managed to become the chairman of thechoir. As such he has absolute power of what the choir does –including what pieces to rehearse.<p>Anton has chosen a particular song he likes very much thathe wants the choir to sing. There is only a slight problem –the song is not at all suited for his particular vocal range.Anton has the <em>alto</em> vocal range, and wants to make surethat the most important part of the piece is perfect for hisvoice.</p><p>The piece is currently written down using the <span class=\"tex2jax_process\">$12$</span> standard tones, in ascendingorder C, C#, D, D#, E, F, F#, G, G#, A, A#, B, each followed byan integer denoting the octave the tone appears in. The lowestoctave is <span class=\"tex2jax_process\">$1$</span>. Immediatelyafter the B tone of octave <span class=\"tex2jax_process\">$i$</span>, the C tone of octave <span class=\"tex2jax_process\">$i + 1$</span> follows.</p><p>Now, Anton wants to <em>transpose</em> the piece so that alltones in the part are within his vocal range, which is given bythe lowest and highest tone he can sing. Transposing means thatall tones are shifted either up or down by some fixed number oftones. For example, C#4 (C# in the fourth octave) transposed<span class=\"tex2jax_process\">$5$</span> tones down would beG#3. Furthermore, Anton is not very good at reading sheetmusic. Among all valid transpositions, he is only interested inthe ones that minimize the number of tones with accidentals(that is, those with a # sign)<a href=\"#a0000000005\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a>.</p><p>Given the piece and Anton’s vocal range, can you determinehow many such transpositions there are?</p><h2>Input</h2><p>The first line of input contains the number of tones<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 1000$</span>) in the piece. Thenfollows a line containing two tones, the lowest and the highesttone that Anton can sing (in that order).</p><p>The third and final line contains the tones that Anton’spiece consists of. The same tone may appear multiple times inthe piece. It is guaranteed that Anton can sing at least onetransposition of the piece.</p><p>Each tone is written as one of the <span class=\"tex2jax_process\">$12$</span> tones C, C#, D, D#, E, F, F#, G,G#, A, A#, B followed immediately by its octave without anyspace in between. Only octaves between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10^9$</span> are used<a href=\"#a0000000006\" class=\"footnote\"><sup class=\"footnotemark\">2</sup></a>.</p><h2>Output</h2><p>Output a single line with two integers – the minimum numberof accidentals (notes with #) among all transpositions, and thenumber of transpositions that keeps the piece in Anton’s vocalrange and has the minimum number of accidentals. If the pieceis already in Anton’s vocal range, the transposition of<span class=\"tex2jax_process\">$0$</span> tones should becounted as well (if that minimizes accidentals).</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the number of tones<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 1000$</span>) in the piece. Thenfollows a line containing two tones, the lowest and the highesttone that Anton can sing (in that order).</p><p>The third and final line contains the tones that Anton’spiece consists of. The same tone may appear multiple times inthe piece. It is guaranteed that Anton can sing at least onetransposition of the piece.</p><p>Each tone is written as one of the <span class=\"tex2jax_process\">$12$</span> tones C, C#, D, D#, E, F, F#, G,G#, A, A#, B followed immediately by its octave without anyspace in between. Only octaves between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10^9$</span> are used<a href=\"#a0000000006\" class=\"footnote\"><sup class=\"footnotemark\">2</sup></a>.</p>",
+    "text": "The first line of input contains the number of tones n (1 \\le n \\le 1000) in the piece. Then follows a line containing two tones, the lowest and the highest tone that Anton can sing (in that order). The third and final line contains the tones that Anton’s piece consists of. The same tone may appear multiple times in the piece. It is guaranteed that Anton can sing at least one transposition of the piece. Each tone is written as one of the 12 tones C, C#, D, D#, E, F, F#, G, G#, A, A#, B followed immediately by its octave without any space in between. Only octaves between 1 and 10^9 are used2."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with two integers – the minimum numberof accidentals (notes with #) among all transpositions, and thenumber of transpositions that keeps the piece in Anton’s vocalrange and has the minimum number of accidentals. If the pieceis already in Anton’s vocal range, the transposition of<span class=\"tex2jax_process\">$0$</span> tones should becounted as well (if that minimizes accidentals).</p>",
+    "text": "Output a single line with two integers – the minimum number of accidentals (notes with #) among all transpositions, and the number of transpositions that keeps the piece in Anton’s vocal range and has the minimum number of accidentals. If the piece is already in Anton’s vocal range, the transposition of 0 tones should be counted as well (if that minimizes accidentals)."
+  },
+  "SampleIO": [
+    {
+      "input": "14\nF3 F5\nC4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4",
+      "output": "0 3"
+    },
+    {
+      "input": "1\nC#1 A#1\nC1000000000",
+      "output": "0 5"
+    },
+    {
+      "input": "3\nF3 F5\nF3 F#3 F5",
+      "output": "1 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "KTH Challenge 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "716",
+    "fullSolves": "68",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

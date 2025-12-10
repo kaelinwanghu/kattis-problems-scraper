@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/triangle2hexagon",
+  "ProblemTitle": "Triangle To Hexagon",
+  "ProblemSlug": "triangle2hexagon",
+  "ProblemDescription": "Given a triangle ABC with incenter (center of its inscribed circle) I, and circumscribed circle O, let M, N and P be the second points of intersection of the lines through A and I, B and I resp. C and I with the circle O. Let E and F be the intersections of the line NP with AB and AC respectively. Similarly, let G and H be the intersections of the line MN with AC and BC respectively and let J and K be the intersections of the line MP with BC and AB respectively. Write a program which takes as input the coordinates of the vertices A, B and C of the triangle and outputs the lengths of the segments EF, FG, GH, HJ, JK and KE. Supposedly,\\[ |EF| + |GH| + |JK| \\le |KE| + |FG| + |HJ| \\] Input Input consists of a single line containing three real values: the x coordinate of B, B_ x (-20 \\le B_ x \\le 20), the x coordinate of C, C_ x (-20 \\le C_ x \\le 20) and the y coordinate of C, C_ y (-20 \\le C_ y \\le 20). The floating point values are given with up to 4 digits after the decimal point. A will always be the origin (0,0) and B will always be on the x-axis so B_ y = 0. Output Output 6 decimal values separated by spaces, which are the lengths of EF, FG, GH, HJ, JK and KE in that order. Your answers will be considered correct if their absolute or relative error does not exceed 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>Given a triangle <span class=\"tex2jax_process\">$ABC$</span>with <em>incenter</em> (center of its inscribed circle)<span class=\"tex2jax_process\">$I$</span>, and circumscribedcircle <span class=\"tex2jax_process\">$O$</span>, let<span class=\"tex2jax_process\">$M$</span>, <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$P$</span> be the second points ofintersection of the lines through <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$I$</span>, <span class=\"tex2jax_process\">$B$</span> and <span class=\"tex2jax_process\">$I$</span> resp. <span class=\"tex2jax_process\">$C$</span> and <span class=\"tex2jax_process\">$I$</span> with the circle <span class=\"tex2jax_process\">$O$</span>.</p><div class=\"figure\"><center><img src=\"/problems/triangle2hexagon/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.35\\textwidth ]{h-hextri.png}\" style=\"width:35.00%\"></center></div><p>Let <span class=\"tex2jax_process\">$E$</span> and<span class=\"tex2jax_process\">$F$</span> be the intersectionsof the line <span class=\"tex2jax_process\">$NP$</span> with<span class=\"tex2jax_process\">$AB$</span> and <span class=\"tex2jax_process\">$AC$</span> respectively. Similarly, let<span class=\"tex2jax_process\">$G$</span> and <span class=\"tex2jax_process\">$H$</span> be the intersections of the line<span class=\"tex2jax_process\">$MN$</span> with <span class=\"tex2jax_process\">$AC$</span> and <span class=\"tex2jax_process\">$BC$</span> respectively and let <span class=\"tex2jax_process\">$J$</span> and <span class=\"tex2jax_process\">$K$</span> be the intersections of the line<span class=\"tex2jax_process\">$MP$</span> with <span class=\"tex2jax_process\">$BC$</span> and <span class=\"tex2jax_process\">$AB$</span> respectively.</p><p>Write a program which takes as input the coordinates of thevertices <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span> and <span class=\"tex2jax_process\">$C$</span> of the triangle and outputs thelengths of the segments <span class=\"tex2jax_process\">$EF$</span>, <span class=\"tex2jax_process\">$FG$</span>, <span class=\"tex2jax_process\">$GH$</span>, <span class=\"tex2jax_process\">$HJ$</span>, <span class=\"tex2jax_process\">$JK$</span> and <span class=\"tex2jax_process\">$KE$</span>. Supposedly,</p><span class=\"tex2jax_process\">\\[ |EF| + |GH| + |JK| \\le |KE| + |FG| + |HJ|\\]</span><h2>Input</h2><p>Input consists of a single line containing three realvalues: the <span class=\"tex2jax_process\">$x$</span> coordinateof <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$B_ x$</span> (<span class=\"tex2jax_process\">$-20 \\le B_ x \\le 20$</span>), the<span class=\"tex2jax_process\">$x$</span> coordinate of<span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$C_ x$</span> (<span class=\"tex2jax_process\">$-20 \\le C_ x \\le 20$</span>) and the<span class=\"tex2jax_process\">$y$</span> coordinate of<span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$C_ y$</span> (<span class=\"tex2jax_process\">$-20 \\le C_ y \\le 20$</span>). The floatingpoint values are given with up to <span class=\"tex2jax_process\">$4$</span> digits after the decimal point.<span class=\"tex2jax_process\">$A$</span> will always be theorigin <span class=\"tex2jax_process\">$(0,0)$</span> and<span class=\"tex2jax_process\">$B$</span> will always be on the<span class=\"tex2jax_process\">$x$</span>-axis so <span class=\"tex2jax_process\">$B_ y = 0$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$6$</span> decimalvalues separated by spaces, which are the lengths of<span class=\"tex2jax_process\">$EF$</span>, <span class=\"tex2jax_process\">$FG$</span>, <span class=\"tex2jax_process\">$GH$</span>, <span class=\"tex2jax_process\">$HJ$</span>, <span class=\"tex2jax_process\">$JK$</span> and <span class=\"tex2jax_process\">$KE$</span> in that order.</p><p>Your answers will be considered correct if their absolute orrelative error does not exceed <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line containing three realvalues: the <span class=\"tex2jax_process\">$x$</span> coordinateof <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$B_ x$</span> (<span class=\"tex2jax_process\">$-20 \\le B_ x \\le 20$</span>), the<span class=\"tex2jax_process\">$x$</span> coordinate of<span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$C_ x$</span> (<span class=\"tex2jax_process\">$-20 \\le C_ x \\le 20$</span>) and the<span class=\"tex2jax_process\">$y$</span> coordinate of<span class=\"tex2jax_process\">$C$</span>, <span class=\"tex2jax_process\">$C_ y$</span> (<span class=\"tex2jax_process\">$-20 \\le C_ y \\le 20$</span>). The floatingpoint values are given with up to <span class=\"tex2jax_process\">$4$</span> digits after the decimal point.<span class=\"tex2jax_process\">$A$</span> will always be theorigin <span class=\"tex2jax_process\">$(0,0)$</span> and<span class=\"tex2jax_process\">$B$</span> will always be on the<span class=\"tex2jax_process\">$x$</span>-axis so <span class=\"tex2jax_process\">$B_ y = 0$</span>.</p>",
+    "text": "Input consists of a single line containing three real values: the x coordinate of B, B_ x (-20 \\le B_ x \\le 20), the x coordinate of C, C_ x (-20 \\le C_ x \\le 20) and the y coordinate of C, C_ y (-20 \\le C_ y \\le 20). The floating point values are given with up to 4 digits after the decimal point. A will always be the origin (0,0) and B will always be on the x-axis so B_ y = 0."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$6$</span> decimalvalues separated by spaces, which are the lengths of<span class=\"tex2jax_process\">$EF$</span>, <span class=\"tex2jax_process\">$FG$</span>, <span class=\"tex2jax_process\">$GH$</span>, <span class=\"tex2jax_process\">$HJ$</span>, <span class=\"tex2jax_process\">$JK$</span> and <span class=\"tex2jax_process\">$KE$</span> in that order.</p><p>Your answers will be considered correct if their absolute orrelative error does not exceed <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output 6 decimal values separated by spaces, which are the lengths of EF, FG, GH, HJ, JK and KE in that order. Your answers will be considered correct if their absolute or relative error does not exceed 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2.5 3",
+      "output": "0.999173 1.533202 0.995436 0.929975 1.185867 0.904840"
+    },
+    {
+      "input": "3 2 3",
+      "output": "1.045048 1.330900 1.025689 1.023769 1.135779 0.921392"
+    },
+    {
+      "input": "3 4 3",
+      "output": "0.849901 2.239686 0.844710 0.895875 1.378951 0.806287"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "source": "2017 Greater New York Region ACM Regional Contest",
+    "fastest": "0.00",
+    "shortest": "900",
+    "fullSolves": "57",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "69"
+    ]
+  }
+}

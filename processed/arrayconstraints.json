@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/arrayconstraints",
+  "ProblemTitle": "Array Constraints",
+  "ProblemSlug": "arrayconstraints",
+  "ProblemDescription": "There is a hidden array a of n non-negative integers. You are given k constraints on this array, of the form $a_ i + a_ j = x$. Recover the lexicographically smallest possible array a, or determine that no such array exists. An array s of size n is lexicographically smaller than an array t of size n if s \\ne t and in the first position i where s and t differ, s_ i is less than t_ i. For example, s=[2, 3, 1, 8] is lexicographically smaller than $t=[2, 3, 4, 2], because they first differ at position 3, and s_3 = 1 is less than t_3 = 4$. Input The first line of the input contains two integers n and k (1\\le n, k\\le 2* 10^5) —the size of the array and the number of constraints, respectively. Each of the next k lines contains three integers i, j, and x (1\\le i, j \\le n, 0\\le x\\le 10^9), representing the constraint $a_ i+a_ j=x$. Output If there is no valid array a, print a single integer -1. Otherwise, print a line containing n non-negative integers —the lexicographically smallest possible a.",
+  "ProblemDescriptionHtml": "<p>There is a hidden array <span class=\"tex2jax_process\">$a$</span> of <span class=\"tex2jax_process\">$n$</span> non-negative integers. You aregiven <span class=\"tex2jax_process\">$k$</span> constraints onthis array, of the form <span class=\"tex2jax_process\">$a_ i +a_ j = x$</span>. Recover the lexicographically smallestpossible array <span class=\"tex2jax_process\">$a$</span>, ordetermine that no such array exists.</p><p>An array <span class=\"tex2jax_process\">$s$</span> of size<span class=\"tex2jax_process\">$n$</span> is lexicographicallysmaller than an array <span class=\"tex2jax_process\">$t$</span>of size <span class=\"tex2jax_process\">$n$</span> if<span class=\"tex2jax_process\">$s \\ne t$</span> and in the firstposition <span class=\"tex2jax_process\">$i$</span> where<span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$t$</span> differ, <span class=\"tex2jax_process\">$s_ i$</span> is less than <span class=\"tex2jax_process\">$t_ i$</span>. For example, <span class=\"tex2jax_process\">$s=[2, 3, 1, 8]$</span> is lexicographicallysmaller than <span class=\"tex2jax_process\">$t=[2, 3, 4,2]$</span>, because they first differ at position <span class=\"tex2jax_process\">$3$</span>, and <span class=\"tex2jax_process\">$s_3 = 1$</span> is less than <span class=\"tex2jax_process\">$t_3 = 4$</span>.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le n, k\\le 2\\cdot 10^5$</span>)&nbsp;—thesize of the array and the number of constraints,respectively.</p><p>Each of the next <span class=\"tex2jax_process\">$k$</span>lines contains three integers <span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$j$</span>, and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\le i, j \\le n$</span>, <span class=\"tex2jax_process\">$0\\le x\\le 10^9$</span>), representing theconstraint <span class=\"tex2jax_process\">$a_ i+a_j=x$</span>.</p><h2>Output</h2><p>If there is no valid array <span class=\"tex2jax_process\">$a$</span>, print a single integer<span class=\"tex2jax_process\">$-1$</span>. Otherwise, print aline containing <span class=\"tex2jax_process\">$n$</span>non-negative integers&nbsp;—the lexicographically smallestpossible <span class=\"tex2jax_process\">$a$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le n, k\\le 2\\cdot 10^5$</span>)&nbsp;—thesize of the array and the number of constraints,respectively.</p><p>Each of the next <span class=\"tex2jax_process\">$k$</span>lines contains three integers <span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$j$</span>, and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\le i, j \\le n$</span>, <span class=\"tex2jax_process\">$0\\le x\\le 10^9$</span>), representing theconstraint <span class=\"tex2jax_process\">$a_ i+a_j=x$</span>.</p>",
+    "text": "The first line of the input contains two integers n and k (1\\le n, k\\le 2* 10^5) —the size of the array and the number of constraints, respectively. Each of the next k lines contains three integers i, j, and x (1\\le i, j \\le n, 0\\le x\\le 10^9), representing the constraint $a_ i+a_ j=x$."
+  },
+  "OutputSection": {
+    "html": "<p>If there is no valid array <span class=\"tex2jax_process\">$a$</span>, print a single integer<span class=\"tex2jax_process\">$-1$</span>. Otherwise, print aline containing <span class=\"tex2jax_process\">$n$</span>non-negative integers&nbsp;—the lexicographically smallestpossible <span class=\"tex2jax_process\">$a$</span>.</p>",
+    "text": "If there is no valid array a, print a single integer -1. Otherwise, print a line containing n non-negative integers —the lexicographically smallest possible a."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2\n1 2 3\n3 4 2",
+      "output": "0 3 0 2"
+    },
+    {
+      "input": "8 1\n2 7 0",
+      "output": "0 0 0 0 0 0 0 0"
+    },
+    {
+      "input": "8 1\n3 3 7",
+      "output": "-1"
+    },
+    {
+      "input": "15 14\n1 6 6\n12 8 1\n4 9 5\n10 8 3\n6 15 5\n13 13 4\n6 1 6\n11 9 9\n7 10 9\n1 5 4\n1 6 6\n11 4 12\n7 12 7\n2 11 14",
+      "output": "1 6 0 4 3 5 6 0 1 3 8 1 2 0 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Joseph Durie"
+    ],
+    "source": "Rutgers Spring Contest",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.17",
+    "shortest": "1691",
+    "fullSolves": "8",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

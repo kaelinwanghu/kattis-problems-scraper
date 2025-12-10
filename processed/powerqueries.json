@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/powerqueries",
+  "ProblemTitle": "Power Queries",
+  "ProblemSlug": "powerqueries",
+  "ProblemDescription": "You are given a tree on n vertices, rooted at vertex 1. Each vertex initially has power 0. You must process q queries on this tree. Each query is of the form “add p power to vertex v”. Whenever a nonzero amount of power p is added to a vertex, p-1 power is added to each of its children, and this process continues recursively until p reaches zero. This diagram shows the result of one possible query on a tree: Print the power of each vertex after all queries. Input The first line of input contains two integers n and q (1\\le n \\le 2* 10^5, 1\\le q \\le 2* 10^5) —the number of vertices and the number of queries, respectively. The second line of input contains n-1 integers p_2, p_3, *s p_ n (1 \\le p_ i < i) —the parent vertices of vertices 2 through n. Each of the next q lines contains two integers v and p ($1 \\le v \\le n, 1\\le p \\le 10^9$) —the vertex to add power to, and the amount of power to add, respectively. Output Output a single line consisting of n integers —the powers of each vertex, in order, after completing all queries.",
+  "ProblemDescriptionHtml": "<p>You are given a tree on <span class=\"tex2jax_process\">$n$</span> vertices, rooted at vertex<span class=\"tex2jax_process\">$1$</span>. Each vertex initiallyhas power <span class=\"tex2jax_process\">$0$</span>. You mustprocess <span class=\"tex2jax_process\">$q$</span> queries onthis tree. Each query is of the form “add <span class=\"tex2jax_process\">$p$</span> power to vertex <span class=\"tex2jax_process\">$v$</span>”. Whenever a <b class=\"bfseries\">nonzero</b> amount of power <span class=\"tex2jax_process\">$p$</span> is added to a vertex, <span class=\"tex2jax_process\">$p-1$</span> power is added to each of itschildren, and this process continues recursively until<span class=\"tex2jax_process\">$p$</span> reaches zero. Thisdiagram shows the result of one possible query on a tree:</p><center><img src=\"/problems/powerqueries/file/statement/en/img-0001.png\" alt=\"\\includegraphics{samplequery.png}\" style=\"width:; height:\"></center><p>Print the power of each vertex after all queries.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 2\\cdot 10^5$</span>, <span class=\"tex2jax_process\">$1\\le q \\le 2\\cdot 10^5$</span>)&nbsp;—thenumber of vertices and the number of queries, respectively.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n-1$</span> integers <span class=\"tex2jax_process\">$p_2$</span>, <span class=\"tex2jax_process\">$p_3$</span>, <span class=\"tex2jax_process\">$\\cdots $</span> <span class=\"tex2jax_process\">$p_ n$</span> (<span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>)&nbsp;—the parentvertices of vertices <span class=\"tex2jax_process\">$2$</span>through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$q$</span>lines contains two integers <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le v \\le n$</span>, <span class=\"tex2jax_process\">$1\\le p \\le10^9$</span>)&nbsp;—the vertex to add power to, and the amountof power to add, respectively.</p><h2>Output</h2><p>Output a single line consisting of <span class=\"tex2jax_process\">$n$</span> integers&nbsp;—the powers of eachvertex, in order, after completing all queries.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 2\\cdot 10^5$</span>, <span class=\"tex2jax_process\">$1\\le q \\le 2\\cdot 10^5$</span>)&nbsp;—thenumber of vertices and the number of queries, respectively.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n-1$</span> integers <span class=\"tex2jax_process\">$p_2$</span>, <span class=\"tex2jax_process\">$p_3$</span>, <span class=\"tex2jax_process\">$\\cdots $</span> <span class=\"tex2jax_process\">$p_ n$</span> (<span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>)&nbsp;—the parentvertices of vertices <span class=\"tex2jax_process\">$2$</span>through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$q$</span>lines contains two integers <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le v \\le n$</span>, <span class=\"tex2jax_process\">$1\\le p \\le10^9$</span>)&nbsp;—the vertex to add power to, and the amountof power to add, respectively.</p>",
+    "text": "The first line of input contains two integers n and q (1\\le n \\le 2* 10^5, 1\\le q \\le 2* 10^5) —the number of vertices and the number of queries, respectively. The second line of input contains n-1 integers p_2, p_3, *s p_ n (1 \\le p_ i < i) —the parent vertices of vertices 2 through n. Each of the next q lines contains two integers v and p ($1 \\le v \\le n, 1\\le p \\le 10^9$) —the vertex to add power to, and the amount of power to add, respectively."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line consisting of <span class=\"tex2jax_process\">$n$</span> integers&nbsp;—the powers of eachvertex, in order, after completing all queries.</p>",
+    "text": "Output a single line consisting of n integers —the powers of each vertex, in order, after completing all queries."
+  },
+  "SampleIO": [
+    {
+      "input": "12 1\n1 1 2 3 3 3 6 6 8 8 11\n3 3",
+      "output": "0 0 3 0 2 2 2 1 1 0 0 0"
+    },
+    {
+      "input": "14 7\n1 1 1 1 3 4 4 5 6 6 6 8 8\n9 1\n1 10\n14 100\n8 4\n1 2\n4 2\n6 1",
+      "output": "12 10 10 12 10 9 9 13 9 7 7 7 10 110"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "256 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nick Belov"
+    ],
+    "source": "Rutgers Spring Contest",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.13",
+    "shortest": "1180",
+    "fullSolves": "15",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

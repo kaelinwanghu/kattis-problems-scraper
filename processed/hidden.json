@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/hidden",
+  "ProblemTitle": "Hidden Password",
+  "ProblemSlug": "hidden",
+  "ProblemDescription": "Insecure Inc. has decided to shift directions after a failed attempt at developing a new encryption standard. Their new effort is a password system used to hide a password inside another string of characters we denote as a message. However, it is important that the message has a certain property relative to the hidden password. Let us assume that we denote the characters of the password as c_1 c_2 \\ldots c_ P (although those characters need not be distinct). To be a valid message for the password, if you start from the beginning of the message and search for any character from the set $\\{ c_1, \\ldots , c_ P \\} , it must be that c_1$ is the first that you find. Subsequently, if you continue looking from that point of the message for any character from the set \\{ c_2, \\ldots , c_ P \\} , it must be that c_2 is the next that you find. Continuing in that manner, c_3 must be the next character from the set $\\{ c_3, \\ldots , c_ P\\} , and so on until reaching c_ P$. For example, if the password is ABC, then the string HAPPYBIRTHDAYCACEY is a valid message. Notice that A is the first of the set \\{ A, B, C\\} to appear in the message. (The initial H is not relevant.) Following the A that was found, the next occurrence from the set \\{ B, C\\} is B. Following the B that was found, the next occurrence from the set \\{ C$\\} $ is indeed C. (Note that the A in DAY is not relevant, since we are only looking for a C at this point, and the additional A and C in CACEY are not relevant, because we have already completed the password with the first C.) However, for the password ABC, the string TRAGICBIRTHDAYCACEY is not a valid message. While the A is the first of the set \\{ A, B, C\\} to appear in the string, the next occurrence from the set $\\{ B, C\\} $ is C rather than B. Also, the string HAPPYBIRTHDAY is not a valid message for the password ABC because the C never appears. As an example with duplicate letters in the password, consider the password SECRET. For this password, the string SOMECHORESARETOUGH is a valid message. In contrast, the string SOMECHEERSARETOUGH is not a valid message, because an extraneous E is found at the point when an R is first expected. Input The input consists of a single line containing two strings. The first string is the password, having length P, with 3 <= P <= 8. The second string has length S, with 10 <= S <= 40. Both strings will consist solely of uppercase letters. (That is, neither string can include whitespace, lowercase letters, digits, or other special characters.) Output Output a single line with the word PASS if the second string is a valid message for the password, or FAIL otherwise.",
+  "ProblemDescriptionHtml": "<p>Insecure Inc.&nbsp;has decided to shift directions after afailed attempt at developing a new encryption standard. Theirnew effort is a password system used to hide a password insideanother string of characters we denote as a <em>message</em>.However, it is important that the message has a certainproperty relative to the hidden password.</p><p>Let us assume that we denote the characters of the passwordas <span class=\"tex2jax_process\">$ c_1 c_2 \\ldots c_ P$</span>(although those characters need not be distinct). To be a validmessage for the password, if you start from the beginning ofthe message and search for any character from the set<span class=\"tex2jax_process\">$\\{ c_1, \\ldots , c_ P \\}$</span>, it must be that <span class=\"tex2jax_process\">$c_1$</span> is the first that you find.Subsequently, if you continue looking from that point of themessage for any character from the set <span class=\"tex2jax_process\">$\\{ c_2, \\ldots , c_ P \\} $</span>, it mustbe that <span class=\"tex2jax_process\">$c_2$</span> is the nextthat you find. Continuing in that manner, <span class=\"tex2jax_process\">$c_3$</span> must be the next character fromthe set <span class=\"tex2jax_process\">$\\{ c_3, \\ldots , c_ P\\}$</span>, and so on until reaching <span class=\"tex2jax_process\">$c_ P$</span>.</p><p>For example, if the password is <tt class=\"tt\">ABC</tt>,then the string <tt class=\"tt\">H<u><u><b class=\"bfseries\">A</b></u></u>PPY<u><u><b class=\"bfseries\">B</b></u></u>IRTHDAY<u><u><b class=\"bfseries\">C</b></u></u>ACEY</tt> is a valid message.</p><ul class=\"itemize\"><li><p>Notice that <tt class=\"tt\">A</tt> is the first of theset <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\{ $</span><tt class=\"tt\">A</tt>,<tt class=\"tt\">B</tt>, <tt class=\"tt\">C</tt><span class=\"tex2jax_process\">$\\} $</span></span> to appear in themessage. (The initial <tt class=\"tt\">H</tt> is notrelevant.)</p></li><li><p>Following the <tt class=\"tt\">A</tt> that was found, thenext occurrence from the set <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\{ $</span><tt class=\"tt\">B</tt>, <tt class=\"tt\">C</tt><span class=\"tex2jax_process\">$\\} $</span></span> is <tt class=\"tt\">B</tt>.</p></li><li><p>Following the <tt class=\"tt\">B</tt> that was found, thenext occurrence from the set <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\{ $</span><tt class=\"tt\">C</tt><span class=\"tex2jax_process\">$\\}$</span></span> is indeed <tt class=\"tt\">C</tt>.<br>(Note that the <tt class=\"tt\">A</tt> in <tt class=\"tt\">D<u><u>A</u></u>Y</tt> is not relevant, since we areonly looking for a <tt class=\"tt\">C</tt> at this point, andthe additional <tt class=\"tt\">A</tt> and <tt class=\"tt\">C</tt> in <tt class=\"tt\">C<u><u>AC</u></u>EY</tt> arenot relevant, because we have already completed thepassword with the first <tt class=\"tt\">C</tt>.)</p></li></ul><p>However, for the password <tt class=\"tt\">ABC</tt>, thestring <tt class=\"tt\">TR<u><u><b class=\"bfseries\">A</b></u></u>GI<u><u>C</u></u>BIRTHDAYCACEY</tt> isnot a valid message.</p><ul class=\"itemize\"><li><p>While the <tt class=\"tt\">A</tt> is the first of the set<span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\{ $</span><tt class=\"tt\">A</tt>,<tt class=\"tt\">B</tt>, <tt class=\"tt\">C</tt><span class=\"tex2jax_process\">$\\} $</span></span> to appear in thestring,<br>the next occurrence from the set <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\{$</span><tt class=\"tt\">B</tt>, <tt class=\"tt\">C</tt><span class=\"tex2jax_process\">$\\}$</span></span> is <tt class=\"tt\">C</tt> rather than<tt class=\"tt\">B</tt>.</p></li></ul><p>Also, the string <tt class=\"tt\">H<u><u><b class=\"bfseries\">A</b></u></u>PPY<u><u><b class=\"bfseries\">B</b></u></u>IRTHDAY</tt> is not a valid message forthe password <tt class=\"tt\">ABC</tt> because the <tt class=\"tt\">C</tt> never appears.</p><p>As an example with duplicate letters in the password,consider the password <tt class=\"tt\">SECRET</tt>. For thispassword, the string <tt class=\"tt\"><u><u><b class=\"bfseries\">S</b></u></u>OM<u><u><b class=\"bfseries\">E</b></u></u><u><u><b class=\"bfseries\">C</b></u></u>HO<u><u><b class=\"bfseries\">R</b></u></u><u><u><b class=\"bfseries\">E</b></u></u>SARE<u><u><b class=\"bfseries\">T</b></u></u>OUGH</tt> is a valid message. Incontrast, the string <tt class=\"tt\"><u><u><b class=\"bfseries\">S</b></u></u>OM<u><u><b class=\"bfseries\">E</b></u></u><u><u><b class=\"bfseries\">C</b></u></u>H<u><u>E</u></u>ERSARETOUGH</tt> is nota valid message, because an extraneous <tt class=\"tt\">E</tt> isfound at the point when an <tt class=\"tt\">R</tt> is firstexpected.</p><h2>Input</h2><p>The input consists of a single line containing two strings.The first string is the password, having length <span class=\"tex2jax_process\">$P$</span>, with <span class=\"tex2jax_process\">$3 \\leq P \\leq 8$</span>. The second stringhas length <span class=\"tex2jax_process\">$S$</span>, with<span class=\"tex2jax_process\">$10 \\leq S \\leq 40$</span>. Bothstrings will consist solely of uppercase letters. (That is,neither string can include whitespace, lowercase letters,digits, or other special characters.)</p><h2>Output</h2><p>Output a single line with the word <tt class=\"tt\">PASS</tt>if the second string is a valid message for the password, or<tt class=\"tt\">FAIL</tt> otherwise.</p><p><br></p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing two strings.The first string is the password, having length <span class=\"tex2jax_process\">$P$</span>, with <span class=\"tex2jax_process\">$3 \\leq P \\leq 8$</span>. The second stringhas length <span class=\"tex2jax_process\">$S$</span>, with<span class=\"tex2jax_process\">$10 \\leq S \\leq 40$</span>. Bothstrings will consist solely of uppercase letters. (That is,neither string can include whitespace, lowercase letters,digits, or other special characters.)</p>",
+    "text": "The input consists of a single line containing two strings. The first string is the password, having length P, with 3 <= P <= 8. The second string has length S, with 10 <= S <= 40. Both strings will consist solely of uppercase letters. (That is, neither string can include whitespace, lowercase letters, digits, or other special characters.)"
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with the word <tt class=\"tt\">PASS</tt>if the second string is a valid message for the password, or<tt class=\"tt\">FAIL</tt> otherwise.</p><p><br></p>",
+    "text": "Output a single line with the word PASS if the second string is a valid message for the password, or FAIL otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "ABC HAPPYBIRTHDAYCACEY",
+      "output": "PASS"
+    },
+    {
+      "input": "ABC TRAGICBIRTHDAYCACEY",
+      "output": "FAIL"
+    },
+    {
+      "input": "ABC HAPPYBIRTHDAY",
+      "output": "FAIL"
+    },
+    {
+      "input": "SECRET SOMECHORESARETOUGH",
+      "output": "PASS"
+    },
+    {
+      "input": "SECRET SOMECHEERSARETOUGH",
+      "output": "FAIL"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "James Feher"
+    ],
+    "source": "2015 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "82",
+    "fullSolves": "1900",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

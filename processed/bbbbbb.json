@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/bbbbbb",
+  "ProblemTitle": "BBBBBB",
+  "ProblemSlug": "bbbbbb",
+  "ProblemDescription": "Our favourite game developer Saskia has started on a new game, called BBBBBB! In this game, you’re Captain Biryan and have to save your crew. They have been scattered around in an alternate dimension named bbbbbb. The game consists of a number of puzzles in a 2D grid, where you are the @ symbol and have to get to the X. # represents immovable blocks, and ^ and v are deadly spikes. The player, playing Captain Biryan, can do one of three actions: Move one tile right (if the tile does not contain a #) Move one tile left (if the tile does not contain a #) Flip gravity: If gravity is pulling down, it is now pulling you up instead (and vice versa) Figure 1: Sample Input 1, and one of the ways to the X with the least number of gravity flips. The game logic is rather short and can be summarised by this pseudocode: gravity_direction = down while true: if player is at the location of the 'X': return WIN if player is at the location of a '^' or 'v': return DEAD if player does not touch the ground: player_y += 1 * gravity_direction continue (restart loop from the top) if player touches the ground: perform_next_player_action() Touching the ground is defined as being placed exactly one tile above or below a #, depending on which way gravity pulls. To ensure that there’s a good variety of puzzles in the game, Saskia wants to implement a shortest path algorithm that finds the minimum number of gravity flips needed to solve a puzzle. Input The first line consists of two integers W and H, representing the width and the height of the 2D grid to be parsed. Then follows H lines each consisting of a string of length W. Each string can only contain the characters ‘ ’, ‘#’, ‘v’, ‘^’, ‘@’ and ‘X’. Output Output the minimum number of gravity flips needed to solve the puzzle, along with the number of user actions needed. If there are multiple solutions with the same number of gravity flips, output the one with the least amount of user actions needed. If there is no valid path to the exit, output ‘impossible!’ (without the quotes). Limits $4 <= W, H <= 450$ The border of the map can only contain ‘#’, ‘v’ and ‘^’ tiles. The grid will only contain the characters‘ ’, ‘#’, ‘v’, ‘^’, @ and X, and there will be exactly one @ and one X symbol in the grid.",
+  "ProblemDescriptionHtml": "<p>Our favourite game developer Saskia has started on a newgame, called BBBBBB! In this game, you’re Captain Biryan andhave to save your crew. They have been scattered around in analternate dimension named bbbbbb.</p><p>The game consists of a number of puzzles in a 2D grid, whereyou are the <tt class=\"ttfamily\">@</tt> symbol and have to getto the <tt class=\"ttfamily\">X</tt>. <tt class=\"ttfamily\">#</tt>represents immovable blocks, and <tt>^</tt> and <tt class=\"ttfamily\">v</tt> are deadly spikes. The player, playingCaptain Biryan, can do one of three actions:</p><ul class=\"itemize\"><li><p>Move one tile right (if the tile does not contain a<tt class=\"ttfamily\">#</tt>)</p></li><li><p>Move one tile left (if the tile does not contain a<tt class=\"ttfamily\">#</tt>)</p></li><li><p>Flip gravity: If gravity is pulling down, it is nowpulling you up instead (and vice versa)</p></li></ul><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/bbbbbb/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.43\\textwidth ]{sample1}\" style=\"width:43.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample Input 1, and one of the ways tothe X with the least number of gravity flips.</div></center></div><p>The game logic is rather short and can be summarised by thispseudocode:</p><pre>gravity_direction = downwhile true:if player is at the location of the 'X':return WINif player is at the location of a '^' or 'v':return DEADif player does not touch the ground:player_y += 1 * gravity_directioncontinue (restart loop from the top)if player touches the ground:perform_next_player_action()</pre><p>Touching the ground is defined as being placed exactly onetile above or below a <tt class=\"ttfamily\">#</tt>, depending onwhich way gravity pulls.</p><p>To ensure that there’s a good variety of puzzles in thegame, Saskia wants to implement a shortest path algorithm thatfinds the minimum number of gravity flips needed to solve apuzzle.</p><h2>Input</h2><p>The first line consists of two integers <span class=\"tex2jax_process\">$W$</span> and <span class=\"tex2jax_process\">$H$</span>, representing the width and theheight of the 2D grid to be parsed.<br>Then follows <span class=\"tex2jax_process\">$H$</span> lineseach consisting of a string of length <span class=\"tex2jax_process\">$W$</span>. Each string can only contain thecharacters ‘ ’, ‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’, ‘<tt>^</tt>’, ‘<tt class=\"ttfamily\">@</tt>’and ‘<tt class=\"ttfamily\">X</tt>’.</p><h2>Output</h2><p>Output the minimum number of gravity flips needed to solvethe puzzle, along with the number of user actions needed. Ifthere are multiple solutions with the same number of gravityflips, output the one with the least amount of user actionsneeded.<br>If there is no valid path to the exit, output ‘<tt class=\"ttfamily\">impossible!</tt>’ (without the quotes).</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$4 \\leq W, H \\leq450$</span></p></li><li><p>The border of the map can only contain ‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’ and‘<tt>^</tt>’ tiles.</p></li><li><p>The grid will only contain the characters‘ ’,‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’, ‘<tt>^</tt>’, <tt class=\"ttfamily\">@</tt> and <tt class=\"ttfamily\">X</tt>, andthere will be exactly one <tt class=\"ttfamily\">@</tt> andone <tt class=\"ttfamily\">X</tt> symbol in the grid.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line consists of two integers <span class=\"tex2jax_process\">$W$</span> and <span class=\"tex2jax_process\">$H$</span>, representing the width and theheight of the 2D grid to be parsed.<br>Then follows <span class=\"tex2jax_process\">$H$</span> lineseach consisting of a string of length <span class=\"tex2jax_process\">$W$</span>. Each string can only contain thecharacters ‘ ’, ‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’, ‘<tt>^</tt>’, ‘<tt class=\"ttfamily\">@</tt>’and ‘<tt class=\"ttfamily\">X</tt>’.</p>",
+    "text": "The first line consists of two integers W and H, representing the width and the height of the 2D grid to be parsed. Then follows H lines each consisting of a string of length W. Each string can only contain the characters ‘ ’, ‘#’, ‘v’, ‘^’, ‘@’ and ‘X’."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of gravity flips needed to solvethe puzzle, along with the number of user actions needed. Ifthere are multiple solutions with the same number of gravityflips, output the one with the least amount of user actionsneeded.<br>If there is no valid path to the exit, output ‘<tt class=\"ttfamily\">impossible!</tt>’ (without the quotes).</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$4 \\leq W, H \\leq450$</span></p></li><li><p>The border of the map can only contain ‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’ and‘<tt>^</tt>’ tiles.</p></li><li><p>The grid will only contain the characters‘ ’,‘<tt class=\"ttfamily\">#</tt>’, ‘<tt class=\"ttfamily\">v</tt>’, ‘<tt>^</tt>’, <tt class=\"ttfamily\">@</tt> and <tt class=\"ttfamily\">X</tt>, andthere will be exactly one <tt class=\"ttfamily\">@</tt> andone <tt class=\"ttfamily\">X</tt> symbol in the grid.</p></li></ul>",
+    "text": "Output the minimum number of gravity flips needed to solve the puzzle, along with the number of user actions needed. If there are multiple solutions with the same number of gravity flips, output the one with the least amount of user actions needed. If there is no valid path to the exit, output ‘impossible!’ (without the quotes). Limits $4 <= W, H <= 450$ The border of the map can only contain ‘#’, ‘v’ and ‘^’ tiles. The grid will only contain the characters‘ ’, ‘#’, ‘v’, ‘^’, @ and X, and there will be exactly one @ and one X symbol in the grid."
+  },
+  "SampleIO": [
+    {
+      "input": "11 6\n#####vv####\n#     #   #\n#         #\n# #####v  #\n#   @    X#\n######^^###",
+      "output": "4 15"
+    },
+    {
+      "input": "10 4\n#^^^^^^^^#\n#        #\n#@      X#\n##vvvvvv##",
+      "output": "impossible!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "991",
+    "fullSolves": "8",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

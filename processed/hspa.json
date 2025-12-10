@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/hspa",
+  "ProblemTitle": "Hopeful Sleep Prevention Analysis",
+  "ProblemSlug": "hspa",
+  "ProblemDescription": "Pixabay, cc0 When it comes to data it’s obvious that the faster the connection, the happier the customer. The speed of 4G or LTE network is dependent on how many people are connected to a mast which makes it so that after a certain point surfing becomes slow. So slow that you might even fall asleep. One of the benifits of 5G would be that the capacity of connected users could increase enormously but until then Ericsson would like to know how many users can be connected without everyone falling asleep. Let us assume that every user puts the same burden on the network one \\delta each and that every mast is indexed between 1 and k. Each mast has a certain capacity of number of \\delta that can go through the mast before everyone falls asleep. Additionally some masts are connected to the backbone network. The backbone network has an infinitely large capacity compared to the network masts and is indexed as mast 0. When a user connects to a mast the information must go all the way to the backbone network for the user to be served. Also, since speed is important the users are guaranteed to be able to connect to at most the three closest masts to minimize the distance the signal must travel through the air. Ericsson would now like you, given the masts connections between eachother and their capacity in \\delta , to assess how many users can be connected to the network simultaneously without falling asleep. Input The first row contains two numbers n and k, the number of users and the number of network masts. The following k rows, one for each mast not including the backbone network, contains the integers c_i and m_i representing the capacity for the mast and the number of masts that mast i is connected to. Directly after follows m_i numbers on the same row, the indexes of the connected masts. Then follows another k rows with a integer p_i, the number of users that are in range and p_i numbers representing the users index 1 to n. $1 <= n <= 5000,\\quad 2 <= k <= 100$ $1 <= c_i <= 5000,\\quad 1 <= m_i < k$ Output Output is a number, the maximum number of users that can be connected simoultaneously without falling asleep.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/hspa/file/statement/en/img-0001.jpg\" alt=\"/problems/hspa/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Pixabay, cc0</div></div>When it comes to data it’s obvious that the faster theconnection, the happier the customer. The speed of 4G or LTEnetwork is dependent on how many people are connected to a mastwhich makes it so that after a certain point surfing becomesslow. So slow that you might even fall asleep. One of thebenifits of 5G would be that the capacity of connected userscould increase enormously but until then Ericsson would like toknow how many users can be connected without everyone fallingasleep.<p>Let us assume that every user puts the same burden on thenetwork one <span class=\"tex2jax_process\">$\\delta $</span> eachand that every mast is indexed between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$k$</span>. Each mast has a certain capacityof number of <span class=\"tex2jax_process\">$\\delta $</span>that can go through the mast before<br>everyone falls asleep. Additionally some masts are<br>connected to the backbone network. The backbone<br>network has an infinitely large capacity compared to thenetwork masts and is indexed as mast <span class=\"tex2jax_process\">$0$</span>. When a user connects to a mastthe information must go all the way to the backbone network forthe user to be served. Also, since speed is important the usersare guaranteed to be able to connect to at most the threeclosest masts to minimize the distance the signal must travelthrough the air.</p><p>Ericsson would now like you, given the masts connectionsbetween eachother and their capacity in <span class=\"tex2jax_process\">$\\delta $</span>, to assess how many userscan be connected to the network simultaneously without fallingasleep.</p><h2>Input</h2><p>The first row contains two numbers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span>, the number of users and thenumber of network masts. The following <span class=\"tex2jax_process\">$k$</span> rows, one for each mast notincluding the backbone network, contains the integers<span class=\"tex2jax_process\">$c_i$</span> and <span class=\"tex2jax_process\">$m_i$</span> representing the capacity forthe mast and the number of masts that mast <span class=\"tex2jax_process\">$i$</span> is connected to. Directly afterfollows <span class=\"tex2jax_process\">$m_i$</span> numbers onthe same row, the indexes of the connected masts. Then followsanother <span class=\"tex2jax_process\">$k$</span> rows with ainteger <span class=\"tex2jax_process\">$p_i$</span>, the numberof users that are in range and <span class=\"tex2jax_process\">$p_i$</span>&nbsp;numbers representing theusers index <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>.</p><p><span class=\"tex2jax_process\">$1 \\leq n \\leq 5000,\\quad 2\\leq k \\leq 100$</span><br><span class=\"tex2jax_process\">$1 \\leq c_i \\leq 5000,\\quad 1\\leq m_i &lt; k$</span></p><h2>Output</h2><p>Output is a number, the maximum number of users that can beconnected simoultaneously without falling asleep.</p>",
+  "InputSection": {
+    "html": "<p>The first row contains two numbers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span>, the number of users and thenumber of network masts. The following <span class=\"tex2jax_process\">$k$</span> rows, one for each mast notincluding the backbone network, contains the integers<span class=\"tex2jax_process\">$c_i$</span> and <span class=\"tex2jax_process\">$m_i$</span> representing the capacity forthe mast and the number of masts that mast <span class=\"tex2jax_process\">$i$</span> is connected to. Directly afterfollows <span class=\"tex2jax_process\">$m_i$</span> numbers onthe same row, the indexes of the connected masts. Then followsanother <span class=\"tex2jax_process\">$k$</span> rows with ainteger <span class=\"tex2jax_process\">$p_i$</span>, the numberof users that are in range and <span class=\"tex2jax_process\">$p_i$</span>&nbsp;numbers representing theusers index <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>.</p><p><span class=\"tex2jax_process\">$1 \\leq n \\leq 5000,\\quad 2\\leq k \\leq 100$</span><br><span class=\"tex2jax_process\">$1 \\leq c_i \\leq 5000,\\quad 1\\leq m_i &lt; k$</span></p>",
+    "text": "The first row contains two numbers n and k, the number of users and the number of network masts. The following k rows, one for each mast not including the backbone network, contains the integers c_i and m_i representing the capacity for the mast and the number of masts that mast i is connected to. Directly after follows m_i numbers on the same row, the indexes of the connected masts. Then follows another k rows with a integer p_i, the number of users that are in range and p_i numbers representing the users index 1 to n. $1 <= n <= 5000,\\quad 2 <= k <= 100$ $1 <= c_i <= 5000,\\quad 1 <= m_i < k$"
+  },
+  "OutputSection": {
+    "html": "<p>Output is a number, the maximum number of users that can beconnected simoultaneously without falling asleep.</p>",
+    "text": "Output is a number, the maximum number of users that can be connected simoultaneously without falling asleep."
+  },
+  "SampleIO": [
+    {
+      "input": "10 4\n3 1 0\n5 1 3\n7 3 0 2 4\n5 1 3\n1 6\n5 5 7 3 10 2\n4 3 8 5 4\n6 9 10 2 3 1 6",
+      "output": "8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Victor Sellstedt"
+    ],
+    "source": "Ericsson Programming Challenge 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "2002",
+    "fullSolves": "4",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "sv",
+        "name": "Svenska"
+      }
+    ]
+  }
+}

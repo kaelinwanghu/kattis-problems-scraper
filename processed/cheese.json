@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/cheese",
+  "ProblemTitle": "Cutting Cheese",
+  "ProblemSlug": "cheese",
+  "ProblemDescription": "Picture by Jon Sullivan via Wikimedia Commons Of course you have all heard of the International Cheese Processing Company. Their machine for cutting a piece of cheese into slices of exactly the same thickness is a classic. Recently they produced a machine able to cut a spherical cheese (such as Edam) into slices – no, not all of the same thickness, but all of the same weight! But new challenges lie ahead: cutting Swiss cheese. Swiss cheese such as Emmentaler has holes in it, and the holes may have different sizes. A slice with holes contains less cheese and has a lower weight than a slice without holes. So here is the challenge: cut a cheese with holes in it into slices of equal weight. By smart sonar techniques (the same techniques used to scan unborn babies and oil fields), it is possible to locate the holes in the cheese up to micrometer precision. For the present problem you may assume that the holes are perfect spheres. Each uncut block has size $100 * 100 * 100$ where each dimension is measured in millimeters. Your task is to cut it into s slices of equal weight. The slices will be 100 mm wide and 100 mm high, and your job is to determine the thickness of each slice. Input The first line of the input contains two integers n and s, where 0 <= n <= 10\\, 000 is the number of holes in the cheese, and $1 \\le s \\le 100$ is the number of slices to cut. The next n lines each contain four positive integers r, x, y, and z that describe a hole, where r is the radius and x, y, and z are the coordinates of the center, all in micrometers. The cheese block occupies the points (x,y,z) where 0 \\le x,y,z \\le 100\\, 000, except for the points that are part of some hole. The cuts are made perpendicular to the z axis. You may assume that holes do not overlap but may touch, and that the holes are fully contained in the cheese but may touch its boundary. Output Display the s slice thicknesses in millimeters, starting from the end of the cheese with z=0. Your output should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/cheese/file/statement/en/img-0001.jpg\" alt=\"/problems/cheese/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture by Jon Sullivan via Wikimedia Commons</div></div>Of course you have all heard of the International CheeseProcessing Company. Their machine for cutting a piece of cheeseinto slices of exactly the same thickness is a classic.Recently they produced a machine able to cut a spherical cheese(such as Edam) into slices – no, not all of the same thickness,but all of the same weight! But new challenges lie ahead:cutting Swiss cheese.<p>Swiss cheese such as Emmentaler has holes in it, and theholes may have different sizes. A slice with holes containsless cheese and has a lower weight than a slice without holes.So here is the challenge: cut a cheese with holes in it intoslices of equal weight.</p><p>By smart sonar techniques (the same techniques used to scanunborn babies and oil fields), it is possible to locate theholes in the cheese up to micrometer precision. For the presentproblem you may assume that the holes are perfect spheres.</p><p>Each uncut block has size <span class=\"tex2jax_process\">$100\\times 100 \\times 100$</span> where each dimension is measuredin millimeters. Your task is to cut it into <span class=\"tex2jax_process\">$s$</span> slices of equal weight. The sliceswill be <span class=\"tex2jax_process\">$100$</span>&nbsp;mm wideand <span class=\"tex2jax_process\">$100$</span>&nbsp;mm high,and your job is to determine the thickness of each slice.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$s$</span>, where <span class=\"tex2jax_process\">$0 \\leq n \\leq 10\\, 000$</span> is the numberof holes in the cheese, and <span class=\"tex2jax_process\">$1\\le s \\le 100$</span> is the number of slices to cut. The next<span class=\"tex2jax_process\">$n$</span> lines each containfour positive integers <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> that describe a hole, where<span class=\"tex2jax_process\">$r$</span> is the radius and<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> are the coordinates of the center,all in micrometers.</p><p>The cheese block occupies the points <span class=\"tex2jax_process\">$(x,y,z)$</span> where <span class=\"tex2jax_process\">$0 \\le x,y,z \\le 100\\, 000$</span>, exceptfor the points that are part of some hole. The cuts are madeperpendicular to the <span class=\"tex2jax_process\">$z$</span>axis.</p><p>You may assume that holes do not overlap but may touch, andthat the holes are fully contained in the cheese but may touchits boundary.</p><h2>Output</h2><p>Display the <span class=\"tex2jax_process\">$s$</span> slicethicknesses in millimeters, starting from the end of the cheesewith <span class=\"tex2jax_process\">$z=0$</span>. Your outputshould have an absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$s$</span>, where <span class=\"tex2jax_process\">$0 \\leq n \\leq 10\\, 000$</span> is the numberof holes in the cheese, and <span class=\"tex2jax_process\">$1\\le s \\le 100$</span> is the number of slices to cut. The next<span class=\"tex2jax_process\">$n$</span> lines each containfour positive integers <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> that describe a hole, where<span class=\"tex2jax_process\">$r$</span> is the radius and<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$z$</span> are the coordinates of the center,all in micrometers.</p><p>The cheese block occupies the points <span class=\"tex2jax_process\">$(x,y,z)$</span> where <span class=\"tex2jax_process\">$0 \\le x,y,z \\le 100\\, 000$</span>, exceptfor the points that are part of some hole. The cuts are madeperpendicular to the <span class=\"tex2jax_process\">$z$</span>axis.</p><p>You may assume that holes do not overlap but may touch, andthat the holes are fully contained in the cheese but may touchits boundary.</p>",
+    "text": "The first line of the input contains two integers n and s, where 0 <= n <= 10\\, 000 is the number of holes in the cheese, and $1 \\le s \\le 100$ is the number of slices to cut. The next n lines each contain four positive integers r, x, y, and z that describe a hole, where r is the radius and x, y, and z are the coordinates of the center, all in micrometers. The cheese block occupies the points (x,y,z) where 0 \\le x,y,z \\le 100\\, 000, except for the points that are part of some hole. The cuts are made perpendicular to the z axis. You may assume that holes do not overlap but may touch, and that the holes are fully contained in the cheese but may touch its boundary."
+  },
+  "OutputSection": {
+    "html": "<p>Display the <span class=\"tex2jax_process\">$s$</span> slicethicknesses in millimeters, starting from the end of the cheesewith <span class=\"tex2jax_process\">$z=0$</span>. Your outputshould have an absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Display the s slice thicknesses in millimeters, starting from the end of the cheese with z=0. Your output should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "0 4",
+      "output": "25.000000000\n25.000000000\n25.000000000\n25.000000000"
+    },
+    {
+      "input": "2 5\n10000 10000 20000 20000\n40000 40000 50000 60000",
+      "output": "14.611103142\n16.269801734\n24.092457788\n27.002992272\n18.023645064"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2015",
+    "fastest": "0.00",
+    "shortest": "510",
+    "fullSolves": "450",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "497"
+    ]
+  }
+}

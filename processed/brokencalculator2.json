@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/brokencalculator2",
+  "ProblemTitle": "Broken Calculator",
+  "ProblemSlug": "brokencalculator2",
+  "ProblemDescription": "You have a calculator, but unfortunately, it is broken. The (broken) calculator can maintain a variable v, which is initially 0. There are only three things that it can do correctly (and, even then, it takes quite a bit of time): You can increment v; in other words, v \\gets v + 1. This operation takes A seconds. You can double the value of v; in other words, v \\gets v + v. This operation takes B seconds. You can reset the value of v to 0; in other words, v \\gets 0. This operation takes C seconds. There is an urban legend that says that if you perform a magic ritual, you can fix the calculator. The ritual can be described as a list of n integers $x_1, x_2, \\ldots , x_ n$. It is triggered by having the calculator perform a sequence of operations, such that at some point in time while performing the operations, the value of v is equal to x_ i for all 1 <= i <= n. For example, if $x = \\{ 1, 2, 3, 4, 6\\} $, then the following sequence of operations will trigger the ritual: Increment v, so now v = 1. We have v = x_1. Double v, so now v = 2. We have v = x_2. Double v, so now v = 4. We have v = x_4. Reset v, so now v = 0. Increment v, so now v = 1. Increment v, so now v = 2. Increment v, so now v = 3. We have v = x_3. Double v, so now v = 6. We have v = x_5. You know that the urban legend is (probably) not true, but it is quite an interesting problem to solve by itself. As an avid problem solver, you decided to find out the minimum time required to perform this ritual. Unfortunately, n is very large, thus you decided to code a program that solves this problem for you! Input The first line of input contains one integer n, the number of integers in the ritual ($1 <= n <= 400$). The second line of input contains three integers A, B, and C, the time taken to perform the three operations, respectively (1 <= A, B, C <= 10^{12}). The third line of input contains n integers x_1, x_2, \\ldots , x_ n, the integers in the ritual ($1 <= x_1 < x_2 < *s < x_ n <= 10^{18}$). Output Output a single integer denoting the minimum total time taken.",
+  "ProblemDescriptionHtml": "<p>You have a calculator, but unfortunately, it is broken. The(broken) calculator can maintain a variable <span class=\"tex2jax_process\">$v$</span>, which is initially <span class=\"tex2jax_process\">$0$</span>. There are only three things thatit can do correctly (and, even then, it takes quite a bit oftime):</p><ul class=\"itemize\"><li><p>You can increment <span class=\"tex2jax_process\">$v$</span>; in other words, <span class=\"tex2jax_process\">$v \\gets v + 1$</span>. This operationtakes <span class=\"tex2jax_process\">$A$</span> seconds.</p></li><li><p>You can double the value of <span class=\"tex2jax_process\">$v$</span>; in other words, <span class=\"tex2jax_process\">$v \\gets v + v$</span>. This operationtakes <span class=\"tex2jax_process\">$B$</span> seconds.</p></li><li><p>You can reset the value of <span class=\"tex2jax_process\">$v$</span> to <span class=\"tex2jax_process\">$0$</span>; in other words, <span class=\"tex2jax_process\">$v \\gets 0$</span>. This operation takes<span class=\"tex2jax_process\">$C$</span> seconds.</p></li></ul><p>There is an urban legend that says that if you perform amagic ritual, you can fix the calculator. The ritual can bedescribed as a list of <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_n$</span>. It is triggered by having the calculator perform asequence of operations, such that at some point in time whileperforming the operations, the value of <span class=\"tex2jax_process\">$v$</span> is equal to <span class=\"tex2jax_process\">$x_ i$</span> for all <span class=\"tex2jax_process\">$1 \\leq i \\leq n$</span>.</p><p>For example, if <span class=\"tex2jax_process\">$x = \\{ 1, 2,3, 4, 6\\} $</span>, then the following sequence of operationswill trigger the ritual:</p><ul class=\"itemize\"><li><p>Increment <span class=\"tex2jax_process\">$v$</span>, sonow <span class=\"tex2jax_process\">$v = 1$</span>. We have<span class=\"tex2jax_process\">$v = x_1$</span>.</p></li><li><p>Double <span class=\"tex2jax_process\">$v$</span>, so now<span class=\"tex2jax_process\">$v = 2$</span>. We have<span class=\"tex2jax_process\">$v = x_2$</span>.</p></li><li><p>Double <span class=\"tex2jax_process\">$v$</span>, so now<span class=\"tex2jax_process\">$v = 4$</span>. We have<span class=\"tex2jax_process\">$v = x_4$</span>.</p></li><li><p>Reset <span class=\"tex2jax_process\">$v$</span>, so now<span class=\"tex2jax_process\">$v = 0$</span>.</p></li><li><p>Increment <span class=\"tex2jax_process\">$v$</span>, sonow <span class=\"tex2jax_process\">$v = 1$</span>.</p></li><li><p>Increment <span class=\"tex2jax_process\">$v$</span>, sonow <span class=\"tex2jax_process\">$v = 2$</span>.</p></li><li><p>Increment <span class=\"tex2jax_process\">$v$</span>, sonow <span class=\"tex2jax_process\">$v = 3$</span>. We have<span class=\"tex2jax_process\">$v = x_3$</span>.</p></li><li><p>Double <span class=\"tex2jax_process\">$v$</span>, so now<span class=\"tex2jax_process\">$v = 6$</span>. We have<span class=\"tex2jax_process\">$v = x_5$</span>.</p></li></ul><p>You know that the urban legend is (probably) not true, butit is quite an interesting problem to solve by itself. As anavid problem solver, you decided to find out the minimum timerequired to perform this ritual.</p><p>Unfortunately, <span class=\"tex2jax_process\">$n$</span> isvery large, thus you decided to code a program that solves thisproblem for you!</p><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span>, the number of integers in theritual (<span class=\"tex2jax_process\">$1 \\leq n \\leq400$</span>).</p><p>The second line of input contains three integers<span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$C$</span>, the time taken to perform thethree operations, respectively (<span class=\"tex2jax_process\">$1 \\leq A, B, C \\leq 10^{12}$</span>).</p><p>The third line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span>, theintegers in the ritual (<span class=\"tex2jax_process\">$1 \\leqx_1 &lt; x_2 &lt; \\cdots &lt; x_ n \\leq 10^{18}$</span>).</p><h2>Output</h2><p>Output a single integer denoting the minimum total timetaken.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span>, the number of integers in theritual (<span class=\"tex2jax_process\">$1 \\leq n \\leq400$</span>).</p><p>The second line of input contains three integers<span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$C$</span>, the time taken to perform thethree operations, respectively (<span class=\"tex2jax_process\">$1 \\leq A, B, C \\leq 10^{12}$</span>).</p><p>The third line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x_1, x_2, \\ldots , x_ n$</span>, theintegers in the ritual (<span class=\"tex2jax_process\">$1 \\leqx_1 &lt; x_2 &lt; \\cdots &lt; x_ n \\leq 10^{18}$</span>).</p>",
+    "text": "The first line of input contains one integer n, the number of integers in the ritual ($1 <= n <= 400$). The second line of input contains three integers A, B, and C, the time taken to perform the three operations, respectively (1 <= A, B, C <= 10^{12}). The third line of input contains n integers x_1, x_2, \\ldots , x_ n, the integers in the ritual ($1 <= x_1 < x_2 < *s < x_ n <= 10^{18}$)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer denoting the minimum total timetaken.</p>",
+    "text": "Output a single integer denoting the minimum total time taken."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n10 1 999999999999\n4 5 6 7",
+      "output": "42"
+    },
+    {
+      "input": "5\n3 1 1\n1 2 3 4 6",
+      "output": "14"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "1273",
+    "fullSolves": "13",
+    "ratio": "43%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

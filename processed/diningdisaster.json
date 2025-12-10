@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/diningdisaster",
+  "ProblemTitle": "Dining Disaster",
+  "ProblemSlug": "diningdisaster",
+  "ProblemDescription": "The Noxus and Piltover representatives are holding a meeting to discuss their policy towards the undercity. They gather in a room, where there is a long table pointing from west to east with N seats on either side. The representatives are trying to sit down to discuss, but no representative wants to sit next to or across from another and make the situation awkward. Note that sitting diagonally across from another representative is permitted. K representatives are already sitting down at specified seats. Find a way to fit as many additional representatives at the table without making it awkward. Input The first line contains two space-separated integers, $N (1 \\le N \\le 2 * 10^5) and K (0 \\le K \\le 2N)$. The next K lines specify the position of one of the already seated representatives in the form a_i b_i: a_i is either 1 or 2, for whether the representative is on the north or south side of the table, respectively. b_i (1 \\le b_i \\le N) denotes the seat number of the representative, where 1 denotes the westmost seat and N denotes the eastmost seat. It is guaranteed that no two of the existing K representatives are next to or across from one another. Output The first line consists of a single integer M, representing the maximum number of representatives that can be seated at the table (including the representatives given in the input). Line 2 contains N characters, where the i-th character is X if the i-th seat on the north side is occupied, and . otherwise. Line 3 contains N characters, where the i-th character is X if the i-th seat on the south side is occupied, and . otherwise. If there are multiple possible seating arrangements which achieve the maximum, you may output any arrangement.",
+  "ProblemDescriptionHtml": "<p>The Noxus and Piltover representatives are holding a meetingto discuss their policy towards the undercity. They gather in aroom, where there is a long table pointing from west to eastwith <span class=\"tex2jax_process\">$N$</span> seats on eitherside. The representatives are trying to sit down to discuss,but no representative wants to sit next to or across fromanother and make the situation awkward. Note that sittingdiagonally across from another representative is permitted.<span class=\"tex2jax_process\">$K$</span> representatives arealready sitting down at specified seats. Find a way to fit asmany additional representatives at the table without making itawkward.</p><h2>Input</h2><p>The first line contains two space-separated integers,<span class=\"tex2jax_process\">$N (1 \\le N \\le 2 \\cdot10^5)$</span> and <span class=\"tex2jax_process\">$K (0 \\le K \\le2N)$</span>.<br>The next <span class=\"tex2jax_process\">$K$</span> lines specifythe position of one of the already seated representatives inthe form <span class=\"tex2jax_process\">$a_i$</span><span class=\"tex2jax_process\">$b_i$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$a_i$</span> is either<span class=\"tex2jax_process\">$1$</span> or <span class=\"tex2jax_process\">$2$</span>, for whether therepresentative is on the north or south side of the table,respectively.</p></li><li><p><span class=\"tex2jax_process\">$b_i$</span> <span class=\"tex2jax_process\">$(1 \\le b_i \\le N)$</span> denotes theseat number of the representative, where <span class=\"tex2jax_process\">$1$</span> denotes the westmost seat and<span class=\"tex2jax_process\">$N$</span> denotes theeastmost seat.</p></li></ul><p>It is guaranteed that no two of the existing <span class=\"tex2jax_process\">$K$</span> representatives are next to oracross from one another.</p><h2>Output</h2><p>The first line consists of a single integer <span class=\"tex2jax_process\">$M$</span>, representing the maximum numberof representatives that can be seated at the table (includingthe representatives given in the input).<br>Line <span class=\"tex2jax_process\">$2$</span> contains<span class=\"tex2jax_process\">$N$</span> characters, where the<span class=\"tex2jax_process\">$i$</span>-th character is<tt class=\"ttfamily\">X</tt> if the <span class=\"tex2jax_process\">$i$</span>-th seat on the <i class=\"itshape\">north</i> side is occupied, and <tt class=\"ttfamily\">.</tt> otherwise.<br>Line <span class=\"tex2jax_process\">$3$</span> contains<span class=\"tex2jax_process\">$N$</span> characters, where the<span class=\"tex2jax_process\">$i$</span>-th character is<tt class=\"ttfamily\">X</tt> if the <span class=\"tex2jax_process\">$i$</span>-th seat on the <i class=\"itshape\">south</i> side is occupied, and <tt class=\"ttfamily\">.</tt> otherwise.<br>If there are multiple possible seating arrangements whichachieve the maximum, you may output any arrangement.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two space-separated integers,<span class=\"tex2jax_process\">$N (1 \\le N \\le 2 \\cdot10^5)$</span> and <span class=\"tex2jax_process\">$K (0 \\le K \\le2N)$</span>.<br>The next <span class=\"tex2jax_process\">$K$</span> lines specifythe position of one of the already seated representatives inthe form <span class=\"tex2jax_process\">$a_i$</span><span class=\"tex2jax_process\">$b_i$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$a_i$</span> is either<span class=\"tex2jax_process\">$1$</span> or <span class=\"tex2jax_process\">$2$</span>, for whether therepresentative is on the north or south side of the table,respectively.</p></li><li><p><span class=\"tex2jax_process\">$b_i$</span> <span class=\"tex2jax_process\">$(1 \\le b_i \\le N)$</span> denotes theseat number of the representative, where <span class=\"tex2jax_process\">$1$</span> denotes the westmost seat and<span class=\"tex2jax_process\">$N$</span> denotes theeastmost seat.</p></li></ul><p>It is guaranteed that no two of the existing <span class=\"tex2jax_process\">$K$</span> representatives are next to oracross from one another.</p>",
+    "text": "The first line contains two space-separated integers, $N (1 \\le N \\le 2 * 10^5) and K (0 \\le K \\le 2N)$. The next K lines specify the position of one of the already seated representatives in the form a_i b_i: a_i is either 1 or 2, for whether the representative is on the north or south side of the table, respectively. b_i (1 \\le b_i \\le N) denotes the seat number of the representative, where 1 denotes the westmost seat and N denotes the eastmost seat. It is guaranteed that no two of the existing K representatives are next to or across from one another."
+  },
+  "OutputSection": {
+    "html": "<p>The first line consists of a single integer <span class=\"tex2jax_process\">$M$</span>, representing the maximum numberof representatives that can be seated at the table (includingthe representatives given in the input).<br>Line <span class=\"tex2jax_process\">$2$</span> contains<span class=\"tex2jax_process\">$N$</span> characters, where the<span class=\"tex2jax_process\">$i$</span>-th character is<tt class=\"ttfamily\">X</tt> if the <span class=\"tex2jax_process\">$i$</span>-th seat on the <i class=\"itshape\">north</i> side is occupied, and <tt class=\"ttfamily\">.</tt> otherwise.<br>Line <span class=\"tex2jax_process\">$3$</span> contains<span class=\"tex2jax_process\">$N$</span> characters, where the<span class=\"tex2jax_process\">$i$</span>-th character is<tt class=\"ttfamily\">X</tt> if the <span class=\"tex2jax_process\">$i$</span>-th seat on the <i class=\"itshape\">south</i> side is occupied, and <tt class=\"ttfamily\">.</tt> otherwise.<br>If there are multiple possible seating arrangements whichachieve the maximum, you may output any arrangement.</p>",
+    "text": "The first line consists of a single integer M, representing the maximum number of representatives that can be seated at the table (including the representatives given in the input). Line 2 contains N characters, where the i-th character is X if the i-th seat on the north side is occupied, and . otherwise. Line 3 contains N characters, where the i-th character is X if the i-th seat on the south side is occupied, and . otherwise. If there are multiple possible seating arrangements which achieve the maximum, you may output any arrangement."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n1 1\n2 3\n1 5",
+      "output": "3\nX...X\n..X.."
+    },
+    {
+      "input": "10 3\n2 1\n1 5\n2 7",
+      "output": "8\n.X..X..X.X\nX.X...X.X."
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Surya Subbarao"
+    ],
+    "source": "CodeSprint LA 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "556",
+    "fullSolves": "18",
+    "ratio": "49%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

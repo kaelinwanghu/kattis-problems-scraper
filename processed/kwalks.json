@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kwalks",
+  "ProblemTitle": "K-Walks",
+  "ProblemSlug": "kwalks",
+  "ProblemDescription": "It is the final team contest. After some persuasion from his fellow problem setters, Lord Pooty decided to make an easy problem. Today, he was thinking about shortest path problems. It is a classic problem with many variants. Today, he decided to ask you on one interesting variant (in set-theoretic notation!!). Consider finite sets S_1 and $S_2 \\subseteq \\{ s \\subseteq S_1: |s| = 2\\} , K \\in \\mathbb {N}, f \\in {\\mathbb {N}}^{S_2}$. Define:\\begin{align*} T\\colon S_1 * S_1 \\to & \\mathcal{P}(\\mathbb {Z}_{>= 0}) \\\\ (i,j) \\mapsto & \\{ x \\in \\mathbb {Z}_{>= 0}\\colon (\\exists B \\in S_2^{< \\omega }) [ (\\exists A \\in S_1^{|B| + 1})[(B_ k = \\{ A_{k}, A_{k+1}\\} \\forall k \\in \\mathbb {N}, k <= |B|) \\\\ & \\land (A_1 = i) \\land (A_{|B|+1} = j)] \\land (\\sum _{b \\in B}f(b) = x)] \\land (K|x)\\} \\\\ H\\colon \\mathcal{P} (\\mathbb {Z}_{>= 0})\\to & \\mathbb {Z}_{>= -1} \\\\ X \\mapsto & \\left\\{ \\begin{array}{ll} \\min (X) & \\mbox{if } X != \\emptyset \\\\ -1 & \\mbox{if }X = \\emptyset \\end{array} \\right. \\end{align*} \\forall i,j\\in S_1, output $H\\circ T(i,j)$. In most circumstances, you are expected to understand the abstract nonsense above which is more than sufficient to answer the question. However, Lord Pooty is benevolent. As such, he has provided to you the readable but mostly accurate translation below: You are given a undirected simple weighted graph with integer edge weights that is not necessarily connected. Print the length of the K-walk (shortest finite walk 1 where the total edge weight is a multiple of K) from one vertex to another if it exists, or -1 otherwise. Do this for all pairs of vertices. Input The first line contains integers V, E, K. (1 <= V <= 100), ($0 <= E <= \\min (200, \\frac{V*(V-1)}{2}), (1 <= K <= 2^{63} -1$). This is followed by E lines: u, v, w (1 <= u,v <= V), (1 <= w <= 200). This denotes a undirected edge from u to v of weight w. Furthermore, the sum of all edge weights is at most 200. Output Output V lines of V integers, where the j number of the i line refers to the length of the K-walk from i to j. Since the numbers can be huge, output up to the last 7 digits for each integer where there exist K-walk or -1 otherwise.",
+  "ProblemDescriptionHtml": "<p>It is the final team contest. After some persuasion from hisfellow problem setters, <em>Lord Pooty</em> decided to make aneasy problem. Today, he was thinking about shortest pathproblems. It is a classic problem with many variants. Today, hedecided to ask you on one interesting variant (in set-theoreticnotation!!).</p><p>Consider finite sets <span class=\"tex2jax_process\">$S_1$</span> and <span class=\"tex2jax_process\">$S_2 \\subseteq \\{ s \\subseteq S_1: |s| = 2\\}$</span>, <span class=\"tex2jax_process\">$K \\in \\mathbb{N}$</span>, <span class=\"tex2jax_process\">$f \\in {\\mathbb{N}}^{S_2}$</span>.</p><p>Define:</p><span class=\"tex2jax_process\">\\begin{align*}T\\colon S_1 \\times S_1 \\to &amp; \\mathcal{P}(\\mathbb {Z}_{\\geq0}) \\\\ (i,j) \\mapsto &amp; \\{ x \\in \\mathbb {Z}_{\\geq 0}\\colon(\\exists B \\in S_2^{&lt; \\omega }) [ (\\exists A \\in S_1^{|B| +1})[(B_ k = \\{ A_{k}, A_{k+1}\\} \\forall k \\in \\mathbb {N}, k\\leq |B|) \\\\ &amp; \\land (A_1 = i) \\land (A_{|B|+1} = j)] \\land(\\sum _{b \\in B}f(b) = x)] \\land (K|x)\\} \\\\ H\\colon \\mathcal{P}(\\mathbb {Z}_{\\geq 0})\\to &amp; \\mathbb {Z}_{\\geq -1} \\\\ X\\mapsto &amp; \\left\\{ \\begin{array}{ll} \\min (X) &amp; \\mbox{if} X \\neq \\emptyset \\\\ -1 &amp; \\mbox{if }X = \\emptyset\\end{array} \\right. \\end{align*}</span><p><span class=\"tex2jax_process\">$\\forall i,j\\in S_1$</span>,output <span class=\"tex2jax_process\">$H\\circT(i,j)$</span>.<br></p><p>In most circumstances, you are expected to understand theabstract nonsense above which is more than sufficient to answerthe question. However, <em>Lord Pooty</em> is benevolent. Assuch, he has provided to you the readable but mostly accuratetranslation below:</p><p><b class=\"bfseries\">You are given a undirected simpleweighted graph with integer edge weights that is notnecessarily connected. Print the length of the K-walk (shortestfinite walk <a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> where the total edge weight is amultiple of <span class=\"tex2jax_process\">$K$</span>) from onevertex to another if it exists, or <span class=\"tex2jax_process\">$-1$</span> otherwise. Do this for all pairsof vertices.</b></p><h2>Input</h2><p>The first line contains integers <span class=\"tex2jax_process\">$V, E, K$</span>. (<span class=\"tex2jax_process\">$1 \\leq V \\leq 100$</span>), (<span class=\"tex2jax_process\">$0 \\leq E \\leq \\min (200,\\frac{V*(V-1)}{2}$</span>), (<span class=\"tex2jax_process\">$1\\leq K \\leq 2^{63} -1$</span>).</p><p>This is followed by <span class=\"tex2jax_process\">$E$</span>lines: <span class=\"tex2jax_process\">$u, v, w$</span>(<span class=\"tex2jax_process\">$1 \\leq u,v \\leq V$</span>),(<span class=\"tex2jax_process\">$1 \\leq w \\leq 200$</span>).This denotes a undirected edge from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> of weight <span class=\"tex2jax_process\">$w$</span>. <b class=\"bfseries\">Furthermore,the sum of all edge weights is at most <span class=\"tex2jax_process\">$200$</span>.</b></p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$V$</span> lines of<span class=\"tex2jax_process\">$V$</span> integers, where the<span class=\"tex2jax_process\">$j$</span> number of the<span class=\"tex2jax_process\">$i$</span> line refers to thelength of the <span class=\"tex2jax_process\">$K$</span>-walkfrom <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span>. Since the numbers can be huge,output up to the last <span class=\"tex2jax_process\">$7$</span>digits for each integer where there exist K-walk or<span class=\"tex2jax_process\">$-1$</span> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains integers <span class=\"tex2jax_process\">$V, E, K$</span>. (<span class=\"tex2jax_process\">$1 \\leq V \\leq 100$</span>), (<span class=\"tex2jax_process\">$0 \\leq E \\leq \\min (200,\\frac{V*(V-1)}{2}$</span>), (<span class=\"tex2jax_process\">$1\\leq K \\leq 2^{63} -1$</span>).</p><p>This is followed by <span class=\"tex2jax_process\">$E$</span>lines: <span class=\"tex2jax_process\">$u, v, w$</span>(<span class=\"tex2jax_process\">$1 \\leq u,v \\leq V$</span>),(<span class=\"tex2jax_process\">$1 \\leq w \\leq 200$</span>).This denotes a undirected edge from <span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> of weight <span class=\"tex2jax_process\">$w$</span>. <b class=\"bfseries\">Furthermore,the sum of all edge weights is at most <span class=\"tex2jax_process\">$200$</span>.</b></p>",
+    "text": "The first line contains integers V, E, K. (1 <= V <= 100), ($0 <= E <= \\min (200, \\frac{V*(V-1)}{2}), (1 <= K <= 2^{63} -1). This is followed by E$ lines: u, v, w (1 <= u,v <= V), (1 <= w <= 200). This denotes a undirected edge from u to v of weight w. Furthermore, the sum of all edge weights is at most 200."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$V$</span> lines of<span class=\"tex2jax_process\">$V$</span> integers, where the<span class=\"tex2jax_process\">$j$</span> number of the<span class=\"tex2jax_process\">$i$</span> line refers to thelength of the <span class=\"tex2jax_process\">$K$</span>-walkfrom <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span>. Since the numbers can be huge,output up to the last <span class=\"tex2jax_process\">$7$</span>digits for each integer where there exist K-walk or<span class=\"tex2jax_process\">$-1$</span> otherwise.</p>",
+    "text": "Output V lines of V integers, where the j number of the i line refers to the length of the K-walk from i to j. Since the numbers can be huge, output up to the last 7 digits for each integer where there exist K-walk or -1 otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2 1\n1 2 2\n2 3 1",
+      "output": "0 2 3 \n2 0 1 \n3 1 0"
+    },
+    {
+      "input": "2 1 9223372036854775807\n1 2 2",
+      "output": "0 9551614 \n9551614 0"
+    },
+    {
+      "input": "3 2 10\n1 2 15\n2 3 15",
+      "output": "0 -1 30 \n-1 0 -1 \n30 -1 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Aloysius Lim Dewen"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1971",
+    "fullSolves": "8",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

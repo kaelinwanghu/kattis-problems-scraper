@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/buggyrobot",
+  "ProblemTitle": "Buggy Robot",
+  "ProblemSlug": "buggyrobot",
+  "ProblemDescription": "Your friend just bought a new programmable robot and has asked for your help. The robot operates in a 2D grid that may contain obstacles. The environment has a known start location and a known goal location. The robot is controlled with a string consisting of commands L, R, U, and D, which respectively instruct the robot to move one square to the left, right, up or down in the grid. The robot will ignore a command (but continue with future commands) if the command would cause it to leave the grid or to run into an obstacle. If the robot were to reach the goal position, it immediately stops its program with success (even if further commands exist). Your friend has already programmed the robot with a command string, but the problem is that your friend is not a very good programmer, and so it may be that the commands do not lead the robot successfully to the goal. You would like to fix the string so that the robot will reach the goal, but you do not want your friend to feel bad, so you are hoping to make as few changes to the program as are needed. A single change consists either of deleting an arbitrary character of the command string, or inserting an arbitrary command anywhere within the string. As an example, if we consider Sample Input 1, we see that your friend’s command string of DRRDD does not succeed. The initial D moves the robot one spot down. From there, the R (and the subsequent R) are ignored because of the obstacle to the robot’s right. The subsequent D moves the robot down once again and the final D is ignored. However, by deleting the initial D, we can rely on the command string RRDD which does successfully lead the robot to the goal. If we consider Sample Input 2, we find that your friend’s original command string LDLDLLDR is flawed. However, if we insert the single command U after the fifth command, the resulting string LDLDLULDR successfully guides the robot to the goal. It starts by moving left-down-left; the next down command is ignored because the robot is not allowed to leave the grid. The subsequent left-up-left completes the path to the goal (and the final DR commands are ignored as the robot stops immediately upon reaching the goal). With Sample Input 3, your friend’s command string can be corrected with two changes, for example with the new command ULDLDLLDLR (although this is not the only way to use two changes to produce a valid sequence). Input The first line of the input contains the two integers H and W that respectively define the height and width of the grid such that 1 \\le H, W \\le 50. The next H lines each has W characters, describing the corresponding row of the grid, such that the character ’S’ designates the starting location, ’G’ designates the goal location, ’#’ designates an obstacle, and ’.’ designates an empty location. There will always be precisely one ’S’ and one ’G’ in the grid, and there will always exist an unobstructed path from the start position to the goal position. The final line of the input contains your friend’s original command string consisting of between 1 and 50 characters, inclusive. Output Output a single integer indicating the minimum number of changes that are needed to fix the program.",
+  "ProblemDescriptionHtml": "<p>Your friend just bought a new programmable robot and hasasked for your help. The robot operates in a 2D grid that maycontain obstacles. The environment has a known start locationand a known goal location. The robot is controlled with astring consisting of commands <tt class=\"ttfamily\">L</tt>,<tt class=\"ttfamily\">R</tt>, <tt class=\"ttfamily\">U</tt>, and<tt class=\"ttfamily\">D</tt>, which respectively instruct therobot to move one square to the left, right, up or down in thegrid. The robot will ignore a command (but continue with futurecommands) if the command would cause it to leave the grid or torun into an obstacle. If the robot were to reach the goalposition, it immediately stops its program with success (evenif further commands exist).</p><p>Your friend has already programmed the robot with a commandstring, but the problem is that your friend is not a very goodprogrammer, and so it may be that the commands do not lead therobot successfully to the goal. You would like to fix thestring so that the robot will reach the goal, but you do notwant your friend to feel bad, so you are hoping to make as fewchanges to the program as are needed. A single change consistseither of deleting an arbitrary character of the commandstring, or inserting an arbitrary command anywhere within thestring.</p><p>As an example, if we consider Sample Input&nbsp;1, we seethat your friend’s command string of <tt class=\"tt\">DRRDD</tt>does not succeed. The initial <tt class=\"tt\">D</tt> moves therobot one spot down. From there, the <tt class=\"tt\">R</tt> (andthe subsequent <tt class=\"tt\">R</tt>) are ignored because ofthe obstacle to the robot’s right. The subsequent <tt class=\"tt\">D</tt> moves the robot down once again and the final<tt class=\"tt\">D</tt> is ignored. However, by deleting theinitial <tt class=\"tt\">D</tt>, we can rely on the commandstring <tt class=\"tt\">RRDD</tt> which does successfully leadthe robot to the goal.</p><p>If we consider Sample Input&nbsp;2, we find that yourfriend’s original command string <tt class=\"tt\">LDLDLLDR</tt>is flawed. However, if we insert the single command <tt class=\"tt\">U</tt> after the fifth command, the resulting string<tt class=\"tt\">LDLDLULDR</tt> successfully guides the robot tothe goal. It starts by moving left-down-left; the next downcommand is ignored because the robot is not allowed to leavethe grid. The subsequent left-up-left completes the path to thegoal (and the final <tt class=\"tt\">DR</tt> commands are ignoredas the robot stops immediately upon reaching the goal).</p><p>With Sample Input&nbsp;3, your friend’s command string canbe corrected with two changes, for example with the new command<tt class=\"tt\">ULDLDLLDLR</tt> (although this is not the onlyway to use two changes to produce a valid sequence).</p><h2>Input</h2><p>The first line of the input contains the two integers<span class=\"tex2jax_process\">$H$</span> and <span class=\"tex2jax_process\">$W$</span> that respectively define theheight and width of the grid such that <span class=\"tex2jax_process\">$1 \\le H, W \\le 50$</span>. The next<span class=\"tex2jax_process\">$H$</span> lines each has<span class=\"tex2jax_process\">$W$</span> characters, describingthe corresponding row of the grid, such that the character’<tt class=\"tt\">S</tt>’ designates the starting location,’<tt class=\"tt\">G</tt>’ designates the goal location,’<tt class=\"tt\">#</tt>’ designates an obstacle, and ’<tt class=\"tt\">.</tt>’ designates an empty location. There will always beprecisely one ’<tt class=\"tt\">S</tt>’ and one ’<tt class=\"tt\">G</tt>’ in the grid, and there will always exist anunobstructed path from the start position to the goal position.The final line of the input contains your friend’s originalcommand string consisting of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$50$</span> characters, inclusive.</p><h2>Output</h2><p>Output a single integer indicating the minimum number ofchanges that are needed to fix the program.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the two integers<span class=\"tex2jax_process\">$H$</span> and <span class=\"tex2jax_process\">$W$</span> that respectively define theheight and width of the grid such that <span class=\"tex2jax_process\">$1 \\le H, W \\le 50$</span>. The next<span class=\"tex2jax_process\">$H$</span> lines each has<span class=\"tex2jax_process\">$W$</span> characters, describingthe corresponding row of the grid, such that the character’<tt class=\"tt\">S</tt>’ designates the starting location,’<tt class=\"tt\">G</tt>’ designates the goal location,’<tt class=\"tt\">#</tt>’ designates an obstacle, and ’<tt class=\"tt\">.</tt>’ designates an empty location. There will always beprecisely one ’<tt class=\"tt\">S</tt>’ and one ’<tt class=\"tt\">G</tt>’ in the grid, and there will always exist anunobstructed path from the start position to the goal position.The final line of the input contains your friend’s originalcommand string consisting of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$50$</span> characters, inclusive.</p>",
+    "text": "The first line of the input contains the two integers H and W that respectively define the height and width of the grid such that 1 \\le H, W \\le 50. The next H lines each has W characters, describing the corresponding row of the grid, such that the character ’S’ designates the starting location, ’G’ designates the goal location, ’#’ designates an obstacle, and ’.’ designates an empty location. There will always be precisely one ’S’ and one ’G’ in the grid, and there will always exist an unobstructed path from the start position to the goal position. The final line of the input contains your friend’s original command string consisting of between 1 and 50 characters, inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer indicating the minimum number ofchanges that are needed to fix the program.</p>",
+    "text": "Output a single integer indicating the minimum number of changes that are needed to fix the program."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\nS..\n.#.\n..G\nDRRDD",
+      "output": "1"
+    },
+    {
+      "input": "3 7\n.......\n.G.#.S.\n.......\nLDLDLLDR",
+      "output": "1"
+    },
+    {
+      "input": "3 7\n.#.....\n.G.##S.\n.......\nLDLDLLDR",
+      "output": "2"
+    },
+    {
+      "input": "2 4\nS.#.\n#..G\nRRUUDDRRUUUU",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "source": "2016 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "290",
+    "fullSolves": "135",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "165"
+    ]
+  }
+}

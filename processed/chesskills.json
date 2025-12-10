@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/chesskills",
+  "ProblemTitle": "Chess Kills",
+  "ProblemSlug": "chesskills",
+  "ProblemDescription": "This question requires you to use some basic knowledge of chess. Joe is trying to play speed chess. While he knows how to play chess, there can be up to 32 pieces on the board at any given moment, and some of them can kill his opponents’ pieces, others can’t. Processing all of this in a limited period of time is way too much for Joe. Luckily, Joe is a programmer and decides that he can use a computer vision application that has been sitting around at the Autonomous Systems Lab at Southorp Grimmyn and use it in his free time to play chess. The computer visions app is already set up to recognize different chess pieces on a 8* 8 board and turn them into a 8 lines of comma-separated text data denoting whether a box in the board has a chess piece (turns out Bob wasn’t the first one to use this program for chess). Bob is always playing as white and his pieces always start from the top of the board. But these comma-separated lines of information just confused Joe more. So, Joe’s new problem is to somehow build a program that can use the comma-separated outputs given by the defense program and isolate which pieces of his can kill how many of his enemy’s pieces. He implements his chess strategies according to those outputs. It’s your job to interpret the comma-separated file that Joe gives you and help him win some chess matches for once. Input There are always exactly 8 lines of input to this program. Each line is composed of 15 characters. The data that is being comma separated can be one of a few things. Your King (K) - exactly one such piece Your Queen (Q) - up to one such piece Your knight (k) - up to 2 such pieces Your bishop (b) - up to 2 such pieces Your rook (r) - up to 2 such pieces Your pawn (p) - up to 8 such pieces Enemy unit (x) - up to 16 such pieces … Output The output is composed of multiple lines of a character followed by a number. The order of the output should follow the same order as specified above (i.e. K,Q,k,b,r,p) The character is the symbol representing one of your chess pieces. This is followed by an integer representing the total number of your opponent’s pieces that your pieces of that type can take. Pieces that cannot take any other piece are not mentioned. If there are no kills possible, output “No Kills Possible”",
+  "ProblemDescriptionHtml": "<p>This question requires you to use some basic knowledge ofchess.<br><br>Joe is trying to play speed chess. While he knows how to playchess, there can be up to <span class=\"tex2jax_process\">$32$</span> pieces on the board at any givenmoment, and some of them can kill his opponents’ pieces, otherscan’t. Processing all of this in a limited period of time isway too much for Joe. Luckily, Joe is a programmer and decidesthat he can use a computer vision application that has beensitting around at the Autonomous Systems Lab at SouthorpGrimmyn and use it in his free time to play chess.<br><br>The computer visions app is already set up to recognizedifferent chess pieces on a <span class=\"tex2jax_process\">$8\\times 8$</span> board and turn them into a<span class=\"tex2jax_process\">$8$</span> lines ofcomma-separated text data denoting whether a box in the boardhas a chess piece (turns out Bob wasn’t the first one to usethis program for chess). Bob is always playing as white and hispieces always start from the top of the board. But thesecomma-separated lines of information just confused Joe more.So, Joe’s new problem is to somehow build a program that canuse the comma-separated outputs given by the defense programand isolate which pieces of his can kill how many of hisenemy’s pieces. He implements his chess strategies according tothose outputs.<br><br>It’s your job to interpret the comma-separated file that Joegives you and help him win some chess matches for once.<br><br></p><h2>Input</h2><p>There are always exactly <span class=\"tex2jax_process\">$8$</span> lines of input to this program.Each line is composed of <span class=\"tex2jax_process\">$15$</span> characters. The data that isbeing comma separated can be one of a few things.<br></p><ul class=\"itemize\"><li><p>Your King (K) - exactly one such piece</p></li><li><p>Your Queen (Q) - up to one such piece</p></li><li><p>Your knight (k) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your bishop (b) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your rook (r) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your pawn (p) - up to <span class=\"tex2jax_process\">$8$</span> such pieces</p></li><li><p>Enemy unit (x) - up to <span class=\"tex2jax_process\">$16$</span> such pieces …</p></li></ul><h2>Output</h2><p>The output is composed of multiple lines of a characterfollowed by a number. The order of the output should follow thesame order as specified above (i.e. K,Q,k,b,r,p) The characteris the symbol representing one of your chess pieces. This isfollowed by an integer representing the total number of youropponent’s pieces that your pieces of that type can take.Pieces that cannot take any other piece are not mentioned. Ifthere are no kills possible, output “No Kills Possible”</p>",
+  "InputSection": {
+    "html": "<p>There are always exactly <span class=\"tex2jax_process\">$8$</span> lines of input to this program.Each line is composed of <span class=\"tex2jax_process\">$15$</span> characters. The data that isbeing comma separated can be one of a few things.<br></p><ul class=\"itemize\"><li><p>Your King (K) - exactly one such piece</p></li><li><p>Your Queen (Q) - up to one such piece</p></li><li><p>Your knight (k) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your bishop (b) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your rook (r) - up to <span class=\"tex2jax_process\">$2$</span> such pieces</p></li><li><p>Your pawn (p) - up to <span class=\"tex2jax_process\">$8$</span> such pieces</p></li><li><p>Enemy unit (x) - up to <span class=\"tex2jax_process\">$16$</span> such pieces …</p></li></ul>",
+    "text": "There are always exactly 8 lines of input to this program. Each line is composed of 15 characters. The data that is being comma separated can be one of a few things. Your King (K) - exactly one such piece Your Queen (Q) - up to one such piece Your knight (k) - up to 2 such pieces Your bishop (b) - up to 2 such pieces Your rook (r) - up to 2 such pieces Your pawn (p) - up to 8 such pieces Enemy unit (x) - up to 16 such pieces …"
+  },
+  "OutputSection": {
+    "html": "<p>The output is composed of multiple lines of a characterfollowed by a number. The order of the output should follow thesame order as specified above (i.e. K,Q,k,b,r,p) The characteris the symbol representing one of your chess pieces. This isfollowed by an integer representing the total number of youropponent’s pieces that your pieces of that type can take.Pieces that cannot take any other piece are not mentioned. Ifthere are no kills possible, output “No Kills Possible”</p>",
+    "text": "The output is composed of multiple lines of a character followed by a number. The order of the output should follow the same order as specified above (i.e. K,Q,k,b,r,p) The character is the symbol representing one of your chess pieces. This is followed by an integer representing the total number of your opponent’s pieces that your pieces of that type can take. Pieces that cannot take any other piece are not mentioned. If there are no kills possible, output “No Kills Possible”"
+  },
+  "SampleIO": [
+    {
+      "input": ", , , ,p, , , \n ,K, , , ,x, , \n ,b,p,x, ,Q,b, \np, ,x, ,p, , , \n , ,p, ,k, ,x, \n ,p,x, ,r,x, , \n , , , , , , ,p\np, , , , ,p,k,",
+      "output": "Q: 3\nk: 4\nb: 2\nr: 2\np: 1"
+    },
+    {
+      "input": "r,k,b,K,Q,b,k,r\np,p,p,p,p,p,p,p\n , , , , , , , \n , , , , , , , \n , , , , , , , \n , , , , , , , \nx,x,x,x,x,x,x,x\nx,x,x,x,x,x,x,x",
+      "output": "No Kills Possible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "CodePSU"
+    ],
+    "source": "CodePSU Spring 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1166",
+    "fullSolves": "26",
+    "ratio": "58%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

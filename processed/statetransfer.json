@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/statetransfer",
+  "ProblemTitle": "State Transfer Matrix",
+  "ProblemSlug": "statetransfer",
+  "ProblemDescription": "Make a program that you can use for state transfer matrix problems in the rest of this module/problem set. A state transfer matrix A gives the number of ways to move from one state to another. For example if we have 5 states then there are a_{3,2} number of ways to move from state 3 to state 2. If this value is 0 there is no way to move directly from state 3 to state 2. Such a transfer matrix can be viewed as the adjacency matrix of a (not necessarily simple) directed graph. Then this is equivalent to asking for the number of directed paths from a legal starting state to a legal ending state which contains exactly k edges. Input The first line of input contains three positive integers n, m, k. n is the number of states and satisfies n <= 20. m is the modulus the output should be output with respect to and satisfies 2 <= m <= 10^9 + 7. k is the number of transfers that should be made and satisfies k <= 10^{18}. Next there are n lines, each containing n integers separated by spaces. These lines give the state transfer matrix, each value in the matrix is a non-negative single digit number. The next line gives the number s og legal starting states, satisfying 1 <= s <= n. The line after gives s different legal starting states. The next 2 lines give the legal ending states in the same format. The states are represented with integers from 0 to n - 1. Output Print the number of ways to start in a legal state, make k transitions according to the state transfer matrix and then end in a legal ending state. Print this value modulo m.",
+  "ProblemDescriptionHtml": "<p>Make a program that you can use for state transfer matrixproblems in the rest of this module/problem set.</p><p>A state transfer matrix <span class=\"tex2jax_process\">$A$</span> gives the number of ways to movefrom one state to another. For example if we have <span class=\"tex2jax_process\">$5$</span> states then there are <span class=\"tex2jax_process\">$a_{3,2}$</span> number of ways to move fromstate <span class=\"tex2jax_process\">$3$</span> to state<span class=\"tex2jax_process\">$2$</span>. If this value is<span class=\"tex2jax_process\">$0$</span> there is no way tomove directly from state <span class=\"tex2jax_process\">$3$</span> to state <span class=\"tex2jax_process\">$2$</span>.</p><p>Such a transfer matrix can be viewed as the adjacency matrixof a (not necessarily simple) directed graph. Then this isequivalent to asking for the number of directed paths from alegal starting state to a legal ending state which containsexactly <span class=\"tex2jax_process\">$k$</span> edges.</p><h2>Input</h2><p>The first line of input contains three positive integers<span class=\"tex2jax_process\">$n, m, k$</span>. <span class=\"tex2jax_process\">$n$</span> is the number of states andsatisfies <span class=\"tex2jax_process\">$n \\leq 20$</span>.<span class=\"tex2jax_process\">$m$</span> is the modulus theoutput should be output with respect to and satisfies<span class=\"tex2jax_process\">$2 \\leq m \\leq 10^9 + 7$</span>.<span class=\"tex2jax_process\">$k$</span> is the number oftransfers that should be made and satisfies <span class=\"tex2jax_process\">$k \\leq 10^{18}$</span>. Next there are<span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> integers separated byspaces. These lines give the state transfer matrix, each valuein the matrix is a non-negative single digit number. The nextline gives the number <span class=\"tex2jax_process\">$s$</span>og legal starting states, satisfying <span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>. The line aftergives <span class=\"tex2jax_process\">$s$</span> different legalstarting states. The next <span class=\"tex2jax_process\">$2$</span> lines give the legal ending statesin the same format. The states are represented with integersfrom <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>.</p><h2>Output</h2><p>Print the number of ways to start in a legal state, make<span class=\"tex2jax_process\">$k$</span> transitions accordingto the state transfer matrix and then end in a legal endingstate. Print this value modulo <span class=\"tex2jax_process\">$m$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three positive integers<span class=\"tex2jax_process\">$n, m, k$</span>. <span class=\"tex2jax_process\">$n$</span> is the number of states andsatisfies <span class=\"tex2jax_process\">$n \\leq 20$</span>.<span class=\"tex2jax_process\">$m$</span> is the modulus theoutput should be output with respect to and satisfies<span class=\"tex2jax_process\">$2 \\leq m \\leq 10^9 + 7$</span>.<span class=\"tex2jax_process\">$k$</span> is the number oftransfers that should be made and satisfies <span class=\"tex2jax_process\">$k \\leq 10^{18}$</span>. Next there are<span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> integers separated byspaces. These lines give the state transfer matrix, each valuein the matrix is a non-negative single digit number. The nextline gives the number <span class=\"tex2jax_process\">$s$</span>og legal starting states, satisfying <span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>. The line aftergives <span class=\"tex2jax_process\">$s$</span> different legalstarting states. The next <span class=\"tex2jax_process\">$2$</span> lines give the legal ending statesin the same format. The states are represented with integersfrom <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>.</p>",
+    "text": "The first line of input contains three positive integers n, m, k. n is the number of states and satisfies n <= 20. m is the modulus the output should be output with respect to and satisfies 2 <= m <= 10^9 + 7. k is the number of transfers that should be made and satisfies k <= 10^{18}. Next there are n lines, each containing n integers separated by spaces. These lines give the state transfer matrix, each value in the matrix is a non-negative single digit number. The next line gives the number s og legal starting states, satisfying 1 <= s <= n. The line after gives s different legal starting states. The next 2 lines give the legal ending states in the same format. The states are represented with integers from 0 to n - 1."
+  },
+  "OutputSection": {
+    "html": "<p>Print the number of ways to start in a legal state, make<span class=\"tex2jax_process\">$k$</span> transitions accordingto the state transfer matrix and then end in a legal endingstate. Print this value modulo <span class=\"tex2jax_process\">$m$</span>.</p>",
+    "text": "Print the number of ways to start in a legal state, make k transitions according to the state transfer matrix and then end in a legal ending state. Print this value modulo m."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1000 10\n1 1\n1 0\n1\n1\n2\n0 1",
+      "output": "89"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "E-402-STFO 2024 Module 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "659",
+    "fullSolves": "28",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

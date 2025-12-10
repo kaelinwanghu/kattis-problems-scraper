@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/altruisticamphibians",
+  "ProblemTitle": "Altruistic Amphibians",
+  "ProblemSlug": "altruisticamphibians",
+  "ProblemDescription": "Picture from szftlgs.com, CC0 A set of frogs have accidentally fallen to the bottom of a large pit. Their only means of escaping the pit is to jump out of it. Each frog i is described by three parameters (l_ i,w_ i,h_ i) where l_ i is its leap capacity, w_ i its weight, and h_ i its height. The leap capacity specifies how high that frog can jump. If a frog’s leap capacity is strictly larger than the depth of the pit, the frog can directly escape the pit. However, these frogs are altruistic. Rather than selfishly saving themselves and leaving the frogs with too limited leap capacity behind, they collectively aim to save as many of them from the pit as possible. The frogs realize that if a frog A climbs up on the back of frog B before it jumps, the first frog A stands a better chance of escaping the pit: it can escape if h_ B+l_ A is strictly larger than the depth of the pit. Furthermore, if frog B carrying frog A on its back climbs up on the back of frog C, the situation is even better for frog A: it can now escape the pit if h_ C+h_ B+l_ A is strictly larger than the depth of the pit. The frogs can build even higher piles of frogs this way, the only restriction is that no frog may carry other frogs of weight in total amounting to its own weight or heavier. Once a pile has been used to allow a frog to escape, the frogs in the pile jump back to the bottom of the pit and they can then form a new pile (possibly consisting of a different set of frogs). The question is simply how many frogs can escape the pit assuming they collaborate to maximize this number? Input The first line of input contains two integers n and d ($1 \\le n <= 100\\, 000, 1 \\le d \\le 10^8), where n$ is the number of frogs and d is the depth of the pit in µm. Then follow n lines each containing three integers l, w, h (1 \\le l, w, h \\le 10^8), representing a frog with leap capacity l µm, weight w µg, and height h µm. The sum of all frogs’ weights is at most 10^8 µg. Output Output the maximum number of frogs that can escape the pit.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/altruisticamphibians/file/statement/en/img-0001.jpg\" alt=\"/problems/altruisticamphibians/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://szftlgs.com/frog-wallpaper.html/pic-wsw1052176?lang=sv\">Picture</a> from szftlgs.com, CC0</div></div>A set of frogs have accidentally fallen to the bottom ofa large pit. Their only means of escaping the pit is to jumpout of it. Each frog <span class=\"tex2jax_process\">$i$</span>is described by three parameters <span class=\"tex2jax_process\">$(l_ i,w_ i,h_ i)$</span> where <span class=\"tex2jax_process\">$l_ i$</span> is its leap capacity,<span class=\"tex2jax_process\">$w_ i$</span> its weight, and<span class=\"tex2jax_process\">$h_ i$</span> its height. Theleap capacity specifies how high that frog can jump. If afrog’s leap capacity is strictly larger than the depth of thepit, the frog can directly escape the pit. However, these frogsare altruistic. Rather than selfishly saving themselves andleaving the frogs with too limited leap capacity behind, theycollectively aim to save as many of them from the pit aspossible.<p>The frogs realize that if a frog <span class=\"tex2jax_process\">$A$</span> climbs up on the back of frog<span class=\"tex2jax_process\">$B$</span> before it jumps, thefirst frog <span class=\"tex2jax_process\">$A$</span> stands abetter chance of escaping the pit: it can escape if<span class=\"tex2jax_process\">$h_ B+l_ A$</span> is strictlylarger than the depth of the pit.</p><p>Furthermore, if frog <span class=\"tex2jax_process\">$B$</span> carrying frog <span class=\"tex2jax_process\">$A$</span> on its back climbs up on the backof frog <span class=\"tex2jax_process\">$C$</span>, the situationis even better for frog <span class=\"tex2jax_process\">$A$</span>: it can now escape the pit if<span class=\"tex2jax_process\">$h_ C+h_ B+l_ A$</span> isstrictly larger than the depth of the pit.</p><p>The frogs can build even higher piles of frogs this way, theonly restriction is that no frog may carry other frogs ofweight in total amounting to its own weight or heavier. Once apile has been used to allow a frog to escape, the frogs in thepile jump back to the bottom of the pit and they can then forma new pile (possibly consisting of a different set of frogs).The question is simply how many frogs can escape the pitassuming they collaborate to maximize this number?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\le n \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\le d \\le 10^8$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of frogs and<span class=\"tex2jax_process\">$d$</span> is the depth of thepit in µm. Then follow <span class=\"tex2jax_process\">$n$</span>lines each containing three integers <span class=\"tex2jax_process\">$l, w, h$</span> (<span class=\"tex2jax_process\">$1 \\le l, w, h \\le 10^8$</span>),representing a frog with leap capacity <span class=\"tex2jax_process\">$l$</span> µm, weight <span class=\"tex2jax_process\">$w$</span> µg, and height <span class=\"tex2jax_process\">$h$</span> µm. The sum of all frogs’ weightsis at most <span class=\"tex2jax_process\">$10^8$</span> µg.</p><h2>Output</h2><p>Output the maximum number of frogs that can escape thepit.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\le n \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1\\le d \\le 10^8$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of frogs and<span class=\"tex2jax_process\">$d$</span> is the depth of thepit in µm. Then follow <span class=\"tex2jax_process\">$n$</span>lines each containing three integers <span class=\"tex2jax_process\">$l, w, h$</span> (<span class=\"tex2jax_process\">$1 \\le l, w, h \\le 10^8$</span>),representing a frog with leap capacity <span class=\"tex2jax_process\">$l$</span> µm, weight <span class=\"tex2jax_process\">$w$</span> µg, and height <span class=\"tex2jax_process\">$h$</span> µm. The sum of all frogs’ weightsis at most <span class=\"tex2jax_process\">$10^8$</span> µg.</p>",
+    "text": "The first line of input contains two integers n and d ($1 \\le n <= 100\\, 000, 1 \\le d \\le 10^8), where n$ is the number of frogs and d is the depth of the pit in µm. Then follow n lines each containing three integers l, w, h (1 \\le l, w, h \\le 10^8), representing a frog with leap capacity l µm, weight w µg, and height h µm. The sum of all frogs’ weights is at most 10^8 µg."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum number of frogs that can escape thepit.</p>",
+    "text": "Output the maximum number of frogs that can escape the pit."
+  },
+  "SampleIO": [
+    {
+      "input": "3 19\n15 5 3\n12 4 4\n20 10 5",
+      "output": "3"
+    },
+    {
+      "input": "3 19\n14 5 3\n12 4 4\n20 10 5",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andreas Björklund"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.22",
+    "shortest": "330",
+    "fullSolves": "153",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

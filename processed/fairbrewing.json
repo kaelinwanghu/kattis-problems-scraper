@@ -1,0 +1,59 @@
+{
+  "URL": "https://open.kattis.com/problems/fairbrewing",
+  "ProblemTitle": "Fair brewing",
+  "ProblemSlug": "fairbrewing",
+  "ProblemDescription": "Vats at beer brewery Georgia, USA. Public Domain by Paul Brennan United Brewery was born through fusions and mergers of various small and local breweries that each produced their own particular kind of beer. The recipes of the smaller breweries were strongly loved by local fan bases, and the beers continued to be brewed at United Brewery. In an effort to prevent unrest between different fan bases, United Brewery adopted a fairness principle: They agreed to brew and distribute an identical amount of each beer. Naturally, the brewery is interested in brewing the largest total amount of beer possible. Due to limitations of the production facilities at United Brewery, all this turned out to be harder than expected. United Brewery’s production facilities consist of one tank and one bottling line per beer, as well as some internal joints, connected through a system of pipes. Here is an example with 3 beers and 4 joints that corresponds to the first sample input: Each tank and each bottling line connects to exactly one pipe, but many pipes may connect to the same joint. Each joint can be configured to internally connect disjoint pairs of incident pipes, without further restrictions. For instance, here are 3 different ways of configuring the same 5-pipe joint: A valid configuration of the joints allows beer to flow from the beer tanks to distinct bottling lines. The capacity of each pipe limits the amount of beer that can travel through it. The amount of each beer produced in a valid configuration is the minimum capacity of any pipe through which beer travels in that configuration. Input The first line of input consists of 3 integers: the number K of beer tanks and bottling lines, where 2 <= K <= 10, the number N of joints, where $0 <= N <= 1000, and the number M of pipes, where K <= M <= 10^4$. The following M lines each consist of three integers A_ i, B_ i, and C_ i describing the pipes: The ith pipe connects A_ i with B_ i and has a capacity C_ i. Here, A_ i and B_ i are distinct connection points: Each connection point is a number between 1 and 2K+N, where numbers 1, \\ldots , K represent beer tanks, numbers $K+1, \\ldots , 2 K represent bottling lines, and numbers 2K+1, \\ldots , 2 K + N$ represent joints. There is at most one pipe between each pair of connection points. Moreover, we know that 1 <= C_ i <= 10^9 holds. Finally, each beer tank and each bottling line connects to exactly one pipe. Output If no valid configuration exists, output “Expand brewery”. Otherwise, output a single integer: the amount of each beer produced in the best valid configuration.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/fairbrewing/file/statement/en/img-0001.jpg\" alt=\"/problems/fairbrewing/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Vats at beer brewery Georgia, USA. <a href=\"https://www.publicdomainpictures.net/en/view-image.php?image=314197picture=cerveceria-cervecera\">Public Domain by Paul Brennan</a></div></div><p><em>United Brewery</em> was born through fusions and mergersof various small and local breweries that each produced theirown particular kind of beer. The recipes of the smallerbreweries were strongly loved by local fan bases, and the beerscontinued to be brewed at United Brewery. In an effort toprevent unrest between different fan bases, United Breweryadopted a fairness principle: They agreed to brew anddistribute an identical amount of each beer.</p><p>Naturally, the brewery is interested in brewing the largesttotal amount of beer possible. Due to limitations of theproduction facilities at United Brewery, all this turned out tobe harder than expected.</p><p>United Brewery’s production facilities consist of one tankand one bottling line per beer, as well as some internaljoints, connected through a system of pipes. Here is an examplewith <span class=\"tex2jax_process\">$3$</span>&nbsp;beers and<span class=\"tex2jax_process\">$4$</span> joints thatcorresponds to the first sample input:</p><center><img src=\"/problems/fairbrewing/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.2\\textwidth ]{sample1.pdf}\" style=\"width:20.00%\"></center><p>Each tank and each bottling line connects to exactly onepipe, but many pipes may connect to the same joint. Each jointcan be configured to internally connect disjoint pairs ofincident pipes, without further restrictions. For instance,here are <span class=\"tex2jax_process\">$3$</span> differentways of configuring the same <span class=\"tex2jax_process\">$5$</span>-pipe joint:</p><center><img src=\"/problems/fairbrewing/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=.5\\textwidth ]{joint.pdf}\" style=\"width:50.00%\"></center><p>A valid configuration of the joints allows beer to flow fromthe beer tanks to distinct bottling lines. The capacity of eachpipe limits the amount of beer that can travel through it. Theamount of each beer produced in a valid configuration is theminimum capacity of any pipe through which beer travels in thatconfiguration.</p><h2>Input</h2><p>The first line of input consists of <span class=\"tex2jax_process\">$3$</span> integers: thenumber&nbsp;<span class=\"tex2jax_process\">$K$</span> of beertanks and bottling lines, where <span class=\"tex2jax_process\">$2 \\leq K \\leq 10$</span>, thenumber&nbsp;<span class=\"tex2jax_process\">$N$</span> of joints,where <span class=\"tex2jax_process\">$0 \\leq N \\leq1000$</span>, and the number&nbsp;<span class=\"tex2jax_process\">$M$</span> of pipes, where <span class=\"tex2jax_process\">$K \\leq M \\leq 10^4$</span>.</p><p>The following <span class=\"tex2jax_process\">$M$</span> lineseach consist of three integers <span class=\"tex2jax_process\">$A_ i$</span>, <span class=\"tex2jax_process\">$B_ i$</span>, and <span class=\"tex2jax_process\">$C_ i$</span> describing the pipes: The<span class=\"tex2jax_process\">$i$</span>th pipe connects<span class=\"tex2jax_process\">$A_ i$</span> with <span class=\"tex2jax_process\">$B_ i$</span> and has a capacity <span class=\"tex2jax_process\">$C_ i$</span>. Here, <span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> are distinct <em>connectionpoints</em>: Each connection point is a number between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2K+N$</span>, where numbers <span class=\"tex2jax_process\">$1, \\ldots , K$</span> represent beer tanks,numbers <span class=\"tex2jax_process\">$K+1, \\ldots , 2K$</span> represent bottling lines, and numbers <span class=\"tex2jax_process\">$2K+1, \\ldots , 2 K + N$</span> representjoints. There is at most one pipe between each pair ofconnection points. Moreover, we know that <span class=\"tex2jax_process\">$1 \\leq C_ i \\leq 10^9$</span> holds.</p><p>Finally, each beer tank and each bottling line connects toexactly one pipe.</p><h2>Output</h2><p>If no valid configuration exists, output “Expand brewery”.Otherwise, output a single integer: the amount of each beerproduced in the best valid configuration.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of <span class=\"tex2jax_process\">$3$</span> integers: thenumber&nbsp;<span class=\"tex2jax_process\">$K$</span> of beertanks and bottling lines, where <span class=\"tex2jax_process\">$2 \\leq K \\leq 10$</span>, thenumber&nbsp;<span class=\"tex2jax_process\">$N$</span> of joints,where <span class=\"tex2jax_process\">$0 \\leq N \\leq1000$</span>, and the number&nbsp;<span class=\"tex2jax_process\">$M$</span> of pipes, where <span class=\"tex2jax_process\">$K \\leq M \\leq 10^4$</span>.</p><p>The following <span class=\"tex2jax_process\">$M$</span> lineseach consist of three integers <span class=\"tex2jax_process\">$A_ i$</span>, <span class=\"tex2jax_process\">$B_ i$</span>, and <span class=\"tex2jax_process\">$C_ i$</span> describing the pipes: The<span class=\"tex2jax_process\">$i$</span>th pipe connects<span class=\"tex2jax_process\">$A_ i$</span> with <span class=\"tex2jax_process\">$B_ i$</span> and has a capacity <span class=\"tex2jax_process\">$C_ i$</span>. Here, <span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span> are distinct <em>connectionpoints</em>: Each connection point is a number between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2K+N$</span>, where numbers <span class=\"tex2jax_process\">$1, \\ldots , K$</span> represent beer tanks,numbers <span class=\"tex2jax_process\">$K+1, \\ldots , 2K$</span> represent bottling lines, and numbers <span class=\"tex2jax_process\">$2K+1, \\ldots , 2 K + N$</span> representjoints. There is at most one pipe between each pair ofconnection points. Moreover, we know that <span class=\"tex2jax_process\">$1 \\leq C_ i \\leq 10^9$</span> holds.</p><p>Finally, each beer tank and each bottling line connects toexactly one pipe.</p>",
+    "text": "The first line of input consists of 3 integers: the number K of beer tanks and bottling lines, where 2 <= K <= 10, the number N of joints, where $0 <= N <= 1000, and the number M of pipes, where K <= M <= 10^4. The following M$ lines each consist of three integers A_ i, B_ i, and C_ i describing the pipes: The ith pipe connects A_ i with B_ i and has a capacity C_ i. Here, A_ i and B_ i are distinct connection points: Each connection point is a number between 1 and 2K+N, where numbers 1, \\ldots , K represent beer tanks, numbers $K+1, \\ldots , 2 K represent bottling lines, and numbers 2K+1, \\ldots , 2 K + N$ represent joints. There is at most one pipe between each pair of connection points. Moreover, we know that 1 <= C_ i <= 10^9 holds. Finally, each beer tank and each bottling line connects to exactly one pipe."
+  },
+  "OutputSection": {
+    "html": "<p>If no valid configuration exists, output “Expand brewery”.Otherwise, output a single integer: the amount of each beerproduced in the best valid configuration.</p>",
+    "text": "If no valid configuration exists, output “Expand brewery”. Otherwise, output a single integer: the amount of each beer produced in the best valid configuration."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4 11\n1 7 20\n2 8 10\n3 10 30\n4 7 30\n5 9 20\n6 10 30\n7 8 10\n8 10 12\n8 9 7\n7 9 8\n9 10 9",
+      "output": "9"
+    },
+    {
+      "input": "2 2 5\n1 5 2\n2 5 2\n5 6 2\n6 3 2\n6 4 2",
+      "output": "Expand brewery"
+    },
+    {
+      "input": "2 0 2\n1 2 1\n3 4 1",
+      "output": "Expand brewery"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Oskar Haarklou Veileborg",
+      "Thore Husfeldt"
+    ],
+    "source": "Will Code for Drinks 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1208",
+    "fullSolves": "18",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "de",
+        "name": "Deutsch"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/goldleaf",
+  "ProblemTitle": "Gold Leaf",
+  "ProblemSlug": "goldleaf",
+  "ProblemDescription": "Gold Leaf is a very thin layer of gold, with a paper backing. If the paper gets folded and then unfolded, the gold leaf will stick to itself more readily than it will stick to the paper, so there will be patches of gold and patches of exposed paper. Note that the gold leaf will always stick to itself, rather than the paper. In the following example, the paper was folded along the dashed line. Notice how the gold leaf always sticks to one side or the other, never both. Consider a crude digital image of a sheet of gold leaf. If the area covered by a pixel is mostly gold, that will be represented by a ‘#’. If it’s mostly exposed paper, it will be represented by a ‘.’. Determine where the sheet was folded. The sheet was folded exactly once, along a horizontal, vertical, or 45 degree or 135 degree diagonal line. If the fold is horizontal or vertical, it is always between rows/columns. If the fold is diagonal, then the fold goes through a diagonal line of cells, and the cells along the fold are always ‘#’. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line with two integers, n and m ($2 \\le n, m \\le 25), where n$ is the number of rows, and m is the number of columns of the image. Each of the next n lines will contain exactly m characters, all of which will be either ‘#’ or ‘.’. This represents a crudely collected digital image of the sheet of gold leaf. There is guaranteed to be at least one ‘.’, and there is guaranteed to be a solution. Output Output a single line with four integers, indicating the places where the fold hits the edges of the paper. Output them in this order: r1 c1 r2 c2 where (r1,c1) and (r2,c2) are row/column coordinates (r=row, c=column). The top left character of the image is (1,1) and the bottom right is (n,m). If the fold is horizontal or diagonal, list the left coordinates before the right. If the fold is vertical, list the top coordinates before the bottom. If the fold is horizontal, use the coordinates above the fold. If the fold is vertical, use the coordinates to the left of the fold. If the fold is diagonal, use the coordinates of the edge pixels that the fold goes through. If more than one fold is possible, choose the one with the smallest first coordinate, then the smallest second coordinate, then third, then fourth.",
+  "ProblemDescriptionHtml": "<p>Gold Leaf is a very thin layer of gold, with a paperbacking. If the paper gets folded and then unfolded, the goldleaf will stick to itself more readily than it will stick tothe paper, so there will be patches of gold and patches ofexposed paper. Note that the gold leaf will always stick toitself, rather than the paper. In the following example, thepaper was folded along the dashed line. Notice how the goldleaf always sticks to one side or the other, never both.</p><center><img src=\"/problems/goldleaf/file/statement/en/img-0001.png\" alt=\"\\includegraphics[height=2.5in]{goldleaf.png}\" style=\"height:2.5in\"></center><p>Consider a crude digital image of a sheet of gold leaf. Ifthe area covered by a pixel is mostly gold, that will berepresented by a ‘#’. If it’s mostly exposed paper, it will berepresented by a ‘.’. Determine where the sheet was folded. Thesheet was folded exactly once, along a horizontal, vertical, or45 degree or 135 degree diagonal line. If the fold ishorizontal or vertical, it is always between rows/columns. Ifthe fold is diagonal, then the fold goes through a diagonalline of cells, and the cells along the fold are always ‘#’.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line with two integers,<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n, m \\le 25$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows, and<span class=\"tex2jax_process\">$m$</span> is the number ofcolumns of the image. Each of the next <span class=\"tex2jax_process\">$n$</span> lines will contain exactly<span class=\"tex2jax_process\">$m$</span> characters, all ofwhich will be either ‘#’ or ‘.’. This represents a crudelycollected digital image of the sheet of gold leaf. There isguaranteed to be at least one ‘.’, and there is guaranteed tobe a solution.</p><h2>Output</h2><p>Output a single line with four integers, indicating theplaces where the fold hits the edges of the paper. Output themin this order:</p><pre>    r1 c1 r2 c2</pre><p>where <span class=\"tex2jax_process\">$(r1,c1)$</span> and<span class=\"tex2jax_process\">$(r2,c2)$</span> are row/columncoordinates (<span class=\"tex2jax_process\">$r$</span>=row,<span class=\"tex2jax_process\">$c$</span>=column). The top leftcharacter of the image is <span class=\"tex2jax_process\">$(1,1)$</span> and the bottom right is<span class=\"tex2jax_process\">$(n,m)$</span>.</p><p>If the fold is horizontal or diagonal, list the leftcoordinates before the right. If the fold is vertical, list thetop coordinates before the bottom.</p><p>If the fold is horizontal, use the coordinates above thefold. If the fold is vertical, use the coordinates to the leftof the fold. If the fold is diagonal, use the coordinates ofthe edge pixels that the fold goes through.</p><p>If more than one fold is possible, choose the one with thesmallest first coordinate, then the smallest second coordinate,then third, then fourth.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line with two integers,<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n, m \\le 25$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows, and<span class=\"tex2jax_process\">$m$</span> is the number ofcolumns of the image. Each of the next <span class=\"tex2jax_process\">$n$</span> lines will contain exactly<span class=\"tex2jax_process\">$m$</span> characters, all ofwhich will be either ‘#’ or ‘.’. This represents a crudelycollected digital image of the sheet of gold leaf. There isguaranteed to be at least one ‘.’, and there is guaranteed tobe a solution.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line with two integers, n and m ($2 \\le n, m \\le 25), where n$ is the number of rows, and m is the number of columns of the image. Each of the next n lines will contain exactly m characters, all of which will be either ‘#’ or ‘.’. This represents a crudely collected digital image of the sheet of gold leaf. There is guaranteed to be at least one ‘.’, and there is guaranteed to be a solution."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with four integers, indicating theplaces where the fold hits the edges of the paper. Output themin this order:</p><pre>    r1 c1 r2 c2</pre><p>where <span class=\"tex2jax_process\">$(r1,c1)$</span> and<span class=\"tex2jax_process\">$(r2,c2)$</span> are row/columncoordinates (<span class=\"tex2jax_process\">$r$</span>=row,<span class=\"tex2jax_process\">$c$</span>=column). The top leftcharacter of the image is <span class=\"tex2jax_process\">$(1,1)$</span> and the bottom right is<span class=\"tex2jax_process\">$(n,m)$</span>.</p><p>If the fold is horizontal or diagonal, list the leftcoordinates before the right. If the fold is vertical, list thetop coordinates before the bottom.</p><p>If the fold is horizontal, use the coordinates above thefold. If the fold is vertical, use the coordinates to the leftof the fold. If the fold is diagonal, use the coordinates ofthe edge pixels that the fold goes through.</p><p>If more than one fold is possible, choose the one with thesmallest first coordinate, then the smallest second coordinate,then third, then fourth.</p>",
+    "text": "Output a single line with four integers, indicating the places where the fold hits the edges of the paper. Output them in this order: r1 c1 r2 c2 where (r1,c1) and (r2,c2) are row/column coordinates (r=row, c=column). The top left character of the image is (1,1) and the bottom right is (n,m). If the fold is horizontal or diagonal, list the left coordinates before the right. If the fold is vertical, list the top coordinates before the bottom. If the fold is horizontal, use the coordinates above the fold. If the fold is vertical, use the coordinates to the left of the fold. If the fold is diagonal, use the coordinates of the edge pixels that the fold goes through. If more than one fold is possible, choose the one with the smallest first coordinate, then the smallest second coordinate, then third, then fourth."
+  },
+  "SampleIO": [
+    {
+      "input": "8 10\n#.#..##..#\n####..####\n###.##....\n...#..####\n....##....\n.#.##..##.\n##########\n##########",
+      "output": "3 1 3 10"
+    },
+    {
+      "input": "5 20\n###########.#.#.#.#.\n###########...#.###.\n##########..##.#..##\n###########..#.#.##.\n###########.###...#.",
+      "output": "1 15 5 15"
+    },
+    {
+      "input": "5 5\n.####\n###.#\n##..#\n#..##\n#####",
+      "output": "4 1 1 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.1",
+    "difficultyLabel": "Hard",
+    "source": "2014 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2001",
+    "fullSolves": "32",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "54"
+    ]
+  }
+}

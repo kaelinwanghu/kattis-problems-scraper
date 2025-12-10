@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/keyitemrecovery",
+  "ProblemTitle": "Key Item Recovery",
+  "ProblemSlug": "keyitemrecovery",
+  "ProblemDescription": "Pichuu, the Pokemon Master, faced a dilemma after destroying Team Galactic, becoming the champion and catching every legendary Pokemon. He realized he had lost his town map, a precious item given to him by his mother and also a Key Item! To avoid her scolding, Pichuu decided to reconstruct the map. The town map was originally a bidirectional connected graph with N towns, each labeled distinctly from 1 to N, where there was exactly one path between any two towns. Pichuu, unfortunately, forgot the direct connections between towns. While distraught, he discovered a useful feature on his trusty Poketch – it recorded the paths he took. However, for each path from town i to town j, the Poketch only recorded the town with the minimum label on the path, A_{i, j}. (The Poketch Company is still working out the bugs). For example, if the path on the map was $4 \\to 2 \\to 3 \\to 5, the Poketch will record 2 for the path from 4 to 5$ Working with what he got, Pichuu trys to reconstruct a fake Town Map that satisfies the records made by the Poketch. Pichuu however is a Pokemon Master, not a Graph Master. Please help him recover his town map. Namely, construct a tree that satisfies the condition that the minimum label on the path from town i to j is A_{i, j} Constraints $1 <= N <= 1500$. $1 <= A_{i, j} <= N$ Input The first line contains a single integers, N, the number of towns. N lines follows, the i^{th} line contains N space-separated integers, $A_{i, 1} A_{i, 2} \\dots A_{i, N} where A_{i, j}$ is the town with the smallest label on the path from town i to j. It is guaranteed there exists a solution given the provided values. Output Output N-1 lines, each with two space-separated integers A_ i B_ i representing an edge in your reconstructed town map.",
+  "ProblemDescriptionHtml": "<p>Pichuu, the Pokemon Master, faced a dilemma after destroyingTeam Galactic, becoming the champion and catching everylegendary Pokemon. He realized he had lost his town map, aprecious item given to him by his mother and also a Key Item!To avoid her scolding, Pichuu decided to reconstruct themap.<br></p><p>The town map was originally a bidirectional connected graphwith <span class=\"tex2jax_process\">$N$</span> towns, eachlabeled distinctly from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>, where there was exactly one pathbetween any two towns. Pichuu, unfortunately, forgot the directconnections between towns. While distraught, he discovered auseful feature on his trusty Poketch – it recorded the paths hetook.<br></p><p>However, for each path from town <span class=\"tex2jax_process\">$i$</span> to town <span class=\"tex2jax_process\">$j$</span>, the Poketch only recorded thetown with the minimum label on the path, <span class=\"tex2jax_process\">$A_{i, j}$</span>. (The Poketch Company isstill working out the bugs). For example, if the path on themap was <span class=\"tex2jax_process\">$4 \\to 2 \\to 3 \\to5$</span>, the Poketch will record <span class=\"tex2jax_process\">$2$</span> for the path from <span class=\"tex2jax_process\">$4$</span> to <span class=\"tex2jax_process\">$5$</span><br></p><p>Working with what he got, Pichuu trys to reconstruct a fakeTown Map that satisfies the records made by the Poketch. Pichuuhowever is a Pokemon Master, not a Graph Master. Please helphim recover his town map.<br></p><p>Namely, construct a tree that satisfies the condition thatthe minimum label on the path from town <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span> is <span class=\"tex2jax_process\">$A_{i, j}$</span></p><h2>Constraints</h2><p><span class=\"tex2jax_process\">$1 \\leq N \\leq1500$</span>.<br><span class=\"tex2jax_process\">$1 \\leq A_{i, j} \\leqN$</span></p><h2>Input</h2><p>The first line contains a single integers, <span class=\"tex2jax_process\">$N$</span>, the number of towns.<br><span class=\"tex2jax_process\">$N$</span> lines follows, the<span class=\"tex2jax_process\">$i^{th}$</span> line contains<span class=\"tex2jax_process\">$N$</span> space-separatedintegers, <span class=\"tex2jax_process\">$A_{i, 1} A_{i, 2}\\dots A_{i, N}$</span> where <span class=\"tex2jax_process\">$A_{i, j}$</span> is the town with thesmallest label on the path from town <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span>.<br>It is guaranteed there exists a solution given the providedvalues.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N-1$</span> lines,each with two space-separated integers <span class=\"tex2jax_process\">$A_ i B_ i$</span> representing an edge inyour reconstructed town map.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integers, <span class=\"tex2jax_process\">$N$</span>, the number of towns.<br><span class=\"tex2jax_process\">$N$</span> lines follows, the<span class=\"tex2jax_process\">$i^{th}$</span> line contains<span class=\"tex2jax_process\">$N$</span> space-separatedintegers, <span class=\"tex2jax_process\">$A_{i, 1} A_{i, 2}\\dots A_{i, N}$</span> where <span class=\"tex2jax_process\">$A_{i, j}$</span> is the town with thesmallest label on the path from town <span class=\"tex2jax_process\">$i$</span> to <span class=\"tex2jax_process\">$j$</span>.<br>It is guaranteed there exists a solution given the providedvalues.</p>",
+    "text": "The first line contains a single integers, N, the number of towns. N lines follows, the i^{th} line contains N space-separated integers, $A_{i, 1} A_{i, 2} \\dots A_{i, N} where A_{i, j}$ is the town with the smallest label on the path from town i to j. It is guaranteed there exists a solution given the provided values."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N-1$</span> lines,each with two space-separated integers <span class=\"tex2jax_process\">$A_ i B_ i$</span> representing an edge inyour reconstructed town map.</p>",
+    "text": "Output N-1 lines, each with two space-separated integers A_ i B_ i representing an edge in your reconstructed town map."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 1 1 \n1 2 1 \n1 1 3",
+      "output": "2 1\n3 1"
+    },
+    {
+      "input": "6\n1 1 1 1 1 1 \n1 2 2 2 2 2 \n1 2 3 2 2 2 \n1 2 2 4 2 2 \n1 2 2 2 5 2 \n1 2 2 2 2 6",
+      "output": "2 3\n2 4\n2 5\n2 6\n1 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Teow Hua Jun"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "51",
+    "fullSolves": "56",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

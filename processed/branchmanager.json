@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/branchmanager",
+  "ProblemTitle": "Branch Manager",
+  "ProblemSlug": "branchmanager",
+  "ProblemDescription": "You are managing a transportation network of one-way roads between cities. People travel through the transportation network one by one in order all starting from the same city, and each person waits for the person before them to stop moving before starting. The people follow a simple algorithm until they reach their destination: they will look at all the outgoing roads from the current city, and choose the one that leads to the city with the smallest label. A person will stop when they either reach their destination, or reach a city with no outgoing roads. If at any point someone fails to reach their destination, the rest of the people still waiting in line will leave. Before each person enters the transportation network, you can permanently close down any subset of roads to guarantee they reach their destination. The roads that you choose to close down will not be available for future people. There are n cities, labeled from 1 to n. There are n-1 directed roads, and each road will always be from a lower labeled city to a higher labeled one. The network will form a rooted tree with city 1 as the root. There are m people that want to travel through the network. Each person starts from city 1, and has a specific destination city d in mind. These people will line up in the given order. What is the maximum number of people you can route correctly to their destination if you close roads optimally? Input The first line of input contains two integers n and m ($2 \\le n,m \\le 2 * 10^5), where n$ is the number of cities and m is the number of people. Each of the next n-1 lines contains two integers a and b ($1 \\le a < b \\le n$), denoting a directed road from city a to b. These roads will describe a rooted tree with city 1 as the root. Each of the next m lines contains a single integer d ($2 \\le d \\le n$), denoting the destination city of the next person in line. Output Output a single integer, which is the maximum number of people you can route to the correct destination.",
+  "ProblemDescriptionHtml": "<p>You are managing a transportation network of one-way roadsbetween cities. People travel through the transportationnetwork one by one in order all starting from the same city,and each person waits for the person before them to stop movingbefore starting. The people follow a simple algorithm untilthey reach their destination: they will look at all theoutgoing roads from the current city, and choose the one thatleads to the city with the smallest label. A person will stopwhen they either reach their destination, or reach a city withno outgoing roads. If at any point someone fails to reach theirdestination, the rest of the people still waiting in line willleave.</p><p>Before each person enters the transportation network, youcan permanently close down any subset of roads to guaranteethey reach their destination. The roads that you choose toclose down will not be available for future people.</p><p>There are <span class=\"tex2jax_process\">$n$</span> cities,labeled from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. There are<span class=\"tex2jax_process\">$n-1$</span> directed roads, andeach road will always be from a lower labeled city to a higherlabeled one. The network will form a rooted tree with city<span class=\"tex2jax_process\">$1$</span> as the root. There are<span class=\"tex2jax_process\">$m$</span> people that want totravel through the network. Each person starts from city<span class=\"tex2jax_process\">$1$</span>, and has a specificdestination city <span class=\"tex2jax_process\">$d$</span> inmind. These people will line up in the given order. What is themaximum number of people you can route correctly to theirdestination if you close roads optimally?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n,m \\le 2 \\times 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of cities and<span class=\"tex2jax_process\">$m$</span> is the number ofpeople.</p><p>Each of the next <span class=\"tex2jax_process\">$n-1$</span>lines contains two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), denoting a directed road from city<span class=\"tex2jax_process\">$a$</span> to <span class=\"tex2jax_process\">$b$</span>. These roads will describe arooted tree with city <span class=\"tex2jax_process\">$1$</span>as the root.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$2\\le d \\le n$</span>), denoting the destination city of the nextperson in line.</p><h2>Output</h2><p>Output a single integer, which is the maximum number ofpeople you can route to the correct destination.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n,m \\le 2 \\times 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of cities and<span class=\"tex2jax_process\">$m$</span> is the number ofpeople.</p><p>Each of the next <span class=\"tex2jax_process\">$n-1$</span>lines contains two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), denoting a directed road from city<span class=\"tex2jax_process\">$a$</span> to <span class=\"tex2jax_process\">$b$</span>. These roads will describe arooted tree with city <span class=\"tex2jax_process\">$1$</span>as the root.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$2\\le d \\le n$</span>), denoting the destination city of the nextperson in line.</p>",
+    "text": "The first line of input contains two integers n and m ($2 \\le n,m \\le 2 * 10^5), where n$ is the number of cities and m is the number of people. Each of the next n-1 lines contains two integers a and b ($1 \\le a < b \\le n$), denoting a directed road from city a to b. These roads will describe a rooted tree with city 1 as the root. Each of the next m lines contains a single integer d ($2 \\le d \\le n$), denoting the destination city of the next person in line."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the maximum number ofpeople you can route to the correct destination.</p>",
+    "text": "Output a single integer, which is the maximum number of people you can route to the correct destination."
+  },
+  "SampleIO": [
+    {
+      "input": "8 5\n1 2\n4 8\n4 6\n1 4\n2 5\n4 7\n2 3\n5\n2\n6\n4\n8",
+      "output": "5"
+    },
+    {
+      "input": "4 4\n1 2\n1 3\n1 4\n3\n2\n3\n4",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lewin Gan"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "312",
+    "fullSolves": "163",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

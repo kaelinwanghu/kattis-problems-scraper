@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/fallingsnow",
+  "ProblemTitle": "Falling Snow",
+  "ProblemSlug": "fallingsnow",
+  "ProblemDescription": "Picture by dherrera_96 In the cold and remote areas of northern Sweden, a young boy named Anton lives. Being born to a family of pistvakts (an occupation that involves drinking moonshine called “bäverhojt”, hunting bears and occasionally handling safety in the mountains), he has been handed the responsibility of mounting temperature sensors in the Scandinavian Mountains. Anton has to place three identical sensors along the mountain range, which can be modeled as a one-dimensional number line. A lot of snow fell during the winter, and the sensors need to be placed at points with an ascending order of snow levels, since they work best arranged that way. This means that at the point of the leftmost sensor, the snow level must be strictly less than that of the other sensors, and at the point of the rightmost sensor, the snow level must instead be the strictly higher than that of the other sensors. Anton may also only place sensors at integer points. His house is located at point 0, and no sensor may be placed to the left of the house. Even with this limitation, there can be a huge number of ways in which he can place the sensors. Anton has saved the log of where snow has fallen during the winter, given as a number of ranges [a, b], indicating that 1 meter of snow fell between and including points a and b. If snow fell k times over a certain point, the snow level in that point is k. Can you help him calculate the number of ways he may place the sensors? Input The first line of input contains a number 0 \\le n \\le 10^5, the number of entries Anton has in his snow log. Then follow n lines, each containing the two numbers $0 \\le a \\le b \\le 10^{18}$, denoting an interval in which snow fell. Output Output consists of a single integer – the number of ways in which Anton can place the sensors. This number may be large, so output the remainder modulo $1\\, 000\\, 000\\, 009$. If there is no way Anton can place the sensors, you should instead output the string “shovel time!”, since Anton then must take his snowmobile and manually construct three points with the sought property.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/fallingsnow/file/statement/en/img-0001.jpg\" alt=\"/problems/fallingsnow/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture by <a href=\"http://www.flickr.com/photos/dph1110/474898354/sizes/z/in/photostream/\">dherrera_96</a></div></div><p>In the cold and remote areas of northern Sweden, a young boynamed Anton lives. Being born to a family of <em>pistvakts</em>(an occupation that involves drinking moonshine called“bäverhojt”, hunting bears and occasionally handling safety inthe mountains), he has been handed the responsibility ofmounting temperature sensors in the Scandinavian Mountains.Anton has to place three identical sensors along the mountainrange, which can be modeled as a one-dimensional numberline.</p><p>A lot of snow fell during the winter, and the sensors needto be placed at points with an ascending order of snow levels,since they work best arranged that way. This means that at thepoint of the leftmost sensor, the snow level must be strictlyless than that of the other sensors, and at the point of therightmost sensor, the snow level must instead be the strictlyhigher than that of the other sensors. Anton may also onlyplace sensors at integer points. His house is located at point<span class=\"tex2jax_process\">$0$</span>, and no sensor may beplaced to the left of the house.</p><p>Even with this limitation, there can be a huge number ofways in which he can place the sensors. Anton has saved the logof where snow has fallen during the winter, given as a numberof ranges <span class=\"tex2jax_process\">$[a, b]$</span>,indicating that 1 meter of snow fell between and includingpoints <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span>. If snow fell<span class=\"tex2jax_process\">$k$</span> times over a certainpoint, the snow level in that point is <span class=\"tex2jax_process\">$k$</span>. Can you help him calculate thenumber of ways he may place the sensors?</p><h2>Input</h2><p>The first line of input contains a number <span class=\"tex2jax_process\">$0 \\le n \\le 10^5$</span>, the number ofentries Anton has in his snow log. Then follow <span class=\"tex2jax_process\">$n$</span> lines, each containing the twonumbers <span class=\"tex2jax_process\">$0 \\le a \\le b \\le10^{18}$</span>, denoting an interval in which snow fell.</p><h2>Output</h2><p>Output consists of a single integer – the number of ways inwhich Anton can place the sensors. This number may be large, sooutput the remainder modulo <span class=\"tex2jax_process\">$1\\,000\\, 000\\, 009$</span>. If there is no way Anton can place thesensors, you should instead output the string “<tt class=\"ttfamily\">shovel time!</tt>”, since Anton then must take hissnowmobile and manually construct three points with the soughtproperty.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a number <span class=\"tex2jax_process\">$0 \\le n \\le 10^5$</span>, the number ofentries Anton has in his snow log. Then follow <span class=\"tex2jax_process\">$n$</span> lines, each containing the twonumbers <span class=\"tex2jax_process\">$0 \\le a \\le b \\le10^{18}$</span>, denoting an interval in which snow fell.</p>",
+    "text": "The first line of input contains a number 0 \\le n \\le 10^5, the number of entries Anton has in his snow log. Then follow n lines, each containing the two numbers $0 \\le a \\le b \\le 10^{18}$, denoting an interval in which snow fell."
+  },
+  "OutputSection": {
+    "html": "<p>Output consists of a single integer – the number of ways inwhich Anton can place the sensors. This number may be large, sooutput the remainder modulo <span class=\"tex2jax_process\">$1\\,000\\, 000\\, 009$</span>. If there is no way Anton can place thesensors, you should instead output the string “<tt class=\"ttfamily\">shovel time!</tt>”, since Anton then must take hissnowmobile and manually construct three points with the soughtproperty.</p>",
+    "text": "Output consists of a single integer – the number of ways in which Anton can place the sensors. This number may be large, so output the remainder modulo $1\\, 000\\, 000\\, 009$. If there is no way Anton can place the sensors, you should instead output the string “shovel time!”, since Anton then must take his snowmobile and manually construct three points with the sought property."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 1\n2 3\n2 3",
+      "output": "2"
+    },
+    {
+      "input": "3\n0 0\n2 3\n2 3",
+      "output": "shovel time!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Oskar Werkelin Ahlin",
+      "Johan Sannemo"
+    ],
+    "source": "KTH Training",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "421",
+    "fullSolves": "43",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

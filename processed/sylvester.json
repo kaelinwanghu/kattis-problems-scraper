@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/sylvester",
+  "ProblemTitle": "Sylvester Construction",
+  "ProblemSlug": "sylvester",
+  "ProblemDescription": "A Hadamard matrix of order n is an n * n matrix containing only 1s and -1s, called H_{n}, such that $H_{n} * H_{n}^{\\top } = n * I_{n} where I_{n} is the n * n$ identity matrix. An interesting property of Hadamard matrices is that they have the maximum possible determinant of any n * n matrix with elements in the range [-1, 1]. Hadamard matrices have applications in error correcting codes and weighing design problems. The Sylvester construction is a way to create a Hadamard matrix of size 2n given H_{n}. H_{2n} can be constructed as:\\begin{align*} H_{2n} & = \\left( \\begin{array}{ll} H_ n & H_ n \\\\ H_ n & -H_ n \\\\ \\end{array}\\right) \\end{align*} For example:\\begin{align*} H_{1} & = \\left( \\begin{array}{l} 1 \\\\ \\end{array}\\right) \\\\ H_{2} & = \\left( \\begin{array}{ll} 1 & 1 \\\\ 1 & -1 \\\\ \\end{array}\\right), \\end{align*} and so on. In this problem you are required to print a part of a Hadamard matrix constructed in the way described above. Input The first number in the input is the number of test cases to follow. For each test case there are five integers: n, x, y, w and h. n will be between 1 and 2^{62} (inclusive) and will be a power of 2. x is the column and y is the row of the upper left corner of the sub matrix to be printed, and w and h specify the width and height respectively. Coordinates are zero based, so 0 \\le x,y < n. You can assume that the sub matrix will fit entirely inside the whole matrix and that $0 < w,h \\le 20. There will be no more than 1000$ test cases. Output For each test case print the sub matrix followed by an empty line.",
+  "ProblemDescriptionHtml": "<p>A Hadamard matrix of order <span class=\"tex2jax_process\">$n$</span> is an <span class=\"tex2jax_process\">$n \\times n$</span> matrix containing only<span class=\"tex2jax_process\">$1$</span>s and <span class=\"tex2jax_process\">$-1$</span>s, called <span class=\"tex2jax_process\">$H_{n}$</span>, such that <span class=\"tex2jax_process\">$H_{n} \\cdot H_{n}^{\\top } = n \\cdotI_{n}$</span> where <span class=\"tex2jax_process\">$I_{n}$</span> is the <span class=\"tex2jax_process\">$n \\times n$</span> identity matrix. Aninteresting property of Hadamard matrices is that they have themaximum possible determinant of any <span class=\"tex2jax_process\">$n \\times n$</span> matrix with elements inthe range <span class=\"tex2jax_process\">$[-1, 1]$</span>.Hadamard matrices have applications in error correcting codesand weighing design problems.</p><p>The Sylvester construction is a way to create a Hadamardmatrix of size <span class=\"tex2jax_process\">$2n$</span> given<span class=\"tex2jax_process\">$H_{n}$</span>. <span class=\"tex2jax_process\">$H_{2n}$</span> can be constructedas:</p><span class=\"tex2jax_process\">\\begin{align*} H_{2n}&amp; = \\left( \\begin{array}{ll} H_ n &amp; H_ n \\\\ H_ n &amp;-H_ n \\\\ \\end{array}\\right) \\end{align*}</span><p>For example:</p><span class=\"tex2jax_process\">\\begin{align*}H_{1} &amp; = \\left( \\begin{array}{l} 1 \\\\ \\end{array}\\right)\\\\ H_{2} &amp; = \\left( \\begin{array}{ll} 1 &amp; 1 \\\\ 1 &amp;-1 \\\\ \\end{array}\\right), \\end{align*}</span><p>and so on. In this problem you are required to print a partof a Hadamard matrix constructed in the way describedabove.</p><h2>Input</h2><p>The first number in the input is the number of test cases tofollow. For each test case there are five integers:<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span>. <span class=\"tex2jax_process\">$n$</span> will be between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2^{62}$</span> (inclusive) and will be apower of <span class=\"tex2jax_process\">$2$</span>. <span class=\"tex2jax_process\">$x$</span> is the column and <span class=\"tex2jax_process\">$y$</span> is the row of the upper leftcorner of the sub matrix to be printed, and <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> specify the width and heightrespectively. Coordinates are zero based, so <span class=\"tex2jax_process\">$0 \\le x,y &lt; n$</span>. You can assumethat the sub matrix will fit entirely inside the whole matrixand that <span class=\"tex2jax_process\">$0 &lt; w,h \\le20$</span>. There will be no more than <span class=\"tex2jax_process\">$1000$</span> test cases.</p><h2>Output</h2><p>For each test case print the sub matrix followed by an emptyline.</p>",
+  "InputSection": {
+    "html": "<p>The first number in the input is the number of test cases tofollow. For each test case there are five integers:<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span>. <span class=\"tex2jax_process\">$n$</span> will be between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2^{62}$</span> (inclusive) and will be apower of <span class=\"tex2jax_process\">$2$</span>. <span class=\"tex2jax_process\">$x$</span> is the column and <span class=\"tex2jax_process\">$y$</span> is the row of the upper leftcorner of the sub matrix to be printed, and <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> specify the width and heightrespectively. Coordinates are zero based, so <span class=\"tex2jax_process\">$0 \\le x,y &lt; n$</span>. You can assumethat the sub matrix will fit entirely inside the whole matrixand that <span class=\"tex2jax_process\">$0 &lt; w,h \\le20$</span>. There will be no more than <span class=\"tex2jax_process\">$1000$</span> test cases.</p>",
+    "text": "The first number in the input is the number of test cases to follow. For each test case there are five integers: n, x, y, w and h. n will be between 1 and 2^{62} (inclusive) and will be a power of 2. x is the column and y is the row of the upper left corner of the sub matrix to be printed, and w and h specify the width and height respectively. Coordinates are zero based, so 0 \\le x,y < n. You can assume that the sub matrix will fit entirely inside the whole matrix and that $0 < w,h \\le 20. There will be no more than 1000$ test cases."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case print the sub matrix followed by an emptyline.</p>",
+    "text": "For each test case print the sub matrix followed by an empty line."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 0 0 2 2\n4 1 1 3 3\n268435456 12345 67890 11 12",
+      "output": "1 1\n1 -1\n\n-1 1 -1\n1 -1 -1\n-1 -1 1\n\n1 -1 -1 1 1 -1 -1 1 1 -1 -1\n-1 -1 1 1 -1 -1 1 1 -1 -1 1\n1 1 1 -1 -1 -1 -1 1 1 1 1\n-1 1 -1 -1 1 -1 1 1 -1 1 -1\n1 -1 -1 -1 -1 1 1 1 1 -1 -1\n-1 -1 1 -1 1 1 -1 1 -1 -1 1\n-1 -1 -1 -1 -1 -1 -1 1 1 1 1\n1 -1 1 -1 1 -1 1 1 -1 1 -1\n-1 1 1 -1 -1 1 1 1 1 -1 -1\n1 1 -1 -1 1 1 -1 1 -1 -1 1\n-1 -1 -1 1 1 1 1 1 1 1 1\n1 -1 1 1 -1 1 -1 1 -1 1 -1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.2",
+    "difficultyLabel": "Easy",
+    "source": "Norwegian/Swedish Championships 2004",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "199",
+    "fullSolves": "690",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "753"
+    ]
+  }
+}

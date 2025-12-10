@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Befunge &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Befunge
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Befunge</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Befunge</h1>
+                                                                <span class="info_label">Languages</span>
+                        <span class="flex gap-3">
+                            <span class="bubble-container">
+                                                                    <a class="bubble" href="/problems/befunge/da" title="Dansk">da</a>
+                                                                    <a class="bubble" href="/problems/befunge/en" title="English">en</a>
+                                                                    <a class="bubble" href="/problems/befunge/is" title="Íslenska">is</a>
+                                                            </span>
+                        </span>
+                                                                
+  <div class="problembody">
+    <div style="width:30.00%" class="illustration">
+      <img src="/problems/befunge/file/statement/en/img-0001.png"
+      alt="/problems/befunge/file/statement/en/img-0001.png" class=
+      "illustration">
+      <div class="description"></div>
+    </div>
+    <p>Befunge is a two-dimensional, stack-based, self-modifying
+    programming language, described as a cross between Forth and
+    Lemmings. It was created in 1993 by Chris Pressey. A Befunge
+    program is written on a <span class="tex2jax_process">$25\times
+    80$</span> torus of characters; control flow is choreographed
+    by following arrow-like symbols. There is a single stack of
+    integers; popping from an empty stack returns the
+    integer&nbsp;<span class="tex2jax_process">$0$</span>.</p>
+    <p>The instructions are:</p>
+    <table class="tabular" cellspacing="0">
+      <tr>
+        <td style="text-align:left">
+          <p>Digit</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">0</tt>–<tt class=
+          "ttfamily">9</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Push this (one-digit) number onto the stack.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Binary operator</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">+-*/%</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span> and
+          <span class="tex2jax_process">$b$</span>, then push
+          <span class="tex2jax_process">$b\oplus a$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Negation</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">!</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span>. If
+          <span class="tex2jax_process">$a=0$</span> then push
+          <span class="tex2jax_process">$1$</span> else
+          <span class="tex2jax_process">$0$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Greater than</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">‘</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span> and
+          <span class="tex2jax_process">$b$</span>. If <span class=
+          "tex2jax_process">$b&gt;a$</span> then push <span class=
+          "tex2jax_process">$1$</span> else <span class=
+          "tex2jax_process">$0$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Arrows</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">&lt;&gt;^v</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Set the direction to left, right, up, down.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Horizontal select</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>_</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span>; set the
+          direction to right if <span class=
+          "tex2jax_process">$a=0$</span>, else left.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Vertical select</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>|</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span>; set the
+          direction to down if <span class=
+          "tex2jax_process">$a=0$</span>, else up.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>String mode</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>"</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Push the following characters’ ASCII value until the
+          next <tt>"</tt></p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Duplicate</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">:</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span>, push
+          <span class="tex2jax_process">$a$</span> twice.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Put</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">p</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$r$</span>,
+          <span class="tex2jax_process">$c$</span>, and
+          <span class="tex2jax_process">$v$</span>. Put
+          <span class="tex2jax_process">$v$</span> at
+          row&nbsp;<span class="tex2jax_process">$r$</span>, column
+          <span class="tex2jax_process">$c$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Get</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">g</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$r$</span> and
+          <span class="tex2jax_process">$c$</span>. Push the value
+          at row&nbsp;<span class="tex2jax_process">$r$</span>,
+          column <span class="tex2jax_process">$c$</span>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Swap</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>\</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Swap two values on top of the stack.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Discard</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>$</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop (and discard the result.)</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Print number</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">.</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span> and
+          output <span class="tex2jax_process">$a$</span> as an
+          integer followed by a space.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Print character</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">,</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Pop <span class="tex2jax_process">$a$</span> and
+          output the <span class="tex2jax_process">$a$</span>th
+          ASCII character.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Bridge</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt>#</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>Skip next cell.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>End</p>
+        </td>
+        <td style="text-align:left">
+          <p><tt class="ttfamily">@</tt></p>
+        </td>
+        <td style="text-align:left">
+          <p>End program.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="text-align:left">
+          <p>Pass</p>
+        </td>
+        <td style="text-align:left">&nbsp;</td>
+        <td style="text-align:left">
+          <p>(Space.) Does nothing.</p>
+        </td>
+      </tr>
+    </table>
+    <p>Control begins at the leftmost character of the first line
+    of code and proceeds to the right.</p>
+    <p>For <span class=
+    "tex2jax_process">$b$</span><tt>/</tt><span class=
+    "tex2jax_process">$a$</span> and <span class=
+    "tex2jax_process">$b$</span><tt>%</tt><span class=
+    "tex2jax_process">$a$</span> you can assume <span class=
+    "tex2jax_process">$b\geq 0$</span> and <span class=
+    "tex2jax_process">$a&gt;0$</span>. Division is integer
+    division, rounded down. For put and get, you can assume
+    <span class="tex2jax_process">$0\leq r\leq 24$</span> and
+    <span class="tex2jax_process">$0\leq c\leq 79$</span>. No
+    arithmetic operation produces a number outside of the range
+    <span class="tex2jax_process">$-2\, 147\, 483\, 648$</span> to
+    <span class="tex2jax_process">$2\, 147\, 483\, 647$</span>.
+    Every character output by <tt class="ttfamily">,</tt> is a
+    printable character in the ASCII range <span class=
+    "tex2jax_process">$20$</span>–<span class=
+    "tex2jax_process">$126$</span> or the newline character with
+    ASCII code&nbsp;<span class="tex2jax_process">$10$</span>. It
+    is guaranteed that the program runs for at most <span class=
+    "tex2jax_process">$1\, 000\, 000$</span>&nbsp;steps and
+    produces at least one non-whitespace symbol.</p>
+    <h2>Input</h2>
+    <ul class="itemize">
+      <li>
+        <p>One line with the number <span class=
+        "tex2jax_process">$n\in \{ 1,\ldots , 25\} $</span> of
+        Befunge code lines.</p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$n$</span> lines of
+        Befunge code, each containing at most <span class=
+        "tex2jax_process">$80$</span> characters.</p>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>The output of the Befunge program.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>1
+67*.@
+</pre>
+        </td>
+        <td>
+          <pre>42
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>5
+&gt;              v
+v  ,,,,,"Hello"&lt;
+&gt;48*,          v
+v,,,,,,"World!"&lt;
+&gt;25*,@
+</pre>
+        </td>
+        <td>
+          <pre>Hello World!
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 3</th>
+        <th>Sample Output 3</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>3
+&gt;25*"!dlroW olleH":v
+                v:,_@
+                &gt;  ^
+</pre>
+        </td>
+        <td>
+          <pre>Hello World!
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 4</th>
+        <th>Sample Output 4</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+#v&gt;                                                                            #
+ &gt;19+"sreehC",,,,,,,@ Unreachable code is comments. Note bridge in cell (0, 80).
+</pre>
+        </td>
+        <td>
+          <pre>Cheers
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 5</th>
+        <th>Sample Output 5</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>3
+ v&gt;25*"sreehC",,,,,,,@ 
+1&gt;|&gt;                 #
+  &gt;^ Lines are 80 wide
+</pre>
+        </td>
+        <td>
+          <pre>Cheers
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 6</th>
+        <th>Sample Output 6</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>1
+05-. 12/. 67*. 67*, 83%. "x". ")-"87*2+,,, " ", 1\.. 1:.. 10$. 0!. @
+</pre>
+        </td>
+        <td>
+          <pre>-5 0 42 *2 120 :-) 0 1 1 1 1 1 </pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 7</th>
+        <th>Sample Output 7</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>1
+"B"70p"A",25*,@
+</pre>
+        </td>
+        <td>
+          <pre>B
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 8</th>
+        <th>Sample Output 8</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>6
+^v3:-1$$_,#! #:&lt;\*52",Take one down, pass it around,"*520     &lt;
+^     &gt;0"elttob erom oN"&gt;:#,_$"s"\1-#v_$&gt;0"reeb fo "&gt;:#,_$:2-!|
+&gt;&gt;\:!#^_:.&gt;0"elttob"    ^            &gt;, ^
+^1:_@#:,,,".":&lt;_v#!-3\*25$_,#! #:&lt;" on the wall"0             &lt;
+^2:,,","        &lt;
+&lt;v1:*9+29
+</pre>
+        </td>
+        <td>
+          <pre>99 bottles of beer on the wall,
+99 bottles of beer,
+Take one down, pass it around,
+98 bottles of beer on the wall.
+
+98 bottles of beer on the wall,
+98 bottles of beer,
+Take one down, pass it around,
+97 bottles of beer on the wall.
+
+97 bottles of beer on the wall,
+97 bottles of beer,
+Take one down, pass it around,
+96 bottles of beer on the wall.
+
+96 bottles of beer on the wall,
+96 bottles of beer,
+Take one down, pass it around,
+95 bottles of beer on the wall.
+
+95 bottles of beer on the wall,
+95 bottles of beer,
+Take one down, pass it around,
+94 bottles of beer on the wall.
+
+94 bottles of beer on the wall,
+94 bottles of beer,
+Take one down, pass it around,
+93 bottles of beer on the wall.
+
+93 bottles of beer on the wall,
+93 bottles of beer,
+Take one down, pass it around,
+92 bottles of beer on the wall.
+
+92 bottles of beer on the wall,
+92 bottles of beer,
+Take one down, pass it around,
+91 bottles of beer on the wall.
+
+91 bottles of beer on the wall,
+91 bottles of beer,
+Take one down, pass it around,
+90 bottles of beer on the wall.
+
+90 bottles of beer on the wall,
+90 bottles of beer,
+Take one down, pass it around,
+89 bottles of beer on the wall.
+
+89 bottles of beer on the wall,
+89 bottles of beer,
+Take one down, pass it around,
+88 bottles of beer on the wall.
+
+88 bottles of beer on the wall,
+88 bottles of beer,
+Take one down, pass it around,
+87 bottles of beer on the wall.
+
+87 bottles of beer on the wall,
+87 bottles of beer,
+Take one down, pass it around,
+86 bottles of beer on the wall.
+
+86 bottles of beer on the wall,
+86 bottles of beer,
+Take one down, pass it around,
+85 bottles of beer on the wall.
+
+85 bottles of beer on the wall,
+85 bottles of beer,
+Take one down, pass it around,
+84 bottles of beer on the wall.
+
+84 bottles of beer on the wall,
+84 bottles of beer,
+Take one down, pass it around,
+83 bottles of beer on the wall.
+
+83 bottles of beer on the wall,
+83 bottles of beer,
+Take one down, pass it around,
+82 bottles of beer on the wall.
+
+82 bottles of beer on the wall,
+82 bottles of beer,
+Take one down, pass it around,
+81 bottles of beer on the wall.
+
+81 bottles of beer on the wall,
+81 bottles of beer,
+Take one down, pass it around,
+80 bottles of beer on the wall.
+
+80 bottles of beer on the wall,
+80 bottles of beer,
+Take one down, pass it around,
+79 bottles of beer on the wall.
+
+79 bottles of beer on the wall,
+79 bottles of beer,
+Take one down, pass it around,
+78 bottles of beer on the wall.
+
+78 bottles of beer on the wall,
+78 bottles of beer,
+Take one down, pass it around,
+77 bottles of beer on the wall.
+
+77 bottles of beer on the wall,
+77 bottles of beer,
+Take one down, pass it around,
+76 bottles of beer on the wall.
+
+76 bottles of beer on the wall,
+76 bottles of beer,
+Take one down, pass it around,
+75 bottles of beer on the wall.
+
+75 bottles of beer on the wall,
+75 bottles of beer,
+Take one down, pass it around,
+74 bottles of beer on the wall.
+
+74 bottles of beer on the wall,
+74 bottles of beer,
+Take one down, pass it around,
+73 bottles of beer on the wall.
+
+73 bottles of beer on the wall,
+73 bottles of beer,
+Take one down, pass it around,
+72 bottles of beer on the wall.
+
+72 bottles of beer on the wall,
+72 bottles of beer,
+Take one down, pass it around,
+71 bottles of beer on the wall.
+
+71 bottles of beer on the wall,
+71 bottles of beer,
+Take one down, pass it around,
+70 bottles of beer on the wall.
+
+70 bottles of beer on the wall,
+70 bottles of beer,
+Take one down, pass it around,
+69 bottles of beer on the wall.
+
+69 bottles of beer on the wall,
+69 bottles of beer,
+Take one down, pass it around,
+68 bottles of beer on the wall.
+
+68 bottles of beer on the wall,
+68 bottles of beer,
+Take one down, pass it around,
+67 bottles of beer on the wall.
+
+67 bottles of beer on the wall,
+67 bottles of beer,
+Take one down, pass it around,
+66 bottles of beer on the wall.
+
+66 bottles of beer on the wall,
+66 bottles of beer,
+Take one down, pass it around,
+65 bottles of beer on the wall.
+
+65 bottles of beer on the wall,
+65 bottles of beer,
+Take one down, pass it around,
+64 bottles of beer on the wall.
+
+64 bottles of beer on the wall,
+64 bottles of beer,
+Take one down, pass it around,
+63 bottles of beer on the wall.
+
+63 bottles of beer on the wall,
+63 bottles of beer,
+Take one down, pass it around,
+62 bottles of beer on the wall.
+
+62 bottles of beer on the wall,
+62 bottles of beer,
+Take one down, pass it around,
+61 bottles of beer on the wall.
+
+61 bottles of beer on the wall,
+61 bottles of beer,
+Take one down, pass it around,
+60 bottles of beer on the wall.
+
+60 bottles of beer on the wall,
+60 bottles of beer,
+Take one down, pass it around,
+59 bottles of beer on the wall.
+
+59 bottles of beer on the wall,
+59 bottles of beer,
+Take one down, pass it around,
+58 bottles of beer on the wall.
+
+58 bottles of beer on the wall,
+58 bottles of beer,
+Take one down, pass it around,
+57 bottles of beer on the wall.
+
+57 bottles of beer on the wall,
+57 bottles of beer,
+Take one down, pass it around,
+56 bottles of beer on the wall.
+
+56 bottles of beer on the wall,
+56 bottles of beer,
+Take one down, pass it around,
+55 bottles of beer on the wall.
+
+55 bottles of beer on the wall,
+55 bottles of beer,
+Take one down, pass it around,
+54 bottles of beer on the wall.
+
+54 bottles of beer on the wall,
+54 bottles of beer,
+Take one down, pass it around,
+53 bottles of beer on the wall.
+
+53 bottles of beer on the wall,
+53 bottles of beer,
+Take one down, pass it around,
+52 bottles of beer on the wall.
+
+52 bottles of beer on the wall,
+52 bottles of beer,
+Take one down, pass it around,
+51 bottles of beer on the wall.
+
+51 bottles of beer on the wall,
+51 bottles of beer,
+Take one down, pass it around,
+50 bottles of beer on the wall.
+
+50 bottles of beer on the wall,
+50 bottles of beer,
+Take one down, pass it around,
+49 bottles of beer on the wall.
+
+49 bottles of beer on the wall,
+49 bottles of beer,
+Take one down, pass it around,
+48 bottles of beer on the wall.
+
+48 bottles of beer on the wall,
+48 bottles of beer,
+Take one down, pass it around,
+47 bottles of beer on the wall.
+
+47 bottles of beer on the wall,
+47 bottles of beer,
+Take one down, pass it around,
+46 bottles of beer on the wall.
+
+46 bottles of beer on the wall,
+46 bottles of beer,
+Take one down, pass it around,
+45 bottles of beer on the wall.
+
+45 bottles of beer on the wall,
+45 bottles of beer,
+Take one down, pass it around,
+44 bottles of beer on the wall.
+
+44 bottles of beer on the wall,
+44 bottles of beer,
+Take one down, pass it around,
+43 bottles of beer on the wall.
+
+43 bottles of beer on the wall,
+43 bottles of beer,
+Take one down, pass it around,
+42 bottles of beer on the wall.
+
+42 bottles of beer on the wall,
+42 bottles of beer,
+Take one down, pass it around,
+41 bottles of beer on the wall.
+
+41 bottles of beer on the wall,
+41 bottles of beer,
+Take one down, pass it around,
+40 bottles of beer on the wall.
+
+40 bottles of beer on the wall,
+40 bottles of beer,
+Take one down, pass it around,
+39 bottles of beer on the wall.
+
+39 bottles of beer on the wall,
+39 bottles of beer,
+Take one down, pass it around,
+38 bottles of beer on the wall.
+
+38 bottles of beer on the wall,
+38 bottles of beer,
+Take one down, pass it around,
+37 bottles of beer on the wall.
+
+37 bottles of beer on the wall,
+37 bottles of beer,
+Take one down, pass it around,
+36 bottles of beer on the wall.
+
+36 bottles of beer on the wall,
+36 bottles of beer,
+Take one down, pass it around,
+35 bottles of beer on the wall.
+
+35 bottles of beer on the wall,
+35 bottles of beer,
+Take one down, pass it around,
+34 bottles of beer on the wall.
+
+34 bottles of beer on the wall,
+34 bottles of beer,
+Take one down, pass it around,
+33 bottles of beer on the wall.
+
+33 bottles of beer on the wall,
+33 bottles of beer,
+Take one down, pass it around,
+32 bottles of beer on the wall.
+
+32 bottles of beer on the wall,
+32 bottles of beer,
+Take one down, pass it around,
+31 bottles of beer on the wall.
+
+31 bottles of beer on the wall,
+31 bottles of beer,
+Take one down, pass it around,
+30 bottles of beer on the wall.
+
+30 bottles of beer on the wall,
+30 bottles of beer,
+Take one down, pass it around,
+29 bottles of beer on the wall.
+
+29 bottles of beer on the wall,
+29 bottles of beer,
+Take one down, pass it around,
+28 bottles of beer on the wall.
+
+28 bottles of beer on the wall,
+28 bottles of beer,
+Take one down, pass it around,
+27 bottles of beer on the wall.
+
+27 bottles of beer on the wall,
+27 bottles of beer,
+Take one down, pass it around,
+26 bottles of beer on the wall.
+
+26 bottles of beer on the wall,
+26 bottles of beer,
+Take one down, pass it around,
+25 bottles of beer on the wall.
+
+25 bottles of beer on the wall,
+25 bottles of beer,
+Take one down, pass it around,
+24 bottles of beer on the wall.
+
+24 bottles of beer on the wall,
+24 bottles of beer,
+Take one down, pass it around,
+23 bottles of beer on the wall.
+
+23 bottles of beer on the wall,
+23 bottles of beer,
+Take one down, pass it around,
+22 bottles of beer on the wall.
+
+22 bottles of beer on the wall,
+22 bottles of beer,
+Take one down, pass it around,
+21 bottles of beer on the wall.
+
+21 bottles of beer on the wall,
+21 bottles of beer,
+Take one down, pass it around,
+20 bottles of beer on the wall.
+
+20 bottles of beer on the wall,
+20 bottles of beer,
+Take one down, pass it around,
+19 bottles of beer on the wall.
+
+19 bottles of beer on the wall,
+19 bottles of beer,
+Take one down, pass it around,
+18 bottles of beer on the wall.
+
+18 bottles of beer on the wall,
+18 bottles of beer,
+Take one down, pass it around,
+17 bottles of beer on the wall.
+
+17 bottles of beer on the wall,
+17 bottles of beer,
+Take one down, pass it around,
+16 bottles of beer on the wall.
+
+16 bottles of beer on the wall,
+16 bottles of beer,
+Take one down, pass it around,
+15 bottles of beer on the wall.
+
+15 bottles of beer on the wall,
+15 bottles of beer,
+Take one down, pass it around,
+14 bottles of beer on the wall.
+
+14 bottles of beer on the wall,
+14 bottles of beer,
+Take one down, pass it around,
+13 bottles of beer on the wall.
+
+13 bottles of beer on the wall,
+13 bottles of beer,
+Take one down, pass it around,
+12 bottles of beer on the wall.
+
+12 bottles of beer on the wall,
+12 bottles of beer,
+Take one down, pass it around,
+11 bottles of beer on the wall.
+
+11 bottles of beer on the wall,
+11 bottles of beer,
+Take one down, pass it around,
+10 bottles of beer on the wall.
+
+10 bottles of beer on the wall,
+10 bottles of beer,
+Take one down, pass it around,
+9 bottles of beer on the wall.
+
+9 bottles of beer on the wall,
+9 bottles of beer,
+Take one down, pass it around,
+8 bottles of beer on the wall.
+
+8 bottles of beer on the wall,
+8 bottles of beer,
+Take one down, pass it around,
+7 bottles of beer on the wall.
+
+7 bottles of beer on the wall,
+7 bottles of beer,
+Take one down, pass it around,
+6 bottles of beer on the wall.
+
+6 bottles of beer on the wall,
+6 bottles of beer,
+Take one down, pass it around,
+5 bottles of beer on the wall.
+
+5 bottles of beer on the wall,
+5 bottles of beer,
+Take one down, pass it around,
+4 bottles of beer on the wall.
+
+4 bottles of beer on the wall,
+4 bottles of beer,
+Take one down, pass it around,
+3 bottles of beer on the wall.
+
+3 bottles of beer on the wall,
+3 bottles of beer,
+Take one down, pass it around,
+2 bottles of beer on the wall.
+
+2 bottles of beer on the wall,
+2 bottles of beer,
+Take one down, pass it around,
+1 bottle of beer on the wall.
+
+1 bottle of beer on the wall,
+1 bottle of beer,
+Take one down, pass it around,
+No more bottles of beer on the wall.
+
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="befunge"
+                                                                                        data-submit-url="/problems/befunge/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="8718310986848717507387536179149709685832"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">8.0</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/befunge/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/befunge/file/statement/samples.zip" class="flex gap-3" download="befunge.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Thore%20Husfeldt">Thore Husfeldt</a></span><span class="flex gap-3"><a href="/problem-sources/Will%20Code%20for%20Drinks%202024">Will Code for Drinks 2024</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="e5ace91f87762ecd76c9e268e7cfdb94ec65c68fd3b2d8bfc85d8a92151ebacb" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

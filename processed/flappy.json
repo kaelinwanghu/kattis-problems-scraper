@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/flappy",
+  "ProblemTitle": "Flappy Bird",
+  "ProblemSlug": "flappy",
+  "ProblemDescription": "Help the bird Faby to navigate through a sequence of n pairs of pipes, by finding the shortest line he can fly on to reach his destination. For simplicity, we represent Faby as a single point in the plane and assume every pipe has width zero. This way, the gap between every pair of pipes can be represented as an interval on the y axis. The bird starts out at $s = (x_s, y_s) and his goal is to reach t = (x_t, y_t)$. Find the shortest line from s to t, passing through all intervals in between in increasing order of their x coordinates. Figure 1: Visualisation of the second sample input. The red lines represent the intervals and the black line the shortest possible path. Faby and the black dots are the points in the output. Note that (2, 1) can optionally be included in the output too. Input The input consists of: One line with four integers x_s, y_s, x_t and y_t ($-10^9 \\le x_s, y_s, x_t, y_t \\le 10^9$), the start and end points. One line with an integer n\\ (0 \\le n \\le 10^6), the number of intervals. n lines, the ith of which contains three integer $x_i, y_{i,1} and y_{i,2} (-10^9 \\le x_i, y_{i, 1}, y_{i, 2} \\le 10^9, y_{i, 1} < y_{i, 2}$), the intervals. It can be assumed that $x_s < x_1 < \\dots < x_n < x_t$. Output Output a sequence of k $(2 \\le k \\le n+2) points p_1, \\dots , p_k$, one per line, such that: All points have integer coordinates. p_1 = s and p_k = t. Let P be the path obtained by connecting \\overline{p_i p_{i+1}} for all 1 \\le i < k. Then: P passes through all intervals in increasing order of their x coordinates. The length of P is minimal. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<p>Help the bird Faby to navigate through a sequence of<span class=\"tex2jax_process\">$n$</span> pairs of pipes, byfinding the shortest line he can fly on to reach hisdestination. For simplicity, we represent Faby as a singlepoint in the plane and assume every pipe has width zero. Thisway, the gap between every pair of pipes can be represented asan interval on the <span class=\"tex2jax_process\">$y$</span>axis. The bird starts out at <span class=\"tex2jax_process\">$s =(x_s, y_s)$</span> and his goal is to reach <span class=\"tex2jax_process\">$t = (x_t, y_t)$</span>. Find the shortestline from <span class=\"tex2jax_process\">$s$</span> to<span class=\"tex2jax_process\">$t$</span>, passing through allintervals in between in increasing order of their <span class=\"tex2jax_process\">$x$</span> coordinates.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/flappy/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample2}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualisation of the second sampleinput. The red lines represent the intervals and theblack line the shortest possible path. Faby and the blackdots are the points in the output. Note that <span class=\"tex2jax_process\">$(2, 1)$</span> can optionally beincluded in the output too.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$x_s, y_s, x_t$</span> and <span class=\"tex2jax_process\">$y_t$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x_s, y_s, x_t, y_t \\le10^9$</span>), the start and end points.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$n\\ (0 \\le n \\le 10^6)$</span>, thenumber of intervals.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains three integer <span class=\"tex2jax_process\">$x_i,y_{i,1}$</span> and <span class=\"tex2jax_process\">$y_{i,2}$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x_i, y_{i, 1}, y_{i, 2} \\le10^9$</span>, <span class=\"tex2jax_process\">$y_{i, 1} &lt;y_{i, 2}$</span>), the intervals.</p></li></ul><p>It can be assumed that <span class=\"tex2jax_process\">$x_s&lt; x_1 &lt; \\dots &lt; x_n &lt; x_t$</span>.</p><h2>Output</h2><p>Output a sequence of <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$(2\\le k \\le n+2$</span>) points <span class=\"tex2jax_process\">$p_1, \\dots , p_k$</span>, one per line, suchthat:</p><ul class=\"itemize\"><li><p>All points have integer coordinates.</p></li><li><p><span class=\"tex2jax_process\">$p_1 = s$</span> and<span class=\"tex2jax_process\">$p_k = t$</span>.</p></li><li><p>Let <span class=\"tex2jax_process\">$P$</span> be the pathobtained by connecting <span class=\"tex2jax_process\">$\\overline{p_i p_{i+1}}$</span> for all<span class=\"tex2jax_process\">$1 \\le i &lt; k$</span>.Then:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$P$</span> passesthrough all intervals in increasing order of their<span class=\"tex2jax_process\">$x$</span>coordinates.</p></li><li><p>The length of <span class=\"tex2jax_process\">$P$</span> is minimal.</p></li></ul></li></ul><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$x_s, y_s, x_t$</span> and <span class=\"tex2jax_process\">$y_t$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x_s, y_s, x_t, y_t \\le10^9$</span>), the start and end points.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$n\\ (0 \\le n \\le 10^6)$</span>, thenumber of intervals.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains three integer <span class=\"tex2jax_process\">$x_i,y_{i,1}$</span> and <span class=\"tex2jax_process\">$y_{i,2}$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x_i, y_{i, 1}, y_{i, 2} \\le10^9$</span>, <span class=\"tex2jax_process\">$y_{i, 1} &lt;y_{i, 2}$</span>), the intervals.</p></li></ul><p>It can be assumed that <span class=\"tex2jax_process\">$x_s&lt; x_1 &lt; \\dots &lt; x_n &lt; x_t$</span>.</p>",
+    "text": "The input consists of: One line with four integers x_s, y_s, x_t and y_t ($-10^9 \\le x_s, y_s, x_t, y_t \\le 10^9$), the start and end points. One line with an integer n\\ (0 \\le n \\le 10^6), the number of intervals. n lines, the ith of which contains three integer $x_i, y_{i,1} and y_{i,2} (-10^9 \\le x_i, y_{i, 1}, y_{i, 2} \\le 10^9, y_{i, 1} < y_{i, 2}$), the intervals. It can be assumed that $x_s < x_1 < \\dots < x_n < x_t$."
+  },
+  "OutputSection": {
+    "html": "<p>Output a sequence of <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$(2\\le k \\le n+2$</span>) points <span class=\"tex2jax_process\">$p_1, \\dots , p_k$</span>, one per line, suchthat:</p><ul class=\"itemize\"><li><p>All points have integer coordinates.</p></li><li><p><span class=\"tex2jax_process\">$p_1 = s$</span> and<span class=\"tex2jax_process\">$p_k = t$</span>.</p></li><li><p>Let <span class=\"tex2jax_process\">$P$</span> be the pathobtained by connecting <span class=\"tex2jax_process\">$\\overline{p_i p_{i+1}}$</span> for all<span class=\"tex2jax_process\">$1 \\le i &lt; k$</span>.Then:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$P$</span> passesthrough all intervals in increasing order of their<span class=\"tex2jax_process\">$x$</span>coordinates.</p></li><li><p>The length of <span class=\"tex2jax_process\">$P$</span> is minimal.</p></li></ul></li></ul><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+    "text": "Output a sequence of k $(2 \\le k \\le n+2) points p_1, \\dots , p_k$, one per line, such that: All points have integer coordinates. p_1 = s and p_k = t. Let P be the path obtained by connecting \\overline{p_i p_{i+1}} for all 1 \\le i < k. Then: P passes through all intervals in increasing order of their x coordinates. The length of P is minimal. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "0 0 10 0\n1\n5 -10 10",
+      "output": "0 0\n10 0"
+    },
+    {
+      "input": "0 0 10 0\n4\n2 1 3\n4 2 3\n7 0 2\n9 -2 -1",
+      "output": "0 0\n4 2\n9 -1\n10 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Florian Leimgruber"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.41",
+    "shortest": "1390",
+    "fullSolves": "2",
+    "ratio": "14%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

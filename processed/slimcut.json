@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/slimcut",
+  "ProblemTitle": "Slim Cut",
+  "ProblemSlug": "slimcut",
+  "ProblemDescription": "Consider a weighted, undirected graph G(V,E;w). A cut is a partition of the vertices into two non-empty subsets S and \\overline S. Let us define the slimness of the cut $\\{ S, \\overline S\\} $ to be\\[ \\frac{ \\displaystyle \\max _{(u,v) \\in E, u \\in S, v \\in \\overline S} w(u, v) }{\\min (|S|, |\\overline S|)} \\] In other words, the sliminess of the cut is the maximum weight among all edges crossng the cut, divided by size of the smaller part. For example, the cut below has slimness $\\max (4, 1, 2) / 3 = 4/3, by choosing S = \\{ 0, 1, 3\\} and \\overline S = \\{ 2, 4, 5\\} $ (or the other way round). Among all possible cuts, which one is the slimmest (i.e. has the minimum slimness)? You are asked to find its slimness. Note: Time limit is strict. Your implementation must be efficient. Input The first line contains two integers n and m, representing the number of vertices and the number of edges in the graph (2 <= n <= 14\\, 000, 1 <= m <= 30\\, 000). The vertices are labelled from 0 to n-1. The next m lines each contains three space-separated integers $x_ i, y_ i, w_ i$, representing an edge connecting vertices x_ i and y_ i of weight w_ i (0 <= x_ i, y_ i < n, $1 <= w_ i <= 10^8$). The graph is guaranteed to be connected. It has no self loops or multiple edges. Output Output a floating point number representing the slimness of the slimmest cut of the graph. Any answer with an absolute or relative error within 10^{-8} will be accepted.",
+  "ProblemDescriptionHtml": "<p>Consider a weighted, undirected graph <span class=\"tex2jax_process\">$G(V,E;w)$</span>. A cut is a partition ofthe vertices into two non-empty subsets <span class=\"tex2jax_process\">$S$</span> and <span class=\"tex2jax_process\">$\\overline S$</span>. Let us define the<em>slimness</em> of the cut <span class=\"tex2jax_process\">$\\{S, \\overline S\\} $</span> to be</p><span class=\"tex2jax_process\">\\[ \\frac{ \\displaystyle \\max _{(u,v) \\in E, u\\in S, v \\in \\overline S} w(u, v) }{\\min (|S|, |\\overline S|)}\\]</span><p>In other words, the sliminess of the cut is the maximumweight among all edges crossng the cut, divided by size of thesmaller part. For example, the cut below has slimness<span class=\"tex2jax_process\">$\\max (4, 1, 2) / 3 =4/3$</span>, by choosing <span class=\"tex2jax_process\">$S = \\{0, 1, 3\\} $</span> and <span class=\"tex2jax_process\">$\\overlineS = \\{ 2, 4, 5\\} $</span> (or the other way round).</p><div class=\"figure\"><center><img src=\"/problems/slimcut/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.45\\textwidth ]{cut.pdf}\" style=\"width:45.00%\"></center></div><p>Among all possible cuts, which one is the slimmest(i.e.&nbsp;has the minimum slimness)? You are asked to find itsslimness.</p><p>Note: Time limit is strict. Your implementation must beefficient.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, representing the number ofvertices and the number of edges in the graph (<span class=\"tex2jax_process\">$2 \\leq n \\leq 14\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 30\\, 000$</span>). Thevertices are labelled from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>. The next <span class=\"tex2jax_process\">$m$</span> lines each contains threespace-separated integers <span class=\"tex2jax_process\">$x_ i,y_ i, w_ i$</span>, representing an edge connecting vertices<span class=\"tex2jax_process\">$x_ i$</span> and <span class=\"tex2jax_process\">$y_ i$</span> of weight <span class=\"tex2jax_process\">$w_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i, y_ i &lt; n$</span>,<span class=\"tex2jax_process\">$1 \\leq w_ i \\leq10^8$</span>).</p><p>The graph is guaranteed to be connected. It has no selfloops or multiple edges.</p><h2>Output</h2><p>Output a floating point number representing the slimness ofthe slimmest cut of the graph. Any answer with an absolute orrelative error within <span class=\"tex2jax_process\">$10^{-8}$</span> will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, representing the number ofvertices and the number of edges in the graph (<span class=\"tex2jax_process\">$2 \\leq n \\leq 14\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 30\\, 000$</span>). Thevertices are labelled from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n-1$</span>. The next <span class=\"tex2jax_process\">$m$</span> lines each contains threespace-separated integers <span class=\"tex2jax_process\">$x_ i,y_ i, w_ i$</span>, representing an edge connecting vertices<span class=\"tex2jax_process\">$x_ i$</span> and <span class=\"tex2jax_process\">$y_ i$</span> of weight <span class=\"tex2jax_process\">$w_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i, y_ i &lt; n$</span>,<span class=\"tex2jax_process\">$1 \\leq w_ i \\leq10^8$</span>).</p><p>The graph is guaranteed to be connected. It has no selfloops or multiple edges.</p>",
+    "text": "The first line contains two integers n and m, representing the number of vertices and the number of edges in the graph (2 <= n <= 14\\, 000, 1 <= m <= 30\\, 000). The vertices are labelled from 0 to n-1. The next m lines each contains three space-separated integers $x_ i, y_ i, w_ i$, representing an edge connecting vertices x_ i and y_ i of weight w_ i (0 <= x_ i, y_ i < n, $1 <= w_ i <= 10^8$). The graph is guaranteed to be connected. It has no self loops or multiple edges."
+  },
+  "OutputSection": {
+    "html": "<p>Output a floating point number representing the slimness ofthe slimmest cut of the graph. Any answer with an absolute orrelative error within <span class=\"tex2jax_process\">$10^{-8}$</span> will be accepted.</p>",
+    "text": "Output a floating point number representing the slimness of the slimmest cut of the graph. Any answer with an absolute or relative error within 10^{-8} will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "6 7\n0 1 3\n1 2 4\n0 3 1\n1 4 1\n2 5 5\n3 4 2\n4 5 4",
+      "output": "1.33333333333"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Hon Man Hin"
+    ],
+    "source": "Hong Kong Regional Contest 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "1183",
+    "fullSolves": "32",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

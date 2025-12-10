@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/powersigns",
+  "ProblemTitle": "Power Signs",
+  "ProblemSlug": "powersigns",
+  "ProblemDescription": "“Increase my killing power, eh?” – Homer Simpson You are probably familiar with the binary representation of integers, i.e. writing a nonnegative integer n as \\sum _{i=0}^ k a_ i * 2^ i, where each a_ i is either 0 or 1. In this problem, we consider a so called signed binary representation, in which we still write n as \\sum _{i=0}^{k} a_ i * 2^ i, but allow a_ i to take on the values -1, 0 and 1. For instance, n=13 can be represented as\\[ (1, 0, 0, -1, -1) = 2^4 - 2^1 - 2^0. \\] The binary representation of a number is unique, but obviously, the signed binary representation is not. In certain applications (e.g. in cryptography), one seeks to write a number n in signed binary representation with as few non-zero digits as possible. For example, we consider the representation (1, 0, 0, -1) to be a better representation of n = 7 than (1, 1, 1). Your task is to write a program which will find such a minimal representation. Input The input consists of a single line containing a positive integer $n < 2^{100\\, 000}$ written in binary, without leading zeros. Output For each line of input, output one line containing the signed binary representation of n that has the minimal number of non-zero digits, using the characters ‘-’ for -1, ‘0’ for 0 and ‘+’ for +1. The number should be written without leading zeros. If there are several minimal representations, output the one that is lexicographically smallest (by the ASCII ordering, in which $‘\\texttt{+}‘ < ‘\\texttt{-}‘ < ‘\\texttt{0}‘$).",
+  "ProblemDescriptionHtml": "<blockquote class=\"quote\">“Increase my killing power, eh?”<div style=\"text-align:right\"><em>– Homer Simpson</em></div></blockquote><p>You are probably familiar with the binary representation ofintegers, i.e. writing a nonnegative integer <span class=\"tex2jax_process\">$n$</span> as <span class=\"tex2jax_process\">$\\sum _{i=0}^ k a_ i \\cdot 2^ i$</span>,where each <span class=\"tex2jax_process\">$a_ i$</span> iseither <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>. In this problem, we consider a socalled <em>signed binary representation</em>, in which we stillwrite <span class=\"tex2jax_process\">$n$</span> as <span class=\"tex2jax_process\">$\\sum _{i=0}^{k} a_ i \\cdot 2^ i$</span>, butallow <span class=\"tex2jax_process\">$a_ i$</span> to take onthe values <span class=\"tex2jax_process\">$-1$</span>,<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$1$</span>. For instance, <span class=\"tex2jax_process\">$n=13$</span> can be representedas</p><span class=\"tex2jax_process\">\\[ (1, 0, 0, -1, -1) = 2^4- 2^1 - 2^0. \\]</span><p>The binary representation of a number is unique, butobviously, the signed binary representation is not. In certainapplications (e.g. in cryptography), one seeks to write anumber <span class=\"tex2jax_process\">$n$</span> in signedbinary representation with as few non-zero digits as possible.For example, we consider the representation <span class=\"tex2jax_process\">$(1, 0, 0, -1)$</span> to be a betterrepresentation of <span class=\"tex2jax_process\">$n = 7$</span>than <span class=\"tex2jax_process\">$(1, 1, 1)$</span>. Yourtask is to write a program which will find such a minimalrepresentation.</p><h2>Input</h2><p>The input consists of a single line containing a positiveinteger <span class=\"tex2jax_process\">$n &lt; 2^{100\\,000}$</span> written in binary, without leading zeros.</p><h2>Output</h2><p>For each line of input, output one line containing thesigned binary representation of <span class=\"tex2jax_process\">$n$</span> that has the minimal number ofnon-zero digits, using the characters ‘<tt class=\"ttfamily\">-</tt>’ for <span class=\"tex2jax_process\">$-1$</span>, ‘<tt class=\"ttfamily\">0</tt>’for <span class=\"tex2jax_process\">$0$</span> and ‘<tt class=\"ttfamily\">+</tt>’ for <span class=\"tex2jax_process\">$+1$</span>. The number should be writtenwithout leading zeros. If there are several minimalrepresentations, output the one that is lexicographicallysmallest (by the ASCII ordering, in which <span class=\"tex2jax_process\">$‘\\texttt{+}‘ &lt; ‘\\texttt{-}‘ &lt;‘\\texttt{0}‘$</span>).</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing a positiveinteger <span class=\"tex2jax_process\">$n &lt; 2^{100\\,000}$</span> written in binary, without leading zeros.</p>",
+    "text": "The input consists of a single line containing a positive integer $n < 2^{100\\, 000}$ written in binary, without leading zeros."
+  },
+  "OutputSection": {
+    "html": "<p>For each line of input, output one line containing thesigned binary representation of <span class=\"tex2jax_process\">$n$</span> that has the minimal number ofnon-zero digits, using the characters ‘<tt class=\"ttfamily\">-</tt>’ for <span class=\"tex2jax_process\">$-1$</span>, ‘<tt class=\"ttfamily\">0</tt>’for <span class=\"tex2jax_process\">$0$</span> and ‘<tt class=\"ttfamily\">+</tt>’ for <span class=\"tex2jax_process\">$+1$</span>. The number should be writtenwithout leading zeros. If there are several minimalrepresentations, output the one that is lexicographicallysmallest (by the ASCII ordering, in which <span class=\"tex2jax_process\">$‘\\texttt{+}‘ &lt; ‘\\texttt{-}‘ &lt;‘\\texttt{0}‘$</span>).</p>",
+    "text": "For each line of input, output one line containing the signed binary representation of n that has the minimal number of non-zero digits, using the characters ‘-’ for -1, ‘0’ for 0 and ‘+’ for +1. The number should be written without leading zeros. If there are several minimal representations, output the one that is lexicographically smallest (by the ASCII ordering, in which $‘\\texttt{+}‘ < ‘\\texttt{-}‘ < ‘\\texttt{0}‘$)."
+  },
+  "SampleIO": [
+    {
+      "input": "10000",
+      "output": "+0000"
+    },
+    {
+      "input": "1111",
+      "output": "+000-"
+    },
+    {
+      "input": "10111",
+      "output": "++00-"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Per Austrin"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "519",
+    "fullSolves": "20",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

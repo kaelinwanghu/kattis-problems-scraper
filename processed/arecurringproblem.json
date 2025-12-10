@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/arecurringproblem",
+  "ProblemTitle": "A Recurring Problem",
+  "ProblemSlug": "arecurringproblem",
+  "ProblemDescription": "You have a very big problem! You love recurrence relations, perhaps a bit too much. In particular, you are a fan of positive linear recurrence relations (PLRR), which can be defined as follows. First, you choose the order k of the relation. Then you choose coefficients $c_1, c_2, \\dots , c_ k, and the first k$ elements of a sequence a_1, a_2, \\dots , a_ k. The relation is called “positive” if all of these numbers are positive integers. The rest of the sequence can then be generated indefinitely using the formula\\[ a_{i+k} = c_1 * a_ i + c_2 * a_{i+1} + \\dots + c_ k * a_{i+k-1} \\quad \\text {for}\\quad i >= 1. \\] The Fibonacci sequence is the most famous recurrence of this form, but there are many others. In fact, yesterday, in a fit of mad mathematical inspiration, you wrote down all possible ways of choosing a positive linear recurrence relation, and each associated infinite sequence, on some index cards, one per card. (You have a lot of index cards; you buy in bulk.) It has all been a bit of a blur. But when you woke up today, you realized that you do not have a good way to order or count the PLRRs. You tried just sorting the sequences lexicographically, but there are too many that start with “1” — you will never make it to the later ones. Fortunately, inspiration struck again! You realized that you can instead order the PLRRs lexicographically by the generated part of the sequence only (that is, the part of the sequence starting after the initial k values). Ties are broken by lexicographic order of the coefficients. For example k=1, c_1=2, a_1=2 comes before k=2, (c_1,c_2)=(2,1), (a_1,a_2)=(1,2), even though the continuation of the sequence is the same for both. This allows you to properly index your cards, starting from 1, with every card being assigned a number. Given the number on a card, describe the sequence on it! Input The input consists of a single line with an integer n (1 <= n <= 10^9), the index of the desired PLRR. Output Output four lines detailing the desired recurrence relation. The first line contains its order k. The second line contains the k coefficients c_1, \\dots , c_ k. The third line contains the k starting values a_1, \\dots , a_ k. The fourth line contains the first 10 of the generated values.",
+  "ProblemDescriptionHtml": "<p>You have a very big problem! You love recurrence relations,perhaps a bit too much. In particular, you are a fan ofpositive linear recurrence relations (PLRR), which can bedefined as follows. First, you choose the order <span class=\"tex2jax_process\">$k$</span> of the relation. Then you choosecoefficients <span class=\"tex2jax_process\">$c_1, c_2, \\dots ,c_ k$</span>, and the first <span class=\"tex2jax_process\">$k$</span> elements of a sequence<span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ k$</span>.The relation is called “positive” if all of these numbers arepositive integers. The rest of the sequence can then begenerated indefinitely using the formula</p><span class=\"tex2jax_process\">\\[ a_{i+k} = c_1 \\cdot a_ i + c_2 \\cdota_{i+1} + \\dots + c_ k \\cdot a_{i+k-1} \\quad \\text {for}\\quad i\\geq 1. \\]</span><p>The Fibonacci sequence is the most famous recurrence of thisform, but there are many others.</p><p>In fact, yesterday, in a fit of mad mathematicalinspiration, you wrote down <em>all</em> possible ways ofchoosing a positive linear recurrence relation, and eachassociated infinite sequence, on some index cards, one percard. (You have a lot of index cards; you buy in bulk.) It hasall been a bit of a blur. But when you woke up today, yourealized that you do not have a good way to order or count thePLRRs. You tried just sorting the sequences lexicographically,but there are too many that start with “<span class=\"tex2jax_process\">$1$</span>” — you will never make it to thelater ones.</p><p>Fortunately, inspiration struck again! You realized that youcan instead order the PLRRs lexicographically by the generatedpart of the sequence only (that is, the part of the sequencestarting after the initial <span class=\"tex2jax_process\">$k$</span> values). Ties are broken bylexicographic order of the coefficients. For example<span class=\"tex2jax_process\">$k=1$</span>, <span class=\"tex2jax_process\">$c_1=2$</span>, <span class=\"tex2jax_process\">$a_1=2$</span> comes before <span class=\"tex2jax_process\">$k=2$</span>, <span class=\"tex2jax_process\">$(c_1,c_2)=(2,1)$</span>, <span class=\"tex2jax_process\">$(a_1,a_2)=(1,2)$</span>, even though thecontinuation of the sequence is the same for both. This allowsyou to properly index your cards, starting from <span class=\"tex2jax_process\">$1$</span>, with every card being assigned anumber.</p><p>Given the number on a card, describe the sequence on it!</p><h2>Input</h2><p>The input consists of a single line with an integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^9$</span>), the index ofthe desired PLRR.</p><h2>Output</h2><p>Output four lines detailing the desired recurrence relation.The first line contains its order <span class=\"tex2jax_process\">$k$</span>. The second line contains the<span class=\"tex2jax_process\">$k$</span> coefficients<span class=\"tex2jax_process\">$c_1, \\dots , c_ k$</span>. Thethird line contains the <span class=\"tex2jax_process\">$k$</span> starting values <span class=\"tex2jax_process\">$a_1, \\dots , a_ k$</span>. The fourth linecontains the first <span class=\"tex2jax_process\">$10$</span> ofthe generated values.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line with an integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^9$</span>), the index ofthe desired PLRR.</p>",
+    "text": "The input consists of a single line with an integer n (1 <= n <= 10^9), the index of the desired PLRR."
+  },
+  "OutputSection": {
+    "html": "<p>Output four lines detailing the desired recurrence relation.The first line contains its order <span class=\"tex2jax_process\">$k$</span>. The second line contains the<span class=\"tex2jax_process\">$k$</span> coefficients<span class=\"tex2jax_process\">$c_1, \\dots , c_ k$</span>. Thethird line contains the <span class=\"tex2jax_process\">$k$</span> starting values <span class=\"tex2jax_process\">$a_1, \\dots , a_ k$</span>. The fourth linecontains the first <span class=\"tex2jax_process\">$10$</span> ofthe generated values.</p>",
+    "text": "Output four lines detailing the desired recurrence relation. The first line contains its order k. The second line contains the k coefficients c_1, \\dots , c_ k. The third line contains the k starting values a_1, \\dots , a_ k. The fourth line contains the first 10 of the generated values."
+  },
+  "SampleIO": [
+    {
+      "input": "3",
+      "output": "2\n1 1\n1 1\n2 3 5 8 13 21 34 55 89 144"
+    },
+    {
+      "input": "1235",
+      "output": "4\n1 1 3 1\n3 2 1 1\n9 15 44 99 255 611 1519 3706 9129 22377"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "21 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Derek Kisman",
+      "Matthias Ruhl"
+    ],
+    "source": "ICPC World Finals 2023",
+    "fastest": "2.30",
+    "shortest": "3042",
+    "fullSolves": "9",
+    "ratio": "33%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

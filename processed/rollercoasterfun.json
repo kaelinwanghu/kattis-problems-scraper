@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/rollercoasterfun",
+  "ProblemTitle": "Roller Coaster Fun",
+  "ProblemSlug": "rollercoasterfun",
+  "ProblemDescription": "Jimmy and his friends like to visit large theme parks. In the current theme park there are many roller coasters which then are categorized by Jimmy. He assigns a fun value to each coaster; however, the fun decreases with each run. More formally: for a specific roller coaster i, Jimmy assigns two fun coefficients a_ i and b_ i. While riding this roller coaster for the k-th time, Jimmy gains a fun value of $f(i,k) = a_ i - (k-1)^2 * b_ i. If f(i,k)$ is non-positive, riding the roller coaster is no longer fun. Jimmy tries to maximize the total fun until he leaves the park. Can you tell Jimmy how much fun he can gain for a given time? Input The input consists of a single test case. The first line contains the integer N, where N is the amount of different roller coasters in the theme park (0< N\\le 100). The following N lines contain the integers $a_ i, b_ i$ and t_ i where a_ i and b_ i are the fun coefficients as specified above and t_ i is the time for a single ride with the i-th roller coaster (0\\le a_ i \\le 1\\, 000; 0\\le b_ i \\le 1\\, 000; 0 < t_ i \\le 25\\, 000). The next line contains a positive integer Q denoting the number of times that Jimmy is visiting the park ($0\\le Q \\le 1\\, 000). Each of the following Q$ lines contains an integral time T_ i that Jimmy spends during his i-th visit ($0\\le T_ i \\le 25\\, 000$). Output For each of the Q possible times, print one line containing the maximal total fun value if Jimmy spends $T_ i$ minutes in the theme park.",
+  "ProblemDescriptionHtml": "<p>Jimmy and his friends like to visit large theme parks. Inthe current theme park there are many roller coasters whichthen are categorized by Jimmy. He assigns a fun value to eachcoaster; however, the fun decreases with each run.</p><p>More formally: for a specific roller coaster <span class=\"tex2jax_process\">$i$</span>, Jimmy assigns two funcoefficients <span class=\"tex2jax_process\">$a_ i$</span> and<span class=\"tex2jax_process\">$b_ i$</span>. While riding thisroller coaster for the <span class=\"tex2jax_process\">$k$</span>-th time, Jimmy gains a fun valueof <span class=\"tex2jax_process\">$f(i,k) = a_ i - (k-1)^2 \\cdotb_ i$</span>. If <span class=\"tex2jax_process\">$f(i,k)$</span>is non-positive, riding the roller coaster is no longerfun.</p><p>Jimmy tries to maximize the total fun until he leaves thepark. Can you tell Jimmy how much fun he can gain for a giventime?</p><h2>Input</h2><p>The input consists of a single test case.</p><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span>, where <span class=\"tex2jax_process\">$N$</span> is the amount of different rollercoasters in the theme park (<span class=\"tex2jax_process\">$0&lt; N\\le 100$</span>).</p><p>The following <span class=\"tex2jax_process\">$N$</span> linescontain the integers <span class=\"tex2jax_process\">$a_i$</span>, <span class=\"tex2jax_process\">$b_ i$</span> and<span class=\"tex2jax_process\">$t_ i$</span> where <span class=\"tex2jax_process\">$a_ i$</span> and <span class=\"tex2jax_process\">$b_ i$</span> are the fun coefficients asspecified above and <span class=\"tex2jax_process\">$t_ i$</span>is the time for a single ride with the <span class=\"tex2jax_process\">$i$</span>-th roller coaster (<span class=\"tex2jax_process\">$0\\le a_ i \\le 1\\, 000$</span>; <span class=\"tex2jax_process\">$0\\le b_ i \\le 1\\, 000$</span>; <span class=\"tex2jax_process\">$0 &lt; t_ i \\le 25\\, 000$</span>).</p><p>The next line contains a positive integer <span class=\"tex2jax_process\">$Q$</span> denoting the number of times thatJimmy is visiting the park (<span class=\"tex2jax_process\">$0\\leQ \\le 1\\, 000$</span>). Each of the following <span class=\"tex2jax_process\">$Q$</span> lines contains an integral time<span class=\"tex2jax_process\">$T_ i$</span> that Jimmy spendsduring his <span class=\"tex2jax_process\">$i$</span>-th visit(<span class=\"tex2jax_process\">$0\\le T_ i \\le 25\\,000$</span>).</p><h2>Output</h2><p>For each of the <span class=\"tex2jax_process\">$Q$</span>possible times, print one line containing the maximal total funvalue if Jimmy spends <span class=\"tex2jax_process\">$T_i$</span> minutes in the theme park.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case.</p><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span>, where <span class=\"tex2jax_process\">$N$</span> is the amount of different rollercoasters in the theme park (<span class=\"tex2jax_process\">$0&lt; N\\le 100$</span>).</p><p>The following <span class=\"tex2jax_process\">$N$</span> linescontain the integers <span class=\"tex2jax_process\">$a_i$</span>, <span class=\"tex2jax_process\">$b_ i$</span> and<span class=\"tex2jax_process\">$t_ i$</span> where <span class=\"tex2jax_process\">$a_ i$</span> and <span class=\"tex2jax_process\">$b_ i$</span> are the fun coefficients asspecified above and <span class=\"tex2jax_process\">$t_ i$</span>is the time for a single ride with the <span class=\"tex2jax_process\">$i$</span>-th roller coaster (<span class=\"tex2jax_process\">$0\\le a_ i \\le 1\\, 000$</span>; <span class=\"tex2jax_process\">$0\\le b_ i \\le 1\\, 000$</span>; <span class=\"tex2jax_process\">$0 &lt; t_ i \\le 25\\, 000$</span>).</p><p>The next line contains a positive integer <span class=\"tex2jax_process\">$Q$</span> denoting the number of times thatJimmy is visiting the park (<span class=\"tex2jax_process\">$0\\leQ \\le 1\\, 000$</span>). Each of the following <span class=\"tex2jax_process\">$Q$</span> lines contains an integral time<span class=\"tex2jax_process\">$T_ i$</span> that Jimmy spendsduring his <span class=\"tex2jax_process\">$i$</span>-th visit(<span class=\"tex2jax_process\">$0\\le T_ i \\le 25\\,000$</span>).</p>",
+    "text": "The input consists of a single test case. The first line contains the integer N, where N is the amount of different roller coasters in the theme park (0< N\\le 100). The following N lines contain the integers $a_ i, b_ i$ and t_ i where a_ i and b_ i are the fun coefficients as specified above and t_ i is the time for a single ride with the i-th roller coaster (0\\le a_ i \\le 1\\, 000; 0\\le b_ i \\le 1\\, 000; 0 < t_ i \\le 25\\, 000). The next line contains a positive integer Q denoting the number of times that Jimmy is visiting the park ($0\\le Q \\le 1\\, 000). Each of the following Q$ lines contains an integral time T_ i that Jimmy spends during his i-th visit ($0\\le T_ i \\le 25\\, 000$)."
+  },
+  "OutputSection": {
+    "html": "<p>For each of the <span class=\"tex2jax_process\">$Q$</span>possible times, print one line containing the maximal total funvalue if Jimmy spends <span class=\"tex2jax_process\">$T_i$</span> minutes in the theme park.</p>",
+    "text": "For each of the Q possible times, print one line containing the maximal total fun value if Jimmy spends $T_ i$ minutes in the theme park."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n5 0 5\n7 0 7\n4\n88\n5\n6\n7",
+      "output": "88\n5\n5\n7"
+    },
+    {
+      "input": "1\n100 3 2\n5\n2\n3\n4\n5\n100",
+      "output": "100\n100\n197\n197\n435"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Alexander Rass"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "476",
+    "fullSolves": "243",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

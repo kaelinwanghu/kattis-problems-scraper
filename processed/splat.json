@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/splat",
+  "ProblemTitle": "Splat",
+  "ProblemSlug": "splat",
+  "ProblemDescription": "The artist Jackson Pollock used to create works of art by, among other things, dripping paint onto the canvas. He died in 1956, but, if he were alive today, he would probably appreciate some computational help in planning out his masterpieces. We start with a large, white canvas. We let drops of paint fall onto the canvas one after another, letting each one dry before the next. Thus, successive drops paint over the color left by previous drops. When a drop of paint hits the canvas at point p, it spreads out to form a circle of uniform thickness centered at p. A drop of volume v will spread out to a circle of radius r where v = \\pi r^2. Since underlying paint is already dry, all points a distance of r or less from p will be colored with the new drop’s color. Your job is to determine the final color of various points on the painting. Input Input begins with an integer 1 \\le c \\le 100 indicating the number of painting descriptions which follow. Each painting description starts with an integer 1 \\le n \\le 100 giving the number of paint drops that will be applied to the painting. This is followed by n lines, each starting with three real numbers X, Y, and V and a color. The location (X, Y) is the location of the drop, and V is its paint volume. The color is given as a string with 1 to 20 characters (a–z, either case). Each painting description is followed by a series of queries. The query list starts with an integer 1 \\le m \\le 100, giving the number of queries. This is followed by m lines, each containing a the X and Y coordinates of the query. All real values are in the range $[0, 1\\, 000] with at most 3$ digits after the decimal point. All queries fall somewhere on the canvas. Output For each query, output the color of the paint at that point on the canvas.",
+  "ProblemDescriptionHtml": "<p>The artist Jackson Pollock used to create works of art by,among other things, dripping paint onto the canvas. He died in1956, but, if he were alive today, he would probably appreciatesome computational help in planning out his masterpieces.</p><p>We start with a large, white canvas. We let drops of paintfall onto the canvas one after another, letting each one drybefore the next. Thus, successive drops paint over the colorleft by previous drops. When a drop of paint hits the canvas atpoint <span class=\"tex2jax_process\">$p$</span>, it spreads outto form a circle of uniform thickness centered at <span class=\"tex2jax_process\">$p$</span>. A drop of volume <span class=\"tex2jax_process\">$v$</span> will spread out to a circle ofradius <span class=\"tex2jax_process\">$r$</span> where<span class=\"tex2jax_process\">$v = \\pi r^2$</span>. Sinceunderlying paint is already dry, all points a distance of<span class=\"tex2jax_process\">$r$</span> or less from<span class=\"tex2jax_process\">$p$</span> will be colored withthe new drop’s color. Your job is to determine the final colorof various points on the painting.</p><h2>Input</h2><p>Input begins with an integer <span class=\"tex2jax_process\">$1 \\le c \\le 100$</span> indicating thenumber of painting descriptions which follow. Each paintingdescription starts with an integer <span class=\"tex2jax_process\">$1 \\le n \\le 100$</span> giving the number ofpaint drops that will be applied to the painting. This isfollowed by <span class=\"tex2jax_process\">$n$</span> lines,each starting with three real numbers <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, and <span class=\"tex2jax_process\">$V$</span> and a color. The location<span class=\"tex2jax_process\">$(X, Y)$</span> is the locationof the drop, and <span class=\"tex2jax_process\">$V$</span> isits paint volume. The color is given as a string with<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$20$</span> characters (a–z, either case).Each painting description is followed by a series of queries.The query list starts with an integer <span class=\"tex2jax_process\">$1 \\le m \\le 100$</span>, giving the numberof queries. This is followed by <span class=\"tex2jax_process\">$m$</span> lines, each containing a the<span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span> coordinates of the query. All realvalues are in the range <span class=\"tex2jax_process\">$[0, 1\\,000]$</span> with at most <span class=\"tex2jax_process\">$3$</span> digits after the decimal point.All queries fall somewhere on the canvas.</p><h2>Output</h2><p>For each query, output the color of the paint at that pointon the canvas.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with an integer <span class=\"tex2jax_process\">$1 \\le c \\le 100$</span> indicating thenumber of painting descriptions which follow. Each paintingdescription starts with an integer <span class=\"tex2jax_process\">$1 \\le n \\le 100$</span> giving the number ofpaint drops that will be applied to the painting. This isfollowed by <span class=\"tex2jax_process\">$n$</span> lines,each starting with three real numbers <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, and <span class=\"tex2jax_process\">$V$</span> and a color. The location<span class=\"tex2jax_process\">$(X, Y)$</span> is the locationof the drop, and <span class=\"tex2jax_process\">$V$</span> isits paint volume. The color is given as a string with<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$20$</span> characters (a–z, either case).Each painting description is followed by a series of queries.The query list starts with an integer <span class=\"tex2jax_process\">$1 \\le m \\le 100$</span>, giving the numberof queries. This is followed by <span class=\"tex2jax_process\">$m$</span> lines, each containing a the<span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span> coordinates of the query. All realvalues are in the range <span class=\"tex2jax_process\">$[0, 1\\,000]$</span> with at most <span class=\"tex2jax_process\">$3$</span> digits after the decimal point.All queries fall somewhere on the canvas.</p>",
+    "text": "Input begins with an integer 1 \\le c \\le 100 indicating the number of painting descriptions which follow. Each painting description starts with an integer 1 \\le n \\le 100 giving the number of paint drops that will be applied to the painting. This is followed by n lines, each starting with three real numbers X, Y, and V and a color. The location (X, Y) is the location of the drop, and V is its paint volume. The color is given as a string with 1 to 20 characters (a–z, either case). Each painting description is followed by a series of queries. The query list starts with an integer 1 \\le m \\le 100, giving the number of queries. This is followed by m lines, each containing a the X and Y coordinates of the query. All real values are in the range $[0, 1\\, 000] with at most 3$ digits after the decimal point. All queries fall somewhere on the canvas."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, output the color of the paint at that pointon the canvas.</p>",
+    "text": "For each query, output the color of the paint at that point on the canvas."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n3\n0 0 4 blue\n2 3 8 red\n4 3 10 green\n3\n1 0\n2 2\n6 6",
+      "output": "blue\nred\nwhite"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "David Sturgill"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "155",
+    "fullSolves": "634",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

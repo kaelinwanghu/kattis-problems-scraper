@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/coschedulinganalysis",
+  "ProblemTitle": "Co-scheduling Analysis",
+  "ProblemSlug": "coschedulinganalysis",
+  "ProblemDescription": "“CPU Processor & Motherboard” by Daniel Foster, https://www.flickr.com/photos/danielfoster/49816785511, CC BY-NC 2.0 DEED. In 2018, researchers discovered vulnerabilities in modern CPUs that allowed threads to steal each other’s data when running simultaneously on the same core during a solar eclipse, called ecliptic co-scheduling. Although no one understands how a solar eclipse could affect CPUs, at least they can study and prevent co-scheduling to try to mitigate the issue. Cloud providers in particular are concerned with co-scheduling of threads from different cloud customers. The cloud provider you’re working for is designing ways to avoid co-scheduling and would like to understand how well their solutions work. Given a record of execution times for a collection of threads on a CPU’s core, they would like to know the total amount of co-scheduling between different threads that occurred, that is, the total amount of time for which two or more threads were running on the CPU at the same time. Input The first line of input consists of a single integer M (1 <= M <= 10^5), which indicates the total number of running threads. Each of the following M lines corresponds to a thread; the ith line records the intervals during which the ith thread was running. Each such line begins with an integer k ($0 <= k <= 10^5$), the number of intervals, followed by 2k space-separated integers in the range [0,10^9]. The 2k integers are in strictly increasing order, and each consecutive pair denotes the start and end times, in seconds, of an interval during which the thread was running. The total number of intervals across all threads will be at most 10^5. Output Output the total number of seconds of co-scheduling as a single integer, that is, the total number of seconds during which two or more threads were running at the same time. Note that if one thread stops at the exact same time that another thread starts, that counts as zero seconds of co-scheduling.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/coschedulinganalysis/file/statement/en/img-0001.jpg\" alt=\"/problems/coschedulinganalysis/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">“CPU Processor &amp; Motherboard” by Daniel Foster,<a href=\"https://www.flickr.com/photos/danielfoster/49816785511\">https://www.flickr.com/photos/danielfoster/49816785511</a>,CC BY-NC 2.0 DEED.</div></div><p>In 2018, researchers discovered vulnerabilities in modernCPUs that allowed threads to steal each other’s data whenrunning simultaneously on the same core during a solar eclipse,called ecliptic co-scheduling. Although no one understands howa solar eclipse could affect CPUs, at least they can study andprevent co-scheduling to try to mitigate the issue.</p><p>Cloud providers in particular are concerned withco-scheduling of threads from different cloud customers. Thecloud provider you’re working for is designing ways to avoidco-scheduling and would like to understand how well theirsolutions work. Given a record of execution times for acollection of threads on a CPU’s core, they would like to knowthe total amount of co-scheduling between different threadsthat occurred, that is, the total amount of time for which twoor more threads were running on the CPU at the same time.</p><h2>Input</h2><p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq M \\leq 10^5$</span>), which indicatesthe total number of running threads. Each of the following<span class=\"tex2jax_process\">$M$</span> lines corresponds to athread; the <span class=\"tex2jax_process\">$i$</span>th linerecords the intervals during which the <span class=\"tex2jax_process\">$i$</span>th thread was running. Each suchline begins with an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k \\leq 10^5$</span>), the number of intervals, followed by<span class=\"tex2jax_process\">$2k$</span> space-separatedintegers in the range <span class=\"tex2jax_process\">$[0,10^9]$</span>. The <span class=\"tex2jax_process\">$2k$</span> integers are in strictlyincreasing order, and each consecutive pair denotes the startand end times, in seconds, of an interval during which thethread was running.</p><p>The total number of intervals across all threads will be atmost <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>Output</h2><p>Output the total number of seconds of co-scheduling as asingle integer, that is, the total number of seconds duringwhich two or more threads were running at the same time. Notethat if one thread stops at the exact same time that anotherthread starts, that counts as zero seconds ofco-scheduling.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq M \\leq 10^5$</span>), which indicatesthe total number of running threads. Each of the following<span class=\"tex2jax_process\">$M$</span> lines corresponds to athread; the <span class=\"tex2jax_process\">$i$</span>th linerecords the intervals during which the <span class=\"tex2jax_process\">$i$</span>th thread was running. Each suchline begins with an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k \\leq 10^5$</span>), the number of intervals, followed by<span class=\"tex2jax_process\">$2k$</span> space-separatedintegers in the range <span class=\"tex2jax_process\">$[0,10^9]$</span>. The <span class=\"tex2jax_process\">$2k$</span> integers are in strictlyincreasing order, and each consecutive pair denotes the startand end times, in seconds, of an interval during which thethread was running.</p><p>The total number of intervals across all threads will be atmost <span class=\"tex2jax_process\">$10^5$</span>.</p>",
+    "text": "The first line of input consists of a single integer M (1 <= M <= 10^5), which indicates the total number of running threads. Each of the following M lines corresponds to a thread; the ith line records the intervals during which the ith thread was running. Each such line begins with an integer k ($0 <= k <= 10^5$), the number of intervals, followed by 2k space-separated integers in the range [0,10^9]. The 2k integers are in strictly increasing order, and each consecutive pair denotes the start and end times, in seconds, of an interval during which the thread was running. The total number of intervals across all threads will be at most 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>Output the total number of seconds of co-scheduling as asingle integer, that is, the total number of seconds duringwhich two or more threads were running at the same time. Notethat if one thread stops at the exact same time that anotherthread starts, that counts as zero seconds ofco-scheduling.</p>",
+    "text": "Output the total number of seconds of co-scheduling as a single integer, that is, the total number of seconds during which two or more threads were running at the same time. Note that if one thread stops at the exact same time that another thread starts, that counts as zero seconds of co-scheduling."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 0 4\n1 2 5",
+      "output": "2"
+    },
+    {
+      "input": "3\n2 0 8 12 13\n2 2 4 12 13\n3 0 4 7 8 10 11",
+      "output": "6"
+    },
+    {
+      "input": "3\n1 0 4\n1 4 8\n1 8 12",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ryan Rose"
+    ],
+    "source": "Hendrix College Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "486",
+    "fullSolves": "10",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

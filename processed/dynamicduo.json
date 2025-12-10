@@ -1,0 +1,44 @@
+{
+  "URL": "https://open.kattis.com/problems/dynamicduo",
+  "ProblemTitle": "Dynamic Duo",
+  "ProblemSlug": "dynamicduo",
+  "ProblemDescription": "The longest increasing subsequence (LIS) problem aims to find a subsequence of a given sequence in which the subsequence’s elements are sorted in a strictly ascending order and in which the subsequence is as long as possible. This subsequence is not necessarily contiguous or unique. The LIS problem is solvable in time $O(n log n), where n$ is the length of the input sequence. For example, in the following sequence\\[ a_{0..15} = 0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15 \\] one of the longest increasing subsequences is\\[ 0, 2, 6, 9, 11, 15. \\] Define L(s) to be the length of the LIS in sequence s. We define up-right and down-left diagonal sequences for a two-dimensional matrix as follows.\\[ D^{up}_{m}(i,j) = m_{i,j}, m_{i-1,j+1}, m_{i-2,j+2}, *s \\]\\[ D^{dn}_{m}(i,j) = m_{i,j}, m_{i+1,j-1}, m_{i+2,j-2}, *s \\] where each sequence includes all available valid matrix elements. Finally, define\\[ M_{i,j} = \\begin{cases} 0 & i=m, j=m \\\\ b_j & i=m \\\\ a_i & j=m \\\\ \\max \\left(\\begin{aligned} & L(D^{up}_{m}(i,j+1)), \\\\ & L(D^{dn}_{m}(i+1,j)) \\end{aligned}\\right) + m_{i+1,j+1} & otherwise \\end{cases} \\] where a and b are given sequences of length m. That is, non-edge values of the matrix can be computed by adding the maximum LIS of two diagonals to a neighboring element. Write a program to compute M_{0,0}, given a and b. Input The first input line will contain m (0<m<= 600), the length of a and b. The next two lines each contains m integers, separated by single spaces, giving the values for a and b ($0 <= a_i,b_i <= 100$). Output Write a single integer, the value of M_{0,0}.",
+  "ProblemDescriptionHtml": "<p>The <em>longest increasing subsequence</em> (LIS) problemaims to find a subsequence of a given sequence in which thesubsequence’s elements are sorted in a strictly ascending orderand in which the subsequence is as long as possible. Thissubsequence is not necessarily contiguous or unique. The LISproblem is solvable in time <span class=\"tex2jax_process\">$O(nlog n)$</span>, where <span class=\"tex2jax_process\">$n$</span>is the length of the input sequence.</p><p>For example, in the following sequence</p><span class=\"tex2jax_process\">\\[ a_{0..15} = 0, 8, 4, 12, 2, 10, 6, 14, 1,9, 5, 13, 3, 11, 7, 15 \\]</span><p>one of the longest increasing subsequencesis</p><span class=\"tex2jax_process\">\\[ 0, 2, 6, 9, 11, 15.\\]</span><p>Define <span class=\"tex2jax_process\">$L(s)$</span> to be thelength of the LIS in sequence <span class=\"tex2jax_process\">$s$</span>.</p><p>We define up-right and down-left diagonal sequences for atwo-dimensional matrix as follows.</p><span class=\"tex2jax_process\">\\[ D^{up}_{m}(i,j) = m_{i,j}, m_{i-1,j+1},m_{i-2,j+2}, \\cdots \\]</span><span class=\"tex2jax_process\">\\[D^{dn}_{m}(i,j) = m_{i,j}, m_{i+1,j-1}, m_{i+2,j-2}, \\cdots\\]</span><p>where each sequence includes all available valid matrixelements.</p><p>Finally, define</p><span class=\"tex2jax_process\">\\[ M_{i,j}= \\begin{cases} 0 &amp; i=m, j=m \\\\ b_j &amp; i=m \\\\ a_i &amp;j=m \\\\ \\max \\left(\\begin{aligned} &amp; L(D^{up}_{m}(i,j+1)),\\\\ &amp; L(D^{dn}_{m}(i+1,j)) \\end{aligned}\\right) +m_{i+1,j+1} &amp; otherwise \\end{cases} \\]</span><p>where <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are given sequences oflength <span class=\"tex2jax_process\">$m$</span>.</p><p>That is, non-edge values of the matrix can be computed byadding the maximum LIS of two diagonals to a neighboringelement.</p><p>Write a program to compute <span class=\"tex2jax_process\">$M_{0,0}$</span>, given <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p><h2>Input</h2><p>The first input line will contain <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0&lt;m\\leq 600$</span>), the length of<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p><p>The next two lines each contains <span class=\"tex2jax_process\">$m$</span> integers, separated by singlespaces, giving the values for <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$0\\leq a_i,b_i \\leq 100$</span>).</p><h2>Output</h2><p>Write a single integer, the value of <span class=\"tex2jax_process\">$M_{0,0}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first input line will contain <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0&lt;m\\leq 600$</span>), the length of<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p><p>The next two lines each contains <span class=\"tex2jax_process\">$m$</span> integers, separated by singlespaces, giving the values for <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$0\\leq a_i,b_i \\leq 100$</span>).</p>",
+    "text": "The first input line will contain m (0<m<= 600), the length of a and b. The next two lines each contains m integers, separated by single spaces, giving the values for a and b ($0 <= a_i,b_i <= 100$)."
+  },
+  "OutputSection": {
+    "html": "<p>Write a single integer, the value of <span class=\"tex2jax_process\">$M_{0,0}$</span>.</p>",
+    "text": "Write a single integer, the value of M_{0,0}."
+  },
+  "SampleIO": [
+    {
+      "input": "10\n3 2 4 8 9 6 9 1 2 0\n2 4 7 3 9 7 1 0 5 6",
+      "output": "16"
+    },
+    {
+      "input": "20\n3 2 4 8 9 6 9 1 2 0 4 5 4 4 8 1 3 8 7 9\n8 4 5 4 4 3 9 7 6 3 2 4 7 3 9 7 1 0 5 6",
+      "output": "36"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dwayne Towell"
+    ],
+    "fastest": "0.02",
+    "shortest": "784",
+    "fullSolves": "4",
+    "ratio": "44%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

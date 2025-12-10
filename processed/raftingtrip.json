@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/raftingtrip",
+  "ProblemTitle": "Rafting Trip",
+  "ProblemSlug": "raftingtrip",
+  "ProblemDescription": "Illustration of the first sample case. The optimal rafting trip starts at the cell with the raft and visits 4 sightseeing spots (marked by binoculars). The river cells reached along the trip are highlighted in dark blue. You are planning a rafting trip. The terrain can be viewed as a grid. Each cell is either land, or has part of a river flowing through it in one of the four directions: north, south, east, or west. Some land cells contain a sightseeing spot. You can choose any river cell as the starting point of your rafting trip. Once your raft reaches a river cell (including the starting cell), it will follow the water direction of that cell and move to an adjacent cell or exit the grid. You can visit a nearby sightseeing spot if your raft reaches a river cell that is adjacent to it, including the starting cell. (Cell adjacency includes horizontal and vertical neighbors, but not diagonal neighbors.) Each sightseeing spot can be visited at most once. Your rafting trip stops when your raft moves onto a land cell, exits the grid, or enters a river cell that it has reached before. Note that if the raft ends at a land cell, you cannot visit the sightseeing spots adjacent to that land cell. What is the maximum number of sightseeing spots you can visit in a single rafting trip if you choose your starting cell optimally? Input The first line of input contains two integers r and c ($2 <= r, c <= 500); the terrain grid has r rows and c$ columns. Each of the next r lines contains c characters describing one row of the terrain grid. A dot ‘.’ denotes a land cell without a sightseeing spot. A hash ‘#’ denotes a land cell that contains a sightseeing spot. River cells are denoted by ‘^’ (north), ‘v’ (south), ‘>’ (east), or ‘<’ (west). There is at least one river cell in the grid. Output Output a single line with a single integer, which is the maximum number of sightseeing spots you can visit in a single rafting trip.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/raftingtrip/file/statement/en/img-0001.png\" alt=\"/problems/raftingtrip/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Illustration of the first sample case. The optimal raftingtrip starts at the cell with the raft and visits<span class=\"tex2jax_process\">$4$</span> sightseeing spots(marked by binoculars). The river cells reached along thetrip are highlighted in dark blue.</div></div><p>You are planning a rafting trip. The terrain can be viewedas a grid. Each cell is either land, or has part of a riverflowing through it in one of the four directions: north, south,east, or west. Some land cells contain a sightseeing spot.</p><p>You can choose any river cell as the starting point of yourrafting trip. Once your raft reaches a river cell (includingthe starting cell), it will follow the water direction of thatcell and move to an adjacent cell or exit the grid.</p><p>You can visit a nearby sightseeing spot if your raft reachesa river cell that is adjacent to it, including the startingcell. (Cell adjacency includes horizontal and verticalneighbors, but not diagonal neighbors.) Each sightseeing spotcan be visited at most once.</p><p>Your rafting trip stops when your raft moves onto a landcell, exits the grid, or enters a river cell that it hasreached before. Note that if the raft ends at a land cell, youcannot visit the sightseeing spots adjacent to that landcell.</p><p>What is the maximum number of sightseeing spots you canvisit in a single rafting trip if you choose your starting celloptimally?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$2\\leq r, c \\leq 500$</span>); the terrain grid has <span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains <span class=\"tex2jax_process\">$c$</span>characters describing one row of the terrain grid. A dot<tt class=\"tt\">‘.’</tt> denotes a land cell without asightseeing spot. A hash <tt class=\"tt\">‘#’</tt> denotes a landcell that contains a sightseeing spot. River cells are denotedby <tt class=\"tt\">‘^’</tt> (north), <tt class=\"tt\">‘v’</tt>(south), <tt class=\"tt\">‘&gt;’</tt> (east), or <tt class=\"tt\">‘&lt;’</tt> (west). There is at least one river cell inthe grid.</p><h2>Output</h2><p>Output a single line with a single integer, which is themaximum number of sightseeing spots you can visit in a singlerafting trip.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$2\\leq r, c \\leq 500$</span>); the terrain grid has <span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains <span class=\"tex2jax_process\">$c$</span>characters describing one row of the terrain grid. A dot<tt class=\"tt\">‘.’</tt> denotes a land cell without asightseeing spot. A hash <tt class=\"tt\">‘#’</tt> denotes a landcell that contains a sightseeing spot. River cells are denotedby <tt class=\"tt\">‘^’</tt> (north), <tt class=\"tt\">‘v’</tt>(south), <tt class=\"tt\">‘&gt;’</tt> (east), or <tt class=\"tt\">‘&lt;’</tt> (west). There is at least one river cell inthe grid.</p>",
+    "text": "The first line of input contains two integers r and c ($2 <= r, c <= 500); the terrain grid has r rows and c columns. Each of the next r$ lines contains c characters describing one row of the terrain grid. A dot ‘.’ denotes a land cell without a sightseeing spot. A hash ‘#’ denotes a land cell that contains a sightseeing spot. River cells are denoted by ‘^’ (north), ‘v’ (south), ‘>’ (east), or ‘<’ (west). There is at least one river cell in the grid."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with a single integer, which is themaximum number of sightseeing spots you can visit in a singlerafting trip.</p>",
+    "text": "Output a single line with a single integer, which is the maximum number of sightseeing spots you can visit in a single rafting trip."
+  },
+  "SampleIO": [
+    {
+      "input": "5 6\nv<<<#v\nv#v<.>\n>>v<<<\n..v##^\n#<<<.^",
+      "output": "4"
+    },
+    {
+      "input": "4 5\n>v<<.\n^<..#\n#...#\n.#>^#",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1748",
+    "fullSolves": "115",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

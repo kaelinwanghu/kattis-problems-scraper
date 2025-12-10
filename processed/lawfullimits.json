@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/lawfullimits",
+  "ProblemTitle": "Lawful Limits",
+  "ProblemSlug": "lawfullimits",
+  "ProblemDescription": "In this road network, the speed limit increases at 19:00. One late afternoon you are driving to get home in your Big And Pricey Car. You have had a long day and are eager to get home as soon as possible. Your country’s road network has many roads with varying speed limits, and has one strange quirk: at some time t, the maximum speed on each road is raised. Because you want to get home as soon as possible, you instantly increase your speed to the new maximum speed of the road you are on at time t. You start driving at time 0 at junction 1 and are going to n. What is the earliest time you can reach your destination? As an example, consider the first sample case, visualized in Figure 1. Figure 1: Visualization of the first sample input. The edges are marked with their lengths. On all roads, the maximum speed is 1 before time t and 2 from time t onwards. Input The input consists of: One line with three integers n, m, and t (2<= n<= 10^5, 1<= m<= 10^5, 0<= t<= 10^9), the number of junctions, the number of roads, and the time the speed limit increases. m lines, each with five integers x, y, \\ell , v, and w (1<= x,y<= n, 1<= \\ell <= 10^9, $1<= v<w<= 10^9$), the start and end junction of a road, length of this road, and the speed limits on this road before time t and from time t onwards. There is at most one road between any two junctions, and one can travel in both directions on any road. No road leads from one junction to that same junction. It is guaranteed that there is always a path between any two junctions. Output Output the minimum amount of time it takes to get from the start to your destination. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/lawfullimits/file/statement/en/img-0001.jpg\" alt=\"/problems/lawfullimits/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">In this road network, the speed limit increases at 19:00.</div></div><p>One late afternoon you are driving to get home in your BigAnd Pricey Car. You have had a long day and are eager to gethome as soon as possible. Your country’s road network has manyroads with varying speed limits, and has one strange quirk: atsome time <span class=\"tex2jax_process\">$t$</span>, the maximumspeed on each road is raised. Because you want to get home assoon as possible, you instantly increase your speed to the newmaximum speed of the road you are on at time <span class=\"tex2jax_process\">$t$</span>.</p><p>You start driving at time <span class=\"tex2jax_process\">$0$</span> at junction <span class=\"tex2jax_process\">$1$</span> and are going to <span class=\"tex2jax_process\">$n$</span>. What is the earliest time you canreach your destination? As an example, consider the firstsample case, visualized in Figure&nbsp;1.</p><div id=\"fig:limits\" class=\"figure\"><center><img src=\"/problems/lawfullimits/file/statement/en/img-0002.png\" alt=\"\\includegraphics{picture.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Visualization of the first sample input.The edges are marked with their lengths. On all roads,the maximum speed is <span class=\"tex2jax_process\">$1$</span> before time <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$2$</span> from time <span class=\"tex2jax_process\">$t$</span> onwards.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$1\\leq m\\leq 10^5$</span>, <span class=\"tex2jax_process\">$0\\leq t\\leq 10^9$</span>), the number ofjunctions, the number of roads, and the time the speedlimit increases.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith five integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$\\ell $</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq x,y\\leq n$</span>, <span class=\"tex2jax_process\">$1\\leq \\ell \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1\\leq v&lt;w\\leq10^9$</span>), the start and end junction of a road, lengthof this road, and the speed limits on this road before time<span class=\"tex2jax_process\">$t$</span> and from time<span class=\"tex2jax_process\">$t$</span> onwards.</p></li></ul><p>There is at most one road between any two junctions, and onecan travel in both directions on any road. No road leads fromone junction to that same junction. It is guaranteed that thereis always a path between any two junctions.</p><h2>Output</h2><p>Output the minimum amount of time it takes to get from thestart to your destination.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$1\\leq m\\leq 10^5$</span>, <span class=\"tex2jax_process\">$0\\leq t\\leq 10^9$</span>), the number ofjunctions, the number of roads, and the time the speedlimit increases.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith five integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$\\ell $</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq x,y\\leq n$</span>, <span class=\"tex2jax_process\">$1\\leq \\ell \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1\\leq v&lt;w\\leq10^9$</span>), the start and end junction of a road, lengthof this road, and the speed limits on this road before time<span class=\"tex2jax_process\">$t$</span> and from time<span class=\"tex2jax_process\">$t$</span> onwards.</p></li></ul><p>There is at most one road between any two junctions, and onecan travel in both directions on any road. No road leads fromone junction to that same junction. It is guaranteed that thereis always a path between any two junctions.</p>",
+    "text": "The input consists of: One line with three integers n, m, and t (2<= n<= 10^5, 1<= m<= 10^5, 0<= t<= 10^9), the number of junctions, the number of roads, and the time the speed limit increases. m lines, each with five integers x, y, \\ell , v, and w (1<= x,y<= n, 1<= \\ell <= 10^9, $1<= v<w<= 10^9$), the start and end junction of a road, length of this road, and the speed limits on this road before time t and from time t onwards. There is at most one road between any two junctions, and one can travel in both directions on any road. No road leads from one junction to that same junction. It is guaranteed that there is always a path between any two junctions."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum amount of time it takes to get from thestart to your destination.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output the minimum amount of time it takes to get from the start to your destination. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 1\n1 2 1 1 2\n2 3 1 1 2\n1 3 3 1 2",
+      "output": "1.5"
+    },
+    {
+      "input": "2 1 1\n1 2 3 1 2",
+      "output": "2.0"
+    },
+    {
+      "input": "4 4 6\n1 2 30 4 6\n1 3 12 6 8\n2 4 16 4 8\n3 4 30 5 10",
+      "output": "7.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dirk van Bree"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "405",
+    "fullSolves": "16",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

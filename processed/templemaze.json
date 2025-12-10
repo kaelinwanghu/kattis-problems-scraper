@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/templemaze",
+  "ProblemTitle": "Temple Maze",
+  "ProblemSlug": "templemaze",
+  "ProblemDescription": "After a lifetime of careful research and dangerous expeditions into ancient ruins, Carla has finally found it–the long lost Temple of the Sun God! She lowers herself down into the underground temple, stepping off of her rope ladder to discover that she is now in the middle of a massive, square maze. Not to worry though, Carla has been studying this temple for years and made sure to bring a detailed, grid-based map of the maze. Based on her surroundings, she determines exactly where she must be standing in the maze, denoted by @ on the map. From here, she wants to find a treasure called the Glittering Sun Stone, denoted $ on the map. But of course, the Temple of the Sun God is littered with blocking walls, denoted #, that divide the maze into sections. The maze also has numerous gates, each marked with an ancient rune. Carla knows that there are special levers scattered about the maze that can be used to lower all gates marked with a particular rune. On her map, levers are represented by lowercase letters and gates are represented by uppercase letters. Each lever lowers all gates that have the same letter as the lever; for example, the a lever lowers all A gates. Carla must hurry to find the Sun Stone. She is already being hunted by a band of thieves who would rather sell the stone off at auction than give it to a museum! Help Carla figure out the fastest path to the Glittering Sun Stone from her current location! Carla can only travel from one maze cell to a neighboring cell immediately above, below, or to the left or right of her current location. She may walk through empty spaces, levers, and gates that have already been lowered. Carla cannot leave the boundaries of the maze (the entire maze is surrounded by solid rock). When Carla walks through a lever cell, she automatically pulls it. Note that there may be multiple gates and levers of the same letter. Pulling any one lever labeled with a letter lowers all gates of the corresponding letter. Input The first line contains a single integer n ($3 <= n <= 2 * 10^2$), the width and height, in grid cells, of the underground maze. The next n lines each contain n characters, with each character representing one cell in the maze, as described above. Empty cells in the maze are denoted by a . character. There will be at most 10 unique runes marking levers and gates in the maze, so only the characters a through j and A through J are used to represent levers and gates in the input. The grid will consist only of valid characters, and will contain exactly one $ and one @. Output Print the minimum number of steps (grid cell transitions) that Carla needs to take in order to reach the Glittering Sun Stone. If no path to the Sun Stone is possible, print IMPOSSIBLE instead.",
+  "ProblemDescriptionHtml": "<p>After a lifetime of careful research and dangerousexpeditions into ancient ruins, Carla has finally found it–thelong lost Temple of the Sun God! She lowers herself down intothe underground temple, stepping off of her rope ladder todiscover that she is now in the middle of a massive, squaremaze. Not to worry though, Carla has been studying this templefor years and made sure to bring a detailed, grid-based map ofthe maze. Based on her surroundings, she determines exactlywhere she must be standing in the maze, denoted by <tt class=\"ttfamily\">@</tt> on the map. From here, she wants to find atreasure called the <i class=\"itshape\">Glittering SunStone</i>, denoted <tt class=\"ttfamily\">$</tt> on the map. Butof course, the Temple of the Sun God is littered with blockingwalls, denoted <tt class=\"ttfamily\">#</tt>, that divide themaze into sections. The maze also has numerous gates, eachmarked with an ancient rune. Carla knows that there are speciallevers scattered about the maze that can be used to lower allgates marked with a particular rune. On her map, levers arerepresented by lowercase letters and gates are represented byuppercase letters. Each lever lowers all gates that have thesame letter as the lever; for example, the <tt class=\"ttfamily\">a</tt> lever lowers all <tt class=\"ttfamily\">A</tt>gates.</p><p>Carla must hurry to find the Sun Stone. She is already beinghunted by a band of thieves who would rather sell the stone offat auction than give it to a museum! Help Carla figure out thefastest path to the <i class=\"itshape\">Glittering Sun Stone</i>from her current location!</p><p>Carla can only travel from one maze cell to a neighboringcell immediately above, below, or to the left or right of hercurrent location. She may walk through empty spaces, levers,and gates that have already been lowered. Carla cannot leavethe boundaries of the maze (the entire maze is surrounded bysolid rock). When Carla walks through a lever cell, sheautomatically pulls it. Note that there may be multiple gatesand levers of the same letter. Pulling any one lever labeledwith a letter lowers all gates of the corresponding letter.</p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n \\leq 2 \\cdot 10^2$</span>), the width and height, ingrid cells, of the underground maze. The next <span class=\"tex2jax_process\">$n$</span> lines each contain <span class=\"tex2jax_process\">$n$</span> characters, with each characterrepresenting one cell in the maze, as described above. Emptycells in the maze are denoted by a <tt class=\"ttfamily\">.</tt>character. There will be at most <span class=\"tex2jax_process\">$10$</span> unique runes marking levers andgates in the maze, so only the characters <tt class=\"ttfamily\">a</tt> through <tt class=\"ttfamily\">j</tt> and<tt class=\"ttfamily\">A</tt> through <tt class=\"ttfamily\">J</tt>are used to represent levers and gates in the input. The gridwill consist only of valid characters, and will contain exactlyone <tt class=\"ttfamily\">$</tt> and one <tt class=\"ttfamily\">@</tt>.</p><h2>Output</h2><p>Print the minimum number of steps (grid cell transitions)that Carla needs to take in order to reach the <i class=\"itshape\">Glittering Sun Stone</i>. If no path to the Sun Stoneis possible, print <tt class=\"ttfamily\">IMPOSSIBLE</tt>instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n \\leq 2 \\cdot 10^2$</span>), the width and height, ingrid cells, of the underground maze. The next <span class=\"tex2jax_process\">$n$</span> lines each contain <span class=\"tex2jax_process\">$n$</span> characters, with each characterrepresenting one cell in the maze, as described above. Emptycells in the maze are denoted by a <tt class=\"ttfamily\">.</tt>character. There will be at most <span class=\"tex2jax_process\">$10$</span> unique runes marking levers andgates in the maze, so only the characters <tt class=\"ttfamily\">a</tt> through <tt class=\"ttfamily\">j</tt> and<tt class=\"ttfamily\">A</tt> through <tt class=\"ttfamily\">J</tt>are used to represent levers and gates in the input. The gridwill consist only of valid characters, and will contain exactlyone <tt class=\"ttfamily\">$</tt> and one <tt class=\"ttfamily\">@</tt>.</p>",
+    "text": "The first line contains a single integer n ($3 <= n <= 2 * 10^2$), the width and height, in grid cells, of the underground maze. The next n lines each contain n characters, with each character representing one cell in the maze, as described above. Empty cells in the maze are denoted by a . character. There will be at most 10 unique runes marking levers and gates in the maze, so only the characters a through j and A through J are used to represent levers and gates in the input. The grid will consist only of valid characters, and will contain exactly one $ and one @."
+  },
+  "OutputSection": {
+    "html": "<p>Print the minimum number of steps (grid cell transitions)that Carla needs to take in order to reach the <i class=\"itshape\">Glittering Sun Stone</i>. If no path to the Sun Stoneis possible, print <tt class=\"ttfamily\">IMPOSSIBLE</tt>instead.</p>",
+    "text": "Print the minimum number of steps (grid cell transitions) that Carla needs to take in order to reach the Glittering Sun Stone. If no path to the Sun Stone is possible, print IMPOSSIBLE instead."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n#######\n##c@.a#\n#.###A#\n#..C..#\n#B##.b#\n#..$#.#\n#######",
+      "output": "16"
+    },
+    {
+      "input": "6\n######\n#@..b#\n#A####\n#..B.#\n#a.#$#\n######",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "10 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Emily Peterson"
+    ],
+    "source": "Spring 2020 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.58",
+    "shortest": "1148",
+    "fullSolves": "47",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

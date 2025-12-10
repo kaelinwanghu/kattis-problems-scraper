@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cursedvault",
+  "ProblemTitle": "Cursed Vault",
+  "ProblemSlug": "cursedvault",
+  "ProblemDescription": "H’Arrry, Rrron, and Anemone have found a vault of treasure! But unfortunately for them, the vault is cursed. Once they open the vault, the vault begins duplicating the treasure held within over the course of T time steps. Specifically, the vault is separated into N locations 0, 1 , \\dots , n-1, each location starting with 1 treasure in it at t=0 when the vault is opened. Each location is also connected to some number of other locations. The vault will duplicate treasure over T time steps (until t = T), and treasure in different locations are duplicated in different ways. After each time step t, each location i will add treasure at the next time step in one of two ways: Adds a single treasure to every location it’s connected to. Adds k_{i, t} treasure to every location it’s connected to where k_{i, t} is the current amount of treasure in the location. Locations do not add treasure to themselves, and the amount of treasure to be added at the next time step t+1 is determined by the amount of treasure in the location at the current time step t. Calculate the sum of all treasure contained in all locations in the vault at time $t = T (where T$ time steps have passed). Because this number may be very large, output the answer modulo $10^9 + 7$. Input The first line of input contains three integers N, M, and T ($2 <= N <= 50, 1 <= M <= \\frac{N(N-1)}{2}, 1 <= T <= 10^{12}$), the number of locations, the number of connections, and the number of time steps. The next N lines each contain a single integer 1 or 2, where the ith line indicates the way that i-1th location duplicates treasure (either the 1st way or the 2nd way). The next M lines each contain two integers u and v (0 <= u, v <= N-1, u < v), indicating that location u is connected to location v and location v is connected to location u. The same connection will not appear twice in the input. Output Output the total amount of treasure in the vault after T time steps, modulo 10^9 + 7.",
+  "ProblemDescriptionHtml": "<p>H’Arrry, Rrron, and Anemone have found a vault of treasure!But unfortunately for them, the vault is cursed. Once they openthe vault, the vault begins duplicating the treasure heldwithin over the course of <span class=\"tex2jax_process\">$T$</span> time steps.</p><p>Specifically, the vault is separated into <span class=\"tex2jax_process\">$N$</span> locations <span class=\"tex2jax_process\">$0, 1 , \\dots , n-1$</span>, each locationstarting with <span class=\"tex2jax_process\">$1$</span> treasurein it at <span class=\"tex2jax_process\">$t=0$</span> when thevault is opened. Each location is also connected to some numberof other locations.</p><p>The vault will duplicate treasure over <span class=\"tex2jax_process\">$T$</span> time steps (until <span class=\"tex2jax_process\">$t = T$</span>), and treasure in differentlocations are duplicated in different ways.</p><p>After each time step <span class=\"tex2jax_process\">$t$</span>, each location <span class=\"tex2jax_process\">$i$</span> will add treasure at the next timestep in one of two ways:</p><ol class=\"enumerate\"><li><p>Adds a single treasure to every location it’s connectedto.</p></li><li><p>Adds <span class=\"tex2jax_process\">$k_{i, t}$</span>treasure to every location it’s connected to where<span class=\"tex2jax_process\">$k_{i, t}$</span> is thecurrent amount of treasure in the location.</p></li></ol><p>Locations do not add treasure to themselves, and the amountof treasure to be added at the next time step <span class=\"tex2jax_process\">$t+1$</span> is determined by the amount oftreasure in the location at the current time step <span class=\"tex2jax_process\">$t$</span>.</p><p>Calculate the sum of all treasure contained in all locationsin the vault at time <span class=\"tex2jax_process\">$t =T$</span> (where <span class=\"tex2jax_process\">$T$</span> timesteps have passed). Because this number may be very large,output the answer modulo <span class=\"tex2jax_process\">$10^9 +7$</span>.</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 50$</span>, <span class=\"tex2jax_process\">$1 \\leq M\\leq \\frac{N(N-1)}{2}$</span>, <span class=\"tex2jax_process\">$1\\leq T \\leq 10^{12}$</span>), the number of locations, thenumber of connections, and the number of time steps.<br>The next <span class=\"tex2jax_process\">$N$</span> lines eachcontain a single integer 1 or 2, where the <span class=\"tex2jax_process\">$i$</span>th line indicates the way that<span class=\"tex2jax_process\">$i-1$</span>th locationduplicates treasure (either the 1st way or the 2nd way).<br>The next <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$0 \\leq u, v \\leq N-1$</span>, <span class=\"tex2jax_process\">$u &lt; v$</span>), indicating that location<span class=\"tex2jax_process\">$u$</span> is connected tolocation <span class=\"tex2jax_process\">$v$</span> and location<span class=\"tex2jax_process\">$v$</span> is connected tolocation <span class=\"tex2jax_process\">$u$</span>. The sameconnection will not appear twice in the input.<br></p><h2>Output</h2><p>Output the total amount of treasure in the vault after<span class=\"tex2jax_process\">$T$</span> time steps, modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 50$</span>, <span class=\"tex2jax_process\">$1 \\leq M\\leq \\frac{N(N-1)}{2}$</span>, <span class=\"tex2jax_process\">$1\\leq T \\leq 10^{12}$</span>), the number of locations, thenumber of connections, and the number of time steps.<br>The next <span class=\"tex2jax_process\">$N$</span> lines eachcontain a single integer 1 or 2, where the <span class=\"tex2jax_process\">$i$</span>th line indicates the way that<span class=\"tex2jax_process\">$i-1$</span>th locationduplicates treasure (either the 1st way or the 2nd way).<br>The next <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$0 \\leq u, v \\leq N-1$</span>, <span class=\"tex2jax_process\">$u &lt; v$</span>), indicating that location<span class=\"tex2jax_process\">$u$</span> is connected tolocation <span class=\"tex2jax_process\">$v$</span> and location<span class=\"tex2jax_process\">$v$</span> is connected tolocation <span class=\"tex2jax_process\">$u$</span>. The sameconnection will not appear twice in the input.<br></p>",
+    "text": "The first line of input contains three integers N, M, and T ($2 <= N <= 50, 1 <= M <= \\frac{N(N-1)}{2}, 1 <= T <= 10^{12}$), the number of locations, the number of connections, and the number of time steps. The next N lines each contain a single integer 1 or 2, where the ith line indicates the way that i-1th location duplicates treasure (either the 1st way or the 2nd way). The next M lines each contain two integers u and v (0 <= u, v <= N-1, u < v), indicating that location u is connected to location v and location v is connected to location u. The same connection will not appear twice in the input."
+  },
+  "OutputSection": {
+    "html": "<p>Output the total amount of treasure in the vault after<span class=\"tex2jax_process\">$T$</span> time steps, modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+    "text": "Output the total amount of treasure in the vault after T time steps, modulo 10^9 + 7."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1 2\n1\n2\n0 1",
+      "output": "7"
+    },
+    {
+      "input": "4 4 3\n1\n2\n2\n1\n0 1\n1 2\n2 3\n1 3",
+      "output": "79"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Zheng"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1116",
+    "fullSolves": "10",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

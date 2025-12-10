@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/johnny5",
+  "ProblemTitle": "Johnny5 and the Exploding Oil Cans",
+  "ProblemSlug": "johnny5",
+  "ProblemDescription": "In the hit video game “Johnny5 and the Exploding Oil Cans”, you control the robot “Johnny5”. The robot can be moved one cell at a time in one of the directions up, down, left, or right on an N * N grid. One move takes one second and costs one unit of energy. It is allowed to stand still, you don’t have to move every second. If you have no energy, you can’t move. You start the game with E units of energy. The objective of the game is to collect as many oil cans as you can. Every second there may appear one or more oil cans somewhere on the grid. If Johnny5 is at a location when a can appears there he collects that can, otherwise it explodes. You score 1 point for each oil can Johnny5 collects. If an oil can explodes in one of the four adjacent cells to where Johnny5 is located he collects the spilled oil, and you gain one unit of energy for each of them. If he does not pick up the can, and is not in one of the adjacent cells to pick up the oil, the oil disappears immediately. Note that he only gets oil from adjacent cells, and not from any cans in the same cell that he is in. You’ve had trouble beating this game for years, but your friend just called and told you there is a way to get a list of where and when the cans will appear. Write a program that uses this information to find the maximum number of points you can get. Input The first line of the input consists of 5 space-separated integers N, E, $S_ X, S_ Y$, C. These numbers give the size of the grid, the starting energy, the x and y coordinates where Johnny5 starts, and the number of cans. The next C lines each consist of 3 space-separated integers X, Y, CT. These numbers represent the x and y coordinates of a can, and the time it appears there, in seconds after the start of the game. Output Output the maximum number of points you can score. Limits $1 <= N <= 500$. $0 <= E <= 100$. $0 <= C <= 100$. $0 <= X_ S, Y_ S, X, Y < N$. $1 <= CT <= 100$.",
+  "ProblemDescriptionHtml": "<p>In the hit video game “Johnny5 and the Exploding Oil Cans”,you control the robot “Johnny5”. The robot can be moved onecell at a time in one of the directions up, down, left, orright on an <span class=\"tex2jax_process\">$N \\times N$</span>grid. One move takes one second and costs one unit of energy.It is allowed to stand still, you don’t have to move everysecond. If you have no energy, you can’t move. You start thegame with <span class=\"tex2jax_process\">$E$</span> units ofenergy.</p><p>The objective of the game is to collect as many oil cans asyou can. Every second there may appear one or more oil canssomewhere on the grid. If Johnny5 is at a location when a canappears there he collects that can, otherwise it explodes. Youscore <span class=\"tex2jax_process\">$1$</span> point for eachoil can Johnny5 collects. If an oil can explodes in one of thefour adjacent cells to where Johnny5 is located he collects thespilled oil, and you gain one unit of energy for each of them.If he does not pick up the can, and is not in one of theadjacent cells to pick up the oil, the oil disappearsimmediately. Note that he only gets oil from adjacent cells,and not from any cans in the same cell that he is in.</p><p>You’ve had trouble beating this game for years, but yourfriend just called and told you there is a way to get a list ofwhere and when the cans will appear. Write a program that usesthis information to find the maximum number of points you canget.</p><h2>Input</h2><p>The first line of the input consists of <span class=\"tex2jax_process\">$5$</span> space-separated integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$E$</span>, <span class=\"tex2jax_process\">$S_X$</span>, <span class=\"tex2jax_process\">$S_ Y$</span>,<span class=\"tex2jax_process\">$C$</span>. These numbers givethe size of the grid, the starting energy, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates where Johnny5 starts,and the number of cans.</p><p>The next <span class=\"tex2jax_process\">$C$</span> lines eachconsist of <span class=\"tex2jax_process\">$3$</span>space-separated integers <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, <span class=\"tex2jax_process\">$CT$</span>. These numbers represent the<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of a can, and the timeit appears there, in seconds after the start of the game.</p><h2>Output</h2><p>Output the maximum number of points you can score.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq N \\leq500$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq E \\leq100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq C \\leq100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq X_ S, Y_ S, X, Y&lt; N$</span>.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq CT \\leq100$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line of the input consists of <span class=\"tex2jax_process\">$5$</span> space-separated integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$E$</span>, <span class=\"tex2jax_process\">$S_X$</span>, <span class=\"tex2jax_process\">$S_ Y$</span>,<span class=\"tex2jax_process\">$C$</span>. These numbers givethe size of the grid, the starting energy, the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates where Johnny5 starts,and the number of cans.</p><p>The next <span class=\"tex2jax_process\">$C$</span> lines eachconsist of <span class=\"tex2jax_process\">$3$</span>space-separated integers <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, <span class=\"tex2jax_process\">$CT$</span>. These numbers represent the<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates of a can, and the timeit appears there, in seconds after the start of the game.</p>",
+    "text": "The first line of the input consists of 5 space-separated integers N, E, $S_ X, S_ Y$, C. These numbers give the size of the grid, the starting energy, the x and y coordinates where Johnny5 starts, and the number of cans. The next C lines each consist of 3 space-separated integers X, Y, CT. These numbers represent the x and y coordinates of a can, and the time it appears there, in seconds after the start of the game."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum number of points you can score.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq N \\leq500$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq E \\leq100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq C \\leq100$</span>.</p></li><li><p><span class=\"tex2jax_process\">$0 \\leq X_ S, Y_ S, X, Y&lt; N$</span>.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq CT \\leq100$</span>.</p></li></ul>",
+    "text": "Output the maximum number of points you can score. Limits $1 <= N <= 500$. $0 <= E <= 100$. $0 <= C <= 100$. $0 <= X_ S, Y_ S, X, Y < N$. $1 <= CT <= 100$."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1 0 0 2\n1 2 2\n1 1 1",
+      "output": "0"
+    },
+    {
+      "input": "3 1 1 1 8\n0 1 1\n1 0 1\n2 1 1\n1 2 1\n1 2 2\n2 2 3\n0 2 5\n1 2 6",
+      "output": "4"
+    },
+    {
+      "input": "3 1 0 0 1\n1 0 100",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Torbjørn Morland"
+    ],
+    "source": "IDI Open 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "928",
+    "fullSolves": "55",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

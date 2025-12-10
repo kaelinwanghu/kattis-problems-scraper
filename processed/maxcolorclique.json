@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/maxcolorclique",
+  "ProblemTitle": "Maximum Color Clique",
+  "ProblemSlug": "maxcolorclique",
+  "ProblemDescription": "You found a complete, undirected graph with n nodes, labeled 1 to n. Each edge has a color. For simplicity, each color is identified by a number between 1 and 300 inclusive. Interestingly, you noticed that for each and every simple cycle in this graph, there are at least two adjacent edges on this cycle which have the same color. For each non-empty subset of nodes in graph S, let f(S) denote the size of the maximum subset of nodes you can choose from S such that all edges between the chosen nodes are the same color. Compute the sum of f(S) over all non empty subsets S of nodes in the graph. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input will contain a single integer n ($1 \\le n \\le 300$), which is the number of nodes in the graph. The next n lines will each contain n integers c (0 \\le c \\le 300), which is a matrix representing the colors of the edges, where c[x,y] is the color of the edge between node x and node y. It is guaranteed that the values on the diagonal will be 0 (c[x,x]=0), since there is no edge from a node to itself. It is also guaranteed that the matrix is symmetric and the off-diagonal colors range from 1 to 300 (1 \\le c[x,y] = c[y,x] \\le 300 for x \\ne y). Output Output a single integer, which is the sum of f(S) over all non empty subsets S of nodes in the graph. Since this number may be very large, output it modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<p>You found a complete, undirected graph with <span class=\"tex2jax_process\">$n$</span> nodes, labeled <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>. Each edge has a color. Forsimplicity, each color is identified by a number between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$300$</span> inclusive. Interestingly, younoticed that for each and every simple cycle in this graph,there are at least two adjacent edges on this cycle which havethe same color.</p><p>For each non-empty subset of nodes in graph <span class=\"tex2jax_process\">$S$</span>, let <span class=\"tex2jax_process\">$f(S)$</span> denote the size of the maximumsubset of nodes you can choose from <span class=\"tex2jax_process\">$S$</span> such that all edges between thechosen nodes are the same color. Compute the sum of<span class=\"tex2jax_process\">$f(S)$</span> over all non emptysubsets <span class=\"tex2jax_process\">$S$</span> of nodes inthe graph.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input will contain a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 300$</span>), which is the number of nodes in thegraph.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines willeach contain <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$0 \\le c \\le 300$</span>), which is a matrixrepresenting the colors of the edges, where <span class=\"tex2jax_process\">$c[x,y]$</span> is the color of the edgebetween node <span class=\"tex2jax_process\">$x$</span> and node<span class=\"tex2jax_process\">$y$</span>. It is guaranteed thatthe values on the diagonal will be <span class=\"tex2jax_process\">$0$</span> (<span class=\"tex2jax_process\">$c[x,x]=0$</span>), since there is no edgefrom a node to itself. It is also guaranteed that the matrix issymmetric and the off-diagonal colors range from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$300$</span> (<span class=\"tex2jax_process\">$1 \\le c[x,y] = c[y,x] \\le 300$</span> for<span class=\"tex2jax_process\">$x \\ne y$</span>).</p><h2>Output</h2><p>Output a single integer, which is the sum of <span class=\"tex2jax_process\">$f(S)$</span> over all non empty subsets<span class=\"tex2jax_process\">$S$</span> of nodes in the graph.Since this number may be very large, output it modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input will contain a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 300$</span>), which is the number of nodes in thegraph.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines willeach contain <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$0 \\le c \\le 300$</span>), which is a matrixrepresenting the colors of the edges, where <span class=\"tex2jax_process\">$c[x,y]$</span> is the color of the edgebetween node <span class=\"tex2jax_process\">$x$</span> and node<span class=\"tex2jax_process\">$y$</span>. It is guaranteed thatthe values on the diagonal will be <span class=\"tex2jax_process\">$0$</span> (<span class=\"tex2jax_process\">$c[x,x]=0$</span>), since there is no edgefrom a node to itself. It is also guaranteed that the matrix issymmetric and the off-diagonal colors range from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$300$</span> (<span class=\"tex2jax_process\">$1 \\le c[x,y] = c[y,x] \\le 300$</span> for<span class=\"tex2jax_process\">$x \\ne y$</span>).</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input will contain a single integer n ($1 \\le n \\le 300$), which is the number of nodes in the graph. The next n lines will each contain n integers c (0 \\le c \\le 300), which is a matrix representing the colors of the edges, where c[x,y] is the color of the edge between node x and node y. It is guaranteed that the values on the diagonal will be 0 (c[x,x]=0), since there is no edge from a node to itself. It is also guaranteed that the matrix is symmetric and the off-diagonal colors range from 1 to 300 (1 \\le c[x,y] = c[y,x] \\le 300 for x \\ne y)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the sum of <span class=\"tex2jax_process\">$f(S)$</span> over all non empty subsets<span class=\"tex2jax_process\">$S$</span> of nodes in the graph.Since this number may be very large, output it modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Output a single integer, which is the sum of f(S) over all non empty subsets S of nodes in the graph. Since this number may be very large, output it modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n0 1 1 1\n1 0 2 2\n1 2 0 3\n1 2 3 0",
+      "output": "26"
+    },
+    {
+      "input": "5\n0 300 300 300 300\n300 0 300 300 300\n300 300 0 300 300\n300 300 300 0 300\n300 300 300 300 0",
+      "output": "80"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1413",
+    "fullSolves": "32",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "47"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/easyascab2",
+  "ProblemTitle": "Easy As CAB",
+  "ProblemSlug": "easyascab2",
+  "ProblemDescription": "We all know how to alphabetize a list of distinct words when the alphabet is known. If one word is a prefix of another, the shorter word always comes first. For any other pair of words, the order is determined by the first position where their letters differ; the letters at this position define the lexicographical order. Reverse Problem: Given an ordered list of words, can you determine the lexicographic order of the alphabet? Suppose an alphabet exists such that the following list of Unicode words is in lexicographical order: ÇÅB ÇDÅ ÇÇÇ BÅDÇÅ It is clear that Ç comes before B, because ÇÅB precedes BÅDÇÅ. Similarly: Å comes before D, because ÇÅB < ÇDÅ. Å comes before Ç, because ÇÅB < ÇÇÇ. D comes before Ç, because ÇDÅ < ÇÇÇ. The only possible ordering of the four alphabet characters is ÅDÇB. Some lists may contain inconsistencies, making any alphabet ordering impossible. For example: ÅBÇ BÇÅ ÇÅB ÅÇÅ Here, Å must come before B, since ÅBÇ < BÇÅ, but B must also come before Å, since BÇÅ < ÅÇÅ. This is a contradiction. Some lists may not provide enough information to derive a unique alphabet order. For example: DÉÅ ÇFB Here, D comes before Ç, but the relative order of the other letters is unknown. Hence, the alphabet ordering is not uniquely determined. Input The first line contains an integer N (0 < N \\le 1000) — the number of UTF-8 encoded strings in the list. Each of the next N lines contains a single, nonempty, valid UTF-8 string (without grapheme clusters) of length at most 2000 bytes. All strings are distinct. Output If the input is consistent with a unique alphabet ordering, output a string describing that order. If the input is inconsistent with any ordering, output IMPOSSIBLE. If the input is consistent with multiple possible orderings, output AMBIGUOUS.",
+  "ProblemDescriptionHtml": "<p>We all know how to alphabetize a list of distinct words whenthe alphabet is known. If one word is a prefix of another, theshorter word always comes first. For any other pair of words,the order is determined by the first position where theirletters differ; the letters at this position define thelexicographical order.</p><p><b class=\"bfseries\">Reverse Problem:</b> Given an orderedlist of words, can you determine the lexicographic order of thealphabet? Suppose an alphabet exists such that the followinglist of Unicode words is in lexicographical order:</p><blockquote class=\"quote\"><tt class=\"ttfamily\">ÇÅB<br>ÇDÅ<br>ÇÇÇ<br>BÅDÇÅ<br></tt></blockquote><p>It is clear that <tt class=\"ttfamily\">Ç</tt> comes before<tt class=\"ttfamily\">B</tt>, because <tt class=\"ttfamily\">ÇÅB</tt> precedes <tt class=\"ttfamily\">BÅDÇÅ</tt>. Similarly:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">Å</tt> comes before <tt class=\"ttfamily\">D</tt>, because <tt class=\"ttfamily\">ÇÅB</tt>&lt; <tt class=\"ttfamily\">ÇDÅ</tt>.</p></li><li><p><tt class=\"ttfamily\">Å</tt> comes before <tt class=\"ttfamily\">Ç</tt>, because <tt class=\"ttfamily\">ÇÅB</tt>&lt; <tt class=\"ttfamily\">ÇÇÇ</tt>.</p></li><li><p><tt class=\"ttfamily\">D</tt> comes before <tt class=\"ttfamily\">Ç</tt>, because <tt class=\"ttfamily\">ÇDÅ</tt>&lt; <tt class=\"ttfamily\">ÇÇÇ</tt>.</p></li></ul><p>The only possible ordering of the four alphabet charactersis <tt class=\"ttfamily\">ÅDÇB</tt>.</p><p>Some lists may contain inconsistencies, making any alphabetordering impossible. For example:</p><blockquote class=\"quote\"><tt class=\"ttfamily\">ÅBÇ<br>BÇÅ<br>ÇÅB<br>ÅÇÅ<br></tt></blockquote><p>Here, <tt class=\"ttfamily\">Å</tt> must come before<tt class=\"ttfamily\">B</tt>, since <tt class=\"ttfamily\">ÅBÇ</tt> &lt; <tt class=\"ttfamily\">BÇÅ</tt>, but<tt class=\"ttfamily\">B</tt> must also come before <tt class=\"ttfamily\">Å</tt>, since <tt class=\"ttfamily\">BÇÅ</tt> &lt;<tt class=\"ttfamily\">ÅÇÅ</tt>. This is a contradiction.</p><p>Some lists may not provide enough information to derive aunique alphabet order. For example:</p><blockquote class=\"quote\"><tt class=\"ttfamily\">DÉÅ<br>ÇFB<br></tt></blockquote><p>Here, <tt class=\"ttfamily\">D</tt> comes before <tt class=\"ttfamily\">Ç</tt>, but the relative order of the other lettersis unknown. Hence, the alphabet ordering is not uniquelydetermined.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(0 &lt; N \\le 1000)$</span> — the numberof UTF-8 encoded strings in the list.</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains a single,nonempty, valid UTF-8 string (without grapheme clusters) oflength at most 2000 bytes.</p></li><li><p>All strings are distinct.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>If the input is consistent with a unique alphabetordering, output a string describing that order.</p></li><li><p>If the input is inconsistent with any ordering, output<tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p></li><li><p>If the input is consistent with multiple possibleorderings, output <tt class=\"ttfamily\">AMBIGUOUS</tt>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(0 &lt; N \\le 1000)$</span> — the numberof UTF-8 encoded strings in the list.</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains a single,nonempty, valid UTF-8 string (without grapheme clusters) oflength at most 2000 bytes.</p></li><li><p>All strings are distinct.</p></li></ul>",
+    "text": "The first line contains an integer N (0 < N \\le 1000) — the number of UTF-8 encoded strings in the list. Each of the next N lines contains a single, nonempty, valid UTF-8 string (without grapheme clusters) of length at most 2000 bytes. All strings are distinct."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>If the input is consistent with a unique alphabetordering, output a string describing that order.</p></li><li><p>If the input is inconsistent with any ordering, output<tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p></li><li><p>If the input is consistent with multiple possibleorderings, output <tt class=\"ttfamily\">AMBIGUOUS</tt>.</p></li></ul>",
+    "text": "If the input is consistent with a unique alphabet ordering, output a string describing that order. If the input is inconsistent with any ordering, output IMPOSSIBLE. If the input is consistent with multiple possible orderings, output AMBIGUOUS."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nÇÅB\nÇDÅ\nÇÇÇ\nBÅDÇÅ",
+      "output": "ÅDÇB"
+    },
+    {
+      "input": "4\nÅBÇ\nBÇÅ\nÇÅB\nÅÇÅ",
+      "output": "IMPOSSIBLE"
+    },
+    {
+      "input": "2\nDÉÅ\nÇFB",
+      "output": "AMBIGUOUS"
+    },
+    {
+      "input": "5\nebbce\ndbe\nadcd\nbc\ncd",
+      "output": "edabc"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dwayne Towell"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "370",
+    "fullSolves": "39",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

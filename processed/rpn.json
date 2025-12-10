@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/rpn",
+  "ProblemTitle": "RPN Calculator",
+  "ProblemSlug": "rpn",
+  "ProblemDescription": "Your goal is to write a postfix (“Reverse Polish Notation”) calculator. Unlike the probably more familiar “infix” notation, in postfix notation the numbers are given first, then the desired operation. The following example is from Wikipedia. The infix notation\\[ ((15 / (7 - (1 + 1))) * 3) - (2 + (1 + 1)) \\] can be written as\\[ 15\\quad {}7\\quad {}1\\quad {}1\\quad {}+\\quad {}-\\quad {}/\\quad {}3\\quad {}*\\quad {}2\\quad {}1\\quad {}1\\quad {}+\\quad {}+\\quad {}- \\] It can be evaluated by what Wikipedia calls the “left to right” algorithm as follows: 15 7 1 1 + - / 3 * 2 1 1 + + - = 15 7 2 - / 3 * 2 1 1 + + - = 15 5 / 3 * 2 1 1 + + - = 3 3 * 2 1 1 + + - = 9 2 1 1 + + - = 9 2 2 + - = 9 4 - = 5 Your program will read and process lines of input one at a time, until it reads quit on a line by itself. Each line of input will either be an integer, or a string representing an operation. If the input is a number, your program should save it on a stack. If the input is an arithmetic operation, your program should remove the two most recently saved numbers, and replace them with the result of the operation. If before the operation, the most recently added number (i.e. the top of the stack) is b, and the second most recently added number is a, you should replace them with\\[ \\begin{array}{cc} \\mathrm{operation} & \\mathrm{replacement}\\\\ + & a+b\\\\ - & a-b\\\\ / & \\lfloor a / b \\rfloor \\\\ {}* & a*b\\\\ {}\\verb|^| & a^ b \\end{array} \\] The non-arithmetic operations should be implemented as follows: dup copy the top element of the stack print print the top element of the stack pop remove the top element of the stack swap interchange the top two elements on the stack quit Stop reading and processing input Input Each line of input will either be an integer, or a string +, -, *, /, \\verb|^|, dup, pop, print, quit, or swap. You may assume that there will always be sufficient arguments for each operation (i.e. there is no “stack underflow”), and that no division by zero is attempted. Output The output should be the output from the print operations in the input (if any).",
+  "ProblemDescriptionHtml": "<p>Your goal is to write a postfix (“Reverse Polish Notation”)calculator. Unlike the probably more familiar “infix” notation,in postfix notation the numbers are given first, then thedesired operation. The following example is from Wikipedia. Theinfix notation</p><span class=\"tex2jax_process\">\\[ ((15 / (7 -(1 + 1))) * 3) - (2 + (1 + 1)) \\]</span><p>can be written as</p><span class=\"tex2jax_process\">\\[15\\quad {}7\\quad {}1\\quad {}1\\quad {}+\\quad {}-\\quad {}/\\quad{}3\\quad {}*\\quad {}2\\quad {}1\\quad {}1\\quad {}+\\quad {}+\\quad{}- \\]</span><p>It can be evaluated by what Wikipedia calls the “left toright” algorithm as follows:</p><pre>15 7 1 1 + - / 3 * 2 1 1 + + - =15 7     2 - / 3 * 2 1 1 + + - =15         5 / 3 * 2 1 1 + + - =3 3 * 2 1 1 + + - =9 2 1 1 + + - =9 2     2 + - =9         4 - =5</pre><p>Your program will read and process lines of input one at atime, until it reads <tt class=\"ttfamily\">quit</tt> on a lineby itself. Each line of input will either be an integer, or astring representing an operation. If the input is a number,your program should save it on a stack. If the input is anarithmetic operation, your program should remove the two mostrecently saved numbers, and replace them with the result of theoperation. If before the operation, the most recently addednumber (i.e. the top of the stack) is <span class=\"tex2jax_process\">$b$</span>, and the second most recentlyadded number is <span class=\"tex2jax_process\">$a$</span>, youshould replace them with</p><span class=\"tex2jax_process\">\\[\\begin{array}{cc} \\mathrm{operation} &amp;\\mathrm{replacement}\\\\ + &amp; a+b\\\\ - &amp; a-b\\\\ / &amp;\\lfloor a / b \\rfloor \\\\ {}* &amp; a*b\\\\ {}\\verb|^| &amp; a^ b\\end{array} \\]</span><p>The non-arithmetic operations should be implemented asfollows:</p><center><table cellspacing=\"0\" class=\"tabular\"><tbody><tr><td style=\"text-align:left\"><p>dup</p></td><td style=\"text-align:left\"><p>copy the top element of the stack</p></td></tr><tr><td style=\"text-align:left\"><p>print</p></td><td style=\"text-align:left\"><p>print the top element of the stack</p></td></tr><tr><td style=\"text-align:left\"><p>pop</p></td><td style=\"text-align:left\"><p>remove the top element of the stack</p></td></tr><tr><td style=\"text-align:left\"><p>swap</p></td><td style=\"text-align:left\"><p>interchange the top two elements on the stack</p></td></tr><tr><td style=\"text-align:left\"><p>quit</p></td><td style=\"text-align:left\"><p>Stop reading and processing input</p></td></tr></tbody></table></center><h2>Input</h2><p>Each line of input will either be an integer, or a string<span class=\"tex2jax_process\">$+, -, *, /, \\verb|^|$</span>,<tt class=\"ttfamily\">dup</tt>, <tt class=\"ttfamily\">pop</tt>,<tt class=\"ttfamily\">print</tt>, <tt class=\"ttfamily\">quit</tt>, or <tt class=\"ttfamily\">swap</tt>. Youmay assume that there will always be sufficient arguments foreach operation (i.e. there is no “stack underflow”), and thatno division by zero is attempted.</p><h2>Output</h2><p>The output should be the output from the print operations inthe input (if any).</p>",
+  "InputSection": {
+    "html": "<p>Each line of input will either be an integer, or a string<span class=\"tex2jax_process\">$+, -, *, /, \\verb|^|$</span>,<tt class=\"ttfamily\">dup</tt>, <tt class=\"ttfamily\">pop</tt>,<tt class=\"ttfamily\">print</tt>, <tt class=\"ttfamily\">quit</tt>, or <tt class=\"ttfamily\">swap</tt>. Youmay assume that there will always be sufficient arguments foreach operation (i.e. there is no “stack underflow”), and thatno division by zero is attempted.</p>",
+    "text": "Each line of input will either be an integer, or a string +, -, *, /, \\verb|^|, dup, pop, print, quit, or swap. You may assume that there will always be sufficient arguments for each operation (i.e. there is no “stack underflow”), and that no division by zero is attempted."
+  },
+  "OutputSection": {
+    "html": "<p>The output should be the output from the print operations inthe input (if any).</p>",
+    "text": "The output should be the output from the print operations in the input (if any)."
+  },
+  "SampleIO": [
+    {
+      "input": "15\n7\n1\n1\n+\n-\n/\n3\n*\n2\n1\n1\n+\n+\n-\nprint\nquit",
+      "output": "5"
+    },
+    {
+      "input": "17\n3\n2\n*\nprint\ndup\ndup\npop\n+\n3\n/\nprint\nswap\n-\n13\n+\n2\n^\nprint\nquit",
+      "output": "6\n4\n0"
+    },
+    {
+      "input": "2\n128\n^\n3\n/\n-2\n*\nprint\nquit",
+      "output": "-226854911280625642308916404954512140970"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.2",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "David Bremner"
+    ],
+    "source": "2017 Atlantic Canadian Preliminary Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "138",
+    "fullSolves": "52",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

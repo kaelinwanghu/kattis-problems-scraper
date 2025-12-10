@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/flowshop",
+  "ProblemTitle": "Flow Shop",
+  "ProblemSlug": "flowshop",
+  "ProblemDescription": "Photo by ken figlioli cc by-sa 2.0 Sean’s Swathers makes custom swathers (equipment used to harvest grain). All swathers go through the same basic stages in their construction: for example they all need to have a cutting bar, a grain belt, and a reel fitted. However, these components can be customized based on the buyer’s needs, so these various stages may take different amounts of time between different swathers. N swathers have been ordered and there are M stages in the manufacturing process. The swathers will each go through the same sequence of stages. In particular, the processing occurs as follows: For each swather i and each stage j, it takes P_{i,j} units of time to complete stage j for swather i. The workers at each stage may only work on one swather at a time. At the start of the day all swather orders are ready to be processed by the first stage. At any point in the process, if the workers at stage j are idle and there are swathers waiting to be processed at this stage then the workers will pick the swather that has the lowest label (they are labelled from 1 to N). Note that the work on a stage j can only be started after the work on the stage j-1 is completed. Determine the time each swather is completed. Input There is only one test case in each file. It begins with a single line containing N and M (1 <= N,M <= 1000), the number of swathers and stages (respectively). Following this are N lines, each with M integers. The j’th integer of the i’th line is P_{i,j}, giving the amount of time it will take for the workers at stage j to complete swather i (1 <= P_{i,j} <= 10^6). Output Output a single line containing N integers T_1~ T_2~ \\ldots ~ T_ n with a single space between consecutive integers. These should be such that stage M for swather i is completed at time T_ i.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/flowshop/file/statement/en/img-0001.jpg\" alt=\"/problems/flowshop/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://www.flickr.com/photos/discover-central-california/\">Photo</a> by ken figlioli cc by-sa 2.0</div></div>Sean’s Swathers makes custom swathers (equipment used toharvest grain). All swathers go through the same basic stagesin their construction: for example they all need to have acutting bar, a grain belt, and a reel fitted. However, thesecomponents can be customized based on the buyer’s needs, sothese various stages may take different amounts of time betweendifferent swathers.<p><span class=\"tex2jax_process\">$N$</span> swathers have beenordered and there are <span class=\"tex2jax_process\">$M$</span>stages in the manufacturing process. The swathers will each gothrough the same sequence of stages.</p><p>In particular, the processing occurs as follows: For eachswather <span class=\"tex2jax_process\">$i$</span> and each stage<span class=\"tex2jax_process\">$j$</span>, it takes <span class=\"tex2jax_process\">$P_{i,j}$</span> units of time to completestage <span class=\"tex2jax_process\">$j$</span> for swather<span class=\"tex2jax_process\">$i$</span>. The workers at eachstage may only work on one swather at a time. At the start ofthe day all swather orders are ready to be processed by thefirst stage. At any point in the process, if the workers atstage <span class=\"tex2jax_process\">$j$</span> are idle andthere are swathers waiting to be processed at this stage thenthe workers will pick the swather that has the lowest label(they are labelled from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>). Note that the work on a stage<span class=\"tex2jax_process\">$j$</span> can only be startedafter the work on the stage <span class=\"tex2jax_process\">$j-1$</span> is completed.</p><p>Determine the time each swather is completed.</p><h2>Input</h2><p>There is only one test case in each file. It begins with asingle line containing <span class=\"tex2jax_process\">$N$</span>and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq N,M \\leq 1000$</span>), the number ofswathers and stages (respectively). Following this are<span class=\"tex2jax_process\">$N$</span> lines, each with<span class=\"tex2jax_process\">$M$</span> integers. The<span class=\"tex2jax_process\">$j$</span>’th integer of the<span class=\"tex2jax_process\">$i$</span>’th line is<span class=\"tex2jax_process\">$P_{i,j}$</span>, giving theamount of time it will take for the workers at stage<span class=\"tex2jax_process\">$j$</span> to complete swather<span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\leq P_{i,j} \\leq 10^6$</span>).</p><h2>Output</h2><p>Output a single line containing <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$T_1~ T_2~ \\ldots ~ T_ n$</span> with asingle space between consecutive integers. These should be suchthat stage <span class=\"tex2jax_process\">$M$</span> for swather<span class=\"tex2jax_process\">$i$</span> is completed at time<span class=\"tex2jax_process\">$T_ i$</span>.</p>",
+  "InputSection": {
+    "html": "<p>There is only one test case in each file. It begins with asingle line containing <span class=\"tex2jax_process\">$N$</span>and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq N,M \\leq 1000$</span>), the number ofswathers and stages (respectively). Following this are<span class=\"tex2jax_process\">$N$</span> lines, each with<span class=\"tex2jax_process\">$M$</span> integers. The<span class=\"tex2jax_process\">$j$</span>’th integer of the<span class=\"tex2jax_process\">$i$</span>’th line is<span class=\"tex2jax_process\">$P_{i,j}$</span>, giving theamount of time it will take for the workers at stage<span class=\"tex2jax_process\">$j$</span> to complete swather<span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\leq P_{i,j} \\leq 10^6$</span>).</p>",
+    "text": "There is only one test case in each file. It begins with a single line containing N and M (1 <= N,M <= 1000), the number of swathers and stages (respectively). Following this are N lines, each with M integers. The j’th integer of the i’th line is P_{i,j}, giving the amount of time it will take for the workers at stage j to complete swather i (1 <= P_{i,j} <= 10^6)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$T_1~ T_2~ \\ldots ~ T_ n$</span> with asingle space between consecutive integers. These should be suchthat stage <span class=\"tex2jax_process\">$M$</span> for swather<span class=\"tex2jax_process\">$i$</span> is completed at time<span class=\"tex2jax_process\">$T_ i$</span>.</p>",
+    "text": "Output a single line containing N integers T_1~ T_2~ \\ldots ~ T_ n with a single space between consecutive integers. These should be such that stage M for swather i is completed at time T_ i."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\n1 2 3\n3 2 1",
+      "output": "6 7"
+    },
+    {
+      "input": "3 2\n3 1\n4 7\n2 5",
+      "output": "4 14 19"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.0",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "150",
+    "fullSolves": "1320",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

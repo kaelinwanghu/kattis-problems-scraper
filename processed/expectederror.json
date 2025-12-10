@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/expectederror",
+  "ProblemTitle": "Expected Error",
+  "ProblemSlug": "expectederror",
+  "ProblemDescription": "You are typing your password at a sudo prompt, but suddenly, one of your fingers slipped onto a wrong key. Because the terminal hides the characters that you type, you are uncertain whether you have typed an extra character. To finish typing your password, you consider three possible strategies. Continue to type the rest of your password. Press backspace to delete the last character and type the rest of your password. Restart typing your password from scratch. To determine the optimal strategy, make use of the following typing speed assumptions. Typing any character of your password takes 0.1 seconds. Pressing backspace or submitting your password also takes 0.1 seconds. To restart typing your password, you delete all characters, which takes 0.3 seconds. If you submit the wrong password, it takes an additional 0.3 seconds to realize and start typing your password at a new, empty prompt. You are given the number of characters in your password n, the number of correctly typed characters k before your finger slipped, and a probability of p\\% indicating the likelihood that you pressed a wrong key and ended up with k+1 characters. Assuming you make no further errors, determine which strategy yields the lowest expected time to finish typing your password. Input The input consists of: One line with three integers n, k, and p (1<= n<= 1000, 1<= k<= n, 0<= p<= 100), the number of characters in your password, the number of characters you correctly typed before your finger slipped, and the probability percentage that you pressed a wrong key. Output Output one of the strings “continue”, “backspace”, or “restart” indicating the optimal strategy. It is guaranteed that the expected time of the optimal strategy is at least one millisecond shorter than the other strategies.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/expectederror/file/statement/en/img-0001.png\" alt=\"/problems/expectederror/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>You are typing your password at a <tt class=\"ttfamily\">sudo</tt> prompt, but suddenly, one of your fingersslipped onto a wrong key. Because the terminal hides thecharacters that you type, you are uncertain whether you havetyped an extra character. To finish typing your password, youconsider three possible strategies.</p><ol class=\"enumerate\"><li><p><em>Continue</em> to type the rest of your password.</p></li><li><p>Press <em>backspace</em> to delete the last characterand type the rest of your password.</p></li><li><p><em>Restart</em> typing your password from scratch.</p></li></ol><p>To determine the optimal strategy, make use of the followingtyping speed assumptions.</p><ul class=\"itemize\"><li><p>Typing any character of your password takes <span class=\"tex2jax_process\">$0.1$</span> seconds.</p></li><li><p>Pressing backspace or submitting your password alsotakes <span class=\"tex2jax_process\">$0.1$</span>seconds.</p></li><li><p>To restart typing your password, you delete allcharacters, which takes <span class=\"tex2jax_process\">$0.3$</span> seconds.</p></li><li><p>If you submit the wrong password, it takes an additional<span class=\"tex2jax_process\">$0.3$</span> seconds torealize and start typing your password at a new, emptyprompt.</p></li></ul><p>You are given the number of characters in your password<span class=\"tex2jax_process\">$n$</span>, the number ofcorrectly typed characters <span class=\"tex2jax_process\">$k$</span> before your finger slipped, and aprobability of <span class=\"tex2jax_process\">$p\\% $</span>indicating the likelihood that you pressed a wrong key andended up with <span class=\"tex2jax_process\">$k+1$</span>characters. Assuming you make no further errors, determinewhich strategy yields the lowest expected time to finish typingyour password.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>, <span class=\"tex2jax_process\">$1\\leq k\\leq n$</span>, <span class=\"tex2jax_process\">$0\\leq p\\leq 100$</span>), the number ofcharacters in your password, the number of characters youcorrectly typed before your finger slipped, and theprobability percentage that you pressed a wrong key.</p></li></ul><h2>Output</h2><p>Output one of the strings “<tt class=\"ttfamily\">continue</tt>”, “<tt class=\"ttfamily\">backspace</tt>”, or “<tt class=\"ttfamily\">restart</tt>” indicating the optimal strategy. It isguaranteed that the expected time of the optimal strategy is atleast one millisecond shorter than the other strategies.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1000$</span>, <span class=\"tex2jax_process\">$1\\leq k\\leq n$</span>, <span class=\"tex2jax_process\">$0\\leq p\\leq 100$</span>), the number ofcharacters in your password, the number of characters youcorrectly typed before your finger slipped, and theprobability percentage that you pressed a wrong key.</p></li></ul>",
+    "text": "The input consists of: One line with three integers n, k, and p (1<= n<= 1000, 1<= k<= n, 0<= p<= 100), the number of characters in your password, the number of characters you correctly typed before your finger slipped, and the probability percentage that you pressed a wrong key."
+  },
+  "OutputSection": {
+    "html": "<p>Output one of the strings “<tt class=\"ttfamily\">continue</tt>”, “<tt class=\"ttfamily\">backspace</tt>”, or “<tt class=\"ttfamily\">restart</tt>” indicating the optimal strategy. It isguaranteed that the expected time of the optimal strategy is atleast one millisecond shorter than the other strategies.</p>",
+    "text": "Output one of the strings “continue”, “backspace”, or “restart” indicating the optimal strategy. It is guaranteed that the expected time of the optimal strategy is at least one millisecond shorter than the other strategies."
+  },
+  "SampleIO": [
+    {
+      "input": "10 8 20",
+      "output": "continue"
+    },
+    {
+      "input": "10 8 80",
+      "output": "backspace"
+    },
+    {
+      "input": "10 2 50",
+      "output": "restart"
+    },
+    {
+      "input": "10 4 55",
+      "output": "restart"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Mike de Vries"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "107",
+    "fullSolves": "41",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

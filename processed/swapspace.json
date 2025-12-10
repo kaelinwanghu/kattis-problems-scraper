@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/swapspace",
+  "ProblemTitle": "Swap Space",
+  "ProblemSlug": "swapspace",
+  "ProblemDescription": "You administer a large cluster of computers with hard drives that use various file system types to store data. You recently decided to unify the file systems to the same type. That is quite a challenge since all the drives are currently in use, all of them are filled with important data to the limits of their capacities, and you cannot afford to lose any of the data. Moreover, reformatting a drive to use a new file system may significantly change the drive’s capacity. To make the reformat possible, you will have to buy an extra hard drive. Obviously, you want to save money by minimizing the size of such extra storage. You can reformat the drives in any order. Prior to reformatting a drive, you must move all data from that drive to one or more other drives, splitting the data if necessary. After a drive is reformatted, you can immediately start using it to store data from other drives. It is not necessary to put all the data on the same drives they originally started on – in fact, this might even be impossible if some of the drives have smaller capacity with the new file system. It is also allowed for some data to end up on the extra drive. As an example, suppose you have four drives A, B, C, and D with drive capacities 6, 1, 3, and 3 GB. Under the new file system, the capacities become 6, 7, 5, and 5 GB, respectively. If you buy only 1 GB of extra space, you can move the data from drive B there and then reformat drive B. Now you have 7 GB free on drive B, so you can move the 6 GB from drive A there and reformat drive A. Finally, you move the six total gigabytes from drives C and D to drive A, and reformat C and D. Input The input begins with a line containing one integer n (1 \\le n \\le 10^6), which is the number of drives in your cluster. Following this are n lines, each describing a drive as two integers a and b, where a is the capacity with the old file system and b is the capacity with the new file system. All capacities are given in gigabytes and satisfy 1 \\le a,b \\le 10^9. (One thousand petabytes should be enough for everyone, right?) Output Display the total extra capacity in gigabytes you must buy to reformat the drives.",
+  "ProblemDescriptionHtml": "<p>You administer a large cluster of computers with hard drivesthat use various file system types to store data. You recentlydecided to unify the file systems to the same type. That isquite a challenge since all the drives are currently in use,all of them are filled with important data to the limits oftheir capacities, and you cannot afford to lose any of thedata. Moreover, reformatting a drive to use a new file systemmay significantly change the drive’s capacity. To make thereformat possible, you will have to buy an extra hard drive.Obviously, you want to save money by minimizing the size ofsuch extra storage.</p><p>You can reformat the drives in any order. Prior toreformatting a drive, you must move all data from that drive toone or more other drives, splitting the data if necessary.After a drive is reformatted, you can immediately start usingit to store data from other drives. It is not necessary to putall the data on the same drives they originally started on – infact, this might even be impossible if some of the drives havesmaller capacity with the new file system. It is also allowedfor some data to end up on the extra drive.</p><p>As an example, suppose you have four drives <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, <span class=\"tex2jax_process\">$C$</span>, and <span class=\"tex2jax_process\">$D$</span> with drive capacities <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$3$</span>, and <span class=\"tex2jax_process\">$3$</span> GB. Under the new file system, thecapacities become <span class=\"tex2jax_process\">$6$</span>,<span class=\"tex2jax_process\">$7$</span>, <span class=\"tex2jax_process\">$5$</span>, and <span class=\"tex2jax_process\">$5$</span>&nbsp;GB, respectively. If you buyonly <span class=\"tex2jax_process\">$1$</span> GB of extraspace, you can move the data from drive <span class=\"tex2jax_process\">$B$</span> there and then reformat drive<span class=\"tex2jax_process\">$B$</span>. Now you have<span class=\"tex2jax_process\">$7$</span> GB free on drive<span class=\"tex2jax_process\">$B$</span>, so you can move the<span class=\"tex2jax_process\">$6$</span> GB from drive<span class=\"tex2jax_process\">$A$</span> there and reformatdrive <span class=\"tex2jax_process\">$A$</span>. Finally, youmove the six total gigabytes from drives <span class=\"tex2jax_process\">$C$</span> and <span class=\"tex2jax_process\">$D$</span> to drive <span class=\"tex2jax_process\">$A$</span>, and reformat <span class=\"tex2jax_process\">$C$</span> and <span class=\"tex2jax_process\">$D$</span>.</p><h2>Input</h2><p>The input begins with a line containing one integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^6$</span>), which is thenumber of drives in your cluster. Following this are<span class=\"tex2jax_process\">$n$</span> lines, each describinga drive as two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$a$</span> is the capacity with the old filesystem and <span class=\"tex2jax_process\">$b$</span> is thecapacity with the new file system.</p><p>All capacities are given in gigabytes and satisfy<span class=\"tex2jax_process\">$1 \\le a,b \\le 10^9$</span>. (Onethousand petabytes should be enough for everyone, right?)</p><h2>Output</h2><p>Display the total extra capacity in gigabytes you must buyto reformat the drives.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with a line containing one integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^6$</span>), which is thenumber of drives in your cluster. Following this are<span class=\"tex2jax_process\">$n$</span> lines, each describinga drive as two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$a$</span> is the capacity with the old filesystem and <span class=\"tex2jax_process\">$b$</span> is thecapacity with the new file system.</p><p>All capacities are given in gigabytes and satisfy<span class=\"tex2jax_process\">$1 \\le a,b \\le 10^9$</span>. (Onethousand petabytes should be enough for everyone, right?)</p>",
+    "text": "The input begins with a line containing one integer n (1 \\le n \\le 10^6), which is the number of drives in your cluster. Following this are n lines, each describing a drive as two integers a and b, where a is the capacity with the old file system and b is the capacity with the new file system. All capacities are given in gigabytes and satisfy 1 \\le a,b \\le 10^9. (One thousand petabytes should be enough for everyone, right?)"
+  },
+  "OutputSection": {
+    "html": "<p>Display the total extra capacity in gigabytes you must buyto reformat the drives.</p>",
+    "text": "Display the total extra capacity in gigabytes you must buy to reformat the drives."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n6 6\n1 7\n3 5\n3 5",
+      "output": "1"
+    },
+    {
+      "input": "4\n2 2\n3 3\n5 1\n5 10",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2016",
+    "fastest": "0.06",
+    "shortest": "90",
+    "fullSolves": "408",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "527"
+    ]
+  }
+}

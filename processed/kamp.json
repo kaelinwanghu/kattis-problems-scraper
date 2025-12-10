@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/kamp",
+  "ProblemTitle": "Kamp",
+  "ProblemSlug": "kamp",
+  "ProblemDescription": "In a certain flooded village, a secret superhuman humanitarian camp is being opened as we speak. The village consists of N houses marked with integers from 1 to N. The houses are connected to each other with N-1 roads so that there is a unique way between each two houses. For each road, we know the time it takes for a truck to pass it. The camp should be put up in some house’s garden, but the camp manager still hasn’t decided which house it is going to be. Mirko has been appointed as the driver. His job is to drive around teams of volunteers in his super truck from the camp to the house where that certain team is going to work. His truck is super because all teams at once can drive in it! In total, there are K teams and all the teams are going to a different house. All K teams board into Mirko’s truck initially, and then he drives them to houses in the sequence he determined for himself. After he drives around all teams, Mirko stays and helps the last team (he doesn’t go back to camp). In order for the camp manager to determine where to put up the camp, he wants to know, for each house, the minimal time it takes for Mirko to drive around all teams if that house is the headquarters. Write a program that will determine the numbers Mirko’s boss wants to see! Input The first line of input contains the integers N ($1 <= N <= 500\\, 000), and K (1 <= K <= N$). Each of the following N-1 lines contains integers A_ i, B_ i, C_ i (1 <= A_ i, B_ i <= N, $1 <= C_ i <= 1\\, 000\\, 000), where C_ i$ is the time it takes to pass a two-way road between houses A_ i and B_ i. Each of the following K lines contains and integer that marks the house where the i-th team is going, respectively. Output Output N lines. The i-th line of output must contain the minimal times it takes Mirko to drive around all the teams if the camp headquarters is located in the i-th house.",
+  "ProblemDescriptionHtml": "<p>In a certain flooded village, a secret superhumanhumanitarian camp is being opened as we speak. The villageconsists of <span class=\"tex2jax_process\">$N$</span> housesmarked with integers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. The houses are connected to eachother with <span class=\"tex2jax_process\">$N-1$</span> roads sothat there is <em>a unique way</em> between each two houses.For each road, we know the time it takes for a truck to passit. The camp should be put up in some house’s garden, but thecamp manager still hasn’t decided which house it is going tobe.</p><p>Mirko has been appointed as the driver. His job is to drivearound teams of volunteers in his super truck from the camp tothe house where that certain team is going to work. His truckis super because all teams at once can drive in it! In total,there are <span class=\"tex2jax_process\">$K$</span> teams andall the teams are going to <em>a different house</em>.</p><p>All <span class=\"tex2jax_process\">$K$</span> teams boardinto Mirko’s truck initially, and then he drives them to housesin the sequence he determined for himself. After he drivesaround all teams, Mirko stays and helps the last team (<em>hedoesn’t go back to camp</em>).</p><p>In order for the camp manager to determine where to put upthe camp, he wants to know, <em>for each house, the minimaltime</em> it takes for Mirko to drive around all teams if<em>that house is the headquarters</em>. Write a program thatwill determine the numbers Mirko’s boss wants to see!</p><h2>Input</h2><p>The first line of input contains the integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 500\\, 000$</span>), and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq N$</span>).</p><p>Each of the following <span class=\"tex2jax_process\">$N-1$</span> lines contains integers<span class=\"tex2jax_process\">$A_ i$</span>, <span class=\"tex2jax_process\">$B_ i$</span>, <span class=\"tex2jax_process\">$C_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, B_ i \\leq N$</span>,<span class=\"tex2jax_process\">$1 \\leq C_ i \\leq 1\\, 000\\,000$</span>), where <span class=\"tex2jax_process\">$C_ i$</span>is the time it takes to pass a two-way road between houses<span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span>.</p><p>Each of the following <span class=\"tex2jax_process\">$K$</span> lines contains and integer thatmarks the house where the <span class=\"tex2jax_process\">$i$</span>-th team is going,respectively.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N$</span> lines. The<span class=\"tex2jax_process\">$i$</span>-th line of output mustcontain the minimal times it takes Mirko to drive around allthe teams if the camp headquarters is located in the<span class=\"tex2jax_process\">$i$</span>-th house.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 500\\, 000$</span>), and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq N$</span>).</p><p>Each of the following <span class=\"tex2jax_process\">$N-1$</span> lines contains integers<span class=\"tex2jax_process\">$A_ i$</span>, <span class=\"tex2jax_process\">$B_ i$</span>, <span class=\"tex2jax_process\">$C_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq A_ i, B_ i \\leq N$</span>,<span class=\"tex2jax_process\">$1 \\leq C_ i \\leq 1\\, 000\\,000$</span>), where <span class=\"tex2jax_process\">$C_ i$</span>is the time it takes to pass a two-way road between houses<span class=\"tex2jax_process\">$A_ i$</span> and <span class=\"tex2jax_process\">$B_ i$</span>.</p><p>Each of the following <span class=\"tex2jax_process\">$K$</span> lines contains and integer thatmarks the house where the <span class=\"tex2jax_process\">$i$</span>-th team is going,respectively.</p>",
+    "text": "The first line of input contains the integers N ($1 <= N <= 500\\, 000), and K (1 <= K <= N). Each of the following N-1$ lines contains integers A_ i, B_ i, C_ i (1 <= A_ i, B_ i <= N, $1 <= C_ i <= 1\\, 000\\, 000), where C_ i$ is the time it takes to pass a two-way road between houses A_ i and B_ i. Each of the following K lines contains and integer that marks the house where the i-th team is going, respectively."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N$</span> lines. The<span class=\"tex2jax_process\">$i$</span>-th line of output mustcontain the minimal times it takes Mirko to drive around allthe teams if the camp headquarters is located in the<span class=\"tex2jax_process\">$i$</span>-th house.</p>",
+    "text": "Output N lines. The i-th line of output must contain the minimal times it takes Mirko to drive around all the teams if the camp headquarters is located in the i-th house."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2\n2 5 1\n2 4 1\n1 2 2\n1 3 2\n4\n5",
+      "output": "5\n3\n7\n2\n2"
+    },
+    {
+      "input": "7 2\n1 2 4\n1 3 1\n2 5 1\n2 4 2\n4 7 3\n4 6 2\n3\n7",
+      "output": "11\n15\n10\n13\n16\n15\n10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Antonio Jurić"
+    ],
+    "source": "Croatian Open Competition in Informatics 2014/2015, contest #1",
+    "fastest": "0.23",
+    "shortest": "1518",
+    "fullSolves": "54",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/equalisingaudio",
+  "ProblemTitle": "Equalising Audio",
+  "ProblemSlug": "equalisingaudio",
+  "ProblemDescription": "CC BY-SA 4.0 by Rburtonresearch on Wikipedia As a radio engineer at the Balanced Audio Podcast © your job is to deliver an equal listening experience at all times. You did a poll among the listeners and they are especially concerned about fluctuations in loudness. To resolve this you bought a transformer to equalise the audio, but alas, its software got corrupted during transport. Your job is to rewrite the equalising software. As input the transformer gets n amplitudes $a_1, \\ldots , a_n, with an average perceived loudness of \\frac{1}{n}\\sum _{i=1}^n a_i^2$. The output should contain the same amplitudes, but renormalised by some constant positive factor, such that the average perceived loudness is x. There is one exception: total silence should always be preserved (i.e., when all amplitudes in the input are 0, they should remain 0). Input The input consists of: One line with a two integers n and x (1<= n<= 10^5, 0 <= x <= 10^6), the number of amplitudes and the average perceived loudness to achieve. One line with n integers $a_1, \\ldots , a_n (\\left| a_i \\right| <= 10^6$), the amplitudes. Output Output one line containing n numbers, the renormalised amplitudes with an average perceived loudness of x. Your answers should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/equalisingaudio/file/statement/en/img-0001.png\" alt=\"/problems/equalisingaudio/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">CC BY-SA 4.0 by Rburtonresearch on Wikipedia</div></div><p>As a radio engineer at the Balanced Audio Podcast © your jobis to deliver an equal listening experience at all times. Youdid a poll among the listeners and they are especiallyconcerned about fluctuations in loudness. To resolve this youbought a transformer to equalise the audio, but alas, itssoftware got corrupted during transport.</p><p>Your job is to rewrite the equalising software. As input thetransformer gets <span class=\"tex2jax_process\">$n$</span>amplitudes <span class=\"tex2jax_process\">$a_1, \\ldots ,a_n$</span>, with an average perceived loudness of <span class=\"tex2jax_process\">$\\frac{1}{n}\\sum _{i=1}^n a_i^2$</span>. Theoutput should contain the same amplitudes, but renormalised bysome constant positive factor, such that the average perceivedloudness is <span class=\"tex2jax_process\">$x$</span>. There isone exception: total silence should always be preserved (i.e.,when all amplitudes in the input are <span class=\"tex2jax_process\">$0$</span>, they should remain <span class=\"tex2jax_process\">$0$</span>).</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with a two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^6)$</span>, the numberof amplitudes and the average perceived loudness toachieve.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots ,a_n$</span> (<span class=\"tex2jax_process\">$\\left| a_i\\right| \\leq 10^6$</span>), the amplitudes.</p></li></ul><h2>Output</h2><p>Output one line containing <span class=\"tex2jax_process\">$n$</span> numbers, the renormalisedamplitudes with an average perceived loudness of <span class=\"tex2jax_process\">$x$</span>.</p><p>Your answers should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with a two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq x \\leq 10^6)$</span>, the numberof amplitudes and the average perceived loudness toachieve.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots ,a_n$</span> (<span class=\"tex2jax_process\">$\\left| a_i\\right| \\leq 10^6$</span>), the amplitudes.</p></li></ul>",
+    "text": "The input consists of: One line with a two integers n and x (1<= n<= 10^5, 0 <= x <= 10^6), the number of amplitudes and the average perceived loudness to achieve. One line with n integers $a_1, \\ldots , a_n (\\left| a_i \\right| <= 10^6$), the amplitudes."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing <span class=\"tex2jax_process\">$n$</span> numbers, the renormalisedamplitudes with an average perceived loudness of <span class=\"tex2jax_process\">$x$</span>.</p><p>Your answers should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output one line containing n numbers, the renormalised amplitudes with an average perceived loudness of x. Your answers should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "5 6\n0 1 -2 3 -4",
+      "output": "0 1 -2 3 -4"
+    },
+    {
+      "input": "4 1\n1 3 3 7",
+      "output": "0.242535625 0.7276068751 0.7276068751 1.697749375"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Abe Wits"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "74",
+    "fullSolves": "26",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

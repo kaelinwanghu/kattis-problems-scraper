@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/reverserot",
+  "ProblemTitle": "Reverse Rot",
+  "ProblemSlug": "reverserot",
+  "ProblemDescription": "A very simplistic scheme, which was used at one time to encode information, is to rotate the characters within an alphabet and rewrite them. ROT13 is the variant in which the characters A-Z are rotated 13 places, and it was a commonly used insecure scheme that attempted to “hide” data in many applications from the late 1990’s and into the early 2000’s. It has been decided by Insecure Inc. to develop a product that “improves” upon this scheme by first reversing the entire string and then rotating it. As an example, if we apply this scheme to string ABCD with a reversal and rotation of 1, after the reversal we would have DCBA and then after rotating that by 1 position we have the result EDCB. Your task is to implement this encoding scheme for strings that contain only capital letters, underscores, and periods. Rotations are to be performed using the alphabet order: ABCDEFGHIJKLMNOPQRSTUVWXYZ_. Note that underscore follows Z, and the period follows the underscore. Thus a forward rotation of 1 means A is shifted to B, that is: A \\rightarrow B B \\rightarrow C \\vdots Z \\rightarrow _ _ \\rightarrow . . \\rightarrow A Likewise a rotation of 3 means: A \\rightarrow D B \\rightarrow E \\vdots . \\rightarrow C Input The input is composed of T test cases (1 <=slant T <=slant 30), each on one line. Each input line will consist of an integer N, followed by a string. N is the amount of forward rotation, such that $1 <=slant N <=slant 27$. The string is the message to be encrypted, and will consist of 1 to 40 characters, using only capital letters, underscores, and periods. The end of the input will be denoted by a final line with only the number 0. Output For each test case, display the “encrypted” message that results after being reversed and then shifted.",
+  "ProblemDescriptionHtml": "<p>A very simplistic scheme, which was used at one time toencode information, is to rotate the characters within analphabet and rewrite them. ROT13 is the variant in which thecharacters A-Z are rotated 13 places, and it was a commonlyused insecure scheme that attempted to “hide” data in manyapplications from the late 1990’s and into the early2000’s.</p><p>It has been decided by Insecure Inc. to develop a productthat “improves” upon this scheme by first reversing the entirestring and then rotating it. As an example, if we apply thisscheme to string <tt class=\"ttfamily\">ABCD</tt> with a reversaland rotation of 1, after the reversal we would have DCBA andthen after rotating that by 1 position we have the result<tt class=\"ttfamily\">EDCB</tt>.</p><p>Your task is to implement this encoding scheme for stringsthat contain only capital letters, underscores, and periods.Rotations are to be performed using the alphabet order:</p><pre>ABCDEFGHIJKLMNOPQRSTUVWXYZ_.</pre><p>Note that underscore follows Z, and the period follows theunderscore. Thus a forward rotation of 1 means <tt class=\"ttfamily\">A</tt> is shifted to <tt class=\"ttfamily\">B</tt>,that is:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">A</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">B</tt></p></li><li><p><tt class=\"ttfamily\">B</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">C</tt></p></li><li><p><span class=\"tex2jax_process\">$\\vdots $</span></p></li><li><p><tt class=\"ttfamily\">Z</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">_</tt></p></li><li><p><tt class=\"ttfamily\">_</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">.</tt></p></li><li><p><tt class=\"ttfamily\">.</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">A</tt></p></li></ul><p>Likewise a rotation of 3 means:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">A</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">D</tt></p></li><li><p><tt class=\"ttfamily\">B</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">E</tt></p></li><li><p><span class=\"tex2jax_process\">$\\vdots $</span></p></li><li><p><tt class=\"ttfamily\">.</tt> <span class=\"tex2jax_process\">$\\rightarrow $</span> <tt class=\"ttfamily\">C</tt></p></li></ul><h2>Input</h2><p>The input is composed of <span class=\"tex2jax_process\">$T$</span> test cases (<span class=\"tex2jax_process\">$1 \\leqslant T \\leqslant 30$</span>), each onone line.</p><p>Each input line will consist of an integer <span class=\"tex2jax_process\">$N$</span>, followed by a string.<span class=\"tex2jax_process\">$N$</span> is the amount offorward rotation, such that <span class=\"tex2jax_process\">$1\\leqslant N \\leqslant 27$</span>. The string is the message tobe encrypted, and will consist of 1 to 40 characters, usingonly capital letters, underscores, and periods.</p><p>The end of the input will be denoted by a final line withonly the number <tt class=\"ttfamily\">0</tt>.</p><h2>Output</h2><p>For each test case, display the “encrypted” message thatresults after being reversed and then shifted.</p>",
+  "InputSection": {
+    "html": "<p>The input is composed of <span class=\"tex2jax_process\">$T$</span> test cases (<span class=\"tex2jax_process\">$1 \\leqslant T \\leqslant 30$</span>), each onone line.</p><p>Each input line will consist of an integer <span class=\"tex2jax_process\">$N$</span>, followed by a string.<span class=\"tex2jax_process\">$N$</span> is the amount offorward rotation, such that <span class=\"tex2jax_process\">$1\\leqslant N \\leqslant 27$</span>. The string is the message tobe encrypted, and will consist of 1 to 40 characters, usingonly capital letters, underscores, and periods.</p><p>The end of the input will be denoted by a final line withonly the number <tt class=\"ttfamily\">0</tt>.</p>",
+    "text": "The input is composed of T test cases (1 <=slant T <=slant 30), each on one line. Each input line will consist of an integer N, followed by a string. N is the amount of forward rotation, such that $1 <=slant N <=slant 27$. The string is the message to be encrypted, and will consist of 1 to 40 characters, using only capital letters, underscores, and periods. The end of the input will be denoted by a final line with only the number 0."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, display the “encrypted” message thatresults after being reversed and then shifted.</p>",
+    "text": "For each test case, display the “encrypted” message that results after being reversed and then shifted."
+  },
+  "SampleIO": [
+    {
+      "input": "1 ABCD\n3 YO_THERE.\n1 .DOT\n14 ROAD\n9 SHIFTING_AND_ROTATING_IS_NOT_ENCRYPTING\n2 STRING_TO_BE_CONVERTED\n1 SNQZDRQDUDQ\n0",
+      "output": "EDCB\nCHUHKWBR.\nUPEA\nROAD\nPWRAYF_LWNHAXWH.RHPWRAJAX_HMWJHPWRAORQ.\nFGVTGXPQEAGDAQVAIPKTVU\nREVERSE_ROT"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "James Feher"
+    ],
+    "source": "ACM/ICPC Mid-Central USA 2014 Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "67",
+    "fullSolves": "3618",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

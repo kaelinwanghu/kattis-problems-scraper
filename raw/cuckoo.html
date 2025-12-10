@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cuckoo Hashing &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Cuckoo Hashing
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Cuckoo Hashing</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Cuckoo Hashing</h1>
+                                                                                    
+  <div class="problembody">
+    <div style="width:50.00%" class="illustration">
+      <img src="/problems/cuckoo/file/statement/en/img-0001.jpg"
+      alt="/problems/cuckoo/file/statement/en/img-0001.jpg" class=
+      "illustration">
+
+      <div class="description"></div>
+    </div>One of the most fundamental data structure problems is
+    the dictionary problem: given a set <span class=
+    "tex2jax_process">${D}$</span> of words you want to be able to
+    quickly determine if any given query string <span class=
+    "tex2jax_process">$q$</span> is present in the dictionary
+    <span class="tex2jax_process">${D}$</span> or not. Hashing is a
+    well-known solution for the problem. The idea is to create a
+    function <span class="tex2jax_process">$h:\Sigma ^*\rightarrow
+    [0..n-1]$</span> from all strings to the integer range
+    <span class="tex2jax_process">$0,1,..,n-1$</span>, i.e. you
+    describe a fast deterministic program which takes a string as
+    input and outputs an integer between <span class=
+    "tex2jax_process">$0$</span> and <span class=
+    "tex2jax_process">$n-1$</span>. Next you allocate an empty hash
+    table <span class="tex2jax_process">$T$</span> of size
+    <span class="tex2jax_process">$n$</span> and for each word
+    <span class="tex2jax_process">$w$</span> in <span class=
+    "tex2jax_process">${D}$</span>, you set <span class=
+    "tex2jax_process">$T[h(w)]=w$</span>. Thus, given a query
+    string <span class="tex2jax_process">$q$</span>, you only need
+    to calculate <span class="tex2jax_process">$h(q)$</span> and
+    see if <span class="tex2jax_process">$T[h(q)]$</span> equals
+    <span class="tex2jax_process">$q$</span>, to determine if
+    <span class="tex2jax_process">$q$</span> is in the dictionary.
+    Seems simple enough, but aren’t we forgetting something? Of
+    course, what if two words in <span class=
+    "tex2jax_process">${D}$</span> map to the same location in the
+    table? This phenomenon, called collision, happens fairly often
+    (remember the Birthday paradox: in a class of 24 pupils there
+    is more than <span class="tex2jax_process">$50$</span>% chance
+    that two of them share birthday). On average you will only be
+    able to put roughly <span class="tex2jax_process">$\sqrt
+    {n}$</span>-sized dictionaries into the table without getting
+    collisions, quite poor space usage!
+
+    <p>A stronger variant is Cuckoo Hashing<a href="#a0000000440"
+    class="footnote"><sup class="footnotemark">1</sup></a>. The
+    idea is to use two hash functions <span class=
+    "tex2jax_process">$h_1$</span> and <span class=
+    "tex2jax_process">$h_2$</span>. Thus each string maps to two
+    positions in the table. A query string <span class=
+    "tex2jax_process">$q$</span> is now handled as follows: you
+    compute both <span class="tex2jax_process">$h_1(q)$</span> and
+    <span class="tex2jax_process">$h_2(q)$</span>, and if
+    <span class="tex2jax_process">$T[h_1(q)]=q$</span>, <em>or</em>
+    <span class="tex2jax_process">$T[h_2(q)]=q$</span>, you
+    conclude that <span class="tex2jax_process">$q$</span> is in
+    <span class="tex2jax_process">${D}$</span>. The name “Cuckoo
+    Hashing” stems from the process of creating the table.
+    Initially you have an empty table. You iterate over the words
+    <span class="tex2jax_process">$d$</span> in <span class=
+    "tex2jax_process">${D}$</span>, and insert them one by one. If
+    <span class="tex2jax_process">$T[h_1(d)]$</span> is free, you
+    set <span class="tex2jax_process">$T[h_1(d)]=d$</span>.
+    Otherwise if <span class="tex2jax_process">$T[h_2(d)]$</span>
+    is free, you set <span class=
+    "tex2jax_process">$T[h_2(d)]=d$</span>. If both are occupied
+    however, just like the cuckoo with other birds’ eggs, you evict
+    the word <span class="tex2jax_process">$r$</span> in
+    <span class="tex2jax_process">$T[h_1(d)]$</span> and set
+    <span class="tex2jax_process">$T[h_1(d)]=d$</span>. Next you
+    put <span class="tex2jax_process">$r$</span> back into the
+    table in its alternative place (and if that entry was already
+    occupied you evict that word and move it to its alternative
+    place, and so on). Of course, we may end up in an infinite loop
+    here, in which case we need to rebuild the table with other
+    choices of hash functions. The good news is that this will not
+    happen with great probability even if <span class=
+    "tex2jax_process">${D}$</span> contains up to <span class=
+    "tex2jax_process">$n/2$</span> words!</p>
+
+    <h2>Input</h2>
+
+    <p>On the first line of input is a single positive integer
+    <span class="tex2jax_process">$1\leq t \leq 50$</span>
+    specifying the number of test cases to follow. Each test case
+    begins with two positive integers <span class=
+    "tex2jax_process">$1 \leq m \leq n \leq 10000$</span> on a line
+    of itself, <span class="tex2jax_process">$m$</span> telling the
+    number of words in the dictionary and <span class=
+    "tex2jax_process">$n$</span> the size of the hash table in the
+    test case. Next follow <span class="tex2jax_process">$m$</span>
+    lines of which the <span class="tex2jax_process">$i$</span>:th
+    describes the <span class="tex2jax_process">$i$</span>:th word
+    <span class="tex2jax_process">$d_ i$</span> in the dictionary
+    <span class="tex2jax_process">${D}$</span> by two non-negative
+    integers <span class="tex2jax_process">$h_1(d_ i)$</span> and
+    <span class="tex2jax_process">$h_2(d_ i)$</span> less than
+    <span class="tex2jax_process">$n$</span> giving the two hash
+    function values of the word <span class="tex2jax_process">$d_
+    i$</span>. The two values may be identical.</p>
+
+    <h2>Output</h2>
+
+    <p>For each test case there should be exactly one line of
+    output either containing the string “<tt class=
+    "ttfamily">successful hashing</tt>” if it is possible to insert
+    all words in the given order into the table, or the string
+    “<tt class="ttfamily">rehash necessary</tt>” if it is
+    impossible.</p>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+
+        <th>Sample Output 1</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+2
+3 3
+0 1
+1 2
+2 0
+5 6
+2 3
+3 1
+1 2
+5 1
+2 5
+</pre>
+        </td>
+
+        <td>
+          <pre>
+successful hashing
+rehash necessary
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="footnotes">
+    <p><b>Footnotes</b></p>
+
+    <ol>
+      <li id="a0000000440">Cuckoo Hashing was suggested by the
+      danes R.&nbsp;Pagh and F.&nbsp;F.&nbsp;Rödler in 2001</li>
+    </ol>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="cuckoo"
+                                                                                        data-submit-url="/problems/cuckoo/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="1769178385885229155244361528891759262998"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_medium">4.1</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Medium</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/cuckoo/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/cuckoo/file/statement/samples.zip" class="flex gap-3" download="cuckoo.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Andreas%20Bj%C3%B6rklund">Andreas Björklund</a></span><span class="flex gap-3"><a href="/problem-sources/Nordic%20Collegiate%20Programming%20Contest%20%28NCPC%29%202007">Nordic Collegiate Programming Contest (NCPC) 2007</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by)" src="https://licensebuttons.net/l/by/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="9b586c009528bfcda042c724b2808ca23849d2283f316c5ec5caec7a49d86bad" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

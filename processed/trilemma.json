@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/trilemma",
+  "ProblemTitle": "Triangle Trilemma",
+  "ProblemSlug": "trilemma",
+  "ProblemDescription": "You’re interested in writing a program to classify triangles. Triangles can be classified according to their internal angles. If one of the internal angles is exactly 90 degrees, then that triangle is known as a \"right\" triangle. If one of the internal angles is greater than 90 degrees, that triangle is known as an \"obtuse\" triangle. Otherwise, all the internal angles are less than 90 degrees and the triangle is known as an \"acute\" triangle. Triangles can also be classified according to the relative lengths of their sides. In a \"scalene\" triangle, all three sides have different lengths. In an \"isosceles\" triangle, two of the sides are of equal length. (If all three sides have the same length, the triangle is known as an \"equilateral\" triangle, but you can ignore this case since there will be no equilateral triangles in the input data.) Your program must determine, for each set of three points, whether or not those points form a triangle. If the three points are not distinct, or the three points are collinear, then those points do not form a valid triangle. (Another way is to calculate the area of the triangle; valid triangles must have non-zero area.) Otherwise, your program will classify the triangle as one of \"acute\", \"obtuse\", or \"right\", and one of \"isosceles\" or \"scalene\". Input The first line of input gives the number of cases, N. N lines follow, each containing integers x_1,y_1,x_2,y_2,x_3,y_3. You may assume that $1 <= N <= 100 and -1000 <= x_1, y_1, x_2, y_2, x_3, y_3 <= 1000$. Output For each test case, output one line containing “Case #x:” followed by one of these strings: “isosceles acute triangle” “isosceles obtuse triangle” “isosceles right triangle” “scalene acute triangle” “scalene obtuse triangle” “scalene right triangle” “not a triangle”",
+  "ProblemDescriptionHtml": "<p>You’re interested in writing a program to classifytriangles. Triangles can be classified according to theirinternal angles. If one of the internal angles is exactly 90degrees, then that triangle is known as a \"right\" triangle. Ifone of the internal angles is greater than 90 degrees, thattriangle is known as an \"obtuse\" triangle. Otherwise, all theinternal angles are less than 90 degrees and the triangle isknown as an \"acute\" triangle.</p><p>Triangles can also be classified according to the relativelengths of their sides. In a \"scalene\" triangle, all threesides have different lengths. In an \"isosceles\" triangle, twoof the sides are of equal length. (If all three sides have thesame length, the triangle is known as an \"equilateral\"triangle, but you can ignore this case since there will be noequilateral triangles in the input data.)</p><p>Your program must determine, for each set of three points,whether or not those points form a triangle. If the threepoints are not distinct, or the three points are collinear,then those points do not form a valid triangle. (Another way isto calculate the area of the triangle; valid triangles musthave non-zero area.) Otherwise, your program will classify thetriangle as one of \"acute\", \"obtuse\", or \"right\", and one of\"isosceles\" or \"scalene\".</p><h2>Input</h2><p>The first line of input gives the number of cases,<span class=\"tex2jax_process\">$N$</span>. <span class=\"tex2jax_process\">$N$</span> lines follow, each containingintegers <span class=\"tex2jax_process\">$x_1,y_1,x_2,y_2,x_3,y_3$</span>.</p><p>You may assume that <span class=\"tex2jax_process\">$1 \\leq N\\leq 100$</span> and <span class=\"tex2jax_process\">$-1000 \\leqx_1, y_1, x_2, y_2, x_3, y_3 \\leq 1000$</span>.</p><h2>Output</h2><p>For each test case, output one line containing “<tt class=\"ttfamily\">Case #<span class=\"tex2jax_process\">$x$</span>:</tt>” followed by one of thesestrings:</p><ul class=\"itemize\"><li><p>“<tt>isosceles acute triangle</tt>”</p></li><li><p>“<tt>isosceles obtuse triangle</tt>”</p></li><li><p>“<tt>isosceles right triangle</tt>”</p></li><li><p>“<tt>scalene acute triangle</tt>”</p></li><li><p>“<tt>scalene obtuse triangle</tt>”</p></li><li><p>“<tt>scalene right triangle</tt>”</p></li><li><p>“<tt>not a triangle</tt>”</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line of input gives the number of cases,<span class=\"tex2jax_process\">$N$</span>. <span class=\"tex2jax_process\">$N$</span> lines follow, each containingintegers <span class=\"tex2jax_process\">$x_1,y_1,x_2,y_2,x_3,y_3$</span>.</p><p>You may assume that <span class=\"tex2jax_process\">$1 \\leq N\\leq 100$</span> and <span class=\"tex2jax_process\">$-1000 \\leqx_1, y_1, x_2, y_2, x_3, y_3 \\leq 1000$</span>.</p>",
+    "text": "The first line of input gives the number of cases, N. N lines follow, each containing integers x_1,y_1,x_2,y_2,x_3,y_3. You may assume that $1 <= N <= 100 and -1000 <= x_1, y_1, x_2, y_2, x_3, y_3 <= 1000$."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output one line containing “<tt class=\"ttfamily\">Case #<span class=\"tex2jax_process\">$x$</span>:</tt>” followed by one of thesestrings:</p><ul class=\"itemize\"><li><p>“<tt>isosceles acute triangle</tt>”</p></li><li><p>“<tt>isosceles obtuse triangle</tt>”</p></li><li><p>“<tt>isosceles right triangle</tt>”</p></li><li><p>“<tt>scalene acute triangle</tt>”</p></li><li><p>“<tt>scalene obtuse triangle</tt>”</p></li><li><p>“<tt>scalene right triangle</tt>”</p></li><li><p>“<tt>not a triangle</tt>”</p></li></ul>",
+    "text": "For each test case, output one line containing “Case #x:” followed by one of these strings: “isosceles acute triangle” “isosceles obtuse triangle” “isosceles right triangle” “scalene acute triangle” “scalene obtuse triangle” “scalene right triangle” “not a triangle”"
+  },
+  "SampleIO": [
+    {
+      "input": "8\n0 0 0 4 1 2\n1 1 1 4 3 2\n2 2 2 4 4 3\n3 3 3 4 5 3\n4 4 4 5 5 6\n5 5 5 6 6 5\n6 6 6 7 6 8\n7 7 7 7 7 7",
+      "output": "Case #1: isosceles obtuse triangle\nCase #2: scalene acute triangle\nCase #3: isosceles acute triangle\nCase #4: scalene right triangle\nCase #5: scalene obtuse triangle\nCase #6: isosceles right triangle\nCase #7: not a triangle\nCase #8: not a triangle"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "source": "Google Code Jam 2008 Beta",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "343",
+    "fullSolves": "645",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "740"
+    ]
+  }
+}

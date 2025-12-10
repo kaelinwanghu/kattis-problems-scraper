@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/modelling",
+  "ProblemTitle": "Modelling Problems",
+  "ProblemSlug": "modelling",
+  "ProblemDescription": "Sometimes, Atrebla just wants to know if her code’s assertions can ever be false. Of course, this is somewhat of an undecidable problem in the general case — there is a very simple way to turn any program that solves this problem into one that solves the halting problem. But Atrebla isn’t concerned with any arbitrary programs, she’s concerned with her own! There are a couple of properties of her code that she thinks might make this easier. First, since it’s for embedded systems, it only deals with integer calculations. Second, since her workplace insists on using a home-grown programming langauge, the programming language is simple — it doesn’t even have loops! Those are apparently coming once Orion over in software tooling gets some free time. Programs in the language Atrebla is using have three kinds of statements. They are either assignments, conditionals, or assertions. Variable assignments look like this: [x=?] [b=18] [a=z+c] Each assignment has a single-character variable name and an equal sign, followed by either a question mark (to denote the value is unknown and either 0 or 1), an integer between 0 and 10\\, 000 inclusive, or a single addition of two variables. If a variable has not yet been set by an assignment, its value should be considered to be zero. Conditionals look like this: (a<b{[a=42]}) (u<d{[a=d+e][b=78]}) Here, the {} braces denote a block of other commands to run. The comparison is always a (strict) less-than, and is always made between two variables. The block will never be empty. There will never be another conditional or an unknown variable assignment ([x=?]) within the block. Assertions look like this: <a=b> Assertions are always made between two variables. Given a program in this language, determine if the assertions will always hold. Input The first line contains a single integer T <= 5 giving the number of test cases. Each test case consists of a single line containing a program in the language defined above. The line will contain between 1 and 1\\, 000 characters inclusive and will contain no more than 10 unknown variable assignments ([x=?]). There will not be whitespace in the program. It is guaranteed that the value of all variables will never exceed $10\\, 000$ during the execution of a program. Output For each test case, output a single line containing either “ASSERTIONS ALWAYS HOLD” or “ASSERTIONS INVALID”.",
+  "ProblemDescriptionHtml": "<p>Sometimes, Atrebla just wants to know if her code’sassertions can ever be false. Of course, this is somewhat of anundecidable problem in the general case — there is a verysimple way to turn any program that solves this problem intoone that solves the halting problem.</p><p>But Atrebla isn’t concerned with any arbitrary programs,she’s concerned with her own! There are a couple of propertiesof her code that she thinks might make this easier. First,since it’s for embedded systems, it only deals with integercalculations. Second, since her workplace insists on using ahome-grown programming langauge, the programming language issimple — it doesn’t even have loops! Those are apparentlycoming once Orion over in software tooling gets some freetime.</p><p>Programs in the language Atrebla is using have three kindsof statements. They are either assignments, conditionals, orassertions.</p><p>Variable assignments look like this:</p><pre>    [x=?][b=18][a=z+c]</pre><p>Each assignment has a single-character variable name and anequal sign, followed by either a question mark (to denote thevalue is unknown and either <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>), an integer between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span> inclusive, or a singleaddition of two variables. If a variable has not yet been setby an assignment, its value should be considered to bezero.</p><p>Conditionals look like this:</p><pre>    (a&lt;b{[a=42]})(u&lt;d{[a=d+e][b=78]})</pre><p>Here, the <tt class=\"ttfamily\">{}</tt> braces denote a blockof other commands to run. The comparison is always a (strict)less-than, and is always made between two variables. The blockwill never be empty. There will never be another conditional oran unknown variable assignment (<tt class=\"ttfamily\">[x=?]</tt>) within the block.</p><p>Assertions look like this:</p><pre>    &lt;a=b&gt;</pre><p>Assertions are always made between two variables.</p><p>Given a program in this language, determine if theassertions will always hold.</p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$T \\leq 5$</span> giving the number of testcases. Each test case consists of a single line containing aprogram in the language defined above. The line will containbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span> charactersinclusive and will contain no more than <span class=\"tex2jax_process\">$10$</span> unknown variable assignments(<tt class=\"ttfamily\">[x=?]</tt>). There will not be whitespacein the program. It is guaranteed that the value of allvariables will never exceed <span class=\"tex2jax_process\">$10\\,000$</span> during the execution of a program.</p><h2>Output</h2><p>For each test case, output a single line containing either“<tt class=\"ttfamily\">ASSERTIONS ALWAYS HOLD</tt>” or“<tt class=\"ttfamily\">ASSERTIONS INVALID</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$T \\leq 5$</span> giving the number of testcases. Each test case consists of a single line containing aprogram in the language defined above. The line will containbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span> charactersinclusive and will contain no more than <span class=\"tex2jax_process\">$10$</span> unknown variable assignments(<tt class=\"ttfamily\">[x=?]</tt>). There will not be whitespacein the program. It is guaranteed that the value of allvariables will never exceed <span class=\"tex2jax_process\">$10\\,000$</span> during the execution of a program.</p>",
+    "text": "The first line contains a single integer T <= 5 giving the number of test cases. Each test case consists of a single line containing a program in the language defined above. The line will contain between 1 and 1\\, 000 characters inclusive and will contain no more than 10 unknown variable assignments ([x=?]). There will not be whitespace in the program. It is guaranteed that the value of all variables will never exceed $10\\, 000$ during the execution of a program."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a single line containing either“<tt class=\"ttfamily\">ASSERTIONS ALWAYS HOLD</tt>” or“<tt class=\"ttfamily\">ASSERTIONS INVALID</tt>”.</p>",
+    "text": "For each test case, output a single line containing either “ASSERTIONS ALWAYS HOLD” or “ASSERTIONS INVALID”."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n[a=18][b=24][c=a+b][d=42]<c=d>\n[a=18][b=24](a<b{[c=a+b]})[d=42]<c=d>\n[a=18][b=24](a<b{[c=a+b]})[d=43]<c=d>\n[a=?]<a=b>\n[a=?][b=24](a<b{[c=77]})[d=77]<c=d>",
+      "output": "ASSERTIONS ALWAYS HOLD\nASSERTIONS ALWAYS HOLD\nASSERTIONS INVALID\nASSERTIONS INVALID\nASSERTIONS ALWAYS HOLD"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "source": "Alberta Collegiate Programming Contest 2016",
+    "fastest": "0.00",
+    "shortest": "543",
+    "fullSolves": "83",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "133"
+    ]
+  }
+}

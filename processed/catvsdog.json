@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/catvsdog",
+  "ProblemTitle": "Cat vs. Dog",
+  "ProblemSlug": "catvsdog",
+  "ProblemDescription": "The latest reality show has hit the TV: “Cat vs. Dog”. In this show, a bunch of cats and dogs compete for the very prestigious Best Pet Ever title. In each episode, the cats and dogs get to show themselves off, after which the viewers vote on which pets should stay and which should be forced to leave the show. Each viewer gets to cast a vote on two things: one pet which should be kept on the show, and one pet which should be thrown out. Also, based on the universal fact that everyone is either a cat lover (i.e. a dog hater) or a dog lover (i.e. a cat hater), it has been decided that each vote must name exactly one cat and exactly one dog. Ingenious as they are, the producers have decided to use an advancement procedure which guarantees that as many viewers as possible will continue watching the show: the pets that get to stay will be chosen so as to maximize the number of viewers who get both their opinions satisfied. Write a program to calculate this maximum number of viewers. Input On the first line one positive number: the number of testcases, at most 100. After that per testcase: One line with three integers c, d, v (1\\le c,d\\le 100 and 0\\le v\\le 500): the number of cats, dogs, and voters. v lines with two pet identifiers each. The first is the pet that this voter wants to keep, the second is the pet that this voter wants to throw out. A pet identifier starts with one of the characters ‘C’ or ‘D’, indicating whether the pet is a cat or dog, respectively. The remaining part of the identifier is an integer giving the number of the pet (between 1 and c for cats, and between 1 and d for dogs). So for instance, “D42” indicates dog number 42. Output Per testcase: One line with the maximum possible number of satisfied voters for the show.",
+  "ProblemDescriptionHtml": "<p>The latest reality show has hit the TV: “Cat vs.&nbsp;Dog”.In this show, a bunch of cats and dogs compete for the veryprestigious <span class=\"scshape\">Best Pet Ever</span> title.In each episode, the cats and dogs get to show themselves off,after which the viewers vote on which pets should stay andwhich should be forced to leave the show.</p><p>Each viewer gets to cast a vote on two things: one pet whichshould be kept on the show, and one pet which should be thrownout. Also, based on the universal fact that everyone is eithera cat lover (i.e.&nbsp;a dog hater) or a dog lover (i.e.&nbsp;acat hater), it has been decided that each vote must nameexactly one cat and exactly one dog.</p><p>Ingenious as they are, the producers have decided to use anadvancement procedure which guarantees that as many viewers aspossible will continue watching the show: the pets that get tostay will be chosen so as to maximize the number of viewers whoget both their opinions satisfied. Write a program to calculatethis maximum number of viewers.</p><h2>Input</h2><p>On the first line one positive number: the number oftestcases, at most 100. After that per testcase:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le c,d\\le 100$</span> and <span class=\"tex2jax_process\">$0\\le v\\le 500$</span>): the number ofcats, dogs, and voters.</p></li><li><p><span class=\"tex2jax_process\">$v$</span> lines with twopet identifiers each. The first is the pet that this voterwants to keep, the second is the pet that this voter wantsto throw out. A pet identifier starts with one of thecharacters ‘<tt class=\"ttfamily\">C</tt>’ or ‘<tt class=\"ttfamily\">D</tt>’, indicating whether the pet is a cat ordog, respectively. The remaining part of the identifier isan integer giving the number of the pet (between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$c$</span> for cats, and between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$d$</span> for dogs). So for instance,“<tt class=\"ttfamily\">D42</tt>” indicates dog number<span class=\"tex2jax_process\">$42$</span>.</p></li></ul><h2>Output</h2><p>Per testcase:</p><ul class=\"itemize\"><li><p>One line with the maximum possible number of satisfiedvoters for the show.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>On the first line one positive number: the number oftestcases, at most 100. After that per testcase:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span>, <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1\\le c,d\\le 100$</span> and <span class=\"tex2jax_process\">$0\\le v\\le 500$</span>): the number ofcats, dogs, and voters.</p></li><li><p><span class=\"tex2jax_process\">$v$</span> lines with twopet identifiers each. The first is the pet that this voterwants to keep, the second is the pet that this voter wantsto throw out. A pet identifier starts with one of thecharacters ‘<tt class=\"ttfamily\">C</tt>’ or ‘<tt class=\"ttfamily\">D</tt>’, indicating whether the pet is a cat ordog, respectively. The remaining part of the identifier isan integer giving the number of the pet (between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$c$</span> for cats, and between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$d$</span> for dogs). So for instance,“<tt class=\"ttfamily\">D42</tt>” indicates dog number<span class=\"tex2jax_process\">$42$</span>.</p></li></ul>",
+    "text": "On the first line one positive number: the number of testcases, at most 100. After that per testcase: One line with three integers c, d, v (1\\le c,d\\le 100 and 0\\le v\\le 500): the number of cats, dogs, and voters. v lines with two pet identifiers each. The first is the pet that this voter wants to keep, the second is the pet that this voter wants to throw out. A pet identifier starts with one of the characters ‘C’ or ‘D’, indicating whether the pet is a cat or dog, respectively. The remaining part of the identifier is an integer giving the number of the pet (between 1 and c for cats, and between 1 and d for dogs). So for instance, “D42” indicates dog number 42."
+  },
+  "OutputSection": {
+    "html": "<p>Per testcase:</p><ul class=\"itemize\"><li><p>One line with the maximum possible number of satisfiedvoters for the show.</p></li></ul>",
+    "text": "Per testcase: One line with the maximum possible number of satisfied voters for the show."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 1 2\nC1 D1\nD1 C1\n1 2 4\nC1 D1\nC1 D1\nC1 D2\nD2 C1",
+      "output": "1\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "Northwestern Europe Contest (NWERC) 2008",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "351",
+    "fullSolves": "409",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

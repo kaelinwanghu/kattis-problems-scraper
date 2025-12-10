@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/interviewqueue",
+  "ProblemTitle": "Interview Queue",
+  "ProblemSlug": "interviewqueue",
+  "ProblemDescription": "A very popular position has just opened up at Poodle Inc. Candidates have formed a queue while they wait for their turn to be interviewed. Competition is fierce and each candidate knows that they will not be selected if another candidate is strictly better than them. Every minute, each candidate looks at the resumé of candidates who are currently adjacent to them in the queue (ahead and behind). If at least one of the neighbour’s resumé’s perceived value is strictly greater than their resumé’s perceived value, they leave the queue since they do not want to waste their time. The candidates all look at their neighbor’s resumé simultaneously, and then some candidates leave the queue simultaneously. This process continues until no more candidates leave the queue. Determine the number of minutes that pass while this process takes place. Report the values of the candidates that leave the queue in each round. Also report the final state of the queue. Input The first line of input contains a single integer N (1 <= N <= 100\\, 000), which is the number of candidates. The second line contains N integers v_1, \\ldots , v_ N (0 <= v_ i <= 10^9 for each 1 <= i <= N), where v_ i is the perceived value of the $i^\\textrm {th}$ candidate. Output Display M, the number of minutes taken by this process. Then display M lines. The i^\\textrm {th} line should contain the perceived values of the candidates who left the queue in the i^\\textrm {th} minute in the same relative order that they appeared in the queue. Finally display a line indicating the final list of perceived values in the queue after candidates no longer leave it.",
+  "ProblemDescriptionHtml": "<p>A very popular position has just opened up at Poodle Inc.Candidates have formed a queue while they wait for their turnto be interviewed.</p><p>Competition is fierce and each candidate knows that theywill not be selected if another candidate is strictly betterthan them. Every minute, each candidate looks at the resumé ofcandidates who are currently adjacent to them in the queue(ahead and behind). If at least one of the neighbour’s resumé’sperceived value is strictly greater than their resumé’sperceived value, they leave the queue since they do not want towaste their time. The candidates all look at their neighbor’sresumé simultaneously, and then some candidates leave the queuesimultaneously.</p><p>This process continues until no more candidates leave thequeue. Determine the number of minutes that pass while thisprocess takes place. Report the values of the candidates thatleave the queue in each round. Also report the final state ofthe queue.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 100\\, 000$</span>), which isthe number of candidates.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$v_1, \\ldots , v_ N$</span> (<span class=\"tex2jax_process\">$0 \\leq v_ i \\leq 10^9$</span> for each<span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span>), where<span class=\"tex2jax_process\">$v_ i$</span> is the perceivedvalue of the <span class=\"tex2jax_process\">$i^\\textrm{th}$</span> candidate.</p><h2>Output</h2><p>Display <span class=\"tex2jax_process\">$M$</span>, the numberof minutes taken by this process. Then display <span class=\"tex2jax_process\">$M$</span> lines. The <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> line should containthe perceived values of the candidates who left the queue inthe <span class=\"tex2jax_process\">$i^\\textrm {th}$</span>minute in the same relative order that they appeared in thequeue. Finally display a line indicating the final list ofperceived values in the queue after candidates no longer leaveit.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 100\\, 000$</span>), which isthe number of candidates.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$v_1, \\ldots , v_ N$</span> (<span class=\"tex2jax_process\">$0 \\leq v_ i \\leq 10^9$</span> for each<span class=\"tex2jax_process\">$1 \\leq i \\leq N$</span>), where<span class=\"tex2jax_process\">$v_ i$</span> is the perceivedvalue of the <span class=\"tex2jax_process\">$i^\\textrm{th}$</span> candidate.</p>",
+    "text": "The first line of input contains a single integer N (1 <= N <= 100\\, 000), which is the number of candidates. The second line contains N integers v_1, \\ldots , v_ N (0 <= v_ i <= 10^9 for each 1 <= i <= N), where v_ i is the perceived value of the $i^\\textrm {th}$ candidate."
+  },
+  "OutputSection": {
+    "html": "<p>Display <span class=\"tex2jax_process\">$M$</span>, the numberof minutes taken by this process. Then display <span class=\"tex2jax_process\">$M$</span> lines. The <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> line should containthe perceived values of the candidates who left the queue inthe <span class=\"tex2jax_process\">$i^\\textrm {th}$</span>minute in the same relative order that they appeared in thequeue. Finally display a line indicating the final list ofperceived values in the queue after candidates no longer leaveit.</p>",
+    "text": "Display M, the number of minutes taken by this process. Then display M lines. The i^\\textrm {th} line should contain the perceived values of the candidates who left the queue in the i^\\textrm {th} minute in the same relative order that they appeared in the queue. Finally display a line indicating the final list of perceived values in the queue after candidates no longer leave it."
+  },
+  "SampleIO": [
+    {
+      "input": "10\n3 6 2 3 2 2 2 1 5 6",
+      "output": "2\n3 2 2 1 5\n3 2 2\n6 6"
+    },
+    {
+      "input": "3\n17 17 17",
+      "output": "0\n17 17 17"
+    },
+    {
+      "input": "7\n8 1 2 3 5 6 7",
+      "output": "2\n1 2 3 5 6\n7\n8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "745",
+    "fullSolves": "234",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

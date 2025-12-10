@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/guilds",
+  "ProblemTitle": "Guilds",
+  "ProblemSlug": "guilds",
+  "ProblemDescription": "The queen is becoming concerned at the increasing complexity of guilds in her land. In particular, many small guilds are part of larger guilds which are part of still larger guilds. These chains of membership have gotten in the way of her subjects’ duties, so she has decided to keep track of where each chain ends. Henceforth, all guilds must report their top-level guild: the guild that they are part of which is not itself part of a larger guild. For example, if the Healing Guild is part of the Potions Guild which is part of the Magic Guild which in turn is part of the Royal Guild, then after the queen’s decree the Healing, Potions, and Magic Guilds will all report their top-level guild as the Royal Guild. Given a list of which guilds are part of which other guilds, can you help the queen determine each guild’s top-level guild? Input Input begins with a line containing a single integer 1 <= n <= 10^5. The next n lines each consist of two distinct space-separated guild names of up to 10 lowercase English letters, indicating that the first (smaller) guild belongs to the second (larger) guild. Every guild will appear at most once on the left-hand side of the n lines, and no chain of membership forms a cycle since the second guild strictly contains the first guild in each line. Output For each line in the input, output a line in the same format but with the second guild replaced by the unique guild that the first guild is part of and which is not part of any larger guild.",
+  "ProblemDescriptionHtml": "<p>The queen is becoming concerned at the increasing complexityof guilds in her land. In particular, many small guilds arepart of larger guilds which are part of still larger guilds.These chains of membership have gotten in the way of hersubjects’ duties, so she has decided to keep track of whereeach chain ends. Henceforth, all guilds must report theirtop-level guild: the guild that they are part of which is notitself part of a larger guild.</p><p>For example, if the Healing Guild is part of the PotionsGuild which is part of the Magic Guild which in turn is part ofthe Royal Guild, then after the queen’s decree the Healing,Potions, and Magic Guilds will all report their top-level guildas the Royal Guild.</p><p>Given a list of which guilds are part of which other guilds,can you help the queen determine each guild’s top-levelguild?</p><h2>Input</h2><p>Input begins with a line containing a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>. Thenext <span class=\"tex2jax_process\">$n$</span> lines eachconsist of two distinct space-separated guild names of up to<span class=\"tex2jax_process\">$10$</span> lowercase Englishletters, indicating that the first (smaller) guild belongs tothe second (larger) guild.</p><p>Every guild will appear at most once on the left-hand sideof the <span class=\"tex2jax_process\">$n$</span> lines, and nochain of membership forms a cycle since the second guildstrictly contains the first guild in each line.</p><h2>Output</h2><p>For each line in the input, output a line in the same formatbut with the second guild replaced by the unique guild that thefirst guild is part of and which is not part of any largerguild.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a line containing a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>. Thenext <span class=\"tex2jax_process\">$n$</span> lines eachconsist of two distinct space-separated guild names of up to<span class=\"tex2jax_process\">$10$</span> lowercase Englishletters, indicating that the first (smaller) guild belongs tothe second (larger) guild.</p><p>Every guild will appear at most once on the left-hand sideof the <span class=\"tex2jax_process\">$n$</span> lines, and nochain of membership forms a cycle since the second guildstrictly contains the first guild in each line.</p>",
+    "text": "Input begins with a line containing a single integer 1 <= n <= 10^5. The next n lines each consist of two distinct space-separated guild names of up to 10 lowercase English letters, indicating that the first (smaller) guild belongs to the second (larger) guild. Every guild will appear at most once on the left-hand side of the n lines, and no chain of membership forms a cycle since the second guild strictly contains the first guild in each line."
+  },
+  "OutputSection": {
+    "html": "<p>For each line in the input, output a line in the same formatbut with the second guild replaced by the unique guild that thefirst guild is part of and which is not part of any largerguild.</p>",
+    "text": "For each line in the input, output a line in the same format but with the second guild replaced by the unique guild that the first guild is part of and which is not part of any larger guild."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nhealing potions\npotions magic\nmagic royal",
+      "output": "healing royal\npotions royal\nmagic royal"
+    },
+    {
+      "input": "4\nsmithing crafting\nartisan crafting\nsummoning defence\nconjuring summoning",
+      "output": "smithing crafting\nartisan crafting\nsummoning defence\nconjuring defence"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Dante Bencivenga"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "281",
+    "fullSolves": "224",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/redundantbinarynotation",
+  "ProblemTitle": "Redundant Binary Notation",
+  "ProblemSlug": "redundantbinarynotation",
+  "ProblemDescription": "Binomial trees of a binomial heap. Wikimedia, cc-by-sa Redundant binary notation is similar to binary notation, except instead of allowing only 0’s and 1’s for each digit, we allow any integer digit in the range $[0, t], where t$ is some specified upper bound. For example, if t = 2, the digit 2 is permitted, and we may write the decimal number 4 as 100, 20, or 12. If t=1, every number has precisely one representation, which is its typical binary representation. In general, if a number is written as d_ l d_{l-1} \\ldots d_1 d_0 in redundant binary notation, the equivalent decimal number is $d_ l* 2^ l + d_{l-1}* 2^{l-1} + *s + d_1* 2^1 + d_0* 2^0$. Redundant binary notation can allow carryless arithmetic, and thus has applications in hardware design and even in the design of worst-case data structures. For example, consider insertion into a standard binomial heap. This operation takes O(\\log n) worst-case time but O(1) amortized time. This is because the binary number representing the total number of elements in the heap can be incremented in O(\\log n) worst-case time and O(1) amortized time. By using a redundant binary representation of the individual binomial trees in a binomial heap, it is possible to improve the worst-case insertion time of binomial heaps to O(1). However, none of that information is relevant to this question. In this question, your task is simple. Given a decimal number N and the digit upper bound t, you are to count the number of possible representations N has in redundant binary notation with each digit in range [0, t] with no leading zeros. Input Input consists of a single line with two decimal integers N (0 <= N <= 10^{16}) and t (1 <= t <= 100). Output Output in decimal the number of representations the decimal number N has in redundant binary notation with each digit in range [0, t] with no leading zeros. Since the number of representations may be very large, output the answer modulo the large prime 998\\, 244\\, 353.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/redundantbinarynotation/file/statement/en/img-0001.png\" alt=\"/problems/redundantbinarynotation/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Binomial trees of a binomial heap. Wikimedia, cc-by-sa</div></div><p>Redundant binary notation is similar to binary notation,except instead of allowing only <span class=\"tex2jax_process\">$0$</span>’s and <span class=\"tex2jax_process\">$1$</span>’s for each digit, we allow anyinteger digit in the range <span class=\"tex2jax_process\">$[0,t]$</span>, where <span class=\"tex2jax_process\">$t$</span> issome specified upper bound. For example, if <span class=\"tex2jax_process\">$t = 2$</span>, the digit <span class=\"tex2jax_process\">$2$</span> is permitted, and we may write thedecimal number <span class=\"tex2jax_process\">$4$</span> as<span class=\"tex2jax_process\">$100$</span>, <span class=\"tex2jax_process\">$20$</span>, or <span class=\"tex2jax_process\">$12$</span>. If <span class=\"tex2jax_process\">$t=1$</span>, every number has precisely onerepresentation, which is its typical binary representation. Ingeneral, if a number is written as <span class=\"tex2jax_process\">$d_ l d_{l-1} \\ldots d_1 d_0$</span> inredundant binary notation, the equivalent decimal number is<span class=\"tex2jax_process\">$d_ l\\cdot 2^ l + d_{l-1}\\cdot2^{l-1} + \\cdots + d_1\\cdot 2^1 + d_0\\cdot 2^0$</span>.</p><p>Redundant binary notation can allow carryless arithmetic,and thus has applications in hardware design and even in thedesign of worst-case data structures. For example, considerinsertion into a standard binomial heap. This operation takes<span class=\"tex2jax_process\">$O(\\log n)$</span> worst-casetime but <span class=\"tex2jax_process\">$O(1)$</span> amortizedtime. This is because the binary number representing the totalnumber of elements in the heap can be incremented in<span class=\"tex2jax_process\">$O(\\log n)$</span> worst-casetime and <span class=\"tex2jax_process\">$O(1)$</span> amortizedtime. By using a redundant binary representation of theindividual binomial trees in a binomial heap, it is possible toimprove the worst-case insertion time of binomial heaps to<span class=\"tex2jax_process\">$O(1)$</span>.</p><p>However, none of that information is relevant to thisquestion. In this question, your task is simple. Given adecimal number <span class=\"tex2jax_process\">$N$</span> and thedigit upper bound <span class=\"tex2jax_process\">$t$</span>, youare to count the number of possible representations<span class=\"tex2jax_process\">$N$</span> has in redundantbinary notation with each digit in range <span class=\"tex2jax_process\">$[0, t]$</span> with no leading zeros.</p><h2>Input</h2><p>Input consists of a single line with two decimal integers<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0 \\leq N \\leq 10^{16}$</span>) and<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq t \\leq 100$</span>).</p><h2>Output</h2><p>Output in decimal the number of representations the decimalnumber <span class=\"tex2jax_process\">$N$</span> has inredundant binary notation with each digit in range <span class=\"tex2jax_process\">$[0, t]$</span> with no leading zeros. Sincethe number of representations may be very large, output theanswer modulo the large prime <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line with two decimal integers<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0 \\leq N \\leq 10^{16}$</span>) and<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq t \\leq 100$</span>).</p>",
+    "text": "Input consists of a single line with two decimal integers N (0 <= N <= 10^{16}) and t (1 <= t <= 100)."
+  },
+  "OutputSection": {
+    "html": "<p>Output in decimal the number of representations the decimalnumber <span class=\"tex2jax_process\">$N$</span> has inredundant binary notation with each digit in range <span class=\"tex2jax_process\">$[0, t]$</span> with no leading zeros. Sincethe number of representations may be very large, output theanswer modulo the large prime <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p>",
+    "text": "Output in decimal the number of representations the decimal number N has in redundant binary notation with each digit in range [0, t] with no leading zeros. Since the number of representations may be very large, output the answer modulo the large prime 998\\, 244\\, 353."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2",
+      "output": "3"
+    },
+    {
+      "input": "6 3",
+      "output": "4"
+    },
+    {
+      "input": "479 1",
+      "output": "1"
+    },
+    {
+      "input": "3846927384799 62",
+      "output": "690163857"
+    },
+    {
+      "input": "549755813887 2",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bryce Sandlund"
+    ],
+    "source": "2020-2021 North Central North America and Southern California ICPC Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "125",
+    "fullSolves": "69",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

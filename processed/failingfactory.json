@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/failingfactory",
+  "ProblemTitle": "Failing Factory",
+  "ProblemSlug": "failingfactory",
+  "ProblemDescription": "All steps in your gigafactory working together in harmony (until something fails, of course). CC BY 2.0 by Steve Jurvetson on Flickr The gigafactory for your new range of Battery-Assisted Postal Cars is finally up and running. This manufacturing plant is a highly complex facility, consisting of many individual steps, where the parts of each car are milled, stamped, welded, soldered, screwed, glued, assembled, tested, detailed, layered, painted, and cleaned. Every step is optimized to the tiniest detail, making them very complicated. As you are preparing for a visit from your main investor, alarm bells start going off. One of the steps failed, causing a cascade of failures across the factory! After hurriedly resolving the failures, panic creeps up to you: what if a failure happens during the visit of the investor? Currently, all processes in the factory are working, but your engineers determined that each of them has some independent probability of failing before the visit. As the visit is soon, there will be no time for any repairs, and as soon as a step fails, this will quickly halt all dependent steps as well. Thus, you decide to show only a single processing step of your factory, and specifically, the one with the smallest probability of failing. As an example, consider the second sample case. The probability that step 1 fails is 0.72, but step 2 is slightly more stable with a failure probability of 0.6. Thus, you show step 2 to your investor, with a probability of 0.4 that it will not fail. Input The input consists of: One line with two integers n and m (1 <= n <= 10^5, 0 <= m <= 10^5), the number of steps and the number of dependencies between steps. One line with n floating point numbers p (0 <= p <= 1), the individual failure probability of each step. Each probability is given in decimal form1 with exactly three digits after the decimal point. m lines, each with two integers a and b (1 <= a, b <= n, a != b), indicating that step a depends on step b: failure of step b will cause failure of step a. A direct dependency of one step on another occurs at most once. Cyclic dependencies are allowed. Output For the step with the smallest probability of failing, output the probability that it will not fail. Your answer should have an absolute error of at most 10^{-200} or a relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/failingfactory/file/statement/en/img-0001.jpg\" alt=\"/problems/failingfactory/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">All steps in your gigafactory working together in harmony(until something fails, of course). CC BY 2.0 bySteve&nbsp;Jurvetson on <a href=\"https://www.flickr.com/photos/44124348109@N01/6858583426\">Flickr</a></div></div><p>The gigafactory for your new range of Battery-AssistedPostal Cars is finally up and running. This manufacturing plantis a highly complex facility, consisting of many individualsteps, where the parts of each car are milled, stamped, welded,soldered, screwed, glued, assembled, tested, detailed, layered,painted, and cleaned. Every step is optimized to the tiniestdetail, making them very complicated.</p><p>As you are preparing for a visit from your main investor,alarm bells start going off. One of the steps failed, causing acascade of failures across the factory! After hurriedlyresolving the failures, panic creeps up to you: what if afailure happens during the visit of the investor?</p><p>Currently, all processes in the factory are working, butyour engineers determined that each of them has someindependent probability of failing before the visit. As thevisit is soon, there will be no time for any repairs, and assoon as a step fails, this will quickly halt all dependentsteps as well.</p><p>Thus, you decide to show only a single processing step ofyour factory, and specifically, the one with the smallestprobability of failing. As an example, consider the secondsample case. The probability that step <span class=\"tex2jax_process\">$1$</span> fails is <span class=\"tex2jax_process\">$0.72$</span>, but step <span class=\"tex2jax_process\">$2$</span> is slightly more stable with afailure probability of <span class=\"tex2jax_process\">$0.6$</span>. Thus, you show step<span class=\"tex2jax_process\">$2$</span> to your investor, witha probability of <span class=\"tex2jax_process\">$0.4$</span>that it will <em>not</em> fail.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq m \\leq 10^5$</span>), the numberof steps and the number of dependencies between steps.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>floating point numbers <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0 \\leq p \\leq 1$</span>), the individualfailure probability of each step. Each probability is givenin decimal form<a class=\"footnote\" href=\"#footnotes\"><sup class=\"footnotemark\">1</sup></a> withexactly three digits after the decimal point.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>), indicating that step<span class=\"tex2jax_process\">$a$</span> depends on step<span class=\"tex2jax_process\">$b$</span>: failure of step<span class=\"tex2jax_process\">$b$</span> will cause failureof step <span class=\"tex2jax_process\">$a$</span>.<br>A direct dependency of one step on another occurs at mostonce.<br>Cyclic dependencies are allowed.</p></li></ul><h2>Output</h2><p>For the step with the smallest probability of failing,output the probability that it will <em>not</em> fail.</p><p>Your answer should have an <em>absolute</em> error of atmost <span class=\"tex2jax_process\">$10^{-200}$</span> or a<em>relative</em> error of at most&nbsp;<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$0 \\leq m \\leq 10^5$</span>), the numberof steps and the number of dependencies between steps.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>floating point numbers <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0 \\leq p \\leq 1$</span>), the individualfailure probability of each step. Each probability is givenin decimal form<a class=\"footnote\" href=\"#footnotes\"><sup class=\"footnotemark\">1</sup></a> withexactly three digits after the decimal point.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>), indicating that step<span class=\"tex2jax_process\">$a$</span> depends on step<span class=\"tex2jax_process\">$b$</span>: failure of step<span class=\"tex2jax_process\">$b$</span> will cause failureof step <span class=\"tex2jax_process\">$a$</span>.<br>A direct dependency of one step on another occurs at mostonce.<br>Cyclic dependencies are allowed.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and m (1 <= n <= 10^5, 0 <= m <= 10^5), the number of steps and the number of dependencies between steps. One line with n floating point numbers p (0 <= p <= 1), the individual failure probability of each step. Each probability is given in decimal form1 with exactly three digits after the decimal point. m lines, each with two integers a and b (1 <= a, b <= n, a != b), indicating that step a depends on step b: failure of step b will cause failure of step a. A direct dependency of one step on another occurs at most once. Cyclic dependencies are allowed."
+  },
+  "OutputSection": {
+    "html": "<p>For the step with the smallest probability of failing,output the probability that it will <em>not</em> fail.</p><p>Your answer should have an <em>absolute</em> error of atmost <span class=\"tex2jax_process\">$10^{-200}$</span> or a<em>relative</em> error of at most&nbsp;<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "For the step with the smallest probability of failing, output the probability that it will not fail. Your answer should have an absolute error of at most 10^{-200} or a relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n0.600 0.300\n1 2\n2 1",
+      "output": "0.28"
+    },
+    {
+      "input": "2 1\n0.300 0.600\n1 2",
+      "output": "0.4"
+    },
+    {
+      "input": "4 3\n0.999 0.994 0.998 0.996\n1 2\n2 3\n3 4",
+      "output": "0.004"
+    },
+    {
+      "input": "4 4\n0.999 0.994 0.998 0.996\n1 2\n2 3\n3 4\n4 1",
+      "output": "4.8e-11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "1221",
+    "fullSolves": "13",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

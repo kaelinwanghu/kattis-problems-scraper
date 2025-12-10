@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/subprime",
+  "ProblemTitle": "Subprime",
+  "ProblemSlug": "subprime",
+  "ProblemDescription": "Image by Marina Shemesh There is an open math problem: Is every non-negative integer a substring of at least one prime number when expressed in base ten? A positive integer is a prime number if it is greater than one and not a product of two smaller positive integers. Integer a is a substring of integer b if it is equal to an integer derived from b by deleting zero or more consecutive digits of the most and least significant digits of b. For example, 123 is a substring of: $\\underline{123}, 56\\underline{123}, \\underline{123}789, 501823\\underline{123}65, 4\\underline{123}7912\\underline{123}$. Given two integers l and h along with an integer p, you are to check how many primes between the lth smallest prime and the hth smallest prime (both ends are inclusive) contain a substring that equals p. We are interested in substrings that may include significant leading zeroes, and thus p may have leading zeroes. A prime shall be counted only once even if the integer p occurs more than once as its substring. For example, consider $l = 1, h = 10 and p = 9. This is a search from the 1st smallest prime (2) to the 10th smallest prime (29$) for any prime containing the substring “9”. There are 2 such primes: 1\\underline{9} and 2\\underline{9}. Input The first line of input has two integers l and h ($1 <= l <= h <= 10^5$). The second line has a sequence of 1 to 6 digits giving the integer p, which may be zero or have significant leading zeroes. Output Output the count of prime numbers in the given range that contain p as a substring.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/subprime/file/statement/en/img-0001.jpg\" alt=\"/problems/subprime/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.publicdomainpictures.net/en/view-image.php?image=339159picture=prime-szamok-hatter\">Marina Shemesh</a></div></div><p>There is an open math problem: Is every non-negative integera substring of at least one prime number when expressed in baseten?</p><p>A positive integer is a prime number if it is greater thanone and not a product of two smaller positive integers. Integer<span class=\"tex2jax_process\">$a$</span> is a substring ofinteger <span class=\"tex2jax_process\">$b$</span> if it is equalto an integer derived from <span class=\"tex2jax_process\">$b$</span> by deleting zero or moreconsecutive digits of the most and least significant digits of<span class=\"tex2jax_process\">$b$</span>. For example,<span class=\"tex2jax_process\">$123$</span> is a substring of:<span class=\"tex2jax_process\">$\\underline{123},56\\underline{123}, \\underline{123}789, 501823\\underline{123}65,4\\underline{123}7912\\underline{123}$</span>.</p><p>Given two integers <span class=\"tex2jax_process\">$l$</span>and <span class=\"tex2jax_process\">$h$</span> along with aninteger <span class=\"tex2jax_process\">$p$</span>, you are tocheck how many primes between the <span class=\"tex2jax_process\">$l$</span>th smallest prime and the<span class=\"tex2jax_process\">$h$</span>th smallest prime (bothends are inclusive) contain a substring that equals<span class=\"tex2jax_process\">$p$</span>. We are interested insubstrings that may include significant leading zeroes, andthus <span class=\"tex2jax_process\">$p$</span> may have leadingzeroes. A prime shall be counted only once even if the integer<span class=\"tex2jax_process\">$p$</span> occurs more than onceas its substring.</p><p>For example, consider <span class=\"tex2jax_process\">$l = 1,h = 10$</span> and <span class=\"tex2jax_process\">$p =9$</span>. This is a search from the <span class=\"tex2jax_process\">$1$</span>st smallest prime (<span class=\"tex2jax_process\">$2$</span>) to the <span class=\"tex2jax_process\">$10$</span>th smallest prime (<span class=\"tex2jax_process\">$29$</span>) for any prime containing thesubstring “<span class=\"tex2jax_process\">$9$</span>”. There are<span class=\"tex2jax_process\">$2$</span> such primes:<span class=\"tex2jax_process\">$1\\underline{9}$</span> and<span class=\"tex2jax_process\">$2\\underline{9}$</span>.</p><h2>Input</h2><p>The first line of input has two integers <span class=\"tex2jax_process\">$l$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq h \\leq 10^5$</span>). The second line has asequence of <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$6$</span> digits giving theinteger <span class=\"tex2jax_process\">$p$</span>, which may bezero or have significant leading zeroes.</p><h2>Output</h2><p>Output the count of prime numbers in the given range thatcontain <span class=\"tex2jax_process\">$p$</span> as asubstring.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input has two integers <span class=\"tex2jax_process\">$l$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\leq l \\leq h \\leq 10^5$</span>). The second line has asequence of <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$6$</span> digits giving theinteger <span class=\"tex2jax_process\">$p$</span>, which may bezero or have significant leading zeroes.</p>",
+    "text": "The first line of input has two integers l and h ($1 <= l <= h <= 10^5$). The second line has a sequence of 1 to 6 digits giving the integer p, which may be zero or have significant leading zeroes."
+  },
+  "OutputSection": {
+    "html": "<p>Output the count of prime numbers in the given range thatcontain <span class=\"tex2jax_process\">$p$</span> as asubstring.</p>",
+    "text": "Output the count of prime numbers in the given range that contain p as a substring."
+  },
+  "SampleIO": [
+    {
+      "input": "1 10\n9",
+      "output": "2"
+    },
+    {
+      "input": "500 1000\n43",
+      "output": "26"
+    },
+    {
+      "input": "1 1000\n00",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "source": "2021 ICPC North America Regionals (February 26 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "92",
+    "fullSolves": "295",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "354"
+    ]
+  }
+}

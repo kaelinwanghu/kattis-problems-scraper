@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/delimitersoup",
+  "ProblemTitle": "Delimiter Soup",
+  "ProblemSlug": "delimitersoup",
+  "ProblemDescription": "Photo by Judit Klein Whenever a programmer starts to learn a Lisp, they think that there are too many parentheses in it. Sophia thinks there are too few, so she is making a programming language with only parentheses. To spice it up a bit, she is also adding square brackets (‘[]’) and curly braces (‘{}’) to the language. Right now, she is struggling to make people use it for production code. Obviously, it has to be because of the bad error messages you get when you mess up the delimiters! Right now, you only get the error message ‘syntax error’ when you mess them up. Any opening delimiter must be closed by the same type of delimiter: ‘(’ is closed with ‘)’, ‘[’ is closed by ‘]’, etc. Sophia wants to improve the error message so that you at least get some help finding out where it all went wrong. Input The input consists of two lines. The first line contains an integer |L|, the length of the next line. The next line contains L, the program you want to validate. Output Output the character and the 0-indexed location of the first closing delimiter that does not match with the opening delimiter. If there are no errors, or there are more opening delimiters than closing delimiters, print ‘ok so far’ instead. Limits $1 <= |L| <= 200$ L contains only the characters ‘()[]{}’ and spaces L does not start with a space character",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/delimitersoup/file/statement/en/img-0001.jpg\" alt=\"/problems/delimitersoup/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://www.flickr.com/photos/juditk/3851311863\">JuditKlein</a></div></div><p>Whenever a programmer starts to learn a Lisp, they thinkthat there are too many parentheses in it. Sophia thinks thereare too few, so she is making a programming language with onlyparentheses. To spice it up a bit, she is also adding squarebrackets (‘<tt class=\"ttfamily\">[]</tt>’) and curly braces(‘<tt class=\"ttfamily\">{}</tt>’) to the language.</p><p>Right now, she is struggling to make people use it forproduction code. Obviously, it has to be because of the baderror messages you get when you mess up the delimiters! Rightnow, you only get the error message ‘<tt class=\"ttfamily\">syntax error</tt>’ when you mess them up.</p><p>Any opening delimiter must be closed by the same type ofdelimiter: ‘<tt class=\"ttfamily\">(</tt>’ is closed with‘<tt class=\"ttfamily\">)</tt>’, ‘<tt class=\"ttfamily\">[</tt>’ isclosed by ‘<tt class=\"ttfamily\">]</tt>’, etc.</p><p>Sophia wants to improve the error message so that you atleast get some help finding out where it all went wrong.</p><h2>Input</h2><p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$|L|$</span>, the lengthof the next line. The next line contains <span class=\"tex2jax_process\">$L$</span>, the program you want tovalidate.</p><h2>Output</h2><p>Output the character and the <span class=\"tex2jax_process\">$0$</span>-indexed location of the firstclosing delimiter that does not match with the openingdelimiter.</p><p>If there are no errors, or there are more opening delimitersthan closing delimiters, print ‘<tt class=\"ttfamily\">ok sofar</tt>’ instead.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq |L| \\leq200$</span></p></li><li><p><span class=\"tex2jax_process\">$L$</span> contains onlythe characters ‘<tt>()[]{}</tt>’ and spaces</p></li><li><p><span class=\"tex2jax_process\">$L$</span> does not startwith a space character</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines. The first line contains aninteger <span class=\"tex2jax_process\">$|L|$</span>, the lengthof the next line. The next line contains <span class=\"tex2jax_process\">$L$</span>, the program you want tovalidate.</p>",
+    "text": "The input consists of two lines. The first line contains an integer |L|, the length of the next line. The next line contains L, the program you want to validate."
+  },
+  "OutputSection": {
+    "html": "<p>Output the character and the <span class=\"tex2jax_process\">$0$</span>-indexed location of the firstclosing delimiter that does not match with the openingdelimiter.</p><p>If there are no errors, or there are more opening delimitersthan closing delimiters, print ‘<tt class=\"ttfamily\">ok sofar</tt>’ instead.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq |L| \\leq200$</span></p></li><li><p><span class=\"tex2jax_process\">$L$</span> contains onlythe characters ‘<tt>()[]{}</tt>’ and spaces</p></li><li><p><span class=\"tex2jax_process\">$L$</span> does not startwith a space character</p></li></ul>",
+    "text": "Output the character and the 0-indexed location of the first closing delimiter that does not match with the opening delimiter. If there are no errors, or there are more opening delimiters than closing delimiters, print ‘ok so far’ instead. Limits $1 <= |L| <= 200$ L contains only the characters ‘()[]{}’ and spaces L does not start with a space character"
+  },
+  "SampleIO": [
+    {
+      "input": "8\n([] [] ]",
+      "output": "] 7"
+    },
+    {
+      "input": "13\n(([] [[]] ())",
+      "output": "ok so far"
+    },
+    {
+      "input": "21\n[ { { () () () () } ]",
+      "output": "] 20"
+    },
+    {
+      "input": "27\n[ { [[()]] (({})) } ] () {}",
+      "output": "ok so far"
+    },
+    {
+      "input": "19\n[[]] () ) [] {{}} {",
+      "output": ") 8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "114",
+    "fullSolves": "3201",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "URL": "https://open.kattis.com/problems/cprnummer",
+  "ProblemTitle": "CPR Number",
+  "ProblemSlug": "cprnummer",
+  "ProblemDescription": "Danish citizens have a unique personal identification number in the Danish Central Person Register, called the CPR number. Each CPR number consists of ten digits. The first six digits represent the person’s day of birth. The following four digits are a sequence number. Until 2007, all Danish CPR numbers had to follow the modulo 11 rule: The CPR number c_1, c_2, c_3, c_4, c_5, c_6, c_7, c_8, c_9, c_{10} must satisfy that\\[ 4* c_1 + 3* c_2 + 2* c_3 + 7* c_4 + 6* c_5 + 5* c_6 + 4* c_7 + 3* c_8 + 2* c_9 + 1* c_{10} \\] is divisible by 11 without remainder. A publication from the government agency CPR-Kontoret from 1 July 2008 explains the method using the CPR number 070761-4285 as an example. Validating a number with check digit The 10 integers 0 7 0 7 6 1 4 2 8 5 multiplied by * * * * * * * * * * their corresponding values 4 3 2 7 6 5 4 3 2 1 yield 0 +21 +0 +49 +36 +5 +16 +6 +16 +5 which sums to 154. Dividing 154 by 11 yields 14 with no remainder. Since 11 divides 154 without remainder, the test is passed. Otherwise the combination of 10 digits is wrong, or the CPR number does not have a check digit. Input A CPR number in the format ddmmyy-kkkk, i.e, 10 digits separated by a single hyphen. It is guaranteed that ddmmyy is a valid date. Output “1” if the CPR Number is valid accoring to the modulo 11 test, else “0”.",
+  "ProblemDescriptionHtml": "<p>Danish citizens have a unique personal identification numberin the Danish Central Person Register, called the <em>CPRnumber</em>.</p><p>Each CPR number consists of ten digits. The first six digitsrepresent the person’s day of birth. The following four digitsare a sequence number.</p><p>Until <span class=\"tex2jax_process\">$2007$</span>, allDanish CPR numbers had to follow the <em>modulo 11 rule</em>:The CPR number <span class=\"tex2jax_process\">$c_1$</span>,<span class=\"tex2jax_process\">$c_2$</span>, <span class=\"tex2jax_process\">$c_3$</span>, <span class=\"tex2jax_process\">$c_4$</span>, <span class=\"tex2jax_process\">$c_5$</span>, <span class=\"tex2jax_process\">$c_6$</span>, <span class=\"tex2jax_process\">$c_7$</span>, <span class=\"tex2jax_process\">$c_8$</span>, <span class=\"tex2jax_process\">$c_9$</span>, <span class=\"tex2jax_process\">$c_{10}$</span> must satisfythat</p><span class=\"tex2jax_process\">\\[ 4\\cdot c_1 + 3\\cdotc_2 + 2\\cdot c_3 + 7\\cdot c_4 + 6\\cdot c_5 + 5\\cdot c_6 +4\\cdot c_7 + 3\\cdot c_8 + 2\\cdot c_9 + 1\\cdot c_{10} \\]</span><p>is divisible by <span class=\"tex2jax_process\">$11$</span>without remainder.</p><p>A publication from the government agency CPR-Kontoret from1&nbsp;July&nbsp;2008 explains the method using the CPR number<tt class=\"ttfamily\">070761-4285</tt> as an example.</p><blockquote class=\"quotation\"><p><b class=\"bfseries\">Validating a number with checkdigit</b></p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>The 10 integers</p></td><td style=\"text-align:right\"><p>0</p></td><td style=\"text-align:right\"><p>7</p></td><td style=\"text-align:right\"><p>0</p></td><td style=\"text-align:right\"><p>7</p></td><td style=\"text-align:right\"><p>6</p></td><td style=\"text-align:right\"><p>1</p></td><td style=\"text-align:right\"><p>4</p></td><td style=\"text-align:right\"><p>2</p></td><td style=\"text-align:right\"><p>8</p></td><td style=\"text-align:right\"><p>5</p></td></tr><tr><td style=\"text-align:left\"><p>multiplied by</p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$\\times $</span></p></td></tr><tr><td style=\"text-align:left\"><p>their corresponding values</p></td><td style=\"text-align:right\"><p>4</p></td><td style=\"text-align:right\"><p>3</p></td><td style=\"text-align:right\"><p>2</p></td><td style=\"text-align:right\"><p>7</p></td><td style=\"text-align:right\"><p>6</p></td><td style=\"text-align:right\"><p>5</p></td><td style=\"text-align:right\"><p>4</p></td><td style=\"text-align:right\"><p>3</p></td><td style=\"text-align:right\"><p>2</p></td><td style=\"text-align:right\"><p>1</p></td></tr><tr><td style=\"text-align:left\"><p>yield</p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$0$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+21$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+0$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+49$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+36$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+5$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+16$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+6$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+16$</span></p></td><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$+5$</span></p></td></tr></tbody></table><p>which sums to <span class=\"tex2jax_process\">$154$</span>.Dividing <span class=\"tex2jax_process\">$154$</span> by<span class=\"tex2jax_process\">$11$</span> yields <span class=\"tex2jax_process\">$14$</span> with no remainder.</p><p>Since <span class=\"tex2jax_process\">$11$</span> divides<span class=\"tex2jax_process\">$154$</span> without remainder,the test is passed. Otherwise the combination of 10 digits iswrong, or the CPR number does not have a check digit.</p></blockquote><h2>Input</h2><p>A CPR number in the format <tt class=\"ttfamily\">ddmmyy-kkkk</tt>, i.e, <span class=\"tex2jax_process\">$10$</span> digits separated by a singlehyphen. It is guaranteed that <tt class=\"ttfamily\">ddmmyy</tt>is a valid date.</p><h2>Output</h2><p>“1” if the CPR Number is valid accoring to the modulo<span class=\"tex2jax_process\">$11$</span> test, else “0”.</p>",
+  "InputSection": {
+    "html": "<p>A CPR number in the format <tt class=\"ttfamily\">ddmmyy-kkkk</tt>, i.e, <span class=\"tex2jax_process\">$10$</span> digits separated by a singlehyphen. It is guaranteed that <tt class=\"ttfamily\">ddmmyy</tt>is a valid date.</p>",
+    "text": "A CPR number in the format ddmmyy-kkkk, i.e, 10 digits separated by a single hyphen. It is guaranteed that ddmmyy is a valid date."
+  },
+  "OutputSection": {
+    "html": "<p>“1” if the CPR Number is valid accoring to the modulo<span class=\"tex2jax_process\">$11$</span> test, else “0”.</p>",
+    "text": "“1” if the CPR Number is valid accoring to the modulo 11 test, else “0”."
+  },
+  "SampleIO": [
+    {
+      "input": "070761-4285",
+      "output": "1"
+    },
+    {
+      "input": "051002-4321",
+      "output": "0"
+    },
+    {
+      "input": "310111-0469",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Thore Husfeldt",
+      "Oskar Haarklou Veileborg"
+    ],
+    "source": "D-Pop 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "41",
+    "fullSolves": "2554",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mazeman",
+  "ProblemTitle": "MazeMan",
+  "ProblemSlug": "mazeman",
+  "ProblemDescription": "You now work for a video game company - every programmer’s dream! You are working on a multiplayer game where players cooperate to enter a maze and try to consume all of the “dots” as quickly as possible. Each player enters the maze at a different entrance. The mazes are randomly generated, so the minimum number of players needed to consume all of the dots can vary, and some dots may not be reachable at all. You are working in the Quality Control department, analyzing the randomly generated mazes. For analysis, the mazes are represented in text. An X is a wall that cannot be crossed. Letters A-W are entrances. Players can only move up, down, left and right. Players can move though spaces and dots; moving over a dot eats it. If two doors are adjacent, players cannot move from one to the other. For example: XXXXXXXAXXXXXXXBXXXX X.. ..X.X...... ...X X.XXX...X.X.XXXXXX.X X.X.XXXXX.X.X....X.X X.X... ...X.X.XX.X.X X.X.X.XXXXXXX.XX.X.X X.X.X.X...X...X....X X.X.X.XXXXXXX.XXXX.X X...X.X X.. ..X..X.X XXXXXXXDXXXXXXXXCXXX All of the reachable dots can be reached from entrances A and C (or, equivalently, B and C). There are three dots that cannot be reached. Calculate the minimum number of players necessary to eat all the reachable dots, and how many dots are not reachable because they are walled off. Input This first line of input contains two integers n and m ($3 \\le n,m \\le 100), where n$ is the number of rows in the maze representation, and m is the number of columns. Each of the next n lines contains a string of length exactly m, consisting only of the capital letters A through X, space, or period. This is the maze. The borders of the maze (rows 1 and n, columns 1 and m) are guaranteed to consist only of capital letters A through X. There are no entrances (A-W) in the middle of the maze. Output Output a line with two space-separated integers, the first of which is the minimum number of entrances necessary to enter in order to eat all of the dots (which may be 0 if no dots are reachable), and the second of which is the number of dots which cannot be reached.",
+  "ProblemDescriptionHtml": "<p>You now work for a video game company - every programmer’sdream! You are working on a multiplayer game where playerscooperate to enter a maze and try to consume all of the “dots”as quickly as possible. Each player enters the maze at adifferent entrance. The mazes are randomly generated, so theminimum number of players needed to consume all of the dots canvary, and some dots may not be reachable at all.</p><p>You are working in the Quality Control department, analyzingthe randomly generated mazes. For analysis, the mazes arerepresented in text. An <tt class=\"tt\">X</tt> is a wall thatcannot be crossed. Letters <tt class=\"tt\">A</tt>-<tt class=\"tt\">W</tt> are entrances. Players can only move up, down, leftand right. Players can move though spaces and dots; moving overa dot eats it. If two doors are adjacent, players cannot movefrom one to the other. For example:</p><center><tt class=\"ttfamily\">XXXXXXXAXXXXXXXBXXXX<br>X.. ..X.X...... ...X<br>X.XXX...X.X.XXXXXX.X<br>X.X.XXXXX.X.X....X.X<br>X.X... ...X.X.XX.X.X<br>X.X.X.XXXXXXX.XX.X.X<br>X.X.X.X...X...X....X<br>X.X.X.XXXXXXX.XXXX.X<br>X...X.X X.. ..X..X.X<br>XXXXXXXDXXXXXXXXCXXX<br></tt></center><p>All of the reachable dots can be reached from entrances<tt class=\"tt\">A</tt> and <tt class=\"tt\">C</tt> (or,equivalently, <tt class=\"tt\">B</tt> and <tt class=\"tt\">C</tt>).There are three dots that cannot be reached.</p><p>Calculate the minimum number of players necessary to eat allthe reachable dots, and how many dots are not reachable becausethey are walled off.</p><h2>Input</h2><p>This first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$3\\le n,m \\le 100$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows in the mazerepresentation, and <span class=\"tex2jax_process\">$m$</span> isthe number of columns.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a string of length exactly <span class=\"tex2jax_process\">$m$</span>, consisting only of the capitalletters <tt class=\"tt\">A</tt> through <tt class=\"tt\">X</tt>,space, or period. This is the maze. The borders of the maze(rows <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>, columns <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$m$</span>) are guaranteed to consist only ofcapital letters <tt class=\"tt\">A</tt> through <tt class=\"tt\">X</tt>. There are no entrances (<tt class=\"tt\">A</tt>-<tt class=\"tt\">W</tt>) in the middle of themaze.</p><h2>Output</h2><p>Output a line with two space-separated integers, the firstof which is the minimum number of entrances necessary to enterin order to eat all of the dots (which may be <span class=\"tex2jax_process\">$0$</span> if no dots are reachable), and thesecond of which is the number of dots which cannot bereached.</p>",
+  "InputSection": {
+    "html": "<p>This first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$3\\le n,m \\le 100$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows in the mazerepresentation, and <span class=\"tex2jax_process\">$m$</span> isthe number of columns.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a string of length exactly <span class=\"tex2jax_process\">$m$</span>, consisting only of the capitalletters <tt class=\"tt\">A</tt> through <tt class=\"tt\">X</tt>,space, or period. This is the maze. The borders of the maze(rows <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>, columns <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$m$</span>) are guaranteed to consist only ofcapital letters <tt class=\"tt\">A</tt> through <tt class=\"tt\">X</tt>. There are no entrances (<tt class=\"tt\">A</tt>-<tt class=\"tt\">W</tt>) in the middle of themaze.</p>",
+    "text": "This first line of input contains two integers n and m ($3 \\le n,m \\le 100), where n$ is the number of rows in the maze representation, and m is the number of columns. Each of the next n lines contains a string of length exactly m, consisting only of the capital letters A through X, space, or period. This is the maze. The borders of the maze (rows 1 and n, columns 1 and m) are guaranteed to consist only of capital letters A through X. There are no entrances (A-W) in the middle of the maze."
+  },
+  "OutputSection": {
+    "html": "<p>Output a line with two space-separated integers, the firstof which is the minimum number of entrances necessary to enterin order to eat all of the dots (which may be <span class=\"tex2jax_process\">$0$</span> if no dots are reachable), and thesecond of which is the number of dots which cannot bereached.</p>",
+    "text": "Output a line with two space-separated integers, the first of which is the minimum number of entrances necessary to enter in order to eat all of the dots (which may be 0 if no dots are reachable), and the second of which is the number of dots which cannot be reached."
+  },
+  "SampleIO": [
+    {
+      "input": "10 20\nXXXXXXXAXXXXXXXBXXXX\nX.. ..X.X...... ...X\nX.XXX...X.X.XXXXXX.X\nX.X.XXXXX.X.X....X.X\nX.X... ...X.X.XX.X.X\nX.X.X.XXXXXXX.XX.X.X\nX.X.X.X...X...X....X\nX.X.X.XXXXXXX.XXXX.X\nX...X.X X.. ..X..X.X\nXXXXXXXDXXXXXXXXCXXX",
+      "output": "2 3"
+    },
+    {
+      "input": "3 5\nXDRVX\nX.X.X\nXXXXX",
+      "output": "2 0"
+    },
+    {
+      "input": "3 5\nNAQXX\nX X.X\nXXXXX",
+      "output": "0 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bob Bradley"
+    ],
+    "source": "2022 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "611",
+    "fullSolves": "656",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

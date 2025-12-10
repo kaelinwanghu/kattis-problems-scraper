@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/matrixfraud",
+  "ProblemTitle": "Matrix Fraud",
+  "ProblemSlug": "matrixfraud",
+  "ProblemDescription": "For the purposes of this problem: A matrix is a binary matrix if all its entries are 0 or 1. A matrix is a banded binary matrix if its rows and columns satisfy the following properties: Every row has at least one 1. Every column has at least one 1. All 1s in each row are contiguous. For row i, if s_ i is the leftmost column that has a 1 entry and t_ i is the rightmost column that has a 1 entry, then it must satisfy s_ i \\ge s_{i-1} and t_ i \\ge t_{i-1} for i > 1. Detecting banded binary matrices is an important method used in various fields like biology, paleontology, and linguistics to unearth clusters in data sets. Unfortunately, a group called the Immoral Cartel of Pure Cozeners (ICPC) has decided to do the unthinkable: manipulate data! The ICPC wishes to present their groundbreaking scientific results, but the scientific community will not take their results seriously because their matrices may not be banded. To have publishable results, they want to toggle some cells such that their data is a banded binary matrix. The ICPC gives you its raw data, represented as a binary matrix. They want to toggle some cells (meaning, change a 0 to a 1 or a 1 to a 0) so that the resulting matrix is a banded binary matrix, as defined above. What is the fewest number of toggles needed to turn the given matrix into a banded binary matrix? Input The first line of input contains two integers r and c ($1 <= r * c <= 2 * 10^5$), which are the dimensions of the matrix. The matrix has r rows and c columns. Each of the next r lines contains a string of binary digits of length c. This is the matrix. Output Output a single integer, which is the minimum number of entries in the matrix to toggle to make the input matrix a binary banded matrix.",
+  "ProblemDescriptionHtml": "<p>For the purposes of this problem: A matrix is a <em>binarymatrix</em> if all its entries are <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>. A matrix is a <em>banded binarymatrix</em> if its rows and columns satisfy the followingproperties:</p><ol class=\"enumerate\"><li><p>Every row has at least one <span class=\"tex2jax_process\">$1$</span>.</p></li><li><p>Every column has at least one <span class=\"tex2jax_process\">$1$</span>.</p></li><li><p>All <span class=\"tex2jax_process\">$1$</span>s in eachrow are contiguous.</p></li><li><p>For row <span class=\"tex2jax_process\">$i$</span>, if<span class=\"tex2jax_process\">$s_ i$</span> is the leftmostcolumn that has a <span class=\"tex2jax_process\">$1$</span>entry and <span class=\"tex2jax_process\">$t_ i$</span> isthe rightmost column that has a <span class=\"tex2jax_process\">$1$</span> entry, then it must satisfy<span class=\"tex2jax_process\">$s_ i \\ge s_{i-1}$</span> and<span class=\"tex2jax_process\">$t_ i \\ge t_{i-1}$</span> for<span class=\"tex2jax_process\">$i &gt; 1$</span>.</p></li></ol><p>Detecting banded binary matrices is an important method usedin various fields like biology, paleontology, and linguisticsto unearth clusters in data sets. Unfortunately, a group calledthe Immoral Cartel of Pure Cozeners (ICPC) has decided to dothe unthinkable: manipulate data! The ICPC wishes to presenttheir groundbreaking scientific results, but the scientificcommunity will not take their results seriously because theirmatrices may not be banded. To have publishable results, theywant to toggle some cells such that their data is a bandedbinary matrix.</p><p>The ICPC gives you its raw data, represented as a binarymatrix. They want to toggle some cells (meaning, change a<span class=\"tex2jax_process\">$0$</span> to a <span class=\"tex2jax_process\">$1$</span> or a <span class=\"tex2jax_process\">$1$</span> to a <span class=\"tex2jax_process\">$0$</span>) so that the resulting matrix is abanded binary matrix, as defined above. What is the fewestnumber of toggles needed to turn the given matrix into a bandedbinary matrix?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq r \\times c \\leq 2 \\cdot 10^5$</span>), which are thedimensions of the matrix. The matrix has <span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains a string of binary digits of length <span class=\"tex2jax_process\">$c$</span>. This is the matrix.</p><h2>Output</h2><p>Output a single integer, which is the minimum number ofentries in the matrix to toggle to make the input matrix abinary banded matrix.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq r \\times c \\leq 2 \\cdot 10^5$</span>), which are thedimensions of the matrix. The matrix has <span class=\"tex2jax_process\">$r$</span> rows and <span class=\"tex2jax_process\">$c$</span> columns.</p><p>Each of the next <span class=\"tex2jax_process\">$r$</span>lines contains a string of binary digits of length <span class=\"tex2jax_process\">$c$</span>. This is the matrix.</p>",
+    "text": "The first line of input contains two integers r and c ($1 <= r * c <= 2 * 10^5$), which are the dimensions of the matrix. The matrix has r rows and c columns. Each of the next r lines contains a string of binary digits of length c. This is the matrix."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum number ofentries in the matrix to toggle to make the input matrix abinary banded matrix.</p>",
+    "text": "Output a single integer, which is the minimum number of entries in the matrix to toggle to make the input matrix a binary banded matrix."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\n1100\n0101\n0011",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2023 ICPC North America Regional Programming Contests (February 24, 2024)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "1297",
+    "fullSolves": "81",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

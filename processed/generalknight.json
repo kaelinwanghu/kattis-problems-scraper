@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/generalknight",
+  "ProblemTitle": "General Knight",
+  "ProblemSlug": "generalknight",
+  "ProblemDescription": "For the uninitiated, chess is a board game is played on a grid of 8 * 8 squares. The rows are numbered 1 to 8 with row 1 at the bottom and columns are labeled with lowercase a to h. The label of a square is its column, then its row. For example, valid square labels are a1 and e5. In chess, a piece threatens a square on the board if the piece can move to that square in one move. The knight is one of the more fearsome chess pieces, as it moves differently from the other pieces. In a single move, a knight can move two rows and one column or one column and two rows. The image below shows the squares a standard chess knight threatens if it starts in square e5. The standard chess knight is a (2, 1)-knight. The more general version is an $(a, b)$-knight, which in one move can move either a rows and b columns, or b rows and a columns. Citizens of the chessboard are concerned, as they don’t know how powerful these new knights are. Given an $(a, b)$-knight and its starting square, which squares does it threaten? Input Input consists of two lines. The first line has two space-separated integers a and b, the properties of the knight. It is guaranteed that $0 <= a, b < 8 and \\max (a, b) > 0$. The second line contains the starting location of the (a, b)-knight. This is given in standard chess notation as described above. Output First, output an integer k, the number of squares the knight can reach. On the second line, output k space separated strings, the positions the knight can move to in exactly one move. Sort these positions in increasing column order, breaking ties by increasing row.",
+  "ProblemDescriptionHtml": "<p>For the uninitiated, chess is a board game is played on agrid of <span class=\"tex2jax_process\">$8 \\times 8$</span>squares. The rows are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$8$</span> with row <span class=\"tex2jax_process\">$1$</span> at the bottom and columns arelabeled with lowercase <span class=\"tex2jax_process\">$a$</span>to <span class=\"tex2jax_process\">$h$</span>. The label of asquare is its column, then its row. For example, valid squarelabels are <span class=\"tex2jax_process\">$a1$</span> and<span class=\"tex2jax_process\">$e5$</span>.</p><p>In chess, a piece <em>threatens</em> a square on the boardif the piece can move to that square in one move. The knight isone of the more fearsome chess pieces, as it moves differentlyfrom the other pieces. In a single move, a knight can move tworows and one column or one column and two rows. The image belowshows the squares a standard chess knight threatens if itstarts in square <span class=\"tex2jax_process\">$e5$</span>.</p><div class=\"figure\"><center><img src=\"/problems/generalknight/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{knight_e5}\" style=\"width:75.00%\"></center></div><p>The standard chess knight is a <span class=\"tex2jax_process\">$(2, 1)$</span>-knight. The more generalversion is an <span class=\"tex2jax_process\">$(a,b)$</span>-knight, which in one move can move either<span class=\"tex2jax_process\">$a$</span> rows and <span class=\"tex2jax_process\">$b$</span> columns, or <span class=\"tex2jax_process\">$b$</span> rows and <span class=\"tex2jax_process\">$a$</span> columns. Citizens of thechessboard are concerned, as they don’t know how powerful thesenew knights are. Given an <span class=\"tex2jax_process\">$(a,b)$</span>-knight and its starting square, which squares doesit threaten?</p><h2>Input</h2><p>Input consists of two lines. The first line has twospace-separated integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, the properties of the knight. Itis guaranteed that <span class=\"tex2jax_process\">$0 \\leq a, b&lt; 8$</span> and <span class=\"tex2jax_process\">$\\max (a, b)&gt; 0$</span>. The second line contains the starting locationof the <span class=\"tex2jax_process\">$(a, b)$</span>-knight.This is given in standard chess notation as describedabove.</p><h2>Output</h2><p>First, output an integer <span class=\"tex2jax_process\">$k$</span>, the number of squares the knightcan reach. On the second line, output <span class=\"tex2jax_process\">$k$</span> space separated strings, thepositions the knight can move to in exactly one move. Sortthese positions in increasing column order, breaking ties byincreasing row.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two lines. The first line has twospace-separated integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, the properties of the knight. Itis guaranteed that <span class=\"tex2jax_process\">$0 \\leq a, b&lt; 8$</span> and <span class=\"tex2jax_process\">$\\max (a, b)&gt; 0$</span>. The second line contains the starting locationof the <span class=\"tex2jax_process\">$(a, b)$</span>-knight.This is given in standard chess notation as describedabove.</p>",
+    "text": "Input consists of two lines. The first line has two space-separated integers a and b, the properties of the knight. It is guaranteed that $0 <= a, b < 8 and \\max (a, b) > 0$. The second line contains the starting location of the (a, b)-knight. This is given in standard chess notation as described above."
+  },
+  "OutputSection": {
+    "html": "<p>First, output an integer <span class=\"tex2jax_process\">$k$</span>, the number of squares the knightcan reach. On the second line, output <span class=\"tex2jax_process\">$k$</span> space separated strings, thepositions the knight can move to in exactly one move. Sortthese positions in increasing column order, breaking ties byincreasing row.</p>",
+    "text": "First, output an integer k, the number of squares the knight can reach. On the second line, output k space separated strings, the positions the knight can move to in exactly one move. Sort these positions in increasing column order, breaking ties by increasing row."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5\na1",
+      "output": "2\ne6 f5"
+    },
+    {
+      "input": "2 1\ne5",
+      "output": "8\nc4 c6 d3 d7 f3 f7 g4 g6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ethan Arnold",
+      "Arnav Sastry"
+    ],
+    "source": "2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "136",
+    "fullSolves": "91",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

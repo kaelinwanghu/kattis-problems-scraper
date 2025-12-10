@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/cram",
+  "ProblemTitle": "Cram",
+  "ProblemSlug": "cram",
+  "ProblemDescription": "You want to compress a given text passage using backreferences. A backreference is a pair of numbers [a,b] indicating that the next b characters of the string are the same as the b characters starting a characters back from the current position. The two strings may overlap, i.e., a may be smaller than b. Each backreference costs three bytes to encode, regardless of the number of characters represented by the backreference. String characters cost one byte each to encode. For instance, the string abcabcabcabc has 12 characters. But the last nine can be represented as a backreference to the first nine, as follows: abc[3,9] The total cost of this encoded string is 6: 3 bytes for the string abc, and 3 bytes for the backreference. Output the minimum cost to encode the text passage. Input The single line of input contains a string s, with 1 \\le |s| \\le 10^5. This line of text consists of upper-case letters (‘A’–‘Z’), lower-case letters (‘a’–‘z’), and spaces. There will not be any spaces at the beginning or end of the line, and no space character will be adjacent to another space character. Output Output a single integer, which is the minimum cost to represent the input string using backreferences.",
+  "ProblemDescriptionHtml": "<p>You want to compress a given text passage usingbackreferences. A <em>backreference</em> is a pair of numbers<span class=\"tex2jax_process\">$[a,b]$</span> indicating thatthe next <span class=\"tex2jax_process\">$b$</span> characters ofthe string are the same as the <span class=\"tex2jax_process\">$b$</span> characters starting <span class=\"tex2jax_process\">$a$</span> characters back from the currentposition. The two strings may overlap, <em>i.e.</em>,<span class=\"tex2jax_process\">$a$</span> may be smaller than<span class=\"tex2jax_process\">$b$</span>.</p><p>Each backreference costs three bytes to encode, regardlessof the number of characters represented by the backreference.String characters cost one byte each to encode.</p><p>For instance, the string</p><center><tt class=\"tt\">abcabcabcabc</tt></center><p>has 12 characters. But the last nine can be represented as abackreference to the first nine, as follows:</p><center><tt class=\"tt\">abc[3,9]</tt></center><p>The total cost of this encoded string is <span class=\"tex2jax_process\">$6$</span>: <span class=\"tex2jax_process\">$3$</span> bytes for the string <tt class=\"ttfamily\">abc</tt>, and <span class=\"tex2jax_process\">$3$</span> bytes for the backreference.</p><p>Output the minimum cost to encode the text passage.</p><h2>Input</h2><p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span>, with <span class=\"tex2jax_process\">$1 \\le |s| \\le 10^5$</span>. This line oftext consists of upper-case letters (‘<tt class=\"tt\">A</tt>’–‘<tt class=\"tt\">Z</tt>’), lower-case letters(‘<tt class=\"tt\">a</tt>’–‘<tt class=\"tt\">z</tt>’), and spaces.There will not be any spaces at the beginning or end of theline, and no space character will be adjacent to another spacecharacter.</p><h2>Output</h2><p>Output a single integer, which is the minimum cost torepresent the input string using backreferences.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span>, with <span class=\"tex2jax_process\">$1 \\le |s| \\le 10^5$</span>. This line oftext consists of upper-case letters (‘<tt class=\"tt\">A</tt>’–‘<tt class=\"tt\">Z</tt>’), lower-case letters(‘<tt class=\"tt\">a</tt>’–‘<tt class=\"tt\">z</tt>’), and spaces.There will not be any spaces at the beginning or end of theline, and no space character will be adjacent to another spacecharacter.</p>",
+    "text": "The single line of input contains a string s, with 1 \\le |s| \\le 10^5. This line of text consists of upper-case letters (‘A’–‘Z’), lower-case letters (‘a’–‘z’), and spaces. There will not be any spaces at the beginning or end of the line, and no space character will be adjacent to another space character."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum cost torepresent the input string using backreferences.</p>",
+    "text": "Output a single integer, which is the minimum cost to represent the input string using backreferences."
+  },
+  "SampleIO": [
+    {
+      "input": "abcabcabcabc",
+      "output": "6"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "output": "4"
+    },
+    {
+      "input": "A man a plan a canal Panama",
+      "output": "25"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1318",
+    "fullSolves": "79",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "100"
+    ]
+  }
+}

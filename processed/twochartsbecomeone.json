@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/twochartsbecomeone",
+  "ProblemTitle": "Two Charts Become One",
+  "ProblemSlug": "twochartsbecomeone",
+  "ProblemDescription": "When businesses feel that they are a little bloated and in need of restructuring, they call in the well-known reorganization consultant Don Sizing. One of the first things Don asks for is a chart showing the hierarchy of departments in the business, i.e., which departments are in charge of other departments. Often there will be some confusion about this hierarchy and Don will end up with two or more different charts displaying the same set of departments. In situations like this Don must determine if the charts are similar, i.e., if they show the exact set of hierarchies while not necessarily being drawn the same way. For example, consider the two charts shown on the left in Figure 1. While they do not look the same, they do represent the same hierarchies – department 11 is in charge of departments 10 and 12 and department 12 is in charge of departments 13, 17 and 28. The three charts on the right in Figure 1 are all truly different, each representing different hierarchies. Figure 1: Two sets of hierarchical charts. For companies with small numbers of departments, determining whether two charts are the same is relatively simple, but for larger companies it can be rather difficult. Don has sized up this problem and decided he needs some software to solve this problem for him. Input Input consists of two lines, each representing one hierarchical chart. The syntax for a hierarchical chart is the following: a department number d by itself is a hierarchical chart the string d (c1) (c2) ... (cn) is a hierarchical chart, where d is a department number and c1, c2, ..., cn are hierarchical charts. Case 2 represents the case where department d is in charge of the departments at the top of the hierarchies c1, c2, ..., cn. Each input line will contain at most $100\\, 000$ departments and no department will be in charge of more than 100 other departments. All department numbers are integers between 1 and 1\\, 000\\, 000. We say that a hierarchical chart described by case 1 has leadership depth 1, and a hierarchical chart described by case 2 has leadership depth equal to one plus the maximum leadership depth of the hierarchical charts c1, c2, …, cn. The input will have a leadership depth at most $1\\, 000$. There may be any number of spaces on either side of an opening or closing parenthesis. Output Output Yes if the two hierachical charts are similar and No otherwise.",
+  "ProblemDescriptionHtml": "<p>When businesses feel that they are a little bloated and inneed of restructuring, they call in the well-knownreorganization consultant Don Sizing. One of the first thingsDon asks for is a chart showing the hierarchy of departments inthe business, i.e., which departments are in charge of otherdepartments. Often there will be some confusion about thishierarchy and Don will end up with two or more different chartsdisplaying the same set of departments. In situations like thisDon must determine if the charts are similar, i.e., if theyshow the exact set of hierarchies while not necessarily beingdrawn the same way. For example, consider the two charts shownon the left in Figure 1. While they do not look the same, theydo represent the same hierarchies – department <span class=\"tex2jax_process\">$11$</span> is in charge of departments<span class=\"tex2jax_process\">$10$</span> and <span class=\"tex2jax_process\">$12$</span> and department <span class=\"tex2jax_process\">$12$</span> is in charge of departments<span class=\"tex2jax_process\">$13$</span>, <span class=\"tex2jax_process\">$17$</span> and <span class=\"tex2jax_process\">$28$</span>. The three charts on the right inFigure 1 are all truly different, each representing differenthierarchies.</p><div id=\"fig1:treeexamples\" class=\"figure\"><center><img src=\"/problems/twochartsbecomeone/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{charts.png}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Two sets of hierarchical charts.</div></center></div><p>For companies with small numbers of departments, determiningwhether two charts are the same is relatively simple, but forlarger companies it can be rather difficult. Don has sized upthis problem and decided he needs some software to solve thisproblem for him.</p><h2>Input</h2><p>Input consists of two lines, each representing onehierarchical chart. The syntax for a hierarchical chart is thefollowing:</p><ol class=\"enumerate\"><li><p>a department number <tt class=\"tt\">d</tt> by itself is ahierarchical chart</p></li><li><p>the string <tt>d (c1) (c2) ... (cn)</tt> is ahierarchical chart, where <tt class=\"tt\">d</tt> is adepartment number and <tt class=\"tt\">c1, c2, ..., cn</tt>are hierarchical charts.</p></li></ol><p>Case 2 represents the case where department <tt class=\"tt\">d</tt> is in charge of the departments at the top of thehierarchies <tt class=\"tt\">c1, c2, ..., cn</tt>. Each inputline will contain at most <span class=\"tex2jax_process\">$100\\,000$</span> departments and no department will be in charge ofmore than <span class=\"tex2jax_process\">$100$</span> otherdepartments. All department numbers are integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>. We say that ahierarchical chart described by case&nbsp;1 has leadershipdepth <span class=\"tex2jax_process\">$1$</span>, and ahierarchical chart described by case&nbsp;2 has leadershipdepth equal to one plus the maximum leadership depth of thehierarchical charts <tt class=\"tt\">c1</tt>, <tt class=\"tt\">c2</tt>, …, <tt class=\"tt\">cn</tt>. The input will have aleadership depth at most <span class=\"tex2jax_process\">$1\\,000$</span>. There may be any number of spaces on either sideof an opening or closing parenthesis.</p><h2>Output</h2><p>Output <tt class=\"tt\">Yes</tt> if the two hierachical chartsare similar and <tt class=\"tt\">No</tt> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two lines, each representing onehierarchical chart. The syntax for a hierarchical chart is thefollowing:</p><ol class=\"enumerate\"><li><p>a department number <tt class=\"tt\">d</tt> by itself is ahierarchical chart</p></li><li><p>the string <tt>d (c1) (c2) ... (cn)</tt> is ahierarchical chart, where <tt class=\"tt\">d</tt> is adepartment number and <tt class=\"tt\">c1, c2, ..., cn</tt>are hierarchical charts.</p></li></ol><p>Case 2 represents the case where department <tt class=\"tt\">d</tt> is in charge of the departments at the top of thehierarchies <tt class=\"tt\">c1, c2, ..., cn</tt>. Each inputline will contain at most <span class=\"tex2jax_process\">$100\\,000$</span> departments and no department will be in charge ofmore than <span class=\"tex2jax_process\">$100$</span> otherdepartments. All department numbers are integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>. We say that ahierarchical chart described by case&nbsp;1 has leadershipdepth <span class=\"tex2jax_process\">$1$</span>, and ahierarchical chart described by case&nbsp;2 has leadershipdepth equal to one plus the maximum leadership depth of thehierarchical charts <tt class=\"tt\">c1</tt>, <tt class=\"tt\">c2</tt>, …, <tt class=\"tt\">cn</tt>. The input will have aleadership depth at most <span class=\"tex2jax_process\">$1\\,000$</span>. There may be any number of spaces on either sideof an opening or closing parenthesis.</p>",
+    "text": "Input consists of two lines, each representing one hierarchical chart. The syntax for a hierarchical chart is the following: a department number d by itself is a hierarchical chart the string d (c1) (c2) ... (cn) is a hierarchical chart, where d is a department number and c1, c2, ..., cn are hierarchical charts. Case 2 represents the case where department d is in charge of the departments at the top of the hierarchies c1, c2, ..., cn. Each input line will contain at most $100\\, 000$ departments and no department will be in charge of more than 100 other departments. All department numbers are integers between 1 and 1\\, 000\\, 000. We say that a hierarchical chart described by case 1 has leadership depth 1, and a hierarchical chart described by case 2 has leadership depth equal to one plus the maximum leadership depth of the hierarchical charts c1, c2, …, cn. The input will have a leadership depth at most $1\\, 000$. There may be any number of spaces on either side of an opening or closing parenthesis."
+  },
+  "OutputSection": {
+    "html": "<p>Output <tt class=\"tt\">Yes</tt> if the two hierachical chartsare similar and <tt class=\"tt\">No</tt> otherwise.</p>",
+    "text": "Output Yes if the two hierachical charts are similar and No otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "11 (10) (12 (13) (17) (28))\n11 (12 (17) (28) (13)) (10)",
+      "output": "Yes"
+    },
+    {
+      "input": "11 ( 10 ) ( 12 )\n11(10(12))",
+      "output": "No"
+    },
+    {
+      "input": "11 (10) (12)\n11 (10) (13)",
+      "output": "No"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2022 ICPC North America Regional Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "167",
+    "fullSolves": "185",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

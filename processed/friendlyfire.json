@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/friendlyfire",
+  "ProblemTitle": "Friendly Fire",
+  "ProblemSlug": "friendlyfire",
+  "ProblemDescription": "Public domain You have been captured by an evil organization which seeks to exploit your algorithm skills to improve their weapons. The first task they forced you to work on was to program guided torpedoes. Naturally, your goal is to instead make the torpedoes miss every ship whenever possible. A typical scenario where the torpedoes will be used is a 2D plane, where the torpedo is fired from (0,0) towards m ships in the positive y-direction. Every ship has the form of a line segment parallel to the x-axis, with integer coordinate endpoints. The torpedo is shaped like a single point, and every second it will travel from (x,y) to either (x-1,y+1), (x,y+1), or (x+1,y+1). In other words, it will always go one unit forward, but your program decides how much sideways it should go. If the torpedo hits one of the ships (including one of the endpoints of a ship) it will explode, destroying the ship. On the other hand, if the torpedo stays in one piece for n seconds, its fuel will run out and it will harmlessly sink to the ocean floor. Write a program which, given the position of the m ships, finds out whether it is possible to avoid them all, and if so, outputs instructions to do it. Input The first line of input contains two integers n and m ($2 <= n <= 500\\, 000 and 0 <= m <= 200\\, 000$), the number of seconds until the torpedo runs out of fuel, and the number of ships. Then follow m lines, each containing three integers x_1, x_2, y (-n <= x_1 <= x_2 <= n and 1 <= y < n), indicating a ship with endpoints (x_1, y) and (x_2, y). You may assume that no pair of ships touch each other. Output If it is possible to dodge all the ships, output a string of length n containing the characters -, 0, and +. This string represents how the torpedo should turn in each of the n time steps. For example, if the first character is +, then the torpedo will start by going from (0,0) to (1,1). If there are multiple solutions, output any one of them. If it is impossible to avoid all the ships, output “impossible”.",
+  "ProblemDescriptionHtml": "<div style=\"width:46.00%\" class=\"illustration\"><img src=\"/problems/friendlyfire/file/statement/en/img-0001.jpg\" alt=\"/problems/friendlyfire/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Public domain</div></div>You have been captured by an evil organization whichseeks to exploit your algorithm skills to improve theirweapons. The first task they forced you to work on was toprogram guided torpedoes. Naturally, your goal is to insteadmake the torpedoes miss every ship whenever possible.<p>A typical scenario where the torpedoes will be used is a 2Dplane, where the torpedo is fired from <span class=\"tex2jax_process\">$(0,0)$</span> towards <span class=\"tex2jax_process\">$m$</span> ships in the positive <span class=\"tex2jax_process\">$y$</span>-direction. Every ship has the formof a line segment <i class=\"itshape\">parallel to the<span class=\"tex2jax_process\">$x$</span>-axis</i>, with integercoordinate endpoints. The torpedo is shaped like a singlepoint, and every second it will travel from <span class=\"tex2jax_process\">$(x,y)$</span> to either <span class=\"tex2jax_process\">$(x-1,y+1)$</span>, <span class=\"tex2jax_process\">$(x,y+1)$</span>, or <span class=\"tex2jax_process\">$(x+1,y+1)$</span>. In other words, it willalways go one unit forward, but your program decides how muchsideways it should go. If the torpedo hits one of the ships(including one of the endpoints of a ship) it will explode,destroying the ship. On the other hand, if the torpedo stays inone piece for <span class=\"tex2jax_process\">$n$</span> seconds,its fuel will run out and it will harmlessly sink to the oceanfloor.</p><p>Write a program which, given the position of the<span class=\"tex2jax_process\">$m$</span> ships, finds outwhether it is possible to avoid them all, and if so, outputsinstructions to do it.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 500\\, 000$</span> and <span class=\"tex2jax_process\">$0 \\leq m \\leq 200\\, 000$</span>), the numberof seconds until the torpedo runs out of fuel, and the numberof ships.</p><p>Then follow <span class=\"tex2jax_process\">$m$</span> lines,each containing three integers <span class=\"tex2jax_process\">$x_1, x_2, y$</span> (<span class=\"tex2jax_process\">$-n \\leq x_1 \\leq x_2 \\leq n$</span> and<span class=\"tex2jax_process\">$1 \\leq y &lt; n$</span>),indicating a ship with endpoints <span class=\"tex2jax_process\">$(x_1, y)$</span> and <span class=\"tex2jax_process\">$(x_2, y)$</span>.</p><p>You may assume that no pair of ships touch each other.</p><h2>Output</h2><p>If it is possible to dodge all the ships, output a string oflength <span class=\"tex2jax_process\">$n$</span> containing thecharacters <span class=\"tex2jax_process\">$-$</span>,<span class=\"tex2jax_process\">$0$</span>, and <span class=\"tex2jax_process\">$+$</span>. This string represents how thetorpedo should turn in each of the <span class=\"tex2jax_process\">$n$</span> time steps. For example, if thefirst character is <span class=\"tex2jax_process\">$+$</span>,then the torpedo will start by going from <span class=\"tex2jax_process\">$(0,0)$</span> to <span class=\"tex2jax_process\">$(1,1)$</span>. If there are multiplesolutions, output any one of them. If it is impossible to avoidall the ships, output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 500\\, 000$</span> and <span class=\"tex2jax_process\">$0 \\leq m \\leq 200\\, 000$</span>), the numberof seconds until the torpedo runs out of fuel, and the numberof ships.</p><p>Then follow <span class=\"tex2jax_process\">$m$</span> lines,each containing three integers <span class=\"tex2jax_process\">$x_1, x_2, y$</span> (<span class=\"tex2jax_process\">$-n \\leq x_1 \\leq x_2 \\leq n$</span> and<span class=\"tex2jax_process\">$1 \\leq y &lt; n$</span>),indicating a ship with endpoints <span class=\"tex2jax_process\">$(x_1, y)$</span> and <span class=\"tex2jax_process\">$(x_2, y)$</span>.</p><p>You may assume that no pair of ships touch each other.</p>",
+    "text": "The first line of input contains two integers n and m ($2 <= n <= 500\\, 000 and 0 <= m <= 200\\, 000$), the number of seconds until the torpedo runs out of fuel, and the number of ships. Then follow m lines, each containing three integers x_1, x_2, y (-n <= x_1 <= x_2 <= n and 1 <= y < n), indicating a ship with endpoints (x_1, y) and (x_2, y). You may assume that no pair of ships touch each other."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to dodge all the ships, output a string oflength <span class=\"tex2jax_process\">$n$</span> containing thecharacters <span class=\"tex2jax_process\">$-$</span>,<span class=\"tex2jax_process\">$0$</span>, and <span class=\"tex2jax_process\">$+$</span>. This string represents how thetorpedo should turn in each of the <span class=\"tex2jax_process\">$n$</span> time steps. For example, if thefirst character is <span class=\"tex2jax_process\">$+$</span>,then the torpedo will start by going from <span class=\"tex2jax_process\">$(0,0)$</span> to <span class=\"tex2jax_process\">$(1,1)$</span>. If there are multiplesolutions, output any one of them. If it is impossible to avoidall the ships, output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "If it is possible to dodge all the ships, output a string of length n containing the characters -, 0, and +. This string represents how the torpedo should turn in each of the n time steps. For example, if the first character is +, then the torpedo will start by going from (0,0) to (1,1). If there are multiple solutions, output any one of them. If it is impossible to avoid all the ships, output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "5 6\n-3 -2 3\n-2 -2 4\n2 3 3\n-1 1 2\n0 1 4\n2 5 1",
+      "output": "--+0-"
+    },
+    {
+      "input": "3 2\n1 2 1\n-2 0 2",
+      "output": "0+-"
+    },
+    {
+      "input": "3 2\n1 2 1\n-2 1 2",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "KTH Challenge 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.19",
+    "shortest": "2662",
+    "fullSolves": "8",
+    "ratio": "44%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

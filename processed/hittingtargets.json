@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/hittingtargets",
+  "ProblemTitle": "Hitting the Targets",
+  "ProblemSlug": "hittingtargets",
+  "ProblemDescription": "A fundamental operation in computational geometry is determining whether two objects touch. For example, in a game that involves shooting, we want to determine if a player’s shot hits a target. A shot is a two dimensional point, and a target is a two dimensional enclosed area. A shot hits a target if it is inside the target. The boundary of a target is inside the target. Since it is possible for targets to overlap, we want to identify how many targets a shot hits. The figure above illustrates the targets (large unfilled rectangles and circles) and shots (filled circles) of the sample input. The origin $(0, 0)$ is indicated by a small unfilled circle near the center. Input Input starts with an integer 1 <= m <= 30 indicating the number of targets. Each of the next m lines begins with the word rectangle or circle and then a description of the target boundary. A rectangular target’s boundary is given as four integers x_1~ y_1~ x_2~ y_2, where x_1<x_2 and y_1<y_2. The points (x_1,y_1) and (x_2,y_2) are the bottom-left and top-right corners of the rectangle, respectively. A circular target’s boundary is given as three integers x~ y~ r. The center of the circle is at (x,y) and the 0<r<= 1\\, 000 is the radius of the circle. After the target descriptions is an integer 1 <= n <= 100 indicating the number of shots that follow. The next n lines each contain two integers x~ y, indicating the coordinates of a shot. All x and y coordinates for targets and shots are in the range $[-1\\, 000,1\\, 000]$. Output For each of the n shots, print the total number of targets the shot hits.",
+  "ProblemDescriptionHtml": "<p>A fundamental operation in computational geometry isdetermining whether two objects touch. For example, in a gamethat involves shooting, we want to determine if a player’s shothits a target. A shot is a two dimensional point, and a targetis a two dimensional enclosed area. A shot hits a target if itis inside the target. The boundary of a target is inside thetarget. Since it is possible for targets to overlap, we want toidentify how many targets a shot hits.</p><center><img src=\"/problems/hittingtargets/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{sampleImage}\" style=\"width:40.00%\"></center><p>The figure above illustrates the targets (large unfilledrectangles and circles) and shots (filled circles) of thesample input. The origin <span class=\"tex2jax_process\">$(0,0)$</span> is indicated by a small unfilled circle near thecenter.</p><h2>Input</h2><p>Input starts with an integer <span class=\"tex2jax_process\">$1 \\leq m \\leq 30$</span> indicating thenumber of targets. Each of the next <span class=\"tex2jax_process\">$m$</span> lines begins with the word<tt class=\"tt\">rectangle</tt> or <tt class=\"tt\">circle</tt> andthen a description of the target boundary. A rectangulartarget’s boundary is given as four integers <span class=\"tex2jax_process\">$x_1~ y_1~ x_2~ y_2$</span>, where<span class=\"tex2jax_process\">$x_1&lt;x_2$</span> and<span class=\"tex2jax_process\">$y_1&lt;y_2$</span>. The points<span class=\"tex2jax_process\">$(x_1,y_1)$</span> and<span class=\"tex2jax_process\">$(x_2,y_2)$</span> are thebottom-left and top-right corners of the rectangle,respectively. A circular target’s boundary is given as threeintegers <span class=\"tex2jax_process\">$x~ y~ r$</span>. Thecenter of the circle is at <span class=\"tex2jax_process\">$(x,y)$</span> and the <span class=\"tex2jax_process\">$0&lt;r\\leq 1\\, 000$</span> is the radius ofthe circle.</p><p>After the target descriptions is an integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span> indicating thenumber of shots that follow. The next <span class=\"tex2jax_process\">$n$</span> lines each contain two integers<span class=\"tex2jax_process\">$x~ y$</span>, indicating thecoordinates of a shot. All <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates for targets and shotsare in the range <span class=\"tex2jax_process\">$[-1\\, 000,1\\,000]$</span>.</p><h2>Output</h2><p>For each of the <span class=\"tex2jax_process\">$n$</span>shots, print the total number of targets the shot hits.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with an integer <span class=\"tex2jax_process\">$1 \\leq m \\leq 30$</span> indicating thenumber of targets. Each of the next <span class=\"tex2jax_process\">$m$</span> lines begins with the word<tt class=\"tt\">rectangle</tt> or <tt class=\"tt\">circle</tt> andthen a description of the target boundary. A rectangulartarget’s boundary is given as four integers <span class=\"tex2jax_process\">$x_1~ y_1~ x_2~ y_2$</span>, where<span class=\"tex2jax_process\">$x_1&lt;x_2$</span> and<span class=\"tex2jax_process\">$y_1&lt;y_2$</span>. The points<span class=\"tex2jax_process\">$(x_1,y_1)$</span> and<span class=\"tex2jax_process\">$(x_2,y_2)$</span> are thebottom-left and top-right corners of the rectangle,respectively. A circular target’s boundary is given as threeintegers <span class=\"tex2jax_process\">$x~ y~ r$</span>. Thecenter of the circle is at <span class=\"tex2jax_process\">$(x,y)$</span> and the <span class=\"tex2jax_process\">$0&lt;r\\leq 1\\, 000$</span> is the radius ofthe circle.</p><p>After the target descriptions is an integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100$</span> indicating thenumber of shots that follow. The next <span class=\"tex2jax_process\">$n$</span> lines each contain two integers<span class=\"tex2jax_process\">$x~ y$</span>, indicating thecoordinates of a shot. All <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinates for targets and shotsare in the range <span class=\"tex2jax_process\">$[-1\\, 000,1\\,000]$</span>.</p>",
+    "text": "Input starts with an integer 1 <= m <= 30 indicating the number of targets. Each of the next m lines begins with the word rectangle or circle and then a description of the target boundary. A rectangular target’s boundary is given as four integers x_1~ y_1~ x_2~ y_2, where x_1<x_2 and y_1<y_2. The points (x_1,y_1) and (x_2,y_2) are the bottom-left and top-right corners of the rectangle, respectively. A circular target’s boundary is given as three integers x~ y~ r. The center of the circle is at (x,y) and the 0<r<= 1\\, 000 is the radius of the circle. After the target descriptions is an integer 1 <= n <= 100 indicating the number of shots that follow. The next n lines each contain two integers x~ y, indicating the coordinates of a shot. All x and y coordinates for targets and shots are in the range $[-1\\, 000,1\\, 000]$."
+  },
+  "OutputSection": {
+    "html": "<p>For each of the <span class=\"tex2jax_process\">$n$</span>shots, print the total number of targets the shot hits.</p>",
+    "text": "For each of the n shots, print the total number of targets the shot hits."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nrectangle 1 1 10 5\ncircle 5 0 8\nrectangle -5 3 5 8\n5\n1 1\n4 5\n10 10\n-10 -1\n4 -3",
+      "output": "2\n3\n0\n0\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "ICPC 2012 North American Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "173",
+    "fullSolves": "1983",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

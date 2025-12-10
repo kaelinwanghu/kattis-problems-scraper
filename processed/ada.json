@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/ada",
+  "ProblemTitle": "The Calculus of Ada",
+  "ProblemSlug": "ada",
+  "ProblemDescription": "While mostly known for the programs she wrote for Charles Babbage’s Analytic Engine, Augusta Ada King-Noel, Countess of Lovelace, described how the method of finite differences could be used to solve all types of problems involving number sequences and series. These techniques were implemented in Babbage’s Difference Engine. The algorithm: If we compute the difference between consecutive values in a numeric sequence, we will obtain a new sequence which is related to the derivative of the function implied by the original sequence. For sequences generated from first-order polynomials (linear functions) the successive differences will be a list of identical values, (i.e., a constant difference). For second-order polynomial functions the lists of differences will be a new sequence whose values change linearly. In turn, the list of differences of the values in this generated list (i.e., the finite differences of the list of differences) will be constant, and so on for higher-order polynomials. In general the n^{\\text {th}} row of differences will be constant for an $n^{\\text {th}}$ degree polynomial. For example, the first-order polynomial 3x + 3 produces the sequence below at x=0,1,2,3,4, and the first differences are shown on the following line. 3 6 9 12 15 3 3 3 3 As another example, the polynomial x^2, if evaluated at inputs x=3, 5, 7, 9, produces the sequence below. 9 25 49 81 16 24 32 8 8 Furthermore, if we consider a minimum-order polynomial that produces the original sequence, its value at the next regularly spaced input can be predicted by extending the difference table. Input The input consists of a value n, designating the number of polynomial evaluations given with 2 <= n <= 10, follwed by n values v_1, v_2, \\ldots , v_{n} which represent the value of a polynomial when evaluated at n regularly spaced input values. Each v_ j will satisfy $-2\\, 000\\, 000 <= v_ j <= 2\\, 000\\, 000$ and at least two of those values will differ from each other. Output Output two integer values d and v_{n+1}, separated by a space. The value d must be the degree of a minimal-degree polynomial producing the original sequence, and v_{n+1} must be the value of the polynomial if evaluated at the next regularly spaced input value.",
+  "ProblemDescriptionHtml": "<p>While mostly known for the programs she wrote for CharlesBabbage’s Analytic Engine, Augusta Ada King-Noel, Countess ofLovelace, described how the method of finite differences couldbe used to solve all types of problems involving numbersequences and series. These techniques were implemented inBabbage’s Difference Engine.</p><p>The algorithm: If we compute the difference betweenconsecutive values in a numeric sequence, we will obtain a newsequence which is related to the derivative of the functionimplied by the original sequence. For sequences generated fromfirst-order polynomials (linear functions) the successivedifferences will be a list of identical values, (i.e., aconstant difference). For second-order polynomial functions thelists of differences will be a new sequence whose values changelinearly. In turn, the list of differences of the values inthis generated list (i.e., the finite differences of the listof differences) will be constant, and so on for higher-orderpolynomials. In general the <span class=\"tex2jax_process\">$n^{\\text {th}}$</span> row of differenceswill be constant for an <span class=\"tex2jax_process\">$n^{\\text{th}}$</span> degree polynomial.</p><p>For example, the first-order polynomial <span class=\"tex2jax_process\">$3x + 3$</span> produces the sequence belowat <span class=\"tex2jax_process\">$x=0,1,2,3,4$</span>, and thefirst differences are shown on the following line.</p><pre>3     6     9    12    15  3     3     3     3</pre><p>As another example, the polynomial <span class=\"tex2jax_process\">$x^2$</span>, if evaluated at inputs<span class=\"tex2jax_process\">$x=3, 5, 7, 9,$</span> producesthe sequence below.</p><pre>9    25    49    8116    24    328     8</pre><p>Furthermore, if we consider a minimum-order polynomial thatproduces the original sequence, its value at the next regularlyspaced input can be predicted by extending the differencetable.</p><h2>Input</h2><p>The input consists of a value <span class=\"tex2jax_process\">$n$</span>, designating the number ofpolynomial evaluations given with <span class=\"tex2jax_process\">$2 \\leq n \\leq 10$</span>, follwed by<span class=\"tex2jax_process\">$n$</span> values <span class=\"tex2jax_process\">$v_1, v_2, \\ldots , v_{n}$</span> whichrepresent the value of a polynomial when evaluated at<span class=\"tex2jax_process\">$n$</span> regularly spaced inputvalues. Each <span class=\"tex2jax_process\">$v_ j$</span> willsatisfy <span class=\"tex2jax_process\">$-2\\, 000\\, 000 \\leq v_ j\\leq 2\\, 000\\, 000$</span> and at least two of those valueswill differ from each other.</p><h2>Output</h2><p>Output two integer values <span class=\"tex2jax_process\">$d$</span> and <span class=\"tex2jax_process\">$v_{n+1}$</span>, separated by a space. Thevalue <span class=\"tex2jax_process\">$d$</span> must be thedegree of a minimal-degree polynomial producing the originalsequence, and <span class=\"tex2jax_process\">$v_{n+1}$</span>must be the value of the polynomial if evaluated at the nextregularly spaced input value.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a value <span class=\"tex2jax_process\">$n$</span>, designating the number ofpolynomial evaluations given with <span class=\"tex2jax_process\">$2 \\leq n \\leq 10$</span>, follwed by<span class=\"tex2jax_process\">$n$</span> values <span class=\"tex2jax_process\">$v_1, v_2, \\ldots , v_{n}$</span> whichrepresent the value of a polynomial when evaluated at<span class=\"tex2jax_process\">$n$</span> regularly spaced inputvalues. Each <span class=\"tex2jax_process\">$v_ j$</span> willsatisfy <span class=\"tex2jax_process\">$-2\\, 000\\, 000 \\leq v_ j\\leq 2\\, 000\\, 000$</span> and at least two of those valueswill differ from each other.</p>",
+    "text": "The input consists of a value n, designating the number of polynomial evaluations given with 2 <= n <= 10, follwed by n values v_1, v_2, \\ldots , v_{n} which represent the value of a polynomial when evaluated at n regularly spaced input values. Each v_ j will satisfy $-2\\, 000\\, 000 <= v_ j <= 2\\, 000\\, 000$ and at least two of those values will differ from each other."
+  },
+  "OutputSection": {
+    "html": "<p>Output two integer values <span class=\"tex2jax_process\">$d$</span> and <span class=\"tex2jax_process\">$v_{n+1}$</span>, separated by a space. Thevalue <span class=\"tex2jax_process\">$d$</span> must be thedegree of a minimal-degree polynomial producing the originalsequence, and <span class=\"tex2jax_process\">$v_{n+1}$</span>must be the value of the polynomial if evaluated at the nextregularly spaced input value.</p>",
+    "text": "Output two integer values d and v_{n+1}, separated by a space. The value d must be the degree of a minimal-degree polynomial producing the original sequence, and v_{n+1} must be the value of the polynomial if evaluated at the next regularly spaced input value."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3 6 9 12 15",
+      "output": "1 18"
+    },
+    {
+      "input": "4 9 25 49 81",
+      "output": "2 121"
+    },
+    {
+      "input": "6 39 6 -3 0 3 -6",
+      "output": "3 -39"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Robert Pilgrim",
+      "Andrew Harrington"
+    ],
+    "source": "2016 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "94",
+    "fullSolves": "772",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

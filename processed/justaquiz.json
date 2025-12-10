@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/justaquiz",
+  "ProblemTitle": "Just a Quiz",
+  "ProblemSlug": "justaquiz",
+  "ProblemDescription": "Vincents Stuhl mit Pfeife In the TV quiz Monstermind, a contestant chooses a topic and is then asked questions about it during a fixed period of time. The contestant earns one point for each correct answer. When the time runs out, the contestant must be silent. Teresa has figured out such a niche topic that she knows all possible questions that may be asked about it, as well as all the answers. Since the competition is fierce, she has decided to sometimes answer a question before the host finishes reading it. The host picks each question uniformly at random from the pool of possible questions, and each question may be asked multiple times. When reading a question, the host reads at a pace of one word per second. Teresa can interrupt the host mid-question—between words, or even before hearing the first word—but not mid-word—that would be extremely impolite. Answering also takes one second, and the host will start reading another question immediately after an answer—unless Teresa interrupts again. She wrote a program to help her choose the best moment to answer, and now there is only one question left for you. How many points does she expect to score? For example, in the first sample test case the answer is completely determined after hearing one word, so it is optimal to answer after hearing it, and Teresa answers 2 questions correctly in 4 seconds. In the second sample test case, if the first word is What, then it takes too much time to wait for the question to finish. Therefore Teresa says Now! 4 times and expects to get 1/3 of the answers right. Input The first line contains two integers t and n ($1 <= t <= 100, 1 <= n <= 100\\ 000$), the duration of the quiz and the number of questions. Each of the following n lines contains a question, which is a space-separated list of words terminated by a question mark; and an answer, which is a single word. Each word is a sequence of non-space ASCII printable characters, between the ASCII values of ‘!’ and ‘$\\sim $’. Only the last word of a question has a question mark (‘?’). You can assume that no question is a prefix of another and that punctuation marks are part of a word. Words spelled with different upper/lower case are assumed to be different. It is guaranteed that the total number of word characters is at most 100\\ 000. Output Output the expected score of an optimal strategy. Answers within a relative or absolute error of 10^{-6} will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/justaquiz/file/statement/en/img-0001.jpg\" alt=\"/problems/justaquiz/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_138.jpg\">Vincents Stuhl mit Pfeife</a></div></div><p>In the TV quiz <em>Monstermind</em>, a contestant chooses atopic and is then asked questions about it during a fixedperiod of time. The contestant earns one point for each correctanswer. When the time runs out, the contestant must besilent.</p><p>Teresa has figured out such a niche topic that she knows allpossible questions that may be asked about it, as well as allthe answers. Since the competition is fierce, she has decidedto sometimes answer a question before the host finishes readingit. The host picks each question uniformly at random from thepool of possible questions, and each question may be askedmultiple times. When reading a question, the host reads at apace of one word per second.</p><p>Teresa can interrupt the host mid-question—between words, oreven before hearing the first word—but not mid-word—that wouldbe extremely impolite. Answering also takes one second, and thehost will start reading another question immediately after ananswer—unless Teresa interrupts again.</p><p>She wrote a program to help her choose the best moment toanswer, and now there is only one question left for you. Howmany points does she expect to score?</p><p>For example, in the first sample test case the answer iscompletely determined after hearing one word, so it is optimalto answer after hearing it, and Teresa answers 2 questionscorrectly in 4 seconds. In the second sample test case, if thefirst word is <tt class=\"ttfamily\">What</tt>, then it takes toomuch time to wait for the question to finish. Therefore Teresasays <tt class=\"ttfamily\">Now!</tt> 4 times and expects to get<span class=\"tex2jax_process\">$1/3$</span> of the answersright.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq t \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leqn \\leq 100\\ 000$</span>), the duration of the quiz and thenumber of questions. Each of the following <span class=\"tex2jax_process\">$n$</span> lines contains a question, whichis a space-separated list of words terminated by a questionmark; and an answer, which is a single word.</p><p>Each word is a sequence of non-space ASCII printablecharacters, between the ASCII values of ‘<tt class=\"ttfamily\">!</tt>’ and ‘<span class=\"tex2jax_process\">$\\sim$</span>’. Only the last word of a question has a question mark(‘<tt class=\"ttfamily\">?</tt>’). You can assume that noquestion is a prefix of another and that punctuation marks arepart of a word. Words spelled with different upper/lower caseare assumed to be different.</p><p>It is guaranteed that the total number of word characters isat most <span class=\"tex2jax_process\">$100\\ 000$</span>.</p><h2>Output</h2><p>Output the expected score of an optimal strategy. Answerswithin a relative or absolute error of <span class=\"tex2jax_process\">$10^{-6}$</span> will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq t \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leqn \\leq 100\\ 000$</span>), the duration of the quiz and thenumber of questions. Each of the following <span class=\"tex2jax_process\">$n$</span> lines contains a question, whichis a space-separated list of words terminated by a questionmark; and an answer, which is a single word.</p><p>Each word is a sequence of non-space ASCII printablecharacters, between the ASCII values of ‘<tt class=\"ttfamily\">!</tt>’ and ‘<span class=\"tex2jax_process\">$\\sim$</span>’. Only the last word of a question has a question mark(‘<tt class=\"ttfamily\">?</tt>’). You can assume that noquestion is a prefix of another and that punctuation marks arepart of a word. Words spelled with different upper/lower caseare assumed to be different.</p><p>It is guaranteed that the total number of word characters isat most <span class=\"tex2jax_process\">$100\\ 000$</span>.</p>",
+    "text": "The first line contains two integers t and n ($1 <= t <= 100, 1 <= n <= 100\\ 000$), the duration of the quiz and the number of questions. Each of the following n lines contains a question, which is a space-separated list of words terminated by a question mark; and an answer, which is a single word. Each word is a sequence of non-space ASCII printable characters, between the ASCII values of ‘!’ and ‘$\\sim $’. Only the last word of a question has a question mark (‘?’). You can assume that no question is a prefix of another and that punctuation marks are part of a word. Words spelled with different upper/lower case are assumed to be different. It is guaranteed that the total number of word characters is at most 100\\ 000."
+  },
+  "OutputSection": {
+    "html": "<p>Output the expected score of an optimal strategy. Answerswithin a relative or absolute error of <span class=\"tex2jax_process\">$10^{-6}$</span> will be accepted.</p>",
+    "text": "Output the expected score of an optimal strategy. Answers within a relative or absolute error of 10^{-6} will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\nHow much is 6 times 9? 42\nHow much is 9 times 6? 42\nIs there intelligent life on Earth? Probably\nWhat is the air speed velocity of an unladen swallow? African?",
+      "output": "2.0000000000"
+    },
+    {
+      "input": "4 3\nWhat do we send? Code\nWhat do we want? Accepted\nWhen do we want it? Now!",
+      "output": "1.333333333"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Marc Vinyals"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "1002",
+    "fullSolves": "88",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

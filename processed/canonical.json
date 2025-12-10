@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/canonical",
+  "ProblemTitle": "Canonical Coin Systems",
+  "ProblemSlug": "canonical",
+  "ProblemDescription": "Image by Diane Wiens, Used with permission A coin system S is a finite (nonempty) set of distinct positive integers corresponding to coin values, also called denominations, in a real or imagined monetary system. For example, the coin system in common use in Canada is \\{ 1,5,10,25,100,200\\} , where 1 corresponds to a 1-cent coin and 200 corresponds to a 200-cent (2-dollar) coin. For any coin system S, we assume that there is an unlimited supply of coins of each denomination, and we also assume that S contains 1, since this guarantees that any positive integer can be written as a sum of (possibly repeated) values in S. Cashiers all over the world face (and solve) the following problem: For a given coin system and a positive integer amount owed to a customer, what is the smallest number of coins required to dispense exactly that amount? For example, suppose a cashier in Canada owes a customer 83 cents. One possible solution is 25+25+10+10+10+1+1+1, i.e., 8 coins, but this is not optimal, since the cashier could instead dispense 25+25+25+5+1+1+1, i.e., 7 coins (which is optimal in this case). Fortunately, the Canadian coin system has the nice property that the greedy algorithm always yields an optimal solution, as do the coin systems used in most countries. The greedy algorithm involves repeatedly choosing a coin of the largest denomination that is less than or equal to the amount still owed, until the amount owed reaches zero. A coin system for which the greedy algorithm is always optimal is called canonical. Your challenge is this: Given a coin system S = \\{ c_1, c_2, \\ldots , c_ n\\} , determine whether S is canonical or non-canonical. Note that if S is non-canonical then there exists at least one counterexample, i.e., a positive integer x such that the minimum number of coins required to dispense exactly x is less than the number of coins used by the greedy algorithm. An example of a non-canonical coin system is $\\{ 1,3,4\\} , for which 6$ is a counterexample, since the greedy algorithm yields 4+1+1 (3 coins), but an optimal solution is 3+3 (2 coins). A useful fact (due to Dexter Kozen and Shmuel Zaks) is that if S is non-canonical, then the smallest counterexample is less than the sum of the two largest denominations. Input Input consists of a single case. The first line contains an integer n (2 <= n <= 100), the number of denominations in the coin system. The next line contains the n denominations as space-separated integers $c_1 \\ c_2 \\ \\ldots \\ c_ n, where c_1 = 1 and c_1 < c_2 < \\ldots < c_ n <= 10^6$. Output Output “canonical” if the coin system is canonical, or “non-canonical” if the coin system is non-canonical.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/canonical/file/statement/en/img-0001.png\" alt=\"/problems/canonical/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.teacherspayteachers.com/Store/One-Teachers-Adventures\">Diane Wiens</a>, Used with permission</div></div><p>A <em>coin system</em> <span class=\"tex2jax_process\">$S$</span> is a finite (nonempty) set ofdistinct positive integers corresponding to coin values, alsocalled <em>denominations</em>, in a real or imagined monetarysystem. For example, the coin system in common use in Canada is<span class=\"tex2jax_process\">$\\{ 1,5,10,25,100,200\\} $</span>,where <span class=\"tex2jax_process\">$1$</span> corresponds to a<span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$1$</span>-cent</span> coin and <span class=\"tex2jax_process\">$200$</span> corresponds to a <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$200$</span>-cent</span> <span style=\"width:\" class=\"mbox\">(<span class=\"tex2jax_process\">$2$</span>-dollar)</span> coin. For any coinsystem <span class=\"tex2jax_process\">$S$</span>, we assume thatthere is an unlimited supply of coins of each denomination, andwe also assume that <span class=\"tex2jax_process\">$S$</span>contains <span class=\"tex2jax_process\">$1$</span>, since thisguarantees that any positive integer can be written as a sum of(possibly repeated) values in <span class=\"tex2jax_process\">$S$</span>.</p><p>Cashiers all over the world face (and solve) the followingproblem: For a given coin system and a positive integer amountowed to a customer, what is the smallest number of coinsrequired to dispense exactly that amount? For example, supposea cashier in Canada owes a customer <span class=\"tex2jax_process\">$83$</span> cents. One possible solution is<span class=\"tex2jax_process\">$25+25+10+10+10+1+1+1$</span>,i.e., <span class=\"tex2jax_process\">$8$</span> coins, but thisis not optimal, since the cashier could instead dispense<span class=\"tex2jax_process\">$25+25+25+5+1+1+1$</span>, i.e.,<span class=\"tex2jax_process\">$7$</span> coins (which<em>is</em> optimal in this case). Fortunately, the Canadiancoin system has the nice property that the <em>greedyalgorithm</em> always yields an optimal solution, as do thecoin systems used in most countries. The greedy algorithminvolves repeatedly choosing a coin of the largest denominationthat is less than or equal to the amount still owed, until theamount owed reaches zero. A coin system for which the greedyalgorithm is always optimal is called <em>canonical</em>.</p><p>Your challenge is this: Given a coin system <span class=\"tex2jax_process\">$S = \\{ c_1, c_2, \\ldots , c_ n\\} $</span>,determine whether <span class=\"tex2jax_process\">$S$</span> iscanonical or non-canonical. Note that if <span class=\"tex2jax_process\">$S$</span> is non-canonical then there existsat least one <em>counterexample</em>, i.e., a positive integer<span class=\"tex2jax_process\">$x$</span> such that the minimumnumber of coins required to dispense exactly <span class=\"tex2jax_process\">$x$</span> is less than the number of coinsused by the greedy algorithm. An example of a non-canonicalcoin system is <span class=\"tex2jax_process\">$\\{ 1,3,4\\}$</span>, for which <span class=\"tex2jax_process\">$6$</span> isa counterexample, since the greedy algorithm yields<span class=\"tex2jax_process\">$4+1+1$</span> (<span class=\"tex2jax_process\">$3$</span> coins), but an optimal solution is<span class=\"tex2jax_process\">$3+3$</span> (<span class=\"tex2jax_process\">$2$</span> coins). A useful fact (due toDexter Kozen and Shmuel Zaks) is that if <span class=\"tex2jax_process\">$S$</span> is non-canonical, then thesmallest counterexample is less than the sum of the two largestdenominations.</p><h2>Input</h2><p>Input consists of a single case. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(2 \\leq n \\leq 100)$</span>, the number ofdenominations in the coin system. The next line contains the<span class=\"tex2jax_process\">$n$</span> denominations asspace-separated integers <span class=\"tex2jax_process\">$c_1 \\c_2 \\ \\ldots \\ c_ n$</span>, where <span class=\"tex2jax_process\">$c_1 = 1$</span> and <span class=\"tex2jax_process\">$c_1 &lt; c_2 &lt; \\ldots &lt; c_ n \\leq10^6$</span>.</p><h2>Output</h2><p>Output “<tt class=\"ttfamily\">canonical</tt>” if the coinsystem is canonical, or “<tt class=\"ttfamily\">non-canonical</tt>” if the coin system isnon-canonical.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single case. The first line contains aninteger <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(2 \\leq n \\leq 100)$</span>, the number ofdenominations in the coin system. The next line contains the<span class=\"tex2jax_process\">$n$</span> denominations asspace-separated integers <span class=\"tex2jax_process\">$c_1 \\c_2 \\ \\ldots \\ c_ n$</span>, where <span class=\"tex2jax_process\">$c_1 = 1$</span> and <span class=\"tex2jax_process\">$c_1 &lt; c_2 &lt; \\ldots &lt; c_ n \\leq10^6$</span>.</p>",
+    "text": "Input consists of a single case. The first line contains an integer n (2 <= n <= 100), the number of denominations in the coin system. The next line contains the n denominations as space-separated integers $c_1 \\ c_2 \\ \\ldots \\ c_ n, where c_1 = 1 and c_1 < c_2 < \\ldots < c_ n <= 10^6$."
+  },
+  "OutputSection": {
+    "html": "<p>Output “<tt class=\"ttfamily\">canonical</tt>” if the coinsystem is canonical, or “<tt class=\"ttfamily\">non-canonical</tt>” if the coin system isnon-canonical.</p>",
+    "text": "Output “canonical” if the coin system is canonical, or “non-canonical” if the coin system is non-canonical."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 2 4 8",
+      "output": "canonical"
+    },
+    {
+      "input": "3\n1 5 8",
+      "output": "non-canonical"
+    },
+    {
+      "input": "6\n1 5 10 25 100 200",
+      "output": "canonical"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Liam Keliher"
+    ],
+    "source": "2017 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "210",
+    "fullSolves": "1185",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

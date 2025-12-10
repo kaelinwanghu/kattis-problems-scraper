@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/findholgerdanske",
+  "ProblemTitle": "Find Holger Danske",
+  "ProblemSlug": "findholgerdanske",
+  "ProblemDescription": "Holger Danske. Photo: Malene Thyssen, CC BY-SA 3.0. In your summer job, you guide tourists around Kronborg Castle in Elsinore. Most visitors want to see the statue of Holger Danske, which is located in the labyrinthine cellars of Kronborg. Here he sleeps so deeply that his beard has grown into the stone table in Kronborg’s cellar. But he will awaken to action when Denmark is in need. Unfortunately, you often find yourself unsure of the statue’s whereabouts and must then take long detours to find him. Therefore, you want to write down the directions with the shortest route from the entrance to Holger’s statue. The entrance is in the northwest corner of Kronborg. You start at the entrance looking east. Input The first line contains two integers N and L, indicating the dimensions of Kronborg’s labyrinth. We have 3<= N<= 100 and 3<= L <= 100. Following this are N lines, each of length L. The lines consist of characters describing Kronborg’s cellars. Pound sign “#” means “wall” and period “.” means “no wall”. Holger Danske’s position is indicated by a single “H”. The entrance is in the northwest corner, as shown in the examples, where there is guaranteed to be a “.”. All other fields on the edge are walls. It is guaranteed that Holger can be reached from the entrance. Output A sequence of directional indicators ^<>, meaning respectively “move one step forward”, “turn left”, and “turn right”. You should provide a route that uses as few “^” as possible. If there are multiple optimal solutions, you can provide any of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/findholgerdanske/file/statement/en/img-0001.jpg\" alt=\"/problems/findholgerdanske/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Holger Danske. Photo: Malene Thyssen, CC BY-SA 3.0.</div></div><p>In your summer job, you guide tourists around KronborgCastle in Elsinore. Most visitors want to see the statue ofHolger Danske, which is located in the labyrinthine cellars ofKronborg. Here he sleeps so deeply that his beard has growninto the stone table in Kronborg’s cellar. But he will awakento action when Denmark is in need.</p><p>Unfortunately, you often find yourself unsure of thestatue’s whereabouts and must then take long detours to findhim. Therefore, you want to write down the directions with theshortest route from the entrance to Holger’s statue.</p><p>The entrance is in the northwest corner of Kronborg. Youstart at the entrance looking east.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$L$</span>, indicating the dimensions ofKronborg’s labyrinth. We have <span class=\"tex2jax_process\">$3\\leq N\\leq 100$</span> and <span class=\"tex2jax_process\">$3\\leq L \\leq 100$</span>. Following this are<span class=\"tex2jax_process\">$N$</span> lines, each of length<span class=\"tex2jax_process\">$L$</span>. The lines consist ofcharacters describing Kronborg’s cellars. Pound sign“<tt class=\"ttfamily\">#</tt>” means “wall” and period“<tt class=\"ttfamily\">.</tt>” means “no wall”. Holger Danske’sposition is indicated by a single “<tt class=\"ttfamily\">H</tt>”.</p><p>The entrance is in the northwest corner, as shown in theexamples, where there is guaranteed to be a “<tt class=\"ttfamily\">.</tt>”. All other fields on the edge are walls. Itis guaranteed that Holger can be reached from the entrance.</p><h2>Output</h2><p>A sequence of directional indicators <tt class=\"ttfamily\">^&lt;&gt;</tt>, meaning respectively “move one stepforward”, “turn left”, and “turn right”. You should provide aroute that uses as few “<tt class=\"ttfamily\">^</tt>” aspossible. If there are multiple optimal solutions, you canprovide any of them.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$L$</span>, indicating the dimensions ofKronborg’s labyrinth. We have <span class=\"tex2jax_process\">$3\\leq N\\leq 100$</span> and <span class=\"tex2jax_process\">$3\\leq L \\leq 100$</span>. Following this are<span class=\"tex2jax_process\">$N$</span> lines, each of length<span class=\"tex2jax_process\">$L$</span>. The lines consist ofcharacters describing Kronborg’s cellars. Pound sign“<tt class=\"ttfamily\">#</tt>” means “wall” and period“<tt class=\"ttfamily\">.</tt>” means “no wall”. Holger Danske’sposition is indicated by a single “<tt class=\"ttfamily\">H</tt>”.</p><p>The entrance is in the northwest corner, as shown in theexamples, where there is guaranteed to be a “<tt class=\"ttfamily\">.</tt>”. All other fields on the edge are walls. Itis guaranteed that Holger can be reached from the entrance.</p>",
+    "text": "The first line contains two integers N and L, indicating the dimensions of Kronborg’s labyrinth. We have 3<= N<= 100 and 3<= L <= 100. Following this are N lines, each of length L. The lines consist of characters describing Kronborg’s cellars. Pound sign “#” means “wall” and period “.” means “no wall”. Holger Danske’s position is indicated by a single “H”. The entrance is in the northwest corner, as shown in the examples, where there is guaranteed to be a “.”. All other fields on the edge are walls. It is guaranteed that Holger can be reached from the entrance."
+  },
+  "OutputSection": {
+    "html": "<p>A sequence of directional indicators <tt class=\"ttfamily\">^&lt;&gt;</tt>, meaning respectively “move one stepforward”, “turn left”, and “turn right”. You should provide aroute that uses as few “<tt class=\"ttfamily\">^</tt>” aspossible. If there are multiple optimal solutions, you canprovide any of them.</p>",
+    "text": "A sequence of directional indicators ^<>, meaning respectively “move one step forward”, “turn left”, and “turn right”. You should provide a route that uses as few “^” as possible. If there are multiple optimal solutions, you can provide any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n###\n.H#\n###",
+      "output": "^"
+    },
+    {
+      "input": "4 3\n###\n..#\n#H#\n###",
+      "output": "^>^"
+    },
+    {
+      "input": "5 5\n#####\n....#\n#.#.#\n#.H.#\n#####",
+      "output": "^>^^<^"
+    },
+    {
+      "input": "6 9\n#########\n..#...#H#\n#...#.#.#\n#.###.#.#\n#.......#\n#########",
+      "output": "^>^^^<^^^^^^<^^^"
+    },
+    {
+      "input": "4 4\n####\n...#\n#.H#\n####",
+      "output": "^>^<^"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Thore Husfeldt"
+    ],
+    "source": "D-Pop 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "897",
+    "fullSolves": "19",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/hangman",
+  "ProblemTitle": "Hangman",
+  "ProblemSlug": "hangman",
+  "ProblemDescription": "Image by Victoria M. Gardner (Shutterstock), Used under license Hangman is a (somewhat macabre) word-guessing game that can be played by two people. Player 1 thinks of a word consisting of n letters, and draws a row of n dashes on a piece of paper. These dashes correspond to the letters of the word, in the same order. Player 2 then attempts to discover the word by making a sequence of letter guesses. For each letter guessed by Player 2: If the letter occurs one or more times in the word, Player 1 writes the letter above each corresponding dash. If the letter does not occur in the word, Player 1 adds one component to a drawing of a stick-figure man hanging on a gallows. The drawing (initially empty) has 10 possible components: base, vertical beam, horizontal beam, rope, head, torso, right leg, left leg, right arm, left arm. If Player 2 guesses all the letters in the word before the drawing of the hanging man is complete, then Player 2 wins (and Player 1 loses). Otherwise, Player 2 loses (and Player 1 wins). Ned loves playing hangman, especially as Player 2, but he finds that he is not a very good letter guesser. To improve his chances, he decides to adopt a new strategy. For each word selected by Player 1, Ned chooses a random permutation of the letters of the alphabet, and then simply guesses letters in that order until he either wins or loses. Given the word and Ned’s permutation of the alphabet, determine the outcome of the game. Input The input consists of two lines representing a single game of Hangman. The first line contains the word to be guessed, a non-empty string of uppercase English alphabet letters (A–Z) of maximum length 16. The second line contains a permutation of the 26 letters of the English alphabet, also uppercase. Output If Ned wins the game by guessing letters in the order given by the permutation (proceeding from left to right), output “WIN”. Otherwise, output “LOSE”.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/hangman/file/statement/en/img-0001.png\" alt=\"/problems/hangman/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.shutterstock.com/image-illustration/illustration-hangman-game-386156509?src=TR5CgMWfNPvVvmMDx8_OlA-1-2\">Victoria M. Gardner (Shutterstock)</a>, Used under license</div></div><p>Hangman is a (somewhat macabre) word-guessing game that canbe played by two people. Player&nbsp;<span class=\"tex2jax_process\">$1$</span> thinks of a word consisting of<span class=\"tex2jax_process\">$n$</span> letters, and draws arow of <span class=\"tex2jax_process\">$n$</span> dashes on apiece of paper. These dashes correspond to the letters of theword, in the same order. Player&nbsp;<span class=\"tex2jax_process\">$2$</span> then attempts to discover the wordby making a sequence of letter guesses. For each letter guessedby Player&nbsp;<span class=\"tex2jax_process\">$2$</span>:</p><ul class=\"itemize\"><li><p>If the letter occurs one or more times in the word,Player&nbsp;<span class=\"tex2jax_process\">$1$</span> writesthe letter above each corresponding dash.</p></li><li><p>If the letter does not occur in the word,Player&nbsp;<span class=\"tex2jax_process\">$1$</span> addsone component to a drawing of a stick-figure man hanging ona gallows. The drawing (initially empty) has <span class=\"tex2jax_process\">$10$</span> possible components: base,vertical beam, horizontal beam, rope, head, torso, rightleg, left leg, right arm, left arm.</p></li></ul><p>If Player&nbsp;<span class=\"tex2jax_process\">$2$</span>guesses all the letters in the word before the drawing of thehanging man is complete, then Player&nbsp;<span class=\"tex2jax_process\">$2$</span> wins (and Player&nbsp;<span class=\"tex2jax_process\">$1$</span> loses). Otherwise,Player&nbsp;<span class=\"tex2jax_process\">$2$</span> loses (andPlayer&nbsp;<span class=\"tex2jax_process\">$1$</span> wins).</p><p>Ned loves playing hangman, especially asPlayer&nbsp;<span class=\"tex2jax_process\">$2$</span>, but hefinds that he is not a very good letter guesser. To improve hischances, he decides to adopt a new strategy. For each wordselected by Player&nbsp;<span class=\"tex2jax_process\">$1$</span>, Ned chooses a random permutationof the letters of the alphabet, and then simply guesses lettersin that order until he either wins or loses. Given the word andNed’s permutation of the alphabet, determine the outcome of thegame.</p><h2>Input</h2><p>The input consists of two lines representing a single gameof Hangman. The first line contains the word to be guessed, anon-empty string of uppercase English alphabet letters(<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) ofmaximum length <span class=\"tex2jax_process\">$16$</span>. Thesecond line contains a permutation of the <span class=\"tex2jax_process\">$26$</span> letters of the English alphabet,also uppercase.</p><h2>Output</h2><p>If Ned wins the game by guessing letters in the order givenby the permutation (proceeding from left to right), output“<tt class=\"ttfamily\">WIN</tt>”. Otherwise, output “<tt class=\"ttfamily\">LOSE</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines representing a single gameof Hangman. The first line contains the word to be guessed, anon-empty string of uppercase English alphabet letters(<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) ofmaximum length <span class=\"tex2jax_process\">$16$</span>. Thesecond line contains a permutation of the <span class=\"tex2jax_process\">$26$</span> letters of the English alphabet,also uppercase.</p>",
+    "text": "The input consists of two lines representing a single game of Hangman. The first line contains the word to be guessed, a non-empty string of uppercase English alphabet letters (A–Z) of maximum length 16. The second line contains a permutation of the 26 letters of the English alphabet, also uppercase."
+  },
+  "OutputSection": {
+    "html": "<p>If Ned wins the game by guessing letters in the order givenby the permutation (proceeding from left to right), output“<tt class=\"ttfamily\">WIN</tt>”. Otherwise, output “<tt class=\"ttfamily\">LOSE</tt>”.</p>",
+    "text": "If Ned wins the game by guessing letters in the order given by the permutation (proceeding from left to right), output “WIN”. Otherwise, output “LOSE”."
+  },
+  "SampleIO": [
+    {
+      "input": "HANGMAN\nABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "output": "WIN"
+    },
+    {
+      "input": "BANANA\nABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "output": "LOSE"
+    },
+    {
+      "input": "RAINBOWS\nUSIANBVLOJRKWXZCTQGHPFMYDE",
+      "output": "WIN"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Liam Keliher"
+    ],
+    "source": "Mount Allison Programming Showdown (MAPS 2019)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "64",
+    "fullSolves": "3358",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

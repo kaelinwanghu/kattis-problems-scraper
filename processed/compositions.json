@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/compositions",
+  "ProblemTitle": "Compositions",
+  "ProblemSlug": "compositions",
+  "ProblemDescription": "A composition of an integer n is an ordered set of integers which sum to n. Two compositions with the same elements but in different orders are considered different (this distinguishes compositions from partitions). For example, all the compositions of the first few integers are: 1: {1} 2: {1+1, 2} 3: {1+1+1, 1+2, 2+1, 3} 4: {1+1+1+1, 1+1+2, 1+2+1, 1+3, 2+1+1, 2+2, 3+1, 4} Note that 1+2 and 2+1 each count as distinct compositions of 3. As you may have suspected, there are 2^{(n-1)} compositions of n. In this problem, we set conditions on the elements of the compositions of n. A composition misses a set S if no element of the composition is in the set S. For example, the compositions of the first few integers which miss the set of even integers are: 1: {1} 2: {1+1} 3: {1+1+1, 3} 4: {1+1+1+1, 1+3, 3+1} No odd integer can have a composition missing the set of odd integers and any composition of an even integer consisting of only even integers must be 2 times a composition of n/2. For this problem you will write a program to compute the number of compositions of an input integer n which miss the elements of the arithmetic sequence $\\{ m + i * k \\ | \\ i = 0,1,\\ldots \\} $. Input The first line of input contains a single decimal integer P, (1 \\le P \\le 60), which is the number of data sets that follow. Each data set should be processed identically and independently. Each data set consists of a single line of input. It contains the data set number, K, followed by the three space separated integers n, m and k with 1 \\le n \\le 30 and 0 \\le m < k < 30. Output For each data set there is one line of output. The single output line consists of the data set number, K, followed by a single space followed by the number of compositions of n which miss the specified sequence.",
+  "ProblemDescriptionHtml": "<p>A <i class=\"itshape\">composition</i> of an integer<span class=\"tex2jax_process\">$n$</span> is an ordered set ofintegers which sum to <span class=\"tex2jax_process\">$n$</span>.Two <i class=\"itshape\">compositions</i> with the same elementsbut in different orders are considered different (thisdistinguishes <i class=\"itshape\">compositions</i> frompartitions). For example, all the <i class=\"itshape\">compositions</i> of the first few integers are:</p><pre>1: {1}2: {1+1, 2}3: {1+1+1, 1+2, 2+1, 3}4: {1+1+1+1, 1+1+2, 1+2+1, 1+3, 2+1+1, 2+2, 3+1, 4}</pre><p>Note that <tt class=\"ttfamily\">1+2</tt> and <tt class=\"ttfamily\">2+1</tt> each count as distinct <i class=\"itshape\">compositions</i> of <tt class=\"ttfamily\">3</tt>. Asyou may have suspected, there are <span class=\"tex2jax_process\">$2^{(n-1)}$</span> <i class=\"itshape\">compositions</i> of <span class=\"tex2jax_process\">$n$</span>.</p><p>In this problem, we set conditions on the elements of the<i class=\"itshape\">compositions</i> of <span class=\"tex2jax_process\">$n$</span>. A <i class=\"itshape\">composition</i> misses a set <span class=\"tex2jax_process\">$S$</span> if no element of the <i class=\"itshape\">composition</i> is in the set <span class=\"tex2jax_process\">$S$</span>. For example, the <i class=\"itshape\">compositions</i> of the first few integers which missthe set of even integers are:</p><pre>1: {1}2: {1+1}3: {1+1+1, 3}4: {1+1+1+1, 1+3, 3+1}</pre><p>No odd integer can have a <i class=\"itshape\">composition</i>missing the set of odd integers and any <i class=\"itshape\">composition</i> of an even integer consisting of onlyeven integers must be <span class=\"tex2jax_process\">$2$</span>times a <i class=\"itshape\">composition</i> of <span class=\"tex2jax_process\">$n/2$</span>.</p><p>For this problem you will write a program to compute thenumber of <i class=\"itshape\">compositions</i> of an inputinteger <span class=\"tex2jax_process\">$n$</span> which miss theelements of the arithmetic sequence <span class=\"tex2jax_process\">$\\{ m + i \\cdot k \\ | \\ i = 0,1,\\ldots \\}$</span>.</p><h2>Input</h2><p>The first line of input contains a single decimal integer<span class=\"tex2jax_process\">$P$</span>, (<span class=\"tex2jax_process\">$1 \\le P \\le 60$</span>), which is the numberof data sets that follow. Each data set should be processedidentically and independently.</p><p>Each data set consists of a single line of input. Itcontains the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by the three spaceseparated integers <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$k$</span> with <span class=\"tex2jax_process\">$1 \\le n \\le 30$</span> and <span class=\"tex2jax_process\">$0 \\le m &lt; k &lt; 30$</span>.</p><h2>Output</h2><p>For each data set there is one line of output. The singleoutput line consists of the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by a single spacefollowed by the number of <i class=\"itshape\">compositions</i>of <span class=\"tex2jax_process\">$n$</span> which miss thespecified sequence.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single decimal integer<span class=\"tex2jax_process\">$P$</span>, (<span class=\"tex2jax_process\">$1 \\le P \\le 60$</span>), which is the numberof data sets that follow. Each data set should be processedidentically and independently.</p><p>Each data set consists of a single line of input. Itcontains the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by the three spaceseparated integers <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$k$</span> with <span class=\"tex2jax_process\">$1 \\le n \\le 30$</span> and <span class=\"tex2jax_process\">$0 \\le m &lt; k &lt; 30$</span>.</p>",
+    "text": "The first line of input contains a single decimal integer P, (1 \\le P \\le 60), which is the number of data sets that follow. Each data set should be processed identically and independently. Each data set consists of a single line of input. It contains the data set number, K, followed by the three space separated integers n, m and k with 1 \\le n \\le 30 and 0 \\le m < k < 30."
+  },
+  "OutputSection": {
+    "html": "<p>For each data set there is one line of output. The singleoutput line consists of the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by a single spacefollowed by the number of <i class=\"itshape\">compositions</i>of <span class=\"tex2jax_process\">$n$</span> which miss thespecified sequence.</p>",
+    "text": "For each data set there is one line of output. The single output line consists of the data set number, K, followed by a single space followed by the number of compositions of n which miss the specified sequence."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 10 0 2\n2 15 1 4\n3 28 3 7",
+      "output": "1 55\n2 235\n3 18848806"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "source": "2015 Greater New York Region ACM Regional Contest",
+    "fastest": "0.00",
+    "shortest": "101",
+    "fullSolves": "387",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "429"
+    ]
+  }
+}

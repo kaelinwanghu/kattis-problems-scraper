@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/absolutelysymmetric",
+  "ProblemTitle": "Absolutely Symmetric",
+  "ProblemSlug": "absolutelysymmetric",
+  "ProblemDescription": "SoCCat the Mathematician is a very curious cat. Currently, SoCCat is learning linear algebra! SoCCat deemed a matrix T of size n * n consisting of integers to be absolutely symmetric if and only if |T_{i,j}| = |T_{j,i}| for all $1 <= i, j <= n$. In other words, the absolute value of the entry in the i-th row and j-th column is equal to the absolute value of the entry in the j-th row and i-th column. Now, SoCCat has a matrix A of size n * n consisting of integers. SoCCat wants to decompose this matrix A into a sum of matrices $X_1 + X_2 + X_3 + \\ldots + X_ k, where all matrices X_ i$ consist of integers and are absolutely symmetric. Additionally, SoCCat wants to minimize the number k of matrices X_ i in the decomposition. If there are multiple possible decompositions, SoCCat will be satisfied by any of them. Of course, SoCCat will also want to find out if no such decomposition exists. Unfortunately, SoCCat is stumped by this problem. Can you help SoCCat? Input The first line of input contains one integer n denoting the size of the matrix A (1 <= n <= 50). The next n lines each contain n integers. The j-th integer in the i-th line denotes the value of A_{i,j}; that is, the entry in the i-th row and j-th column of the matrix A (-10^9 <= A_{i,j} <= 10^9). Output If no decomposition exists, print a single integer -1. Otherwise, the first line of output should contain one integer k, the minimum number of matrices X_ i in the decomposition. Then, if k <= 50, you should additionally output the k matrices X_1, X_2, \\dots , X_ k. For each matrix, you should output n lines, each containing n integers, denoting the entries of the matrix. The value of each entry should be an integer between -10^{18} and 10^{18}, inclusive.",
+  "ProblemDescriptionHtml": "<blockquote class=\"quote\">SoCCat the Mathematician is a very curious cat. Currently,SoCCat is learning linear algebra!</blockquote><p>SoCCat deemed a matrix <span class=\"tex2jax_process\">$T$</span> of size <span class=\"tex2jax_process\">$n \\times n$</span> consisting of integers tobe <i class=\"itshape\">absolutely symmetric</i> if and only if<span class=\"tex2jax_process\">$|T_{i,j}| = |T_{j,i}|$</span>for all <span class=\"tex2jax_process\">$1 \\leq i, j \\leqn$</span>. In other words, the absolute value of the entry inthe <span class=\"tex2jax_process\">$i$</span>-th row and<span class=\"tex2jax_process\">$j$</span>-th column is equal tothe absolute value of the entry in the <span class=\"tex2jax_process\">$j$</span>-th row and <span class=\"tex2jax_process\">$i$</span>-th column.</p><p>Now, SoCCat has a matrix <span class=\"tex2jax_process\">$A$</span> of size <span class=\"tex2jax_process\">$n \\times n$</span> consisting of integers.SoCCat wants to decompose this matrix <span class=\"tex2jax_process\">$A$</span> into a sum of matrices<span class=\"tex2jax_process\">$X_1 + X_2 + X_3 + \\ldots + X_k$</span>, where all matrices <span class=\"tex2jax_process\">$X_i$</span> consist of integers and are <i class=\"itshape\">absolutely symmetric</i>.</p><p>Additionally, SoCCat wants to minimize the number<span class=\"tex2jax_process\">$k$</span> of matrices<span class=\"tex2jax_process\">$X_ i$</span> in thedecomposition. If there are multiple possible decompositions,SoCCat will be satisfied by any of them. Of course, SoCCat willalso want to find out if no such decomposition exists.</p><p>Unfortunately, SoCCat is stumped by this problem. Can youhelp SoCCat?</p><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span> denoting the size of the matrix<span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 50$</span>). The next<span class=\"tex2jax_process\">$n$</span> lines each contain<span class=\"tex2jax_process\">$n$</span> integers. The<span class=\"tex2jax_process\">$j$</span>-th integer in the<span class=\"tex2jax_process\">$i$</span>-th line denotes thevalue of <span class=\"tex2jax_process\">$A_{i,j}$</span>; thatis, the entry in the <span class=\"tex2jax_process\">$i$</span>-th row and <span class=\"tex2jax_process\">$j$</span>-th column of the matrix<span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq A_{i,j} \\leq 10^9$</span>).</p><h2>Output</h2><p>If no decomposition exists, print a single integer<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, the first line of output should contain oneinteger <span class=\"tex2jax_process\">$k$</span>, the minimumnumber of matrices <span class=\"tex2jax_process\">$X_ i$</span>in the decomposition.</p><p>Then, if <span class=\"tex2jax_process\">$k \\leq 50$</span>,you should additionally output the <span class=\"tex2jax_process\">$k$</span> matrices <span class=\"tex2jax_process\">$X_1, X_2, \\dots , X_ k$</span>. For eachmatrix, you should output <span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> integers, denoting theentries of the matrix. The value of each entry should be aninteger between <span class=\"tex2jax_process\">$-10^{18}$</span>and <span class=\"tex2jax_process\">$10^{18}$</span>,inclusive.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$n$</span> denoting the size of the matrix<span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 50$</span>). The next<span class=\"tex2jax_process\">$n$</span> lines each contain<span class=\"tex2jax_process\">$n$</span> integers. The<span class=\"tex2jax_process\">$j$</span>-th integer in the<span class=\"tex2jax_process\">$i$</span>-th line denotes thevalue of <span class=\"tex2jax_process\">$A_{i,j}$</span>; thatis, the entry in the <span class=\"tex2jax_process\">$i$</span>-th row and <span class=\"tex2jax_process\">$j$</span>-th column of the matrix<span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$-10^9 \\leq A_{i,j} \\leq 10^9$</span>).</p>",
+    "text": "The first line of input contains one integer n denoting the size of the matrix A (1 <= n <= 50). The next n lines each contain n integers. The j-th integer in the i-th line denotes the value of A_{i,j}; that is, the entry in the i-th row and j-th column of the matrix A (-10^9 <= A_{i,j} <= 10^9)."
+  },
+  "OutputSection": {
+    "html": "<p>If no decomposition exists, print a single integer<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, the first line of output should contain oneinteger <span class=\"tex2jax_process\">$k$</span>, the minimumnumber of matrices <span class=\"tex2jax_process\">$X_ i$</span>in the decomposition.</p><p>Then, if <span class=\"tex2jax_process\">$k \\leq 50$</span>,you should additionally output the <span class=\"tex2jax_process\">$k$</span> matrices <span class=\"tex2jax_process\">$X_1, X_2, \\dots , X_ k$</span>. For eachmatrix, you should output <span class=\"tex2jax_process\">$n$</span> lines, each containing<span class=\"tex2jax_process\">$n$</span> integers, denoting theentries of the matrix. The value of each entry should be aninteger between <span class=\"tex2jax_process\">$-10^{18}$</span>and <span class=\"tex2jax_process\">$10^{18}$</span>,inclusive.</p>",
+    "text": "If no decomposition exists, print a single integer -1. Otherwise, the first line of output should contain one integer k, the minimum number of matrices X_ i in the decomposition. Then, if k <= 50, you should additionally output the k matrices X_1, X_2, \\dots , X_ k. For each matrix, you should output n lines, each containing n integers, denoting the entries of the matrix. The value of each entry should be an integer between -10^{18} and 10^{18}, inclusive."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n0 0 0\n0 0 0\n0 0 0",
+      "output": "1\n0 0 0\n0 0 0\n0 0 0"
+    },
+    {
+      "input": "2\n0 1\n0 0",
+      "output": "-1"
+    },
+    {
+      "input": "2\n1 3\n5 7",
+      "output": "2\n1 -1\n1 -1\n0 4\n4 8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "240",
+    "fullSolves": "215",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

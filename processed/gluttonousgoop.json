@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/gluttonousgoop",
+  "ProblemTitle": "Gluttonous Goop",
+  "ProblemSlug": "gluttonousgoop",
+  "ProblemDescription": "As a prominent researcher in the laboratorium for Breathtaking Agriculture through Petri dish Cultivation, you keep on looking for new organisms that might be the food of the future. Recently you have discovered a new fungus-type organism that seems to be nutritious and very efficient in converting energy from food to body mass. You have placed a small batch surrounded by food in a petri dish and watched it grow for a bit. However, now that the weekend has arrived, you would rather spend some time with your loved ones than stare at the contents of this petri dish all the time (even though it is a fun guy). You cannot leave without taking the necessary precautions. What if the fungus grows too large and starts eating away at the rest of the laboratory?! You model the situation as follows: you divide the plane into 1* 1-squares, and draw where the fungus currently is. You know that every time step, if the fungus occupies a square, it will expand to all eight neighbouring squares (and still occupy the initial square). You know how many time steps you will be gone for over the weekend, and now you want to know how many squares the fungus will occupy when you get back. Figure 1: Example of fungus growth: the fungus from sample 2 after 0, 1, 2 time steps. The middle image corresponds to the correct output for sample 2. N.B.: In the input, the fungus will be given on a finite grid, but it can (and will!) grow beyond these boundaries. The fungus is not so easily contained. Input First a line containing integers 1 <= r, c <= 20, and 0 <= k <= 10^6, denoting the number of rows and columns of the initial grid and the number of time steps. Then follow r lines of c characters, each character being either ‘.’ or ‘#’. A ‘#’ denotes that the fungus is occupying this square. The fungus need not be connected. Output Output the number of squares the fungus occupies after k time steps have passed.",
+  "ProblemDescriptionHtml": "<p>As a prominent researcher in the laboratorium forBreathtaking Agriculture through Petri dish Cultivation, youkeep on looking for new organisms that might be the food of thefuture. Recently you have discovered a new fungus-type organismthat seems to be nutritious and very efficient in convertingenergy from food to body mass. You have placed a small batchsurrounded by food in a petri dish and watched it grow for abit.</p><p>However, now that the weekend has arrived, you would ratherspend some time with your loved ones than stare at the contentsof this petri dish all the time (even though it is a<em>fun&nbsp;guy</em>). You cannot leave without taking thenecessary precautions. What if the fungus grows too large andstarts eating away at the rest of the laboratory?!</p><p>You model the situation as follows: you divide the planeinto <span class=\"tex2jax_process\">$1\\times 1$</span>-squares,and draw where the fungus currently is. You know that everytime step, if the fungus occupies a square, it will expand toall eight neighbouring squares (and still occupy the initialsquare). You know how many time steps you will be gone for overthe weekend, and now you want to know how many squares thefungus will occupy when you get back.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/gluttonousgoop/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.9\\textwidth ]{figure.pdf}\" style=\"width:90.00%\"></center><div class=\"caption\"><b>Figure 1</b>: Example of fungus growth: the fungus fromsample <span class=\"tex2jax_process\">$2$</span> after<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span> time steps. The middle imagecorresponds to the correct output for sample <span class=\"tex2jax_process\">$2$</span>.</div></div><p><b class=\"bfseries\">N.B.</b>: In the input, the fungus willbe given on a finite grid, but it can (and will!) grow beyondthese boundaries. The fungus is not so easily contained.</p><h2>Input</h2><ul class=\"itemize\"><li><p>First a line containing integers <span class=\"tex2jax_process\">$1 \\leq r, c \\leq 20$</span>, and<span class=\"tex2jax_process\">$0 \\leq k \\leq 10^6$</span>,denoting the number of rows and columns of the initial gridand the number of time steps.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$r$</span>lines of <span class=\"tex2jax_process\">$c$</span>characters, each character being either ‘<tt class=\"ttfamily\">.</tt>’ or ‘<tt class=\"ttfamily\">#</tt>’. A‘<tt class=\"ttfamily\">#</tt>’ denotes that the fungus isoccupying this square. The fungus need not beconnected.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Output the number of squares the fungus occupies after<span class=\"tex2jax_process\">$k$</span> time steps havepassed.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>First a line containing integers <span class=\"tex2jax_process\">$1 \\leq r, c \\leq 20$</span>, and<span class=\"tex2jax_process\">$0 \\leq k \\leq 10^6$</span>,denoting the number of rows and columns of the initial gridand the number of time steps.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$r$</span>lines of <span class=\"tex2jax_process\">$c$</span>characters, each character being either ‘<tt class=\"ttfamily\">.</tt>’ or ‘<tt class=\"ttfamily\">#</tt>’. A‘<tt class=\"ttfamily\">#</tt>’ denotes that the fungus isoccupying this square. The fungus need not beconnected.</p></li></ul>",
+    "text": "First a line containing integers 1 <= r, c <= 20, and 0 <= k <= 10^6, denoting the number of rows and columns of the initial grid and the number of time steps. Then follow r lines of c characters, each character being either ‘.’ or ‘#’. A ‘#’ denotes that the fungus is occupying this square. The fungus need not be connected."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Output the number of squares the fungus occupies after<span class=\"tex2jax_process\">$k$</span> time steps havepassed.</p></li></ul>",
+    "text": "Output the number of squares the fungus occupies after k time steps have passed."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5 3\n.....\n.###.\n.#.#.\n.###.\n.....",
+      "output": "81"
+    },
+    {
+      "input": "3 3 1\n#..\n.#.\n..#",
+      "output": "19"
+    },
+    {
+      "input": "4 6 3\n..##..\n.#..#.\n.#..#.\n..##..",
+      "output": "96"
+    },
+    {
+      "input": "1 1 1000000\n#",
+      "output": "4000004000001"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Mees de Vries"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "572",
+    "fullSolves": "80",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

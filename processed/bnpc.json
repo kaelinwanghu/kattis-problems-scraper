@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/bnpc",
+  "ProblemTitle": "BnPC",
+  "ProblemSlug": "bnpc",
+  "ProblemDescription": "CC BY-NC 2.5 by xkcd.com You are playing your favorite game, Basements and Pigeonlike Creatures, for the umpteenth time. You know the game pretty well, but you have never spent enough time on it to figure out the best strategy. That is, until now. The game consists of a certain sequence of events, such as battling a monster or saving a cat from a tree, and you need to complete all events to win. Attached to each event is an attribute, such as strength, and a threshold, some positive integer. If your attribute score matches or exceeds the threshold, you successfully complete the event! If not, it is unfortunately game over and your total score will be zero. If you complete all the events successfully, your score depends on how well you did during these events. If your attribute score matches the threshold of an event exactly, you get 0 points, barely scraping by that event. If you exceed the threshold, you get points equal to your attribute score that was used for that event. You are now at the final part of the game, but first you have some attribute points to spend to increase your attribute scores. You know what events will happen during the final part of the game, so all that is left is to figure out what attributes to increase. Input The input consists of: One line containing an integer n (1 <= n <= 10^5) and an integer k ($1 <= k <= 10^9$), the number of attributes and the number of attribute points you can still spend. n lines, each containing a distinct attribute name, and an integer s (0 <= s <= 10^9), the current score you have in that attribute. One line containing an integer l (1 <= l <= 10^5), the number of events. l lines each describing one event, containing the name of the attribute that is used, and an integer t (0 <= t <= 10^9), the threshold for this event. Attribute names consist of upper case English letters (A-Z), and have a length between 1 and 20 characters inclusive. Output Output the maximum score you can get from the events.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/bnpc/file/statement/en/img-0001.png\" alt=\"/problems/bnpc/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">CC BY-NC 2.5 by xkcd.com</div></div><p>You are playing your favorite game, Basements and PigeonlikeCreatures, for the umpteenth time. You know the game prettywell, but you have never spent enough time on it to figure outthe best strategy. That is, until now. The game consists of acertain sequence of events, such as battling a monster orsaving a cat from a tree, and you need to complete all eventsto win. Attached to each event is an attribute, such asstrength, and a threshold, some positive integer. If yourattribute score matches or exceeds the threshold, yousuccessfully complete the event! If not, it is unfortunatelygame over and your total score will be zero.</p><p>If you complete all the events successfully, your scoredepends on how well you did during these events. If yourattribute score matches the threshold of an event exactly, youget <span class=\"tex2jax_process\">$0$</span> points, barelyscraping by that event. If you exceed the threshold, you getpoints equal to your attribute score that was used for thatevent.</p><p>You are now at the final part of the game, but first youhave some attribute points to spend to increase your attributescores. You know what events will happen during the final partof the game, so all that is left is to figure out whatattributes to increase.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>) and aninteger <span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\leq k \\leq10^9$</span>), the number of attributes and the number ofattribute points you can still spend.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining a distinct attribute name, and an integer<span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$0 \\leq s \\leq 10^9$</span>), the currentscore you have in that attribute.</p></li><li><p>One line containing an integer <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1 \\leq l \\leq 10^5$</span>), the numberof events.</p></li><li><p><span class=\"tex2jax_process\">$l$</span> lines eachdescribing one event, containing the name of the attributethat is used, and an integer <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$0 \\leq t \\leq 10^9$</span>), thethreshold for this event.</p></li></ul><p>Attribute names consist of upper case English letters(<tt class=\"ttfamily\">A-Z</tt>), and have a length between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> characters inclusive.</p><h2>Output</h2><p>Output the maximum score you can get from the events.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>) and aninteger <span class=\"tex2jax_process\">$k$</span>(<span class=\"tex2jax_process\">$1 \\leq k \\leq10^9$</span>), the number of attributes and the number ofattribute points you can still spend.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining a distinct attribute name, and an integer<span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$0 \\leq s \\leq 10^9$</span>), the currentscore you have in that attribute.</p></li><li><p>One line containing an integer <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1 \\leq l \\leq 10^5$</span>), the numberof events.</p></li><li><p><span class=\"tex2jax_process\">$l$</span> lines eachdescribing one event, containing the name of the attributethat is used, and an integer <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$0 \\leq t \\leq 10^9$</span>), thethreshold for this event.</p></li></ul><p>Attribute names consist of upper case English letters(<tt class=\"ttfamily\">A-Z</tt>), and have a length between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$20$</span> characters inclusive.</p>",
+    "text": "The input consists of: One line containing an integer n (1 <= n <= 10^5) and an integer k ($1 <= k <= 10^9$), the number of attributes and the number of attribute points you can still spend. n lines, each containing a distinct attribute name, and an integer s (0 <= s <= 10^9), the current score you have in that attribute. One line containing an integer l (1 <= l <= 10^5), the number of events. l lines each describing one event, containing the name of the attribute that is used, and an integer t (0 <= t <= 10^9), the threshold for this event. Attribute names consist of upper case English letters (A-Z), and have a length between 1 and 20 characters inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum score you can get from the events.</p>",
+    "text": "Output the maximum score you can get from the events."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\nSTR 15\nCON 12\n2\nSTR 17\nCON 14",
+      "output": "0"
+    },
+    {
+      "input": "3 7\nJUMP 5\nRUN 7\nFLY 0\n4\nFLY 0\nJUMP 6\nRUN 10\nRUN 8",
+      "output": "31"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Harry Smit"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "623",
+    "fullSolves": "129",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

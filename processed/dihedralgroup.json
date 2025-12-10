@@ -1,0 +1,66 @@
+{
+  "URL": "https://open.kattis.com/problems/dihedralgroup",
+  "ProblemTitle": "Dihedral Group",
+  "ProblemSlug": "dihedralgroup",
+  "ProblemDescription": "In mathematics, the dihedral group D_ n is the group of symmetries of a regular n-gon. Rotations and reflections are elements of D_ n, and in fact all elements of the dihedral group can be expressed as a series of rotations and reflections. Elements of $D_ n act on the n$-gon by permuting its vertices. For example, consider a regular pentagon with vertices initially labeled 1, 3, 5, 4, 2 (clockwise, starting from the top): Applying the above three dihedral actions to the pentagon (a rotation, reflection, and then another rotation) produces the following relabelings of the pentagon’s vertices: $1, 3, 5, 4, 2 \\rightarrow 2, 1, 3, 5, 4 \\rightarrow 2, 4, 5, 3, 1 \\rightarrow 4, 5, 3, 1, 2.$ You are given an arbitrary clockwise labeling of the vertices of a regular n-gon using the integers 1 through n, and a second sequence to test. Determine whether it’s possible to apply some series of dihedral actions to the n-gon so that the test sequence appears as a contiguous clockwise sequence of vertex labels on the transformed polygon. Input The first line of input has two integers n and m, ($1 <= m <= n <= 5 * 10^{4}) where n$ is the number of vertices of the polygon and m is the length of the sequence to be tested. The next line contains n space-separated integers d (1 \\le d \\le n). This is the initial labeling of the polygon vertices. It is guaranteed that each integer from 1 to n appears exactly once. The next line contains m space-separated integers t (1 \\le t \\le n). This is the sequence to be tested. Output Output a single integer, which is 1 if the test sequence could appear as a contiguous sequence of vertex labels after applying some series of dihedral actions to the initial polygon, and 0 otherwise.",
+  "ProblemDescriptionHtml": "<p>In mathematics, the dihedral group <span class=\"tex2jax_process\">$D_ n$</span> is the group of symmetries of aregular <span class=\"tex2jax_process\">$n$</span>-gon. Rotationsand reflections are elements of <span class=\"tex2jax_process\">$D_ n$</span>, and in fact all elements ofthe dihedral group can be expressed as a series of rotationsand reflections. Elements of <span class=\"tex2jax_process\">$D_n$</span> <em>act</em> on the <span class=\"tex2jax_process\">$n$</span>-gon by permuting its vertices. Forexample, consider a regular pentagon with vertices initiallylabeled <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$2$</span> (clockwise, starting from thetop):</p><div class=\"figure\"><center><img src=\"/problems/dihedralgroup/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=\\textwidth ]{pentagon.png}\" style=\"width:\"></center></div><p>Applying the above three dihedral actions to the pentagon (arotation, reflection, and then another rotation) produces thefollowing relabelings of the pentagon’s vertices:</p><center><span class=\"tex2jax_process\">$1, 3, 5, 4, 2 \\rightarrow 2,1, 3, 5, 4 \\rightarrow 2, 4, 5, 3, 1 \\rightarrow 4, 5, 3, 1,2.$</span></center><p>You are given an arbitrary clockwise labeling of thevertices of a regular <span class=\"tex2jax_process\">$n$</span>-gon using the integers<span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span>, and a second sequence to test.Determine whether it’s possible to apply some series ofdihedral actions to the <span class=\"tex2jax_process\">$n$</span>-gon so that the test sequenceappears as a contiguous clockwise sequence of vertex labels onthe transformed polygon.</p><h2>Input</h2><p>The first line of input has two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, (<span class=\"tex2jax_process\">$1\\leq m \\leq n \\leq 5 \\cdot 10^{4}$</span>) where <span class=\"tex2jax_process\">$n$</span> is the number of vertices of thepolygon and <span class=\"tex2jax_process\">$m$</span> is thelength of the sequence to be tested.</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\le d \\le n$</span>). This is the initiallabeling of the polygon vertices. It is guaranteed that eachinteger from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span> appears exactlyonce.</p><p>The next line contains <span class=\"tex2jax_process\">$m$</span> space-separated integers<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le n$</span>). This is the sequenceto be tested.</p><h2>Output</h2><p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the test sequence could appearas a contiguous sequence of vertex labels after applying someseries of dihedral actions to the initial polygon, and<span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input has two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, (<span class=\"tex2jax_process\">$1\\leq m \\leq n \\leq 5 \\cdot 10^{4}$</span>) where <span class=\"tex2jax_process\">$n$</span> is the number of vertices of thepolygon and <span class=\"tex2jax_process\">$m$</span> is thelength of the sequence to be tested.</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1 \\le d \\le n$</span>). This is the initiallabeling of the polygon vertices. It is guaranteed that eachinteger from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span> appears exactlyonce.</p><p>The next line contains <span class=\"tex2jax_process\">$m$</span> space-separated integers<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le n$</span>). This is the sequenceto be tested.</p>",
+    "text": "The first line of input has two integers n and m, ($1 <= m <= n <= 5 * 10^{4}) where n$ is the number of vertices of the polygon and m is the length of the sequence to be tested. The next line contains n space-separated integers d (1 \\le d \\le n). This is the initial labeling of the polygon vertices. It is guaranteed that each integer from 1 to n appears exactly once. The next line contains m space-separated integers t (1 \\le t \\le n). This is the sequence to be tested."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is <span class=\"tex2jax_process\">$1$</span> if the test sequence could appearas a contiguous sequence of vertex labels after applying someseries of dihedral actions to the initial polygon, and<span class=\"tex2jax_process\">$0$</span> otherwise.</p>",
+    "text": "Output a single integer, which is 1 if the test sequence could appear as a contiguous sequence of vertex labels after applying some series of dihedral actions to the initial polygon, and 0 otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1 2 3\n1 3 2",
+      "output": "1"
+    },
+    {
+      "input": "3 1\n1 2 3\n1",
+      "output": "1"
+    },
+    {
+      "input": "4 2\n1 2 3 4\n1 3",
+      "output": "0"
+    },
+    {
+      "input": "4 4\n1 2 3 4\n2 3 4 1",
+      "output": "1"
+    },
+    {
+      "input": "4 4\n1 2 3 4\n3 2 1 4",
+      "output": "1"
+    },
+    {
+      "input": "5 3\n1 3 5 4 2\n2 1 3",
+      "output": "1"
+    },
+    {
+      "input": "5 4\n1 3 5 4 2\n2 1 5 3",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Yingying Wu"
+    ],
+    "source": "2024 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "60",
+    "fullSolves": "258",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

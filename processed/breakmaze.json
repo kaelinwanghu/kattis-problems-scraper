@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/breakmaze",
+  "ProblemTitle": "Breaking Maze",
+  "ProblemSlug": "breakmaze",
+  "ProblemDescription": "Christian starts at the top-left corner of a maze, and Grace starts at the bottom-right corner. The maze is represented as a 2D grid of size $N * M$, where each cell contains a non-negative cost: 0 represents an open space, and any positive number represents a wall or obstacle. Christian wants to move from the top-left cell (0, 0) to the bottom-right cell (N-1, M-1) using the minimum number of steps. However, the sum of the costs of all cells along the path (including the start and end cells) cannot exceed his total strength S. Christian can move up, down, left, or right to adjacent cells. A path is valid only if the cumulative cost along the path never exceeds S. Input The first line contains three integers N, M, and S (1 \\le N, M \\le 100, 0 \\le S \\le 10{,}000) — the dimensions of the maze and Christian’s total strength. Each of the next N lines contains M integers x (0 \\le x \\le 1000), representing the cost of each cell in the maze. Output Print a single integer — the length of the shortest path from (0, 0) to (N-1, M-1) whose cumulative cost does not exceed S. If no such path exists, print -1.",
+  "ProblemDescriptionHtml": "<p>Christian starts at the top-left corner of a maze, and Gracestarts at the bottom-right corner. The maze is represented as a2D grid of size <span class=\"tex2jax_process\">$N \\timesM$</span>, where each cell contains a non-negative cost:<span class=\"tex2jax_process\">$0$</span> represents an openspace, and any positive number represents a wall orobstacle.</p><p>Christian wants to move from the top-left cell <span class=\"tex2jax_process\">$(0, 0)$</span> to the bottom-right cell<span class=\"tex2jax_process\">$(N-1, M-1)$</span> using theminimum number of steps. However, the sum of the costs of allcells along the path (including the start and end cells) cannotexceed his total strength <span class=\"tex2jax_process\">$S$</span>.</p><p>Christian can move up, down, left, or right to adjacentcells. A path is valid only if the cumulative cost along thepath never exceeds <span class=\"tex2jax_process\">$S$</span>.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1 \\le N, M \\le 100$</span>, <span class=\"tex2jax_process\">$0 \\le S \\le 10{,}000$</span>) — thedimensions of the maze and Christian’s total strength.</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0 \\le x \\le 1000$</span>), representingthe cost of each cell in the maze.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Print a single integer — the length of the shortest pathfrom <span class=\"tex2jax_process\">$(0, 0)$</span> to<span class=\"tex2jax_process\">$(N-1, M-1)$</span> whosecumulative cost does not exceed <span class=\"tex2jax_process\">$S$</span>.</p></li><li><p>If no such path exists, print <span class=\"tex2jax_process\">$-1$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains three integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1 \\le N, M \\le 100$</span>, <span class=\"tex2jax_process\">$0 \\le S \\le 10{,}000$</span>) — thedimensions of the maze and Christian’s total strength.</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0 \\le x \\le 1000$</span>), representingthe cost of each cell in the maze.</p></li></ul>",
+    "text": "The first line contains three integers N, M, and S (1 \\le N, M \\le 100, 0 \\le S \\le 10{,}000) — the dimensions of the maze and Christian’s total strength. Each of the next N lines contains M integers x (0 \\le x \\le 1000), representing the cost of each cell in the maze."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Print a single integer — the length of the shortest pathfrom <span class=\"tex2jax_process\">$(0, 0)$</span> to<span class=\"tex2jax_process\">$(N-1, M-1)$</span> whosecumulative cost does not exceed <span class=\"tex2jax_process\">$S$</span>.</p></li><li><p>If no such path exists, print <span class=\"tex2jax_process\">$-1$</span>.</p></li></ul>",
+    "text": "Print a single integer — the length of the shortest path from (0, 0) to (N-1, M-1) whose cumulative cost does not exceed S. If no such path exists, print -1."
+  },
+  "SampleIO": [
+    {
+      "input": "10 10 11\n0 2 5 1 0 2 1 1 0 0\n0 0 3 1 0 2 1 1 0 0\n0 1 0 1 5 2 1 1 0 0\n0 6 0 1 5 0 6 1 0 0\n0 1 0 1 5 2 7 1 0 0\n9 0 0 1 0 5 1 0 0 0\n0 2 1 1 5 2 1 1 9 0\n0 2 1 1 0 2 1 1 9 0\n0 2 1 1 0 21 1 1 0 2\n0 2 1 1 0 2 1 1 5 0",
+      "output": "18"
+    },
+    {
+      "input": "5 5 63\n0 1 0 0 100\n9 0 0 0 100\n9 0 0 0 100\n9 100 100 9 0\n9 9 9 9 0",
+      "output": "8"
+    },
+    {
+      "input": "10 12 210\n1 1 1 1 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 150 1 1 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 1 1 1 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 1 1\n50 50 50 50 50 50 50 50 50 50 50 1\n50 50 50 50 50 50 50 50 50 50 50 1",
+      "output": "26"
+    },
+    {
+      "input": "10 12 27\n1 1 1 1 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 150 1 1 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 1 1 1 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 1 1\n50 50 50 50 50 50 50 50 50 50 50 1\n50 50 50 50 50 50 50 50 50 50 50 1",
+      "output": "26"
+    },
+    {
+      "input": "10 12 26\n1 1 1 1 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 50 1 1 1 50 50\n50 50 50 50 1 150 150 1 1 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 150 50 1 250 1 50 50\n50 50 50 50 1 1 1 1 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 50 50\n50 50 50 50 50 50 50 250 250 1 1 1\n50 50 50 50 50 50 50 50 50 50 50 1\n50 50 50 50 50 50 50 50 50 50 50 1",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Christian Yongwhan Lim"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "507",
+    "fullSolves": "62",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

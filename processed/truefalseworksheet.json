@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/truefalseworksheet",
+  "ProblemTitle": "True/False Worksheet",
+  "ProblemSlug": "truefalseworksheet",
+  "ProblemDescription": "Photo by Pixabay Bob is completing a true/false worksheet, consisting of a list of n problems where each answer is either “true” or “false”. The problems are numbered from 1 to n. They are too hard for Bob, so the TA, Alice, has given Bob m hints. For each hint i, Alice gives Bob an (inclusive) range of questions $[l_ i, r_ i]$, and tells him either “all answers in the range are the same” (in other words, either all are “true”, or all are “false”); or “not all of the answers in the range are the same.” Help Bob count how many different answer sequences satisfy the given hints. Since this number may be huge, print the answer modulo 10^9+7. Input The first line of the input contains two space-separated integers n and m $(1 \\le n \\le 5\\, 000, 1 \\le m \\le 1\\, 000\\, 000)$, the number of problems and number of hints, respectively. The next m lines each encode a hint, and contain two space-separated integers l_ i and r_ i (1<= l_ i <= r_ i<= n) followed by either the word same, if all answers in the range are the same, or different, if all answers in the range are not the same (i.e., at least one answer is “true” and at least one other answer is “false”). Output Print the number of different answer sequences satisfying all the hints, modulo 10^9+7. Sample Explanation In the first sample, the four possible sequences consistent with the hints are 00000, 10000, 01111, and 11111 where 0 stands for a “false” answer and 1 stands for a “true” answer. In the second sample, the third hint conflicts with the first two hints, so no answer sequence exists consistent with all hints.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/truefalseworksheet/file/statement/en/img-0001.png\" alt=\"/problems/truefalseworksheet/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://pixabay.com/illustrations/checklist-clipboard-questionnaire-1622517/\">Pixabay</a></div></div><p>Bob is completing a true/false worksheet, consisting of alist of <span class=\"tex2jax_process\">$n$</span> problems whereeach answer is either “true” or “false”. The problems arenumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. They are too hard forBob, so the TA, Alice, has given Bob <span class=\"tex2jax_process\">$m$</span> hints. For each hint <span class=\"tex2jax_process\">$i$</span>, Alice gives Bob an (inclusive)range of questions <span class=\"tex2jax_process\">$[l_ i, r_i]$</span>, and tells him either “all answers in the range arethe same” (in other words, either all are “true”, or all are“false”); or “not all of the answers in the range are thesame.” Help Bob count how many different answer sequencessatisfy the given hints. Since this number may be huge, printthe answer modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><h2>Input</h2><p>The first line of the input contains two space-separatedintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(1 \\le n \\le 5\\, 000, 1 \\le m \\le 1\\, 000\\,000)$</span>, the number of problems and number of hints,respectively. The next <span class=\"tex2jax_process\">$m$</span>lines each encode a hint, and contain two space-separatedintegers <span class=\"tex2jax_process\">$l_ i$</span> and<span class=\"tex2jax_process\">$r_ i$</span> <span class=\"tex2jax_process\">$(1\\leq l_ i \\leq r_ i\\leq n)$</span>followed by either the word <tt class=\"ttfamily\">same</tt>, ifall answers in the range are the same, or <tt class=\"ttfamily\">different</tt>, if all answers in the range are notthe same (i.e., at least one answer is “true” and at least oneother answer is “false”).</p><h2>Output</h2><p>Print the number of different answer sequences satisfyingall the hints, modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><h2>Sample Explanation</h2><p>In the first sample, the four possible sequences consistentwith the hints are <tt class=\"ttfamily\">00000</tt>, <tt class=\"ttfamily\">10000</tt>, <tt class=\"ttfamily\">01111</tt>, and<tt class=\"ttfamily\">11111</tt> where <tt class=\"ttfamily\">0</tt> stands for a “false” answer and <tt class=\"ttfamily\">1</tt> stands for a “true” answer. In the secondsample, the third hint conflicts with the first two hints, sono answer sequence exists consistent with all hints.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two space-separatedintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(1 \\le n \\le 5\\, 000, 1 \\le m \\le 1\\, 000\\,000)$</span>, the number of problems and number of hints,respectively. The next <span class=\"tex2jax_process\">$m$</span>lines each encode a hint, and contain two space-separatedintegers <span class=\"tex2jax_process\">$l_ i$</span> and<span class=\"tex2jax_process\">$r_ i$</span> <span class=\"tex2jax_process\">$(1\\leq l_ i \\leq r_ i\\leq n)$</span>followed by either the word <tt class=\"ttfamily\">same</tt>, ifall answers in the range are the same, or <tt class=\"ttfamily\">different</tt>, if all answers in the range are notthe same (i.e., at least one answer is “true” and at least oneother answer is “false”).</p>",
+    "text": "The first line of the input contains two space-separated integers n and m $(1 \\le n \\le 5\\, 000, 1 \\le m \\le 1\\, 000\\, 000)$, the number of problems and number of hints, respectively. The next m lines each encode a hint, and contain two space-separated integers l_ i and r_ i (1<= l_ i <= r_ i<= n) followed by either the word same, if all answers in the range are the same, or different, if all answers in the range are not the same (i.e., at least one answer is “true” and at least one other answer is “false”)."
+  },
+  "OutputSection": {
+    "html": "<p>Print the number of different answer sequences satisfyingall the hints, modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p><h2>Sample Explanation</h2><p>In the first sample, the four possible sequences consistentwith the hints are <tt class=\"ttfamily\">00000</tt>, <tt class=\"ttfamily\">10000</tt>, <tt class=\"ttfamily\">01111</tt>, and<tt class=\"ttfamily\">11111</tt> where <tt class=\"ttfamily\">0</tt> stands for a “false” answer and <tt class=\"ttfamily\">1</tt> stands for a “true” answer. In the secondsample, the third hint conflicts with the first two hints, sono answer sequence exists consistent with all hints.</p>",
+    "text": "Print the number of different answer sequences satisfying all the hints, modulo 10^9+7. Sample Explanation In the first sample, the four possible sequences consistent with the hints are 00000, 10000, 01111, and 11111 where 0 stands for a “false” answer and 1 stands for a “true” answer. In the second sample, the third hint conflicts with the first two hints, so no answer sequence exists consistent with all hints."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2\n2 4 same\n3 5 same",
+      "output": "4"
+    },
+    {
+      "input": "5 3\n1 3 same\n2 5 same\n1 5 different",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jingbo Shang",
+      "Wenda Qiu"
+    ],
+    "source": "2019 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "531",
+    "fullSolves": "65",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

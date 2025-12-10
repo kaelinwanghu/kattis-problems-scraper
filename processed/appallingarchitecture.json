@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/appallingarchitecture",
+  "ProblemTitle": "Appalling Architecture",
+  "ProblemSlug": "appallingarchitecture",
+  "ProblemDescription": "Photo from Carlos ZGZ. You have recently been hired as an architect for the BAPC (Bureau of Architecture and Promising Constructions), responsible for top-quality buildings such as the Tower of Pisa. However, in the past couple of weeks, some of the structures that the BAPC have made have collapsed! It is up to you to figure out whether any other structures are in danger. After some research it seems like the x-coordinate of the centers of gravity of some of the structures are off: if the center of gravity is too much to the left or to the right, the structure will fall over. Hence, you decide to check all the blueprints and see whether the structures are stable or not. Given is a grid of up to size 100 by 100, using characters in .#/\\_|-. The \\texttt{.} characters denote empty space, while each other character represents a completely filled 1* 1 box (any difference in symbols used is due to the artistic freedom of the other architects), whose center of mass is at the center of the box. Every structure forms a single connected component that touches the ground, i.e. the bottom layer of the grid. The structure falls to the left if the x-coordinate of the center of gravity is less than the x-coordinate of the leftmost point of the structure that touches the ground, and it falls to the right if the x-coordinate of the center of gravity is larger than the x-coordinate of the rightmost point of the structure that touches the ground. It is guaranteed that the center of gravity is never exactly above the leftmost or rightmost point where the building touches the ground. Given a blueprint, is the structure balanced, does it fall to the left, or does it fall to the right? Input The first line has $1<= h <= 100 and 1<= w<= 100$, the height and width of the grid. Then follow h lines with w characters each. Each character is either ., indicating empty space, or one of #/\\_|-, indicating a filled 1* 1 box . Output Print a single line containing left, balanced, or right.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/appallingarchitecture/file/statement/en/img-0001.jpg\" alt=\"/problems/appallingarchitecture/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo from <a href=\"https://www.flickr.com/photos/carloszgz/25296555875/\">CarlosZGZ</a>.</div></div><p>You have recently been hired as an architect for the BAPC(Bureau of Architecture and Promising Constructions),responsible for top-quality buildings such as the Tower ofPisa. However, in the past couple of weeks, some of thestructures that the BAPC have made have collapsed! It is up toyou to figure out whether any other structures are indanger.</p><p>After some research it seems like the <span class=\"tex2jax_process\">$x$</span>-coordinate of the centers ofgravity of some of the structures are off: if the center ofgravity is too much to the left or to the right, the structurewill fall over. Hence, you decide to check all the blueprintsand see whether the structures are stable or not.</p><p>Given is a grid of up to size <span class=\"tex2jax_process\">$100$</span> by <span class=\"tex2jax_process\">$100$</span>, using characters in <tt class=\"ttfamily\">.#/\\_|-</tt>. The <span class=\"tex2jax_process\">$\\texttt{.}$</span> characters denote emptyspace, while each other character represents a completelyfilled <span class=\"tex2jax_process\">$1\\times 1$</span> box(any difference in symbols used is due to the artistic freedomof the other architects), whose center of mass is at the centerof the box.</p><p>Every structure forms a single connected component thattouches the ground, i.e. the bottom layer of the grid.</p><p>The structure falls to the left if the <span class=\"tex2jax_process\">$x$</span>-coordinate of the center ofgravity is less than the <span class=\"tex2jax_process\">$x$</span>-coordinate of the leftmost pointof the structure that touches the ground, and it falls to theright if the <span class=\"tex2jax_process\">$x$</span>-coordinate of the center ofgravity is larger than the <span class=\"tex2jax_process\">$x$</span>-coordinate of the rightmost pointof the structure that touches the ground. It is guaranteed thatthe center of gravity is never exactly above the leftmost orrightmost point where the building touches the ground.</p><p>Given a blueprint, is the structure balanced, does it fallto the left, or does it fall to the right?</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line has <span class=\"tex2jax_process\">$1\\leqh \\leq 100$</span> and <span class=\"tex2jax_process\">$1\\leqw\\leq 100$</span>, the height and width of the grid.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$h$</span>lines with <span class=\"tex2jax_process\">$w$</span>characters each. Each character is either <tt class=\"ttfamily\">.</tt>, indicating empty space, or one of<tt class=\"ttfamily\">#/\\_|-</tt>, indicating a filled<span class=\"tex2jax_process\">$1\\times 1$</span> box .</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Print a single line containing <tt class=\"ttfamily\">left</tt>, <tt class=\"ttfamily\">balanced</tt>,or <tt class=\"ttfamily\">right</tt>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line has <span class=\"tex2jax_process\">$1\\leqh \\leq 100$</span> and <span class=\"tex2jax_process\">$1\\leqw\\leq 100$</span>, the height and width of the grid.</p></li><li><p>Then follow <span class=\"tex2jax_process\">$h$</span>lines with <span class=\"tex2jax_process\">$w$</span>characters each. Each character is either <tt class=\"ttfamily\">.</tt>, indicating empty space, or one of<tt class=\"ttfamily\">#/\\_|-</tt>, indicating a filled<span class=\"tex2jax_process\">$1\\times 1$</span> box .</p></li></ul>",
+    "text": "The first line has $1<= h <= 100 and 1<= w<= 100$, the height and width of the grid. Then follow h lines with w characters each. Each character is either ., indicating empty space, or one of #/\\_|-, indicating a filled 1* 1 box ."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Print a single line containing <tt class=\"ttfamily\">left</tt>, <tt class=\"ttfamily\">balanced</tt>,or <tt class=\"ttfamily\">right</tt>.</p></li></ul>",
+    "text": "Print a single line containing left, balanced, or right."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n/-\\\n|.|\n#.#",
+      "output": "balanced"
+    },
+    {
+      "input": "3 3\n...\n___\n..|",
+      "output": "left"
+    },
+    {
+      "input": "3 3\n./\\\n.\\/\n.|.",
+      "output": "balanced"
+    },
+    {
+      "input": "20 19\n...................\n.........-____---..\n........._/\\\\////-.\n.......--//#\\#\\/_..\n......._/\\///////_.\n......-/#######\\/-.\n......////\\/#\\#/_..\n....../\\#\\#/////_..\n....._/#####\\#\\/...\n....._/\\////////-..\n...../########/-...\n...._///\\/#\\#\\/....\n...._/#/#/\\/\\/_....\n..._/\\#######/-....\n..._/\\////////-....\n.../\\#\\#\\#\\#/-.....\n.._///\\\\\\\\#\\/-.....\n.._//////////-.....\n..////##////-......\n.-____##____.......",
+      "output": "balanced"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Abe Wits"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "175",
+    "fullSolves": "290",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

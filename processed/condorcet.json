@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/condorcet",
+  "ProblemTitle": "Condorcet",
+  "ProblemSlug": "condorcet",
+  "ProblemDescription": "Consider an election where there are some candidates, one winner, and each voter has a complete ranked preference of the candidates. One possible method of determining the winner is to examine each pair of candidates and see which would win in a head-to-head matchup (i.e., which candidate has more voters that rank them higher than their opponent) and then see if there is a single candidate that wins all their head-to-head matchups. This is called the Condorcet Method. For simplicity, let ABC denote a vote that prefers A over B, and B over C. As an example, imagine that there are three votes: ABC, BAC, and CAB. Then A wins in a head-to-head matchup against B 2:1, and A also wins against C 2:1, so we could declare A the winner overall. Note that a winner does not always exist; for example, imagine that the three votes were ABC, BCA, and CAB instead. Then A wins against B 2:1, B wins against C 2:1, and C wins against A 2:1. There is no single candidate that wins all their head-to-head matchups. You are given the candidates and a set of votes. What is the minimum number of additional voters you would need to add (whose preferences you can individually control) in order to ensure that no overall winner exists? Assume that ties are broken by some tiebreaker you do not control and cannot predict. Therefore, you need to have every candidate lose a head-to-head matchup with some other candidate. Input The first line of input contains two integers, n ($3 \\le n \\le 5) and m (1 \\le m \\le n!), where n$ is the number of candidates, and m is the number of vote tally lines. The candidates are represented by the first n upper-case letters of the alphabet. Each of the next m lines contains a string s and an integer k ($1 \\le k \\le 10^6$). These are the vote tallies, which each consist of a string s defining the vote, and an integer count k indicating how many votes of type s are represented by that tally line. The string s describing a vote contains the first n upper-case letters, each exactly once, in some order. The votes in the vote tally lines are unique. Output Output a single integer, which is the minimum number of additional voters needed to ensure that no overall winner exists.",
+  "ProblemDescriptionHtml": "<p>Consider an election where there are some candidates, onewinner, and each voter has a complete ranked preference of thecandidates. One possible method of determining the winner is toexamine each pair of candidates and see which would win in ahead-to-head matchup (<em>i.e.</em>, which candidate has morevoters that rank them higher than their opponent) and then seeif there is a single candidate that wins all their head-to-headmatchups. This is called the <em>Condorcet Method</em>.</p><p>For simplicity, let <tt class=\"ttfamily\">ABC</tt> denote avote that prefers A over B, and B over C. As an example,imagine that there are three votes: <tt class=\"ttfamily\">ABC</tt>, <tt class=\"ttfamily\">BAC</tt>, and<tt class=\"ttfamily\">CAB</tt>. Then A wins in a head-to-headmatchup against B 2:1, and A also wins against C 2:1, so wecould declare A the winner overall.</p><p>Note that a winner does not always exist; for example,imagine that the three votes were <tt class=\"ttfamily\">ABC</tt>, <tt class=\"ttfamily\">BCA</tt>, and<tt class=\"ttfamily\">CAB</tt> instead. Then A wins against B2:1, B wins against C 2:1, and C wins against A 2:1. There isno single candidate that wins all their head-to-headmatchups.</p><p>You are given the candidates and a set of votes. What is theminimum number of additional voters you would need to add(whose preferences you can individually control) in order toensure that no overall winner exists? Assume that ties arebroken by some tiebreaker you do not control and cannotpredict. Therefore, you need to have every candidate lose ahead-to-head matchup with some other candidate.</p><h2>Input</h2><p>The first line of input contains two integers, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 5$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le n!$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of candidates, and<span class=\"tex2jax_process\">$m$</span> is the number of votetally lines. The candidates are represented by the first<span class=\"tex2jax_process\">$n$</span> upper-case letters ofthe alphabet.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a string <span class=\"tex2jax_process\">$s$</span> and an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 10^6$</span>). These are the vote tallies, which eachconsist of a string <span class=\"tex2jax_process\">$s$</span>defining the vote, and an integer count <span class=\"tex2jax_process\">$k$</span> indicating how many votes of type<span class=\"tex2jax_process\">$s$</span> are represented bythat tally line. The string <span class=\"tex2jax_process\">$s$</span> describing a vote contains thefirst <span class=\"tex2jax_process\">$n$</span> upper-caseletters, each exactly once, in some order. The votes in thevote tally lines are unique.</p><h2>Output</h2><p>Output a single integer, which is the minimum number ofadditional voters needed to ensure that no overall winnerexists.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers, <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 5$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le n!$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of candidates, and<span class=\"tex2jax_process\">$m$</span> is the number of votetally lines. The candidates are represented by the first<span class=\"tex2jax_process\">$n$</span> upper-case letters ofthe alphabet.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a string <span class=\"tex2jax_process\">$s$</span> and an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 10^6$</span>). These are the vote tallies, which eachconsist of a string <span class=\"tex2jax_process\">$s$</span>defining the vote, and an integer count <span class=\"tex2jax_process\">$k$</span> indicating how many votes of type<span class=\"tex2jax_process\">$s$</span> are represented bythat tally line. The string <span class=\"tex2jax_process\">$s$</span> describing a vote contains thefirst <span class=\"tex2jax_process\">$n$</span> upper-caseletters, each exactly once, in some order. The votes in thevote tally lines are unique.</p>",
+    "text": "The first line of input contains two integers, n ($3 \\le n \\le 5) and m (1 \\le m \\le n!), where n$ is the number of candidates, and m is the number of vote tally lines. The candidates are represented by the first n upper-case letters of the alphabet. Each of the next m lines contains a string s and an integer k ($1 \\le k \\le 10^6$). These are the vote tallies, which each consist of a string s defining the vote, and an integer count k indicating how many votes of type s are represented by that tally line. The string s describing a vote contains the first n upper-case letters, each exactly once, in some order. The votes in the vote tally lines are unique."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum number ofadditional voters needed to ensure that no overall winnerexists.</p>",
+    "text": "Output a single integer, which is the minimum number of additional voters needed to ensure that no overall winner exists."
+  },
+  "SampleIO": [
+    {
+      "input": "3 6\nABC 1\nACB 2\nBAC 3\nBCA 4\nCAB 5\nCBA 6",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "source": "2020 ICPC North America Regionals (March 6 2021)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "708",
+    "fullSolves": "25",
+    "ratio": "45%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "56"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/batterup",
+  "ProblemTitle": "Batter Up",
+  "ProblemSlug": "batterup",
+  "ProblemDescription": "While the Chicago Cubs were ecstatic with their 2016 World Series championship, they were eliminated from the playoffs in 2017. Looking ahead to 2018 they are beginning to embrace the more data-driven analysis of player’s values known as Sabermetrics. For example, a player’s batting average is calculated by dividing the total number of base hits by the total number of official at-bats. One limitation of using the batting average to evaluate players is that it treats all hits equally, rather than taking into account doubles, triples or home runs. For this reason, analysts often prefer to consider what is known as the slugging percentage, which distinguishes between different hit outcomes. To calculate the slugging percentage, the total number of bases of all hits is divided by the total numbers of time at bat, that did not result in walks, or at-bats. More specifically, an at-bat can earn 0, 1, 2, 3 or 4 bases (these are referred to as official at-bats). Furthermore, some at-bats, such as those that result in a base-on-balls (i.e., a “walk”) are not considered in either the player’s batting average or slugging percentage. For example, if a player hits a triple (3 bases), strikes out (0 bases), and hits a double (2 bases), their slugging percentage would be \\frac{3+0+2}{3} \\approx 1.6667. If a player hits a single (1 base), walks, and hits a home run (4 bases), the slugging level would be $\\frac{1 + 4}{2}=2.5$. Notice that in this case, the denominator is two, not three, because the walk does not count towards the slugging percentage. Input The input is composed of two lines. The first line contains a single positive integer n ($1 \\le n \\le 100$) that specifies the number of at-bats. The second line contains n integers, separated by spaces, each describing one of those at-bats. Strike-outs, singles, doubles, triples, and home runs are represented as 0, 1, 2, 3, 4, respectively. Walks are represented as -1. You may assume that there will always be at least one official at-bat (i.e., at least one at-bat will not be a walk). Output Display the player’s slugging percentage as a real number, accurate to within an absolute or relative error of 10^{-3}. We recommend that you do not round the value that you calculate.",
+  "ProblemDescriptionHtml": "<p>While the Chicago Cubs were ecstatic with their 2016 WorldSeries championship, they were eliminated from the playoffs in2017. Looking ahead to 2018 they are beginning to embrace themore data-driven analysis of player’s values known asSabermetrics.</p><p>For example, a player’s batting average is calculated bydividing the total number of base hits by the total number ofofficial at-bats. One limitation of using the batting averageto evaluate players is that it treats all hits equally, ratherthan taking into account doubles, triples or home runs. Forthis reason, analysts often prefer to consider what is known asthe <em>slugging percentage</em>, which distinguishes betweendifferent hit outcomes. To calculate the slugging percentage,the total number of <em>bases</em> of all hits is divided bythe total numbers of time at bat, that did not result in walks,or <em>at-bats</em>.</p><p>More specifically, an at-bat can earn <span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span> or <span class=\"tex2jax_process\">$4$</span> bases (these are referred to as<em>official</em> at-bats). Furthermore, some at-bats, such asthose that result in a base-on-balls (i.e., a “walk”) are notconsidered in either the player’s batting average or sluggingpercentage.</p><p>For example, if a player hits a triple (<span class=\"tex2jax_process\">$3$</span>&nbsp;bases), strikes out(<span class=\"tex2jax_process\">$0$</span>&nbsp;bases), and hitsa double (<span class=\"tex2jax_process\">$2$</span>&nbsp;bases),their slugging percentage would be <span class=\"tex2jax_process\">$\\frac{3+0+2}{3} \\approx 1.6667$</span>. If aplayer hits a single (<span class=\"tex2jax_process\">$1$</span>&nbsp;base), walks, and hits a homerun (<span class=\"tex2jax_process\">$4$</span>&nbsp;bases), theslugging level would be <span class=\"tex2jax_process\">$\\frac{1+ 4}{2}=2.5$</span>. Notice that in this case, the denominatoris two, not three, because the walk does not count towards theslugging percentage.</p><h2>Input</h2><p>The input is composed of two lines. The first line containsa single positive integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 100$</span>) that specifies the number of at-bats.The second line contains <span class=\"tex2jax_process\">$n$</span> integers, separated by spaces,each describing one of those at-bats. Strike-outs, singles,doubles, triples, and home runs are represented as <tt class=\"ttfamily\">0</tt>, <tt class=\"ttfamily\">1</tt>, <tt class=\"ttfamily\">2</tt>, <tt class=\"ttfamily\">3</tt>, <tt class=\"ttfamily\">4</tt>, respectively. Walks are represented as<tt class=\"ttfamily\">-1</tt>. You may assume that there willalways be at least one official at-bat (i.e., at least oneat-bat will <em>not</em> be a walk).</p><h2>Output</h2><p>Display the player’s slugging percentage as a real number,accurate to within an absolute or relative error of<span class=\"tex2jax_process\">$10^{-3}$</span>. We recommendthat you do <em>not</em> round the value that youcalculate.</p>",
+  "InputSection": {
+    "html": "<p>The input is composed of two lines. The first line containsa single positive integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 100$</span>) that specifies the number of at-bats.The second line contains <span class=\"tex2jax_process\">$n$</span> integers, separated by spaces,each describing one of those at-bats. Strike-outs, singles,doubles, triples, and home runs are represented as <tt class=\"ttfamily\">0</tt>, <tt class=\"ttfamily\">1</tt>, <tt class=\"ttfamily\">2</tt>, <tt class=\"ttfamily\">3</tt>, <tt class=\"ttfamily\">4</tt>, respectively. Walks are represented as<tt class=\"ttfamily\">-1</tt>. You may assume that there willalways be at least one official at-bat (i.e., at least oneat-bat will <em>not</em> be a walk).</p>",
+    "text": "The input is composed of two lines. The first line contains a single positive integer n ($1 \\le n \\le 100$) that specifies the number of at-bats. The second line contains n integers, separated by spaces, each describing one of those at-bats. Strike-outs, singles, doubles, triples, and home runs are represented as 0, 1, 2, 3, 4, respectively. Walks are represented as -1. You may assume that there will always be at least one official at-bat (i.e., at least one at-bat will not be a walk)."
+  },
+  "OutputSection": {
+    "html": "<p>Display the player’s slugging percentage as a real number,accurate to within an absolute or relative error of<span class=\"tex2jax_process\">$10^{-3}$</span>. We recommendthat you do <em>not</em> round the value that youcalculate.</p>",
+    "text": "Display the player’s slugging percentage as a real number, accurate to within an absolute or relative error of 10^{-3}. We recommend that you do not round the value that you calculate."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n3 0 2",
+      "output": "1.6666666666666667"
+    },
+    {
+      "input": "3\n1 -1 4",
+      "output": "2.5"
+    },
+    {
+      "input": "11\n-1 -1 -1 -1 0 0 0 0 0 0 1",
+      "output": "0.14285714285714285"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.3",
+    "difficultyLabel": "Easy",
+    "source": "University of Chicago - Department of Computer Science",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "37",
+    "fullSolves": "10702",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "11094"
+    ]
+  }
+}

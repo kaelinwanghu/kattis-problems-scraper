@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/jointexcavation",
+  "ProblemTitle": "Joint Excavation",
+  "ProblemSlug": "jointexcavation",
+  "ProblemDescription": "Mole by Ahmad Kanbar, Unsplash The mole family recently decided to dig a new tunnel network. The layout, which has already been decided, consists of chambers and bidirectional tunnels connecting them, forming a connected graph. Mother mole wants to use the opportunity to teach her two mole kids how to dig a tunnel network. As an initial quick demonstration, mother mole is going to start by digging out a few of the chambers and tunnels, in the form of a non-self-intersecting path in the planned tunnel network. She will then divide the remaining chambers between the two mole kids, making sure that each mole kid has to dig out the same number of chambers, or else one of the mole kids will become sad. (The tunnels are much easier to dig out, and thus of no concern.) The kids may work on their assigned chambers in any order they like. Since the mole kids do not have much experience with digging tunnel networks, mother mole realises one issue with her plan: if there is a tunnel between a pair of chambers that are assigned to different mole kids, there is a risk of an accident during the excavation of that tunnel if the other mole kid happens to be digging in the connecting chamber at the same time. Help mother mole decide which path to use for her initial demonstration, and how to divide the remaining chambers evenly, so that no tunnel connects a pair of chambers assigned to different mole kids. The initial path must consist of at least one chamber and must not visit a chamber more than once. Input The input consists of: One line with two integers c and t (1 <= c <= 2 * 10^5, $0 <= t <= 2 * 10^5$), the number of chambers and tunnels in the planned tunnel network. t lines, each containing two integers a and b (1 <= a,b <= c, a != b), describing a bidirectional tunnel between chambers a and b. The chambers are numbered from 1 to c. There is at most one tunnel between any pair of chambers, and there exists a path in the network between any pair of chambers. Output First output two integers p and s, the number of chambers on the path in mother mole’s initial demonstration and the number of chambers each mole kid has to dig out. Then output a line containing the p chambers in mother mole’s initial path, in the order that she digs them out. Then output two more lines, each containing the s chambers that the respective mole kid has to dig out, in any order. The input is chosen such that there exists at least one valid solution. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:38.00%\" class=\"illustration\"><img src=\"/problems/jointexcavation/file/statement/en/img-0001.jpg\" alt=\"/problems/jointexcavation/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://unsplash.com/photos/cLXoMUtGi0k\">Mole</a>by Ahmad Kanbar, Unsplash</div></div>The mole family recently decided to dig a new tunnelnetwork. The layout, which has already been decided, consistsof chambers and bidirectional tunnels connecting them, forminga connected graph. Mother mole wants to use the opportunity toteach her two mole kids how to dig a tunnel network.<p>As an initial quick demonstration, mother mole is going tostart by digging out a few of the chambers and tunnels, in theform of a non-self-intersecting path in the planned tunnelnetwork. She will then divide the remaining chambers betweenthe two mole kids, making sure that each mole kid has to digout the same number of chambers, or else one of the mole kidswill become sad. (The tunnels are much easier to dig out, andthus of no concern.) The kids may work on their assignedchambers in any order they like.</p><p>Since the mole kids do not have much experience with diggingtunnel networks, mother mole realises one issue with her plan:if there is a tunnel between a pair of chambers that areassigned to different mole kids, there is a risk of an accidentduring the excavation of that tunnel if the other mole kidhappens to be digging in the connecting chamber at the sametime.</p><p>Help mother mole decide which path to use for her initialdemonstration, and how to divide the remaining chambers evenly,so that no tunnel connects a pair of chambers assigned todifferent mole kids. The initial path must consist of at leastone chamber and must not visit a chamber more than once.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq c \\leq 2 \\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\leq t \\leq 2 \\cdot10^5$</span>), the number of chambers and tunnels in theplanned tunnel network.</p></li><li><p><span class=\"tex2jax_process\">$t$</span> lines, eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a,b \\leq c$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>), describing abidirectional tunnel between chambers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>The chambers are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$c$</span>. There is at most one tunnelbetween any pair of chambers, and there exists a path in thenetwork between any pair of chambers.</p><h2>Output</h2><p>First output two integers <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$s$</span>, the number of chambers on thepath in mother mole’s initial demonstration and the number ofchambers each mole kid has to dig out. Then output a linecontaining the <span class=\"tex2jax_process\">$p$</span>chambers in mother mole’s initial path, in the order that shedigs them out. Then output two more lines, each containing the<span class=\"tex2jax_process\">$s$</span> chambers that therespective mole kid has to dig out, in any order.</p><p>The input is chosen such that there exists at least onevalid solution. If there are multiple valid solutions, you mayoutput any one of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq c \\leq 2 \\cdot 10^5$</span>,<span class=\"tex2jax_process\">$0 \\leq t \\leq 2 \\cdot10^5$</span>), the number of chambers and tunnels in theplanned tunnel network.</p></li><li><p><span class=\"tex2jax_process\">$t$</span> lines, eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\leq a,b \\leq c$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>), describing abidirectional tunnel between chambers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>The chambers are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$c$</span>. There is at most one tunnelbetween any pair of chambers, and there exists a path in thenetwork between any pair of chambers.</p>",
+    "text": "The input consists of: One line with two integers c and t (1 <= c <= 2 * 10^5, $0 <= t <= 2 * 10^5$), the number of chambers and tunnels in the planned tunnel network. t lines, each containing two integers a and b (1 <= a,b <= c, a != b), describing a bidirectional tunnel between chambers a and b. The chambers are numbered from 1 to c. There is at most one tunnel between any pair of chambers, and there exists a path in the network between any pair of chambers."
+  },
+  "OutputSection": {
+    "html": "<p>First output two integers <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$s$</span>, the number of chambers on thepath in mother mole’s initial demonstration and the number ofchambers each mole kid has to dig out. Then output a linecontaining the <span class=\"tex2jax_process\">$p$</span>chambers in mother mole’s initial path, in the order that shedigs them out. Then output two more lines, each containing the<span class=\"tex2jax_process\">$s$</span> chambers that therespective mole kid has to dig out, in any order.</p><p>The input is chosen such that there exists at least onevalid solution. If there are multiple valid solutions, you mayoutput any one of them.</p>",
+    "text": "First output two integers p and s, the number of chambers on the path in mother mole’s initial demonstration and the number of chambers each mole kid has to dig out. Then output a line containing the p chambers in mother mole’s initial path, in the order that she digs them out. Then output two more lines, each containing the s chambers that the respective mole kid has to dig out, in any order. The input is chosen such that there exists at least one valid solution. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n3 1\n2 1",
+      "output": "3 0\n3 1 2"
+    },
+    {
+      "input": "4 3\n1 3\n2 3\n3 4",
+      "output": "2 1\n3 4\n2\n1"
+    },
+    {
+      "input": "7 7\n1 2\n2 3\n4 2\n2 5\n4 5\n6 7\n7 2",
+      "output": "3 2\n5 2 7\n6 1\n3 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Timon Knigge"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "481",
+    "fullSolves": "116",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/countinggis",
+  "ProblemTitle": "Counting Greedily Increasing Supersequences",
+  "ProblemSlug": "countinggis",
+  "ProblemDescription": "Given a permutation $A = (a_1, a_2, \\dots , a_ N) of the integers 1, 2, \\dots , N$, we define the greedily increasing subsequence (GIS) in the following way. Let g_1 = a_1. For every i > 1, let g_ i be the leftmost integer in A that is strictly larger than g_{i-1}. If for a given i there is no such integer, we say that the GIS of the sequence is the sequence (g_1, g_2, ..., g_{i - 1}). For example, consider the permutation (2, 3, 1, 5, 4, 7, 6). First, we have g_1 = 2. The leftmost integer larger than 2 is 3, so g_2 = 3. The leftmost integer larger than 3 is 5 (1 is too small), so g_3 = 5. Finally, g_4 = 7. Thus, the GIS of (2, 3, 1, 5, 4, 7, 6) is (2, 3, 5, 7). Given a sequence $G = (g_1, g_2, \\dots , g_ L), how many permutations A of the integers 1, 2, \\dots , N have G$ as its GIS? Input The first line of input contains the integers 1 \\le N \\le 10^6, the number of elements of the permutation A, and 1 \\le L \\le 10^6, the length of the sequence G. The next line contains L positive integers between 1 and N, the elements g_1, \\dots , g_ L of the sequence G. Output Output a single integer: the number of N-element permutations having the given sequence as its GIS. Since this number may be large, output it modulo the prime number 10^9 + 7.",
+  "ProblemDescriptionHtml": "<p>Given a permutation <span class=\"tex2jax_process\">$A = (a_1,a_2, \\dots , a_ N)$</span> of the integers <span class=\"tex2jax_process\">$1, 2, \\dots , N$</span>, we define the<em>greedily increasing subsequence</em> (GIS) in the followingway.</p><p>Let <span class=\"tex2jax_process\">$g_1 = a_1$</span>. Forevery <span class=\"tex2jax_process\">$i &gt; 1$</span>, let<span class=\"tex2jax_process\">$g_ i$</span> be the leftmostinteger in <span class=\"tex2jax_process\">$A$</span> that isstrictly larger than <span class=\"tex2jax_process\">$g_{i-1}$</span>. If for a given <span class=\"tex2jax_process\">$i$</span> there is no such integer, we saythat the GIS of the sequence is the sequence <span class=\"tex2jax_process\">$(g_1, g_2, ..., g_{i - 1})$</span>.</p><p>For example, consider the permutation <span class=\"tex2jax_process\">$(2, 3, 1, 5, 4, 7, 6)$</span>. First, wehave <span class=\"tex2jax_process\">$g_1 = 2$</span>. Theleftmost integer larger than <span class=\"tex2jax_process\">$2$</span> is <span class=\"tex2jax_process\">$3$</span>, so <span class=\"tex2jax_process\">$g_2 = 3$</span>. The leftmost integer largerthan <span class=\"tex2jax_process\">$3$</span> is <span class=\"tex2jax_process\">$5$</span> (<span class=\"tex2jax_process\">$1$</span> is too small), so <span class=\"tex2jax_process\">$g_3 = 5$</span>. Finally, <span class=\"tex2jax_process\">$g_4 = 7$</span>. Thus, the GIS of<span class=\"tex2jax_process\">$(2, 3, 1, 5, 4, 7, 6)$</span> is<span class=\"tex2jax_process\">$(2, 3, 5, 7)$</span>.</p><p>Given a sequence <span class=\"tex2jax_process\">$G = (g_1,g_2, \\dots , g_ L)$</span>, how many permutations <span class=\"tex2jax_process\">$A$</span> of the integers <span class=\"tex2jax_process\">$1, 2, \\dots , N$</span> have <span class=\"tex2jax_process\">$G$</span> as its GIS?</p><h2>Input</h2><p>The first line of input contains the integers <span class=\"tex2jax_process\">$1 \\le N \\le 10^6$</span>, the number ofelements of the permutation <span class=\"tex2jax_process\">$A$</span>, and <span class=\"tex2jax_process\">$1 \\le L \\le 10^6$</span>, the length of thesequence <span class=\"tex2jax_process\">$G$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$L$</span> positive integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span>, the elements <span class=\"tex2jax_process\">$g_1, \\dots , g_ L$</span> of the sequence<span class=\"tex2jax_process\">$G$</span>.</p><h2>Output</h2><p>Output a single integer: the number of <span class=\"tex2jax_process\">$N$</span>-element permutations having thegiven sequence as its GIS. Since this number may be large,output it modulo the prime number <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integers <span class=\"tex2jax_process\">$1 \\le N \\le 10^6$</span>, the number ofelements of the permutation <span class=\"tex2jax_process\">$A$</span>, and <span class=\"tex2jax_process\">$1 \\le L \\le 10^6$</span>, the length of thesequence <span class=\"tex2jax_process\">$G$</span>.</p><p>The next line contains <span class=\"tex2jax_process\">$L$</span> positive integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span>, the elements <span class=\"tex2jax_process\">$g_1, \\dots , g_ L$</span> of the sequence<span class=\"tex2jax_process\">$G$</span>.</p>",
+    "text": "The first line of input contains the integers 1 \\le N \\le 10^6, the number of elements of the permutation A, and 1 \\le L \\le 10^6, the length of the sequence G. The next line contains L positive integers between 1 and N, the elements g_1, \\dots , g_ L of the sequence G."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer: the number of <span class=\"tex2jax_process\">$N$</span>-element permutations having thegiven sequence as its GIS. Since this number may be large,output it modulo the prime number <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+    "text": "Output a single integer: the number of N-element permutations having the given sequence as its GIS. Since this number may be large, output it modulo the prime number 10^9 + 7."
+  },
+  "SampleIO": [
+    {
+      "input": "5 1\n1",
+      "output": "0"
+    },
+    {
+      "input": "5 1\n5",
+      "output": "24"
+    },
+    {
+      "input": "5 3\n2 4 5",
+      "output": "8"
+    },
+    {
+      "input": "7 4\n1 4 5 7",
+      "output": "20"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Nova Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "93",
+    "fullSolves": "77",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

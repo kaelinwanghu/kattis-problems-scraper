@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/rainbowroads",
+  "ProblemTitle": "Rainbow Roads",
+  "ProblemSlug": "rainbowroads",
+  "ProblemDescription": "The Transit Authority of Greater Podunk is planning its holiday decorations. They want to create an illuminated display of their light rail map in which each stretch of track between stations can be illuminated in one of several colors. At periodic intervals, the controlling software will choose two stations at random and illuminate all of the segments connecting those two stations. By design, for any two stations on the Greater Podunk Railway, there is a unique path connecting the two. For maximum color and cheer, the display designers want to avoid having two adjacent segments of track lighting up in the same color. They fear, however, that they may have lost track of this guideline in the process of building the display. One of them has gone so far as to propose a means of measuring just how far from that ideal they may have fallen. Description You are given a tree with n nodes (stations), conveniently numbered from 1 to n. Each edge in this tree has one of n colors. A path in this tree is called a rainbow if all adjacent edges in the path have different colors. Also, a node is called good if every simple path with that node as one of its endpoints is a rainbow path. (A simple path is a path that does not repeat any vertex or edge.) Find all the good nodes in the given tree. Input The first line of input contains a single integer n (1 \\le n \\le 50\\, 000). Each of the next n-1 lines contains three space-separated integers a_ i, b_ i, and c_ i (1 \\le a_ i, b_ i, c_ i \\le n; a_ i \\ne b_ i), describing an edge of color $c_ i that connects nodes a_ i and b_ i$. It is guaranteed that the given edges form a tree. Output On the first line of the output, print k, the number of good nodes. In the next k lines, print the indices of all good nodes in numerical order, one per line. Examples (For the first sample, node 3 is good because all paths that have node 3 as an endpoint are rainbow. In particular, even though the path $3 \\rightarrow 4 \\rightarrow 5 \\rightarrow 6$ has two edges of the same color (i.e. 3 \\rightarrow 4, 5 \\rightarrow 6), it is still rainbow because these edges are not adjacent.)",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/rainbowroads/file/statement/en/img-0001.png\" alt=\"/problems/rainbowroads/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>The Transit Authority of Greater Podunk is planning itsholiday decorations. They want to create an illuminated displayof their light rail map in which each stretch of track betweenstations can be illuminated in one of several colors.<p>At periodic intervals, the controlling software will choosetwo stations at random and illuminate all of the segmentsconnecting those two stations. By design, for any two stationson the Greater Podunk Railway, there is a unique pathconnecting the two.</p><p>For maximum color and cheer, the display designers want toavoid having two adjacent segments of track lighting up in thesame color. They fear, however, that they may have lost trackof this guideline in the process of building the display. Oneof them has gone so far as to propose a means of measuring justhow far from that ideal they may have fallen.</p><h2>Description</h2><p>You are given a tree with <span class=\"tex2jax_process\">$n$</span> nodes (stations), convenientlynumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. Each edge in thistree has one of <span class=\"tex2jax_process\">$n$</span>colors. A path in this tree is called a <em>rainbow</em> if alladjacent edges in the path have different colors. Also, a nodeis called <em>good</em> if every simple path with that node asone of its endpoints is a <em>rainbow</em> path. (A simple pathis a path that does not repeat any vertex or edge.)</p><p>Find all the <em>good</em> nodes in the given tree.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 50\\, 000$</span>).</p><p>Each of the next <span class=\"tex2jax_process\">$n-1$</span>lines contains three space-separated integers <span class=\"tex2jax_process\">$a_ i$</span>, <span class=\"tex2jax_process\">$b_ i$</span>, and <span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i, c_ i \\le n$</span>;<span class=\"tex2jax_process\">$a_ i \\ne b_ i$</span>),describing an edge of color <span class=\"tex2jax_process\">$c_i$</span> that connects nodes <span class=\"tex2jax_process\">$a_i$</span> and <span class=\"tex2jax_process\">$b_ i$</span>.</p><p>It is guaranteed that the given edges form a tree.</p><h2>Output</h2><p>On the first line of the output, print <span class=\"tex2jax_process\">$k$</span>, the number of good nodes.</p><p>In the next <span class=\"tex2jax_process\">$k$</span> lines,print the indices of all good nodes in numerical order, one perline.</p><h2>Examples</h2><p>(For the first sample, node <span class=\"tex2jax_process\">$3$</span> is good because all paths thathave node <span class=\"tex2jax_process\">$3$</span> as anendpoint are rainbow. In particular, even though the path<span class=\"tex2jax_process\">$3 \\rightarrow 4 \\rightarrow 5\\rightarrow 6$</span> has two edges of the same color (i.e.<span class=\"tex2jax_process\">$3 \\rightarrow 4$</span>,<span class=\"tex2jax_process\">$5 \\rightarrow 6$</span>), it isstill rainbow because these edges are not adjacent.)</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 50\\, 000$</span>).</p><p>Each of the next <span class=\"tex2jax_process\">$n-1$</span>lines contains three space-separated integers <span class=\"tex2jax_process\">$a_ i$</span>, <span class=\"tex2jax_process\">$b_ i$</span>, and <span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i, c_ i \\le n$</span>;<span class=\"tex2jax_process\">$a_ i \\ne b_ i$</span>),describing an edge of color <span class=\"tex2jax_process\">$c_i$</span> that connects nodes <span class=\"tex2jax_process\">$a_i$</span> and <span class=\"tex2jax_process\">$b_ i$</span>.</p><p>It is guaranteed that the given edges form a tree.</p>",
+    "text": "The first line of input contains a single integer n (1 \\le n \\le 50\\, 000). Each of the next n-1 lines contains three space-separated integers a_ i, b_ i, and c_ i (1 \\le a_ i, b_ i, c_ i \\le n; a_ i \\ne b_ i), describing an edge of color $c_ i that connects nodes a_ i and b_ i$. It is guaranteed that the given edges form a tree."
+  },
+  "OutputSection": {
+    "html": "<p>On the first line of the output, print <span class=\"tex2jax_process\">$k$</span>, the number of good nodes.</p><p>In the next <span class=\"tex2jax_process\">$k$</span> lines,print the indices of all good nodes in numerical order, one perline.</p><h2>Examples</h2><p>(For the first sample, node <span class=\"tex2jax_process\">$3$</span> is good because all paths thathave node <span class=\"tex2jax_process\">$3$</span> as anendpoint are rainbow. In particular, even though the path<span class=\"tex2jax_process\">$3 \\rightarrow 4 \\rightarrow 5\\rightarrow 6$</span> has two edges of the same color (i.e.<span class=\"tex2jax_process\">$3 \\rightarrow 4$</span>,<span class=\"tex2jax_process\">$5 \\rightarrow 6$</span>), it isstill rainbow because these edges are not adjacent.)</p>",
+    "text": "On the first line of the output, print k, the number of good nodes. In the next k lines, print the indices of all good nodes in numerical order, one per line. Examples (For the first sample, node 3 is good because all paths that have node 3 as an endpoint are rainbow. In particular, even though the path $3 \\rightarrow 4 \\rightarrow 5 \\rightarrow 6$ has two edges of the same color (i.e. 3 \\rightarrow 4, 5 \\rightarrow 6), it is still rainbow because these edges are not adjacent.)"
+  },
+  "SampleIO": [
+    {
+      "input": "8\n1 3 1\n2 3 1\n3 4 3\n4 5 4\n5 6 3\n6 7 2\n6 8 2",
+      "output": "4\n3\n4\n5\n6"
+    },
+    {
+      "input": "8\n1 2 2\n1 3 1\n2 4 3\n2 7 1\n3 5 2\n5 6 2\n7 8 1",
+      "output": "0"
+    },
+    {
+      "input": "9\n1 2 2\n1 3 1\n1 4 5\n1 5 5\n2 6 3\n3 7 3\n4 8 1\n5 9 2",
+      "output": "5\n1\n2\n3\n6\n7"
+    },
+    {
+      "input": "10\n9 2 1\n9 3 1\n9 4 2\n9 5 2\n9 1 3\n9 6 4\n1 8 5\n1 10 5\n6 7 9",
+      "output": "4\n1\n6\n7\n9"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lewin Gan"
+    ],
+    "source": "2017 ICPC Mid-Atlantic Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "854",
+    "fullSolves": "166",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

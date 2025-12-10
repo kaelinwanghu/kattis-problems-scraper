@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/marko",
+  "ProblemTitle": "Marko",
+  "ProblemSlug": "marko",
+  "ProblemDescription": "Good old Marko came across a new feature on his mobile phone – T9 input! His phone has a keyboard consisting of numbers looking like this: 1 2 3 abc def 4 5 6 ghi jkl mno 7 8 9 pqrs tuv wxyz In order to input a word using this keyboard, one needs to press a key multiple times for the required letter. More specifically, if the required letter is the first letter mapped to the key, one key press is needed, if it’s the second, two key presses are needed and so on. For instance, if we want to input the word “giht”, we will press the following keys: g-4 i-444 h-44 t-8. The new possibility Marko discovered enables you to input text more easily because you don’t need several presses per letter anymore, just one. The software will try to figure out what word from the dictionary you are trying to input. Marko is quite sceptical of new technologies (at least new for him) and he is afraid that errors will be frequent. That is the reason why he decided to test his hypothesis that the errors are frequent. Marko knows by heart the whole dictionary in the mobile phone. The dictionary consists of N words consisting of lowercase letters from the English alphabet, the total length of the words not exceeding $1\\, 000\\, 000$ characters. He will give an array of key presses S, of total length at most 1\\, 000, and wants to know how many words from the dictionary can be mapped to the given array of key presses if the T9 input feature is used. Input The first line of input contains the integer N, the number of words in the dictionary. ($1 <= N <= 1\\, 000). Each of the following N$ lines contains a unique word of length between 1 and 1\\, 000 letters, using only the characters a–z. The last line of input contains the string S (1 <= |S| <= 1\\, 000) consisting of digits 2–9. Output The first and only line of output must contain the number of words from the dictionary possible to construct from the letters on the keys determined by the string S.",
+  "ProblemDescriptionHtml": "<p>Good old Marko came across a new feature on his mobile phone– T9 input! His phone has a keyboard consisting of numberslooking like this:</p><center><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>1</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>2</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>3</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\">&nbsp;</td><td style=\"text-align:center; border-right:1px solid black\"><p>abc</p></td><td style=\"text-align:center; border-right:1px solid black\"><p>def</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>4</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>5</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>6</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>ghi</p></td><td style=\"text-align:center; border-right:1px solid black\"><p>jkl</p></td><td style=\"text-align:center; border-right:1px solid black\"><p>mno</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>7</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>8</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>9</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>pqrs</p></td><td style=\"text-align:center; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>tuv</p></td><td style=\"text-align:center; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>wxyz</p></td></tr></tbody></table></center><p>In order to input a word using this keyboard, one needs topress a key multiple times for the required letter. Morespecifically, if the required letter is the first letter mappedto the key, one key press is needed, if it’s the second, twokey presses are needed and so on. For instance, if we want toinput the word “giht”, we will press the following keys: g-4i-444 h-44 t-8. The new possibility Marko discovered enablesyou to input text more easily because you don’t need severalpresses per letter anymore, just one. The software will try tofigure out what word from the dictionary you are trying toinput.</p><p>Marko is quite sceptical of new technologies (at least newfor him) and he is afraid that errors will be frequent. That isthe reason why he decided to test his hypothesis that theerrors are frequent. Marko knows by heart the whole dictionaryin the mobile phone. The dictionary consists of <span class=\"tex2jax_process\">$N$</span> words consisting of lowercaseletters from the English alphabet, the total length of thewords not exceeding <span class=\"tex2jax_process\">$1\\, 000\\,000$</span> characters. He will give an array of key presses<span class=\"tex2jax_process\">$S$</span>, of total length atmost <span class=\"tex2jax_process\">$1\\, 000$</span>, and wantsto know how many words from the dictionary can be mapped to thegiven array of key presses if the T9 input feature is used.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span>, the number of words in thedictionary. (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\,000$</span>). Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a unique word oflength between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span> letters, usingonly the characters a–z. The last line of input contains thestring <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1 \\leq |S| \\leq 1\\, 000$</span>) consistingof digits <span class=\"tex2jax_process\">$2$</span>–<span class=\"tex2jax_process\">$9$</span>.</p><h2>Output</h2><p>The first and only line of output must contain the number ofwords from the dictionary possible to construct from theletters on the keys determined by the string <span class=\"tex2jax_process\">$S$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span>, the number of words in thedictionary. (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\,000$</span>). Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a unique word oflength between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span> letters, usingonly the characters a–z. The last line of input contains thestring <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1 \\leq |S| \\leq 1\\, 000$</span>) consistingof digits <span class=\"tex2jax_process\">$2$</span>–<span class=\"tex2jax_process\">$9$</span>.</p>",
+    "text": "The first line of input contains the integer N, the number of words in the dictionary. ($1 <= N <= 1\\, 000). Each of the following N$ lines contains a unique word of length between 1 and 1\\, 000 letters, using only the characters a–z. The last line of input contains the string S (1 <= |S| <= 1\\, 000) consisting of digits 2–9."
+  },
+  "OutputSection": {
+    "html": "<p>The first and only line of output must contain the number ofwords from the dictionary possible to construct from theletters on the keys determined by the string <span class=\"tex2jax_process\">$S$</span>.</p>",
+    "text": "The first and only line of output must contain the number of words from the dictionary possible to construct from the letters on the keys determined by the string S."
+  },
+  "SampleIO": [
+    {
+      "input": "3\ntomo\nmono\ndak\n6666",
+      "output": "1"
+    },
+    {
+      "input": "2\nja\nla\n52",
+      "output": "2"
+    },
+    {
+      "input": "3\ndom\nfon\ntom\n366",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Dominik Gleich"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #2",
+    "fastest": "0.00",
+    "shortest": "58",
+    "fullSolves": "990",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

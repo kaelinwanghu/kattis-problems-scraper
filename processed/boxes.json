@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/boxes",
+  "ProblemTitle": "Boxes",
+  "ProblemSlug": "boxes",
+  "ProblemDescription": "There are N boxes, indexed by a number from 1 to N. Each box may (or not may not) be put into other boxes. These boxes together form a tree structure (or a forest structure, to be precise). You have to answer a series of queries of the following form: given a list of indices of the boxes, find the total number of boxes that the list of boxes actually contain. Consider, for example, the following five boxes. Figure 1: Sample input If the query is the list “1”, then the correct answer is “5”, because box 1 contains all boxes. If the query is the list “4 5”, then the correct answer is “2”, for boxes 4 and 5 contain themselves and nothing else. If the query is the list “3 4”, then the correct answer is “2”. If the query is the list “2 3 4”, then the correct answer is “4”, since box 2 also contains box 5. If the query is the list “2”, then the correct answer is “3”, because box 2 contains itself and two other boxes. Input The first line contains the integer N ($1 <= N <= 200\\, 000$), the number of boxes. The second line contains N­integers. The ith integer is either the index of the box which contains the ith box, or zero if the ith box is not contained in any other box. The third line contains an integer Q ($1 <= Q <= 100\\, 000$), the number of queries. The following Q lines will have the following format: on each line, the first integer M (1 <= M <= 20) is the length of the list of boxes in this query, then M integers follow, representing the indices of the boxes. Output For each query, output a line which contains an integer representing the total number of boxes.",
+  "ProblemDescriptionHtml": "<p>There are <span class=\"tex2jax_process\">$N$</span> boxes,indexed by a number from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. Each box may (or not may not) beput into other boxes. These boxes together form a treestructure (or a forest structure, to be precise).</p><p>You have to answer a series of queries of the followingform: given a list of indices of the boxes, find the totalnumber of boxes that the list of boxes actually contain.</p><p>Consider, for example, the following five boxes.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/boxes/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{Boxes}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample input</div></center></div><ul class=\"itemize\"><li><p>If the query is the list “1”, then the correct answer is“5”, because box 1 contains all boxes.</p></li><li><p>If the query is the list “4 5”, then the correct answeris “2”, for boxes 4 and 5 contain themselves and nothingelse.</p></li><li><p>If the query is the list “3 4”, then the correct answeris “2”.</p></li><li><p>If the query is the list “2 3 4”, then the correctanswer is “4”, since box 2 also contains box 5.</p></li><li><p>If the query is the list “2”, then the correct answer is“3”, because box 2 contains itself and two other boxes.</p></li></ul><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200\\, 000$</span>), the number of boxes.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span>­integers. The <span class=\"tex2jax_process\">$i$</span>th integer is either the index ofthe box which contains the <span class=\"tex2jax_process\">$i$</span>th box, or zero if the <span class=\"tex2jax_process\">$i$</span>th box is not contained in anyother box.</p><p>The third line contains an integer <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 100\\, 000$</span>), the number of queries. Thefollowing <span class=\"tex2jax_process\">$Q$</span> lines willhave the following format: on each line, the first integer<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq M \\leq 20$</span>) is the length ofthe list of boxes in this query, then <span class=\"tex2jax_process\">$M$</span> integers follow, representing theindices of the boxes.</p><h2>Output</h2><p>For each query, output a line which contains an integerrepresenting the total number of boxes.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200\\, 000$</span>), the number of boxes.</p><p>The second line contains <span class=\"tex2jax_process\">$N$</span>­integers. The <span class=\"tex2jax_process\">$i$</span>th integer is either the index ofthe box which contains the <span class=\"tex2jax_process\">$i$</span>th box, or zero if the <span class=\"tex2jax_process\">$i$</span>th box is not contained in anyother box.</p><p>The third line contains an integer <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq Q \\leq 100\\, 000$</span>), the number of queries. Thefollowing <span class=\"tex2jax_process\">$Q$</span> lines willhave the following format: on each line, the first integer<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq M \\leq 20$</span>) is the length ofthe list of boxes in this query, then <span class=\"tex2jax_process\">$M$</span> integers follow, representing theindices of the boxes.</p>",
+    "text": "The first line contains the integer N ($1 <= N <= 200\\, 000), the number of boxes. The second line contains N­integers. The i$th integer is either the index of the box which contains the ith box, or zero if the ith box is not contained in any other box. The third line contains an integer Q ($1 <= Q <= 100\\, 000$), the number of queries. The following Q lines will have the following format: on each line, the first integer M (1 <= M <= 20) is the length of the list of boxes in this query, then M integers follow, representing the indices of the boxes."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, output a line which contains an integerrepresenting the total number of boxes.</p>",
+    "text": "For each query, output a line which contains an integer representing the total number of boxes."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0 1 1 2 2\n5\n1 1\n2 4 5\n2 3 4\n3 2 3 4\n1 2",
+      "output": "5\n2\n2\n4\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Chan Pak Hay"
+    ],
+    "source": "Hong Kong Regional Online Preliminary 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "318",
+    "fullSolves": "725",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

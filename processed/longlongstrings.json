@@ -1,0 +1,59 @@
+{
+  "URL": "https://open.kattis.com/problems/longlongstrings",
+  "ProblemTitle": "Long Long Strings",
+  "ProblemSlug": "longlongstrings",
+  "ProblemDescription": "To store DNA sequences your company has developed a LongLongString class that can store strings with up to ten billion characters. The class supports two basic operations: Ins(p, c): Insert the character c at position p. Del(p): Delete the character at position p. A DNA editing program is written as a series of Ins and Del operations. Your job is to write a program that compare two DNA editing programs and determine if they are identical, i.e., when applied to any sufficiently long string, whether the end result is the same. For example: Del(1) Del(2) and Del(3) Del(1) are identical. Del(2) Del(1) and Del(1) Del(2) are different. An empty sequence and Ins(1, X) Del(1) are identical. Ins(14, B) Ins(14, A) and Ins(14, A) Ins(15, B) are identical. Ins(14, A) Ins(15, B) and Ins(14, B) Ins(15, A) are different. Input Input will consist of the descriptions of two DNA editing programs. Each program will consist of some number of operations (between 0 and 2\\, 000). Each operation will be given on its own line. The first character of the line will be D for a Del operation, I for an Ins operation, or E marking the end of the program. A Del operation will have the D character, followed by a space, and then a single integer between 1 and 10^{10}, indicating the character position to delete. All characters after this deleted character will be shifted one position lower. An Ins operation will have the I character, followed by a space, and then a single integer between 1 and 10^{10}, indicating the location to insert the new character; all pre-existing characters with this index and higher will be shifted one position higher. Following this integer will be another space and then an uppercase alphabetic character that is the character to insert. Output If the two programs are identical, print “0” on a single line (without quotation marks). Otherwise, print “1” on a single line (without quotation marks).",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/longlongstrings/file/statement/en/img-0001.png\" alt=\"/problems/longlongstrings/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>To store DNA sequences your company has developed aLongLongString class that can store strings with up to tenbillion characters. The class supports two basic operations:<ul class=\"itemize\"><li><p><tt class=\"tt\">Ins(<span class=\"tex2jax_process\">$p$</span>, <span class=\"tex2jax_process\">$c$</span>)</tt>: Insert the character<span class=\"tex2jax_process\">$c$</span> at position<span class=\"tex2jax_process\">$p$</span>.</p></li><li><p><tt class=\"tt\">Del(<span class=\"tex2jax_process\">$p$</span>)</tt>: Delete the character atposition <span class=\"tex2jax_process\">$p$</span>.</p></li></ul><p>A DNA editing program is written as a series of <tt class=\"tt\">Ins</tt> and <tt class=\"tt\">Del</tt> operations. Your jobis to write a program that compare two DNA editing programs anddetermine if they are identical, <em>i.e.</em>, when applied toany sufficiently long string, whether the end result is thesame.</p><p>For example:</p><ul class=\"itemize\"><li><p><tt class=\"tt\">Del(1) Del(2)</tt> and <tt class=\"tt\">Del(3) Del(1)</tt> are identical.</p></li><li><p><tt class=\"tt\">Del(2) Del(1)</tt> and <tt class=\"tt\">Del(1) Del(2)</tt> are different.</p></li><li><p>An empty sequence and <tt class=\"tt\">Ins(1, <span class=\"tex2jax_process\">$X$</span>) Del(1)</tt> areidentical.</p></li><li><p><tt class=\"tt\">Ins(14, <span class=\"tex2jax_process\">$B$</span>) Ins(14, <span class=\"tex2jax_process\">$A$</span>)</tt> and <tt class=\"tt\">Ins(14, <span class=\"tex2jax_process\">$A$</span>)Ins(15, <span class=\"tex2jax_process\">$B$</span>)</tt> areidentical.</p></li><li><p><tt class=\"tt\">Ins(14, <span class=\"tex2jax_process\">$A$</span>) Ins(15, <span class=\"tex2jax_process\">$B$</span>)</tt> and <tt class=\"tt\">Ins(14, <span class=\"tex2jax_process\">$B$</span>)Ins(15, <span class=\"tex2jax_process\">$A$</span>)</tt> aredifferent.</p></li></ul><h2>Input</h2><p>Input will consist of the descriptions of two DNA editingprograms.</p><p>Each program will consist of some number of operations(between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$2\\, 000$</span>). Each operationwill be given on its own line. The first character of the linewill be <tt class=\"tt\">D</tt> for a <tt class=\"tt\">Del</tt>operation, <tt class=\"tt\">I</tt> for an <tt class=\"tt\">Ins</tt>operation, or <tt class=\"tt\">E</tt> marking the end of theprogram.</p><p>A <tt class=\"tt\">Del</tt> operation will have the <tt class=\"tt\">D</tt> character, followed by a space, and then a singleinteger between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^{10}$</span>, indicating thecharacter position to delete. All characters after this deletedcharacter will be shifted one position lower.</p><p>An <tt class=\"tt\">Ins</tt> operation will have the<tt class=\"tt\">I</tt> character, followed by a space, and thena single integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10^{10}$</span>, indicating the location toinsert the new character; all pre-existing characters with thisindex and higher will be shifted one position higher. Followingthis integer will be another space and then an uppercasealphabetic character that is the character to insert.</p><h2>Output</h2><p>If the two programs are identical, print “<tt class=\"tt\">0</tt>” on a single line (without quotation marks).Otherwise, print “<tt class=\"tt\">1</tt>” on a single line(without quotation marks).</p>",
+  "InputSection": {
+    "html": "<p>Input will consist of the descriptions of two DNA editingprograms.</p><p>Each program will consist of some number of operations(between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$2\\, 000$</span>). Each operationwill be given on its own line. The first character of the linewill be <tt class=\"tt\">D</tt> for a <tt class=\"tt\">Del</tt>operation, <tt class=\"tt\">I</tt> for an <tt class=\"tt\">Ins</tt>operation, or <tt class=\"tt\">E</tt> marking the end of theprogram.</p><p>A <tt class=\"tt\">Del</tt> operation will have the <tt class=\"tt\">D</tt> character, followed by a space, and then a singleinteger between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^{10}$</span>, indicating thecharacter position to delete. All characters after this deletedcharacter will be shifted one position lower.</p><p>An <tt class=\"tt\">Ins</tt> operation will have the<tt class=\"tt\">I</tt> character, followed by a space, and thena single integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10^{10}$</span>, indicating the location toinsert the new character; all pre-existing characters with thisindex and higher will be shifted one position higher. Followingthis integer will be another space and then an uppercasealphabetic character that is the character to insert.</p>",
+    "text": "Input will consist of the descriptions of two DNA editing programs. Each program will consist of some number of operations (between 0 and 2\\, 000). Each operation will be given on its own line. The first character of the line will be D for a Del operation, I for an Ins operation, or E marking the end of the program. A Del operation will have the D character, followed by a space, and then a single integer between 1 and 10^{10}, indicating the character position to delete. All characters after this deleted character will be shifted one position lower. An Ins operation will have the I character, followed by a space, and then a single integer between 1 and 10^{10}, indicating the location to insert the new character; all pre-existing characters with this index and higher will be shifted one position higher. Following this integer will be another space and then an uppercase alphabetic character that is the character to insert."
+  },
+  "OutputSection": {
+    "html": "<p>If the two programs are identical, print “<tt class=\"tt\">0</tt>” on a single line (without quotation marks).Otherwise, print “<tt class=\"tt\">1</tt>” on a single line(without quotation marks).</p>",
+    "text": "If the two programs are identical, print “0” on a single line (without quotation marks). Otherwise, print “1” on a single line (without quotation marks)."
+  },
+  "SampleIO": [
+    {
+      "input": "D 1\nD 2\nE\nD 3\nD 1\nE",
+      "output": "0"
+    },
+    {
+      "input": "D 2\nD 1\nE\nD 1\nD 2\nE",
+      "output": "1"
+    },
+    {
+      "input": "I 1 X\nD 1\nE\nE",
+      "output": "0"
+    },
+    {
+      "input": "I 14 B\nI 14 A\nE\nI 14 A\nI 15 B\nE",
+      "output": "0"
+    },
+    {
+      "input": "I 14 A\nI 15 B\nE\nI 14 B\nI 15 A\nE",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Svetoslav Tzvetkov",
+      "Ed Skochinski"
+    ],
+    "source": "2017 ICPC Mid-Atlantic Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "869",
+    "fullSolves": "65",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

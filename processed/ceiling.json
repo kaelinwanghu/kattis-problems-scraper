@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/ceiling",
+  "ProblemTitle": "Ceiling Function",
+  "ProblemSlug": "ceiling",
+  "ProblemDescription": "Advanced Ceiling Manufacturers (ACM) is analyzing the properties of its new series of Incredibly Collapse-Proof Ceilings (ICPCs). An ICPC consists of n layers of material, each with a different value of collapse resistance (measured as a positive integer). The analysis ACM wants to run will take the collapse-resistance values of the layers, store them in a binary search tree, and check whether the shape of this tree in any way correlates with the quality of the whole construction. Because, well, why should it not? To be precise, ACM takes the collapse-resistance values for the layers, ordered from the top layer to the bottom layer, and inserts them one-by-one into a tree. The rules for inserting a value v are: If the tree is empty, make v the root of the tree. If the tree is not empty, compare v with the root of the tree. If v is smaller, insert v into the left subtree of the root, otherwise insert v into the right subtree. ACM has a set of ceiling prototypes it wants to analyze by trying to collapse them. It wants to take each group of ceiling prototypes that have trees of the same shape and analyze them together. For example, assume ACM is considering five ceiling prototypes with three layers each, as described by Sample Input 1 and shown in Figure 1. Notice that the first prototype’s top layer has collapse-resistance value 2, the middle layer has value 7, and the bottom layer has value 1. The second prototype has layers with collapse-resistance values of 3, 1, and 4 – and yet these two prototypes induce the same tree shape, so ACM will analyze them together. Given a set of prototypes, your task is to determine how many different tree shapes they induce. Figure 1: The four tree shapes induced by the ceiling prototypes in Sample Input 1. Input The first line of the input contains two integers n (1 \\le n \\le 50), which is the number of ceiling prototypes to analyze, and k ($1 \\le k \\le 20$), which is the number of layers in each of the prototypes. The next n lines describe the ceiling prototypes. Each of these lines contains k distinct integers (between 1 and 10^6, inclusive), which are the collapse-resistance values of the layers in a ceiling prototype, ordered from top to bottom. Output Display the number of different tree shapes.",
+  "ProblemDescriptionHtml": "<p>Advanced Ceiling Manufacturers (ACM) is analyzing theproperties of its new series of Incredibly Collapse-ProofCeilings (ICPCs). An ICPC consists of <span class=\"tex2jax_process\">$n$</span> layers of material, each with adifferent value of collapse resistance (measured as a positiveinteger). The analysis ACM wants to run will take thecollapse-resistance values of the layers, store them in abinary search tree, and check whether the shape of this tree inany way correlates with the quality of the whole construction.Because, well, why should it not?</p><p>To be precise, ACM takes the collapse-resistance values forthe layers, ordered from the top layer to the bottom layer, andinserts them one-by-one into a tree. The rules for inserting avalue <span class=\"tex2jax_process\">$v$</span> are:</p><ul class=\"itemize\"><li><p>If the tree is empty, make <span class=\"tex2jax_process\">$v$</span> the root of the tree.</p></li><li><p>If the tree is not empty, compare <span class=\"tex2jax_process\">$v$</span> with the root of the tree. If<span class=\"tex2jax_process\">$v$</span> is smaller, insert<span class=\"tex2jax_process\">$v$</span> into the leftsubtree of the root, otherwise insert <span class=\"tex2jax_process\">$v$</span> into the right subtree.</p></li></ul><p>ACM has a set of ceiling prototypes it wants to analyze bytrying to collapse them. It wants to take each group of ceilingprototypes that have trees of the same shape and analyze themtogether.</p><p>For example, assume ACM is considering five ceilingprototypes with three layers each, as described by SampleInput&nbsp;1 and shown in Figure&nbsp;1. Notice that the firstprototype’s top layer has collapse-resistance value&nbsp;2, themiddle layer has value&nbsp;7, and the bottom layer hasvalue&nbsp;1. The second prototype has layers withcollapse-resistance values of&nbsp;3, 1, and 4 – and yet thesetwo prototypes induce the same tree shape, so ACM will analyzethem together.</p><p>Given a set of prototypes, your task is to determine howmany different tree shapes they induce.</p><div id=\"fig:shape\" class=\"figure\"><center><img src=\"/problems/ceiling/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.9\\textwidth ]{shape.pdf}\" style=\"width:90.00%\"><div class=\"caption\"><b>Figure 1</b>: The four tree shapes induced by theceiling prototypes in Sample Input 1.</div></center></div><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 50$</span>), which is the numberof ceiling prototypes to analyze, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 20$</span>), which is the number of layers in each ofthe prototypes.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesdescribe the ceiling prototypes. Each of these lines contains<span class=\"tex2jax_process\">$k$</span> distinct integers(between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^6$</span>, inclusive), whichare the collapse-resistance values of the layers in a ceilingprototype, ordered from top to bottom.</p><h2>Output</h2><p>Display the number of different tree shapes.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 50$</span>), which is the numberof ceiling prototypes to analyze, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 20$</span>), which is the number of layers in each ofthe prototypes.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesdescribe the ceiling prototypes. Each of these lines contains<span class=\"tex2jax_process\">$k$</span> distinct integers(between <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^6$</span>, inclusive), whichare the collapse-resistance values of the layers in a ceilingprototype, ordered from top to bottom.</p>",
+    "text": "The first line of the input contains two integers n (1 \\le n \\le 50), which is the number of ceiling prototypes to analyze, and k ($1 \\le k \\le 20$), which is the number of layers in each of the prototypes. The next n lines describe the ceiling prototypes. Each of these lines contains k distinct integers (between 1 and 10^6, inclusive), which are the collapse-resistance values of the layers in a ceiling prototype, ordered from top to bottom."
+  },
+  "OutputSection": {
+    "html": "<p>Display the number of different tree shapes.</p>",
+    "text": "Display the number of different tree shapes."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n2 7 1\n3 1 4\n1 5 9\n2 6 5\n9 7 3",
+      "output": "4"
+    },
+    {
+      "input": "3 4\n3 1 2 40000\n3 4 2 1\n33 42 17 23",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.2",
+    "difficultyLabel": "Easy",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2016",
+    "fastest": "0.00",
+    "shortest": "132",
+    "fullSolves": "2519",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "2733"
+    ]
+  }
+}

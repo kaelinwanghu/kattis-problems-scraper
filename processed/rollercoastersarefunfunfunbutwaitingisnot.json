@@ -1,0 +1,53 @@
+{
+  "URL": "https://open.kattis.com/problems/rollercoastersarefunfunfunbutwaitingisnot",
+  "ProblemTitle": "Roller Coasters are Fun Fun Fun (But Waiting is Not)",
+  "ProblemSlug": "rollercoastersarefunfunfunbutwaitingisnot",
+  "ProblemDescription": "You’ve just arrived at your favorite amusement park (Fun Fun Fun Land), and can’t wait to ride the (fun) roller coasters. Like every other patron, you are trying to maximize the amount of fun you have. We will represent the amount of fun you are having by ‘fun points’. When you arrive at the amusement park you have 100 fun points. You lose fun points by walking between rides and while waiting for rides, but gain major fun points when you ride! However, great fun is always impeded by restrictions\\ldots You are accompanied by your (picky) best friend who is visiting from NotSoFun Town, and has a four requirements you must ride every roller coaster exactly once, you must leave Fun Fun Fun Land the same way you entered, your fun points may never be negative, and you must leave Fun Fun Fun Land with the maximum number of fun points possible. There are N roller coasters $r_1, r_2, \\ldots , r_ N, with waiting times w_1, w_2, \\ldots , w_ N$ in minutes and fun-point gains of $f_1, f_2,\\ldots , f_ N$, respectively. Furthermore, for simplicity, the entrance/exit and all roller coasters are evenly spaced on a 1D line. Roller coaster r_1 is 1 minute’s walk from the entrance/exit, and each roller coaster r_ i is 1 minute’s walk from its predecessor r_{i-1}. After each minute you wait at a ride, 5% of your current fun points are deducted. If this value is non-integral, round down the deducted points. For every minute spent walking, 8 fun points are deducted. Consider the following simple amusement park: One possible visit is to ride r_1 and then r_2. To do this you walk from the entrance to r_1 (-8 fun points), wait for r_1 (-\\lfloor 0.05* 92\\rfloor = -4 for the first minute and -\\lfloor 0.05* 88\\rfloor = -4 for the second minute), ride r_1 (+10), walk to ride r_2 (-8), wait for r_2 (-\\lfloor 0.05* 86\\rfloor = -4), ride r_2 (+50) and then walk to the exit (-16), yielding\\[ 100 - 8 - 4 - 4 + 10 - 8 - 4 + 50 - 16 = 116 \\] fun points in total. Following similar logic, riding r_2 and then r_1 yields fewer fun points, at\\[ 100 - 16 - 4 + 50 - 8 - 6 - 5 + 10 - 8 = 113 \\] fun points. Therefore, the maximum number of fun points you can yield on your visit is 116. Note that if your points become negative at any time during a visit (for example, if you leave a ride with 7 points and walk 1 minute), such a visit is invalid and as your friend’s criteria are not met. Every amusement park given will have a valid visit. How many fun points can you yield during your visit to Fun Fun Fun Land? Input The input consists of N roller coaster rides. The first line is the integer N, which has the restriction $1 <= N <= 50. This is followed by N$ lines, each containing a space-separated pair of integers: the i-th of these lines contains the waiting time w_ i and fun-point gain f_ i for roller coaster r_ i. Where $1<= w_ i, f_ i <= 128$. Output The maximum number of fun points that you can yield after visiting the amusement part. Your answer should be an integer outputted on a single line.",
+  "ProblemDescriptionHtml": "<p>You’ve just arrived at your favorite amusement park (Fun FunFun Land), and can’t wait to ride the (fun) roller coasters.Like every other patron, you are trying to maximize the amountof fun you have. We will represent the amount of fun you arehaving by ‘fun points’. When you arrive at the amusement parkyou have <span class=\"tex2jax_process\">$100$</span> fun points.You lose fun points by walking between rides and while waitingfor rides, but gain <em>major</em> fun points when you ride!However, great fun is always impeded byrestrictions<span class=\"tex2jax_process\">$\\ldots $</span></p><p>You are accompanied by your (picky) best friend who isvisiting from NotSoFun Town, and has a four requirements</p><ol class=\"enumerate\"><li><p>you must ride every roller coaster exactly once,</p></li><li><p>you must leave Fun Fun Fun Land the same way youentered,</p></li><li><p>your fun points may never be negative, and</p></li><li><p>you must leave Fun Fun Fun Land with the maximum numberof fun points possible.</p></li></ol><p>There are <span class=\"tex2jax_process\">$N$</span> rollercoasters <span class=\"tex2jax_process\">$r_1, r_2, \\ldots , r_N$</span>, with waiting times <span class=\"tex2jax_process\">$w_1, w_2, \\ldots , w_ N$</span> in minutesand fun-point gains of <span class=\"tex2jax_process\">$f_1,f_2,\\ldots , f_ N$</span>, respectively. Furthermore, forsimplicity, the entrance/exit and all roller coasters areevenly spaced on a <span class=\"tex2jax_process\">$1$</span>Dline. Roller coaster <span class=\"tex2jax_process\">$r_1$</span>is <span class=\"tex2jax_process\">$1$</span> minute’s walk fromthe entrance/exit, and each roller coaster <span class=\"tex2jax_process\">$r_ i$</span> is <span class=\"tex2jax_process\">$1$</span> minute’s walk from its predecessor<span class=\"tex2jax_process\">$r_{i-1}$</span>.</p><p>After each minute you wait at a ride, <span class=\"tex2jax_process\">$5$</span>% of your current fun points arededucted. If this value is non-integral, round down thededucted points. For every minute spent walking, <span class=\"tex2jax_process\">$8$</span> fun points are deducted. Considerthe following simple amusement park:</p><center><img src=\"/problems/rollercoastersarefunfunfunbutwaitingisnot/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{amuse1.pdf}\" style=\"width:50.00%\"></center><p>One possible visit is to ride <span class=\"tex2jax_process\">$r_1$</span> and then <span class=\"tex2jax_process\">$r_2$</span>. To do this you walk from theentrance to <span class=\"tex2jax_process\">$r_1$</span>(<span class=\"tex2jax_process\">$-8$</span> fun points), waitfor <span class=\"tex2jax_process\">$r_1$</span> (<span class=\"tex2jax_process\">$-\\lfloor 0.05\\cdot 92\\rfloor = -4$</span>for the first minute and <span class=\"tex2jax_process\">$-\\lfloor 0.05\\cdot 88\\rfloor = -4$</span>for the second minute), ride <span class=\"tex2jax_process\">$r_1$</span> (<span class=\"tex2jax_process\">$+10$</span>), walk to ride <span class=\"tex2jax_process\">$r_2$</span> (<span class=\"tex2jax_process\">$-8$</span>), wait for <span class=\"tex2jax_process\">$r_2$</span> (-<span class=\"tex2jax_process\">$\\lfloor 0.05\\cdot 86\\rfloor = -4$</span>),ride <span class=\"tex2jax_process\">$r_2$</span> (<span class=\"tex2jax_process\">$+50$</span>) and then walk to the exit(<span class=\"tex2jax_process\">$-16$</span>),yielding</p><span class=\"tex2jax_process\">\\[ 100 - 8 - 4 - 4 +10 - 8 - 4 + 50 - 16 = 116 \\]</span><p>fun points in total.</p><p>Following similar logic, riding <span class=\"tex2jax_process\">$r_2$</span> and then <span class=\"tex2jax_process\">$r_1$</span> yields fewer fun points,at</p><span class=\"tex2jax_process\">\\[ 100 - 16 - 4 + 50 - 8 -6 - 5 + 10 - 8 = 113 \\]</span><p>fun points. Therefore, the maximum number of fun points youcan yield on your visit is <span class=\"tex2jax_process\">$116$</span>.</p><p>Note that if your points become negative at any time duringa visit (for example, if you leave a ride with <span class=\"tex2jax_process\">$7$</span> points and walk 1 minute), such avisit is invalid and as your friend’s criteria are not met.Every amusement park given will have a valid visit.</p><p>How many fun points can you yield during your visit to FunFun Fun Land?</p><h2>Input</h2><p>The input consists of <span class=\"tex2jax_process\">$N$</span> roller coaster rides. The firstline is the integer <span class=\"tex2jax_process\">$N$</span>,which has the restriction <span class=\"tex2jax_process\">$1 \\leqN \\leq 50$</span>. This is followed by <span class=\"tex2jax_process\">$N$</span> lines, each containing aspace-separated pair of integers: the <span class=\"tex2jax_process\">$i$</span>-th of these lines contains thewaiting time <span class=\"tex2jax_process\">$w_ i$</span> andfun-point gain <span class=\"tex2jax_process\">$f_ i$</span> forroller coaster <span class=\"tex2jax_process\">$r_ i$</span>.Where <span class=\"tex2jax_process\">$1\\leq w_ i, f_ i \\leq128$</span>.</p><h2>Output</h2><p>The maximum number of fun points that you can yield aftervisiting the amusement part. Your answer should be an integeroutputted on a single line.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of <span class=\"tex2jax_process\">$N$</span> roller coaster rides. The firstline is the integer <span class=\"tex2jax_process\">$N$</span>,which has the restriction <span class=\"tex2jax_process\">$1 \\leqN \\leq 50$</span>. This is followed by <span class=\"tex2jax_process\">$N$</span> lines, each containing aspace-separated pair of integers: the <span class=\"tex2jax_process\">$i$</span>-th of these lines contains thewaiting time <span class=\"tex2jax_process\">$w_ i$</span> andfun-point gain <span class=\"tex2jax_process\">$f_ i$</span> forroller coaster <span class=\"tex2jax_process\">$r_ i$</span>.Where <span class=\"tex2jax_process\">$1\\leq w_ i, f_ i \\leq128$</span>.</p>",
+    "text": "The input consists of N roller coaster rides. The first line is the integer N, which has the restriction $1 <= N <= 50. This is followed by N$ lines, each containing a space-separated pair of integers: the i-th of these lines contains the waiting time w_ i and fun-point gain f_ i for roller coaster r_ i. Where $1<= w_ i, f_ i <= 128$."
+  },
+  "OutputSection": {
+    "html": "<p>The maximum number of fun points that you can yield aftervisiting the amusement part. Your answer should be an integeroutputted on a single line.</p>",
+    "text": "The maximum number of fun points that you can yield after visiting the amusement part. Your answer should be an integer outputted on a single line."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n2 10\n1 50",
+      "output": "116"
+    },
+    {
+      "input": "3\n1 2\n1 3\n1 5",
+      "output": "53"
+    },
+    {
+      "input": "3\n1 2\n4 20\n2 19",
+      "output": "71"
+    },
+    {
+      "input": "4\n114 42\n127 49\n123 81\n124 6",
+      "output": "76"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Darren Strash"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "759",
+    "fullSolves": "3",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

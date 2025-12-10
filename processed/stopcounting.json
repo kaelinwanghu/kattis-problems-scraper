@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/stopcounting",
+  "ProblemTitle": "Stop Counting!",
+  "ProblemSlug": "stopcounting",
+  "ProblemDescription": "Photo by Drew Rae The Martingale casino is creating new games to lure in new gamblers who tire of the standard fare. Their latest invention is a fast-paced game of chance called Stop Counting!, where a single customer plays with a dealer who has a deck of cards. Each card has some integer value. One by one, the dealer reveals the cards in the deck in order, and keeps track of the sum of the played cards and the number of cards shown. At some point before a card is dealt, the player can call “Stop Counting!” After this, the dealer continues displaying cards in order, but does not include them in the running sums. At some point after calling “Stop Counting!”, and just before another card is dealt, the player can also call “Start Counting!” and the dealer then includes subsequent cards in the totals. The player can only call “Stop Counting!” and “Start Counting!” at most once each, and they must call “Stop Counting!” before they can call “Start Counting!”. A card is “counted” if it is dealt before the player calls “Stop Counting!” or is dealt after the player calls “Start Counting!” The payout of the game is then the average value of the counted cards. That is, it is the sum of the counted cards divided by the number of counted cards. If there are no counted cards, the payout is 0. You have an ‘in’ with the dealer, and you know the full deck in order ahead of time. What is the maximum payout you can achieve? Input The first line of the input contains a single integer $1 <= N <= 1\\, 000\\, 000$, the number of cards in the deck. The second line of input contains N space-separated integers, the values on the cards. The value of each card is in the range [-10^{9}, 10^{9}]. The cards are dealt in the same order they are given in the input. Output Output the largest attainable payout. The answer is considered correct if the absolute error is less than 10^{-6}, or the relative error is less than 10^{-9}. Sample Explanation In the first sample, by calling “Stop Counting!” before the -10 and “Start Counting!” before the final 10, we can achieve an average of 10.0 with the cards that are counted. In the second sample, all values are negative, so the best strategy is to call “Stop Counting!” before the first card is dealt and call “Start Counting!” after the last card is dealt. Since no cards were counted, the average of the counted cards is 0.0.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/stopcounting/file/statement/en/img-0001.jpg\" alt=\"/problems/stopcounting/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://www.pexels.com/photo/person-playing-poker-1871508/\">Drew Rae</a></div></div><p>The Martingale casino is creating new games to lure in newgamblers who tire of the standard fare. Their latest inventionis a fast-paced game of chance called <em>Stop Counting!</em>,where a single customer plays with a dealer who has a deck ofcards. Each card has some integer value.</p><p>One by one, the dealer reveals the cards in the deck inorder, and keeps track of the sum of the played cards and thenumber of cards shown. At some point before a card is dealt,the player can call “Stop Counting!” After this, the dealercontinues displaying cards in order, but does not include themin the running sums. At some point after calling “StopCounting!”, and just before another card is dealt, the playercan also call “Start Counting!” and the dealer then includessubsequent cards in the totals. The player can only call “StopCounting!” and “Start Counting!” at most once each, and theymust call “Stop Counting!” before they can call “StartCounting!”. A card is “counted” if it is dealt before theplayer calls “Stop Counting!” or is dealt after the playercalls “Start Counting!”</p><p>The payout of the game is then the average value of thecounted cards. That is, it is the sum of the counted cardsdivided by the number of counted cards. If there are no countedcards, the payout is <span class=\"tex2jax_process\">$0$</span>.</p><p>You have an ‘in’ with the dealer, and you know the full deckin order ahead of time. What is the maximum payout you canachieve?</p><h2>Input</h2><p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000\\,000$</span>, the number of cards in the deck.</p><p>The second line of input contains <span class=\"tex2jax_process\">$N$</span> space-separated integers, thevalues on the cards. The value of each card is in the range<span class=\"tex2jax_process\">$[-10^{9}, 10^{9}]$</span>. Thecards are dealt in the same order they are given in theinput.</p><h2>Output</h2><p>Output the largest attainable payout. The answer isconsidered correct if the absolute error is less than<span class=\"tex2jax_process\">$10^{-6}$</span>, or the relativeerror is less than <span class=\"tex2jax_process\">$10^{-9}$</span>.</p><h2>Sample Explanation</h2><p>In the first sample, by calling “Stop Counting!” before the<span class=\"tex2jax_process\">$-10$</span> and “StartCounting!” before the final <span class=\"tex2jax_process\">$10$</span>, we can achieve an average of<span class=\"tex2jax_process\">$10.0$</span> with the cards thatare counted.</p><p>In the second sample, all values are negative, so the beststrategy is to call “Stop Counting!” before the first card isdealt and call “Start Counting!” after the last card is dealt.Since no cards were counted, the average of the counted cardsis <span class=\"tex2jax_process\">$0.0$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000\\,000$</span>, the number of cards in the deck.</p><p>The second line of input contains <span class=\"tex2jax_process\">$N$</span> space-separated integers, thevalues on the cards. The value of each card is in the range<span class=\"tex2jax_process\">$[-10^{9}, 10^{9}]$</span>. Thecards are dealt in the same order they are given in theinput.</p>",
+    "text": "The first line of the input contains a single integer $1 <= N <= 1\\, 000\\, 000, the number of cards in the deck. The second line of input contains N$ space-separated integers, the values on the cards. The value of each card is in the range [-10^{9}, 10^{9}]. The cards are dealt in the same order they are given in the input."
+  },
+  "OutputSection": {
+    "html": "<p>Output the largest attainable payout. The answer isconsidered correct if the absolute error is less than<span class=\"tex2jax_process\">$10^{-6}$</span>, or the relativeerror is less than <span class=\"tex2jax_process\">$10^{-9}$</span>.</p><h2>Sample Explanation</h2><p>In the first sample, by calling “Stop Counting!” before the<span class=\"tex2jax_process\">$-10$</span> and “StartCounting!” before the final <span class=\"tex2jax_process\">$10$</span>, we can achieve an average of<span class=\"tex2jax_process\">$10.0$</span> with the cards thatare counted.</p><p>In the second sample, all values are negative, so the beststrategy is to call “Stop Counting!” before the first card isdealt and call “Start Counting!” after the last card is dealt.Since no cards were counted, the average of the counted cardsis <span class=\"tex2jax_process\">$0.0$</span>.</p>",
+    "text": "Output the largest attainable payout. The answer is considered correct if the absolute error is less than 10^{-6}, or the relative error is less than 10^{-9}. Sample Explanation In the first sample, by calling “Stop Counting!” before the -10 and “Start Counting!” before the final 10, we can achieve an average of 10.0 with the cards that are counted. In the second sample, all values are negative, so the best strategy is to call “Stop Counting!” before the first card is dealt and call “Start Counting!” after the last card is dealt. Since no cards were counted, the average of the counted cards is 0.0."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n10 10 -10 -4 10",
+      "output": "10.000000000"
+    },
+    {
+      "input": "4\n-3 -1 -4 -1",
+      "output": "0.000000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2019 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "89",
+    "fullSolves": "707",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/rationalsequence3",
+  "ProblemTitle": "A Rational Sequence (Take 3)",
+  "ProblemSlug": "rationalsequence3",
+  "ProblemDescription": "A sequence of positive rational numbers is defined as follows: An infinite full binary tree labeled by positive rational numbers is defined by: The label of the root is 1/1. The left child of label p/q is p/(p+q). The right child of label p/q is (p+q)/q. The top of the tree is shown in the following figure: The sequence is defined by doing a level order (breadth first) traversal of the tree (indicated by the light dashed line). So that:\\[ F(1) = 1/1, F(2) = 1/2, F(3) = 2/1, F(4) = 1/3, F(5) = 3/2, F(6) = 2/3, \\ldots \\] Write a program to compute the n^{\\text {th}} element of the sequence, F(n). Does this problem sound familiar? Well it should! We had variations of this problem at the 2014 and 2015 Greater NY ACM ICPC Regionals. Input The first line of input contains a single integer P, (1 \\le P \\le 1\\, 000), which is the number of data sets that follow. Each data set should be processed identically and independently. Each data set consists of a single line of input. It contains the data set number, K, and the index, N, of the sequence element to compute ($1 \\le N \\le 2\\, 147\\, 483\\, 647$). Output For each data set there is a single line of output. It contains the data set number, K, followed by a single space which is then followed by the numerator of the fraction, followed immediately by a forward slash (‘/’) followed immediately by the denominator of the fraction. Inputs will be chosen so neither the numerator nor the denominator will overflow an 32-bit unsigned integer.",
+  "ProblemDescriptionHtml": "<p>A sequence of positive rational numbers is defined asfollows:</p><p>An infinite full binary tree labeled by positive rationalnumbers is defined by:</p><ul class=\"itemize\"><li><p>The label of the root is <span class=\"tex2jax_process\">$1/1$</span>.</p></li><li><p>The left child of label <span class=\"tex2jax_process\">$p/q$</span> is <span class=\"tex2jax_process\">$p/(p+q)$</span>.</p></li><li><p>The right child of label <span class=\"tex2jax_process\">$p/q$</span> is <span class=\"tex2jax_process\">$(p+q)/q$</span>.</p></li></ul><p>The top of the tree is shown in the following figure:</p><div class=\"figure\"><center><img src=\"/problems/rationalsequence3/file/statement/en/img-0001.png\" alt=\"\\includegraphics[]{f1.png}\" style=\"width:; height:\"><br></center></div><p>The sequence is defined by doing a level order (breadthfirst) traversal of the tree (indicated by the light dashedline). So that:</p><span class=\"tex2jax_process\">\\[ F(1) = 1/1,F(2) = 1/2, F(3) = 2/1, F(4) = 1/3, F(5) = 3/2, F(6) = 2/3,\\ldots \\]</span><p>Write a program to compute the <span class=\"tex2jax_process\">$n^{\\text {th}}$</span> element of thesequence, <span class=\"tex2jax_process\">$F(n)$</span>. Doesthis problem sound familiar? Well it should! We had variationsof this problem at the <span class=\"tex2jax_process\">$2014$</span> and <span class=\"tex2jax_process\">$2015$</span> Greater NY ACM ICPCRegionals.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$P$</span>, (<span class=\"tex2jax_process\">$1 \\le P \\le 1\\, 000$</span>), which is thenumber of data sets that follow. Each data set should beprocessed identically and independently. Each data set consistsof a single line of input. It contains the data set number,<span class=\"tex2jax_process\">$K$</span>, and the index,<span class=\"tex2jax_process\">$N$</span>, of the sequenceelement to compute (<span class=\"tex2jax_process\">$1 \\le N \\le2\\, 147\\, 483\\, 647$</span>).</p><h2>Output</h2><p>For each data set there is a single line of output. Itcontains the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by a single space whichis then followed by the numerator of the fraction, followedimmediately by a forward slash (‘<tt class=\"ttfamily\">/</tt>’)followed immediately by the denominator of the fraction. Inputswill be chosen so neither the numerator nor the denominatorwill overflow an <span class=\"tex2jax_process\">$32$</span>-bit<b class=\"bfseries\">unsigned</b> integer.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$P$</span>, (<span class=\"tex2jax_process\">$1 \\le P \\le 1\\, 000$</span>), which is thenumber of data sets that follow. Each data set should beprocessed identically and independently. Each data set consistsof a single line of input. It contains the data set number,<span class=\"tex2jax_process\">$K$</span>, and the index,<span class=\"tex2jax_process\">$N$</span>, of the sequenceelement to compute (<span class=\"tex2jax_process\">$1 \\le N \\le2\\, 147\\, 483\\, 647$</span>).</p>",
+    "text": "The first line of input contains a single integer P, (1 \\le P \\le 1\\, 000), which is the number of data sets that follow. Each data set should be processed identically and independently. Each data set consists of a single line of input. It contains the data set number, K, and the index, N, of the sequence element to compute ($1 \\le N \\le 2\\, 147\\, 483\\, 647$)."
+  },
+  "OutputSection": {
+    "html": "<p>For each data set there is a single line of output. Itcontains the data set number, <span class=\"tex2jax_process\">$K$</span>, followed by a single space whichis then followed by the numerator of the fraction, followedimmediately by a forward slash (‘<tt class=\"ttfamily\">/</tt>’)followed immediately by the denominator of the fraction. Inputswill be chosen so neither the numerator nor the denominatorwill overflow an <span class=\"tex2jax_process\">$32$</span>-bit<b class=\"bfseries\">unsigned</b> integer.</p>",
+    "text": "For each data set there is a single line of output. It contains the data set number, K, followed by a single space which is then followed by the numerator of the fraction, followed immediately by a forward slash (‘/’) followed immediately by the denominator of the fraction. Inputs will be chosen so neither the numerator nor the denominator will overflow an 32-bit unsigned integer."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 1\n2 4\n3 11\n4 1431655765",
+      "output": "1 1/1\n2 1/3\n3 5/2\n4 2178309/1346269"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "source": "2016 Greater New York Region ACM Regional Contest",
+    "fastest": "0.00",
+    "shortest": "86",
+    "fullSolves": "1708",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "1895"
+    ]
+  }
+}

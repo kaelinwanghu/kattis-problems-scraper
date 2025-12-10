@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/heathercode",
+  "ProblemTitle": "Heather Code",
+  "ProblemSlug": "heathercode",
+  "ProblemDescription": "January 26, 2020. Photo by osseous Heather Grey has decided she would like to unlock the combination lock that USC has used to lock up Tommy Trojan before the UCLA versus USC football game. The multi-ring combination lock has 7 rings on it. Each ring has the 10 digits 0,1,2,\\dots 9 printed on it in that order. One row of the lock represents the code. Initially, the code entered is 0000000. Heather wants to crack the lock, so she needs to try every possible digit combination. The rings must be turned one digit at a time and can only be turned in one direction, so that it takes one turn to get from 0 to 1, one turn to get from 1 to 2, and so on, and one turn to get from 9 to 0. Heather wants to take the least number of turns possible, so she uses the following procedure: every second, she chooses a ring and moves it by one turn, such that she always chooses the rightmost ring that will not cause her to try a code she’s already tried. (If it’s impossible for her to choose such a ring, she stops.) Here is a table of the codes Heather tries for n turns, with 0 <= n <= 20: $\\begin{array}{l|l} 0 & 0000000\\\\ 1 & 0000001\\\\ 2 & 0000002\\\\ 3 & 0000003\\\\ 4 & 0000004\\\\ 5 & 0000005\\\\ 6 & 0000006\\\\ 7 & 0000007\\\\ 8 & 0000008\\\\ 9 & 0000009\\\\ 10 & 0000019\\\\ 11 & 0000010\\\\ 12 & 0000011\\\\ 13 & 0000012\\\\ 14 & 0000013\\\\ 15 & 0000014\\\\ 16 & 0000015\\\\ 17 & 0000016\\\\ 18 & 0000017\\\\ 19 & 0000018\\\\ 20 & 0000028 \\end{array}$ Input The only line of the input contains the integer ($1 <= n <= 9\\, 999\\, 999$). Output Print 7 digits representing the code that Heather tries on her nth turn. It is guaranteed that Heather will make at least n turns.",
+  "ProblemDescriptionHtml": "<div class=\"figure\"><center><div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/heathercode/file/statement/en/img-0001.jpg\" alt=\"/problems/heathercode/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">January 26, 2020. Photo by osseous</div></div></center></div><p>Heather Grey has decided she would like to unlock thecombination lock that USC has used to lock up Tommy Trojanbefore the UCLA versus USC football game.</p><p>The multi-ring combination lock has <span class=\"tex2jax_process\">$7$</span> rings on it. Each ring has the 10digits <span class=\"tex2jax_process\">$0,1,2,\\dots 9$</span>printed on it in that order. One row of the lock represents thecode. Initially, the code entered is <span class=\"tex2jax_process\">$0000000$</span>. Heather wants to crack thelock, so she needs to try every possible digit combination. Therings must be turned one digit at a time and can only be turnedin one direction, so that it takes one turn to get from<span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$1$</span>, one turn to get from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$2$</span>, and so on, and one turn to getfrom <span class=\"tex2jax_process\">$9$</span> to <span class=\"tex2jax_process\">$0$</span>. Heather wants to take the leastnumber of turns possible, so she uses the following procedure:every second, she chooses a ring and moves it by one turn, suchthat she always chooses the rightmost ring that will not causeher to try a code she’s already tried. (If it’s impossible forher to choose such a ring, she stops.)</p><p>Here is a table of the codes Heather tries for <span class=\"tex2jax_process\">$n$</span> turns, with <span class=\"tex2jax_process\">$0 \\leq n \\leq 20$</span>:</p><p><span class=\"tex2jax_process\">$\\begin{array}{l|l} 0 &amp;0000000\\\\ 1 &amp; 0000001\\\\ 2 &amp; 0000002\\\\ 3 &amp; 0000003\\\\4 &amp; 0000004\\\\ 5 &amp; 0000005\\\\ 6 &amp; 0000006\\\\ 7 &amp;0000007\\\\ 8 &amp; 0000008\\\\ 9 &amp; 0000009\\\\ 10 &amp;0000019\\\\ 11 &amp; 0000010\\\\ 12 &amp; 0000011\\\\ 13 &amp;0000012\\\\ 14 &amp; 0000013\\\\ 15 &amp; 0000014\\\\ 16 &amp;0000015\\\\ 17 &amp; 0000016\\\\ 18 &amp; 0000017\\\\ 19 &amp;0000018\\\\ 20 &amp; 0000028 \\end{array}$</span></p><h2>Input</h2><p>The only line of the input contains the integer(<span class=\"tex2jax_process\">$1 \\leq n \\leq 9\\, 999\\,999$</span>).</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$7$</span> digitsrepresenting the code that Heather tries on her <span class=\"tex2jax_process\">$n$</span>th turn. It is guaranteed thatHeather will make at least <span class=\"tex2jax_process\">$n$</span> turns.</p>",
+  "InputSection": {
+    "html": "<p>The only line of the input contains the integer(<span class=\"tex2jax_process\">$1 \\leq n \\leq 9\\, 999\\,999$</span>).</p>",
+    "text": "The only line of the input contains the integer ($1 <= n <= 9\\, 999\\, 999$)."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$7$</span> digitsrepresenting the code that Heather tries on her <span class=\"tex2jax_process\">$n$</span>th turn. It is guaranteed thatHeather will make at least <span class=\"tex2jax_process\">$n$</span> turns.</p>",
+    "text": "Print 7 digits representing the code that Heather tries on her nth turn. It is guaranteed that Heather will make at least n turns."
+  },
+  "SampleIO": [
+    {
+      "input": "1",
+      "output": "0000001"
+    },
+    {
+      "input": "10",
+      "output": "0000019"
+    },
+    {
+      "input": "20",
+      "output": "0000028"
+    },
+    {
+      "input": "100",
+      "output": "0000190"
+    },
+    {
+      "input": "9999999",
+      "output": "9000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jacob Zhang"
+    ],
+    "source": "CodeSprintLA 2020 (UCLA ACM-ICPC)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "48",
+    "fullSolves": "35",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

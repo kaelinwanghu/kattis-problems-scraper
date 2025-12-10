@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/dronedelivery",
+  "ProblemTitle": "Drone Delivery",
+  "ProblemSlug": "dronedelivery",
+  "ProblemDescription": "As head of engineering at Redwood Industries, a massive online retailer, you have recently been told by your top secret engineering team that drone delivery for your products can now be done! Excited, you bounce on this opportunity to test out the system, and see what can happen. In your first trial, you send out 40 drones to deliver packages, but all of the drones lost connection with the base, and ended up getting lost! After hours of brainstorming, you have devised a plan that you think will work: a connection system capable of sending messages through drones. Each drone acts as both a receiver and sender, so you can create chains of drones to send messages. Your goal is to set up the minimum number of connections, so each drone can talk to each other. For example if Drone A is closest to Drone B and Drone B is closest to Drone C, to send a message from A to C, you would go from A to B, then B to C. However, as the government is regulated airspace, the cost of setting up communication between two drones is directly proportional to the distance between the drones. Unfortunately, a big issue is that the drones are constantly making deliveries, so two drones that were close before, may not be close later. Therefore, you need to change your connections so that you, at all times, have the cheapest connection system, to keep the executives at Redwood Industries happy. As a result, your goal is to figure out the number of times that you will need to change connections. You can assume that each drone moves linearly with a fixed velocity, and that no two drones will collide. Lastly, any communication network that becomes optimal at time t > 0 will be optimal for any time v, such that t<v<t+10^{-6}, where the initial optimal network is guaranteed to be unique. Input For each input, you can have multiple test cases. For each test case, the first line will contain the number of drones, d (2 <= d <= 50). The next d lines will contain the integers $a, b, c, v_ a, v_ b, v_ c, where a,b,c$ are the initial drone location (-150 <= a,b,c <= 150) and d, e, f are the components of the drone’s velocity in km/h ($-100 <= v_ a,v_ b,v_ c <= 100$). Output For each test case display number of times communication system should be set up or changed.",
+  "ProblemDescriptionHtml": "<p>As head of engineering at Redwood Industries, a massiveonline retailer, you have recently been told by your top secretengineering team that drone delivery for your products can nowbe done! Excited, you bounce on this opportunity to test outthe system, and see what can happen. In your first trial, yousend out 40 drones to deliver packages, but all of the droneslost connection with the base, and ended up getting lost! Afterhours of brainstorming, you have devised a plan that you thinkwill work: a connection system capable of sending messagesthrough drones. Each drone acts as both a receiver and sender,so you can create chains of drones to send messages. Your goalis to set up the minimum number of connections, so each dronecan talk to each other. For example if Drone A is closest toDrone B and Drone B is closest to Drone C, to send a messagefrom A to C, you would go from A to B, then B to C. However, asthe government is regulated airspace, the cost of setting upcommunication between two drones is directly proportional tothe distance between the drones. Unfortunately, a big issue isthat the drones are constantly making deliveries, so two dronesthat were close before, may not be close later. Therefore, youneed to change your connections so that you, at all times, havethe cheapest connection system, to keep the executives atRedwood Industries happy. As a result, your goal is to figureout the number of times that you will need to changeconnections.</p><p>You can assume that each drone moves linearly with a fixedvelocity, and that no two drones will collide. Lastly, anycommunication network that becomes optimal at time <span class=\"tex2jax_process\">$t &gt; 0$</span> will be optimal for anytime <span class=\"tex2jax_process\">$v$</span>, such that<span class=\"tex2jax_process\">$t&lt;v&lt;t+10^{-6}$</span>,where the initial optimal network is guaranteed to beunique.</p><h2>Input</h2><p>For each input, you can have multiple test cases. For eachtest case, the first line will contain the number of drones,<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$2 \\leq d \\leq 50$</span>). The next<span class=\"tex2jax_process\">$d$</span> lines will contain theintegers <span class=\"tex2jax_process\">$a, b, c, v_ a, v_ b, v_c$</span>, where <span class=\"tex2jax_process\">$a,b,c$</span>are the initial drone location (<span class=\"tex2jax_process\">$-150 \\leq a,b,c \\leq 150$</span>) and<span class=\"tex2jax_process\">$d, e, f$</span> are thecomponents of the drone’s velocity in km/h (<span class=\"tex2jax_process\">$-100 \\leq v_ a,v_ b,v_ c \\leq100$</span>).</p><h2>Output</h2><p>For each test case display number of times communicationsystem should be set up or changed.</p>",
+  "InputSection": {
+    "html": "<p>For each input, you can have multiple test cases. For eachtest case, the first line will contain the number of drones,<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$2 \\leq d \\leq 50$</span>). The next<span class=\"tex2jax_process\">$d$</span> lines will contain theintegers <span class=\"tex2jax_process\">$a, b, c, v_ a, v_ b, v_c$</span>, where <span class=\"tex2jax_process\">$a,b,c$</span>are the initial drone location (<span class=\"tex2jax_process\">$-150 \\leq a,b,c \\leq 150$</span>) and<span class=\"tex2jax_process\">$d, e, f$</span> are thecomponents of the drone’s velocity in km/h (<span class=\"tex2jax_process\">$-100 \\leq v_ a,v_ b,v_ c \\leq100$</span>).</p>",
+    "text": "For each input, you can have multiple test cases. For each test case, the first line will contain the number of drones, d (2 <= d <= 50). The next d lines will contain the integers $a, b, c, v_ a, v_ b, v_ c, where a,b,c$ are the initial drone location (-150 <= a,b,c <= 150) and d, e, f are the components of the drone’s velocity in km/h ($-100 <= v_ a,v_ b,v_ c <= 100$)."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case display number of times communicationsystem should be set up or changed.</p>",
+    "text": "For each test case display number of times communication system should be set up or changed."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n50 50 50 0 0 0\n-15 -25 -35 0 0 0",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "CodePSU"
+    ],
+    "source": "CodePSU 2017 Advanced",
+    "fastest": "0.02",
+    "shortest": "5910",
+    "fullSolves": "1",
+    "ratio": "25%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/permrle",
+  "ProblemTitle": "PermRLE",
+  "ProblemSlug": "permrle",
+  "ProblemDescription": "You’ve invented a slight modification of the run-length encoding (RLE) compression algorithm, called PermRLE. To compress a string, this algorithm chooses some permutation of integers between 1 and k, applies this permutation to the first k letters of the given string, then to the next block of k letters, and so on. The length of the string must be divisible by k. After permuting all blocks, the new string is compressed using RLE, which is described later. To apply the given permutation p to a block of k letters means to place the p[1]-th of these letters in the first position, then p[2]-th of these letters in the second position, and so on. For example, applying the permutation $\\{ 3,1,4,2\\} $ to the block “abcd” yields “cadb”. Applying it to the longer string “abcdefghijkl” in blocks yields “cadbgehfkilj”. The permuted string is then compressed using run-length encoding. To simplify, we will consider the compressed size of the string to be the number of groups of consecutive equal letters. For example, the compressed size of “aabcaaaa” is 4; the first of the four groups is a group of two letters “a”, then two groups “b” and “c” each containing only one letter, and finally a longer group of letters “a”. Obviously, the compressed size may depend on the chosen permutation. Since the goal of compression algorithms is to minimize the size of the compressed text, it is your job to choose the permutation that yields the smallest possible compressed size, and output that size. Input The first line of input gives the number of cases, N, 1 \\le N \\le 20. N test cases follow. The first line of each case will contain k, 2 <= k <= 16. The second line will contain S, the string to be compressed. The length of S will be at most 50\\, 000. S will contain only lowercase letters ‘a’ through ‘z’. The length of S will be divisible by k. Output For each test case you should output one line containing “Case #X: Y” (quotes for clarity) where X is the number of the test case and Y is the minimum compressed size of S.",
+  "ProblemDescriptionHtml": "<p>You’ve invented a slight modification of the run-lengthencoding (RLE) compression algorithm, called PermRLE.</p><p>To compress a string, this algorithm chooses somepermutation of integers between 1 and <span class=\"tex2jax_process\">$k$</span>, applies this permutation to thefirst <span class=\"tex2jax_process\">$k$</span> letters of thegiven string, then to the next block of <span class=\"tex2jax_process\">$k$</span> letters, and so on. The length ofthe string must be divisible by <span class=\"tex2jax_process\">$k$</span>. After permuting all blocks, thenew string is compressed using RLE, which is describedlater.</p><p>To apply the given permutation <span class=\"tex2jax_process\">$p$</span> to a block of <span class=\"tex2jax_process\">$k$</span> letters means to place the<span class=\"tex2jax_process\">$p[1]$</span>-th of these lettersin the first position, then <span class=\"tex2jax_process\">$p[2]$</span>-th of these letters in thesecond position, and so on. For example, applying thepermutation <span class=\"tex2jax_process\">$\\{ 3,1,4,2\\}$</span> to the block “abcd” yields “cadb”. Applying it to thelonger string “abcdefghijkl” in blocks yields“cadbgehfkilj”.</p><p>The permuted string is then compressed using run-lengthencoding. To simplify, we will consider the <em>compressedsize</em> of the string to be the number of groups ofconsecutive equal letters. For example, the compressed size of“aabcaaaa” is 4; the first of the four groups is a group of twoletters “a”, then two groups “b” and “c” each containing onlyone letter, and finally a longer group of letters “a”.</p><p>Obviously, the compressed size may depend on the chosenpermutation. Since the goal of compression algorithms is tominimize the size of the compressed text, it is your job tochoose the permutation that yields the smallest possiblecompressed size, and output that size.</p><h3>Input</h3><p>The first line of input gives the number of cases,<span class=\"tex2jax_process\">$N, 1 \\le N \\le 20$</span>.<span class=\"tex2jax_process\">$N$</span> test cases follow.</p><p>The first line of each case will contain <span class=\"tex2jax_process\">$k, 2 \\leq k \\leq 16$</span>. The second linewill contain <span class=\"tex2jax_process\">$S$</span>, thestring to be compressed. The length of <span class=\"tex2jax_process\">$S$</span> will be at most <span class=\"tex2jax_process\">$50\\, 000$</span>.</p><p><span class=\"tex2jax_process\">$S$</span> will contain onlylowercase letters ‘a’ through ‘z’. The length of <span class=\"tex2jax_process\">$S$</span> will be divisible by <span class=\"tex2jax_process\">$k$</span>.</p><h3>Output</h3><p>For each test case you should output one line containing“Case #<span class=\"tex2jax_process\">$X$</span>: <span class=\"tex2jax_process\">$Y$</span>” (quotes for clarity) where<span class=\"tex2jax_process\">$X$</span> is the number of thetest case and <span class=\"tex2jax_process\">$Y$</span> is theminimum compressed size of <span class=\"tex2jax_process\">$S$</span>.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4\nabcabcabcabc\n3\nabcabcabcabc",
+      "output": "Case #1: 7\nCase #2: 12"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "12 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Petr Mitrichev"
+    ],
+    "source": "Google Code Jam 2008 Round 2",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.08",
+    "shortest": "973",
+    "fullSolves": "18",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

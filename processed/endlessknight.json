@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/endlessknight",
+  "ProblemTitle": "Endless Knight",
+  "ProblemSlug": "endlessknight",
+  "ProblemDescription": "In the game of chess, there is a piece called the knight. A knight is special – instead of moving in a straight line like other pieces, it jumps in an \"L\" shape. Specifically, a knight can jump from square $(r_1, c_1) to (r_2, c_2) if and only if (r_1 - r_2)^2 + (c_1 - c_2)^2 = 5$. In this problem, one of our knights is going to undertake a chivalrous quest of moving from the top-left corner (the (1, 1) square) to the bottom-right corner (the $(H, W)$ square) on a gigantic board. The chessboard is of height H and width W. Here are some restrictions you need to know. The knight is so straightforward and ardent that he is only willing to move towards the right and the bottom. In other words, in each step he only moves to a square with a bigger row number and a bigger column number. Note that, this might mean that there is no way to achieve his goal, for example, on a $3* 10$ board. There are R squares on the chessboard that contain rocks with evil power. Your knight may not land on any of such squares, although flying over them during a jump is allowed. Your task is to find the number of unique ways for the knight to move from the top-left corner to the bottom-right corner, under the above restrictions. It should be clear that sometimes the answer is huge. You are asked to output the remainder of the answer when divided by 10\\, 007, a prime number. Input Input begins with a line containing a single integer, N. N test cases follow. The first line of each test case contains 3 integers, H, W, and R. The next R lines each contain 2 integers each, r and c, the row and column numbers of one rock. You may assume that $(1, 1) and (H, W)$ never contain rocks and that no two rocks are at the same position. You may assume that $1 <= N <= 15, 0 <= R <= 10, 1 <= W <= 10^8, 1 <= H <= 10^8, 1 <= r <= H, 1 <= c <= W$. Output For each test case, output a single line of output, prefixed by “Case #X:”, where X is the 1-based case number, followed by a single integer indicating the number of ways of reaching the goal, modulo 10\\, 007.",
+  "ProblemDescriptionHtml": "<p>In the game of chess, there is a piece called the knight. Aknight is special – instead of moving in a straight line likeother pieces, it jumps in an \"L\" shape. Specifically, a knightcan jump from square <span class=\"tex2jax_process\">$(r_1,c_1)$</span> to <span class=\"tex2jax_process\">$(r_2,c_2)$</span> if and only if <span class=\"tex2jax_process\">$(r_1- r_2)^2 + (c_1 - c_2)^2 = 5$</span>.</p><p>In this problem, one of our knights is going to undertake achivalrous quest of moving from the top-left corner (the<span class=\"tex2jax_process\">$(1, 1)$</span> square) to thebottom-right corner (the <span class=\"tex2jax_process\">$(H,W)$</span> square) on a gigantic board. The chessboard is ofheight <span class=\"tex2jax_process\">$H$</span> and width<span class=\"tex2jax_process\">$W$</span>.</p><p>Here are some restrictions you need to know.</p><ul class=\"itemize\"><li><p>The knight is so straightforward and ardent that he isonly willing to move towards the right and the bottom. Inother words, in each step he only moves to a square with abigger row number and a bigger column number. Note that,this might mean that there is no way to achieve his goal,for example, on a <span class=\"tex2jax_process\">$3\\times10$</span> board.</p></li><li><p>There are <span class=\"tex2jax_process\">$R$</span>squares on the chessboard that contain rocks with evilpower. Your knight may not land on any of such squares,although flying over them during a jump is allowed.</p></li></ul><p>Your task is to find the number of unique ways for theknight to move from the top-left corner to the bottom-rightcorner, under the above restrictions. It should be clear thatsometimes the answer is huge. You are asked to output theremainder of the answer when divided by <span class=\"tex2jax_process\">$10\\, 007$</span>, a prime number.</p><h2>Input</h2><p>Input begins with a line containing a single integer,<span class=\"tex2jax_process\">$N$</span>. <span class=\"tex2jax_process\">$N$</span> test cases follow.</p><p>The first line of each test case contains <span class=\"tex2jax_process\">$3$</span> integers, <span class=\"tex2jax_process\">$H, W,$</span> and <span class=\"tex2jax_process\">$R$</span>. The next <span class=\"tex2jax_process\">$R$</span> lines each contain <span class=\"tex2jax_process\">$2$</span> integers each, <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span>, the row and column numbers of onerock. You may assume that <span class=\"tex2jax_process\">$(1,1)$</span> and <span class=\"tex2jax_process\">$(H, W)$</span>never contain rocks and that no two rocks are at the sameposition.</p><p>You may assume that <span class=\"tex2jax_process\">$1 \\leq N\\leq 15, 0 \\leq R \\leq 10, 1 \\leq W \\leq 10^8, 1 \\leq H \\leq10^8, 1 \\leq r \\leq H, 1 \\leq c \\leq W$</span>.</p><h2>Output</h2><p>For each test case, output a single line of output, prefixedby “<tt class=\"tt\">Case #</tt><span class=\"tex2jax_process\">$X$</span><tt class=\"tt\">:</tt>”, where<span class=\"tex2jax_process\">$X$</span> is the 1-based casenumber, followed by a single integer indicating the number ofways of reaching the goal, modulo <span class=\"tex2jax_process\">$10\\, 007$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a line containing a single integer,<span class=\"tex2jax_process\">$N$</span>. <span class=\"tex2jax_process\">$N$</span> test cases follow.</p><p>The first line of each test case contains <span class=\"tex2jax_process\">$3$</span> integers, <span class=\"tex2jax_process\">$H, W,$</span> and <span class=\"tex2jax_process\">$R$</span>. The next <span class=\"tex2jax_process\">$R$</span> lines each contain <span class=\"tex2jax_process\">$2$</span> integers each, <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span>, the row and column numbers of onerock. You may assume that <span class=\"tex2jax_process\">$(1,1)$</span> and <span class=\"tex2jax_process\">$(H, W)$</span>never contain rocks and that no two rocks are at the sameposition.</p><p>You may assume that <span class=\"tex2jax_process\">$1 \\leq N\\leq 15, 0 \\leq R \\leq 10, 1 \\leq W \\leq 10^8, 1 \\leq H \\leq10^8, 1 \\leq r \\leq H, 1 \\leq c \\leq W$</span>.</p>",
+    "text": "Input begins with a line containing a single integer, N. N test cases follow. The first line of each test case contains 3 integers, H, W, and R. The next R lines each contain 2 integers each, r and c, the row and column numbers of one rock. You may assume that $(1, 1) and (H, W)$ never contain rocks and that no two rocks are at the same position. You may assume that $1 <= N <= 15, 0 <= R <= 10, 1 <= W <= 10^8, 1 <= H <= 10^8, 1 <= r <= H, 1 <= c <= W$."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a single line of output, prefixedby “<tt class=\"tt\">Case #</tt><span class=\"tex2jax_process\">$X$</span><tt class=\"tt\">:</tt>”, where<span class=\"tex2jax_process\">$X$</span> is the 1-based casenumber, followed by a single integer indicating the number ofways of reaching the goal, modulo <span class=\"tex2jax_process\">$10\\, 007$</span>.</p>",
+    "text": "For each test case, output a single line of output, prefixed by “Case #X:”, where X is the 1-based case number, followed by a single integer indicating the number of ways of reaching the goal, modulo 10\\, 007."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 1 0\n4 4 1\n2 1\n3 3 0\n7 10 2\n1 2\n7 1\n4 4 1\n3 2",
+      "output": "Case #1: 1\nCase #2: 2\nCase #3: 0\nCase #4: 5\nCase #5: 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Junbin Teng",
+      "Xiaomin Chen"
+    ],
+    "source": "Google Code Jam 2008 Round 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "1145",
+    "fullSolves": "54",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

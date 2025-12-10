@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/tomosynthesis",
+  "ProblemTitle": "Tomosynthesis",
+  "ProblemSlug": "tomosynthesis",
+  "ProblemDescription": "Tomosynthesis is a medical imaging modality in which a 3D dataset is obtained algorithmically from a set of X-ray images taken in different directions within a limited range of angles. A larger range of angles normally gives a better reconstruction, but is more difficult to acquire. Arvid is working on a reconstruction algorithm for obtaining the 3D image, but so far it doesn’t seem to work when there are overlapping structures in any of the input images. The sample he will first reconstruct is a test object consisting of parallel equal-length cylinders of varying diameters that will be rotated around the axis of the cylinders. Figure 1: To the left, a cross section of the test object of sample input 1. The upper projection is not acceptable since the two larger cylinders overlap. In the lower projection no cylinders overlap, so this direction and a range of angles around it are okay. To the right, an illustration of the same test object from the side. Disregarding the fact that his algorithm will not work in practice, Arvid asks you for help. What is the largest range of angles in which the test object can be imaged without any cylinders overlapping in any of the images? An image is a plane projection of the structure perpendicular to the axes of the cylinders. Input The first line of input contains a single integer 2<= N<= 100 denoting the number of cylinders that constitute the test object. This is followed by N rows, each containing three floating point numbers x, y and r, denoting the x- and y-coordinate of the center of a cylinder, and the radius of that cylinder, respectively. The coordinates are in the range -1\\, 000<= x,y <= 1\\, 000 and the radius $0<r<= 1\\, 000$. None of the cylinders touch or overlap. Output Output a single number, the size in radians of the largest continuous range of projection directions over which no cylinders overlap. If no such angle exists output 0. Your answer should have an absolute error of at most 10^{-8}.",
+  "ProblemDescriptionHtml": "<p>Tomosynthesis is a medical imaging modality in which a 3Ddataset is obtained algorithmically from a set of X-ray imagestaken in different directions within a limited range of angles.A larger range of angles normally gives a betterreconstruction, but is more difficult to acquire. Arvid isworking on a reconstruction algorithm for obtaining the 3Dimage, but so far it doesn’t seem to work when there areoverlapping structures in any of the input images. The samplehe will first reconstruct is a test object consisting ofparallel equal-length cylinders of varying diameters that willbe rotated around the axis of the cylinders.</p><div id=\"a0000002038\" class=\"figure\"><center><img src=\"/problems/tomosynthesis/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{phantom}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: To the left, a cross section of the testobject of sample input 1. The upper projection is notacceptable since the two larger cylinders overlap. In thelower projection no cylinders overlap, so this directionand a range of angles around it are okay. To the right,an illustration of the same test object from the side.</div></center></div><p>Disregarding the fact that his algorithm will not work inpractice, Arvid asks you for help. What is the largest range ofangles in which the test object can be imaged without anycylinders overlapping in any of the images? An image is a planeprojection of the structure perpendicular to the axes of thecylinders.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$2\\leq N\\leq 100$</span> denotingthe number of cylinders that constitute the test object. Thisis followed by <span class=\"tex2jax_process\">$N$</span> rows,each containing three floating point numbers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span> and <span class=\"tex2jax_process\">$r$</span>, denoting the <span class=\"tex2jax_process\">$x$</span>- and <span class=\"tex2jax_process\">$y$</span>-coordinate of the center of acylinder, and the radius of that cylinder, respectively. Thecoordinates are in the range <span class=\"tex2jax_process\">$-1\\, 000\\leq x,y \\leq 1\\, 000$</span> andthe radius <span class=\"tex2jax_process\">$0&lt;r\\leq 1\\,000$</span>. None of the cylinders touch or overlap.</p><h2>Output</h2><p>Output a single number, the size in radians of the largestcontinuous range of projection directions over which nocylinders overlap. If no such angle exists output <tt>0</tt>.Your answer should have an absolute error of at most<span class=\"tex2jax_process\">$10^{-8}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$2\\leq N\\leq 100$</span> denotingthe number of cylinders that constitute the test object. Thisis followed by <span class=\"tex2jax_process\">$N$</span> rows,each containing three floating point numbers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span> and <span class=\"tex2jax_process\">$r$</span>, denoting the <span class=\"tex2jax_process\">$x$</span>- and <span class=\"tex2jax_process\">$y$</span>-coordinate of the center of acylinder, and the radius of that cylinder, respectively. Thecoordinates are in the range <span class=\"tex2jax_process\">$-1\\, 000\\leq x,y \\leq 1\\, 000$</span> andthe radius <span class=\"tex2jax_process\">$0&lt;r\\leq 1\\,000$</span>. None of the cylinders touch or overlap.</p>",
+    "text": "The first line of input contains a single integer 2<= N<= 100 denoting the number of cylinders that constitute the test object. This is followed by N rows, each containing three floating point numbers x, y and r, denoting the x- and y-coordinate of the center of a cylinder, and the radius of that cylinder, respectively. The coordinates are in the range -1\\, 000<= x,y <= 1\\, 000 and the radius $0<r<= 1\\, 000$. None of the cylinders touch or overlap."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single number, the size in radians of the largestcontinuous range of projection directions over which nocylinders overlap. If no such angle exists output <tt>0</tt>.Your answer should have an absolute error of at most<span class=\"tex2jax_process\">$10^{-8}$</span>.</p>",
+    "text": "Output a single number, the size in radians of the largest continuous range of projection directions over which no cylinders overlap. If no such angle exists output 0. Your answer should have an absolute error of at most 10^{-8}."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n-1 -1 0.5\n1 -1 0.25\n1 1 1",
+      "output": "0.511268019"
+    },
+    {
+      "input": "2\n0 0 1\n2 2 1",
+      "output": "1.570796327"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ulf Lundström"
+    ],
+    "source": "KTH Challenge 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1191",
+    "fullSolves": "29",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

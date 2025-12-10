@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/cheetahs",
+  "ProblemTitle": "Chasing the Cheetahs",
+  "ProblemSlug": "cheetahs",
+  "ProblemDescription": "A National Geographic film crew is visiting the ZOO this week. They are creating a documentary about animal speed and they would like to film one or more cheetahs running at full pace. A solitary running cheetah has been filmed successfully many times. Therefore, the crew is also after a much more spectacular feat: As many as possible cheetahs sprinting on parallel tracks filmed together in one shot. “No, that is impossible,” said the director. “We cannot squeeze those animals into some sort of a start box, as you probably imagine, and then open the box and make them run all at once. It is clearly too dangerous and unpredictable. No.” “Then let us make more boxes and open some of them earlier and some of them later,” said one of the filmmakers. “Could that work?” “And if we open the boxes with the slower cheetahs a bit earlier then after a while the faster ones will be overtaking the slower ones and that would be a great shot,” pointed out another filmmaker. “We would like to see the whole pack rather short with the last animals close the leading ones. As close as possible and at least for a moment.” It was a long and difficult discussion which ensued, but in the end the circumstances of the experiment were agreed upon. You are given the start time and the speed of each cheetah. The length of the pack, which is defined as the distance between the first and the last cheetah in the pack, might be different at different moments. Find the minimum length of the pack during the run, where all cheetahs must be running. You may also suppose that the track is so long that the minimum length of the pack happens at least a moment before the first cheetah reaches the finish line. All start boxes will be so close that you may consider them to be in the same place. The k-th cheetah will be released from its start box at the given time t_ k. The k-th cheetah is expected to run the whole distance at constant speed v_ k. Input The first line contains the number of cheetahs N ($1 <= N <= 100\\, 000). Next, there are N$ lines, each line contains two integers t_ k, v_ k separated by spaces and representing the start time and velocity of the k-th cheetah (1 <= k <= N). All input values t_ k and v_ k are positive and less than 10^5. Output Print a single line with one floating point number L specifying the minimum length of the running pack. Your answer should not differ from the correct answer by more than 10^{-2}. The length of the pack is the distance between the first and the last animal in the pack. The length can be measured at any time $T >= \\max _{k = 1, \\ldots , N} t_ k$. We suppose that each cheetah is running at a constant speed for all the time from the start and also at its moment of release from the start box.",
+  "ProblemDescriptionHtml": "<p>A National Geographic film crew is visiting the ZOO thisweek. They are creating a documentary about animal speed andthey would like to film one or more cheetahs running at fullpace. A solitary running cheetah has been filmed successfullymany times. Therefore, the crew is also after a much morespectacular feat: As many as possible cheetahs sprinting onparallel tracks filmed together in one shot.</p><p>“No, that is impossible,” said the director. “We cannotsqueeze those animals into some sort of a start box, as youprobably imagine, and then open the box and make them run allat once. It is clearly too dangerous and unpredictable.No.”</p><p>“Then let us make more boxes and open some of them earlierand some of them later,” said one of the filmmakers. “Couldthat work?”</p><p>“And if we open the boxes with the slower cheetahs a bitearlier then after a while the faster ones will be overtakingthe slower ones and that would be a great shot,” pointed outanother filmmaker. “We would like to see the whole pack rathershort with the last animals close the leading ones. As close aspossible and at least for a moment.”</p><p>It was a long and difficult discussion which ensued, but inthe end the circumstances of the experiment were agreedupon.</p><p>You are given the start time and the speed of each cheetah.The length of the pack, which is defined as the distancebetween the first and the last cheetah in the pack, might bedifferent at different moments. Find the minimum length of thepack during the run, where all cheetahs must be running. Youmay also suppose that the track is so long that the minimumlength of the pack happens at least a moment before the firstcheetah reaches the finish line.</p><p>All start boxes will be so close that you may consider themto be in the same place. The <span class=\"tex2jax_process\">$k$</span>-th cheetah will be released fromits start box at the given time <span class=\"tex2jax_process\">$t_ k$</span>. The <span class=\"tex2jax_process\">$k$</span>-th cheetah is expected to run thewhole distance at constant speed <span class=\"tex2jax_process\">$v_ k$</span>.</p><h2>Input</h2><p>The first line contains the number of cheetahs <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>). Next, there are <span class=\"tex2jax_process\">$N$</span> lines, each line contains twointegers <span class=\"tex2jax_process\">$t_ k$</span>,<span class=\"tex2jax_process\">$v_ k$</span> separated by spacesand representing the start time and velocity of the<span class=\"tex2jax_process\">$k$</span>-th cheetah(<span class=\"tex2jax_process\">$1 \\leq k \\leq N$</span>). Allinput values <span class=\"tex2jax_process\">$t_ k$</span> and<span class=\"tex2jax_process\">$v_ k$</span> are positive andless than <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>Output</h2><p>Print a single line with one floating point number<span class=\"tex2jax_process\">$L$</span> specifying the minimumlength of the running pack. Your answer should not differ fromthe correct answer by more than <span class=\"tex2jax_process\">$10^{-2}$</span>. The length of the pack isthe distance between the first and the last animal in the pack.The length can be measured at any time <span class=\"tex2jax_process\">$T \\geq \\max _{k = 1, \\ldots , N} t_k$</span>. We suppose that each cheetah is running at aconstant speed for all the time from the start and also at itsmoment of release from the start box.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the number of cheetahs <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>). Next, there are <span class=\"tex2jax_process\">$N$</span> lines, each line contains twointegers <span class=\"tex2jax_process\">$t_ k$</span>,<span class=\"tex2jax_process\">$v_ k$</span> separated by spacesand representing the start time and velocity of the<span class=\"tex2jax_process\">$k$</span>-th cheetah(<span class=\"tex2jax_process\">$1 \\leq k \\leq N$</span>). Allinput values <span class=\"tex2jax_process\">$t_ k$</span> and<span class=\"tex2jax_process\">$v_ k$</span> are positive andless than <span class=\"tex2jax_process\">$10^5$</span>.</p>",
+    "text": "The first line contains the number of cheetahs N ($1 <= N <= 100\\, 000). Next, there are N$ lines, each line contains two integers t_ k, v_ k separated by spaces and representing the start time and velocity of the k-th cheetah (1 <= k <= N). All input values t_ k and v_ k are positive and less than 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single line with one floating point number<span class=\"tex2jax_process\">$L$</span> specifying the minimumlength of the running pack. Your answer should not differ fromthe correct answer by more than <span class=\"tex2jax_process\">$10^{-2}$</span>. The length of the pack isthe distance between the first and the last animal in the pack.The length can be measured at any time <span class=\"tex2jax_process\">$T \\geq \\max _{k = 1, \\ldots , N} t_k$</span>. We suppose that each cheetah is running at aconstant speed for all the time from the start and also at itsmoment of release from the start box.</p>",
+    "text": "Print a single line with one floating point number L specifying the minimum length of the running pack. Your answer should not differ from the correct answer by more than 10^{-2}. The length of the pack is the distance between the first and the last animal in the pack. The length can be measured at any time $T >= \\max _{k = 1, \\ldots , N} t_ k$. We suppose that each cheetah is running at a constant speed for all the time from the start and also at its moment of release from the start box."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 1\n1 1",
+      "output": "0.000"
+    },
+    {
+      "input": "2\n1 99999\n99999 99999",
+      "output": "9999700002.000"
+    },
+    {
+      "input": "3\n1 1\n3 2\n4 3",
+      "output": "0.500"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "source": "CTU Open 2015",
+    "fastest": "0.02",
+    "shortest": "175",
+    "fullSolves": "76",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "100"
+    ]
+  }
+}

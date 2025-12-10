@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/generatordream",
+  "ProblemTitle": "Generator Dream",
+  "ProblemSlug": "generatordream",
+  "ProblemDescription": "Rem is playing a game that relies on random bits and is starting to get annoyed by all the random chance. Rem wants to win, not to gamble! So, Rem wants your help in avoiding the randomness as much as possible. The game generates randomness by starting with a secret seed x and a known prime p. Then the game generates a sequence of \"random\" numbers x_1, x_2, \\dots , x_i, \\dots and \"random\" bits $b_1, b_2, \\dots , b_i, \\dots $ by defining\\begin{equation*} x_i := 2^{i-1} x \\mod p, \\quad \\textrm{and} \\quad b_i := x_i \\mod 2 \\, . \\end{equation*} Rem has been playing for a while, and thinks they have enough information to guess the secret x. Given p and the first \\lceil \\log _2(p) \\rceil \"random\" bits, return the secret x for Rem. Input Input consists of a prime number p, ($2 <= p < 10^9) and a binary string b_1b_2 *s b_{\\lceil \\log _2(p)\\rceil }$ as described above. Output Display the value of x reduced modulo p. That is, the value of the secret seed x.",
+  "ProblemDescriptionHtml": "<p>Rem is playing a game that relies on random bits and isstarting to get annoyed by all the random chance. Rem wants towin, not to gamble! So, Rem wants your help in avoiding therandomness as much as possible.</p><p>The game generates randomness by starting with a secret seed<span class=\"tex2jax_process\">$x$</span> and a known prime<span class=\"tex2jax_process\">$p$</span>. Then the gamegenerates a sequence of \"random\" numbers <span class=\"tex2jax_process\">$x_1, x_2, \\dots , x_i, \\dots $</span> and\"random\" bits <span class=\"tex2jax_process\">$b_1, b_2, \\dots ,b_i, \\dots $</span> by defining</p><span class=\"tex2jax_process\">\\begin{equation*} x_i := 2^{i-1} x \\mod p,\\quad \\textrm{and} \\quad b_i := x_i \\mod 2 \\, .\\end{equation*}</span><p>Rem has been playing for a while, and thinks they haveenough information to guess the secret <span class=\"tex2jax_process\">$x$</span>. Given <span class=\"tex2jax_process\">$p$</span> and the first <span class=\"tex2jax_process\">$\\lceil \\log _2(p) \\rceil $</span> \"random\"bits, return the secret <span class=\"tex2jax_process\">$x$</span> for Rem.</p><h2>Input</h2><p>Input consists of a prime number <span class=\"tex2jax_process\">$p$</span>, (<span class=\"tex2jax_process\">$2\\leq p &lt; 10^9$</span>) and a binary string <span class=\"tex2jax_process\">$b_1b_2 \\cdots b_{\\lceil \\log _2(p)\\rceil}$</span> as described above.</p><h2>Output</h2><p>Display the value of <span class=\"tex2jax_process\">$x$</span> reduced modulo <span class=\"tex2jax_process\">$p$</span>. That is, the value of the secretseed <span class=\"tex2jax_process\">$x$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a prime number <span class=\"tex2jax_process\">$p$</span>, (<span class=\"tex2jax_process\">$2\\leq p &lt; 10^9$</span>) and a binary string <span class=\"tex2jax_process\">$b_1b_2 \\cdots b_{\\lceil \\log _2(p)\\rceil}$</span> as described above.</p>",
+    "text": "Input consists of a prime number p, ($2 <= p < 10^9) and a binary string b_1b_2 *s b_{\\lceil \\log _2(p)\\rceil }$ as described above."
+  },
+  "OutputSection": {
+    "html": "<p>Display the value of <span class=\"tex2jax_process\">$x$</span> reduced modulo <span class=\"tex2jax_process\">$p$</span>. That is, the value of the secretseed <span class=\"tex2jax_process\">$x$</span>.</p>",
+    "text": "Display the value of x reduced modulo p. That is, the value of the secret seed x."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1",
+      "output": "1"
+    },
+    {
+      "input": "5\n110",
+      "output": "3"
+    },
+    {
+      "input": "7\n110",
+      "output": "5"
+    },
+    {
+      "input": "257\n100000010",
+      "output": "3"
+    },
+    {
+      "input": "257\n110101100",
+      "output": "173"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jacob Skitsko"
+    ],
+    "source": "University of Alberta Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "206",
+    "fullSolves": "27",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

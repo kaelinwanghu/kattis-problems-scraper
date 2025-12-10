@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/matryoshka",
+  "ProblemTitle": "Матрёшка",
+  "ProblemSlug": "matryoshka",
+  "ProblemDescription": "Matryoshkas are sets of traditional Russian wooden dolls of decreasing size placed one inside the other. A matryoshka doll can be opened to reveal a smaller figure of the same sort inside, which has, in turn, another figure inside, and so on. Picture from Wikimedia Commons The Russian Matryoshka Museum recently exhibited a collection of similarly designed matryoshka sets, differing only in the number of nested dolls in each set. Unfortunately, some over-zealous (and obviously unsupervised) children separated these sets, placing all the individual dolls in a row. There are n dolls in the row, each with an integer size. You need to reassemble the matryoshka sets, knowing neither the number of sets nor the number of dolls in each set. You know only that every complete set consists of dolls with consecutive sizes from 1 to some number m, which may vary between the different sets. When reassembling the sets, you must follow these rules: You can put a doll or a nested group of dolls only inside a larger doll. You can combine two groups of dolls only if they are adjacent in the row. Once a doll becomes a member of a group, it cannot be transferred to another group or permanently separated from the group. It can be temporarily separated only when combining two groups. Your time is valuable, and you want to do this reassembly process as quickly as possible. The only time-consuming part of this task is opening and subsequently closing a doll, so you want to minimize how often you do this. For example, the minimum number of openings (and subsequent closings) when combining group [1, 2, 6] with the group [4] is two, since you have to open the dolls with sizes 6 and 4. When combining group [1, 2, 5] with the group [3, 4], you need to perform three openings. Write a program to calculate the minimum number of openings required to combine all disassembled matryoshka sets. Input The input consists of a single test case. A test case consists of two lines. The first line contains one integer n (1 \\le n \\le 500) representing the number of individual dolls in the row. The second line contains n positive integers specifying the sizes of the dolls in the order they appear in the row. Each size is between 1 and 500 inclusive. Output Display the minimum number of openings required when reassembling the matryoshka sets. If reassembling cannot be done (some of the kids might have been excessively zealous and taken some dolls), display the word impossible.",
+  "ProblemDescriptionHtml": "<p>Matryoshkas are sets of traditional Russian wooden dolls ofdecreasing size placed one inside the other. A matryoshka dollcan be opened to reveal a smaller figure of the same sortinside, which has, in turn, another figure inside, and soon.</p><div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/matryoshka/file/statement/en/img-0001.png\" alt=\"/problems/matryoshka/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Picture from Wikimedia Commons</div></div>The Russian Matryoshka Museum recently exhibited acollection of similarly designed matryoshka sets, differingonly in the number of nested dolls in each set. Unfortunately,some over-zealous (and obviously unsupervised) childrenseparated these sets, placing all the individual dolls in arow. There are <span class=\"tex2jax_process\">$n$</span> dollsin the row, each with an integer size. You need to reassemblethe matryoshka sets, knowing neither the number of sets nor thenumber of dolls in each set. You know only that every completeset consists of dolls with consecutive sizes from <span class=\"tex2jax_process\">$1$</span> to some number <span class=\"tex2jax_process\">$m$</span>, which may vary between thedifferent sets.<p>When reassembling the sets, you must follow these rules:</p><ul class=\"itemize\"><li><p>You can put a doll or a nested group of dolls onlyinside a larger doll.</p></li><li><p>You can combine two groups of dolls only if they areadjacent in the row.</p></li><li><p>Once a doll becomes a member of a group, it cannot betransferred to another group or permanently separated fromthe group. It can be temporarily separated only whencombining two groups.</p></li></ul><p>Your time is valuable, and you want to do this reassemblyprocess as quickly as possible. The only time-consuming part ofthis task is opening and subsequently closing a doll, so youwant to minimize how often you do this. For example, theminimum number of openings (and subsequent closings) whencombining group [1, 2, 6] with the group [4] is two, since youhave to open the dolls with sizes 6 and 4. When combining group[1, 2, 5] with the group [3, 4], you need to perform threeopenings.</p><p>Write a program to calculate the minimum number of openingsrequired to combine all disassembled matryoshka sets.</p><h2>Input</h2><p>The input consists of a single test case. A test caseconsists of two lines. The first line contains one integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 500$</span>) representing thenumber of individual dolls in the row. The second line contains<span class=\"tex2jax_process\">$n$</span> positive integersspecifying the sizes of the dolls in the order they appear inthe row. Each size is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$500$</span> inclusive.</p><h2>Output</h2><p>Display the minimum number of openings required whenreassembling the matryoshka sets. If reassembling cannot bedone (some of the kids might have been excessively zealous andtaken some dolls), display the word <tt class=\"tt\">impossible</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. A test caseconsists of two lines. The first line contains one integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 500$</span>) representing thenumber of individual dolls in the row. The second line contains<span class=\"tex2jax_process\">$n$</span> positive integersspecifying the sizes of the dolls in the order they appear inthe row. Each size is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$500$</span> inclusive.</p>",
+    "text": "The input consists of a single test case. A test case consists of two lines. The first line contains one integer n (1 \\le n \\le 500) representing the number of individual dolls in the row. The second line contains n positive integers specifying the sizes of the dolls in the order they appear in the row. Each size is between 1 and 500 inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>Display the minimum number of openings required whenreassembling the matryoshka sets. If reassembling cannot bedone (some of the kids might have been excessively zealous andtaken some dolls), display the word <tt class=\"tt\">impossible</tt>.</p>",
+    "text": "Display the minimum number of openings required when reassembling the matryoshka sets. If reassembling cannot be done (some of the kids might have been excessively zealous and taken some dolls), display the word impossible."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n1 2 3 2 4 1 3",
+      "output": "7"
+    },
+    {
+      "input": "7\n1 2 1 2 4 3 3",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2013",
+    "fastest": "0.06",
+    "shortest": "858",
+    "fullSolves": "231",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "304"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/kokids",
+  "ProblemTitle": "K.O. Kids",
+  "ProblemSlug": "kokids",
+  "ProblemDescription": "On his birthday party, Glen wants to play the most exciting game. It is called Splash Game. For this, his parents built a bridge, which goes over the full length of the family pool and can be seen as a $2 * n grid: it consists of n$ steps and at each step, there are two plates. The players go over the bridge one after the other in a fixed order. At each of the n steps, one of the two plates is fake and the player will fall into the pool with a big Splaaaaash when she steps onto it. Of course, a participant can be lucky and guess the real plate and will not fall (she might still fall later). Also the first player really has a tough time. To make it to the other side, she would need to guess the real plate at every step. The later players have the advantage that they can see what the others are doing and hence know for the already entered steps, which plate is the real one (if a player guesses the real plate, everybody sees it; if she guesses the fake one and falls, everybody knows that the other plate is the real one). The players proceed by a simple strategy. The first player starts by choosing the left plate on the first step. If she is correct, she switches to the right side and she will keep switching the side at every step (it is common knowledge that switching is a good idea). Every other player, once it is her turn, follows the correct choices as far as they are known and, afterwards, applies the switching strategy as well, i. e., if she stepped on the left plate on the previous step, she now steps on the right one and vice versa. Of course, the game is only fun if at least a few kids make it to the other side of the bridge. But it shouldn’t be too many either, since everybody has a great laugh when somebody is falling into the water. Given the number of kids and the planned layout of fake and real plates, output how many kids make it to the other side of the bridge. Figure 1: The bridge layout for Sample Input 4 (cracked squares indicate the fake plates). The first player will guess the first step correctly, but fall on the second step. The second player thus knows the correct choices for the first two steps and guesses the third and fourth one correctly by switching. In the end, three of the seven kids make it to the other side. Input The input consists of: One line with integers $n, k (1 <= n,k <= 10^3$), the length of the bridge and the number of kids. One string s of length n consisting of characters L and R. An L on position i indicates that the real plate at step i is the left one, an R indicates the right plate is the real one. Output Output a single integer, the number of kids who make it to the other side of the bridge.",
+  "ProblemDescriptionHtml": "<p>On his birthday party, Glen wants to play the most excitinggame. It is called <em>Splash Game</em>. For this, his parentsbuilt a bridge, which goes over the full length of the familypool and can be seen as a <span class=\"tex2jax_process\">$2\\times n$</span> grid: it consists of <span class=\"tex2jax_process\">$n$</span> steps and at each step, there aretwo plates. The players go over the bridge one after the otherin a fixed order. At each of the <span class=\"tex2jax_process\">$n$</span> steps, one of the two plates isfake and the player will fall into the pool with a big<em>Splaaaaash</em> when she steps onto it.</p><p>Of course, a participant can be lucky and guess the realplate and will not fall (she might still fall later). Also thefirst player really has a tough time. To make it to the otherside, she would need to guess the real plate at every step. Thelater players have the advantage that they can see what theothers are doing and hence know for the already entered steps,which plate is the real one (if a player guesses the realplate, everybody sees it; if she guesses the fake one andfalls, everybody knows that the other plate is the realone).</p><p>The players proceed by a simple strategy. The first playerstarts by choosing the left plate on the first step. If she iscorrect, she switches to the right side and she will keepswitching the side at every step (it is common knowledge thatswitching is a good idea). Every other player, once it is herturn, follows the correct choices as far as they are known and,afterwards, applies the switching strategy as well, i. e., ifshe stepped on the left plate on the previous step, she nowsteps on the right one and vice versa.</p><p>Of course, the game is only fun if at least a few kids makeit to the other side of the bridge. But it shouldn’t be toomany either, since everybody has a great laugh when somebody isfalling into the water. Given the number of kids and theplanned layout of fake and real plates, output how many kidsmake it to the other side of the bridge.</p><div id=\"a0000000004\" class=\"figure\"><center><p><img src=\"/problems/kokids/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.9\\textwidth ]{sample}\" style=\"width:90.00%\"></p><div class=\"caption\"><b>Figure 1</b>: The bridge layout for Sample Input 4(cracked squares indicate the fake plates). The firstplayer will guess the first step correctly, but fall onthe second step. The second player thus knows the correctchoices for the first two steps and guesses the third andfourth one correctly by switching. In the end, three ofthe seven kids make it to the other side.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with integers <span class=\"tex2jax_process\">$n,k$</span> (<span class=\"tex2jax_process\">$1 \\leq n,k \\leq10^3$</span>), the length of the bridge and the number ofkids.</p></li><li><p>One string <span class=\"tex2jax_process\">$s$</span> oflength <span class=\"tex2jax_process\">$n$</span> consistingof characters <tt class=\"ttfamily\">L</tt> and <tt class=\"ttfamily\">R</tt>. An <tt class=\"ttfamily\">L</tt> onposition <span class=\"tex2jax_process\">$i$</span> indicatesthat the real plate at step <span class=\"tex2jax_process\">$i$</span> is the left one, an <tt class=\"ttfamily\">R</tt> indicates the right plate is the realone.</p></li></ul><h2>Output</h2><p>Output a single integer, the number of kids who make it tothe other side of the bridge.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with integers <span class=\"tex2jax_process\">$n,k$</span> (<span class=\"tex2jax_process\">$1 \\leq n,k \\leq10^3$</span>), the length of the bridge and the number ofkids.</p></li><li><p>One string <span class=\"tex2jax_process\">$s$</span> oflength <span class=\"tex2jax_process\">$n$</span> consistingof characters <tt class=\"ttfamily\">L</tt> and <tt class=\"ttfamily\">R</tt>. An <tt class=\"ttfamily\">L</tt> onposition <span class=\"tex2jax_process\">$i$</span> indicatesthat the real plate at step <span class=\"tex2jax_process\">$i$</span> is the left one, an <tt class=\"ttfamily\">R</tt> indicates the right plate is the realone.</p></li></ul>",
+    "text": "The input consists of: One line with integers $n, k (1 <= n,k <= 10^3$), the length of the bridge and the number of kids. One string s of length n consisting of characters L and R. An L on position i indicates that the real plate at step i is the left one, an R indicates the right plate is the real one."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the number of kids who make it tothe other side of the bridge.</p>",
+    "text": "Output a single integer, the number of kids who make it to the other side of the bridge."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5\nLRL",
+      "output": "5"
+    },
+    {
+      "input": "3 2\nRRR",
+      "output": "0"
+    },
+    {
+      "input": "3 5\nLLL",
+      "output": "3"
+    },
+    {
+      "input": "8 7\nLLRLLLRR",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Marcel Wienöbst"
+    ],
+    "source": "German Collegiate Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "67",
+    "fullSolves": "17",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

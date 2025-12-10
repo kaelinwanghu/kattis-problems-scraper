@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/cellularmerging",
+  "ProblemTitle": "Cellular Merging",
+  "ProblemSlug": "cellularmerging",
+  "ProblemDescription": "It seems that wireless phone companies are merging all the time. As they merge, they have to unify their existing networks, and they may find that they don’t need to keep all their existing cellular towers. This could happen if the two merging networks have two towers that are close to one another – perhaps only one would really be necessary. Each company lays out its cellular towers in a regular formation. Different companies may use different layouts, such as squares, diamonds (a square turned 45 degrees), equilateral triangles, and hexagons. The figure below shows the possible layouts. Each intersection of two or more lines indicates a cellular tower location. We consider only a square area between (0,0) and (z,z). Given this area and cellular layouts for two different companies, determine the distance between the closest pair of towers from two the two different companies within the square (including the edges of the bounding square). Input Input consists of up to 1000 company merger descriptions. Each description starts with an line with an integer 0 < z <= 100, indicating the boundary width and height. After this are two lines, each giving the layout the cell towers for a company. Each layout is described by its type (‘square’, ‘diamond’, ‘triangle’, or ‘hex’), followed by a location of one of the towers in the network (as an $x~ y pair, where both x and y are integers, and 0<= x,y <= z$), followed by 1 <= s <= z, an integer representing the spacing between the towers (see the diagram). Input ends when z is zero. The location of the tower in a hexagonal pattern is at the bottom-left of the hexagon. Output For each merger description, print the distance between the closest pair of towers (one from each network) that are in the square boundary. The answer should be accurate to within 10^{-3} distance units.",
+  "ProblemDescriptionHtml": "<p>It seems that wireless phone companies are merging all thetime. As they merge, they have to unify their existingnetworks, and they may find that they don’t need to keep alltheir existing cellular towers. This could happen if the twomerging networks have two towers that are close to one another– perhaps only one would really be necessary.</p><p>Each company lays out its cellular towers in a regularformation. Different companies may use different layouts, suchas squares, diamonds (a square turned 45 degrees), equilateraltriangles, and hexagons. The figure below shows the possiblelayouts. Each intersection of two or more lines indicates acellular tower location.</p><center><img src=\"/problems/cellularmerging/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{cell_layouts}\" style=\"width:80.00%\"></center><p>We consider only a square area between <span class=\"tex2jax_process\">$(0,0)$</span> and <span class=\"tex2jax_process\">$(z,z)$</span>. Given this area and cellularlayouts for two different companies, determine the distancebetween the closest pair of towers from two the two differentcompanies within the square (including the edges of thebounding square).</p><h2>Input</h2><p>Input consists of up to 1000 company merger descriptions.Each description starts with an line with an integer<span class=\"tex2jax_process\">$0 &lt; z \\leq 100$</span>,indicating the boundary width and height. After this are twolines, each giving the layout the cell towers for a company.Each layout is described by its type (‘square’, ‘diamond’,‘triangle’, or ‘hex’), followed by a location of one of thetowers in the network (as an <span class=\"tex2jax_process\">$x~y$</span> pair, where both <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are integers, and <span class=\"tex2jax_process\">$0\\leq x,y \\leq z$</span>), followed by<span class=\"tex2jax_process\">$1 \\leq s \\leq z$</span>, aninteger representing the spacing between the towers (see thediagram). Input ends when <span class=\"tex2jax_process\">$z$</span> is zero. The location of the towerin a hexagonal pattern is at the bottom-left of thehexagon.</p><h2>Output</h2><p>For each merger description, print the distance between theclosest pair of towers (one from each network) that are in thesquare boundary. The answer should be accurate to within<span class=\"tex2jax_process\">$10^{-3}$</span> distanceunits.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of up to 1000 company merger descriptions.Each description starts with an line with an integer<span class=\"tex2jax_process\">$0 &lt; z \\leq 100$</span>,indicating the boundary width and height. After this are twolines, each giving the layout the cell towers for a company.Each layout is described by its type (‘square’, ‘diamond’,‘triangle’, or ‘hex’), followed by a location of one of thetowers in the network (as an <span class=\"tex2jax_process\">$x~y$</span> pair, where both <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are integers, and <span class=\"tex2jax_process\">$0\\leq x,y \\leq z$</span>), followed by<span class=\"tex2jax_process\">$1 \\leq s \\leq z$</span>, aninteger representing the spacing between the towers (see thediagram). Input ends when <span class=\"tex2jax_process\">$z$</span> is zero. The location of the towerin a hexagonal pattern is at the bottom-left of thehexagon.</p>",
+    "text": "Input consists of up to 1000 company merger descriptions. Each description starts with an line with an integer 0 < z <= 100, indicating the boundary width and height. After this are two lines, each giving the layout the cell towers for a company. Each layout is described by its type (‘square’, ‘diamond’, ‘triangle’, or ‘hex’), followed by a location of one of the towers in the network (as an $x~ y pair, where both x and y are integers, and 0<= x,y <= z$), followed by 1 <= s <= z, an integer representing the spacing between the towers (see the diagram). Input ends when z is zero. The location of the tower in a hexagonal pattern is at the bottom-left of the hexagon."
+  },
+  "OutputSection": {
+    "html": "<p>For each merger description, print the distance between theclosest pair of towers (one from each network) that are in thesquare boundary. The answer should be accurate to within<span class=\"tex2jax_process\">$10^{-3}$</span> distanceunits.</p>",
+    "text": "For each merger description, print the distance between the closest pair of towers (one from each network) that are in the square boundary. The answer should be accurate to within 10^{-3} distance units."
+  },
+  "SampleIO": [
+    {
+      "input": "10\nsquare 1 1 2\nsquare 2 2 2\n20\nsquare 4 7 8\ntriangle 3 3 10\n0",
+      "output": "1.41421\n3.8928"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1602",
+    "fullSolves": "12",
+    "ratio": "41%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

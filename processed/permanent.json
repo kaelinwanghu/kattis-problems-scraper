@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/permanent",
+  "ProblemTitle": "Permanent",
+  "ProblemSlug": "permanent",
+  "ProblemDescription": "The permanent of a square matrix is similar to the determinant, except that it does not alternate signs. Instead of subtracting terms, all terms in the expansion are added. Formally, for a square matrix A with n rows and n columns, let a_{i,j} denote the entry in row i, column j. The minor of row i and column j, denoted A_{i,j}, is the (n-1) * (n-1) matrix obtained by removing row i and column j from A. The permanent of A is defined recursively for $n \\ge 2$ as:\\[ \\text{perm}(A) = \\sum _{j=1}^{n} a_{r,j} * \\text{perm}(A_{r,j}), \\] where r is any row between 1 and n (the result is the same regardless of the row chosen). For a 1 * 1 matrix, the permanent is simply the value of its single element. Example: The permanent of\\[ \\begin{bmatrix} 2 & 3 \\\\ 5 & 7 \\end{bmatrix} \\] is $2 * 7 + 3 * 5 = 29$. Input A single integer n (1 \\le n \\le 10) — the size of the square matrix. n lines, each containing n space-separated integers. The j-th integer on the i-th line is a_{i,j}, the entry in row i, column j of the matrix. Each value satisfies |a_{i,j}| \\le 10. Output Print a single integer — the permanent of the input matrix.",
+  "ProblemDescriptionHtml": "<p>The permanent of a square matrix is similar to thedeterminant, except that it does not alternate signs. Insteadof subtracting terms, all terms in the expansion are added.</p><p>Formally, for a square matrix <span class=\"tex2jax_process\">$A$</span> with <span class=\"tex2jax_process\">$n$</span> rows and <span class=\"tex2jax_process\">$n$</span> columns, let <span class=\"tex2jax_process\">$a_{i,j}$</span> denote the entry in row<span class=\"tex2jax_process\">$i$</span>, column <span class=\"tex2jax_process\">$j$</span>. The <em>minor</em> of row<span class=\"tex2jax_process\">$i$</span> and column<span class=\"tex2jax_process\">$j$</span>, denoted <span class=\"tex2jax_process\">$A_{i,j}$</span>, is the <span class=\"tex2jax_process\">$(n-1) \\times (n-1)$</span> matrix obtainedby removing row <span class=\"tex2jax_process\">$i$</span> andcolumn <span class=\"tex2jax_process\">$j$</span> from<span class=\"tex2jax_process\">$A$</span>.</p><p>The permanent of <span class=\"tex2jax_process\">$A$</span> isdefined recursively for <span class=\"tex2jax_process\">$n \\ge2$</span> as:</p><span class=\"tex2jax_process\">\\[\\text{perm}(A) = \\sum _{j=1}^{n} a_{r,j} \\cdot\\text{perm}(A_{r,j}), \\]</span><p>where <span class=\"tex2jax_process\">$r$</span> is any rowbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$n$</span> (the result is thesame regardless of the row chosen).</p><p>For a <span class=\"tex2jax_process\">$1 \\times 1$</span>matrix, the permanent is simply the value of its singleelement.</p><p><b class=\"bfseries\">Example:</b> The permanentof</p><span class=\"tex2jax_process\">\\[ \\begin{bmatrix} 2 &amp;3 \\\\ 5 &amp; 7 \\end{bmatrix} \\]</span><p>is <span class=\"tex2jax_process\">$2 \\times 7 + 3 \\times 5 =29$</span>.</p><h2>Input</h2><ul class=\"itemize\"><li><p>A single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10$</span>) — the size ofthe square matrix.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining <span class=\"tex2jax_process\">$n$</span>space-separated integers. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th line is <span class=\"tex2jax_process\">$a_{i,j}$</span>, the entry in row<span class=\"tex2jax_process\">$i$</span>, column<span class=\"tex2jax_process\">$j$</span> of the matrix.Each value satisfies <span class=\"tex2jax_process\">$|a_{i,j}| \\le 10$</span>.</p></li></ul><h2>Output</h2><p>Print a single integer — the permanent of the inputmatrix.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>A single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10$</span>) — the size ofthe square matrix.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachcontaining <span class=\"tex2jax_process\">$n$</span>space-separated integers. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th line is <span class=\"tex2jax_process\">$a_{i,j}$</span>, the entry in row<span class=\"tex2jax_process\">$i$</span>, column<span class=\"tex2jax_process\">$j$</span> of the matrix.Each value satisfies <span class=\"tex2jax_process\">$|a_{i,j}| \\le 10$</span>.</p></li></ul>",
+    "text": "A single integer n (1 \\le n \\le 10) — the size of the square matrix. n lines, each containing n space-separated integers. The j-th integer on the i-th line is a_{i,j}, the entry in row i, column j of the matrix. Each value satisfies |a_{i,j}| \\le 10."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer — the permanent of the inputmatrix.</p>",
+    "text": "Print a single integer — the permanent of the input matrix."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n2 3\n5 7",
+      "output": "29"
+    },
+    {
+      "input": "3\n1 2 3\n4 5 6\n7 8 9",
+      "output": "450"
+    },
+    {
+      "input": "4\n-1 2 -3 -2\n4 5 6 7\n-8 0 3 1\n-4 -5 8 -6",
+      "output": "-1471"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Christian Yongwhan Lim"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "109",
+    "fullSolves": "69",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

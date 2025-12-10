@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/zamboni",
+  "ProblemTitle": "Rainbow Zamboni",
+  "ProblemSlug": "zamboni",
+  "ProblemDescription": "Pacman is cleaning his ice rink! The rink, like everything in PacMan’s universe, wraps! In other words, if you go off the edge of the rectangular rink to the right, you’ll end up in the same row on the left side of the rink. Go off of the left side of the rink, and you’ll end up on the right. Going up off the top of the rink causes you to end up in the same column but on the bottom. Go off of the bottom, and you’ll end up at the top. What makes this zamboni special is that when it cleans the ice, it leaves a color on the ice! At the start, the ice is colorless (white). Whenever the zamboni is on a cell of ice, it overwrites the color on that cell. Each color is represented by a capital letter of the alphabet. The colors are in alphabetical order. The zamboni switches to the next letter in the alphabet at each step, and wraps at the end of the alphabet. If the current color is P, the next color is Q. If the current color is Z, the next color is A. PacMan uses a very specific algorithm to clean the ice: stepSize <- 1 loop numSteps times Move stepSize steps in the current direction Rotate the direction of the zamboni 90 degrees clockwise Switch to the next color stepSize <- stepSize + 1 end loop The zamboni is originally facing up. Knowing where the zamboni starts, the size of the rink, and the number of steps taken, determine what the ice looks like after the zamboni has completed its run. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input consists of a single line with 5 space-separated integers, r\\ c\\ i\\ j\\ n, where: r (1 \\le r \\le 2\\, 000) is the number of rows of the ice rink c (1 \\le c \\le 2\\, 000) is the number of columns of the ice rink i (1 \\le i \\le r) is the starting row of the zamboni j (1 \\le j \\le c) is the starting column of the zamboni n (1 \\le n \\le 10^{18}) is the number of steps (numSteps in PacMan’s algorithm) Note that row 1 is the top row, and column 1 is the left column. Output Output the state of the ice rink after the zamboni has completed its run, as a $r * c$ grid of characters. Each character should be a capital letter (A-Z) representing the color of the ice, or a dot (.) if the ice is white, or an ’at’ sign (@) if the cell is the final location of the Zamboni.",
+  "ProblemDescriptionHtml": "<p>Pacman is cleaning his ice rink! The rink, like everythingin PacMan’s universe, wraps! In other words, if you go off theedge of the rectangular rink to the right, you’ll end up in thesame row on the left side of the rink. Go off of the left sideof the rink, and you’ll end up on the right. Going up off thetop of the rink causes you to end up in the same column but onthe bottom. Go off of the bottom, and you’ll end up at thetop.</p><p>What makes this zamboni special is that when it cleans theice, it leaves a color on the ice! At the start, the ice iscolorless (white). Whenever the zamboni is on a cell of ice, itoverwrites the color on that cell. Each color is represented bya capital letter of the alphabet. The colors are inalphabetical order. The zamboni switches to the next letter inthe alphabet at each step, and wraps at the end of thealphabet. If the current color is <tt class=\"ttfamily\">P</tt>,the next color is <tt class=\"ttfamily\">Q</tt>. If the currentcolor is <tt class=\"ttfamily\">Z</tt>, the next color is<tt class=\"ttfamily\">A</tt>.</p><p>PacMan uses a very specific algorithm to clean the ice:</p><pre>stepSize &lt;- 1loop numSteps timesMove stepSize steps in the current directionRotate the direction of the zamboni 90 degrees clockwiseSwitch to the next colorstepSize &lt;- stepSize + 1end loop</pre><p>The zamboni is originally facing up. Knowing where thezamboni starts, the size of the rink, and the number of stepstaken, determine what the ice looks like after the zamboni hascompleted its run.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input consists of a single line with <span class=\"tex2jax_process\">$5$</span> space-separated integers,<span class=\"tex2jax_process\">$r\\ c\\ i\\ j\\ n$</span>,where:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1 \\le r \\le 2\\, 000$</span>) is thenumber of rows of the ice rink</p></li><li><p><span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\le c \\le 2\\, 000$</span>) is thenumber of columns of the ice rink</p></li><li><p><span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\le i \\le r$</span>) is the startingrow of the zamboni</p></li><li><p><span class=\"tex2jax_process\">$j$</span> (<span class=\"tex2jax_process\">$1 \\le j \\le c$</span>) is the startingcolumn of the zamboni</p></li><li><p><span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^{18}$</span>) is thenumber of steps (<tt class=\"ttfamily\">numSteps</tt> inPacMan’s algorithm)</p></li></ul><p>Note that row <span class=\"tex2jax_process\">$1$</span> isthe top row, and column <span class=\"tex2jax_process\">$1$</span> is the left column.</p><h2>Output</h2><p>Output the state of the ice rink after the zamboni hascompleted its run, as a <span class=\"tex2jax_process\">$r \\timesc$</span> grid of characters. Each character should be acapital letter (<tt class=\"ttfamily\">A</tt>-<tt class=\"ttfamily\">Z</tt>) representing the color of the ice, or a dot(<tt class=\"ttfamily\">.</tt>) if the ice is white, or an ’at’sign (<b class=\"bfseries\">@</b>) if the cell is the finallocation of the Zamboni.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input consists of a single line with <span class=\"tex2jax_process\">$5$</span> space-separated integers,<span class=\"tex2jax_process\">$r\\ c\\ i\\ j\\ n$</span>,where:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1 \\le r \\le 2\\, 000$</span>) is thenumber of rows of the ice rink</p></li><li><p><span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\le c \\le 2\\, 000$</span>) is thenumber of columns of the ice rink</p></li><li><p><span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\le i \\le r$</span>) is the startingrow of the zamboni</p></li><li><p><span class=\"tex2jax_process\">$j$</span> (<span class=\"tex2jax_process\">$1 \\le j \\le c$</span>) is the startingcolumn of the zamboni</p></li><li><p><span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^{18}$</span>) is thenumber of steps (<tt class=\"ttfamily\">numSteps</tt> inPacMan’s algorithm)</p></li></ul><p>Note that row <span class=\"tex2jax_process\">$1$</span> isthe top row, and column <span class=\"tex2jax_process\">$1$</span> is the left column.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input consists of a single line with 5 space-separated integers, r\\ c\\ i\\ j\\ n, where: r (1 \\le r \\le 2\\, 000) is the number of rows of the ice rink c (1 \\le c \\le 2\\, 000) is the number of columns of the ice rink i (1 \\le i \\le r) is the starting row of the zamboni j (1 \\le j \\le c) is the starting column of the zamboni n (1 \\le n \\le 10^{18}) is the number of steps (numSteps in PacMan’s algorithm) Note that row 1 is the top row, and column 1 is the left column."
+  },
+  "OutputSection": {
+    "html": "<p>Output the state of the ice rink after the zamboni hascompleted its run, as a <span class=\"tex2jax_process\">$r \\timesc$</span> grid of characters. Each character should be acapital letter (<tt class=\"ttfamily\">A</tt>-<tt class=\"ttfamily\">Z</tt>) representing the color of the ice, or a dot(<tt class=\"ttfamily\">.</tt>) if the ice is white, or an ’at’sign (<b class=\"bfseries\">@</b>) if the cell is the finallocation of the Zamboni.</p>",
+    "text": "Output the state of the ice rink after the zamboni has completed its run, as a $r * c$ grid of characters. Each character should be a capital letter (A-Z) representing the color of the ice, or a dot (.) if the ice is white, or an ’at’ sign (@) if the cell is the final location of the Zamboni."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5 3 3 4",
+      "output": ".....\n..BBC\n..A.C\n....C\n@DDDD"
+    },
+    {
+      "input": "5 5 3 3 7",
+      "output": "EG...\nE@BBC\nEGA.C\nEG..C\nFGFFF"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "902",
+    "fullSolves": "76",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "118"
+    ]
+  }
+}

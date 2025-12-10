@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/separatingenemies",
+  "ProblemTitle": "Separating Enemies",
+  "ProblemSlug": "separatingenemies",
+  "ProblemDescription": "In the town of Unity Avenue Peace Centre (UAPC), there are N houses all on the same side of a single road. There is a single citizen living in each house. Some pairs of citizens are enemies, and are prone to fighting if they can reach each other’s house via the road. To prevent these fights, the town council has decided to destroy portions of the road between certain houses. The goal is to ensure that no pair of enemies can reach each other, while minimizing the cost of destruction. The cost to destroy the portion of the road between the ith and (i+1)th house is c_i dollars. Your task is to tell the town council how much this destruction will cost. Input The first line of input contains an integer N ($1 <= N <= 10^5$) representing the number of houses in UAPC. The second line of input contains N - 1 integers c_1, c_2, \\ldots , c_{N-1} (1 <= c_i <= 10^4), where c_i is the cost to destroy the portion of the road between the ith and (i+1)th house. The third line of input contains an integer M ($1 <= M <= 10^5$), the number of pairs of enemies. The following M lines each contain two integers u and v (1 <= u < v <= N), indicating that the residents of houses u and v are enemies. Output Output a single integer representing the minimum total cost required to destroy portions of the road to ensure that each pair of enemies are separated.",
+  "ProblemDescriptionHtml": "<p>In the town of Unity Avenue Peace Centre (UAPC), there are<span class=\"tex2jax_process\">$N$</span> houses all on the sameside of a single road. There is a single citizen living in eachhouse. Some pairs of citizens are <em>enemies</em>, and areprone to fighting if they can reach each other’s house via theroad.</p><p>To prevent these fights, the town council has decided todestroy portions of the road between certain houses. The goalis to ensure that no pair of enemies can reach each other,while minimizing the cost of destruction. The cost to destroythe portion of the road between the <span class=\"tex2jax_process\">$i$</span>th and <span class=\"tex2jax_process\">$(i+1)$</span>th house is <span class=\"tex2jax_process\">$c_i$</span> dollars. Your task is to tellthe town council how much this destruction will cost.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^5$</span>) representing the number of houses inUAPC. The second line of input contains <span class=\"tex2jax_process\">$N - 1$</span> integers <span class=\"tex2jax_process\">$c_1, c_2, \\ldots , c_{N-1}$</span>(<span class=\"tex2jax_process\">$1 \\leq c_i \\leq 10^4$</span>),where <span class=\"tex2jax_process\">$c_i$</span> is the cost todestroy the portion of the road between the <span class=\"tex2jax_process\">$i$</span>th and <span class=\"tex2jax_process\">$(i+1)$</span>th house. The third line ofinput contains an integer <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 10^5$</span>), the number of pairs of enemies. Thefollowing <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u &lt; v \\leq N$</span>), indicatingthat the residents of houses <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> are enemies.</p><h2>Output</h2><p>Output a single integer representing the minimum total costrequired to destroy portions of the road to ensure that eachpair of enemies are separated.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^5$</span>) representing the number of houses inUAPC. The second line of input contains <span class=\"tex2jax_process\">$N - 1$</span> integers <span class=\"tex2jax_process\">$c_1, c_2, \\ldots , c_{N-1}$</span>(<span class=\"tex2jax_process\">$1 \\leq c_i \\leq 10^4$</span>),where <span class=\"tex2jax_process\">$c_i$</span> is the cost todestroy the portion of the road between the <span class=\"tex2jax_process\">$i$</span>th and <span class=\"tex2jax_process\">$(i+1)$</span>th house. The third line ofinput contains an integer <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 10^5$</span>), the number of pairs of enemies. Thefollowing <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u$</span>and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u &lt; v \\leq N$</span>), indicatingthat the residents of houses <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> are enemies.</p>",
+    "text": "The first line of input contains an integer N ($1 <= N <= 10^5$) representing the number of houses in UAPC. The second line of input contains N - 1 integers c_1, c_2, \\ldots , c_{N-1} (1 <= c_i <= 10^4), where c_i is the cost to destroy the portion of the road between the ith and (i+1)th house. The third line of input contains an integer M ($1 <= M <= 10^5$), the number of pairs of enemies. The following M lines each contain two integers u and v (1 <= u < v <= N), indicating that the residents of houses u and v are enemies."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer representing the minimum total costrequired to destroy portions of the road to ensure that eachpair of enemies are separated.</p>",
+    "text": "Output a single integer representing the minimum total cost required to destroy portions of the road to ensure that each pair of enemies are separated."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 2 3 4\n1\n1 5",
+      "output": "1"
+    },
+    {
+      "input": "5\n1 2 3 4\n2\n1 2\n2 5",
+      "output": "3"
+    },
+    {
+      "input": "5\n1 2 3 4\n2\n1 3\n2 5",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ian DeHaan"
+    ],
+    "source": "University of Alberta Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "363",
+    "fullSolves": "19",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

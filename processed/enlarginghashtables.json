@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/enlarginghashtables",
+  "ProblemTitle": "Enlarging Hash Tables",
+  "ProblemSlug": "enlarginghashtables",
+  "ProblemDescription": "When implementing an open addressing hash table, we can use many different types of collision resolution strategies. One such strategy is quadratic probing. If we use quadratic probing, it’s very important that the size of the hash table is a prime number. If it is a prime number and the table is less than half full, then we can prove that the quadratic probing algorithm will always be able to find an empty slot. That’s necessary because finding an empty slot is the way the algorithm knows when to stop probing. However, if the table size is not prime, then even if the table is much less than half full, the probing algorithm may probe the same slots repeatedly and not find any empty slots. Of course, even if the table size is prime, when the table gets half-full, the table size needs to increase to a larger prime. Our strategy for increasing the table size is to pick the smallest prime number larger than 2n, where n was the old table size. Input Input is a sequence of up to 1\\, 000 table sizes, one per line. Each is given as an integer $2 \\le n < 2^{30}$. The end of input is indicated by n=0, which should not be processed. Output Output the smallest prime number larger than 2n. Also, if n happens not to be prime, add the parenthetical note ‘(n is not prime)’.",
+  "ProblemDescriptionHtml": "<p>When implementing an open addressing hash table, we can usemany different types of collision resolution strategies. Onesuch strategy is quadratic probing. If we use quadraticprobing, it’s very important that the size of the hash table isa prime number. If it is a prime number and the table is lessthan half full, then we can prove that the quadratic probingalgorithm will always be able to find an empty slot. That’snecessary because finding an empty slot is the way thealgorithm knows when to stop probing. However, if the tablesize is not prime, then even if the table is much less thanhalf full, the probing algorithm may probe the same slotsrepeatedly and not find any empty slots.</p><p>Of course, even if the table size is prime, when the tablegets half-full, the table size needs to increase to a largerprime. Our strategy for increasing the table size is to pickthe smallest prime number larger than <span class=\"tex2jax_process\">$2n$</span>, where <span class=\"tex2jax_process\">$n$</span> was the old table size.</p><h2>Input</h2><p>Input is a sequence of up to <span class=\"tex2jax_process\">$1\\, 000$</span> table sizes, one per line.Each is given as an integer <span class=\"tex2jax_process\">$2\\le n &lt; 2^{30}$</span>. The end of input is indicated by<span class=\"tex2jax_process\">$n=0$</span>, which should not beprocessed.</p><h2>Output</h2><p>Output the smallest prime number larger than <span class=\"tex2jax_process\">$2n$</span>. Also, if <span class=\"tex2jax_process\">$n$</span> happens not to be prime, add theparenthetical note ‘(<span class=\"tex2jax_process\">$n$</span>is not prime)’.</p>",
+  "InputSection": {
+    "html": "<p>Input is a sequence of up to <span class=\"tex2jax_process\">$1\\, 000$</span> table sizes, one per line.Each is given as an integer <span class=\"tex2jax_process\">$2\\le n &lt; 2^{30}$</span>. The end of input is indicated by<span class=\"tex2jax_process\">$n=0$</span>, which should not beprocessed.</p>",
+    "text": "Input is a sequence of up to 1\\, 000 table sizes, one per line. Each is given as an integer $2 \\le n < 2^{30}$. The end of input is indicated by n=0, which should not be processed."
+  },
+  "OutputSection": {
+    "html": "<p>Output the smallest prime number larger than <span class=\"tex2jax_process\">$2n$</span>. Also, if <span class=\"tex2jax_process\">$n$</span> happens not to be prime, add theparenthetical note ‘(<span class=\"tex2jax_process\">$n$</span>is not prime)’.</p>",
+    "text": "Output the smallest prime number larger than 2n. Also, if n happens not to be prime, add the parenthetical note ‘(n is not prime)’."
+  },
+  "SampleIO": [
+    {
+      "input": "29\n33\n0",
+      "output": "59\n67 (33 is not prime)"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "136",
+    "fullSolves": "1212",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

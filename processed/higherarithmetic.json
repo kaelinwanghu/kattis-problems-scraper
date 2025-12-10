@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/higherarithmetic",
+  "ProblemTitle": "Higher Arithmetic",
+  "ProblemSlug": "higherarithmetic",
+  "ProblemDescription": "Captchas are getting more and more elaborate. It started with doing simple calculations like 7 + 2, and now, it has evolved into having to distinguish chihuahuas from double chocolate chip muffins. To combat the rise of smarter bots, the Internet Captcha Production Company (ICPC) has outdone itself this time: given a distorted image containing many integers, find the maximum value that can be expressed using each of the given integers exactly once, using addition, multiplication, and arbitrary parentheses. After unsuccessfully trying to solve such a captcha for an hour straight, Katrijn is terribly frustrated. She decides to write a program that outputs a valid arithmetic expression with maximal value. Input The input consists of: One line with an integer n (1 \\le n \\le 10^5), the number of integers in the captcha. One line with n integers a (1 \\le a \\le 10^6), the integers in the captcha. Output Output a valid arithmetic expression with maximal value, where each integer from the input list is used exactly once. The usual order of operations applies: within parentheses, multiplication takes priority over addition. The output expression may use at most 10^6 characters, must not contain any spaces, and must conform to the grammar shown in Figure 1. Such an expression exists for any possible input. If there are multiple valid solutions, you may output any one of them. \\begin{align*} \\langle expression \\rangle ::= ~ & \\text{`\\texttt{(}'}~ \\langle expression \\rangle ~ \\text{`\\texttt{)}'} \\\\ | ~ ~ ~ & \\langle expression \\rangle ~ \\text{`\\texttt{*}'}~ \\langle expression \\rangle \\\\ | ~ ~ ~ & \\langle expression \\rangle ~ \\text{`\\texttt{+}'}~ \\langle expression \\rangle \\\\ | ~ ~ ~ & \\langle integer \\rangle \\\\ \\end{align*} Figure 1: The grammar of a valid arithmetic expression. $\\langle integer \\rangle $ refers to an integer from the input list. Note that the expression must not contain any spaces.",
+  "ProblemDescriptionHtml": "<div style=\"width:29.00%\" class=\"illustration\"><img src=\"/problems/higherarithmetic/file/statement/en/img-0001.png\" alt=\"/problems/higherarithmetic/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>Captchas are getting more and more elaborate. It startedwith doing simple calculations like <span class=\"tex2jax_process\">$7 + 2$</span>, and now, it has evolved intohaving to distinguish chihuahuas from double chocolate chipmuffins.<p>To combat the rise of smarter bots, the Internet CaptchaProduction Company (ICPC) has outdone itself this time: given adistorted image containing many integers, find the maximumvalue that can be expressed using each of the given integersexactly once, using addition, multiplication, and arbitraryparentheses.</p><p>After unsuccessfully trying to solve such a captcha for anhour straight, Katrijn is terribly frustrated. She decides towrite a program that outputs a valid arithmetic expression withmaximal value.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^5$</span>), the number ofintegers in the captcha.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a$</span>(<span class=\"tex2jax_process\">$1 \\le a \\le 10^6$</span>),the integers in the captcha.</p></li></ul><h2>Output</h2><p>Output a valid arithmetic expression with maximal value,where each integer from the input list is used exactly once.The usual order of operations applies: within parentheses,multiplication takes priority over addition. The outputexpression may use at most <span class=\"tex2jax_process\">$10^6$</span> characters, must not containany spaces, and must conform to the grammar shown inFigure&nbsp;1. Such an expression exists for any possibleinput.</p><p>If there are multiple valid solutions, you may output anyone of them.</p><div id=\"fig:higher-grammar\" class=\"figure\"><span class=\"tex2jax_process\">\\begin{align*} \\langleexpression \\rangle ::= ~ &amp; \\text{`\\texttt{(}'}~ \\langleexpression \\rangle ~ \\text{`\\texttt{)}'} \\\\ | ~ ~ ~ &amp;\\langle expression \\rangle ~ \\text{`\\texttt{*}'}~ \\langleexpression \\rangle \\\\ | ~ ~ ~ &amp; \\langle expression\\rangle ~ \\text{`\\texttt{+}'}~ \\langle expression \\rangle \\\\| ~ ~ ~ &amp; \\langle integer \\rangle \\\\ \\end{align*}</span><div class=\"caption\"><b>Figure 1</b>: The grammar of a valid arithmeticexpression. <span class=\"tex2jax_process\">$\\langle integer\\rangle $</span> refers to an integer from the input list.Note that the expression must not contain any spaces.</div></div>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^5$</span>), the number ofintegers in the captcha.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a$</span>(<span class=\"tex2jax_process\">$1 \\le a \\le 10^6$</span>),the integers in the captcha.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (1 \\le n \\le 10^5), the number of integers in the captcha. One line with n integers a (1 \\le a \\le 10^6), the integers in the captcha."
+  },
+  "OutputSection": {
+    "html": "<p>Output a valid arithmetic expression with maximal value,where each integer from the input list is used exactly once.The usual order of operations applies: within parentheses,multiplication takes priority over addition. The outputexpression may use at most <span class=\"tex2jax_process\">$10^6$</span> characters, must not containany spaces, and must conform to the grammar shown inFigure&nbsp;1. Such an expression exists for any possibleinput.</p><p>If there are multiple valid solutions, you may output anyone of them.</p><div id=\"fig:higher-grammar\" class=\"figure\"><span class=\"tex2jax_process\">\\begin{align*} \\langleexpression \\rangle ::= ~ &amp; \\text{`\\texttt{(}'}~ \\langleexpression \\rangle ~ \\text{`\\texttt{)}'} \\\\ | ~ ~ ~ &amp;\\langle expression \\rangle ~ \\text{`\\texttt{*}'}~ \\langleexpression \\rangle \\\\ | ~ ~ ~ &amp; \\langle expression\\rangle ~ \\text{`\\texttt{+}'}~ \\langle expression \\rangle \\\\| ~ ~ ~ &amp; \\langle integer \\rangle \\\\ \\end{align*}</span><div class=\"caption\"><b>Figure 1</b>: The grammar of a valid arithmeticexpression. <span class=\"tex2jax_process\">$\\langle integer\\rangle $</span> refers to an integer from the input list.Note that the expression must not contain any spaces.</div></div>",
+    "text": "Output a valid arithmetic expression with maximal value, where each integer from the input list is used exactly once. The usual order of operations applies: within parentheses, multiplication takes priority over addition. The output expression may use at most 10^6 characters, must not contain any spaces, and must conform to the grammar shown in Figure 1. Such an expression exists for any possible input. If there are multiple valid solutions, you may output any one of them. \\begin{align*} \\langle expression \\rangle ::= ~ & \\text{`\\texttt{(}'}~ \\langle expression \\rangle ~ \\text{`\\texttt{)}'} \\\\ | ~ ~ ~ & \\langle expression \\rangle ~ \\text{`\\texttt{*}'}~ \\langle expression \\rangle \\\\ | ~ ~ ~ & \\langle expression \\rangle ~ \\text{`\\texttt{+}'}~ \\langle expression \\rangle \\\\ | ~ ~ ~ & \\langle integer \\rangle \\\\ \\end{align*} Figure 1: The grammar of a valid arithmetic expression. $\\langle integer \\rangle $ refers to an integer from the input list. Note that the expression must not contain any spaces."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 2 3 4",
+      "output": "3*((1+2)*4)"
+    },
+    {
+      "input": "3\n13 37 1",
+      "output": "(1+13)*37"
+    },
+    {
+      "input": "4\n1 1 1 1",
+      "output": "((1+1)*(1+1))"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "376",
+    "fullSolves": "28",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

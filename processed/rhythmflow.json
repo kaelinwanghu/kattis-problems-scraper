@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/rhythmflow",
+  "ProblemTitle": "Rhythm Flow",
+  "ProblemSlug": "rhythmflow",
+  "ProblemDescription": "You are designing a scoring algorithm for the new hit rhythm game Rhythm Flow where players must press a button in time to the music. During a round of Rhythm Flow, there are points in time when a visual indicator flashes on the screen. Players are expected to press the button at those times (and only at those times). However, since human reaction time is not instantaneous, the game gives the player some leeway and accepts a button press a few milliseconds earlier or later than expected. More accurate presses are worth more points. The following table lists how many points a player gets depending on how far away the actual button press is from the expected button press, in milliseconds: Time Difference (ms) Points [0, 15] 7 (15, 23] 6 (23, 43] 4 (43, 102] 2 Wildly inaccurate presses with a difference of 103 milliseconds or more score no points. During gameplay, the player presses the button some number of times. To score the game, match each actual button press with at most one expected button press, with the following restriction: if one actual button press happens before another actual button press and both button presses are matched with expected button presses, then the expected button press for the first must be strictly before the expected button press for the second. Because you are generous, you decide to compute the matching that maximizes the number of points the player earns. Compute the final score of the round of Rhythm Flow under this matching. Input The first line contains two integers n and m ($1 \\le n, m \\le 2\\, 000), where n$ is the number of expected button presses and m is the number of actual button presses. Each of the next n lines contains a single integer e ($1 \\le e \\le 10^9$). These are the times of the expected button presses in milliseconds from the start of the round. It is guaranteed that these values are unique and in sorted order. Each of the next m lines contains a single integer a ($1 \\le a \\le 10^9$). These are the times of the actual button presses in milliseconds from the start of the round. It is guaranteed that these values are unique and in sorted order. Output Output a single integer: the total number of points the player earns given a maximally-generous scoring engine.",
+  "ProblemDescriptionHtml": "<p>You are designing a scoring algorithm for the new hit rhythmgame <em>Rhythm Flow</em> where players must press a button intime to the music. During a round of Rhythm Flow, there arepoints in time when a visual indicator flashes on the screen.Players are <em>expected</em> to press the button at thosetimes (and only at those times). However, since human reactiontime is not instantaneous, the game gives the player someleeway and accepts a button press a few milliseconds earlier orlater than expected. More accurate presses are worth morepoints.</p><p>The following table lists how many points a player getsdepending on how far away the <em>actual</em> button press isfrom the <em>expected</em> button press, in milliseconds:</p><center><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p>Time Difference (ms)</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>Points</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black\"><p><span class=\"tex2jax_process\">$[0, 15]$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black\"><p>7</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p><span class=\"tex2jax_process\">$(15, 23]$</span></p></td><td style=\"text-align:center; border-right:1px solid black\"><p>6</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black\"><p><span class=\"tex2jax_process\">$(23, 43]$</span></p></td><td style=\"text-align:center; border-right:1px solid black\"><p>4</p></td></tr><tr><td style=\"text-align:center; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p><span class=\"tex2jax_process\">$(43, 102]$</span></p></td><td style=\"text-align:center; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>2</p></td></tr></tbody></table></center><p>Wildly inaccurate presses with a difference of <span class=\"tex2jax_process\">$103$</span> milliseconds or more score nopoints.</p><p>During gameplay, the player presses the button some numberof times. To score the game, match each actual button presswith at most one expected button press, with the followingrestriction: if one actual button press happens before anotheractual button press and both button presses are matched withexpected button presses, then the expected button press for thefirst must be strictly before the expected button press for thesecond.</p><p>Because you are generous, you decide to compute the matchingthat maximizes the number of points the player earns. Computethe final score of the round of Rhythm Flow under thismatching.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n, m \\le 2\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of expected buttonpresses and <span class=\"tex2jax_process\">$m$</span> is thenumber of actual button presses.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single integer <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1\\le e \\le 10^9$</span>). These are the times of the expectedbutton presses in milliseconds from the start of the round. Itis guaranteed that these values are unique and in sortedorder.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\le a \\le 10^9$</span>). These are the times of the actualbutton presses in milliseconds from the start of the round. Itis guaranteed that these values are unique and in sortedorder.</p><h2>Output</h2><p>Output a single integer: the total number of points theplayer earns given a maximally-generous scoring engine.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n, m \\le 2\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of expected buttonpresses and <span class=\"tex2jax_process\">$m$</span> is thenumber of actual button presses.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single integer <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1\\le e \\le 10^9$</span>). These are the times of the expectedbutton presses in milliseconds from the start of the round. Itis guaranteed that these values are unique and in sortedorder.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\le a \\le 10^9$</span>). These are the times of the actualbutton presses in milliseconds from the start of the round. Itis guaranteed that these values are unique and in sortedorder.</p>",
+    "text": "The first line contains two integers n and m ($1 \\le n, m \\le 2\\, 000), where n$ is the number of expected button presses and m is the number of actual button presses. Each of the next n lines contains a single integer e ($1 \\le e \\le 10^9$). These are the times of the expected button presses in milliseconds from the start of the round. It is guaranteed that these values are unique and in sorted order. Each of the next m lines contains a single integer a ($1 \\le a \\le 10^9$). These are the times of the actual button presses in milliseconds from the start of the round. It is guaranteed that these values are unique and in sorted order."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer: the total number of points theplayer earns given a maximally-generous scoring engine.</p>",
+    "text": "Output a single integer: the total number of points the player earns given a maximally-generous scoring engine."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\n100\n200\n300\n99\n201\n240\n323",
+      "output": "20"
+    },
+    {
+      "input": "4 3\n1000\n2000\n2500\n3000\n1103\n2598\n4000",
+      "output": "2"
+    },
+    {
+      "input": "2 2\n100\n144\n56\n100",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Nick Wu"
+    ],
+    "source": "2024 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "200",
+    "fullSolves": "521",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

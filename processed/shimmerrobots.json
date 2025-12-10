@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/shimmerrobots",
+  "ProblemTitle": "Shimmer Robots",
+  "ProblemSlug": "shimmerrobots",
+  "ProblemDescription": "Silco is currently attempting to create an army of shimmer possessed robots to rule over the world. Currently, he has plans to make N robots, numbered 1 to N. He has K machines that he can use to create these robots, numbered 1 to K. He also has a list of M steps to build all of his robots. Each step states that a particular robot requires the given machine performing operation type \\texttt{A} or \\texttt{B}. No robot will require two operations of any type on the same machine. To build a robot, Silco must perform every operation on the given machine as described by the steps. However, operations of type \\texttt{B} will contaminate the machine with shimmer, and operations of type \\texttt{A} cannot be performed if the machine is contaminated. Thus, all operations of type \\texttt{A} on a machine must be performed before all operations of type \\texttt{B}. Silco can not partially build a robot, and then switch to building another robot, i.e. Silco must completely build a robot before starting the next one. Silco wants to figure out if he can make all his robots. Help him find an order to make the robots in, such that all the robots can be created! Input The first line contains three space-separated integers $N, M, K (1 \\le N, M, K \\le 5 * 10^5)$ which represent the number of robots, the number of total steps, and the number of machines, respectively. Then M lines follow describing the steps that are necessary to build all robots. The i-th of these lines contain two integers and a character (all space-separated) $n_i \\: (1 \\le n_i \\le N), k_i \\: (1 \\le n_i \\le K), and c_i \\: (c_i \\in \\{ \\texttt{A}, \\texttt{B}\\} )$. This indicates that robot number n_i requires usage of the machine number k_i, and the operation type is c_i. Output If it is possible to build all the robots, print a single line of N space-separated integers $p_1, p_2, \\ldots , p_N, where p_i is the i$-th robot made, in order. If there are multiple possible orderings, print any ordering that works. If it is impossible to build all the robots, print a single line, containing the number -1.",
+  "ProblemDescriptionHtml": "<p>Silco is currently attempting to create an army of shimmerpossessed robots to rule over the world.</p><p>Currently, he has plans to make <span class=\"tex2jax_process\">$N$</span> robots, numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. He has <span class=\"tex2jax_process\">$K$</span> machines that he can use to createthese robots, numbered <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$K$</span>.</p><p>He also has a list of <span class=\"tex2jax_process\">$M$</span> steps to build all of his robots.Each step states that a particular robot requires the givenmachine performing operation type <span class=\"tex2jax_process\">$\\texttt{A}$</span> or <span class=\"tex2jax_process\">$\\texttt{B}$</span>. No robot will requiretwo operations of any type on the same machine.</p><p>To build a robot, Silco must perform every operation on thegiven machine as described by the steps. However, operations oftype <span class=\"tex2jax_process\">$\\texttt{B}$</span> willcontaminate the machine with shimmer, and operations of type<span class=\"tex2jax_process\">$\\texttt{A}$</span> cannot beperformed if the machine is contaminated. Thus, all operationsof type <span class=\"tex2jax_process\">$\\texttt{A}$</span> on amachine must be performed before all operations of type<span class=\"tex2jax_process\">$\\texttt{B}$</span>. Silco can<i class=\"itshape\">not</i> partially build a robot, and thenswitch to building another robot, i.e. Silco must completelybuild a robot before starting the next one.</p><p>Silco wants to figure out if he can make all his robots.Help him find an order to make the robots in, such that all therobots can be created!</p><h2>Input</h2><p>The first line contains three space-separated integers<span class=\"tex2jax_process\">$N, M, K (1 \\le N, M, K \\le 5\\cdot 10^5)$</span> which represent the number of robots, thenumber of total steps, and the number of machines,respectively.<br>Then <span class=\"tex2jax_process\">$M$</span> lines followdescribing the steps that are necessary to build all robots.The <span class=\"tex2jax_process\">$i$</span>-th of these linescontain two integers and a character (all space-separated)<span class=\"tex2jax_process\">$n_i \\: (1 \\le n_i \\leN)$</span>, <span class=\"tex2jax_process\">$k_i \\: (1 \\le n_i\\le K)$</span>, and <span class=\"tex2jax_process\">$c_i \\: (c_i\\in \\{ \\texttt{A}, \\texttt{B}\\} )$</span>. This indicates thatrobot number <span class=\"tex2jax_process\">$n_i$</span>requires usage of the machine number <span class=\"tex2jax_process\">$k_i$</span>, and the operation type is<span class=\"tex2jax_process\">$c_i$</span>.</p><h2>Output</h2><p>If it is possible to build all the robots, print a singleline of <span class=\"tex2jax_process\">$N$</span>space-separated integers <span class=\"tex2jax_process\">$p_1,p_2, \\ldots , p_N$</span>, where <span class=\"tex2jax_process\">$p_i$</span> is the <span class=\"tex2jax_process\">$i$</span>-th robot made, in order. If thereare multiple possible orderings, print any ordering that works.If it is impossible to build all the robots, print a singleline, containing the number <span class=\"tex2jax_process\">$-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three space-separated integers<span class=\"tex2jax_process\">$N, M, K (1 \\le N, M, K \\le 5\\cdot 10^5)$</span> which represent the number of robots, thenumber of total steps, and the number of machines,respectively.<br>Then <span class=\"tex2jax_process\">$M$</span> lines followdescribing the steps that are necessary to build all robots.The <span class=\"tex2jax_process\">$i$</span>-th of these linescontain two integers and a character (all space-separated)<span class=\"tex2jax_process\">$n_i \\: (1 \\le n_i \\leN)$</span>, <span class=\"tex2jax_process\">$k_i \\: (1 \\le n_i\\le K)$</span>, and <span class=\"tex2jax_process\">$c_i \\: (c_i\\in \\{ \\texttt{A}, \\texttt{B}\\} )$</span>. This indicates thatrobot number <span class=\"tex2jax_process\">$n_i$</span>requires usage of the machine number <span class=\"tex2jax_process\">$k_i$</span>, and the operation type is<span class=\"tex2jax_process\">$c_i$</span>.</p>",
+    "text": "The first line contains three space-separated integers $N, M, K (1 \\le N, M, K \\le 5 * 10^5)$ which represent the number of robots, the number of total steps, and the number of machines, respectively. Then M lines follow describing the steps that are necessary to build all robots. The i-th of these lines contain two integers and a character (all space-separated) $n_i \\: (1 \\le n_i \\le N), k_i \\: (1 \\le n_i \\le K), and c_i \\: (c_i \\in \\{ \\texttt{A}, \\texttt{B}\\} )$. This indicates that robot number n_i requires usage of the machine number k_i, and the operation type is c_i."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to build all the robots, print a singleline of <span class=\"tex2jax_process\">$N$</span>space-separated integers <span class=\"tex2jax_process\">$p_1,p_2, \\ldots , p_N$</span>, where <span class=\"tex2jax_process\">$p_i$</span> is the <span class=\"tex2jax_process\">$i$</span>-th robot made, in order. If thereare multiple possible orderings, print any ordering that works.If it is impossible to build all the robots, print a singleline, containing the number <span class=\"tex2jax_process\">$-1$</span>.</p>",
+    "text": "If it is possible to build all the robots, print a single line of N space-separated integers $p_1, p_2, \\ldots , p_N, where p_i is the i$-th robot made, in order. If there are multiple possible orderings, print any ordering that works. If it is impossible to build all the robots, print a single line, containing the number -1."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5 5\n1 2 B \n1 3 A \n2 1 B \n2 2 A \n3 5 A",
+      "output": "2 1 3"
+    },
+    {
+      "input": "3 5 3\n1 1 A \n1 2 B \n2 1 B \n2 2 A \n3 3 A",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Henry Huang"
+    ],
+    "source": "CodeSprint LA 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "499",
+    "fullSolves": "12",
+    "ratio": "46%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

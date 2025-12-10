@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gravitygrid",
+  "ProblemTitle": "Gravity Grid",
+  "ProblemSlug": "gravitygrid",
+  "ProblemDescription": "Alice and Bob are playing a generalized version of Connect Four. In their game, the board consists of w columns of height h and the goal is to be the first player to complete a row of k tiles of equal colour, either vertically, horizontally or diagonally. The two players alternate dropping their tiles into one of the columns, with Alice using red tiles and going first and Bob using yellow tiles and going second. Once a tile is dropped, it falls down to the bottommost available position, making that position no longer available. Once a column has h tiles in it, it becomes full and the players can no longer drop their tiles there. Figure 1: Visualisation of the sample cases, showing the state of the game after 0, 3, 8 and 12 moves, respectively. Alice’s tiles are shown in red, Bob’s tiles in yellow. As Alice and Bob found it quite challenging to keep track of the winning condition, they just kept playing until the board was completely filled with tiles. They recorded a log of the moves they made and asked you to tell them who won the game, and on what turn they did so. If neither player managed to complete a row, the game ends in a draw, so report that instead. Input The input consists of: One line with three integers h, w and k ($h, w \\ge 1, h * w \\le 250\\, 000, 1 \\le k \\le \\max (h,w)$). The columns are numbered from 1 to w. One line with $h* w integers a_1,\\dots ,a_{h* w} (1 \\le a_ i \\le w for each i), where a_ i$ is the index of the column that the ith tile was dropped in. Odd indices correspond to Alice’s moves and even indices correspond to Bob’s moves. Each column appears exactly h times in this list. Output Output the winner of the game (A for Alice or B for Bob), followed by the number of moves needed to decide the winner. If the game ends in a draw, output D instead.",
+  "ProblemDescriptionHtml": "<p>Alice and Bob are playing a generalized version of<em>Connect Four</em>. In their game, the board consists of<span class=\"tex2jax_process\">$w$</span> columns of height<span class=\"tex2jax_process\">$h$</span> and the goal is to bethe first player to complete a row of <span class=\"tex2jax_process\">$k$</span> tiles of equal colour, eithervertically, horizontally or diagonally. The two playersalternate dropping their tiles into one of the columns, withAlice using red tiles and going first and Bob using yellowtiles and going second. Once a tile is dropped, it falls downto the bottommost available position, making that position nolonger available. Once a column has <span class=\"tex2jax_process\">$h$</span> tiles in it, it becomes full andthe players can no longer drop their tiles there.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/gravitygrid/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualisation of the sample cases,showing the state of the game after 0, 3, 8 and 12 moves,respectively. Alice’s tiles are shown in red, Bob’s tilesin yellow.</div></center></div><p>As Alice and Bob found it quite challenging to keep track ofthe winning condition, they just kept playing until the boardwas completely filled with tiles. They recorded a log of themoves they made and asked you to tell them who won the game,and on what turn they did so. If neither player managed tocomplete a row, the game ends in a draw, so report thatinstead.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$h, w \\ge 1, h \\cdot w \\le 250\\, 000, 1\\le k \\le \\max (h,w)$</span>). The columns are numberedfrom <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$w$</span>.</p></li><li><p>One line with <span class=\"tex2jax_process\">$h\\cdotw$</span> integers <span class=\"tex2jax_process\">$a_1,\\dots,a_{h\\cdot w}$</span> (<span class=\"tex2jax_process\">$1 \\lea_ i \\le w$</span> for each <span class=\"tex2jax_process\">$i$</span>), where <span class=\"tex2jax_process\">$a_ i$</span> is the index of the columnthat the <span class=\"tex2jax_process\">$i$</span>th tilewas dropped in. Odd indices correspond to Alice’s moves andeven indices correspond to Bob’s moves. Each column appearsexactly <span class=\"tex2jax_process\">$h$</span> times inthis list.</p></li></ul><h2>Output</h2><p>Output the winner of the game (<tt class=\"ttfamily\">A</tt>for Alice or <tt class=\"ttfamily\">B</tt> for Bob), followed bythe number of moves needed to decide the winner. If the gameends in a draw, output <tt class=\"ttfamily\">D</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$h, w \\ge 1, h \\cdot w \\le 250\\, 000, 1\\le k \\le \\max (h,w)$</span>). The columns are numberedfrom <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$w$</span>.</p></li><li><p>One line with <span class=\"tex2jax_process\">$h\\cdotw$</span> integers <span class=\"tex2jax_process\">$a_1,\\dots,a_{h\\cdot w}$</span> (<span class=\"tex2jax_process\">$1 \\lea_ i \\le w$</span> for each <span class=\"tex2jax_process\">$i$</span>), where <span class=\"tex2jax_process\">$a_ i$</span> is the index of the columnthat the <span class=\"tex2jax_process\">$i$</span>th tilewas dropped in. Odd indices correspond to Alice’s moves andeven indices correspond to Bob’s moves. Each column appearsexactly <span class=\"tex2jax_process\">$h$</span> times inthis list.</p></li></ul>",
+    "text": "The input consists of: One line with three integers h, w and k ($h, w \\ge 1, h * w \\le 250\\, 000, 1 \\le k \\le \\max (h,w)$). The columns are numbered from 1 to w. One line with $h* w integers a_1,\\dots ,a_{h* w} (1 \\le a_ i \\le w for each i), where a_ i$ is the index of the column that the ith tile was dropped in. Odd indices correspond to Alice’s moves and even indices correspond to Bob’s moves. Each column appears exactly h times in this list."
+  },
+  "OutputSection": {
+    "html": "<p>Output the winner of the game (<tt class=\"ttfamily\">A</tt>for Alice or <tt class=\"ttfamily\">B</tt> for Bob), followed bythe number of moves needed to decide the winner. If the gameends in a draw, output <tt class=\"ttfamily\">D</tt> instead.</p>",
+    "text": "Output the winner of the game (A for Alice or B for Bob), followed by the number of moves needed to decide the winner. If the game ends in a draw, output D instead."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3 2\n1 1 2 3 3 2 2 1 1 2 3 3",
+      "output": "A 3"
+    },
+    {
+      "input": "4 3 3\n1 1 2 3 3 2 2 1 1 2 3 3",
+      "output": "B 8"
+    },
+    {
+      "input": "4 3 4\n1 1 2 3 3 2 2 1 1 2 3 3",
+      "output": "D"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "1337",
+    "fullSolves": "32",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

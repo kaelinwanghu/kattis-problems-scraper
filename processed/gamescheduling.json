@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gamescheduling",
+  "ProblemTitle": "Game Scheduling",
+  "ProblemSlug": "gamescheduling",
+  "ProblemDescription": "Picture by Pat Paker via Wikimedia Commons, CC BY In a tournament with m teams, each team consisting of n players, construct a playing schedule so that each player is paired up against all players in all teams except their own. That is, each player should play $(m-1) * n$ games. The playing schedule should be divided into rounds. A player can play at most one game per round. If a player does not play a game in a round, that player is said to have a bye in that round. Your task is to write a program that constructs a playing schedule so that no player has a bye in more than 1 round. In other words, the total number of rounds in the playing schedule should be no more than (m-1) * n + 1. The order of the rounds and games, and who is home and away in a game, does not matter. Input The input consists of a single line with two integers n and m ($1 \\le n \\le 25, 2 \\le m \\le 25, n * m \\le 100$), the number of players in a team and the total number of teams, respectively. Output Output one line per round in the playing schedule. Each line should contain a space separated list of games. A game is in the format “<player>-<player>”. The players in the first team are denoted as $\\texttt{A}1, \\texttt{A}2, ..., \\texttt{A}n; the second team \\texttt{B}1, \\texttt{B}2, \\ldots \\texttt{B}n$ and so on.",
+  "ProblemDescriptionHtml": "<div style=\"width:37.00%\" class=\"illustration\"><img src=\"/problems/gamescheduling/file/statement/en/img-0001.jpg\" alt=\"/problems/gamescheduling/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:British_Chess_Championship_2009.jpg\">Picture</a> by Pat Paker via Wikimedia Commons, CC BY</div></div>In a tournament with <span class=\"tex2jax_process\">$m$</span> teams, each team consisting of<span class=\"tex2jax_process\">$n$</span> players, construct aplaying schedule so that each player is paired up against allplayers in all teams except their own. That is, each playershould play <span class=\"tex2jax_process\">$(m-1) \\cdotn$</span> games.<p>The playing schedule should be divided into rounds. A playercan play at most one game per round. If a player does not playa game in a round, that player is said to have a bye in thatround.</p><p>Your task is to write a program that constructs a playingschedule so that no player has a bye in more than <span class=\"tex2jax_process\">$1$</span> round. In other words, the totalnumber of rounds in the playing schedule should be no more than<span class=\"tex2jax_process\">$(m-1) \\cdot n + 1$</span>.</p><p>The order of the rounds and games, and who is home and awayin a game, does not matter.</p><h2>Input</h2><p>The input consists of a single line with two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 25$</span>, <span class=\"tex2jax_process\">$2 \\le m\\le 25$</span>, <span class=\"tex2jax_process\">$n \\cdot m \\le100$</span>), the number of players in a team and the totalnumber of teams, respectively.</p><h2>Output</h2><p>Output one line per round in the playing schedule. Each lineshould contain a space separated list of games. A game is inthe format “<tt class=\"ttfamily\">&lt;player&gt;-&lt;player&gt;</tt>”. The players inthe first team are denoted as <span class=\"tex2jax_process\">$\\texttt{A}1, \\texttt{A}2, ...,\\texttt{A}n$</span>; the second team <span class=\"tex2jax_process\">$\\texttt{B}1, \\texttt{B}2, \\ldots\\texttt{B}n$</span> and so on.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line with two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 25$</span>, <span class=\"tex2jax_process\">$2 \\le m\\le 25$</span>, <span class=\"tex2jax_process\">$n \\cdot m \\le100$</span>), the number of players in a team and the totalnumber of teams, respectively.</p>",
+    "text": "The input consists of a single line with two integers n and m ($1 \\le n \\le 25, 2 \\le m \\le 25, n * m \\le 100$), the number of players in a team and the total number of teams, respectively."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line per round in the playing schedule. Each lineshould contain a space separated list of games. A game is inthe format “<tt class=\"ttfamily\">&lt;player&gt;-&lt;player&gt;</tt>”. The players inthe first team are denoted as <span class=\"tex2jax_process\">$\\texttt{A}1, \\texttt{A}2, ...,\\texttt{A}n$</span>; the second team <span class=\"tex2jax_process\">$\\texttt{B}1, \\texttt{B}2, \\ldots\\texttt{B}n$</span> and so on.</p>",
+    "text": "Output one line per round in the playing schedule. Each line should contain a space separated list of games. A game is in the format “<player>-<player>”. The players in the first team are denoted as $\\texttt{A}1, \\texttt{A}2, ..., \\texttt{A}n; the second team \\texttt{B}1, \\texttt{B}2, \\ldots \\texttt{B}n$ and so on."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2",
+      "output": "A1-B2 B1-A2 A3-B3\nA2-B3 B2-A3 A1-B1\nA3-B1 B3-A1 A2-B2"
+    },
+    {
+      "input": "2 3",
+      "output": "A1-B1 A2-C2 B2-C1\nA1-C1 A2-B1 B2-C2\nA1-B2 A2-C1 B1-C2\nA1-C2 A2-B2 B1-C1"
+    },
+    {
+      "input": "1 5",
+      "output": "B1-E1 C1-D1\nC1-A1 D1-E1\nD1-B1 E1-A1\nE1-C1 A1-B1\nA1-D1 B1-C1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jimmy Mårdell"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1382",
+    "fullSolves": "35",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

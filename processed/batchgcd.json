@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/batchgcd",
+  "ProblemTitle": "Batch GCD",
+  "ProblemSlug": "batchgcd",
+  "ProblemDescription": "As we know, the security of the RSA problem relies on the difficulty of factoring integers. Generally, the RSA modulus is generated as follows: Pick two large prime integers p and q, Compute $n = p * q$. Generally speaking, if p and q are large enough (e.g. 1024-bit primes), then it is infeasible to factorize n, which is our only known strategy to break the security of RSA. The problem with this strategy, however, is that if we have two modulus $n = p * q and n’ = p * q’ for q \\ne q’$, then we can compute $p = \\gcd (n, n’), thus factoring both n and n’$. See https://crypto.stackexchange.com/q/76757 for some recent researches on this topic, the most recent research can factors 1 in 172 in RSA certificates. Usually, the cause of such collision is poor randomization in the devices used to generate the random primes. Some ways to mitigate the issue is discussed in the question linked above. If you have a huge collection of, for example, 340 million integers, it would be completely infeasible to compute the \\gcd of each pair. Instead, a batch GCD algorithm is needed. Common implementation of that algorithm is the following: Divide the set of modulus into two sets A and B of roughly equal sizes. Use divide and conquer, compute the product \\prod A of all elements in A, as well as the product \\prod B of all elements in B. Using one of the fast integer multiplication algorithms based on FFT, this step can be done in time \\tilde O(n), where n is the total number of bits representing the numbers in the input. Compute $\\gcd (\\prod A,\\prod B)$. With the half-GCD algorithm, this step can also be done in time \\tilde O(n). If there’s any pair $a\\in A, b\\in B$ with \\gcd (a, b)>1, this algorithm would detect that pair. Otherwise, the algorithm recurses down to the sets A and B. In this problem, you will be solving a much simpler instance with smaller size of integers: Given n integers a_1, a_2, \\dots , a_ n, determine if there exists any pair with $\\gcd (a_ i, a_ j)>1$. Input The first line contains a positive integer n \\le 10^6, the second line contains n positive integers a_ i \\le 10^{10}. Output For each test case, print the string “YES” or “NO” on a line.",
+  "ProblemDescriptionHtml": "<p>As we know, the security of the RSA problem relies on thedifficulty of factoring integers. Generally, the RSA modulus isgenerated as follows:</p><ul class=\"itemize\"><li><p>Pick two large prime integers <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span>,</p></li><li><p>Compute <span class=\"tex2jax_process\">$n = p \\cdotq$</span>.</p></li></ul><p>Generally speaking, if <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> are large enough (e.g.<span class=\"tex2jax_process\">$1024$</span>-bit primes), thenit is infeasible to factorize <span class=\"tex2jax_process\">$n$</span>, which is our only known strategyto break the security of RSA.</p><p>The problem with this strategy, however, is that if we havetwo modulus <span class=\"tex2jax_process\">$n = p \\cdotq$</span> and <span class=\"tex2jax_process\">$n’ = p \\cdotq’$</span> for <span class=\"tex2jax_process\">$q \\ne q’$</span>,then we can compute <span class=\"tex2jax_process\">$p = \\gcd (n,n’)$</span>, thus factoring both <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$n’$</span>. See <a href=\"https://crypto.stackexchange.com/q/76757\">https://crypto.stackexchange.com/q/76757</a>for some recent researches on this topic, the most recentresearch can factors <span class=\"tex2jax_process\">$1$</span>in <span class=\"tex2jax_process\">$172$</span> in RSAcertificates.</p><p>Usually, the cause of such collision is poor randomizationin the devices used to generate the random primes. Some ways tomitigate the issue is discussed in the question linkedabove.</p><p>If you have a huge collection of, for example, 340 millionintegers, it would be completely infeasible to compute the<span class=\"tex2jax_process\">$\\gcd $</span> of each pair.Instead, a <em>batch GCD algorithm</em> is needed. Commonimplementation of that algorithm is the following:</p><ul class=\"itemize\"><li><p>Divide the set of modulus into two sets <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> of roughly equal sizes.</p></li><li><p>Use divide and conquer, compute the product <span class=\"tex2jax_process\">$\\prod A$</span> of all elements in<span class=\"tex2jax_process\">$A$</span>, as well as theproduct <span class=\"tex2jax_process\">$\\prod B$</span> ofall elements in <span class=\"tex2jax_process\">$B$</span>.</p><p>Using one of the fast integer multiplication algorithmsbased on FFT, this step can be done in time <span class=\"tex2jax_process\">$\\tilde O(n)$</span>, where <span class=\"tex2jax_process\">$n$</span> is the total number of bitsrepresenting the numbers in the input.</p></li><li><p>Compute <span class=\"tex2jax_process\">$\\gcd (\\prodA,\\prod B)$</span>. With the half-GCD algorithm, this stepcan also be done in time <span class=\"tex2jax_process\">$\\tilde O(n)$</span>.</p></li></ul><p>If there’s any pair <span class=\"tex2jax_process\">$a\\inA$</span>, <span class=\"tex2jax_process\">$b\\in B$</span> with<span class=\"tex2jax_process\">$\\gcd (a, b)&gt;1$</span>, thisalgorithm would detect that pair. Otherwise, the algorithmrecurses down to the sets <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span>.</p><p>In this problem, you will be solving a much simpler instancewith smaller size of integers: Given <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ n$</span>, determine ifthere exists any pair with <span class=\"tex2jax_process\">$\\gcd(a_ i, a_ j)&gt;1$</span>.</p><h2>Input</h2><p>The first line contains a positive integer <span class=\"tex2jax_process\">$n \\le 10^6$</span>, the second line contains<span class=\"tex2jax_process\">$n$</span> positive integers<span class=\"tex2jax_process\">$a_ i \\le 10^{10}$</span>.</p><h2>Output</h2><p>For each test case, print the string “<tt class=\"ttfamily\">YES</tt>” or “<tt class=\"ttfamily\">NO</tt>” on aline.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a positive integer <span class=\"tex2jax_process\">$n \\le 10^6$</span>, the second line contains<span class=\"tex2jax_process\">$n$</span> positive integers<span class=\"tex2jax_process\">$a_ i \\le 10^{10}$</span>.</p>",
+    "text": "The first line contains a positive integer n \\le 10^6, the second line contains n positive integers a_ i \\le 10^{10}."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print the string “<tt class=\"ttfamily\">YES</tt>” or “<tt class=\"ttfamily\">NO</tt>” on aline.</p>",
+    "text": "For each test case, print the string “YES” or “NO” on a line."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n2",
+      "output": "NO"
+    },
+    {
+      "input": "2\n1 1",
+      "output": "NO"
+    },
+    {
+      "input": "2\n2 2",
+      "output": "YES"
+    },
+    {
+      "input": "3\n6 10 15",
+      "output": "YES"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bui Hong Duc"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.84",
+    "shortest": "1349",
+    "fullSolves": "17",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

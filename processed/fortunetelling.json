@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/fortunetelling",
+  "ProblemTitle": "Fortune Telling",
+  "ProblemSlug": "fortunetelling",
+  "ProblemDescription": "What you see is only a moment \\dots In an attempt to earn enough money to support her activities, the Great Witch of Calamity has taken up a new side job: fortune telling! Her setup involves two decks of cards colored blue and black, respectively. The blue cards are numbered 1 to X from top to bottom, and the black cards are numbered similarly from 1 to Y. She will put all these cards into the Pile of Fate via the following operations. She may do them in any order, and as many times as she wishes: If she has less than two cards in her hand, she may draw one card from either the deck of blue cards, or the deck of black cards, as long as the deck she draws from is nonempty. If she has at least one card in her hand, she may place any of these cards into the Pile of Fate. Both her hand and the Pile of Fate start out empty. When she is done, she will then read her client’s fortune from the arrangement of cards in the Pile of Fate. Because every arrangement leads to a different fortune, she wonders how many arrangements are possible. Can you answer this? Input Format The only line of input contains two space-separated integers X and Y: the number of blue and the number of black cards, respectively. It holds that 0 <= X, Y <= 10^5 and 1 <= X + Y. Output Format Output one integer: the number of possible fortunes (i.e. final arrangements of cards). Since this may be very large, output the answer modulo $998\\, 244\\, 353$. Explanation To help explain the first sample test case, let the ith blue card be labeled A_ i, and the ith black card be labeled B_ i. For the first test case, there are 60 possible final arrangements. One of them, from bottom to top, is\\[ A_1, B_2, A_2, B_1, B_3 \\] She can achieve this via the following set of operations: Pick up A_1, then pick up B_1, then discard A_1. Pick up and discard B_2, and A_2. Note that B_1 is still in her hand. Discard B_1. Pick up and discard B_3. Note that there may be other sequences of operations that can obtain this arrangement. Despite this, we only count this arrangement once. For the second test case, remember to reduce the answer by the given modulo.",
+  "ProblemDescriptionHtml": "<blockquote class=\"quote\"><p><em>What you see is only a moment <span class=\"tex2jax_process\">$\\dots $</span></em></p></blockquote><p>In an attempt to earn enough money to support heractivities, the Great Witch of Calamity has taken up a new sidejob: fortune telling! Her setup involves two decks of cardscolored blue and black, respectively. The blue cards arenumbered <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$X$</span> from top to bottom,and the black cards are numbered similarly from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$Y$</span>.</p><p>She will put all these cards into the <em>Pile of Fate</em>via the following operations. She may do them in any order, andas many times as she wishes:</p><ul class=\"itemize\"><li><p>If she has less than two cards in her hand, she may drawone card from either the deck of blue cards, or the deck ofblack cards, as long as the deck she draws from isnonempty.</p></li><li><p>If she has at least one card in her hand, she may placeany of these cards into the Pile of Fate.</p></li></ul><p>Both her hand and the Pile of Fate start out empty.</p><p>When she is done, she will then read her client’s fortunefrom the arrangement of cards in the Pile of Fate. Becauseevery arrangement leads to a different fortune, she wonders howmany arrangements are possible. Can you answer this?</p><h2>Input Format</h2><p>The only line of input contains two space-separated integers<span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>: the number of blue and the numberof black cards, respectively. It holds that <span class=\"tex2jax_process\">$0 \\leq X, Y \\leq 10^5$</span> and<span class=\"tex2jax_process\">$1 \\leq X + Y$</span>.</p><h2>Output Format</h2><p>Output one integer: the number of possible fortunes (i.e.final arrangements of cards). Since this may be very large,output the answer modulo <span class=\"tex2jax_process\">$998\\,244\\, 353$</span>.</p><h2>Explanation</h2><p>To help explain the first sample test case, let the<span class=\"tex2jax_process\">$i$</span>th blue card be labeled<span class=\"tex2jax_process\">$A_ i$</span>, and the<span class=\"tex2jax_process\">$i$</span>th black card belabeled <span class=\"tex2jax_process\">$B_ i$</span>.</p><p>For the first test case, there are <span class=\"tex2jax_process\">$60$</span> possible final arrangements. Oneof them, from bottom to top, is</p><span class=\"tex2jax_process\">\\[ A_1, B_2, A_2, B_1, B_3 \\]</span><p>She can achieve this via the following set ofoperations:</p><ul class=\"itemize\"><li><p>Pick up <span class=\"tex2jax_process\">$A_1$</span>, thenpick up <span class=\"tex2jax_process\">$B_1$</span>, thendiscard <span class=\"tex2jax_process\">$A_1$</span>.</p></li><li><p>Pick up and discard <span class=\"tex2jax_process\">$B_2$</span>, and <span class=\"tex2jax_process\">$A_2$</span>. Note that <span class=\"tex2jax_process\">$B_1$</span> is still in her hand.</p></li><li><p>Discard <span class=\"tex2jax_process\">$B_1$</span>.</p></li><li><p>Pick up and discard <span class=\"tex2jax_process\">$B_3$</span>.</p></li></ul><p>Note that there may be other sequences of operations thatcan obtain this arrangement. Despite this, we only count thisarrangement once.</p><p>For the second test case, remember to reduce the answer bythe given modulo.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "2 3",
+      "output": "60"
+    },
+    {
+      "input": "31 42",
+      "output": "233671175"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dan Alden Baterisna"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1255",
+    "fullSolves": "10",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

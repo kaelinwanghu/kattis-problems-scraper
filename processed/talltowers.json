@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/talltowers",
+  "ProblemTitle": "Tall Towers",
+  "ProblemSlug": "talltowers",
+  "ProblemDescription": "Highly aesthetic tower of height 5 You are very well aware of the saying “When life gives you blocks, make towers!”. So, you decide to do exactly that. You have n blocks of size $l_ i * w_ i * 1$ (that is, the height of each block is 1 unit). You want to completely use up all these blocks such that the average height of towers is as high as possible. Towers are made in the usual way: by stacking up blocks one on top of the other. Of course, you have an eye for beauty, so just any random stack of blocks does not count as a tower for you. For every block in a tower (except the bottom-most block), you wish to ensure that it is “just the right amount” smaller than the block below it. More precisely, you can put block j on top of block k if and only if $x * l_ k <= l_ j <= y * l_ k and x * w_ k <= w_ j <= y * w_ k. You are guaranteed that 0 < x <= y < 1 $. Input The first line of the input contains three space separated positive integers: the number of blocks n (1<= n <= 200 ), x\\prime (1<= x\\prime < 10^6 ), and y\\prime (1<= y\\prime < 10^6 ) where $x = \\frac{x\\prime }{10^6} and y = \\frac{y\\prime }{10^6}$. You are guaranteed that x <= y . Then follow n lines, each describing a block. The i^{th} line contains two space separated positive integers l_ i and w_ i corresponding to the length and width of the i^{th} block. You are guaranteed that $ 1 <= l_ i, w_ i <= 10^9$. Output Print a single integer, the number of towers in an arrangement of blocks that maximizes the average height of the towers. It can be proven that the answer is unique.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/talltowers/file/statement/en/img-0001.jpg\" alt=\"/problems/talltowers/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Highly aesthetic tower of height 5</div></div><p>You are very well aware of the saying “When life gives youblocks, make towers!”. So, you decide to do exactly that.</p><p>You have <span class=\"tex2jax_process\">$n$</span> blocks ofsize <span class=\"tex2jax_process\">$l_ i \\times w_ i \\times1$</span> (that is, the height of each block is 1 unit). Youwant to completely use up all these blocks such that theaverage height of towers is as high as possible. Towers aremade in the usual way: by stacking up blocks one on top of theother.</p><p>Of course, you have an eye for beauty, so just any randomstack of blocks does not count as a tower for you. For everyblock in a tower (except the bottom-most block), you wish toensure that it is “just the right amount” smaller than theblock below it. More precisely, you can put block j on top ofblock k if and only if <span class=\"tex2jax_process\">$x \\cdotl_ k \\leq l_ j \\leq y \\cdot l_ k$</span> and <span class=\"tex2jax_process\">$x \\cdot w_ k \\leq w_ j \\leq y \\cdot w_k$</span>. You are guaranteed that <span class=\"tex2jax_process\">$ 0 &lt; x \\leq y &lt; 1 $</span>.</p><h2>Input</h2><p>The first line of the input contains three space separatedpositive integers: the number of blocks <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 200 $</span>), <span class=\"tex2jax_process\">$x\\prime $</span> (<span class=\"tex2jax_process\">$1\\leq x\\prime &lt; 10^6 $</span>), and<span class=\"tex2jax_process\">$y\\prime $</span> (<span class=\"tex2jax_process\">$1\\leq y\\prime &lt; 10^6 $</span>) where<span class=\"tex2jax_process\">$x = \\frac{x\\prime}{10^6}$</span> and <span class=\"tex2jax_process\">$y =\\frac{y\\prime }{10^6}$</span>. You are guaranteed that<span class=\"tex2jax_process\">$ x \\leq y $</span>. Then follow<span class=\"tex2jax_process\">$n$</span> lines, each describinga block. The <span class=\"tex2jax_process\">$i^{th}$</span> linecontains two space separated positive integers <span class=\"tex2jax_process\">$l_ i$</span> and <span class=\"tex2jax_process\">$w_ i$</span> corresponding to the length andwidth of the <span class=\"tex2jax_process\">$i^{th}$</span>block. You are guaranteed that <span class=\"tex2jax_process\">$1 \\leq l_ i, w_ i \\leq 10^9$</span>.</p><h2>Output</h2><p>Print a single integer, the number of towers in anarrangement of blocks that maximizes the average height of thetowers. It can be proven that the answer is unique.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains three space separatedpositive integers: the number of blocks <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 200 $</span>), <span class=\"tex2jax_process\">$x\\prime $</span> (<span class=\"tex2jax_process\">$1\\leq x\\prime &lt; 10^6 $</span>), and<span class=\"tex2jax_process\">$y\\prime $</span> (<span class=\"tex2jax_process\">$1\\leq y\\prime &lt; 10^6 $</span>) where<span class=\"tex2jax_process\">$x = \\frac{x\\prime}{10^6}$</span> and <span class=\"tex2jax_process\">$y =\\frac{y\\prime }{10^6}$</span>. You are guaranteed that<span class=\"tex2jax_process\">$ x \\leq y $</span>. Then follow<span class=\"tex2jax_process\">$n$</span> lines, each describinga block. The <span class=\"tex2jax_process\">$i^{th}$</span> linecontains two space separated positive integers <span class=\"tex2jax_process\">$l_ i$</span> and <span class=\"tex2jax_process\">$w_ i$</span> corresponding to the length andwidth of the <span class=\"tex2jax_process\">$i^{th}$</span>block. You are guaranteed that <span class=\"tex2jax_process\">$1 \\leq l_ i, w_ i \\leq 10^9$</span>.</p>",
+    "text": "The first line of the input contains three space separated positive integers: the number of blocks n (1<= n <= 200 ), x\\prime (1<= x\\prime < 10^6 ), and y\\prime (1<= y\\prime < 10^6 ) where $x = \\frac{x\\prime }{10^6} and y = \\frac{y\\prime }{10^6}$. You are guaranteed that x <= y . Then follow n lines, each describing a block. The i^{th} line contains two space separated positive integers l_ i and w_ i corresponding to the length and width of the i^{th} block. You are guaranteed that $ 1 <= l_ i, w_ i <= 10^9$."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer, the number of towers in anarrangement of blocks that maximizes the average height of thetowers. It can be proven that the answer is unique.</p>",
+    "text": "Print a single integer, the number of towers in an arrangement of blocks that maximizes the average height of the towers. It can be proven that the answer is unique."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1 999999\n5 4\n1 3",
+      "output": "1"
+    },
+    {
+      "input": "8 1 999999\n1 16\n2 15\n3 14\n4 13\n5 12\n6 11\n7 10\n8 9",
+      "output": "8"
+    },
+    {
+      "input": "8 500000 500000\n1 1\n2 2\n3 3\n4 4\n5 5\n6 6\n7 7\n8 8",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nikil Selvam"
+    ],
+    "source": "CodeSprint LA 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "771",
+    "fullSolves": "49",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

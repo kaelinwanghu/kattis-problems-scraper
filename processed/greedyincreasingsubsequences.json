@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/greedyincreasingsubsequences",
+  "ProblemTitle": "Greedy Increasing Subsequences",
+  "ProblemSlug": "greedyincreasingsubsequences",
+  "ProblemDescription": "Jimmy’s homework is to find a long increasing subsequence of a given sequence $a_1, a_2, \\ldots , a_ n$. But the sequence is really long! Jimmy doesn’t know how to do this effectively. So Jimmy takes a greedy approach. He begins by picking the first number in the sequence. Then he repeats the following rule until it no longer applies: pick the next number in the sequence that is bigger than the number he just picked. More precisely, Jimmy picks the subsequence a_{i_1}, a_{i_2}, \\ldots , a_{i_ k} where: i_1 = 1 For each $1 <= j < k, i_{j+1}$ is the smallest index greater than i_ j such that a_{i_ j} < a_{i_{j+1}} $a_{i_ k} >= a_\\ell for every \\ell > i_ k$ Jimmy realizes that this may not produce a very long subsequence. So to help him find other subsequences, he removes $a_{i_1}, a_{i_2}, \\ldots , a_{i_ k}$ from the given sequence and finds another increasing subsequence using his greedy algorithm on the remaining sequence. He repeats this until he has used up all numbers from the original sequence. But even this is starting to sound exhausting for Jimmy, so he asks you to help him by finding all of the sequences that would be formed by repeatedly applying the above greedy procedure and removing the resulting subsequence until the given sequence is empty. Input The first line of input contains a single integer n (1 <= n <= 2 * 10^5) indicating the length of the original sequence. The second line of input contains n integers a_1, a_2, \\ldots , a_ n ($0 <= a_ i <= 10^9$). Output The first line of output contains the number s of sequences that are produced. The next s lines contain the sequences, the ith such line containing the increasing subsequence that is formed in the ith application of the greedy algorithm.",
+  "ProblemDescriptionHtml": "<p>Jimmy’s homework is to find a long increasing subsequence ofa given sequence <span class=\"tex2jax_process\">$a_1, a_2,\\ldots , a_ n$</span>. But the sequence is really long! Jimmydoesn’t know how to do this effectively.</p><p>So Jimmy takes a greedy approach. He begins by picking thefirst number in the sequence. Then he repeats the followingrule until it no longer applies: pick the next number in thesequence that is bigger than the number he just picked.</p><p>More precisely, Jimmy picks the subsequence <span class=\"tex2jax_process\">$a_{i_1}, a_{i_2}, \\ldots , a_{i_ k}$</span>where:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$i_1 = 1$</span></p></li><li><p>For each <span class=\"tex2jax_process\">$1 \\leq j &lt;k$</span>, <span class=\"tex2jax_process\">$i_{j+1}$</span>is the smallest index greater than <span class=\"tex2jax_process\">$i_ j$</span> such that <span class=\"tex2jax_process\">$a_{i_ j} &lt; a_{i_{j+1}}$</span></p></li><li><p><span class=\"tex2jax_process\">$a_{i_ k} \\geq a_\\ell$</span> for every <span class=\"tex2jax_process\">$\\ell &gt;i_ k$</span></p></li></ul><p>Jimmy realizes that this may not produce a very longsubsequence. So to help him find other subsequences, he removes<span class=\"tex2jax_process\">$a_{i_1}, a_{i_2}, \\ldots , a_{i_k}$</span> from the given sequence and finds another increasingsubsequence using his greedy algorithm on the remainingsequence. He repeats this until he has used up all numbers fromthe original sequence.</p><p>But even this is starting to sound exhausting for Jimmy, sohe asks you to help him by finding all of the sequences thatwould be formed by repeatedly applying the above greedyprocedure and removing the resulting subsequence until thegiven sequence is empty.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\times 10^5$</span>)indicating the length of the original sequence.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_ n$</span>(<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq10^9$</span>).</p><h2>Output</h2><p>The first line of output contains the number <span class=\"tex2jax_process\">$s$</span> of sequences that are produced.The next <span class=\"tex2jax_process\">$s$</span> lines containthe sequences, the <span class=\"tex2jax_process\">$i$</span>thsuch line containing the increasing subsequence that is formedin the <span class=\"tex2jax_process\">$i$</span>th applicationof the greedy algorithm.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\times 10^5$</span>)indicating the length of the original sequence.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_ n$</span>(<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq10^9$</span>).</p>",
+    "text": "The first line of input contains a single integer n (1 <= n <= 2 * 10^5) indicating the length of the original sequence. The second line of input contains n integers a_1, a_2, \\ldots , a_ n ($0 <= a_ i <= 10^9$)."
+  },
+  "OutputSection": {
+    "html": "<p>The first line of output contains the number <span class=\"tex2jax_process\">$s$</span> of sequences that are produced.The next <span class=\"tex2jax_process\">$s$</span> lines containthe sequences, the <span class=\"tex2jax_process\">$i$</span>thsuch line containing the increasing subsequence that is formedin the <span class=\"tex2jax_process\">$i$</span>th applicationof the greedy algorithm.</p>",
+    "text": "The first line of output contains the number s of sequences that are produced. The next s lines contain the sequences, the ith such line containing the increasing subsequence that is formed in the ith application of the greedy algorithm."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n2 2 1 5 3 4 6",
+      "output": "3\n2 5 6\n2 3 4\n1"
+    },
+    {
+      "input": "7\n8 6 7 5 3 0 9",
+      "output": "5\n8 9\n6 7\n5\n3\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "186",
+    "fullSolves": "110",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

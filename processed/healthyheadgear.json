@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/healthyheadgear",
+  "ProblemTitle": "Healthy Headgear",
+  "ProblemSlug": "healthyheadgear",
+  "ProblemDescription": "You have decided to start your own face mask factory to produce face masks with custom prints. The orders are in already even though you haven’t set up the factory for production yet. The machines needed for the production are expensive and you want to buy as few as possible while still being able to fulfill all orders within the agreed delivery deadline. Modern manufacturing technology has come a long way and the production machines can operate fully automatic all day long without any human interaction or maintenance. All orders ask for a certain number of face masks with the same unique print. The machines have a start-up time for adjusting to a new print and make 10 at the same time. So the time it takes to produce 1 face mask is the same as 10 (a machine can’t produce different prints at the same time). One can formulate the time in seconds it takes to produce one order of n face masks as:\\begin{equation} t(n) = 20 + 10* \\Bigg\\lceil \\frac{n}{10} \\Bigg\\rceil \\end{equation} To be fair to your customers, you want to start production of the orders in the same order as you got them. Luckily, all customers have agreed to the same delivery deadline in their contract. You have also decided that the orders won’t be split up and ran on multiple machines, as you would have to repackage the output from the machines. Right now, there is no machine that can do such a job, and it’s just too time consuming to do it with humans. What is the smallest number of machines that would make it possible to finish all orders in time? Input The first line consists of two integers T and N, the total time you have to produce all the face masks, and the number of orders of face masks respectively. Next follows one line with N integers n_ i, each denoting the size of a batch. Output Output the smallest number of machines you have to invest in in order to complete all batches within the total time T. If it is not possible to complete all orders within the deadline output “impossible”. Limits $0 < T <= 1\\, 000\\, 000$ $0 <= N <= 1\\, 000\\, 000$ $0 < n_ i <= 10\\, 000$",
+  "ProblemDescriptionHtml": "<p>You have decided to start your own face mask factory toproduce face masks with custom prints. The orders are inalready even though you haven’t set up the factory forproduction yet. The machines needed for the production areexpensive and you want to buy as few as possible while stillbeing able to fulfill all orders within the agreed deliverydeadline. Modern manufacturing technology has come a long wayand the production machines can operate fully automatic all daylong without any human interaction or maintenance.</p><p>All orders ask for a certain number of face masks with thesame unique print. The machines have a start-up time foradjusting to a new print and make <span class=\"tex2jax_process\">$10$</span> at the same time. So the time ittakes to produce <span class=\"tex2jax_process\">$1$</span> facemask is the same as <span class=\"tex2jax_process\">$10$</span>(a machine can’t produce different prints at the same time).One can formulate the time in seconds it takes to produce oneorder of <span class=\"tex2jax_process\">$n$</span> face masksas:</p><span class=\"tex2jax_process\">\\begin{equation} t(n) = 20+ 10* \\Bigg\\lceil \\frac{n}{10} \\Bigg\\rceil\\end{equation}</span><p>To be fair to your customers, you want to start productionof the orders in the same order as you got them. Luckily, allcustomers have agreed to the same delivery deadline in theircontract.</p><p>You have also decided that the orders won’t be split up andran on multiple machines, as you would have to repackage theoutput from the machines. Right now, there is no machine thatcan do such a job, and it’s just too time consuming to do itwith humans.</p><p>What is the smallest number of machines that would make itpossible to finish all orders in time?</p><h2>Input</h2><p>The first line consists of two integers <span class=\"tex2jax_process\">$T$</span> and <span class=\"tex2jax_process\">$N$</span>, the total time you have toproduce all the face masks, and the number of orders of facemasks respectively. Next follows one line with <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$n_ i$</span>, each denoting the size of abatch.</p><h2>Output</h2><p>Output the smallest number of machines you have to invest inin order to complete all batches within the total time<span class=\"tex2jax_process\">$T$</span>. If it is not possibleto complete all orders within the deadline output“impossible”.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; T \\leq 1\\, 000\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$0 \\leq N \\leq 1\\, 000\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; n_ i \\leq 10\\,000$</span></p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line consists of two integers <span class=\"tex2jax_process\">$T$</span> and <span class=\"tex2jax_process\">$N$</span>, the total time you have toproduce all the face masks, and the number of orders of facemasks respectively. Next follows one line with <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$n_ i$</span>, each denoting the size of abatch.</p>",
+    "text": "The first line consists of two integers T and N, the total time you have to produce all the face masks, and the number of orders of face masks respectively. Next follows one line with N integers n_ i, each denoting the size of a batch."
+  },
+  "OutputSection": {
+    "html": "<p>Output the smallest number of machines you have to invest inin order to complete all batches within the total time<span class=\"tex2jax_process\">$T$</span>. If it is not possibleto complete all orders within the deadline output“impossible”.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 &lt; T \\leq 1\\, 000\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$0 \\leq N \\leq 1\\, 000\\,000$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; n_ i \\leq 10\\,000$</span></p></li></ul>",
+    "text": "Output the smallest number of machines you have to invest in in order to complete all batches within the total time T. If it is not possible to complete all orders within the deadline output “impossible”. Limits $0 < T <= 1\\, 000\\, 000$ $0 <= N <= 1\\, 000\\, 000$ $0 < n_ i <= 10\\, 000$"
+  },
+  "SampleIO": [
+    {
+      "input": "100 3\n1 1 1",
+      "output": "1"
+    },
+    {
+      "input": "60 3\n3 13 11",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Barlaug",
+      "Sondre Sortland"
+    ],
+    "source": "IDI Open 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "571",
+    "fullSolves": "8",
+    "ratio": "42%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

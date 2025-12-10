@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/easyarithmetic",
+  "ProblemTitle": "Easy Arithmetic",
+  "ProblemSlug": "easyarithmetic",
+  "ProblemDescription": "Harry is now a third-year student at Hogwarts School of Witchcraft and Wizardry. Contrary to popular belief, arithmetic (known as Arithmancy in the wizard world) is crucial to becoming a powerful wizard. For today’s Arithmancy homework, Harry is given a super long expression s of length n, containing digits, the + and - operators. The i-th (1 \\le i \\le n) character of s is denoted by s_ i. Harry must answer q queries of the following two types: ? \\; \\ell \\; r: Compute the value of the expression from the \\ell -th character to the r-th character, inclusive. As the value of this expression can be very large, Harry must calculate it modulo 998\\, 244\\, 353. ! \\; i \\; c: Change s_ i to the character c. Please help Harry! Input The first line contains n characters representing the expression s (1 \\le n \\le 10^5). It is guaranteed that all characters are either digits or the + and - operators, and no two consecutive characters in s are operators. The second line contains q (1 \\le q \\le 10^5). In the next q lines, each line contains one query: $? \\; \\ell \\; r (1 \\le \\ell \\le r \\le n)$: representing a query of the first type. It is guaranteed that s_ r is a digit. ! \\; i \\; c (1 \\le i \\le n), c is either a digit or + or -: representing a query of the second type. It is guaranteed that after this query, no two consecutive characters are operators. Output For each query of the first type, print the value of the expression, modulo $998\\, 244\\, 353$.",
+  "ProblemDescriptionHtml": "<p>Harry is now a third-year student at Hogwarts School ofWitchcraft and Wizardry. Contrary to popular belief, arithmetic(known as Arithmancy in the wizard world) is crucial tobecoming a powerful wizard.</p><p>For today’s Arithmancy homework, Harry is given a super longexpression <span class=\"tex2jax_process\">$s$</span> of length<span class=\"tex2jax_process\">$n$</span>, containing digits,the <tt class=\"ttfamily\">+</tt> and <tt class=\"ttfamily\">-</tt>operators. The <span class=\"tex2jax_process\">$i$</span>-th<span class=\"tex2jax_process\">$(1 \\le i \\le n)$</span>character of <span class=\"tex2jax_process\">$s$</span> isdenoted by <span class=\"tex2jax_process\">$s_ i$</span>.</p><p>Harry must answer <span class=\"tex2jax_process\">$q$</span>queries of the following two types:</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$? \\; \\ell \\; r$</span>:Compute the value of the expression from the <span class=\"tex2jax_process\">$\\ell $</span>-th character to the<span class=\"tex2jax_process\">$r$</span>-th character,inclusive. As the value of this expression can be verylarge, Harry must calculate it modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p></li><li><p><span class=\"tex2jax_process\">$! \\; i \\; c$</span>:Change <span class=\"tex2jax_process\">$s_ i$</span> to thecharacter <span class=\"tex2jax_process\">$c$</span>.</p></li></ol><p>Please help Harry!</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains <span class=\"tex2jax_process\">$n$</span> characters representing theexpression <span class=\"tex2jax_process\">$s$</span><span class=\"tex2jax_process\">$(1 \\le n \\le 10^5)$</span>.It is guaranteed that all characters are either digits orthe <tt class=\"ttfamily\">+</tt> and <tt class=\"ttfamily\">-</tt> operators, and no two consecutivecharacters in <span class=\"tex2jax_process\">$s$</span> areoperators.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1 \\le q \\le 10^5)$</span>.</p></li><li><p>In the next <span class=\"tex2jax_process\">$q$</span>lines, each line contains one query:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$? \\; \\ell \\;r$</span> <span class=\"tex2jax_process\">$(1 \\le \\ell\\le r \\le n)$</span>: representing a query of the firsttype. It is guaranteed that <span class=\"tex2jax_process\">$s_ r$</span> is a digit.</p></li><li><p><span class=\"tex2jax_process\">$! \\; i \\; c$</span><span class=\"tex2jax_process\">$(1 \\le i \\le n)$</span>,<span class=\"tex2jax_process\">$c$</span> is either adigit or <tt class=\"ttfamily\">+</tt> or <tt class=\"ttfamily\">-</tt>: representing a query of the secondtype. It is guaranteed that after this query, no twoconsecutive characters are operators.</p></li></ul></li></ul><h2>Output</h2><p>For each query of the first type, print the value of theexpression, modulo <span class=\"tex2jax_process\">$998\\, 244\\,353$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains <span class=\"tex2jax_process\">$n$</span> characters representing theexpression <span class=\"tex2jax_process\">$s$</span><span class=\"tex2jax_process\">$(1 \\le n \\le 10^5)$</span>.It is guaranteed that all characters are either digits orthe <tt class=\"ttfamily\">+</tt> and <tt class=\"ttfamily\">-</tt> operators, and no two consecutivecharacters in <span class=\"tex2jax_process\">$s$</span> areoperators.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$q$</span> <span class=\"tex2jax_process\">$(1 \\le q \\le 10^5)$</span>.</p></li><li><p>In the next <span class=\"tex2jax_process\">$q$</span>lines, each line contains one query:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$? \\; \\ell \\;r$</span> <span class=\"tex2jax_process\">$(1 \\le \\ell\\le r \\le n)$</span>: representing a query of the firsttype. It is guaranteed that <span class=\"tex2jax_process\">$s_ r$</span> is a digit.</p></li><li><p><span class=\"tex2jax_process\">$! \\; i \\; c$</span><span class=\"tex2jax_process\">$(1 \\le i \\le n)$</span>,<span class=\"tex2jax_process\">$c$</span> is either adigit or <tt class=\"ttfamily\">+</tt> or <tt class=\"ttfamily\">-</tt>: representing a query of the secondtype. It is guaranteed that after this query, no twoconsecutive characters are operators.</p></li></ul></li></ul>",
+    "text": "The first line contains n characters representing the expression s (1 \\le n \\le 10^5). It is guaranteed that all characters are either digits or the + and - operators, and no two consecutive characters in s are operators. The second line contains q (1 \\le q \\le 10^5). In the next q lines, each line contains one query: $? \\; \\ell \\; r (1 \\le \\ell \\le r \\le n)$: representing a query of the first type. It is guaranteed that s_ r is a digit. ! \\; i \\; c (1 \\le i \\le n), c is either a digit or + or -: representing a query of the second type. It is guaranteed that after this query, no two consecutive characters are operators."
+  },
+  "OutputSection": {
+    "html": "<p>For each query of the first type, print the value of theexpression, modulo <span class=\"tex2jax_process\">$998\\, 244\\,353$</span>.</p>",
+    "text": "For each query of the first type, print the value of the expression, modulo $998\\, 244\\, 353$."
+  },
+  "SampleIO": [
+    {
+      "input": "123-456+789\n10\n? 2 5\n? 7 9\n? 4 6\n! 1 +\n! 4 0\n? 1 7\n! 1 -\n? 1 3\n? 4 7\n? 4 5",
+      "output": "19\n13\n998244308\n230456\n998244330\n456\n4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "source": "The 2020 ICPC Vietnam National Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "1656",
+    "fullSolves": "51",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "94"
+    ]
+  }
+}

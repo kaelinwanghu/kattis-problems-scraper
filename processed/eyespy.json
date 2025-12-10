@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/eyespy",
+  "ProblemTitle": "Eye Spy",
+  "ProblemSlug": "eyespy",
+  "ProblemDescription": "Eye of Ender, Minecraft Wiki Now that they have blaze rods and some ender pearls, Alex needs to meet her friends at the end portal. Thankfully, she is already by the stronghold, and her friends gave her a map showing where the portal is inside of it so that she does not need to wander around searching for it. However, the map is large and Alex is having a hard time determining how to actually get to the portal. Can you help Alex identify the path to the portal? Input The input begins with a line containing two integers, r and c, where r is the number of rows in the map, and c is the number of columns. The next r lines each contain c characters. These lines collectively describe the map. The map contains the following characters: ’A’ - Alex’s current position ’P’ - the location of the portal ’.’ - an open square that Alex can traverse ’#’ - a wall Alex can move to adjacent squares, but not diagonally. You are given that $4 \\le r,c \\le 400$. Also, the edges of the map are all walls. The stronghold is set up so that there is at most one path between any two open squares. Output If there is no path between Alex and the portal, output ’call for help’. Otherwise, draw the shortest path between Alex and the portal on the map by replacing each open square along the path with the letter ’X’.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/eyespy/file/statement/en/img-0001.png\" alt=\"/problems/eyespy/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Eye of Ender, Minecraft Wiki</div></div><p>Now that they have blaze rods and some ender pearls, Alexneeds to meet her friends at the end portal. Thankfully, she isalready by the stronghold, and her friends gave her a mapshowing where the portal is inside of it so that she does notneed to wander around searching for it. However, the map islarge and Alex is having a hard time determining how toactually get to the portal.</p><p>Can you help Alex identify the path to the portal?</p><h2>Input</h2><p>The input begins with a line containing two integers,<span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span>, where <span class=\"tex2jax_process\">$r$</span> is the number of rows in the map,and <span class=\"tex2jax_process\">$c$</span> is the number ofcolumns.</p><p>The next <span class=\"tex2jax_process\">$r$</span> lines eachcontain <span class=\"tex2jax_process\">$c$</span> characters.These lines collectively describe the map.</p><p>The map contains the following characters:</p><ul class=\"itemize\"><li><p>’A’ - Alex’s current position</p></li><li><p>’P’ - the location of the portal</p></li><li><p>’.’ - an open square that Alex can traverse</p></li><li><p>’#’ - a wall</p></li></ul><p>Alex can move to adjacent squares, but not diagonally.</p><p>You are given that <span class=\"tex2jax_process\">$4 \\le r,c\\le 400$</span>. Also, the edges of the map are all walls. Thestronghold is set up so that there is at most one path betweenany two open squares.</p><h2>Output</h2><p>If there is no path between Alex and the portal, output’call for help’.</p><p>Otherwise, draw the shortest path between Alex and theportal on the map by replacing each open square along the pathwith the letter ’X’.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with a line containing two integers,<span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$c$</span>, where <span class=\"tex2jax_process\">$r$</span> is the number of rows in the map,and <span class=\"tex2jax_process\">$c$</span> is the number ofcolumns.</p><p>The next <span class=\"tex2jax_process\">$r$</span> lines eachcontain <span class=\"tex2jax_process\">$c$</span> characters.These lines collectively describe the map.</p><p>The map contains the following characters:</p><ul class=\"itemize\"><li><p>’A’ - Alex’s current position</p></li><li><p>’P’ - the location of the portal</p></li><li><p>’.’ - an open square that Alex can traverse</p></li><li><p>’#’ - a wall</p></li></ul><p>Alex can move to adjacent squares, but not diagonally.</p><p>You are given that <span class=\"tex2jax_process\">$4 \\le r,c\\le 400$</span>. Also, the edges of the map are all walls. Thestronghold is set up so that there is at most one path betweenany two open squares.</p>",
+    "text": "The input begins with a line containing two integers, r and c, where r is the number of rows in the map, and c is the number of columns. The next r lines each contain c characters. These lines collectively describe the map. The map contains the following characters: ’A’ - Alex’s current position ’P’ - the location of the portal ’.’ - an open square that Alex can traverse ’#’ - a wall Alex can move to adjacent squares, but not diagonally. You are given that $4 \\le r,c \\le 400$. Also, the edges of the map are all walls. The stronghold is set up so that there is at most one path between any two open squares."
+  },
+  "OutputSection": {
+    "html": "<p>If there is no path between Alex and the portal, output’call for help’.</p><p>Otherwise, draw the shortest path between Alex and theportal on the map by replacing each open square along the pathwith the letter ’X’.</p>",
+    "text": "If there is no path between Alex and the portal, output ’call for help’. Otherwise, draw the shortest path between Alex and the portal on the map by replacing each open square along the path with the letter ’X’."
+  },
+  "SampleIO": [
+    {
+      "input": "5 7\n#######\n#....A#\n##.#.##\n#P.#..#\n#######",
+      "output": "#######\n#.XXXA#\n##X#.##\n#PX#..#\n#######"
+    },
+    {
+      "input": "11 11\n###########\n#.#.#..#.A#\n#...#.##.##\n##.#.....##\n#....##.#.#\n#.#.#...#P#\n#.#..#.#..#\n#.#.#..#.##\n##..#.#...#\n#..#....#.#\n###########",
+      "output": "###########\n#.#.#..#XA#\n#...#.##X##\n##.#...XX##\n#....##X#.#\n#.#.#.XX#P#\n#.#..#X#XX#\n#.#.#XX#X##\n##..#X#XX.#\n#..#.XXX#.#\n###########"
+    },
+    {
+      "input": "10 10\n##########\n#..#...#.#\n#.#..#.#.#\n#...#....#\n#.#..#.#.#\n##.#.P#.##\n#....#A..#\n#.#.#..###\n#.#..#...#\n##########",
+      "output": "call for help"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Jason Oliphant",
+      "Lawry Sorenson"
+    ],
+    "source": "BYU High School Programming Contest 2025",
+    "fastest": "0.00",
+    "shortest": "391",
+    "fullSolves": "80",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

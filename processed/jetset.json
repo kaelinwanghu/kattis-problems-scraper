@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/jetset",
+  "ProblemTitle": "Jet Set",
+  "ProblemSlug": "jetset",
+  "ProblemDescription": "Your wealthy friends love to brag about all their travelling. Every time you see them, they have visited some new exotic place you have never heard of. All of them are all too happy to tell you they have been all around the world—but you’re not so sure about that. Have these jetsetters made a real circumnavigation? There exist many different definitions of what exactly constitutes a circumnavigation, but for the purposes of this problem we consider a circumnavigation a journey starting and ending at the same point and visiting all meridians (lines of longitude) along the way. Note that the North and South Pole are part of every meridian. Figure 1: Illustration of Sample Input 1, giving a circumnavigation starting and ending in Reykjavík, with additional waypoints in Athens, Jakarta, Honolulu and Chicago. Amelia, one of your rich friends, gave you a log of her flights in the form of a list of waypoints. Her trip started at the first waypoint, visited the remaining waypoints in order, and finally went back from the last waypoint to the first. Between consecutive waypoints, Amelia always travelled along the shortest circular arc connecting the two points. Find out whether Amelia’s trip can be considered a circumnavigation in the above sense, and if not find a meridian that Amelia never visited. In that case, always report exactly an integer-valued or half-integer-valued meridian. Input The input consists of: One line with an integer n (2 \\le n \\le 1\\, 000), the number of waypoints. n lines, each with two integers $\\phi and \\lambda (-90 < \\phi < 90, -180 \\le \\lambda < 180$), the latitude and longitude of one of the waypoints. No two consecutive waypoints along the route are equal or antipodes (opposite points on the sphere) of each other. Output If the route is a valid circumnavigation, output yes. Otherwise, output no, followed by a longitude \\lambda (-180 \\le \\lambda < 180) which the route never visited. The longitude must end in either .0 or .5.",
+  "ProblemDescriptionHtml": "<p>Your wealthy friends love to brag about all theirtravelling. Every time you see them, they have visited some newexotic place you have never heard of. All of them are all toohappy to tell you they have been <em>all</em> around theworld—but you’re not so sure about that. Have these jetsettersmade a real <em>circumnavigation</em>?</p><p>There exist many different definitions of what exactlyconstitutes a circumnavigation, but for the purposes of thisproblem we consider a circumnavigation a journey starting andending at the same point and visiting all meridians (lines oflongitude) along the way. Note that the North and South Poleare part of every meridian.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/jetset/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{circumnavigation}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1, giving acircumnavigation starting and ending in Reykjavík, withadditional waypoints in Athens, Jakarta, Honolulu andChicago.</div></center></div><p>Amelia, one of your rich friends, gave you a log of herflights in the form of a list of waypoints. Her trip started atthe first waypoint, visited the remaining waypoints in order,and finally went back from the last waypoint to the first.Between consecutive waypoints, Amelia always travelled alongthe shortest circular arc connecting the two points. Find outwhether Amelia’s trip can be considered a circumnavigation inthe above sense, and if not find a meridian that Amelia nevervisited. In that case, always report exactly an integer-valuedor half-integer-valued meridian.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\le n \\le 1\\, 000$</span>), the numberof waypoints.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$\\phi$</span> and <span class=\"tex2jax_process\">$\\lambda$</span> (<span class=\"tex2jax_process\">$-90 &lt; \\phi &lt;90, -180 \\le \\lambda &lt; 180$</span>), the latitude andlongitude of one of the waypoints.</p></li></ul><p>No two consecutive waypoints along the route are equal orantipodes (opposite points on the sphere) of each other.</p><h2>Output</h2><p>If the route is a valid circumnavigation, output <tt class=\"ttfamily\">yes</tt>. Otherwise, output <tt class=\"ttfamily\">no</tt>, followed by a longitude <span class=\"tex2jax_process\">$\\lambda $</span> (<span class=\"tex2jax_process\">$-180 \\le \\lambda &lt; 180$</span>) which theroute never visited. The longitude must end in either<tt class=\"ttfamily\">.0</tt> or <tt class=\"ttfamily\">.5</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\le n \\le 1\\, 000$</span>), the numberof waypoints.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$\\phi$</span> and <span class=\"tex2jax_process\">$\\lambda$</span> (<span class=\"tex2jax_process\">$-90 &lt; \\phi &lt;90, -180 \\le \\lambda &lt; 180$</span>), the latitude andlongitude of one of the waypoints.</p></li></ul><p>No two consecutive waypoints along the route are equal orantipodes (opposite points on the sphere) of each other.</p>",
+    "text": "The input consists of: One line with an integer n (2 \\le n \\le 1\\, 000), the number of waypoints. n lines, each with two integers $\\phi and \\lambda (-90 < \\phi < 90, -180 \\le \\lambda < 180$), the latitude and longitude of one of the waypoints. No two consecutive waypoints along the route are equal or antipodes (opposite points on the sphere) of each other."
+  },
+  "OutputSection": {
+    "html": "<p>If the route is a valid circumnavigation, output <tt class=\"ttfamily\">yes</tt>. Otherwise, output <tt class=\"ttfamily\">no</tt>, followed by a longitude <span class=\"tex2jax_process\">$\\lambda $</span> (<span class=\"tex2jax_process\">$-180 \\le \\lambda &lt; 180$</span>) which theroute never visited. The longitude must end in either<tt class=\"ttfamily\">.0</tt> or <tt class=\"ttfamily\">.5</tt>.</p>",
+    "text": "If the route is a valid circumnavigation, output yes. Otherwise, output no, followed by a longitude \\lambda (-180 \\le \\lambda < 180) which the route never visited. The longitude must end in either .0 or .5."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n64 -22\n38 24\n-6 107\n21 -158\n42 -88",
+      "output": "yes"
+    },
+    {
+      "input": "2\n80 30\n75 -150",
+      "output": "yes"
+    },
+    {
+      "input": "4\n45 0\n0 -170\n-45 0\n0 170",
+      "output": "no 173.5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Paul Wild",
+      "Mees de Vries"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "183",
+    "fullSolves": "190",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

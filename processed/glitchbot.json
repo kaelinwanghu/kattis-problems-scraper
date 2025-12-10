@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/glitchbot",
+  "ProblemTitle": "GlitchBot",
+  "ProblemSlug": "glitchbot",
+  "ProblemDescription": "Image by Shawn Allen One of our delivery robots is malfunctioning! The job of the robot is simple; it should follow a list of instructions in order to reach a target destination. The list of instructions is originally correct to get the robot to the target. However, something is going wrong as we upload the instructions into the robot’s memory. During the upload, one random instruction from the list takes on a different value than intended. Yes, there is always a single bad instruction in the robot’s memory and it always results in the robot arriving at an incorrect destination as it finishes executing the list of instructions. The robot can execute the instructions “Left”, “Right”, and “Forward”. The “Left” and “Right” instructions do not result in spatial movement but result in a 90-degree turn in the corresponding direction. “Forward” is the only instruction that results in spatial movement, causing the robot to move one unit in the direction it is facing. The robot always starts at the origin (0,0) of a grid and faces north along the positive y-axis. Given the coordinates of the target destination and the list of instructions that the robot has in its memory, you are to identify a correction to the instructions to help the robot reach the proper destination. Input The first line of the input contains the x and y integer coordinates of the target destination, where $-50 <= x <= 50 and -50 <= y <= 50$. The following line contains an integer n representing the number of instructions in the list, where 1 <= n <= 50. The remaining n lines each contain a single instruction. These instructions may be: “Left”, “Forward”, or “Right”. Output Identify how to correct the robot’s instructions by printing the line number (starting at 1) of an incorrect input instruction, followed by an instruction substitution that would make the robot reach the target destination. If there are multiple ways to fix the instructions, report the fix that occurs for the earliest line number in the sequence of instructions. There is always exactly one unique earliest fix.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/glitchbot/file/statement/en/img-0001.jpg\" alt=\"/problems/glitchbot/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.flickr.com/photos/shazbot/2312055256/\">ShawnAllen</a></div></div><p>One of our delivery robots is malfunctioning! The job of therobot is simple; it should follow a list of instructions inorder to reach a target destination. The list of instructionsis originally correct to get the robot to the target. However,something is going wrong as we upload the instructions into therobot’s memory. During the upload, one random instruction fromthe list takes on a different value than intended. Yes, thereis <em>always</em> a single bad instruction in the robot’smemory and it <em>always</em> results in the robot arriving atan incorrect destination as it finishes executing the list ofinstructions.</p><p>The robot can execute the instructions “<tt class=\"ttfamily\">Left</tt>”, “<tt class=\"ttfamily\">Right</tt>”, and“<tt class=\"ttfamily\">Forward</tt>”. The “<tt class=\"ttfamily\">Left</tt>” and “<tt class=\"ttfamily\">Right</tt>”instructions do not result in spatial movement but result in a<span class=\"tex2jax_process\">$90$</span>-degree turn in thecorresponding direction. “<tt class=\"ttfamily\">Forward</tt>” isthe only instruction that results in spatial movement, causingthe robot to move one unit in the direction it is facing. Therobot always starts at the origin <span class=\"tex2jax_process\">$(0,0)$</span> of a grid and faces northalong the positive y-axis.</p><p>Given the coordinates of the target destination and the listof instructions that the robot has in its memory, you are toidentify a correction to the instructions to help the robotreach the proper destination.</p><h2>Input</h2><p>The first line of the input contains the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> integer coordinates of the targetdestination, where <span class=\"tex2jax_process\">$-50 \\leq x\\leq 50$</span> and <span class=\"tex2jax_process\">$-50 \\leq y\\leq 50$</span>. The following line contains an integer<span class=\"tex2jax_process\">$n$</span> representing thenumber of instructions in the list, where <span class=\"tex2jax_process\">$1 \\leq n \\leq 50$</span>. The remaining<span class=\"tex2jax_process\">$n$</span> lines each contain asingle instruction. These instructions may be: “<tt class=\"ttfamily\">Left</tt>”, “<tt class=\"ttfamily\">Forward</tt>”, or“<tt class=\"ttfamily\">Right</tt>”.</p><h2>Output</h2><p>Identify how to correct the robot’s instructions by printingthe line number (starting at <span class=\"tex2jax_process\">$1$</span>) of an incorrect inputinstruction, followed by an instruction substitution that wouldmake the robot reach the target destination. If there aremultiple ways to fix the instructions, report the fix thatoccurs for the earliest line number in the sequence ofinstructions. There is always exactly one unique earliestfix.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> integer coordinates of the targetdestination, where <span class=\"tex2jax_process\">$-50 \\leq x\\leq 50$</span> and <span class=\"tex2jax_process\">$-50 \\leq y\\leq 50$</span>. The following line contains an integer<span class=\"tex2jax_process\">$n$</span> representing thenumber of instructions in the list, where <span class=\"tex2jax_process\">$1 \\leq n \\leq 50$</span>. The remaining<span class=\"tex2jax_process\">$n$</span> lines each contain asingle instruction. These instructions may be: “<tt class=\"ttfamily\">Left</tt>”, “<tt class=\"ttfamily\">Forward</tt>”, or“<tt class=\"ttfamily\">Right</tt>”.</p>",
+    "text": "The first line of the input contains the x and y integer coordinates of the target destination, where $-50 <= x <= 50 and -50 <= y <= 50$. The following line contains an integer n representing the number of instructions in the list, where 1 <= n <= 50. The remaining n lines each contain a single instruction. These instructions may be: “Left”, “Forward”, or “Right”."
+  },
+  "OutputSection": {
+    "html": "<p>Identify how to correct the robot’s instructions by printingthe line number (starting at <span class=\"tex2jax_process\">$1$</span>) of an incorrect inputinstruction, followed by an instruction substitution that wouldmake the robot reach the target destination. If there aremultiple ways to fix the instructions, report the fix thatoccurs for the earliest line number in the sequence ofinstructions. There is always exactly one unique earliestfix.</p>",
+    "text": "Identify how to correct the robot’s instructions by printing the line number (starting at 1) of an incorrect input instruction, followed by an instruction substitution that would make the robot reach the target destination. If there are multiple ways to fix the instructions, report the fix that occurs for the earliest line number in the sequence of instructions. There is always exactly one unique earliest fix."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n11\nForward\nRight\nForward\nForward\nLeft\nForward\nForward\nLeft\nForward\nRight\nForward",
+      "output": "8 Right"
+    },
+    {
+      "input": "-1 1\n3\nRight\nLeft\nForward",
+      "output": "1 Forward"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.0",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Nathan Backman"
+    ],
+    "source": "2017 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "266",
+    "fullSolves": "1686",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

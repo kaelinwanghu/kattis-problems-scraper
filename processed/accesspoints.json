@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/accesspoints",
+  "ProblemTitle": "Access Points",
+  "ProblemSlug": "accesspoints",
+  "ProblemDescription": "A well-known programming contest is considering a new way to position its teams. For the contest all n teams have to be assigned some position (x,y) in an infinitely-large gym hall. To keep a good overview of the teams the following strategy is chosen: All teams have been assigned a unique integer ID in the range [1,n]. Any two teams with IDs i and j, where i<j, must be placed at positions (x_ i,y_ i), (x_ j,y_ j), such that x_ i \\le x_ j and y_ i \\le y_ j. Unfortunately, someone already assigned the (fixed) internet access point for each team. The access points are quite big and only have one port, so access points for different teams are located at different positions. Every team must be connected to its designated access point by a direct UTP cable. The cost of a UTP cable of length $\\ell is \\ell ^2$. Find a placement for all teams, such that their respective order along both axes is maintained and the total cost of the required UTP cables is minimised. As the judges are not too worried about privacy, they are fine with two (or more) teams being placed at the exact same location or being arbitrarily close together. See Figure 1 for an example. Figure 1: Illustration of an optimal placement for Sample Input 1. Team placement (boxes), access points (circles), and required UTP cables (dashed). Input The input consists of: One line with one integer n (1 \\le n \\le 10^5), the number of teams. n lines, the ith of which contains two integers $s_ i, t_ i$ ($1 \\le s_ i,t_ i \\le 10^6$), the location of the internet access point of team i. No two access points are at the same position. Output Output the minimum total cost of all UTP cables required to connect the teams to their access points in an optimal legal layout. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>A well-known programming contest is considering a new way toposition its teams. For the contest all <span class=\"tex2jax_process\">$n$</span> teams have to be assigned someposition <span class=\"tex2jax_process\">$(x,y)$</span> in aninfinitely-large gym hall. To keep a good overview of the teamsthe following strategy is chosen:</p><p>All teams have been assigned a unique integer ID in therange <span class=\"tex2jax_process\">$[1,n]$</span>. Any twoteams with IDs <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span>, where <span class=\"tex2jax_process\">$i&lt;j$</span>, must be placed at positions<span class=\"tex2jax_process\">$(x_ i,y_ i)$</span>,<span class=\"tex2jax_process\">$(x_ j,y_ j)$</span>, such that<span class=\"tex2jax_process\">$x_ i \\le x_ j$</span> and<span class=\"tex2jax_process\">$y_ i \\le y_ j$</span>.</p><p>Unfortunately, someone already assigned the (fixed) internetaccess point for each team. The access points are quite big andonly have one port, so access points for different teams arelocated at different positions. Every team must be connected toits designated access point by a direct UTP cable. The cost ofa UTP cable of length <span class=\"tex2jax_process\">$\\ell$</span> is <span class=\"tex2jax_process\">$\\ell ^2$</span>.</p><p>Find a placement for all teams, such that their respectiveorder along both axes is maintained and the total cost of therequired UTP cables is minimised. As the judges are not tooworried about privacy, they are fine with two (or more) teamsbeing placed at the exact same location or being arbitrarilyclose together. See Figure&nbsp;1 for an example.</p><div id=\"fig:contest\" class=\"figure\"><center><img src=\"/problems/accesspoints/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.63\\textwidth ]{figure}\" style=\"width:63.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of an optimal placement forSample Input 1. Team placement (boxes), access points(circles), and required UTP cables (dashed).</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^5$</span>), the number ofteams.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$s_i$</span>, <span class=\"tex2jax_process\">$t_ i$</span>(<span class=\"tex2jax_process\">$1 \\le s_ i,t_ i \\le10^6$</span>), the location of the internet access point ofteam <span class=\"tex2jax_process\">$i$</span>.</p></li></ul><p>No two access points are at the same position.</p><h2>Output</h2><p>Output the minimum total cost of all UTP cables required toconnect the teams to their access points in an optimal legallayout.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^5$</span>), the number ofteams.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$s_i$</span>, <span class=\"tex2jax_process\">$t_ i$</span>(<span class=\"tex2jax_process\">$1 \\le s_ i,t_ i \\le10^6$</span>), the location of the internet access point ofteam <span class=\"tex2jax_process\">$i$</span>.</p></li></ul><p>No two access points are at the same position.</p>",
+    "text": "The input consists of: One line with one integer n (1 \\le n \\le 10^5), the number of teams. n lines, the ith of which contains two integers $s_ i, t_ i$ ($1 \\le s_ i,t_ i \\le 10^6$), the location of the internet access point of team i. No two access points are at the same position."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum total cost of all UTP cables required toconnect the teams to their access points in an optimal legallayout.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output the minimum total cost of all UTP cables required to connect the teams to their access points in an optimal legal layout. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n4 1\n2 4\n3 2\n8 3\n5 6\n2 5",
+      "output": "22.5"
+    },
+    {
+      "input": "6\n11 6\n23 7\n24 11\n24 32\n27 38\n42 42",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arthur van Goethem"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "313",
+    "fullSolves": "178",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

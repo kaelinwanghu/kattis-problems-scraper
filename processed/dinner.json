@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/dinner",
+  "ProblemTitle": "Dinner",
+  "ProblemSlug": "dinner",
+  "ProblemDescription": "For several years now, the Nordic Conference on Partitions and Combinatorics, NCPC, has had a growing number of participants. This year the organizing team is expecting an all time high record in the hundreds. Due to the politics of arranging this prestigious event, the conference site was decided a long time ago to be the Grand Hôtel in Stockholm. The hotel has two large dining halls, but unfortunately, each of these halls alone can only fit up to two thirds of the NCPC participants, so the participants are going to have to be divided in two groups. This constraint calls for some thinking on behalf of the organizing team for the conference dinner: could they come up with some division of the participants in two parts, none of which is larger than 2/3 of the entire group, meeting some witty division rule suitable for the occasion, which they could tell the participants for their amusement? After all, as long as there is some grand logic rule to which of the two dining halls you are being seated in, you (as a mathematician) would be happy! They thought for a while and came up with the following idea for the division: Is there a year Y and a division of the participants in two parts such that every pair in the first part met for the first time some time before year Y, and every pair in the second part met for the first time some time in or after year Y? Now this clearly qualified as an appropriate rule to all of them, but the question was whether it would be possible. Input The first line of input contains an integer 4 <= n <= 400, the number of participants, and c, the number of known first encounters. The next c lines are each in the format a b y, meaning participants a and b ($1 <= a < b <= n$) met for the first time in year y (1948 <= y < 2008). No pair of participants will appear more than once on the list, and every pair of participants not in the list is assumed to have met only now (in the year 2008). Output Output either the smallest year Y such that it is possible to divide the participants in two parts, neither of which contains more than 2n/3 people, such that all people in the first part first met before year Y, and all people in the second part first met in or after year Y. If there is no such year, output the string ’Impossible’.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/dinner/file/statement/en/img-0001.jpg\" alt=\"/problems/dinner/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>For several years now, the Nordic Conference on Partitionsand Combinatorics, NCPC, has had a growing number ofparticipants. This year the organizing team is expecting an alltime high record in the hundreds. Due to the politics ofarranging this prestigious event, the conference site wasdecided a long time ago to be the Grand Hôtel in Stockholm. Thehotel has two large dining halls, but unfortunately, each ofthese halls alone can only fit up to two thirds of the NCPCparticipants, so the participants are going to have to bedivided in two groups.</p><p>This constraint calls for some thinking on behalf of theorganizing team for the conference dinner: could they come upwith some division of the participants in two parts, none ofwhich is larger than <span class=\"tex2jax_process\">$2/3$</span>of the entire group, meeting some witty division rule suitablefor the occasion, which they could tell the participants fortheir amusement? After all, as long as there is some grandlogic rule to which of the two dining halls you are beingseated in, you (as a mathematician) would be happy! Theythought for a while and came up with the following idea for thedivision: Is there a year <span class=\"tex2jax_process\">$Y$</span> and a division of the participantsin two parts such that every pair in the first part met for thefirst time some time <em>before</em> year <span class=\"tex2jax_process\">$Y$</span>, and every pair in the second partmet for the first time some time <em>in or after</em> year<span class=\"tex2jax_process\">$Y$</span>? Now this clearlyqualified as an appropriate rule to all of them, but thequestion was whether it would be possible.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$4 \\leq n \\leq 400$</span>, the number ofparticipants, and <span class=\"tex2jax_process\">$c$</span>, thenumber of known first encounters. The next <span class=\"tex2jax_process\">$c$</span> lines are each in the format<span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$y$</span>, meaning participants <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a &lt; b \\leq n$</span>) met for the first time in year<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1948 \\leq y &lt; 2008$</span>). No pair ofparticipants will appear more than once on the list, and everypair of participants not in the list is assumed to have metonly now (in the year <span class=\"tex2jax_process\">$2008$</span>).</p><h2>Output</h2><p>Output either the smallest year <span class=\"tex2jax_process\">$Y$</span> such that it is possible to dividethe participants in two parts, neither of which contains morethan <span class=\"tex2jax_process\">$2n/3$</span> people, suchthat all people in the first part first met before year<span class=\"tex2jax_process\">$Y$</span>, and all people in thesecond part first met in or after year <span class=\"tex2jax_process\">$Y$</span>. If there is no such year, outputthe string ’<tt class=\"ttfamily\">Impossible</tt>’.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$4 \\leq n \\leq 400$</span>, the number ofparticipants, and <span class=\"tex2jax_process\">$c$</span>, thenumber of known first encounters. The next <span class=\"tex2jax_process\">$c$</span> lines are each in the format<span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$y$</span>, meaning participants <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a &lt; b \\leq n$</span>) met for the first time in year<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1948 \\leq y &lt; 2008$</span>). No pair ofparticipants will appear more than once on the list, and everypair of participants not in the list is assumed to have metonly now (in the year <span class=\"tex2jax_process\">$2008$</span>).</p>",
+    "text": "The first line of input contains an integer 4 <= n <= 400, the number of participants, and c, the number of known first encounters. The next c lines are each in the format a b y, meaning participants a and b ($1 <= a < b <= n$) met for the first time in year y (1948 <= y < 2008). No pair of participants will appear more than once on the list, and every pair of participants not in the list is assumed to have met only now (in the year 2008)."
+  },
+  "OutputSection": {
+    "html": "<p>Output either the smallest year <span class=\"tex2jax_process\">$Y$</span> such that it is possible to dividethe participants in two parts, neither of which contains morethan <span class=\"tex2jax_process\">$2n/3$</span> people, suchthat all people in the first part first met before year<span class=\"tex2jax_process\">$Y$</span>, and all people in thesecond part first met in or after year <span class=\"tex2jax_process\">$Y$</span>. If there is no such year, outputthe string ’<tt class=\"ttfamily\">Impossible</tt>’.</p>",
+    "text": "Output either the smallest year Y such that it is possible to divide the participants in two parts, neither of which contains more than 2n/3 people, such that all people in the first part first met before year Y, and all people in the second part first met in or after year Y. If there is no such year, output the string ’Impossible’."
+  },
+  "SampleIO": [
+    {
+      "input": "4 6\n1 2 1987\n2 3 1987\n1 3 1987\n2 4 1987\n1 4 1987\n3 4 1987",
+      "output": "Impossible"
+    },
+    {
+      "input": "6 3\n1 2 1970\n3 4 1980\n5 6 1990",
+      "output": "1971"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andreas Björklund"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2008",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1029",
+    "fullSolves": "23",
+    "ratio": "51%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

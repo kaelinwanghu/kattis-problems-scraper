@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/treehugging",
+  "ProblemTitle": "Tree Hugging",
+  "ProblemSlug": "treehugging",
+  "ProblemDescription": "Once, two trees forgot their place and started to grow into each other. One of the trees grew from the left, and the other from the right. On n points, they collided. Numbering the points $1, 2, \\dots , n$ from left to right, the left tree ended up connecting all of them in a single subtree rooted in node 1, such that every node’s children had larger numbers than the node itself. We can describe this subtree with a list of n-1 edges. Similarly, the right tree also connected all nodes in a single subtree rooted in node n, with every node’s children having smaller numbers than the node itself. This yields an additional n-1 edges. Now, given the full list of 2(n-1) edges, it is not necessarily easy to tell which edge belongs to which tree. Can you figure out a possible assignment, or determine that it is impossible for this collection to have been the union of two trees? Input The first line of input contains the integer n ($2 \\le n \\le 10^5). The next 2(n-1)$ lines each contain two integers u, v (1 \\le u < v \\le n) indicating an edge joining the two nodes u and v. A pair (u, v) may be connected by more than one edge. Output If it is possible for the edges to be the union of two trees that grow left-to-right and right-to-left, output a string of length 2(n-1), where the i’s character is L if the i’th edge should come from the left tree, or R if it should come from the right tree. Otherwise, output the word “impossible” on a single line. If there are multiple solutions, you may output any one of them. Explanation of Sample Inputs In the first example, there are two solutions: LLRRRRLL and LLRLRRLR. In the second example, there are no solutions. Note that LRLR is not valid, because it would involve the right tree growing backward, from left to right.",
+  "ProblemDescriptionHtml": "<p>Once, two trees forgot their place and started to grow intoeach other. One of the trees grew from the left, and the otherfrom the right. On <span class=\"tex2jax_process\">$n$</span>points, they collided.</p><p>Numbering the points <span class=\"tex2jax_process\">$1, 2,\\dots , n$</span> from left to right, the left tree ended upconnecting all of them in a single subtree rooted in node<span class=\"tex2jax_process\">$1$</span>, such that everynode’s children had larger numbers than the node itself. We candescribe this subtree with a list of <span class=\"tex2jax_process\">$n-1$</span> edges.</p><p>Similarly, the right tree also connected all nodes in asingle subtree rooted in node <span class=\"tex2jax_process\">$n$</span>, with every node’s children havingsmaller numbers than the node itself. This yields an additional<span class=\"tex2jax_process\">$n-1$</span> edges.</p><p>Now, given the full list of <span class=\"tex2jax_process\">$2(n-1)$</span> edges, it is not necessarilyeasy to tell which edge belongs to which tree. Can you figureout a possible assignment, or determine that it is impossiblefor this collection to have been the union of two trees?</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 10^5$</span>). The next <span class=\"tex2jax_process\">$2(n-1)$</span> lines each contain twointegers <span class=\"tex2jax_process\">$u, v$</span>(<span class=\"tex2jax_process\">$1 \\le u &lt; v \\le n$</span>)indicating an edge joining the two nodes <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>. A pair <span class=\"tex2jax_process\">$(u, v)$</span> may be connected by more thanone edge.</p><h2>Output</h2><p>If it is possible for the edges to be the union of two treesthat grow left-to-right and right-to-left, output a string oflength <span class=\"tex2jax_process\">$2(n-1)$</span>, where the<span class=\"tex2jax_process\">$i$</span>’s character is<tt class=\"ttfamily\">L</tt> if the <span class=\"tex2jax_process\">$i$</span>’th edge should come from the lefttree, or <tt class=\"ttfamily\">R</tt> if it should come from theright tree. Otherwise, output the word “<tt class=\"ttfamily\">impossible</tt>” on a single line. If there aremultiple solutions, you may output any one of them.</p><h2>Explanation of Sample Inputs</h2><p>In the first example, there are two solutions: <tt class=\"ttfamily\">LLRRRRLL</tt> and <tt class=\"ttfamily\">LLRLRRLR</tt>.</p><p>In the second example, there are no solutions. Note that<tt class=\"ttfamily\">LRLR</tt> is not valid, because it wouldinvolve the right tree growing backward, from left toright.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 10^5$</span>). The next <span class=\"tex2jax_process\">$2(n-1)$</span> lines each contain twointegers <span class=\"tex2jax_process\">$u, v$</span>(<span class=\"tex2jax_process\">$1 \\le u &lt; v \\le n$</span>)indicating an edge joining the two nodes <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>. A pair <span class=\"tex2jax_process\">$(u, v)$</span> may be connected by more thanone edge.</p>",
+    "text": "The first line of input contains the integer n ($2 \\le n \\le 10^5). The next 2(n-1)$ lines each contain two integers u, v (1 \\le u < v \\le n) indicating an edge joining the two nodes u and v. A pair (u, v) may be connected by more than one edge."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible for the edges to be the union of two treesthat grow left-to-right and right-to-left, output a string oflength <span class=\"tex2jax_process\">$2(n-1)$</span>, where the<span class=\"tex2jax_process\">$i$</span>’s character is<tt class=\"ttfamily\">L</tt> if the <span class=\"tex2jax_process\">$i$</span>’th edge should come from the lefttree, or <tt class=\"ttfamily\">R</tt> if it should come from theright tree. Otherwise, output the word “<tt class=\"ttfamily\">impossible</tt>” on a single line. If there aremultiple solutions, you may output any one of them.</p><h2>Explanation of Sample Inputs</h2><p>In the first example, there are two solutions: <tt class=\"ttfamily\">LLRRRRLL</tt> and <tt class=\"ttfamily\">LLRLRRLR</tt>.</p><p>In the second example, there are no solutions. Note that<tt class=\"ttfamily\">LRLR</tt> is not valid, because it wouldinvolve the right tree growing backward, from left toright.</p>",
+    "text": "If it is possible for the edges to be the union of two trees that grow left-to-right and right-to-left, output a string of length 2(n-1), where the i’s character is L if the i’th edge should come from the left tree, or R if it should come from the right tree. Otherwise, output the word “impossible” on a single line. If there are multiple solutions, you may output any one of them. Explanation of Sample Inputs In the first example, there are two solutions: LLRRRRLL and LLRLRRLR. In the second example, there are no solutions. Note that LRLR is not valid, because it would involve the right tree growing backward, from left to right."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 2\n2 5\n2 3\n1 3\n3 5\n4 5\n3 4\n1 3",
+      "output": "LLRRRRLL"
+    },
+    {
+      "input": "3\n1 2\n1 2\n1 3\n1 3",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Simon Lindholm"
+    ],
+    "source": "KTH Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "896",
+    "fullSolves": "16",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

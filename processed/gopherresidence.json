@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gopherresidence",
+  "ProblemTitle": "Gopher Residence",
+  "ProblemSlug": "gopherresidence",
+  "ProblemDescription": "The Edmonton gopher population has expanded rapidly over the past few years. To accommodate this increased number of gophers, the city has built a vast gopher residence under the legislature building. The residence consists of N rooms, the ith either has a unique room p_ i above it, or is the exit room i = 1. When a gopher living in room i exits the residence, the must travel up to room p_ i, and then to the room above p_ i and so on, until they reach room 1 and exit the residence. Each room i has x_ i gophers who wish to live in the room. Each room also has a “travel capacity” c_ i, which upper bounds the number of gophers that may live under (and including) room i. All gophers leave the residence at exactly 9 o’clock each morning, so if there are more than c_ i gophers living under (and thus travelling through) room i, there will be a traffic jam. You know that probably not all of the x_ i gophers who say they wish to live in room i will actually want to. In fact, each gopher will independently flip a coin and decide with probability \\frac{1}{2} whether they actually wish to live in the residence. The problem is that after all gophers have determined if they actually want to live in the residence, it may not be possible to accommodate them all. That is, it may still be that for some rooms i that there are more than c_ i gophers that want to live in a room under (or including) room i. So the city will hold a lottery to determine which of these gophers actually get to live in the residence by repeating the following process: while some gopher that wants to live in the residence can be included without violating any capacities, pick one of them at random and add them to the residence. The city is unsure of how many gophers will actually end up living in the residence and have asked you to calculate the expected number of gophers that will live there, subject to the above process. Input The first line of input contains one integer N, the number of rooms in the residence ($1 <= n <= 100). The following N - 1 lines each contain two integers u and v, indicating that u$ is the room directly above v (1 <= u < v <= N). It is guaranteed that every room except room 1 has a room directly above it. The final N lines each contain two integers $x_ i, c_ i, indicating that there are x_ i$ gophers living in the ith room, and the capacity of the ith room is c_ i (0 <= x_ i, c_ i <= 100). Output Output the expected number of gophers living in the residence as a real number. Your answer will be considered correct as long as the relative or absolute error is at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>The Edmonton gopher population has expanded rapidly over thepast few years. To accommodate this increased number ofgophers, the city has built a vast gopher residence under thelegislature building. The residence consists of <span class=\"tex2jax_process\">$N$</span> rooms, the <span class=\"tex2jax_process\">$i$</span>th either has a unique room<span class=\"tex2jax_process\">$p_ i$</span> above it, or is theexit room <span class=\"tex2jax_process\">$i = 1$</span>. When agopher living in room <span class=\"tex2jax_process\">$i$</span>exits the residence, the must travel up to room <span class=\"tex2jax_process\">$p_ i$</span>, and then to the room above<span class=\"tex2jax_process\">$p_ i$</span> and so on, untilthey reach room <span class=\"tex2jax_process\">$1$</span> andexit the residence.</p><p>Each room <span class=\"tex2jax_process\">$i$</span> has<span class=\"tex2jax_process\">$x_ i$</span> gophers who wish tolive in the room. Each room also has a “travel capacity”<span class=\"tex2jax_process\">$c_ i$</span>, which upper boundsthe number of gophers that may live under (and including) room<span class=\"tex2jax_process\">$i$</span>. All gophers leave theresidence at exactly <span class=\"tex2jax_process\">$9$</span>o’clock each morning, so if there are more than <span class=\"tex2jax_process\">$c_ i$</span> gophers living under (and thustravelling through) room <span class=\"tex2jax_process\">$i$</span>, there will be a traffic jam.</p><p>You know that probably not all of the <span class=\"tex2jax_process\">$x_ i$</span> gophers who say they wish tolive in room <span class=\"tex2jax_process\">$i$</span> willactually want to. In fact, each gopher will independently flipa coin and decide with probability <span class=\"tex2jax_process\">$\\frac{1}{2}$</span> whether they<em>actually</em> wish to live in the residence.</p><p>The problem is that after all gophers have determined ifthey actually want to live in the residence, it may not bepossible to accommodate them all. That is, it may still be thatfor some rooms <span class=\"tex2jax_process\">$i$</span> thatthere are more than <span class=\"tex2jax_process\">$c_ i$</span>gophers that want to live in a room under (or including) room<span class=\"tex2jax_process\">$i$</span>. So the city will holda lottery to determine which of these gophers actually get tolive in the residence by repeating the following process: whilesome gopher that wants to live in the residence can be includedwithout violating any capacities, pick one of them at randomand add them to the residence.</p><p>The city is unsure of how many gophers will actually end upliving in the residence and have asked you to calculate theexpected number of gophers that will live there, subject to theabove process.</p><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$N$</span>, the number of rooms in theresidence (<span class=\"tex2jax_process\">$1 \\leq n \\leq100$</span>). The following <span class=\"tex2jax_process\">$N -1$</span> lines each contain two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>, indicating that <span class=\"tex2jax_process\">$u$</span> is the room directly above<span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u &lt; v \\leq N$</span>). It isguaranteed that every room except room <span class=\"tex2jax_process\">$1$</span> has a room directly above it.</p><p>The final <span class=\"tex2jax_process\">$N$</span> lineseach contain two integers <span class=\"tex2jax_process\">$x_ i,c_ i$</span>, indicating that there are <span class=\"tex2jax_process\">$x_ i$</span> gophers living in the<span class=\"tex2jax_process\">$i$</span>th room, and thecapacity of the <span class=\"tex2jax_process\">$i$</span>th roomis <span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i, c_ i \\leq 100)$</span>.</p><h2>Output</h2><p>Output the expected number of gophers living in theresidence as a real number. Your answer will be consideredcorrect as long as the relative or absolute error is at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$N$</span>, the number of rooms in theresidence (<span class=\"tex2jax_process\">$1 \\leq n \\leq100$</span>). The following <span class=\"tex2jax_process\">$N -1$</span> lines each contain two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span>, indicating that <span class=\"tex2jax_process\">$u$</span> is the room directly above<span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq u &lt; v \\leq N$</span>). It isguaranteed that every room except room <span class=\"tex2jax_process\">$1$</span> has a room directly above it.</p><p>The final <span class=\"tex2jax_process\">$N$</span> lineseach contain two integers <span class=\"tex2jax_process\">$x_ i,c_ i$</span>, indicating that there are <span class=\"tex2jax_process\">$x_ i$</span> gophers living in the<span class=\"tex2jax_process\">$i$</span>th room, and thecapacity of the <span class=\"tex2jax_process\">$i$</span>th roomis <span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i, c_ i \\leq 100)$</span>.</p>",
+    "text": "The first line of input contains one integer N, the number of rooms in the residence ($1 <= n <= 100). The following N - 1 lines each contain two integers u and v, indicating that u$ is the room directly above v (1 <= u < v <= N). It is guaranteed that every room except room 1 has a room directly above it. The final N lines each contain two integers $x_ i, c_ i, indicating that there are x_ i$ gophers living in the ith room, and the capacity of the ith room is c_ i (0 <= x_ i, c_ i <= 100)."
+  },
+  "OutputSection": {
+    "html": "<p>Output the expected number of gophers living in theresidence as a real number. Your answer will be consideredcorrect as long as the relative or absolute error is at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output the expected number of gophers living in the residence as a real number. Your answer will be considered correct as long as the relative or absolute error is at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n5 3",
+      "output": "2.28125000000000000000"
+    },
+    {
+      "input": "4\n1 2\n2 3\n3 4\n2 1\n2 1\n1 1\n1 1",
+      "output": "0.98437500000000000000"
+    },
+    {
+      "input": "4\n1 2\n2 3\n2 4\n0 5\n0 4\n5 3\n5 3",
+      "output": "3.75000000000000000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ian DeHaan"
+    ],
+    "source": "University of Alberta Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "933",
+    "fullSolves": "21",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

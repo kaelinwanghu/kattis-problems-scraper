@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/jabbingjets",
+  "ProblemTitle": "Jabbing Jets",
+  "ProblemSlug": "jabbingjets",
+  "ProblemDescription": "CC BY 3.0 by gratuit on freeimageslive.co.uk You have just gotten a new job at the Bathroom Accessories Production Company. The first task you are given is to jab holes into showerheads. To prove yourself, you have decided you want to create as many holes as possible. However, you cannot just randomly drill holes everywhere in the showerhead.1 In order to ensure that the showerheads look aesthetically pleasing, the company has composed some guidelines which you will have to follow. See Figure 1 for some examples of aesthetically pleasing showerheads. The holes should be arranged in concentric circles of radii $r_1, r_2, \\ldots , r_n$: the center of every hole should be on one of these circles. The distance between the centers of any two holes should be at least e. How many holes can you make at most? Figure 1: Possible aesthetically pleasing showerheads for the first two samples. Input The input consists of: One line with two integers n and e (1 <= n, e <= 10^4), the number of circles and the minimal distance between holes. One line with n integers $r_1, \\ldots , r_n (1 <= r_i <= 10^4$), the radii of the circles. It is guaranteed that the numbers r_i are given in increasing order, and that $r_{i+1} - r_i >= e$. Furthermore, it is guaranteed that increasing any radius r_i by at most 10^{-6} will not change the final answer. Output Output the maximal number of holes that you can make in the showerhead.",
+  "ProblemDescriptionHtml": "<div style=\"width:19.00%\" class=\"illustration\"><img src=\"/problems/jabbingjets/file/statement/en/img-0001.jpg\" alt=\"/problems/jabbingjets/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC BY 3.0 by gratuit on freeimageslive.co.uk<br></div></div><p>You have just gotten a new job at the Bathroom AccessoriesProduction Company. The first task you are given is to jabholes into showerheads. To prove yourself, you have decided youwant to create as many holes as possible.</p><p>However, you cannot just randomly drill holes everywhere inthe showerhead.<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> In order toensure that the showerheads look aesthetically pleasing, thecompany has composed some guidelines which you will have tofollow. See Figure 1 for some examples of aestheticallypleasing showerheads.</p><ul class=\"itemize\"><li><p>The holes should be arranged in concentric circles ofradii <span class=\"tex2jax_process\">$r_1, r_2, \\ldots ,r_n$</span>: the center of every hole should be on one ofthese circles.</p></li><li><p><span style=\"width:\" class=\"mbox\">The distance betweenthe centers of any two holes should be at least<span class=\"tex2jax_process\">$e$</span>.</span></p></li></ul><p>How many holes can you make at most?</p><div id=\"fig:J-example\" class=\"figure\"><center><img src=\"/problems/jabbingjets/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{figure.pdf}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Possible aesthetically pleasingshowerheads for the first two samples.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1 \\leq n, e \\leq 10^4$</span>), thenumber of circles and the minimal distance betweenholes.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$r_1, \\ldots ,r_n$</span> (<span class=\"tex2jax_process\">$1 \\leq r_i \\leq10^4$</span>), the radii of the circles.</p></li></ul><p>It is guaranteed that the numbers <span class=\"tex2jax_process\">$r_i$</span> are given in increasing order,and that <span class=\"tex2jax_process\">$r_{i+1} - r_i \\geqe$</span>. Furthermore, it is guaranteed that increasing anyradius <span class=\"tex2jax_process\">$r_i$</span> by at most<span class=\"tex2jax_process\">$10^{-6}$</span> will not changethe final answer.</p><h2>Output</h2><p>Output the maximal number of holes that you can make in theshowerhead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1 \\leq n, e \\leq 10^4$</span>), thenumber of circles and the minimal distance betweenholes.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$r_1, \\ldots ,r_n$</span> (<span class=\"tex2jax_process\">$1 \\leq r_i \\leq10^4$</span>), the radii of the circles.</p></li></ul><p>It is guaranteed that the numbers <span class=\"tex2jax_process\">$r_i$</span> are given in increasing order,and that <span class=\"tex2jax_process\">$r_{i+1} - r_i \\geqe$</span>. Furthermore, it is guaranteed that increasing anyradius <span class=\"tex2jax_process\">$r_i$</span> by at most<span class=\"tex2jax_process\">$10^{-6}$</span> will not changethe final answer.</p>",
+    "text": "The input consists of: One line with two integers n and e (1 <= n, e <= 10^4), the number of circles and the minimal distance between holes. One line with n integers $r_1, \\ldots , r_n (1 <= r_i <= 10^4$), the radii of the circles. It is guaranteed that the numbers r_i are given in increasing order, and that $r_{i+1} - r_i >= e$. Furthermore, it is guaranteed that increasing any radius r_i by at most 10^{-6} will not change the final answer."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximal number of holes that you can make in theshowerhead.</p>",
+    "text": "Output the maximal number of holes that you can make in the showerhead."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1\n2 3 5 7",
+      "output": "104"
+    },
+    {
+      "input": "2 2\n2 5",
+      "output": "21"
+    },
+    {
+      "input": "3 20\n14 53 80",
+      "output": "44"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Abe Wits"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "117",
+    "fullSolves": "17",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

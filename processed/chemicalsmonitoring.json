@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/chemicalsmonitoring",
+  "ProblemTitle": "Chemicals Monitoring",
+  "ProblemSlug": "chemicalsmonitoring",
+  "ProblemDescription": "Victor works for Alberta Chemicals Monitoring (ACM). ACM is a company that analyses raw environmental data related to chemicals used in oil sand and other industries in Alberta, and produces some reports for environmental watchdogs. Victor is in charge of a multi-processor cluster in ACM. Each processor is connected to a dedicated special purpose output generation unit (OGU). This cluster receives several raw data streams from field sensors and assigns each stream to a processor. Each processor performs some real time processing on a data stream and immediately after its termination, produces a report using its OGU. Each stream has an integer starting time s, an integer duration d and a priority p. This stream is active in the interval [s, s+d) (right-open interval). The report of each stream must be produced immediately after its termination; otherwise, it will be useless. An OGU creates a report extremely fast, so you can assume that an OGU produces this report instantly. In the past, at any instance of time, the number of data streams were not more than the number of processors and OGUs. So, Victor could process all data streams. Unfortunately, recently, in a suspicious power surge, all OGUs burnt out. Victor was able to salvage one OGU by using parts from the other OGUs. Now, he can no longer produce a report for all data streams and needs to choose a subset of them based on the priorities assigned to them. To handle access to this OGU, Victor restructured the cluster architecture as follows. When a stream starts, the system either admits or rejects it. If it admits a stream, the unique identifier of the processor assigned to this stream is pushed onto the stack. Only a processor having its identifier on top of the stack can use the OGU to produce its report. After production of the report, the processor identifier is popped from the stack. It should be noted that if some streams start at the same time, he can push their processor identifier in any order of his choice. Now, Victor needs your help to choose a subset of streams such that their reports can be generated with this single OGU. The total priority of the streams in the chosen subset should be maximized. Input The input consists of a single test case. The first line contains an integer n, where n (1 \\le n \\le 5\\, 000) is the number of data streams. Each of the next n lines contains three integers s_ i, d_ i, p_ i (1 \\le s_ i,d_ i \\le 10^9, $0 \\le p_ i \\le 100\\, 000) describing one data stream, where s_ i is its start time, d_ i$ is the duration of the stream, and p_ i is its priority. Note that the cluster has at least 5\\, 000 processors. Output Display the maximum total priority of a subset of streams such that their reports can be generated with the architecture described above using a single OGU.",
+  "ProblemDescriptionHtml": "<p>Victor works for Alberta Chemicals Monitoring (ACM). ACM isa company that analyses raw environmental data related tochemicals used in oil sand and other industries in Alberta, andproduces some reports for environmental watchdogs.</p><p>Victor is in charge of a multi-processor cluster in ACM.Each processor is connected to a dedicated special purposeoutput generation unit (OGU). This cluster receives several rawdata streams from field sensors and assigns each stream to aprocessor. Each processor performs some real time processing ona data stream and immediately after its termination, produces areport using its OGU.</p><p>Each stream has an integer starting time <span class=\"tex2jax_process\">$s$</span>, an integer duration <span class=\"tex2jax_process\">$d$</span> and a priority <span class=\"tex2jax_process\">$p$</span>. This stream is active in theinterval <span class=\"tex2jax_process\">$[s, s+d)$</span>(right-open interval). The report of each stream must beproduced immediately after its termination; otherwise, it willbe useless. An OGU creates a report extremely fast, so you canassume that an OGU produces this report instantly.</p><p>In the past, at any instance of time, the number of datastreams were not more than the number of processors and OGUs.So, Victor could process all data streams. Unfortunately,recently, in a suspicious power surge, all OGUs burnt out.Victor was able to salvage one OGU by using parts from theother OGUs. Now, he can no longer produce a report for all datastreams and needs to choose a subset of them based on thepriorities assigned to them. To handle access to this OGU,Victor restructured the cluster architecture as follows. When astream starts, the system either admits or rejects it. If itadmits a stream, the unique identifier of the processorassigned to this stream is pushed onto the stack. Only aprocessor having its identifier on top of the stack can use theOGU to produce its report. After production of the report, theprocessor identifier is popped from the stack. It should benoted that if some streams start at the same time, he can pushtheir processor identifier in any order of his choice. Now,Victor needs your help to choose a subset of streams such thattheir reports can be generated with this single OGU. The totalpriority of the streams in the chosen subset should bemaximized.</p><h2>Input</h2><p>The input consists of a single test case. The first linecontains an integer <span class=\"tex2jax_process\">$n$</span>,where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 5\\, 000$</span>) is the numberof data streams. Each of the next <span class=\"tex2jax_process\">$n$</span> lines contains three integers<span class=\"tex2jax_process\">$s_ i$</span>, <span class=\"tex2jax_process\">$d_ i$</span>, <span class=\"tex2jax_process\">$p_ i$</span> (<span class=\"tex2jax_process\">$1 \\le s_ i,d_ i \\le 10^9$</span>,<span class=\"tex2jax_process\">$0 \\le p_ i \\le 100\\,000$</span>) describing one data stream, where <span class=\"tex2jax_process\">$s_ i$</span> is its start time, <span class=\"tex2jax_process\">$d_ i$</span> is the duration of the stream,and <span class=\"tex2jax_process\">$p_ i$</span> is itspriority. Note that the cluster has at least <span class=\"tex2jax_process\">$5\\, 000$</span> processors.</p><h2>Output</h2><p>Display the maximum total priority of a subset of streamssuch that their reports can be generated with the architecturedescribed above using a single OGU.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. The first linecontains an integer <span class=\"tex2jax_process\">$n$</span>,where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 5\\, 000$</span>) is the numberof data streams. Each of the next <span class=\"tex2jax_process\">$n$</span> lines contains three integers<span class=\"tex2jax_process\">$s_ i$</span>, <span class=\"tex2jax_process\">$d_ i$</span>, <span class=\"tex2jax_process\">$p_ i$</span> (<span class=\"tex2jax_process\">$1 \\le s_ i,d_ i \\le 10^9$</span>,<span class=\"tex2jax_process\">$0 \\le p_ i \\le 100\\,000$</span>) describing one data stream, where <span class=\"tex2jax_process\">$s_ i$</span> is its start time, <span class=\"tex2jax_process\">$d_ i$</span> is the duration of the stream,and <span class=\"tex2jax_process\">$p_ i$</span> is itspriority. Note that the cluster has at least <span class=\"tex2jax_process\">$5\\, 000$</span> processors.</p>",
+    "text": "The input consists of a single test case. The first line contains an integer n, where n (1 \\le n \\le 5\\, 000) is the number of data streams. Each of the next n lines contains three integers s_ i, d_ i, p_ i (1 \\le s_ i,d_ i \\le 10^9, $0 \\le p_ i \\le 100\\, 000) describing one data stream, where s_ i is its start time, d_ i$ is the duration of the stream, and p_ i is its priority. Note that the cluster has at least 5\\, 000 processors."
+  },
+  "OutputSection": {
+    "html": "<p>Display the maximum total priority of a subset of streamssuch that their reports can be generated with the architecturedescribed above using a single OGU.</p>",
+    "text": "Display the maximum total priority of a subset of streams such that their reports can be generated with the architecture described above using a single OGU."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 3 6\n2 5 8\n3 3 5\n5 3 6",
+      "output": "13"
+    },
+    {
+      "input": "6\n5 4 10\n3 4 6\n1 8 100\n3 2 3\n4 2 4\n3 2 2",
+      "output": "115"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "source": "Rocky Mountain Regional Contest (RMRC) 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "1127",
+    "fullSolves": "32",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "50"
+    ]
+  }
+}

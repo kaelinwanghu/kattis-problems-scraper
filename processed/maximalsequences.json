@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/maximalsequences",
+  "ProblemTitle": "Maximal Sequences",
+  "ProblemSlug": "maximalsequences",
+  "ProblemDescription": "The problem is simple. You are given a long sequence of integers $a_1, a_2, \\ldots , a_ n$. Then you are given a query consisting of a start index i and a subset of integers B. What is the longest consecutive subsequence of the given sequence that starts at position i and contains only integers in B? Simple, right? Input The first line of input contains a single integer 1 <= n <= 10^5. The second line contains n integers $a_1, \\ldots , a_ n. Each integer a_ j lies between 0 and 2^{31}-1$. The third line contains a single integer q >= 1 indicating the number of queries to process. Then q lines follow, each starting with two integers $1 <= i <= n and 1 <= m <= 10^5, followed by m distinct integers b_1, \\ldots , b_ m$. Each integer b_ j lies between 0 and 2^{31}-1. Finally, you are guaranteed the sum of all values m over all queries is at most 10^5. Output For each query, output a single line with the length of the longest prefix of $a_ i, a_{i+1}, \\ldots , a_ n$ that only contains integers from B.",
+  "ProblemDescriptionHtml": "<p>The problem is simple. You are given a long sequence ofintegers <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_n$</span>. Then you are given a query consisting of a <em>startindex</em> <span class=\"tex2jax_process\">$i$</span> and asubset of integers <span class=\"tex2jax_process\">$B$</span>.What is the longest consecutive subsequence of the givensequence that starts at position <span class=\"tex2jax_process\">$i$</span> and contains only integers in<span class=\"tex2jax_process\">$B$</span>?</p><p>Simple, right?</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>. Thesecond line contains <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_n$</span>. Each integer <span class=\"tex2jax_process\">$a_j$</span> lies between 0 and <span class=\"tex2jax_process\">$2^{31}-1$</span>.</p><p>The third line contains a single integer <span class=\"tex2jax_process\">$q \\geq 1$</span> indicating the number ofqueries to process. Then <span class=\"tex2jax_process\">$q$</span> lines follow, each starting withtwo integers <span class=\"tex2jax_process\">$1 \\leq i \\leqn$</span> and <span class=\"tex2jax_process\">$1 \\leq m \\leq10^5$</span>, followed by <span class=\"tex2jax_process\">$m$</span> distinct integers <span class=\"tex2jax_process\">$b_1, \\ldots , b_ m$</span>. Each integer<span class=\"tex2jax_process\">$b_ j$</span> lies between 0 and<span class=\"tex2jax_process\">$2^{31}-1$</span>.</p><p>Finally, you are guaranteed the sum of all values<span class=\"tex2jax_process\">$m$</span> over all queries is atmost <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>Output</h2><p>For each query, output a single line with the length of thelongest prefix of <span class=\"tex2jax_process\">$a_ i, a_{i+1},\\ldots , a_ n$</span> that only contains integers from<span class=\"tex2jax_process\">$B$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>. Thesecond line contains <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_n$</span>. Each integer <span class=\"tex2jax_process\">$a_j$</span> lies between 0 and <span class=\"tex2jax_process\">$2^{31}-1$</span>.</p><p>The third line contains a single integer <span class=\"tex2jax_process\">$q \\geq 1$</span> indicating the number ofqueries to process. Then <span class=\"tex2jax_process\">$q$</span> lines follow, each starting withtwo integers <span class=\"tex2jax_process\">$1 \\leq i \\leqn$</span> and <span class=\"tex2jax_process\">$1 \\leq m \\leq10^5$</span>, followed by <span class=\"tex2jax_process\">$m$</span> distinct integers <span class=\"tex2jax_process\">$b_1, \\ldots , b_ m$</span>. Each integer<span class=\"tex2jax_process\">$b_ j$</span> lies between 0 and<span class=\"tex2jax_process\">$2^{31}-1$</span>.</p><p>Finally, you are guaranteed the sum of all values<span class=\"tex2jax_process\">$m$</span> over all queries is atmost <span class=\"tex2jax_process\">$10^5$</span>.</p>",
+    "text": "The first line of input contains a single integer 1 <= n <= 10^5. The second line contains n integers $a_1, \\ldots , a_ n. Each integer a_ j lies between 0 and 2^{31}-1. The third line contains a single integer q >= 1$ indicating the number of queries to process. Then q lines follow, each starting with two integers $1 <= i <= n and 1 <= m <= 10^5, followed by m distinct integers b_1, \\ldots , b_ m$. Each integer b_ j lies between 0 and 2^{31}-1. Finally, you are guaranteed the sum of all values m over all queries is at most 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>For each query, output a single line with the length of thelongest prefix of <span class=\"tex2jax_process\">$a_ i, a_{i+1},\\ldots , a_ n$</span> that only contains integers from<span class=\"tex2jax_process\">$B$</span>.</p>",
+    "text": "For each query, output a single line with the length of the longest prefix of $a_ i, a_{i+1}, \\ldots , a_ n$ that only contains integers from B."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n1 2 3 1 2 1 1\n5\n1 3 1 2 3\n1 2 1 2\n2 2 2 3\n3 2 1 2\n4 2 1 2",
+      "output": "7\n2\n2\n0\n4"
+    },
+    {
+      "input": "10\n1 2 3 4 5 6 7 8 9 10\n5\n1 10 1 2 3 4 5 6 7 8 9 10\n7 10 1 2 3 4 5 6 7 8 9 10\n5 5 1 14 7 6 5\n2 6 6 3 4 2 7 5\n1 1 1",
+      "output": "10\n4\n3\n6\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "534",
+    "fullSolves": "213",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

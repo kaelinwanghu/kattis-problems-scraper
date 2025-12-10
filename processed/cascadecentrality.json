@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/cascadecentrality",
+  "ProblemTitle": "Cascade Centrality",
+  "ProblemSlug": "cascadecentrality",
+  "ProblemDescription": "Given an undirected graph G=(V,E), the cascade centrality of node i in V is defined to be:\\[ 1 + \\sum _{j \\in V \\setminus \\{ i\\} } \\sum _{P \\in P_{ij}} \\frac{1}{\\chi _P}, \\] where P_{ij} is the set of all simple paths from node i to node j, and the degree sequence product \\chi _P of a path is the product of the degrees of all nodes along the path, including the ending node but excluding the starting node. In this problem, G is a tree, so that P_{ij} always contains exactly one path. Find the mean of the cascade centralities of the nodes in G. Input The first line of input consists of an integer N $(1 <= N <= 100)$, the number of nodes in the tree. The remaining N-1 lines each contains two space-separated integers u_i and v_i (1 <= u_i, v_i <= N), denoting an undirected edge from node u_i to node v_i. No edge connects a node to itself, and there is at most one edge between any pair of nodes. The given graph is a tree: it is connected and does not contain a cycle. Output Print the mean of the cascade centralities of the nodes in the input graph. Your solution will be judged correct if it differs from the judge solution by at most 10^{-6} relative or absolute error.",
+  "ProblemDescriptionHtml": "<p>Given an undirected graph <span class=\"tex2jax_process\">$G=(V,E)$</span>, the cascade centrality ofnode <span class=\"tex2jax_process\">$i$</span> in <span class=\"tex2jax_process\">$V$</span> is defined to be:</p><span class=\"tex2jax_process\">\\[ 1 + \\sum _{j \\in V \\setminus \\{ i\\} } \\sum_{P \\in P_{ij}} \\frac{1}{\\chi _P}, \\]</span><p>where <span class=\"tex2jax_process\">$P_{ij}$</span> is theset of all simple paths from node <span class=\"tex2jax_process\">$i$</span> to node <span class=\"tex2jax_process\">$j$</span>, and the degree sequence product<span class=\"tex2jax_process\">$\\chi _P$</span> of a path is theproduct of the degrees of all nodes along the path, includingthe ending node but <b class=\"bfseries\">excluding</b> thestarting node.</p><p>In this problem, <span class=\"tex2jax_process\">$G$</span> isa tree, so that <span class=\"tex2jax_process\">$P_{ij}$</span>always contains exactly one path. Find the mean of the cascadecentralities of the nodes in <span class=\"tex2jax_process\">$G$</span>.</p><h2>Input</h2><p>The first line of input consists of an integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\leq N \\leq 100)$</span>, the number of nodes in the tree.</p><p>The remaining <span class=\"tex2jax_process\">$N-1$</span>lines each contains two space-separated integers <span class=\"tex2jax_process\">$u_i$</span> and <span class=\"tex2jax_process\">$v_i$</span> <span class=\"tex2jax_process\">$(1 \\leq u_i, v_i \\leq N)$</span>, denotingan undirected edge from node <span class=\"tex2jax_process\">$u_i$</span> to node <span class=\"tex2jax_process\">$v_i$</span>. No edge connects a node toitself, and there is at most one edge between any pair ofnodes.</p><p>The given graph is a tree: it is connected and does notcontain a cycle.</p><h2>Output</h2><p>Print the mean of the cascade centralities of the nodes inthe input graph. Your solution will be judged correct if itdiffers from the judge solution by at most <span class=\"tex2jax_process\">$10^{-6}$</span> relative or absoluteerror.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of an integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\leq N \\leq 100)$</span>, the number of nodes in the tree.</p><p>The remaining <span class=\"tex2jax_process\">$N-1$</span>lines each contains two space-separated integers <span class=\"tex2jax_process\">$u_i$</span> and <span class=\"tex2jax_process\">$v_i$</span> <span class=\"tex2jax_process\">$(1 \\leq u_i, v_i \\leq N)$</span>, denotingan undirected edge from node <span class=\"tex2jax_process\">$u_i$</span> to node <span class=\"tex2jax_process\">$v_i$</span>. No edge connects a node toitself, and there is at most one edge between any pair ofnodes.</p><p>The given graph is a tree: it is connected and does notcontain a cycle.</p>",
+    "text": "The first line of input consists of an integer N $(1 <= N <= 100), the number of nodes in the tree. The remaining N-1$ lines each contains two space-separated integers u_i and v_i (1 <= u_i, v_i <= N), denoting an undirected edge from node u_i to node v_i. No edge connects a node to itself, and there is at most one edge between any pair of nodes. The given graph is a tree: it is connected and does not contain a cycle."
+  },
+  "OutputSection": {
+    "html": "<p>Print the mean of the cascade centralities of the nodes inthe input graph. Your solution will be judged correct if itdiffers from the judge solution by at most <span class=\"tex2jax_process\">$10^{-6}$</span> relative or absoluteerror.</p>",
+    "text": "Print the mean of the cascade centralities of the nodes in the input graph. Your solution will be judged correct if it differs from the judge solution by at most 10^{-6} relative or absolute error."
+  },
+  "SampleIO": [
+    {
+      "input": "1",
+      "output": "1.000000"
+    },
+    {
+      "input": "2\n1 2",
+      "output": "2.000000"
+    },
+    {
+      "input": "3\n1 3\n3 2",
+      "output": "2.333333"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Christian Yongwhan Lim"
+    ],
+    "source": "Mid-Central Regional Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "6",
+    "fullSolves": "120",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

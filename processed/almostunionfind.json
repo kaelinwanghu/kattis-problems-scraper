@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/almostunionfind",
+  "ProblemTitle": "Almost Union-Find",
+  "ProblemSlug": "almostunionfind",
+  "ProblemDescription": "I hope you know the beautiful Union-Find structure. In this problem, you’re to implement something similar, but not identical. The data structure you need to write is also a collection of disjoint sets, supporting 3 operations: 1\\ p\\ q Union the sets containing p and q. If p and q are already in the same set, ignore this command. 2\\ p\\ q Move p to the set containing q. If p and q are already in the same set, ignore this command 3\\ p Return the number of elements and the sum of elements in the set containing p. Initially, the collection contains n sets: $\\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\ldots , \\{ n\\} $. As an example, consider the sequence of operations in sample input 1 below. Initially: $\\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} $ Collection after operation 1 1 2: $\\{ 1,2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} $ Collection after operation 2 3 4: $\\{ 1,2\\} , \\{ 3,4\\} , \\{ 5\\} $ (we omit the empty set that is produced when taking out 3 from \\{ 3\\} ) Collection after operation 1 3 5: $\\{ 1,2\\} , \\{ 3,4,5\\} $ Collection after operation 2 4 1: $\\{ 1,2,4\\} , \\{ 3,5\\} $ Input There are several test cases. Each test case begins with a line containing two integers n and m ($1 <= n,m <= 100\\, 000$), the number of integers, and the number of commands. Each of the next m lines contains a command. For every operation, $1<= p,q<= n$. The input is terminated by end-of-file (EOF). There are at most 20 cases, and the size of the input file does not exceed 5 MB. Output For each type-3 command, output 2 integers: the number of elements and the sum of elements.",
+  "ProblemDescriptionHtml": "<p>I hope you know the beautiful Union-Find structure. In thisproblem, you’re to implement something similar, but notidentical. The data structure you need to write is also acollection of disjoint sets, supporting 3 operations:</p><dl class=\"description\"><dt><span class=\"tex2jax_process\">$1\\ p\\ q$</span></dt><dd><p>Union the sets containing <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span>. If <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> are already in the same set,ignore this command.</p></dd><dt><span class=\"tex2jax_process\">$2\\ p\\ q$</span></dt><dd><p>Move <span class=\"tex2jax_process\">$p$</span> to the setcontaining <span class=\"tex2jax_process\">$q$</span>. If<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> are already in the same set,ignore this command</p></dd><dt><span class=\"tex2jax_process\">$3\\ p$</span></dt><dd><p>Return the number of elements and the sum of elements inthe set containing <span class=\"tex2jax_process\">$p$</span>.</p></dd></dl><p>Initially, the collection contains <span class=\"tex2jax_process\">$n$</span> sets: <span class=\"tex2jax_process\">$\\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\ldots , \\{ n\\}$</span>.</p><p>As an example, consider the sequence of operations in sampleinput 1 below.</p><ul class=\"itemize\"><li><p>Initially: <span class=\"tex2jax_process\">$\\{ 1\\} , \\{2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} $</span></p></li><li><p>Collection after operation <tt class=\"ttfamily\">1 12</tt>: <span class=\"tex2jax_process\">$\\{ 1,2\\} , \\{ 3\\} ,\\{ 4\\} , \\{ 5\\} $</span></p></li><li><p>Collection after operation <tt class=\"ttfamily\">2 34</tt>: <span class=\"tex2jax_process\">$\\{ 1,2\\} , \\{ 3,4\\}, \\{ 5\\} $</span> (we omit the empty set that is producedwhen taking out <span class=\"tex2jax_process\">$3$</span>from <span class=\"tex2jax_process\">$\\{ 3\\} $</span>)</p></li><li><p>Collection after operation <tt class=\"ttfamily\">1 35</tt>: <span class=\"tex2jax_process\">$\\{ 1,2\\} , \\{3,4,5\\} $</span></p></li><li><p>Collection after operation <tt class=\"ttfamily\">2 41</tt>: <span class=\"tex2jax_process\">$\\{ 1,2,4\\} , \\{3,5\\} $</span></p></li></ul><h2>Input</h2><p>There are several test cases. Each test case begins with aline containing two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n,m \\leq 100\\, 000$</span>), the number of integers, andthe number of commands. Each of the next <span class=\"tex2jax_process\">$m$</span> lines contains a command. Forevery operation, <span class=\"tex2jax_process\">$1\\leq p,q\\leqn$</span>. The input is terminated by end-of-file (EOF). Thereare at most <span class=\"tex2jax_process\">$20$</span> cases,and the size of the input file does not exceed <span class=\"tex2jax_process\">$5$</span> MB.</p><h2>Output</h2><p>For each type-<span class=\"tex2jax_process\">$3$</span>command, output <span class=\"tex2jax_process\">$2$</span>integers: the number of elements and the sum of elements.</p>",
+  "InputSection": {
+    "html": "<p>There are several test cases. Each test case begins with aline containing two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n,m \\leq 100\\, 000$</span>), the number of integers, andthe number of commands. Each of the next <span class=\"tex2jax_process\">$m$</span> lines contains a command. Forevery operation, <span class=\"tex2jax_process\">$1\\leq p,q\\leqn$</span>. The input is terminated by end-of-file (EOF). Thereare at most <span class=\"tex2jax_process\">$20$</span> cases,and the size of the input file does not exceed <span class=\"tex2jax_process\">$5$</span> MB.</p>",
+    "text": "There are several test cases. Each test case begins with a line containing two integers n and m ($1 <= n,m <= 100\\, 000$), the number of integers, and the number of commands. Each of the next m lines contains a command. For every operation, $1<= p,q<= n$. The input is terminated by end-of-file (EOF). There are at most 20 cases, and the size of the input file does not exceed 5 MB."
+  },
+  "OutputSection": {
+    "html": "<p>For each type-<span class=\"tex2jax_process\">$3$</span>command, output <span class=\"tex2jax_process\">$2$</span>integers: the number of elements and the sum of elements.</p>",
+    "text": "For each type-3 command, output 2 integers: the number of elements and the sum of elements."
+  },
+  "SampleIO": [
+    {
+      "input": "5 7\n1 1 2\n2 3 4\n1 3 5\n3 4\n2 4 1\n3 4\n3 3",
+      "output": "3 12\n3 7\n2 8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Rujia Liu"
+    ],
+    "source": "Rujia Liu's Present 3: A datastructure contest celebrating the 100th anniversary of Tsinghua University",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.02",
+    "shortest": "266",
+    "fullSolves": "3299",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

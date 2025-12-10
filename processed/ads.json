@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/ads",
+  "ProblemTitle": "Ads",
+  "ProblemSlug": "ads",
+  "ProblemDescription": "Web pages are littered with ads (advertisements) these days. You wrote a simple program to detect images which are ads and remove them. Characters that are any of the following are allowed in images: alphanumeric characters question mark ‘?’ exclamation mark ‘!’ comma ‘,’ full stop ‘.’ whitespace ‘ ’ Any images contained characters that are not allowed are considered ads, and will be removed by your program. The ‘+’ character will be used only as the border of an image. All images will follow these rules: They are all axis-aligned rectangles with ‘+’ as its border and is at least 3 x 3 big (including the borders). All ‘+’ characters belong to the border of exactly 1 image. Borders of different images will not be adjacent to each other (contact at their corners is also not allowed). They can contain other images while adhering to the rules above. For every banned character that is found inside at least one image, in order not to remove too many unnecessary parts of the images on the web page, you decide that the smallest image (in terms of pixel count) that contains that character will be flagged as an ad and removed. When an ad is removed, every character inside the ad and the border is replaced with a whitespace. Note that the web page is not considered an image. Characters found on the web page that is not in any image should not be removed. Input The first line of the input contains 1 <= H <= 200 and 1 <= W <= 200, the height and width of the web page to be processed respectively. H lines follow, each line contain exactly W ASCII characters whose ASCII decimal value fall in the range [32, 126]. Output Output the web page with all the ads removed. Do not print extra spaces or new lines. Subtasks (21 Points): There is no ads in the web page at all. (21 Points): There is either one image or no image in the web page. (28 Points): No images will be found inside other images. (30 Points): No additional constraint.",
+  "ProblemDescriptionHtml": "<p>Web pages are littered with ads (advertisements) these days.You wrote a simple program to detect images which are ads andremove them.</p><p>Characters that are any of the following are allowed inimages:</p><ul class=\"itemize\"><li><p>alphanumeric characters</p></li><li><p>question mark ‘?’</p></li><li><p>exclamation mark ‘!’</p></li><li><p>comma ‘,’</p></li><li><p>full stop ‘.’</p></li><li><p>whitespace ‘ ’</p></li></ul><p>Any images contained characters that are not allowed areconsidered ads, and will be removed by your program. The‘<span class=\"tex2jax_process\">$+$</span>’ character will beused only as the border of an image.</p><p>All images will follow these rules:</p><ul class=\"itemize\"><li><p>They are all axis-aligned rectangles with ‘<span class=\"tex2jax_process\">$+$</span>’ as its border and is at least<span class=\"tex2jax_process\">$3 x 3$</span> big (includingthe borders).</p></li><li><p>All ‘<span class=\"tex2jax_process\">$+$</span>’characters belong to the border of exactly 1 image.</p></li><li><p>Borders of different images will not be adjacent to eachother (contact at their corners is also not allowed).</p></li><li><p>They can contain other images while adhering to therules above.</p></li><li><p>For every banned character that is found inside at leastone image, in order not to remove too many unnecessaryparts of the images on the web page, you decide that thesmallest image (in terms of pixel count) that contains thatcharacter will be flagged as an ad and removed.</p></li><li><p>When an ad is removed, every character inside the ad andthe border is replaced with a whitespace.</p></li></ul><p>Note that the web page is not considered an image.Characters found on the web page that is not in any imageshould not be removed.</p><h2>Input</h2><p>The first line of the input contains <span class=\"tex2jax_process\">$1 \\leq H \\leq 200$</span> and <span class=\"tex2jax_process\">$1 \\leq W \\leq 200$</span>, the height andwidth of the web page to be processed respectively.<span class=\"tex2jax_process\">$H$</span> lines follow, eachline contain exactly <span class=\"tex2jax_process\">$W$</span>ASCII characters whose ASCII decimal value fall in the range<span class=\"tex2jax_process\">$[32, 126]$</span>.</p><h2>Output</h2><p>Output the web page with all the ads removed. Do not printextra spaces or new lines.</p><h2>Subtasks</h2><ol class=\"enumerate\"><li><p><b class=\"bfseries\">(21 Points)</b>: There is no ads inthe web page at all.</p></li><li><p><b class=\"bfseries\">(21 Points)</b>: There is either oneimage or no image in the web page.</p></li><li><p><b class=\"bfseries\">(28 Points)</b>: No images will befound inside other images.</p></li><li><p><b class=\"bfseries\">(30 Points)</b>: No additionalconstraint.</p></li></ol>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains <span class=\"tex2jax_process\">$1 \\leq H \\leq 200$</span> and <span class=\"tex2jax_process\">$1 \\leq W \\leq 200$</span>, the height andwidth of the web page to be processed respectively.<span class=\"tex2jax_process\">$H$</span> lines follow, eachline contain exactly <span class=\"tex2jax_process\">$W$</span>ASCII characters whose ASCII decimal value fall in the range<span class=\"tex2jax_process\">$[32, 126]$</span>.</p>",
+    "text": "The first line of the input contains 1 <= H <= 200 and 1 <= W <= 200, the height and width of the web page to be processed respectively. H lines follow, each line contain exactly W ASCII characters whose ASCII decimal value fall in the range [32, 126]."
+  },
+  "OutputSection": {
+    "html": "<p>Output the web page with all the ads removed. Do not printextra spaces or new lines.</p><h2>Subtasks</h2><ol class=\"enumerate\"><li><p><b class=\"bfseries\">(21 Points)</b>: There is no ads inthe web page at all.</p></li><li><p><b class=\"bfseries\">(21 Points)</b>: There is either oneimage or no image in the web page.</p></li><li><p><b class=\"bfseries\">(28 Points)</b>: No images will befound inside other images.</p></li><li><p><b class=\"bfseries\">(30 Points)</b>: No additionalconstraint.</p></li></ol>",
+    "text": "Output the web page with all the ads removed. Do not print extra spaces or new lines. Subtasks (21 Points): There is no ads in the web page at all. (21 Points): There is either one image or no image in the web page. (28 Points): No images will be found inside other images. (30 Points): No additional constraint."
+  },
+  "SampleIO": [
+    {
+      "input": "8 20\n apples are great!  \n++++++++++++++++++++\n+ oranges are      +\n+ way better!      +\n+ #oranges>apples  +\n++++++++++++++++++++\n check out our      \n fresh apples!",
+      "output": "apples are great!  \n                    \n                    \n                    \n                    \n                    \n check out our      \n fresh apples!"
+    },
+    {
+      "input": "7 7\n+++++++\n+  =  +\n+ +++ +\n+ + + +\n+ +++ +\n+     +\n+++++++",
+      "output": ""
+    },
+    {
+      "input": "7 7\n+++++++\n+     +\n+ +++ +\n+ +=+ +\n+ +++ +\n+     +\n+++++++",
+      "output": "+++++++\n+     +\n+     +\n+     +\n+     +\n+     +\n+++++++"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Matthew Ng Zhen Rui"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "570",
+    "fullSolves": "253",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

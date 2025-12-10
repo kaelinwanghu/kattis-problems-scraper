@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/aperiodicappointments",
+  "ProblemTitle": "Aperiodic Appointments",
+  "ProblemSlug": "aperiodicappointments",
+  "ProblemDescription": "Nick has always struggled with maintaining habits. The problem is that he just can’t stop maintaining them. If Nick does something K times in a row, he has to keep doing it forever. Luckily, he has started visiting Dr Patternson, an expert in PBT (Pattern Breaking Therapy). The principle of PBT is simple: Nick will visit Dr Patternson every day, and if he has done the same thing K times in a row on a specific visit, the doctor will charge him money. This will motivate Nick to not continue this habit. PBT has worked out great for Nick, as he has now successfully quit all his habits. Except for one, the habit of visiting Dr Patternson. The frequent visits are starting to take a toll on Nick’s economy, so your task is to calculate how many times he has to pay the doctor for the next N days. Formally, let $s = s_1s_2s_3\\dots s_ N$ be a string consisting of zeroes and ones. A one means that Nick has to pay the doctor on the ith day. This string is generated one character at a time, in the following way: s_ i = 0 if i <= K. If i > K, then s_ i = 1 if the previous characters contains a pattern that repeats K times. More specifically, let $s’ = s_1s_2\\dots s_{i-1}$. If there is a nonempty string t such that the last |t|* K characters of s’ can be written as $t+t+\\dots + t, then s_ i = 1. Otherwise s_ i = 0$. You are given the numbers N and K, and your task is to calculate the number of ones in the string s. The picture represents Sample 1. An angry face means that Nick had to pay on the corresponding day. Input The input consists of one line with the integers N and K ($1 <= N <= 10^9, 2 <= K <= 10^9$). Output Print one integer, the number of ones in the string s.",
+  "ProblemDescriptionHtml": "<p>Nick has always struggled with maintaining habits. Theproblem is that he just can’t stop maintaining them. If Nickdoes something <span class=\"tex2jax_process\">$K$</span> timesin a row, he has to keep doing it forever.</p><p>Luckily, he has started visiting Dr Patternson, an expert inPBT (Pattern Breaking Therapy). The principle of PBT is simple:Nick will visit Dr Patternson every day, and if he has done thesame thing <span class=\"tex2jax_process\">$K$</span> times in arow on a specific visit, the doctor will charge him money. Thiswill motivate Nick to not continue this habit.</p><p>PBT has worked out great for Nick, as he has nowsuccessfully quit all his habits. Except for one, the habit ofvisiting Dr Patternson. The frequent visits are starting totake a toll on Nick’s economy, so your task is to calculate howmany times he has to pay the doctor for the next <span class=\"tex2jax_process\">$N$</span> days.</p><p>Formally, let <span class=\"tex2jax_process\">$s =s_1s_2s_3\\dots s_ N$</span> be a string consisting of zeroesand ones. A one means that Nick has to pay the doctor on the<span class=\"tex2jax_process\">$i$</span>th day. This string isgenerated one character at a time, in the following way:</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$s_ i = 0$</span> if<span class=\"tex2jax_process\">$i \\leq K$</span>.</p></li><li><p>If <span class=\"tex2jax_process\">$i &gt; K$</span>, then<span class=\"tex2jax_process\">$s_ i = 1$</span> if theprevious characters contains a pattern that repeats<span class=\"tex2jax_process\">$K$</span> times. Morespecifically, let <span class=\"tex2jax_process\">$s’ =s_1s_2\\dots s_{i-1}$</span>. If there is a nonempty string<span class=\"tex2jax_process\">$t$</span> such that the last<span class=\"tex2jax_process\">$|t|\\cdot K$</span>characters of <span class=\"tex2jax_process\">$s’$</span> canbe written as <span class=\"tex2jax_process\">$t+t+\\dots +t$</span>, then <span class=\"tex2jax_process\">$s_ i =1$</span>. Otherwise <span class=\"tex2jax_process\">$s_ i =0$</span>.</p></li></ol><p>You are given the numbers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span>, and your task is to calculate thenumber of ones in the string <span class=\"tex2jax_process\">$s$</span>.</p><center><p><img src=\"/problems/aperiodicappointments/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=.45\\textwidth ]{aperiodic1}\" style=\"width:45.00%\"></p><p><i class=\"slshape\">The picture represents Sample 1. Anangry face means that Nick had to pay on the correspondingday.</i></p></center><h2>Input</h2><p>The input consists of one line with the integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^9$</span>, <span class=\"tex2jax_process\">$2 \\leqK \\leq 10^9$</span>).</p><h2>Output</h2><p>Print one integer, the number of ones in the string<span class=\"tex2jax_process\">$s$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one line with the integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^9$</span>, <span class=\"tex2jax_process\">$2 \\leqK \\leq 10^9$</span>).</p>",
+    "text": "The input consists of one line with the integers N and K ($1 <= N <= 10^9, 2 <= K <= 10^9$)."
+  },
+  "OutputSection": {
+    "html": "<p>Print one integer, the number of ones in the string<span class=\"tex2jax_process\">$s$</span>.</p>",
+    "text": "Print one integer, the number of ones in the string s."
+  },
+  "SampleIO": [
+    {
+      "input": "7 2",
+      "output": "3"
+    },
+    {
+      "input": "99 5",
+      "output": "19"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "144",
+    "fullSolves": "236",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

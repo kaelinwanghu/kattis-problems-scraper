@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/arithmeticdecoding",
+  "ProblemTitle": "Arithmetic Decoding",
+  "ProblemSlug": "arithmeticdecoding",
+  "ProblemDescription": "Arithmetic coding is a method to represent a message as a real number x such that 0 <= x < 1. We will assume that the message consists only of uppercase ‘A’s and ‘B’s. The two letters have associated probabilities p_ A and p_ B = 1 - p_ A such that 0 < p_ A < 1. The current interval [a,b) is initially set to [0,1) and we will update this interval one letter at a time. To encode a letter, the current interval is divided into two subintervals as follows. Let c = a + p_ A(b-a). If the next letter is ‘A’, [a,c) becomes the current interval. Otherwise, the current interval is now [c,b). This process is repeated for each letter in the message. If [k,\\ell ) is the final interval, the encoded message is chosen to be k. For example, if the original message is “ABAB” and p_ A = p_ B = 0.5, the sequence of intervals encountered in the algorithm is\\[ [0,1) \\xrightarrow {A} [0, 0.5) \\xrightarrow {B} [0.25, 0.5) \\xrightarrow {A} [0.25, 0.375) \\xrightarrow {B} [0.3125, 0.375). \\] The encoded message is therefore 0.3125, or 0.0101 in binary. Given the length of the message, the probabilities, and the encoded message, determine the original message. Input The first line contains the integer N ($1 <= N <= 15$), which is the length of the original message. The second line contains the integer D ($1 <= D <= 7), which indicates that p_ A = \\frac{D}{8}$. The third line contains the binary representation of the encoded message. It is guaranteed that the binary representation of the encoded message starts with “0.” and contains at most 3N+2 characters. It is guaranteed that the encoded message came from an initial message of length N consisting only of ‘A’ and ‘B’ using this value of $p_ A$. Output Display the original message.",
+  "ProblemDescriptionHtml": "<p>Arithmetic coding is a method to represent a message as areal number <span class=\"tex2jax_process\">$x$</span> such that<span class=\"tex2jax_process\">$0 \\leq x &lt; 1$</span>. We willassume that the message consists only of uppercase ‘A’s and‘B’s. The two letters have associated probabilities<span class=\"tex2jax_process\">$p_ A$</span> and <span class=\"tex2jax_process\">$p_ B = 1 - p_ A$</span> such that<span class=\"tex2jax_process\">$0 &lt; p_ A &lt; 1$</span>.</p><p>The current interval <span class=\"tex2jax_process\">$[a,b)$</span> is initially set to<span class=\"tex2jax_process\">$[0,1)$</span> and we will updatethis interval one letter at a time. To encode a letter, thecurrent interval is divided into two subintervals as follows.Let <span class=\"tex2jax_process\">$c = a + p_ A(b-a)$</span>.If the next letter is ‘A’, <span class=\"tex2jax_process\">$[a,c)$</span> becomes the current interval.Otherwise, the current interval is now <span class=\"tex2jax_process\">$[c,b)$</span>. This process is repeated foreach letter in the message. If <span class=\"tex2jax_process\">$[k,\\ell )$</span> is the final interval, theencoded message is chosen to be <span class=\"tex2jax_process\">$k$</span>.</p><p>For example, if the original message is “ABAB” and<span class=\"tex2jax_process\">$p_ A = p_ B = 0.5$</span>, thesequence of intervals encountered in the algorithmis</p><span class=\"tex2jax_process\">\\[ [0,1) \\xrightarrow {A}[0, 0.5) \\xrightarrow {B} [0.25, 0.5) \\xrightarrow {A} [0.25,0.375) \\xrightarrow {B} [0.3125, 0.375). \\]</span><p>The encoded message is therefore 0.3125, or 0.0101 inbinary.</p><p>Given the length of the message, the probabilities, and theencoded message, determine the original message.</p><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 15$</span>), which is the length of the originalmessage. The second line contains the integer <span class=\"tex2jax_process\">$D$</span> (<span class=\"tex2jax_process\">$1\\leq D \\leq 7$</span>), which indicates that <span class=\"tex2jax_process\">$p_ A = \\frac{D}{8}$</span>. The third linecontains the binary representation of the encoded message. Itis guaranteed that the binary representation of the encodedmessage starts with “0.” and contains at most <span class=\"tex2jax_process\">$3N+2$</span> characters.</p><p>It is guaranteed that the encoded message came from aninitial message of length <span class=\"tex2jax_process\">$N$</span> consisting only of ‘A’ and ‘B’using this value of <span class=\"tex2jax_process\">$p_A$</span>.</p><h2>Output</h2><p>Display the original message.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 15$</span>), which is the length of the originalmessage. The second line contains the integer <span class=\"tex2jax_process\">$D$</span> (<span class=\"tex2jax_process\">$1\\leq D \\leq 7$</span>), which indicates that <span class=\"tex2jax_process\">$p_ A = \\frac{D}{8}$</span>. The third linecontains the binary representation of the encoded message. Itis guaranteed that the binary representation of the encodedmessage starts with “0.” and contains at most <span class=\"tex2jax_process\">$3N+2$</span> characters.</p><p>It is guaranteed that the encoded message came from aninitial message of length <span class=\"tex2jax_process\">$N$</span> consisting only of ‘A’ and ‘B’using this value of <span class=\"tex2jax_process\">$p_A$</span>.</p>",
+    "text": "The first line contains the integer N ($1 <= N <= 15$), which is the length of the original message. The second line contains the integer D ($1 <= D <= 7), which indicates that p_ A = \\frac{D}{8}$. The third line contains the binary representation of the encoded message. It is guaranteed that the binary representation of the encoded message starts with “0.” and contains at most 3N+2 characters. It is guaranteed that the encoded message came from an initial message of length N consisting only of ‘A’ and ‘B’ using this value of $p_ A$."
+  },
+  "OutputSection": {
+    "html": "<p>Display the original message.</p>",
+    "text": "Display the original message."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n4\n0.0101",
+      "output": "ABAB"
+    },
+    {
+      "input": "6\n5\n0.100100100100101",
+      "output": "ABBABA"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.4",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "134",
+    "fullSolves": "330",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

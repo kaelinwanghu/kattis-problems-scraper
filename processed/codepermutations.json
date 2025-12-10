@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/codepermutations",
+  "ProblemTitle": "Code Permutations",
+  "ProblemSlug": "codepermutations",
+  "ProblemDescription": "You are soon to graduate from the mathemagician school of Hagworts, and you’re quite content with yourself; all the hard work and elbowing has finally paid off. Being successful at most of your endeavors you would normally end up a herald of sound reasoning and good mathemagics. You, however, are different; not only have you spent your young years secretly hacking away at computers, writing code to do your assigned routine homework for you, but of late you have started planning how to cram all your mathemagical skills into a computer to completely eliminate the need for mathemagicians! To show the others just how great a visionary you are, you plan to make your graduation ceremony something they will never forget. To do this you need to break into the safe of your arch-nemesis, Hairy Peter. The safe is locked by a code mechanism: All natural numbers from 1 to N need to be typed in in the correct order, set by Hairy Peter. Fortunately you know that Hairy, being a good mathemagician, has a certain weakness; he has a rather unhealthy obsession with the number K. (For instance he always has to introduce himself K times whenever he meets new people, making him quite annoying to be around.) Thus you are certain that his code, when viewed as a permutation of the N first naturals, has order exactly K. (i.e. K is the smallest positive number such that if you K times replace $x \\in \\{ 1, \\ldots , N\\} with the position of x$ in Hairy’s code, you end up with the x you started with, for all x. Thus e.g. the order of the permutation corresponding to the code 2\\ 3\\ 1 is 3, as 1 \\to 3 \\to 2 \\to 1 and 2 \\to 1 \\to 3 \\to 2 and 3 \\to 2 \\to 1 \\to 3.) While this does not help you directly, it greatly reduces the number of code inputs you may have to try before you find the correct one. \"How many?\" is the question you are pondering right now. You must know the exact number, lest you risk preparing too little time for cracking the safe. Now you also have a certain mathemagical weakness – arguably a bit worse than Hairy Peter’s: Because of your dark scheme to program mathemagical computers, you insist there are no numbers greater than what can be represented by a signed 32-bit integer, namely the prime $P = 2^{31}-1$. Of course there must be nothing your computers cannot count. In fact you hate this upper limit P so intensely that you have decided to make a new mathemagics where P equals 0. Ha, take that! (Well, you are quite aware that you are really just counting modulo P, but it will have to suffice until you find better ways of punishing P.) In fact this turns out to be quite an advantage for you! For instance, if the number of code permutations you have to check turns out to be 2^{31}, there will actually be just one permutation for you to check, as 2^{31} \\bmod P = 1. (Or at least you think so) That’s just magnificent! Input The input consists of two integers N\\ (1 <= N <= 100) and $K\\ (1 <= K <= 2^{31}-1)$ respectively. Output The number of permutations of N elements of order K, modulo 2^{31}-1.",
+  "ProblemDescriptionHtml": "<p>You are soon to graduate from the mathemagician school ofHagworts, and you’re quite content with yourself; all the hardwork and elbowing has finally paid off. Being successful atmost of your endeavors you would normally end up a herald ofsound reasoning and good mathemagics. You, however, aredifferent; not only have you spent your young years secretlyhacking away at computers, writing code to do your assignedroutine homework for you, but of late you have started planninghow to cram all your mathemagical skills into a computer tocompletely eliminate the need for mathemagicians! To show theothers just how great a visionary you are, you plan to makeyour graduation ceremony something they will never forget.</p><p>To do this you need to break into the safe of yourarch-nemesis, Hairy Peter. The safe is locked by a codemechanism: All natural numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span> need to be typed in in the correctorder, set by Hairy Peter. Fortunately you know that Hairy,being a good mathemagician, has a certain weakness; he has arather unhealthy obsession with the number <span class=\"tex2jax_process\">$K$</span>. (For instance he always has tointroduce himself <span class=\"tex2jax_process\">$K$</span>times whenever he meets new people, making him quite annoyingto be around.) Thus you are certain that his code, when viewedas a permutation of the <span class=\"tex2jax_process\">$N$</span> first naturals, has order exactly<span class=\"tex2jax_process\">$K$</span>. (i.e. <span class=\"tex2jax_process\">$K$</span> is the smallest positive numbersuch that if you <span class=\"tex2jax_process\">$K$</span> timesreplace <span class=\"tex2jax_process\">$x \\in \\{ 1, \\ldots , N\\}$</span> with the position of <span class=\"tex2jax_process\">$x$</span> in Hairy’s code, you end up withthe <span class=\"tex2jax_process\">$x$</span> you started with,for all <span class=\"tex2jax_process\">$x$</span>. Thuse.g.&nbsp;the order of the permutation corresponding to thecode <span class=\"tex2jax_process\">$2\\ 3\\ 1$</span> is<span class=\"tex2jax_process\">$3$</span>, as <span class=\"tex2jax_process\">$1 \\to 3 \\to 2 \\to 1$</span> and <span class=\"tex2jax_process\">$2 \\to 1 \\to 3 \\to 2$</span> and <span class=\"tex2jax_process\">$3 \\to 2 \\to 1 \\to 3$</span>.)</p><p>While this does not help you directly, it greatly reducesthe number of code inputs you may have to try before you findthe correct one. \"How many?\" is the question you are ponderingright now. You must know the exact number, lest you riskpreparing too little time for cracking the safe.</p><p>Now you also have a certain mathemagical weakness – arguablya bit worse than Hairy Peter’s: Because of your dark scheme toprogram mathemagical computers, you insist there are no numbersgreater than what can be represented by a signed 32-bitinteger, namely the prime <span class=\"tex2jax_process\">$P =2^{31}-1$</span>. Of course there must be nothing yourcomputers cannot count. In fact you hate this upper limit<span class=\"tex2jax_process\">$P$</span> so intensely that youhave decided to make a new mathemagics where <span class=\"tex2jax_process\">$P$</span> equals <span class=\"tex2jax_process\">$0$</span>. Ha, take that! (Well, you arequite aware that you are really just counting modulo<span class=\"tex2jax_process\">$P$</span>, but it will have tosuffice until you find better ways of punishing <span class=\"tex2jax_process\">$P$</span>.) In fact this turns out to bequite an advantage for you! For instance, if the number of codepermutations you have to check turns out to be <span class=\"tex2jax_process\">$2^{31}$</span>, there will actually be justone permutation for you to check, as <span class=\"tex2jax_process\">$2^{31} \\bmod P = 1$</span>. (Or at least youthink so) That’s just magnificent!</p><h2>Input</h2><p>The input consists of two integers <span class=\"tex2jax_process\">$N\\ (1 \\leq N \\leq 100)$</span> and<span class=\"tex2jax_process\">$K\\ (1 \\leq K \\leq2^{31}-1)$</span> respectively.</p><h2>Output</h2><p>The number of permutations of <span class=\"tex2jax_process\">$N$</span> elements of order <span class=\"tex2jax_process\">$K$</span>, modulo <span class=\"tex2jax_process\">$2^{31}-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two integers <span class=\"tex2jax_process\">$N\\ (1 \\leq N \\leq 100)$</span> and<span class=\"tex2jax_process\">$K\\ (1 \\leq K \\leq2^{31}-1)$</span> respectively.</p>",
+    "text": "The input consists of two integers N\\ (1 <= N <= 100) and $K\\ (1 <= K <= 2^{31}-1)$ respectively."
+  },
+  "OutputSection": {
+    "html": "<p>The number of permutations of <span class=\"tex2jax_process\">$N$</span> elements of order <span class=\"tex2jax_process\">$K$</span>, modulo <span class=\"tex2jax_process\">$2^{31}-1$</span>.</p>",
+    "text": "The number of permutations of N elements of order K, modulo 2^{31}-1."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2",
+      "output": "3"
+    },
+    {
+      "input": "6 6",
+      "output": "240"
+    },
+    {
+      "input": "15 12",
+      "output": "1789014075"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jon Marius Venstad"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "600",
+    "fullSolves": "35",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

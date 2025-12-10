@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/statisticians",
+  "ProblemTitle": "Statisticians",
+  "ProblemSlug": "statisticians",
+  "ProblemDescription": "Statisticians like to create a lot of statistics. One simple measure is the mean value: the sum of all values divided by the number of values. Another is the median: the middle among all values when they have been sorted. If there are an even number of values, the mean of the two middle values will form the median. These kinds of measures can be used for example to describe the population in a country or even some parts of the population in the country. Anne Jensen, Maria Virtanen, Jan Hansen, Erik Johansson and Jón Þórsson want to find a statistical measurement of how many statisticians there are in the Nordic countries. To be more precise, they want to find out how many statisticians there are per unit area. As the population in the Nordic countries are well spread out they will try the new measurement MAD, Median of All Densities. First put a square grid on the map. Then draw a rectangle aligned with the grid and calculate the density of statisticians in that area, i.e. the mean number of statisticians per area unit. After that, repeat the procedure until all possible rectangles have been covered. Finally the MAD is the median of all statistician densities. Input The first line of the input contains of two space separated numbers h and w describing the height and width of the square grid, where 1 <= h <= 140 and 1 <= w <= 120. The next line contains two space separated numbers a and b which are the lower and upper bound of the allowed rectangle areas, i.e. $1 <= a <= rectangle area <= b <= w * h. Then there will follow h lines with w$ space separated numbers s describing the number of statisticians in each square of the map, 0 <= s <= 10\\, 000. There will always exist a rectangle with an area in [a,b]. Output The output contains of one line with the MAD. The number should be printed in number of statisticians per square and have absolute error at most $< 10^{-3}$.",
+  "ProblemDescriptionHtml": "<p>Statisticians like to create a lot of statistics. One simplemeasure is the mean value: the sum of all values divided by thenumber of values. Another is the median: the middle among allvalues when they have been sorted. If there are an even numberof values, the mean of the two middle values will form themedian.</p><p>These kinds of measures can be used for example to describethe population in a country or even some parts of thepopulation in the country. Anne Jensen, Maria Virtanen, JanHansen, Erik Johansson and Jón Þórsson want to find astatistical measurement of how many statisticians there are inthe Nordic countries. To be more precise, they want to find outhow many statisticians there are per unit area. As thepopulation in the Nordic countries are well spread out theywill try the new measurement MAD, Median of All Densities.First put a square grid on the map. Then draw a rectanglealigned with the grid and calculate the density ofstatisticians in that area, i.e. the mean number ofstatisticians per area unit. After that, repeat the procedureuntil all possible rectangles have been covered. Finally theMAD is the median of all statistician densities.</p><h2>Input</h2><p>The first line of the input contains of two space separatednumbers <span class=\"tex2jax_process\">$h$</span> and<span class=\"tex2jax_process\">$w$</span> describing the heightand width of the square grid, where <span class=\"tex2jax_process\">$1 \\leq h \\leq 140$</span> and <span class=\"tex2jax_process\">$1 \\leq w \\leq 120$</span>. The next linecontains two space separated numbers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> which are the lower and upperbound of the allowed rectangle areas, i.e. <span class=\"tex2jax_process\">$1 \\leq a \\leq rectangle area \\leq b \\leq w\\times h$</span>. Then there will follow <span class=\"tex2jax_process\">$h$</span> lines with <span class=\"tex2jax_process\">$w$</span> space separated numbers<span class=\"tex2jax_process\">$s$</span> describing the numberof statisticians in each square of the map, <span class=\"tex2jax_process\">$0 \\leq s \\leq 10\\, 000$</span>. There willalways exist a rectangle with an area in <span class=\"tex2jax_process\">$[a,b]$</span>.</p><h2>Output</h2><p>The output contains of one line with the MAD. The numbershould be printed in number of statisticians per square andhave absolute error at most <span class=\"tex2jax_process\">$&lt;10^{-3}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains of two space separatednumbers <span class=\"tex2jax_process\">$h$</span> and<span class=\"tex2jax_process\">$w$</span> describing the heightand width of the square grid, where <span class=\"tex2jax_process\">$1 \\leq h \\leq 140$</span> and <span class=\"tex2jax_process\">$1 \\leq w \\leq 120$</span>. The next linecontains two space separated numbers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> which are the lower and upperbound of the allowed rectangle areas, i.e. <span class=\"tex2jax_process\">$1 \\leq a \\leq rectangle area \\leq b \\leq w\\times h$</span>. Then there will follow <span class=\"tex2jax_process\">$h$</span> lines with <span class=\"tex2jax_process\">$w$</span> space separated numbers<span class=\"tex2jax_process\">$s$</span> describing the numberof statisticians in each square of the map, <span class=\"tex2jax_process\">$0 \\leq s \\leq 10\\, 000$</span>. There willalways exist a rectangle with an area in <span class=\"tex2jax_process\">$[a,b]$</span>.</p>",
+    "text": "The first line of the input contains of two space separated numbers h and w describing the height and width of the square grid, where 1 <= h <= 140 and 1 <= w <= 120. The next line contains two space separated numbers a and b which are the lower and upper bound of the allowed rectangle areas, i.e. $1 <= a <= rectangle area <= b <= w * h. Then there will follow h lines with w$ space separated numbers s describing the number of statisticians in each square of the map, 0 <= s <= 10\\, 000. There will always exist a rectangle with an area in [a,b]."
+  },
+  "OutputSection": {
+    "html": "<p>The output contains of one line with the MAD. The numbershould be printed in number of statisticians per square andhave absolute error at most <span class=\"tex2jax_process\">$&lt;10^{-3}$</span>.</p>",
+    "text": "The output contains of one line with the MAD. The number should be printed in number of statisticians per square and have absolute error at most $< 10^{-3}$."
+  },
+  "SampleIO": [
+    {
+      "input": "4 2\n1 8\n6 5\n2 5\n2 9\n7 13",
+      "output": "5.250000000"
+    },
+    {
+      "input": "2 3\n2 4\n6 1 4\n2 7 1",
+      "output": "3.667000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Fredrik Svensson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.23",
+    "shortest": "540",
+    "fullSolves": "43",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

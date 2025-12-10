@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/allfaxnoprinter",
+  "ProblemTitle": "All Fax No Printer",
+  "ProblemSlug": "allfaxnoprinter",
+  "ProblemDescription": "You have k fax machines. Throughout the day, n jobs arrive in order, each taking a certain amount of time. Each job gets run on a machine if one is available, else must be canceled if none are available at that time. Being a regretful person, you want to know how well you could have done at each point in time if you had made decisions optimally. Instead of just canceling any incoming job, you want to know how many more tasks you could have completed if you had the ability to throw out a task that had already been running. For each i, output the positive difference between the maximum number of jobs that could be completed given jobs 1 through i with this better decision making and the number that actually got run. A machine is free the instant the job it’s running finishes. Input First line contains space-separated integers n,k (1 <= n,k <= 2* 10^5). This is followed by n lines representing the order in which the jobs arrived, the ith of which contains space-separated integers $t_ i, l_ i: the time t_ i that job i$ must be started, and how long it takes l_ i in the same time units. These values satisfy $0 <= t_ i <= 2* 10^7 and 1 <= l_ i <= 2* 10^7$. It is guaranteed that $t_{i+1} >= t_ i$. Output Output n lines, the ith of which contains the positive difference between the maximum number of jobs that could be completed given jobs 1 through i and the number that actually got run.",
+  "ProblemDescriptionHtml": "<p>You have <span class=\"tex2jax_process\">$k$</span> faxmachines. Throughout the day, <span class=\"tex2jax_process\">$n$</span> jobs arrive in order, each takinga certain amount of time. Each job gets run on a machine if oneis available, else must be canceled if none are available atthat time. Being a regretful person, you want to know how wellyou could have done at each point in time if you had madedecisions optimally. Instead of just canceling any incomingjob, you want to know how many more tasks you could havecompleted if you had the ability to throw out a task that hadalready been running. For each <span class=\"tex2jax_process\">$i$</span>, output the positive differencebetween the maximum number of jobs that could be completedgiven jobs <span class=\"tex2jax_process\">$1$</span> through<span class=\"tex2jax_process\">$i$</span> with this betterdecision making and the number that actually got run.</p><p>A machine is free the instant the job it’s runningfinishes.</p><h2>Input</h2><p>First line contains space-separated integers <span class=\"tex2jax_process\">$n,k$</span> (<span class=\"tex2jax_process\">$1 \\leq n,k \\leq 2\\cdot 10^5$</span>).</p><p>This is followed by <span class=\"tex2jax_process\">$n$</span>lines representing the order in which the jobs arrived, the<span class=\"tex2jax_process\">$i$</span>th of which containsspace-separated integers <span class=\"tex2jax_process\">$t_ i,l_ i$</span>: the time <span class=\"tex2jax_process\">$t_i$</span> that job <span class=\"tex2jax_process\">$i$</span>must be started, and how long it takes <span class=\"tex2jax_process\">$l_ i$</span> in the same time units. Thesevalues satisfy <span class=\"tex2jax_process\">$0 \\leq t_ i \\leq2\\cdot 10^7$</span> and <span class=\"tex2jax_process\">$1 \\leql_ i \\leq 2\\cdot 10^7$</span>.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$t_{i+1}\\geq t_ i$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of which containsthe positive difference between the maximum number of jobs thatcould be completed given jobs <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$i$</span> and the number that actually gotrun.</p>",
+  "InputSection": {
+    "html": "<p>First line contains space-separated integers <span class=\"tex2jax_process\">$n,k$</span> (<span class=\"tex2jax_process\">$1 \\leq n,k \\leq 2\\cdot 10^5$</span>).</p><p>This is followed by <span class=\"tex2jax_process\">$n$</span>lines representing the order in which the jobs arrived, the<span class=\"tex2jax_process\">$i$</span>th of which containsspace-separated integers <span class=\"tex2jax_process\">$t_ i,l_ i$</span>: the time <span class=\"tex2jax_process\">$t_i$</span> that job <span class=\"tex2jax_process\">$i$</span>must be started, and how long it takes <span class=\"tex2jax_process\">$l_ i$</span> in the same time units. Thesevalues satisfy <span class=\"tex2jax_process\">$0 \\leq t_ i \\leq2\\cdot 10^7$</span> and <span class=\"tex2jax_process\">$1 \\leql_ i \\leq 2\\cdot 10^7$</span>.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$t_{i+1}\\geq t_ i$</span>.</p>",
+    "text": "First line contains space-separated integers n,k (1 <= n,k <= 2* 10^5). This is followed by n lines representing the order in which the jobs arrived, the ith of which contains space-separated integers $t_ i, l_ i: the time t_ i that job i$ must be started, and how long it takes l_ i in the same time units. These values satisfy $0 <= t_ i <= 2* 10^7 and 1 <= l_ i <= 2* 10^7. It is guaranteed that t_{i+1} >= t_ i$."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of which containsthe positive difference between the maximum number of jobs thatcould be completed given jobs <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$i$</span> and the number that actually gotrun.</p>",
+    "text": "Output n lines, the ith of which contains the positive difference between the maximum number of jobs that could be completed given jobs 1 through i and the number that actually got run."
+  },
+  "SampleIO": [
+    {
+      "input": "5 1\n1 3\n1 1\n2 1\n3 1\n4 2",
+      "output": "0\n0\n1\n2\n2"
+    },
+    {
+      "input": "5 2\n1 3\n1 1\n2 1\n3 1\n4 2",
+      "output": "0\n0\n0\n0\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jacob Zhang"
+    ],
+    "source": "CodeSprint LA 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "695",
+    "fullSolves": "73",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

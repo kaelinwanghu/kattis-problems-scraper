@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/baas",
+  "ProblemTitle": "BAAS",
+  "ProblemSlug": "baas",
+  "ProblemDescription": "BAAS Inc. (Build Airplanes As-a-Service) has grand plans to build lots of airplanes. Naturally, the airplane construction process consists of multiple steps, each of which may take some time. Some steps can take more time to complete than others, e.g. attaching a plane wing may take longer than spray-painting the BAAS logo on the tail. Furthermore, some steps must to be completed before others can commence. For instance the hull needs to be assembled before the wings can be attached to it. If there is no dependency between two steps, then the steps can be completed in parallel. BAAS is trying very hard to become the market leader in airplane construction. Since customers value a speedy delivery, BAAS has decided to invest in their R&D department with the goal to decrease their delivery time. The chief scientist of BAAS is very optimistic and thinks that his department can reduce the time it takes to complete one step to 0. However, since the money is always tight in the research sector at BAAS, he could only promise to eliminate exactly one of the construction steps. As the CEO of BAAS, your role implies figuring out which step you would like to eliminate to achieve the shortest possible construction time. It goes without saying that as the CEO you have complete access to the BAAS’s secret construction process blueprints. Input The first line of the input contains an integer N ($2 \\le N \\le 400$), the number of steps in the build process. The next line contains the N integers a_1, a_2, \\dots , a_ N (1 \\le a_ i \\le 10^5), the number of seconds each of the N steps takes in the build process. This is followed by N lines. The i’th of these lines contains an integer $C_ i followed by C_ i integers A_1, \\dots , A_{C_ i} (1 \\le A_ j < i). The integers A_ j denote what steps the i$’th step has a dependency on. It is guaranteed that there is no step that indirectly depends on itself. Furthermore, each step has a direct or indirect dependency on step 1 (receiving an order), and step N (delivering the airplane) has a direct or indirect dependency on every other step. Output Output a single integer – the shortest possible time it takes to construct an airplane assuming a single step can be reduced to take no time at all.",
+  "ProblemDescriptionHtml": "<p>BAAS Inc. (Build Airplanes As-a-Service) has grand plans tobuild lots of airplanes. Naturally, the airplane constructionprocess consists of multiple steps, each of which may take sometime. Some steps can take more time to complete than others,e.g. attaching a plane wing may take longer than spray-paintingthe BAAS logo on the tail. Furthermore, some steps must to becompleted before others can commence. For instance the hullneeds to be assembled before the wings can be attached to it.If there is no dependency between two steps, then the steps canbe completed in parallel.</p><p>BAAS is trying very hard to become the market leader inairplane construction. Since customers value a speedy delivery,BAAS has decided to invest in their R&amp;D department with thegoal to decrease their delivery time. The chief scientist ofBAAS is very optimistic and thinks that his department canreduce the time it takes to complete one step to <span class=\"tex2jax_process\">$0$</span>. However, since the money isalways tight in the research sector at BAAS, he could onlypromise to eliminate exactly one of the construction steps. Asthe CEO of BAAS, your role implies figuring out which step youwould like to eliminate to achieve the shortest possibleconstruction time. It goes without saying that as the CEO youhave complete access to the BAAS’s secret construction processblueprints.</p><h2>Input</h2><p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 400$</span>), the number of steps in the buildprocess.</p><p>The next line contains the <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ N$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i \\le 10^5$</span>), the number ofseconds each of the <span class=\"tex2jax_process\">$N$</span>steps takes in the build process.</p><p>This is followed by <span class=\"tex2jax_process\">$N$</span>lines. The <span class=\"tex2jax_process\">$i$</span>’th of theselines contains an integer <span class=\"tex2jax_process\">$C_i$</span> followed by <span class=\"tex2jax_process\">$C_i$</span> integers <span class=\"tex2jax_process\">$A_1, \\dots ,A_{C_ i}$</span> (<span class=\"tex2jax_process\">$1 \\le A_ j&lt; i$</span>). The integers <span class=\"tex2jax_process\">$A_j$</span> denote what steps the <span class=\"tex2jax_process\">$i$</span>’th step has a dependency on.</p><p>It is guaranteed that there is no step that indirectlydepends on itself. Furthermore, each step has a direct orindirect dependency on step <span class=\"tex2jax_process\">$1$</span> (receiving an order), and step<span class=\"tex2jax_process\">$N$</span> (delivering theairplane) has a direct or indirect dependency on every otherstep.</p><h2>Output</h2><p>Output a single integer – the shortest possible time ittakes to construct an airplane assuming a single step can bereduced to take no time at all.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 400$</span>), the number of steps in the buildprocess.</p><p>The next line contains the <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ N$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i \\le 10^5$</span>), the number ofseconds each of the <span class=\"tex2jax_process\">$N$</span>steps takes in the build process.</p><p>This is followed by <span class=\"tex2jax_process\">$N$</span>lines. The <span class=\"tex2jax_process\">$i$</span>’th of theselines contains an integer <span class=\"tex2jax_process\">$C_i$</span> followed by <span class=\"tex2jax_process\">$C_i$</span> integers <span class=\"tex2jax_process\">$A_1, \\dots ,A_{C_ i}$</span> (<span class=\"tex2jax_process\">$1 \\le A_ j&lt; i$</span>). The integers <span class=\"tex2jax_process\">$A_j$</span> denote what steps the <span class=\"tex2jax_process\">$i$</span>’th step has a dependency on.</p><p>It is guaranteed that there is no step that indirectlydepends on itself. Furthermore, each step has a direct orindirect dependency on step <span class=\"tex2jax_process\">$1$</span> (receiving an order), and step<span class=\"tex2jax_process\">$N$</span> (delivering theairplane) has a direct or indirect dependency on every otherstep.</p>",
+    "text": "The first line of the input contains an integer N ($2 \\le N \\le 400$), the number of steps in the build process. The next line contains the N integers a_1, a_2, \\dots , a_ N (1 \\le a_ i \\le 10^5), the number of seconds each of the N steps takes in the build process. This is followed by N lines. The i’th of these lines contains an integer $C_ i followed by C_ i integers A_1, \\dots , A_{C_ i} (1 \\le A_ j < i). The integers A_ j denote what steps the i$’th step has a dependency on. It is guaranteed that there is no step that indirectly depends on itself. Furthermore, each step has a direct or indirect dependency on step 1 (receiving an order), and step N (delivering the airplane) has a direct or indirect dependency on every other step."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer – the shortest possible time ittakes to construct an airplane assuming a single step can bereduced to take no time at all.</p>",
+    "text": "Output a single integer – the shortest possible time it takes to construct an airplane assuming a single step can be reduced to take no time at all."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n15 20\n0\n1 1",
+      "output": "15"
+    },
+    {
+      "input": "4\n10 40 70 10\n0\n1 1\n1 1\n2 2 3",
+      "output": "60"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "LiU Coding Challenge 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "215",
+    "fullSolves": "209",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

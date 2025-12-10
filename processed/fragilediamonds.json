@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/fragilediamonds",
+  "ProblemTitle": "Fragile Diamonds",
+  "ProblemSlug": "fragilediamonds",
+  "ProblemDescription": "John the jeweler is an ambitious merchant that sells diamonds to several types of clients that require diamonds of different sizes. Even though his business network is quite vast, he is not the most careful salesman and often, when storing new diamonds in stock, he ends up breaking diamonds that were there previously. John’s stock is so enormous that it can be abstracted by the infinite half-plane of $y >= 0$ where the diamonds are placed on the floor (x-axis). Each diamond can be represented as a square rotated at 45 degrees relative to the coordinate axes. Diamonds touch the ground (x-axis) with one vertex and all its other points have positive y coordinates. John receives n diamonds, which are put into stock one after another and are numbered from 1 to n in order of the input. The i-th diamond is defined by x_ i and y_ i, the coordinates of its center. For each diamond stored you should say how many and which diamonds previously found in the stock the last diamond breaks, i.e. which diamonds that have not been broken yet and whose intersection with the newly placed diamond has non-zero area (note that when a diamond is placed in the stock it does not break even if it breaks other diamonds, and the diamonds that are broken should not be considered by the following diamonds). Input The first line of the input contains an integer n ($2 <= n <= 100\\, 000$), the number of diamonds stored by John. Then following n lines, numbered from 1 to n in order that are given, contain two integers each, x_ i and y_ i ($-1\\, 000\\, 000\\, 000 <= x_ i <= 1\\, 000\\, 000\\, 000, 1 <= y_ i <= 1\\, 000\\, 000\\, 000$) the center of the diamond i. Output Print n lines, each described by an integer $q_ i, the quantity of diamonds broken on the i$-th insertion, followed by q_ i integers, the indexes in ascending order of all the previously stored diamonds that are broken by storing the i-th diamond. Indexes of the diamonds numbered from 1 to n in order that are given in the input.",
+  "ProblemDescriptionHtml": "<p>John the jeweler is an ambitious merchant that sellsdiamonds to several types of clients that require diamonds ofdifferent sizes. Even though his business network is quitevast, he is not the most careful salesman and often, whenstoring new diamonds in stock, he ends up breaking diamondsthat were there previously.</p><p>John’s stock is so enormous that it can be abstracted by theinfinite half-plane of <span class=\"tex2jax_process\">$y \\geq0$</span> where the diamonds are placed on the floor(<span class=\"tex2jax_process\">$x$</span>-axis). Each diamondcan be represented as a square rotated at <span class=\"tex2jax_process\">$45$</span> degrees relative to thecoordinate axes. Diamonds touch the ground (<span class=\"tex2jax_process\">$x$</span>-axis) with one vertex and all itsother points have positive <span class=\"tex2jax_process\">$y$</span> coordinates.</p><p>John receives <span class=\"tex2jax_process\">$n$</span>diamonds, which are put into stock one after another and arenumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span> in order of the input.The <span class=\"tex2jax_process\">$i$</span>-th diamond isdefined by <span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span>, the coordinates ofits center.</p><p>For each diamond stored you should say how many and whichdiamonds previously found in the stock the last diamond breaks,i.e. which diamonds that have not been broken yet and whoseintersection with the newly placed diamond has non-zero area(note that when a diamond is placed in the stock it does notbreak even if it breaks other diamonds, and the diamonds thatare broken should not be considered by the followingdiamonds).</p><h2>Input</h2><p>The first line of the input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 100\\, 000$</span>), the number of diamonds storedby John. Then following <span class=\"tex2jax_process\">$n$</span> lines, numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in order that are given, containtwo integers each, <span class=\"tex2jax_process\">$x_ i$</span>and <span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$-1\\, 000\\, 000\\, 000 \\leq x_ i \\leq 1\\,000\\, 000\\, 000, 1 \\leq y_ i \\leq 1\\, 000\\, 000\\, 000$</span>)the center of the diamond <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$n$</span> lines, eachdescribed by an integer <span class=\"tex2jax_process\">$q_i$</span>, the quantity of diamonds broken on the <span class=\"tex2jax_process\">$i$</span>-th insertion, followed by<span class=\"tex2jax_process\">$q_ i$</span> integers, theindexes in ascending order of all the previously storeddiamonds that are broken by storing the <span class=\"tex2jax_process\">$i$</span>-th diamond. Indexes of thediamonds numbered from <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$n$</span> in order that aregiven in the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 100\\, 000$</span>), the number of diamonds storedby John. Then following <span class=\"tex2jax_process\">$n$</span> lines, numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in order that are given, containtwo integers each, <span class=\"tex2jax_process\">$x_ i$</span>and <span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$-1\\, 000\\, 000\\, 000 \\leq x_ i \\leq 1\\,000\\, 000\\, 000, 1 \\leq y_ i \\leq 1\\, 000\\, 000\\, 000$</span>)the center of the diamond <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The first line of the input contains an integer n ($2 <= n <= 100\\, 000$), the number of diamonds stored by John. Then following n lines, numbered from 1 to n in order that are given, contain two integers each, x_ i and y_ i ($-1\\, 000\\, 000\\, 000 <= x_ i <= 1\\, 000\\, 000\\, 000, 1 <= y_ i <= 1\\, 000\\, 000\\, 000$) the center of the diamond i."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$n$</span> lines, eachdescribed by an integer <span class=\"tex2jax_process\">$q_i$</span>, the quantity of diamonds broken on the <span class=\"tex2jax_process\">$i$</span>-th insertion, followed by<span class=\"tex2jax_process\">$q_ i$</span> integers, theindexes in ascending order of all the previously storeddiamonds that are broken by storing the <span class=\"tex2jax_process\">$i$</span>-th diamond. Indexes of thediamonds numbered from <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$n$</span> in order that aregiven in the input.</p>",
+    "text": "Print n lines, each described by an integer $q_ i, the quantity of diamonds broken on the i$-th insertion, followed by q_ i integers, the indexes in ascending order of all the previously stored diamonds that are broken by storing the i-th diamond. Indexes of the diamonds numbered from 1 to n in order that are given in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n-1 1\n1 1\n1 2\n0 1",
+      "output": "0\n0\n1 2\n2 1 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.2",
+    "difficultyLabel": "Hard",
+    "source": "VTEX Code Cup 2019",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.17",
+    "shortest": "3435",
+    "fullSolves": "3",
+    "ratio": "18%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "pt",
+        "name": "Português"
+      }
+    ],
+    "authors": [
+      "17"
+    ]
+  }
+}

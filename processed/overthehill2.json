@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/overthehill2",
+  "ProblemTitle": "Over the Hill, Part 2",
+  "ProblemSlug": "overthehill2",
+  "ProblemDescription": "Bob Roberts is part of a crack espionage team working for the CIA (Chocolate Institute of Alabama) and he is working on decrypting the encoded messages of their arch rivals at the NSA (Nougat Society of Arkansas). Fortunately, the NSA’s espionage staff is not nearly as crack as Bob’s as they are using the Hill encryption scheme (described in the previous problem) which is susceptible to a known-plaintext attack. Bob has intercepted a plaintext/ciphertext pair and has knowledge of the size of the encryption matrix used by his not-so-sweet enemies. Given these Bob knows that there is a way to determine the encryption matrix, but no one on his staff is exactly sure how (hmmm \\ldots not quite as crack as they thought). Bob’s come to you to solve this problem for them. One complication is that there might not be enough data to uniquely determine the NSA’s encryption matrix, and the data they intercepted might have been corrupted leading to no solution to the problem. Input Input begins with a line containing a positive integer n <= 10 indicating the size of the matrix and the vectors to use in the encryption. After this are two lines: the first of these contains the plaintext and the second the ciphertext. Both of these lines will consist of 1 to 2\\, 000 characters in the set A, \\ldots , Z,0, \\ldots , 9 and the space character. The lengths of both strings are identical and are multiples of n. Both of these strings may include trailing blanks. Output Output one of three possible answers. If the input does not admit any possible encryption matrix output No solution. Otherwise if the input does not uniquely determine the encryption matrix output Too many solutions. Otherwise output the encryption matrix, one row per line with a single space between values on a line.",
+  "ProblemDescriptionHtml": "<p>Bob Roberts is part of a crack espionage team working forthe CIA (Chocolate Institute of Alabama) and he is working ondecrypting the encoded messages of their arch rivals at the NSA(Nougat Society of Arkansas). Fortunately, the NSA’s espionagestaff is not nearly as crack as Bob’s as they are using theHill encryption scheme (described in the previous problem)which is susceptible to a known-plaintext attack. Bob hasintercepted a plaintext/ciphertext pair and has knowledge ofthe size of the encryption matrix used by his not-so-sweetenemies. Given these Bob knows that there is a way to determinethe encryption matrix, but no one on his staff is exactly surehow (hmmm <span class=\"tex2jax_process\">$\\ldots $</span> notquite as crack as they thought). Bob’s come to you to solvethis problem for them. One complication is that there might notbe enough data to uniquely determine the NSA’s encryptionmatrix, and the data they intercepted might have been corruptedleading to no solution to the problem.</p><h2>Input</h2><p>Input begins with a line containing a positive integer<span class=\"tex2jax_process\">$n \\leq 10$</span> indicating thesize of the matrix and the vectors to use in the encryption.After this are two lines: the first of these contains theplaintext and the second the ciphertext. Both of these lineswill consist of <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$2\\, 000$</span> characters inthe set <tt class=\"tt\">A</tt>, <span class=\"tex2jax_process\">$\\ldots $</span>, <tt class=\"tt\">Z,0</tt>,<span class=\"tex2jax_process\">$\\ldots $</span>, <tt class=\"tt\">9</tt> and the space character. The lengths of bothstrings are identical and are multiples of <span class=\"tex2jax_process\">$n$</span>. Both of these strings may includetrailing blanks.</p><h2>Output</h2><p>Output one of three possible answers. If the input does notadmit any possible encryption matrix output <tt class=\"tt\">Nosolution</tt>. Otherwise if the input does not uniquelydetermine the encryption matrix output <tt class=\"tt\">Too manysolutions</tt>. Otherwise output the encryption matrix, one rowper line with a single space between values on a line.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a line containing a positive integer<span class=\"tex2jax_process\">$n \\leq 10$</span> indicating thesize of the matrix and the vectors to use in the encryption.After this are two lines: the first of these contains theplaintext and the second the ciphertext. Both of these lineswill consist of <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$2\\, 000$</span> characters inthe set <tt class=\"tt\">A</tt>, <span class=\"tex2jax_process\">$\\ldots $</span>, <tt class=\"tt\">Z,0</tt>,<span class=\"tex2jax_process\">$\\ldots $</span>, <tt class=\"tt\">9</tt> and the space character. The lengths of bothstrings are identical and are multiples of <span class=\"tex2jax_process\">$n$</span>. Both of these strings may includetrailing blanks.</p>",
+    "text": "Input begins with a line containing a positive integer n <= 10 indicating the size of the matrix and the vectors to use in the encryption. After this are two lines: the first of these contains the plaintext and the second the ciphertext. Both of these lines will consist of 1 to 2\\, 000 characters in the set A, \\ldots , Z,0, \\ldots , 9 and the space character. The lengths of both strings are identical and are multiples of n. Both of these strings may include trailing blanks."
+  },
+  "OutputSection": {
+    "html": "<p>Output one of three possible answers. If the input does notadmit any possible encryption matrix output <tt class=\"tt\">Nosolution</tt>. Otherwise if the input does not uniquelydetermine the encryption matrix output <tt class=\"tt\">Too manysolutions</tt>. Otherwise output the encryption matrix, one rowper line with a single space between values on a line.</p>",
+    "text": "Output one of three possible answers. If the input does not admit any possible encryption matrix output No solution. Otherwise if the input does not uniquely determine the encryption matrix output Too many solutions. Otherwise output the encryption matrix, one row per line with a single space between values on a line."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nATTACK AT DAWN \nFPLSFA4SUK2W9K3",
+      "output": "30 1 9\n4 23 7\n5 9 13"
+    },
+    {
+      "input": "3\nATTACK\nFPLSFA",
+      "output": "Too many solutions"
+    },
+    {
+      "input": "3\nATTACK AT DAWN \nEPLSFA4SUK2W9K3",
+      "output": "No solution"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bob Roos"
+    ],
+    "source": "2020 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "2205",
+    "fullSolves": "50",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

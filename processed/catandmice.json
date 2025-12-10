@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/catandmice",
+  "ProblemTitle": "Cat and Mice",
+  "ProblemSlug": "catandmice",
+  "ProblemDescription": "Photo by katie_mccolgan/Flickr Everyone knows that cats love to eat mice. Naturally, when given the opportunity, any cat wants to eat as many mice as possible. It just so happens that Cartesian Cat lives on the Cartesian Plane with her home located at (0, 0). Obviously, none of the mice live at this location, they are smarter than that! However, the mice aren’t terribly smart. They live on the plane with Cartesian Cat and at time $t = 0$, stick their heads above the ground, in sight of Cartesian Cat. Each of the mice stays in sight at its location for a specified amount of time before ducking back underground, where Cartesian Cat can’t get it. Cartesian Cat has a plan. At time t = 0, she’ll run straight towards a mouse, eat it instantaneously, and then head for another mouse, repeating the sequence until all the mice are eaten. She encounters two problems however: each time she eats a mouse her velocity reduces (due to her increased mass) by a constant multiplicative factor, m. That is, if her velocity is v before eating a mouse, then after eating the mouse her velocity is v* m. Also, if she doesn’t reach a mouse before it ducks underground, she won’t be able to eat it. But she can eat a mouse if she reaches it precisely at the time it ducks underground. Since all cats are efficient by nature, help Cartesian Cat determine what her minimum initial velocity must be if she hopes to eat all of the mice. Assume that she eats the mice in an optimal order. Input The first line of input contains a single positive integer, n (where 1 \\le n \\le 15), representing the number of mice. Each of the following n lines describes a mouse given as three space-separated integers x, y, and s. This indicates that a mouse is located at (x, y) and will duck underground at $t = s seconds. The values of x and y are in the range [-1\\, 000, 1\\, 000] and s is in the range [1,10\\, 000]$. No two mice are at the same location. The last line of input contains a single floating-point number, m, specified to two decimal places, in the range $[0.75, 0.99]$, representing the multiplicative factor by which the cat slows down after eating a single mouse. Output Output the minimum initial velocity (in units per second) necessary for Cartesian Cat to allow her to eat all of the mice, given that she eats them in the optimal order. Your answer should be correct within a relative or absolute error of 10^{-3}.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/catandmice/file/statement/en/img-0001.jpg\" alt=\"/problems/catandmice/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://www.flickr.com/photos/127229679@N05/15134309277/\">katie_mccolgan/Flickr</a></div></div><p>Everyone knows that cats love to eat mice. Naturally, whengiven the opportunity, any cat wants to eat as many mice aspossible.</p><p>It just so happens that Cartesian Cat lives on the CartesianPlane with her home located at <span class=\"tex2jax_process\">$(0, 0)$</span>. Obviously, none of the micelive at this location, they are smarter than that! However, themice aren’t terribly smart. They live on the plane withCartesian Cat and at time <span class=\"tex2jax_process\">$t =0$</span>, stick their heads above the ground, in sight ofCartesian Cat. Each of the mice stays in sight at its locationfor a specified amount of time before ducking back underground,where Cartesian Cat can’t get it.</p><p>Cartesian Cat has a plan. At time <span class=\"tex2jax_process\">$t = 0$</span>, she’ll run straight towards amouse, eat it instantaneously, and then head for another mouse,repeating the sequence until all the mice are eaten. Sheencounters two problems however: each time she eats a mouse hervelocity reduces (due to her increased mass) by a constantmultiplicative factor, <span class=\"tex2jax_process\">$m$</span>. That is, if her velocity is<span class=\"tex2jax_process\">$v$</span> before eating a mouse,then after eating the mouse her velocity is <span class=\"tex2jax_process\">$v\\cdot m$</span>. Also, if she doesn’t reacha mouse before it ducks underground, she won’t be able to eatit. But she can eat a mouse if she reaches it precisely at thetime it ducks underground.</p><p>Since all cats are efficient by nature, help Cartesian Catdetermine what her minimum initial velocity must be if shehopes to eat all of the mice. Assume that she eats the mice inan optimal order.</p><h2>Input</h2><p>The first line of input contains a single positive integer,<span class=\"tex2jax_process\">$n$</span> (where <span class=\"tex2jax_process\">$1 \\le n \\le 15$</span>), representing thenumber of mice. Each of the following <span class=\"tex2jax_process\">$n$</span> lines describes a mouse given asthree space-separated integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$s$</span>. This indicates that a mouse islocated at <span class=\"tex2jax_process\">$(x, y)$</span> andwill duck underground at <span class=\"tex2jax_process\">$t =s$</span> seconds. The values of <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are in the range <span class=\"tex2jax_process\">$[-1\\, 000, 1\\, 000]$</span> and <span class=\"tex2jax_process\">$s$</span> is in the range <span class=\"tex2jax_process\">$[1,10\\, 000]$</span>. No two mice are at thesame location. The last line of input contains a singlefloating-point number, <span class=\"tex2jax_process\">$m$</span>, specified to two decimal places,in the range <span class=\"tex2jax_process\">$[0.75,0.99]$</span>, representing the multiplicative factor by whichthe cat slows down after eating a single mouse.</p><h2>Output</h2><p>Output the minimum initial velocity (in units per second)necessary for Cartesian Cat to allow her to eat all of themice, given that she eats them in the optimal order. Youranswer should be correct within a relative or absolute error of<span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single positive integer,<span class=\"tex2jax_process\">$n$</span> (where <span class=\"tex2jax_process\">$1 \\le n \\le 15$</span>), representing thenumber of mice. Each of the following <span class=\"tex2jax_process\">$n$</span> lines describes a mouse given asthree space-separated integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, and <span class=\"tex2jax_process\">$s$</span>. This indicates that a mouse islocated at <span class=\"tex2jax_process\">$(x, y)$</span> andwill duck underground at <span class=\"tex2jax_process\">$t =s$</span> seconds. The values of <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are in the range <span class=\"tex2jax_process\">$[-1\\, 000, 1\\, 000]$</span> and <span class=\"tex2jax_process\">$s$</span> is in the range <span class=\"tex2jax_process\">$[1,10\\, 000]$</span>. No two mice are at thesame location. The last line of input contains a singlefloating-point number, <span class=\"tex2jax_process\">$m$</span>, specified to two decimal places,in the range <span class=\"tex2jax_process\">$[0.75,0.99]$</span>, representing the multiplicative factor by whichthe cat slows down after eating a single mouse.</p>",
+    "text": "The first line of input contains a single positive integer, n (where 1 \\le n \\le 15), representing the number of mice. Each of the following n lines describes a mouse given as three space-separated integers x, y, and s. This indicates that a mouse is located at (x, y) and will duck underground at $t = s seconds. The values of x and y are in the range [-1\\, 000, 1\\, 000] and s is in the range [1,10\\, 000]$. No two mice are at the same location. The last line of input contains a single floating-point number, m, specified to two decimal places, in the range $[0.75, 0.99]$, representing the multiplicative factor by which the cat slows down after eating a single mouse."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum initial velocity (in units per second)necessary for Cartesian Cat to allow her to eat all of themice, given that she eats them in the optimal order. Youranswer should be correct within a relative or absolute error of<span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+    "text": "Output the minimum initial velocity (in units per second) necessary for Cartesian Cat to allow her to eat all of the mice, given that she eats them in the optimal order. Your answer should be correct within a relative or absolute error of 10^{-3}."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n3 4 2\n.75",
+      "output": "2.4999999987500003"
+    },
+    {
+      "input": "2\n0 100 10\n0 -100 100\n.80",
+      "output": "9.999999999000002"
+    },
+    {
+      "input": "2\n0 100 10\n0 -100 15\n.80",
+      "output": "23.33333333177778"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "10 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arup Guha"
+    ],
+    "source": "2017 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.11",
+    "shortest": "435",
+    "fullSolves": "618",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/jellyraid",
+  "ProblemTitle": "Jelly Raid",
+  "ProblemSlug": "jellyraid",
+  "ProblemDescription": "The full-board residents of the famous but misnamed Adephagia School For Boys feel hard done by. Recent savings have seen dinnertime puddings cut back to a single biscuit while the masters finish their meals with fine raspberry jelly every night. Although the choice of custard cream or bourbon is not a bad one, the children hunger for the raspberry-filled delight and have planned a midnight raid. A child must make it from their dorm, across the school to the kitchen without being seen by the patrolling masters. In any turn a child can stand still, or move to a horizontally or vertically neighbouring cell. Each turn the patrolling masters will move a step along their route. When they reach the end of their route, they will turn and continue to retrace their steps indefinitely. A child will be caught if the child and a master are on the same row or column with no blocked area between them. If the child can make it to the fridge in the kitchen unseen, we recognise they can either make it back to their bed unseen or get caught fully of jelly and not care. See the first example, where the child can reach the fridge after 26 turns, even though it gets spotted at that same time. Input One line consisting of two positive integers r c (1 < r, c <= 60), the size of the school in rows and columns. One line consisting of two pairs of bracketed positive integers, the row and column coordinates of the starting bed in the dormitory and the fridge in the kitchen respectively. Another r lines, each containing a string of c characters with the following meaning: ‘.’: Walkable area ‘#’: Blocked area One line consisting of a single integer p (1 \\le p \\le 200) representing the number of patrolling masters. Another p lines, each a size-prefixed list of between 1 and 7 space-separated bracketed (r, c) coordinates representing a contiguous path for the master to patrol. All ‘special’ coordinates (locations of the bed, fridge, and masters) will be marked as walkable on the map. Output On a single line print the minimum number of turns for the child to reach the jelly. If the child cannot reach the jelly, output IMPOSSIBLE.",
+  "ProblemDescriptionHtml": "<p>The full-board residents of the famous but misnamedAdephagia School For Boys feel hard done by. Recent savingshave seen dinnertime puddings cut back to a single biscuitwhile the masters finish their meals with fine raspberry jellyevery night. Although the choice of custard cream or bourbon isnot a bad one, the children hunger for the raspberry-filleddelight and have planned a midnight raid.</p><p>A child must make it from their dorm, across the school tothe kitchen without being seen by the patrolling masters. Inany turn a child can stand still, or move to a horizontally orvertically neighbouring cell. Each turn the patrolling masterswill move a step along their route. When they reach the end oftheir route, they will turn and continue to retrace their stepsindefinitely. A child will be caught if the child and a masterare on the same row or column with no blocked area betweenthem.</p><p>If the child can make it to the fridge in the kitchenunseen, we recognise they can either make it back to their bedunseen or get caught fully of jelly and not care. See the firstexample, where the child can reach the fridge after<span class=\"tex2jax_process\">$26$</span> turns, even though itgets spotted at that same time.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line consisting of two positive integers<span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 &lt; r, c \\leq 60$</span>), the sizeof the school in rows and columns.</p></li><li><p>One line consisting of two pairs of bracketed positiveintegers, the row and column coordinates of the startingbed in the dormitory and the fridge in the kitchenrespectively.</p></li><li><p>Another <span class=\"tex2jax_process\">$r$</span> lines,each containing a string of <span class=\"tex2jax_process\">$c$</span> characters with the followingmeaning:</p><ul class=\"itemize\"><li><p>‘<tt class=\"ttfamily\">.</tt>’: Walkable area</p></li><li><p>‘<tt class=\"ttfamily\">#</tt>’: Blocked area</p></li></ul></li><li><p>One line consisting of a single integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\le p \\le 200$</span>) representingthe number of patrolling masters.</p></li><li><p>Another <span class=\"tex2jax_process\">$p$</span> lines,each a size-prefixed list of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$7$</span> space-separated bracketed<span class=\"tex2jax_process\">$(r, c)$</span> coordinatesrepresenting a contiguous path for the master topatrol.</p></li></ul><p>All ‘special’ coordinates (locations of the bed, fridge, andmasters) will be marked as walkable on the map.</p><h2>Output</h2><p>On a single line print the minimum number of turns for thechild to reach the jelly. If the child cannot reach the jelly,output <tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line consisting of two positive integers<span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 &lt; r, c \\leq 60$</span>), the sizeof the school in rows and columns.</p></li><li><p>One line consisting of two pairs of bracketed positiveintegers, the row and column coordinates of the startingbed in the dormitory and the fridge in the kitchenrespectively.</p></li><li><p>Another <span class=\"tex2jax_process\">$r$</span> lines,each containing a string of <span class=\"tex2jax_process\">$c$</span> characters with the followingmeaning:</p><ul class=\"itemize\"><li><p>‘<tt class=\"ttfamily\">.</tt>’: Walkable area</p></li><li><p>‘<tt class=\"ttfamily\">#</tt>’: Blocked area</p></li></ul></li><li><p>One line consisting of a single integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\le p \\le 200$</span>) representingthe number of patrolling masters.</p></li><li><p>Another <span class=\"tex2jax_process\">$p$</span> lines,each a size-prefixed list of between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$7$</span> space-separated bracketed<span class=\"tex2jax_process\">$(r, c)$</span> coordinatesrepresenting a contiguous path for the master topatrol.</p></li></ul><p>All ‘special’ coordinates (locations of the bed, fridge, andmasters) will be marked as walkable on the map.</p>",
+    "text": "One line consisting of two positive integers r c (1 < r, c <= 60), the size of the school in rows and columns. One line consisting of two pairs of bracketed positive integers, the row and column coordinates of the starting bed in the dormitory and the fridge in the kitchen respectively. Another r lines, each containing a string of c characters with the following meaning: ‘.’: Walkable area ‘#’: Blocked area One line consisting of a single integer p (1 \\le p \\le 200) representing the number of patrolling masters. Another p lines, each a size-prefixed list of between 1 and 7 space-separated bracketed (r, c) coordinates representing a contiguous path for the master to patrol. All ‘special’ coordinates (locations of the bed, fridge, and masters) will be marked as walkable on the map."
+  },
+  "OutputSection": {
+    "html": "<p>On a single line print the minimum number of turns for thechild to reach the jelly. If the child cannot reach the jelly,output <tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p>",
+    "text": "On a single line print the minimum number of turns for the child to reach the jelly. If the child cannot reach the jelly, output IMPOSSIBLE."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\n(2 5) (5 3)\n.....\n.#.#.\n.#.#.\n....#\n.#.##\n1\n6 (4 2) (4 3) (3 3) (2 3) (1 3) (1 2)",
+      "output": "26"
+    },
+    {
+      "input": "5 4\n(1 4) (5 4)\n....\n..#.\n###.\n....\n###.\n2\n2 (2 2) (2 1)\n4 (4 1) (4 2) (4 3) (4 3)",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Swen Gaudl"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1836",
+    "fullSolves": "57",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/integrity",
+  "ProblemTitle": "Integrity for spies",
+  "ProblemSlug": "integrity",
+  "ProblemDescription": "Two friends decide to communicate with each other using a secret code over numbers from 0 to $ b-1$. Each message can be arbitrarily long, but it must be validated using the following formula:\\[ \\mbox{current value of the message} = (\\mbox{value of the message read so far})*b + \\mbox{new number read}. \\] The current value of the message at the end of the message must be a multiple of k. Input The input starts with n, the number of test cases, on a line by itself. The remainder of the file contains n test cases. Each test case consists of b, m (the number of messages in this test case), and k on lines by themselves, followed by m messages one per line, each line terminated by a -1. You may assume 2 <= b <= 36. Schematically, the input looks like n b_1 m_1 k_1 message 1 of test case 1 ... message m1 of test case 1 ... b_2 m_2 k_2 m_2 messages of test case 2 the other n-2 test cases Output Output is a sequence of 0’s and 1’s, 1 for valid messages and 0 for those that are non-valid, i.e., n binary strings (each of length m_ i for test case i). Messages with numbers larger than b-1 should be considered invalid.",
+  "ProblemDescriptionHtml": "<p>Two friends decide to communicate with each other using asecret code over numbers from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$b-1$</span>. Each message can be arbitrarily long, but it mustbe validated using the following formula:</p><span class=\"tex2jax_process\">\\[ \\mbox{current value of the message} =(\\mbox{value of the message read so far})*b + \\mbox{new numberread}. \\]</span><p>The <tt class=\"tt\">current value of the message</tt> at theend of the message must be a multiple of <span class=\"tex2jax_process\">$k$</span>.</p><h2>Input</h2><p>The input starts with <span class=\"tex2jax_process\">$n$</span>, the number of test cases, on aline by itself. The remainder of the file contains <span class=\"tex2jax_process\">$n$</span> test cases. Each test caseconsists of <span class=\"tex2jax_process\">$b$</span>,<span class=\"tex2jax_process\">$m$</span> (the number ofmessages in this test case), and <span class=\"tex2jax_process\">$k$</span> on lines by themselves, followedby <span class=\"tex2jax_process\">$m$</span> messages one perline, each line terminated by a <span class=\"tex2jax_process\">$-1$</span>. You may assume <span class=\"tex2jax_process\">$2 \\leq b \\leq 36$</span>. Schematically, theinput looks like</p><pre>nb_1m_1k_1message 1 of test case 1...message m1 of test case 1...b_2m_2 k_2m_2 messages of test case 2the other n-2 test cases</pre><h2>Output</h2><p>Output is a sequence of <span class=\"tex2jax_process\">$0$</span>’s and <span class=\"tex2jax_process\">$1$</span>’s, <span class=\"tex2jax_process\">$1$</span> for valid messages and<span class=\"tex2jax_process\">$0$</span> for those that arenon-valid, i.e., <span class=\"tex2jax_process\">$n$</span>binary strings (each of length <span class=\"tex2jax_process\">$m_ i$</span> for test case <span class=\"tex2jax_process\">$i$</span>). Messages with numbers largerthan <span class=\"tex2jax_process\">$b-1$</span> should beconsidered invalid.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with <span class=\"tex2jax_process\">$n$</span>, the number of test cases, on aline by itself. The remainder of the file contains <span class=\"tex2jax_process\">$n$</span> test cases. Each test caseconsists of <span class=\"tex2jax_process\">$b$</span>,<span class=\"tex2jax_process\">$m$</span> (the number ofmessages in this test case), and <span class=\"tex2jax_process\">$k$</span> on lines by themselves, followedby <span class=\"tex2jax_process\">$m$</span> messages one perline, each line terminated by a <span class=\"tex2jax_process\">$-1$</span>. You may assume <span class=\"tex2jax_process\">$2 \\leq b \\leq 36$</span>. Schematically, theinput looks like</p><pre>nb_1m_1k_1message 1 of test case 1...message m1 of test case 1...b_2m_2 k_2m_2 messages of test case 2the other n-2 test cases</pre>",
+    "text": "The input starts with n, the number of test cases, on a line by itself. The remainder of the file contains n test cases. Each test case consists of b, m (the number of messages in this test case), and k on lines by themselves, followed by m messages one per line, each line terminated by a -1. You may assume 2 <= b <= 36. Schematically, the input looks like n b_1 m_1 k_1 message 1 of test case 1 ... message m1 of test case 1 ... b_2 m_2 k_2 m_2 messages of test case 2 the other n-2 test cases"
+  },
+  "OutputSection": {
+    "html": "<p>Output is a sequence of <span class=\"tex2jax_process\">$0$</span>’s and <span class=\"tex2jax_process\">$1$</span>’s, <span class=\"tex2jax_process\">$1$</span> for valid messages and<span class=\"tex2jax_process\">$0$</span> for those that arenon-valid, i.e., <span class=\"tex2jax_process\">$n$</span>binary strings (each of length <span class=\"tex2jax_process\">$m_ i$</span> for test case <span class=\"tex2jax_process\">$i$</span>). Messages with numbers largerthan <span class=\"tex2jax_process\">$b-1$</span> should beconsidered invalid.</p>",
+    "text": "Output is a sequence of 0’s and 1’s, 1 for valid messages and 0 for those that are non-valid, i.e., n binary strings (each of length m_ i for test case i). Messages with numbers larger than b-1 should be considered invalid."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n4\n10\n5\n3 0 0 0 0 0 0 -1\n3 0 0 0 0 0 1 -1\n3 0 0 0 0 0 2 -1\n3 0 0 0 0 0 3 -1\n3 0 0 0 0 1 0 -1\n1 0 0 0 1 -1\n2 0 0 0 4 -1\n2 0 0 0 1 -1\n2 0 0 0 2 -1\n2 0 0 0 3 -1\n6\n7\n5\n1 0 0 0 0 0 2 -1\n1 0 0 3 0 0 2 -1\n1 0 0 0 1 -1\n2 0 0 0 4 -1\n2 0 0 0 1 -1\n2 0 0 0 2 -1\n2 0 0 0 3 -1\n4\n6\n5\n1 0 0 0 1 0 2 -1\n2 0 0 1 0 0 2 -1\n3 0 1 0 0 0 2 -1\n1 1 0 0 0 0 2 -1\n1 1 0 0 0 0 0 -1\n1 1 0 0 0 0 1 -1",
+      "output": "0010000001\n0000001\n000010"
+    },
+    {
+      "input": "2\n17\n4\n101\n5 16 -1\n5 15 -1\n11 15 -1\n2 1 5 1 -1\n33\n3\n1234\n1 4 13 -1\n1 9 12 10 4 -1\n1 9 12 10 5 -1",
+      "output": "1011\n110"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Cezar Campeanu"
+    ],
+    "source": "2017 Atlantic Canadian Preliminary Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "140",
+    "fullSolves": "34",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

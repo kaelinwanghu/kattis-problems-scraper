@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/extensiveor",
+  "ProblemTitle": "Extensive Or",
+  "ProblemSlug": "extensiveor",
+  "ProblemDescription": "Consider a very large number R in a compressed format. It is compressed as a binary string s, and an integer k. Start with the empty string, and append s to it k times to get the binary representation of R. The string s is guaranteed to have a leading 1. Now, with R, solve the following problem: How many sets of n distinct integers are there such that each integer is between 0 and R-1, inclusive, and the XOR of all those integers is equal to zero? Since this number can get very large, return it modulo 10^{9}+7. As a reminder, XOR is Exclusive Or. The XOR of two numbers is done bitwise. Using $\\oplus $ for XOR:\\[ 0\\oplus 0=0 \\]\\[ 0\\oplus 1=1 \\]\\[ 1\\oplus 0=1 \\]\\[ 1\\oplus 1=0 \\] XOR is associative, so $a\\oplus (b\\oplus c) = (a\\oplus b)\\oplus c$. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input consists of exactly two lines. The first line has two space-separated integers n (3\\le n \\le 7) and k ($1 \\le k \\le 100\\, 000), where n$ is the number of distinct integers in the sets, and k is the number of times to repeat the string s in order to build R. The second line contains only the string s, which will consist of at least 1 and at most 50 characters, each of which is either 0 or 1. s is guaranteed to begin with a 1. Output Output a single line with a single integer, indicating the number of sets of n distinct integers that can be formed, where each integer is between 0 and R-1 inclusive, and the XOR of the n integers in each set is 0. Output this number modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<p>Consider a very large number <span class=\"tex2jax_process\">$R$</span> in a compressed format. It iscompressed as a binary string <span class=\"tex2jax_process\">$s$</span>, and an integer <span class=\"tex2jax_process\">$k$</span>. Start with the empty string, andappend <span class=\"tex2jax_process\">$s$</span> to it<span class=\"tex2jax_process\">$k$</span> times to get thebinary representation of <span class=\"tex2jax_process\">$R$</span>. The string <span class=\"tex2jax_process\">$s$</span> is guaranteed to have a leading<span class=\"tex2jax_process\">$1$</span>. Now, with<span class=\"tex2jax_process\">$R$</span>, solve the followingproblem: How many sets of <span class=\"tex2jax_process\">$n$</span> distinct integers are there suchthat each integer is between 0 and <span class=\"tex2jax_process\">$R-1$</span>, inclusive, and the XOR of allthose integers is equal to zero? Since this number can get verylarge, return it modulo <span class=\"tex2jax_process\">$10^{9}+7$</span>.</p><p>As a reminder, XOR is Exclusive Or. The XOR of two numbersis done bitwise. Using <span class=\"tex2jax_process\">$\\oplus$</span> for XOR:</p><span class=\"tex2jax_process\">\\[ 0\\oplus0=0 \\]</span><span class=\"tex2jax_process\">\\[ 0\\oplus 1=1\\]</span><span class=\"tex2jax_process\">\\[ 1\\oplus 0=1\\]</span><span class=\"tex2jax_process\">\\[ 1\\oplus 1=0 \\]</span><p>XOR is associative, so <span class=\"tex2jax_process\">$a\\oplus (b\\oplus c) = (a\\oplus b)\\oplusc$</span>.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input consists of exactly two lines. The first line hastwo space-separated integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 7$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 100\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of distinct integersin the sets, and <span class=\"tex2jax_process\">$k$</span> isthe number of times to repeat the string <span class=\"tex2jax_process\">$s$</span> in order to build <span class=\"tex2jax_process\">$R$</span>. The second line contains only thestring <span class=\"tex2jax_process\">$s$</span>, which willconsist of at least 1 and at most 50 characters, each of whichis either <tt class=\"ttfamily\">0</tt> or <tt class=\"ttfamily\">1</tt>. <span class=\"tex2jax_process\">$s$</span> isguaranteed to begin with a <tt class=\"ttfamily\">1</tt>.</p><h2>Output</h2><p>Output a single line with a single integer, indicating thenumber of sets of <span class=\"tex2jax_process\">$n$</span>distinct integers that can be formed, where each integer isbetween 0 and <span class=\"tex2jax_process\">$R-1$</span>inclusive, and the XOR of the <span class=\"tex2jax_process\">$n$</span> integers in each set is 0. Outputthis number modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each input consists of exactly two lines. The first line hastwo space-separated integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 7$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 100\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of distinct integersin the sets, and <span class=\"tex2jax_process\">$k$</span> isthe number of times to repeat the string <span class=\"tex2jax_process\">$s$</span> in order to build <span class=\"tex2jax_process\">$R$</span>. The second line contains only thestring <span class=\"tex2jax_process\">$s$</span>, which willconsist of at least 1 and at most 50 characters, each of whichis either <tt class=\"ttfamily\">0</tt> or <tt class=\"ttfamily\">1</tt>. <span class=\"tex2jax_process\">$s$</span> isguaranteed to begin with a <tt class=\"ttfamily\">1</tt>.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each input consists of exactly two lines. The first line has two space-separated integers n (3\\le n \\le 7) and k ($1 \\le k \\le 100\\, 000), where n$ is the number of distinct integers in the sets, and k is the number of times to repeat the string s in order to build R. The second line contains only the string s, which will consist of at least 1 and at most 50 characters, each of which is either 0 or 1. s is guaranteed to begin with a 1."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with a single integer, indicating thenumber of sets of <span class=\"tex2jax_process\">$n$</span>distinct integers that can be formed, where each integer isbetween 0 and <span class=\"tex2jax_process\">$R-1$</span>inclusive, and the XOR of the <span class=\"tex2jax_process\">$n$</span> integers in each set is 0. Outputthis number modulo <span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Output a single line with a single integer, indicating the number of sets of n distinct integers that can be formed, where each integer is between 0 and R-1 inclusive, and the XOR of the n integers in each set is 0. Output this number modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1\n100",
+      "output": "1"
+    },
+    {
+      "input": "4 3\n10",
+      "output": "1978"
+    },
+    {
+      "input": "5 100\n1",
+      "output": "598192244"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "701",
+    "fullSolves": "50",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "63"
+    ]
+  }
+}

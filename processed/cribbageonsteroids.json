@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/cribbageonsteroids",
+  "ProblemTitle": "Cribbage On Steroids",
+  "ProblemSlug": "cribbageonsteroids",
+  "ProblemDescription": "Cribbage is a two-person card game where players score points for various combinations of cards. A standard 52-card deck is used where cards have one of 4 suits (not important in this problem) and one of 13 ranks. The card ranks, from lowest to highest, are Ace (A), 2, 3, 4, 5, 6, 7, 8, 9, 10 (T), Jack (J), Queen (Q), King (K). In normal cribbage, players make combinations from a hand consisting of five cards (four in their hand and one common card). The possible combinations and their point values are the following: 15’s : any combination of card ranks that total exactly 15 scores 2 points. The values of Kings, Queens and Jacks are 10, the value of Aces is 1 and all other card values are the same as their rank. pairs : any two cards with the same rank scores 2 points. Note that three cards with the same rank will score 6 points since it contains three separate pairs; four cards with the same rank scores 12 points; five cards with the same rank\\ldots but we’re getting ahead of ourselves. runs : for each disjoint run of length three or more, each set of cards that generates the longest run scores 1 point per card. So for example, the cards 2,2,3,4,5,8,9, T, J, Q will score 8 points for two four-card sequences (there are 2 ways to make 2,3,4,5) and 5 points for a five-card sequence (there is one way to make 8,9, T, J, Q). The total score across each of these three categories is the hand’s score. For example, a five-card hand consisting of 4,5,5,5,6 will score 23 points: 8 points for 15’s (three 4-5-6 combinations and one 5-5-5), 6 points for pairs (three pairs of 5’s) and 9 points for runs (three 4-5-6 runs). The five-card hand T,T,J,Q,Q scores 16: 4 points for pairs (T’s and Q’s) and 12 points for runs (four different runs of T-J-Q). There are other ways to score as well but the three rules above will suffice for this problem. Now as we said, in normal cribbage you look for combinations in five-card hands. But we’re far from normal. Your task is to determine the value of an n-card hand when n can be significantly larger than 5. Input Input starts with a integer n ($5 <= n <= 100$) indicating the number of cards in the hand. Following this are n characters taken from the set {A,2,3,4,5,6,7,8,9,T,J,Q,K} indicating the ranks of the n cards. These characters will be on one or more lines with one space between any two characters on the same line. The card ranks will not necessarily be in sorted order. Note that unlike a standard deck of cards, there may be more than four cards of any rank. Output Output the total score achieved by the n-card hand.",
+  "ProblemDescriptionHtml": "<p>Cribbage is a two-person card game where players scorepoints for various combinations of cards. A standard<span class=\"tex2jax_process\">$52$</span>-card deck is usedwhere cards have one of <span class=\"tex2jax_process\">$4$</span> suits (not important in thisproblem) and one of <span class=\"tex2jax_process\">$13$</span>ranks. The card ranks, from lowest to highest, are Ace (A),<span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$7$</span>, <span class=\"tex2jax_process\">$8$</span>, <span class=\"tex2jax_process\">$9$</span>, <span class=\"tex2jax_process\">$10$</span> (T), Jack (J), Queen (Q), King(K). In normal cribbage, players make combinations from a handconsisting of five cards (four in their hand and one commoncard). The possible combinations and their point values are thefollowing:</p><dl class=\"description\"><dt>15’s</dt><dd><p>: any combination of card ranks that total exactly<span class=\"tex2jax_process\">$15$</span> scores<span class=\"tex2jax_process\">$2$</span> points. The valuesof Kings, Queens and Jacks are <span class=\"tex2jax_process\">$10$</span>, the value of Aces is<span class=\"tex2jax_process\">$1$</span> and all other cardvalues are the same as their rank.</p></dd><dt>pairs</dt><dd><p>: any two cards with the same rank scores <span class=\"tex2jax_process\">$2$</span> points. Note that three cardswith the same rank will score <span class=\"tex2jax_process\">$6$</span> points since it contains threeseparate pairs; four cards with the same rank scores<span class=\"tex2jax_process\">$12$</span> points; fivecards with the same rank<span class=\"tex2jax_process\">$\\ldots $</span> but we’re getting aheadof ourselves.</p></dd><dt>runs</dt><dd><p>: for each disjoint run of length three or more, eachset of cards that generates the longest run scores<span class=\"tex2jax_process\">$1$</span> point per card. Sofor example, the cards <span class=\"tex2jax_process\">$2,2,3,4,5,8,9$</span>, T, J, Q willscore <span class=\"tex2jax_process\">$8$</span> points fortwo four-card sequences (there are <span class=\"tex2jax_process\">$2$</span> ways to make <span class=\"tex2jax_process\">$2,3,4,5$</span>) and <span class=\"tex2jax_process\">$5$</span> points for a five-cardsequence (there is one way to make <span class=\"tex2jax_process\">$8,9$</span>, T, J, Q).</p></dd></dl><p>The total score across each of these three categories is thehand’s score.</p><p>For example, a five-card hand consisting of <span class=\"tex2jax_process\">$4,5,5,5,6$</span> will score <span class=\"tex2jax_process\">$23$</span> points: <span class=\"tex2jax_process\">$8$</span> points for <span class=\"tex2jax_process\">$15$</span>’s (three <span class=\"tex2jax_process\">$4$</span>-<span class=\"tex2jax_process\">$5$</span>-<span class=\"tex2jax_process\">$6$</span> combinations and one <span class=\"tex2jax_process\">$5$</span>-<span class=\"tex2jax_process\">$5$</span>-<span class=\"tex2jax_process\">$5$</span>), <span class=\"tex2jax_process\">$6$</span> points for pairs (three pairs of<span class=\"tex2jax_process\">$5$</span>’s) and <span class=\"tex2jax_process\">$9$</span> points for runs (three<span class=\"tex2jax_process\">$4$</span>-<span class=\"tex2jax_process\">$5$</span>-<span class=\"tex2jax_process\">$6$</span> runs). The five-card handT,T,J,Q,Q scores <span class=\"tex2jax_process\">$16$</span>:<span class=\"tex2jax_process\">$4$</span> points for pairs (T’sand Q’s) and <span class=\"tex2jax_process\">$12$</span> pointsfor runs (four different runs of T-J-Q). There are other waysto score as well but the three rules above will suffice forthis problem.</p><p>Now as we said, in normal cribbage you look for combinationsin five-card hands. But we’re far from normal. Your task is todetermine the value of an <span class=\"tex2jax_process\">$n$</span>-card hand when <span class=\"tex2jax_process\">$n$</span> can be significantly larger than<span class=\"tex2jax_process\">$5$</span>.</p><h2>Input</h2><p>Input starts with a integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$5\\leq n \\leq 100$</span>) indicating the number of cards in thehand. Following this are <span class=\"tex2jax_process\">$n$</span> characters taken from the set<tt class=\"tt\">{A,2,3,4,5,6,7,8,9,T,J,Q,K}</tt> indicating theranks of the <span class=\"tex2jax_process\">$n$</span> cards.These characters will be on one or more lines with one spacebetween any two characters on the same line. The card rankswill not necessarily be in sorted order. Note that unlike astandard deck of cards, there may be more than four cards ofany rank.</p><h2>Output</h2><p>Output the total score achieved by the <span class=\"tex2jax_process\">$n$</span>-card hand.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$5\\leq n \\leq 100$</span>) indicating the number of cards in thehand. Following this are <span class=\"tex2jax_process\">$n$</span> characters taken from the set<tt class=\"tt\">{A,2,3,4,5,6,7,8,9,T,J,Q,K}</tt> indicating theranks of the <span class=\"tex2jax_process\">$n$</span> cards.These characters will be on one or more lines with one spacebetween any two characters on the same line. The card rankswill not necessarily be in sorted order. Note that unlike astandard deck of cards, there may be more than four cards ofany rank.</p>",
+    "text": "Input starts with a integer n ($5 <= n <= 100$) indicating the number of cards in the hand. Following this are n characters taken from the set {A,2,3,4,5,6,7,8,9,T,J,Q,K} indicating the ranks of the n cards. These characters will be on one or more lines with one space between any two characters on the same line. The card ranks will not necessarily be in sorted order. Note that unlike a standard deck of cards, there may be more than four cards of any rank."
+  },
+  "OutputSection": {
+    "html": "<p>Output the total score achieved by the <span class=\"tex2jax_process\">$n$</span>-card hand.</p>",
+    "text": "Output the total score achieved by the n-card hand."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n4 5 6 5 5",
+      "output": "23"
+    },
+    {
+      "input": "13\nA 2 3 4 5\n6 7 8 9 T\nJ Q K",
+      "output": "71"
+    },
+    {
+      "input": "10\n2 2 3 4 5 8 9 T J Q",
+      "output": "45"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2022 ICPC North America Regional Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "496",
+    "fullSolves": "116",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

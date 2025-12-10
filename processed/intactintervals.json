@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/intactintervals",
+  "ProblemTitle": "Intact Intervals",
+  "ProblemSlug": "intactintervals",
+  "ProblemDescription": "Gustav is an astronaut on the Nordic Celestial Planetary Craft (NCPC), a large space station in orbit around Mars. Today, one of Gustav’s tasks is to look over the satefy routines on board. The space station consists of n modules arranged in a circle, so that module i is connected to module i+1 for i = 1 \\ldots n-1, and module n is connected to module 1. Each module i has a non-negative integer type $a_ i$, representing the kind of equipment that can be found there. Different modules can have the same type. In case of emergency, the equipment must be rearranged so that each module i instead gets type b_ i, for some list b_1, b_2, *s , b_ n. Here, the list b is a rearrangement of the list a. Gustav has noticed that if some module connections are severed, causing the space station to split into separate parts, it may become impossible to perform this rearrangement of the equipment. He decides to estimate how likely it is that the safety routines can be followed, by calculating in how many ways the space station can be separated into two or more parts such that it is still possible to rearrange the equipment according to the emergency procedures. In other words, your task is to count in how many ways the circular list a can be partitioned into at least two non-empty contiguous intervals, in such a way that the circular list b can be obtained by rearranging elements within each interval. Since this number can be quite big, you should find its remainder modulo 10^9+7. For example, consider Sample Input 1 below. Here the list a could be split into [1 | 2 2 3 | 4], indicating that the connection between modules 1 and 2, and the connection between modules 4 and 5, are severed. Note that the connection between module 5 and 1 remains in this split. The second possible way in which a could be split is $[1 2 | 2 | 3 4]$. In Sample Input 2 below, the only possible way to split the list a into at least two non-empty parts is to separate the two modules. But then it is impossible to rearrange the parts to create the list b. Hence, the answer is 0. Input The first line of input contains a single integer n (2 <= n <= 10^6), the number of modules. The second line contains the n integers a_1, \\ldots a_ n (0 <= a_ i <= 10^9). The third and final line contains the n integers b_1, \\ldots , b_ n (0 <= b_ i <= 10^9). The list b is guaranteed to be a rearrangement of the list a. Output Print one integer, the number of safe separations modulo 10^9+7.",
+  "ProblemDescriptionHtml": "<p>Gustav is an astronaut on the Nordic Celestial PlanetaryCraft (NCPC), a large space station in orbit around Mars.Today, one of Gustav’s tasks is to look over the satefyroutines on board.</p><p>The space station consists of <span class=\"tex2jax_process\">$n$</span> modules arranged in a circle, sothat module <span class=\"tex2jax_process\">$i$</span> isconnected to module <span class=\"tex2jax_process\">$i+1$</span>for <span class=\"tex2jax_process\">$i = 1 \\ldots n-1$</span>,and module <span class=\"tex2jax_process\">$n$</span> isconnected to module <span class=\"tex2jax_process\">$1$</span>.Each module <span class=\"tex2jax_process\">$i$</span> has anon-negative integer type <span class=\"tex2jax_process\">$a_i$</span>, representing the kind of equipment that can be foundthere. Different modules can have the same type. In case ofemergency, the equipment must be rearranged so that each module<span class=\"tex2jax_process\">$i$</span> instead gets type<span class=\"tex2jax_process\">$b_ i$</span>, for some list<span class=\"tex2jax_process\">$b_1, b_2, \\cdots , b_ n$</span>.Here, the list <span class=\"tex2jax_process\">$b$</span> is arearrangement of the list <span class=\"tex2jax_process\">$a$</span>.</p><p>Gustav has noticed that if some module connections aresevered, causing the space station to split into separateparts, it may become impossible to perform this rearrangementof the equipment. He decides to estimate how likely it is thatthe safety routines can be followed, by calculating in how manyways the space station can be separated into two or more partssuch that it is still possible to rearrange the equipmentaccording to the emergency procedures.</p><p>In other words, your task is to count in how many ways thecircular list <span class=\"tex2jax_process\">$a$</span> can bepartitioned into <i class=\"itshape\">at least two</i> non-emptycontiguous intervals, in such a way that the circular list<span class=\"tex2jax_process\">$b$</span> can be obtained byrearranging elements within each interval. Since this numbercan be quite big, you should find its remainder modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p><p>For example, consider Sample Input 1 below. Here the list<span class=\"tex2jax_process\">$a$</span> could be split into<span class=\"tex2jax_process\">$[1 | 2 2 3 | 4]$</span>,indicating that the connection between modules <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2$</span>, and the connection betweenmodules <span class=\"tex2jax_process\">$4$</span> and<span class=\"tex2jax_process\">$5$</span>, are severed. Notethat the connection between module <span class=\"tex2jax_process\">$5$</span> and <span class=\"tex2jax_process\">$1$</span> remains in this split. The secondpossible way in which <span class=\"tex2jax_process\">$a$</span>could be split is <span class=\"tex2jax_process\">$[1 2 | 2 | 34]$</span>.</p><p>In Sample Input 2 below, the only possible way to split thelist <span class=\"tex2jax_process\">$a$</span> into at least twonon-empty parts is to separate the two modules. But then it isimpossible to rearrange the parts to create the list<span class=\"tex2jax_process\">$b$</span>. Hence, the answer is<span class=\"tex2jax_process\">$0$</span>.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^6$</span>), the number ofmodules. The second line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots a_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 10^9$</span>). The thirdand final line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, \\ldots , b_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 10^9$</span>).</p><p>The list <span class=\"tex2jax_process\">$b$</span> isguaranteed to be a rearrangement of the list <span class=\"tex2jax_process\">$a$</span>.</p><h2>Output</h2><p>Print one integer, the number of safe separations modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^6$</span>), the number ofmodules. The second line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots a_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 10^9$</span>). The thirdand final line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1, \\ldots , b_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 10^9$</span>).</p><p>The list <span class=\"tex2jax_process\">$b$</span> isguaranteed to be a rearrangement of the list <span class=\"tex2jax_process\">$a$</span>.</p>",
+    "text": "The first line of input contains a single integer n (2 <= n <= 10^6), the number of modules. The second line contains the n integers a_1, \\ldots a_ n (0 <= a_ i <= 10^9). The third and final line contains the n integers b_1, \\ldots , b_ n (0 <= b_ i <= 10^9). The list b is guaranteed to be a rearrangement of the list a."
+  },
+  "OutputSection": {
+    "html": "<p>Print one integer, the number of safe separations modulo<span class=\"tex2jax_process\">$10^9+7$</span>.</p>",
+    "text": "Print one integer, the number of safe separations modulo 10^9+7."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 2 2 3 4\n4 3 2 2 1",
+      "output": "2"
+    },
+    {
+      "input": "2\n1 2\n2 1",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.32",
+    "shortest": "526",
+    "fullSolves": "90",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

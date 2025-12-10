@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/plot",
+  "ProblemTitle": "Plotting Polynomials",
+  "ProblemSlug": "plot",
+  "ProblemDescription": "Graphical calculators have become popular among high school students. They allow functions to be plotted on screen with minimal efforts by the students. These calculators generally do not possess very fast processors. In this problem, you are asked to implement a method to speed up the plotting of a polynomial. Given a polynomial $p(x) = a_ n x^ n + ... + a_1 x + a_0 of degree n$, we wish to plot this polynomial at the m integer points x = 0, 1, \\ldots , m-1. A straightforward evaluation at these points requires mn multiplications and mn additions. One way to speed up the computation is to make use of results computed previously. For example, if p(x) = a_1 x + a_0 and p(i) has already been computed, then p(i+1) = p(i) + a_1. Thus, each successive value of p(x) can be computed with one addition each. In general, we can compute p(i+1) from p(i) with n additions, after the appropriate initialization has been done. If we initialize the constants C_0, C_1, \\ldots , C_ n appropriately, one can compute p(i) using the following pseudocode: p(0) = C_0; t_1 = C_1; ... t_n = C_n; for i from 1 to m-1 do p(i) = p(i-1) + t_1; t_1 = t_1 + t_2; t_2 = t_2 + t_3; : : t_(n-1) = t_(n-1) + t_n; end For example, if $p(x) = a_1 x + a_0, we can initialize C_0 = a_0 and C_1 = a_1$. Your task is to compute the constants C_0, C_1, \\ldots , C_ n for the above pseudocode to give the correct values for p(i) at i = 0, \\ldots , m-1. Input The input consists of one case specified on a single line. The first integer is n, where 1 <= n <= 6. This is followed by n+1 integer coefficients $a_ n, \\ldots , a_1, a_0. You may assume that |a_ i| <= 50 for all i, and a_ n != 0$. Output Print the integers C_0, C_1, …, C_ n, separated by spaces.",
+  "ProblemDescriptionHtml": "<p>Graphical calculators have become popular among high schoolstudents. They allow functions to be plotted on screen withminimal efforts by the students. These calculators generally donot possess very fast processors. In this problem, you areasked to implement a method to speed up the plotting of apolynomial.</p><p>Given a polynomial <span class=\"tex2jax_process\">$p(x) = a_n x^ n + ... + a_1 x + a_0$</span> of degree <span class=\"tex2jax_process\">$n$</span>, we wish to plot this polynomialat the <span class=\"tex2jax_process\">$m$</span> integer points<span class=\"tex2jax_process\">$x = 0, 1, \\ldots , m-1$</span>.A straightforward evaluation at these points requires<span class=\"tex2jax_process\">$mn$</span> multiplications and<span class=\"tex2jax_process\">$mn$</span> additions.</p><p>One way to speed up the computation is to make use ofresults computed previously. For example, if <span class=\"tex2jax_process\">$p(x) = a_1 x + a_0$</span> and <span class=\"tex2jax_process\">$p(i)$</span> has already been computed, then<span class=\"tex2jax_process\">$p(i+1) = p(i) + a_1$</span>.Thus, each successive value of <span class=\"tex2jax_process\">$p(x)$</span> can be computed with oneaddition each.</p><p>In general, we can compute <span class=\"tex2jax_process\">$p(i+1)$</span> from <span class=\"tex2jax_process\">$p(i)$</span> with <span class=\"tex2jax_process\">$n$</span> additions, after the appropriateinitialization has been done. If we initialize the constants<span class=\"tex2jax_process\">$C_0$</span>, <span class=\"tex2jax_process\">$C_1$</span>, <span class=\"tex2jax_process\">$\\ldots $</span>, <span class=\"tex2jax_process\">$C_ n$</span> appropriately, one can compute<span class=\"tex2jax_process\">$p(i)$</span> using the followingpseudocode:</p><pre>  p(0) = C_0; t_1 = C_1; ... t_n = C_n;for i from 1 to m-1 dop(i)    = p(i-1)  + t_1;t_1     = t_1     + t_2;t_2     = t_2     + t_3;::t_(n-1) = t_(n-1) + t_n;end</pre><p>For example, if <span class=\"tex2jax_process\">$p(x) = a_1 x+ a_0$</span>, we can initialize <span class=\"tex2jax_process\">$C_0 = a_0$</span> and <span class=\"tex2jax_process\">$C_1 = a_1$</span>.</p><p>Your task is to compute the constants <span class=\"tex2jax_process\">$C_0, C_1, \\ldots , C_ n$</span> for theabove pseudocode to give the correct values for <span class=\"tex2jax_process\">$p(i)$</span> at <span class=\"tex2jax_process\">$i = 0, \\ldots , m-1$</span>.</p><h2>Input</h2><p>The input consists of one case specified on a single line.The first integer is <span class=\"tex2jax_process\">$n$</span>,where <span class=\"tex2jax_process\">$1 \\leq n \\leq 6$</span>.This is followed by <span class=\"tex2jax_process\">$n+1$</span>integer coefficients <span class=\"tex2jax_process\">$a_ n,\\ldots , a_1, a_0$</span>. You may assume that <span class=\"tex2jax_process\">$|a_ i| \\leq 50$</span> for all <span class=\"tex2jax_process\">$i$</span>, and <span class=\"tex2jax_process\">$a_ n \\neq 0$</span>.</p><h2>Output</h2><p>Print the integers <span class=\"tex2jax_process\">$C_0$</span>, <span class=\"tex2jax_process\">$C_1$</span>, …, <span class=\"tex2jax_process\">$C_ n$</span>, separated by spaces.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one case specified on a single line.The first integer is <span class=\"tex2jax_process\">$n$</span>,where <span class=\"tex2jax_process\">$1 \\leq n \\leq 6$</span>.This is followed by <span class=\"tex2jax_process\">$n+1$</span>integer coefficients <span class=\"tex2jax_process\">$a_ n,\\ldots , a_1, a_0$</span>. You may assume that <span class=\"tex2jax_process\">$|a_ i| \\leq 50$</span> for all <span class=\"tex2jax_process\">$i$</span>, and <span class=\"tex2jax_process\">$a_ n \\neq 0$</span>.</p>",
+    "text": "The input consists of one case specified on a single line. The first integer is n, where 1 <= n <= 6. This is followed by n+1 integer coefficients $a_ n, \\ldots , a_1, a_0. You may assume that |a_ i| <= 50 for all i, and a_ n != 0$."
+  },
+  "OutputSection": {
+    "html": "<p>Print the integers <span class=\"tex2jax_process\">$C_0$</span>, <span class=\"tex2jax_process\">$C_1$</span>, …, <span class=\"tex2jax_process\">$C_ n$</span>, separated by spaces.</p>",
+    "text": "Print the integers C_0, C_1, …, C_ n, separated by spaces."
+  },
+  "SampleIO": [
+    {
+      "input": "1 5 2",
+      "output": "2 5"
+    },
+    {
+      "input": "2 2 -4 5",
+      "output": "5 -2 4"
+    },
+    {
+      "input": "6 1 -20 4 30 0 -1 2",
+      "output": "2 14 -302 -2136 -3144 -600 720"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "2013 ACM-ICPC North American Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "193",
+    "fullSolves": "381",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

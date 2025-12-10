@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/boom",
+  "ProblemTitle": "Boom!",
+  "ProblemSlug": "boom",
+  "ProblemDescription": "Photo by whatleydude on flickr. Luntas Pangkraschek wants to clear some old tree stumps from his backyard and attacks the problem like any other; with explosives. Blowing things up usually requires careful planning, something Luntas is not especially good at. He has randomly thrown a number of bombs on his backyard, which can be seen as a grid of width and height N. Now he only has one bomb left, which he intends to use to start the explosion and the resulting chain reactions. A bomb explodes in a cross along the axes of the grid, with a blast radius of R. If a bomb comes in the way of an explosion, that bomb will explode as well. Explosions can not pass through the many rocks in Luntas backyard though. If an explosion reaches a tree stump, it will blow the stump up and continue through the stump. A blast radius of R means that the blast will affect all the squares with distance at most R, which have either the same x-coordinate or the same y-coordinate as the bomb itself. Figure 1: Illustration of the first sample and bomb patterns. The circled bomb is one of the possible solutions. The square (2, 4) will not blow up the stumps despite having line of sight to both stumps; the distance to the stump at (2, 0) is greater than the blast radius. He now needs your help to find out at how many locations he can place his last bomb, such that if it explodes, all the stumps on the field will blow up. He may only place the last bomb on an empty square. Input The first line consists of two integers: the backyard size 1 \\le N \\le 1\\, 000 and the blast radius $1 \\le R \\le 20. Then follow N lines with N$ characters each, describing the backyard as an $N * N$ grid. Each character is one of: . – an empty square. # – an obstacle. * – a bomb. S – a tree stump. Output Output should consist of a single integer; the number of locations Luntas can place the last bomb on to blow all the stumps up.",
+  "ProblemDescriptionHtml": "<div style=\"width:14.00%\" class=\"illustration\"><img src=\"/problems/boom/file/statement/en/img-0001.jpg\" alt=\"/problems/boom/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"http://www.flickr.com/photos/whatleydude/5720272286/sizes/s/in/photostream\">whatleydude</a> on flickr.</div></div>Luntas Pangkraschek wants to clear some old tree stumpsfrom his backyard and attacks the problem like any other; withexplosives.<p>Blowing things up usually requires careful planning,something Luntas is not especially good at. He has randomlythrown a number of bombs on his backyard, which can be seen asa grid of width and height <span class=\"tex2jax_process\">$N$</span>. Now he only has one bomb left,which he intends to use to start the explosion and theresulting chain reactions.</p><p>A bomb explodes in a cross along the axes of the grid, witha blast radius of <span class=\"tex2jax_process\">$R$</span>. Ifa bomb comes in the way of an explosion, that bomb will explodeas well. Explosions can not pass through the many rocks inLuntas backyard though. If an explosion reaches a tree stump,it will blow the stump up and continue through the stump. Ablast radius of <span class=\"tex2jax_process\">$R$</span> meansthat the blast will affect all the squares with distance atmost <span class=\"tex2jax_process\">$R$</span>, which haveeither the same <span class=\"tex2jax_process\">$x$</span>-coordinate or the same<span class=\"tex2jax_process\">$y$</span>-coordinate as the bombitself.</p><div id=\"a0000000198\" class=\"figure\"><center><img src=\"/problems/boom/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{sample}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the first sample andbomb patterns. The circled bomb is one of the possiblesolutions. The square (2, 4) will not blow up the stumpsdespite having line of sight to both stumps; the distanceto the stump at (2, 0) is greater than the blast radius.</div></center></div><p>He now needs your help to find out at how many locations hecan place his last bomb, such that if it explodes, all thestumps on the field will blow up. He may only place the lastbomb on an empty square.</p><h2>Input</h2><p>The first line consists of two integers: the backyard size<span class=\"tex2jax_process\">$1 \\le N \\le 1\\, 000$</span> andthe blast radius <span class=\"tex2jax_process\">$1 \\le R \\le20$</span>. Then follow <span class=\"tex2jax_process\">$N$</span> lines with <span class=\"tex2jax_process\">$N$</span> characters each, describing thebackyard as an <span class=\"tex2jax_process\">$N \\timesN$</span> grid. Each character is one of:</p><p><tt class=\"ttfamily\">.</tt> – an empty square.</p><p><tt class=\"ttfamily\">#</tt> – an obstacle.</p><p><tt class=\"ttfamily\">*</tt> – a bomb.</p><p><tt class=\"ttfamily\">S</tt> – a tree stump.</p><h2>Output</h2><p>Output should consist of a single integer; the number oflocations Luntas can place the last bomb on to blow all thestumps up.</p>",
+  "InputSection": {
+    "html": "<p>The first line consists of two integers: the backyard size<span class=\"tex2jax_process\">$1 \\le N \\le 1\\, 000$</span> andthe blast radius <span class=\"tex2jax_process\">$1 \\le R \\le20$</span>. Then follow <span class=\"tex2jax_process\">$N$</span> lines with <span class=\"tex2jax_process\">$N$</span> characters each, describing thebackyard as an <span class=\"tex2jax_process\">$N \\timesN$</span> grid. Each character is one of:</p><p><tt class=\"ttfamily\">.</tt> – an empty square.</p><p><tt class=\"ttfamily\">#</tt> – an obstacle.</p><p><tt class=\"ttfamily\">*</tt> – a bomb.</p><p><tt class=\"ttfamily\">S</tt> – a tree stump.</p>",
+    "text": "The first line consists of two integers: the backyard size 1 \\le N \\le 1\\, 000 and the blast radius $1 \\le R \\le 20. Then follow N lines with N$ characters each, describing the backyard as an $N * N$ grid. Each character is one of: . – an empty square. # – an obstacle. * – a bomb. S – a tree stump."
+  },
+  "OutputSection": {
+    "html": "<p>Output should consist of a single integer; the number oflocations Luntas can place the last bomb on to blow all thestumps up.</p>",
+    "text": "Output should consist of a single integer; the number of locations Luntas can place the last bomb on to blow all the stumps up."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n.*S#.\n.....\n....#\n.*...\n.S...",
+      "output": "7"
+    },
+    {
+      "input": "5 2\n..S..\n..#..\nS#.#S\n..#..\n..S..",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo",
+      "Mårten Wiman"
+    ],
+    "source": "KTH Training",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "2282",
+    "fullSolves": "32",
+    "ratio": "39%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

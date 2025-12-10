@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/rings2",
+  "ProblemTitle": "Rings",
+  "ProblemSlug": "rings2",
+  "ProblemDescription": "Dee Siduous is a botanist who specializes in trees. A lot of her research has to do with the formation of tree rings, and what they say about the growing conditions over the tree’s lifetime. She has a certain theory and wants to run some simulations to see if it holds up to the evidence gathered in the field. One thing that needs to be done is to determine the expected number of rings given the outline of a tree. Dee has decided to model a cross section of a tree on a two dimenional grid, with the interior of the tree represented by a closed polygon of grid squares. Given this set of squares, she assigns rings from the outer parts of the tree to the inner as follows: calling the non-tree grid squares “ring 0”, each ring n is made up of all those grid squares that have at least one ring (n-1) square as a neighbor (where neighboring squares are those that share an edge). An example of this is shown in the figure below. Figure D.1 Most of Dee’s models have been drawn on graph paper, and she has come to you to write a program to do this automatically for her. This way she’ll use less paper and save some \\ldots well, you know. Input The input will start with a line containing two positive integers n m specifying the number of rows and columns in the tree grid, where n, m <= 100. After this will be n rows containing m characters each. These characters will be either ‘T’ indicating a tree grid square, or ‘.’. Output Output a grid with the ring numbers. If the number of rings is less than 10, use two characters for each grid square; otherwise use three characters for each grid square. Right justify all ring numbers in the grid squares, and use ‘.’ to fill in the remaining characters. If a row or column does not contain a ring number it should still be output, filled entirely with ‘.’s.",
+  "ProblemDescriptionHtml": "<p>Dee Siduous is a botanist who specializes in trees. A lot ofher research has to do with the formation of tree rings, andwhat they say about the growing conditions over the tree’slifetime. She has a certain theory and wants to run somesimulations to see if it holds up to the evidence gathered inthe field.</p><p>One thing that needs to be done is to determine the expectednumber of rings given the outline of a tree. Dee has decided tomodel a cross section of a tree on a two dimenional grid, withthe interior of the tree represented by a closed polygon ofgrid squares. Given this set of squares, she assigns rings fromthe outer parts of the tree to the inner as follows: callingthe non-tree grid squares “ring <span class=\"tex2jax_process\">$0$</span>”, each ring <span class=\"tex2jax_process\">$n$</span> is made up of all those gridsquares that have at least one ring <span class=\"tex2jax_process\">$(n-1)$</span> square as a neighbor (whereneighboring squares are those that share an edge).</p><p>An example of this is shown in the figure below.</p><center><img src=\"/problems/rings2/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.60\\textwidth ]{ring}\" style=\"width:60.00%\"><br>Figure D.1</center><p>Most of Dee’s models have been drawn on graph paper, and shehas come to you to write a program to do this automatically forher. This way she’ll use less paper and save some <span class=\"tex2jax_process\">$\\ldots $</span> well, you know.</p><h2>Input</h2><p>The input will start with a line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> specifying the number of rows andcolumns in the tree grid, where <span class=\"tex2jax_process\">$n, m \\leq 100$</span>. After this will be<span class=\"tex2jax_process\">$n$</span> rows containing<span class=\"tex2jax_process\">$m$</span> characters each. Thesecharacters will be either ‘T’ indicating a tree grid square, or‘.’.<br></p><h2>Output</h2><p>Output a grid with the ring numbers. If the number of ringsis less than 10, use two characters for each grid square;otherwise use three characters for each grid square. Rightjustify all ring numbers in the grid squares, and use ‘.’ tofill in the remaining characters.</p><p>If a row or column does not contain a ring number it shouldstill be output, filled entirely with ‘.’s.</p>",
+  "InputSection": {
+    "html": "<p>The input will start with a line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> specifying the number of rows andcolumns in the tree grid, where <span class=\"tex2jax_process\">$n, m \\leq 100$</span>. After this will be<span class=\"tex2jax_process\">$n$</span> rows containing<span class=\"tex2jax_process\">$m$</span> characters each. Thesecharacters will be either ‘T’ indicating a tree grid square, or‘.’.<br></p>",
+    "text": "The input will start with a line containing two positive integers n m specifying the number of rows and columns in the tree grid, where n, m <= 100. After this will be n rows containing m characters each. These characters will be either ‘T’ indicating a tree grid square, or ‘.’."
+  },
+  "OutputSection": {
+    "html": "<p>Output a grid with the ring numbers. If the number of ringsis less than 10, use two characters for each grid square;otherwise use three characters for each grid square. Rightjustify all ring numbers in the grid squares, and use ‘.’ tofill in the remaining characters.</p><p>If a row or column does not contain a ring number it shouldstill be output, filled entirely with ‘.’s.</p>",
+    "text": "Output a grid with the ring numbers. If the number of rings is less than 10, use two characters for each grid square; otherwise use three characters for each grid square. Right justify all ring numbers in the grid squares, and use ‘.’ to fill in the remaining characters. If a row or column does not contain a ring number it should still be output, filled entirely with ‘.’s."
+  },
+  "SampleIO": [
+    {
+      "input": "6 6\n.TT...\nTTTT..\nTTTTT.\nTTTTT.\nTTTTTT\n..T...",
+      "output": "...1.1......\n.1.2.2.1....\n.1.2.3.2.1..\n.1.2.3.2.1..\n.1.1.2.1.1.1\n.....1......"
+    },
+    {
+      "input": "3 4\nTT..\nTT..\n....",
+      "output": ".1.1....\n.1.1....\n........"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2015 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "460",
+    "fullSolves": "948",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

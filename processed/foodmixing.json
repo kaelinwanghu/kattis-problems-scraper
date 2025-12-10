@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/foodmixing",
+  "ProblemTitle": "Food Mixing",
+  "ProblemSlug": "foodmixing",
+  "ProblemDescription": "A Volbonan cooking stew. The Volbonans of the Luncheon Kingdom are cooking their famous Stupendous Stew! For the Volbonans, Stupendous Stew is simply any soup that has saltiness level x and sweetness level y. However, Bowser has stolen all of their ingredients! All they have left are existing soups: n soups of varying salt levels a_1,a_2,\\dots ,a_ n and sweetness levels $b_1,b_2,\\dots ,b_ n$. The Volbonans are attempting to salvage the situation by mixing their soups into a Stupendous Stew. The saltiness and the sweetness of a mixture of soups is given by the weighted sum of the soups used to make it. For example if a mixture consisted of 75\\% of a soup of 3 saltiness and 25\\% of a soup of 5 saltiness, it would have a saltiness of 3.5. More formally, for each soup i = 1, \\ldots , n, let p_ i (0 <= p_ i <= 1) denote the proportion of soup i used in a mixture. Then, the saltiness of the mixture is given by $\\sum _{i=1}^ n p_ ia_ i and the sweetness is \\sum _{i=1}^ n p_ ib_ i$. The sum of all p_ i must be 1. Tell the Volbonans if they can make Stupendous Stew. If they can, tell them how to make it. Input The first line of input is an integer 1 <= n <= 100\\, 000, representing the number of existing soups. The following line contains n integers a_1,a_2,\\ldots ,a_ n ($0<= a_ i<= 1\\, 000), the saltiness levels of the n$ soups. The following line contains n integers b_1,b_2,\\ldots ,b_ n (0<= b_ i<= 1\\, 000), the sweetness levels of the n soups. The last line contains integers x and y (0<= x,y <= 1\\, 000), the target saltiness and sweetness levels. Output If it is possible to make the Stupendous Stew, on the first line print “Yes” followed by a second line with proportions of each soup used in the mixture p_1, p_2, \\dots , p_ n. Otherwise, print “No”. If it is possible to make the Stupendous Stew, your answer will be accepted if both the sweetness of your mixture and the saltiness do not exceed an absolute or relative error of 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/foodmixing/file/statement/en/img-0001.jpg\" alt=\"/problems/foodmixing/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A Volbonan cooking stew.</div></div><p>The Volbonans of the Luncheon Kingdom are cooking theirfamous Stupendous Stew! For the Volbonans, Stupendous Stew issimply any soup that has saltiness level <span class=\"tex2jax_process\">$x$</span> and sweetness level <span class=\"tex2jax_process\">$y$</span>.</p><p>However, Bowser has stolen all of their ingredients! Allthey have left are existing soups: <span class=\"tex2jax_process\">$n$</span> soups of varying salt levels<span class=\"tex2jax_process\">$a_1,a_2,\\dots ,a_ n$</span> andsweetness levels <span class=\"tex2jax_process\">$b_1,b_2,\\dots,b_ n$</span>. The Volbonans are attempting to salvage thesituation by mixing their soups into a Stupendous Stew.</p><p>The saltiness and the sweetness of a mixture of soups isgiven by the weighted sum of the soups used to make it. Forexample if a mixture consisted of <span class=\"tex2jax_process\">$75\\% $</span> of a soup of <span class=\"tex2jax_process\">$3$</span> saltiness and <span class=\"tex2jax_process\">$25\\% $</span> of a soup of <span class=\"tex2jax_process\">$5$</span> saltiness, it would have asaltiness of <span class=\"tex2jax_process\">$3.5$</span>.</p><p>More formally, for each soup <span class=\"tex2jax_process\">$i = 1, \\ldots , n$</span>, let <span class=\"tex2jax_process\">$p_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq p_ i \\leq 1$</span>) denote theproportion of soup <span class=\"tex2jax_process\">$i$</span>used in a mixture. Then, the saltiness of the mixture is givenby <span class=\"tex2jax_process\">$\\sum _{i=1}^ n p_ ia_i$</span> and the sweetness is <span class=\"tex2jax_process\">$\\sum _{i=1}^ n p_ ib_ i$</span>. The sum ofall <span class=\"tex2jax_process\">$p_ i$</span> must be<span class=\"tex2jax_process\">$1$</span>.</p><p>Tell the Volbonans if they can make Stupendous Stew. If theycan, tell them how to make it.</p><h2>Input</h2><p>The first line of input is an integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>,representing the number of existing soups. The following linecontains <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$a_1,a_2,\\ldots ,a_ n$</span>(<span class=\"tex2jax_process\">$0\\leq a_ i\\leq 1\\,000$</span>), the saltiness levels of the <span class=\"tex2jax_process\">$n$</span> soups. The following line contains<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1,b_2,\\ldots ,b_ n$</span> (<span class=\"tex2jax_process\">$0\\leq b_ i\\leq 1\\, 000$</span>), thesweetness levels of the <span class=\"tex2jax_process\">$n$</span> soups. The last line containsintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x,y \\leq 1\\, 000$</span>), the targetsaltiness and sweetness levels.</p><h2>Output</h2><p>If it is possible to make the Stupendous Stew, on the firstline print “Yes” followed by a second line with proportions ofeach soup used in the mixture <span class=\"tex2jax_process\">$p_1, p_2, \\dots , p_ n$</span>. Otherwise,print “No”.</p><p>If it is possible to make the Stupendous Stew, your answerwill be accepted if both the sweetness of your mixture and thesaltiness do not exceed an absolute or relative error of<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input is an integer <span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>,representing the number of existing soups. The following linecontains <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$a_1,a_2,\\ldots ,a_ n$</span>(<span class=\"tex2jax_process\">$0\\leq a_ i\\leq 1\\,000$</span>), the saltiness levels of the <span class=\"tex2jax_process\">$n$</span> soups. The following line contains<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$b_1,b_2,\\ldots ,b_ n$</span> (<span class=\"tex2jax_process\">$0\\leq b_ i\\leq 1\\, 000$</span>), thesweetness levels of the <span class=\"tex2jax_process\">$n$</span> soups. The last line containsintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x,y \\leq 1\\, 000$</span>), the targetsaltiness and sweetness levels.</p>",
+    "text": "The first line of input is an integer 1 <= n <= 100\\, 000, representing the number of existing soups. The following line contains n integers a_1,a_2,\\ldots ,a_ n ($0<= a_ i<= 1\\, 000), the saltiness levels of the n$ soups. The following line contains n integers b_1,b_2,\\ldots ,b_ n (0<= b_ i<= 1\\, 000), the sweetness levels of the n soups. The last line contains integers x and y (0<= x,y <= 1\\, 000), the target saltiness and sweetness levels."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to make the Stupendous Stew, on the firstline print “Yes” followed by a second line with proportions ofeach soup used in the mixture <span class=\"tex2jax_process\">$p_1, p_2, \\dots , p_ n$</span>. Otherwise,print “No”.</p><p>If it is possible to make the Stupendous Stew, your answerwill be accepted if both the sweetness of your mixture and thesaltiness do not exceed an absolute or relative error of<span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "If it is possible to make the Stupendous Stew, on the first line print “Yes” followed by a second line with proportions of each soup used in the mixture p_1, p_2, \\dots , p_ n. Otherwise, print “No”. If it is possible to make the Stupendous Stew, your answer will be accepted if both the sweetness of your mixture and the saltiness do not exceed an absolute or relative error of 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 2 4 5\n1 1 1 3\n3 2",
+      "output": "Yes\n0.5 0.0 0.0 0.5"
+    },
+    {
+      "input": "4\n1 2 4 5\n1 1 1 4\n3 2",
+      "output": "Yes\n0.4444444 0.0000000 0.2222222 0.3333333"
+    },
+    {
+      "input": "3\n7 8 7\n8 7 7\n8 8",
+      "output": "No"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arvin Ding"
+    ],
+    "source": "CodeSprint LA 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "2851",
+    "fullSolves": "50",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

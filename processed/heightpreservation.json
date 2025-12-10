@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/heightpreservation",
+  "ProblemTitle": "Height Preservation",
+  "ProblemSlug": "heightpreservation",
+  "ProblemDescription": "Virtual Reality (VR) is one of the new trends for applications recently. Wearing a VR headset, you will be in an immersive virtual environment for education, collaboration, entertainment, etc. To enhance user experience, ICPC establishes a VR room for users to walk and explore a virtual environment. The user can see virtual scenes through a VR headset and can feel the slope of the virtual terrain while walking in this VR room. The floor of this VR room consists of m * n cells in m rows and n columns. The real height of each cell can be adjusted so that we can simulate a virtual terrain. The cell at the intersection of the i-th row and the j-th column has the real height level S_{i,j} and corresponds to the virtual height H_{i,j} in the virtual scene. The key idea of virtual terrain simulation is to preserve only the relative order of cell heights in each row and each column: In each row i (1 <= i <= m), S_{i,j}=S_{i,k} if H_{i,j} = H_{i,k}, and $S_{i,j} > S_{i,k} if H_{i,j} > H_{i,k}$. In each column j (1 <= j <= n), S_{i,j} = S_{k,j} if H_{i,j} = H_{k,j}, and $S_{i,j} > S_{k,j} if H_{i,j} > H_{k,j}$. Given the virtual height of all cells, your task is to determine the minimum number of different real height levels. Input The first line contains two positive integer numbers: m and n, the number of rows and columns in the floor of the VR room respectively ($m * n <= 10^6$). The i-th line of the following m rows contains n positive integer numbers H_{i,j} (H_{i,j} <= 10^9, the virtual height of cells in the i-th row). Output Display an integer number that is the minimum number of real height levels of cells in the floor of the VR room.",
+  "ProblemDescriptionHtml": "<p>Virtual Reality (VR) is one of the new trends forapplications recently. Wearing a VR headset, you will be in animmersive virtual environment for education, collaboration,entertainment, etc.</p><center><img src=\"/problems/heightpreservation/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{vr.png}\" style=\"width:40.00%\"></center><p>To enhance user experience, ICPC establishes a VR room forusers to walk and explore a virtual environment. The user cansee virtual scenes through a VR headset and can feel the slopeof the virtual terrain while walking in this VR room.</p><p>The floor of this VR room consists of <span class=\"tex2jax_process\">$m \\times n$</span> cells in <span class=\"tex2jax_process\">$m$</span> rows and <span class=\"tex2jax_process\">$n$</span> columns. The real height of eachcell can be adjusted so that we can simulate a virtualterrain.</p><p>The cell at the intersection of the <span class=\"tex2jax_process\">$i$</span>-th row and the <span class=\"tex2jax_process\">$j$</span>-th column has the real heightlevel <span class=\"tex2jax_process\">$S_{i,j}$</span> andcorresponds to the virtual height <span class=\"tex2jax_process\">$H_{i,j}$</span> in the virtual scene. Thekey idea of virtual terrain simulation is to preserve only therelative order of cell heights in each row and each column:</p><ul class=\"itemize\"><li><p>In each row <span class=\"tex2jax_process\">$i$</span>(<span class=\"tex2jax_process\">$1 \\leq i \\leq m$</span>),<span class=\"tex2jax_process\">$S_{i,j}=S_{i,k}$</span> if<span class=\"tex2jax_process\">$H_{i,j} = H_{i,k}$</span>,and <span class=\"tex2jax_process\">$S_{i,j} &gt;S_{i,k}$</span> if <span class=\"tex2jax_process\">$H_{i,j}&gt; H_{i,k}$</span>.</p></li><li><p>In each column <span class=\"tex2jax_process\">$j$</span>(<span class=\"tex2jax_process\">$1 \\leq j \\leq n$</span>),<span class=\"tex2jax_process\">$S_{i,j} = S_{k,j}$</span> if<span class=\"tex2jax_process\">$H_{i,j} = H_{k,j}$</span>,and <span class=\"tex2jax_process\">$S_{i,j} &gt;S_{k,j}$</span> if <span class=\"tex2jax_process\">$H_{i,j}&gt; H_{k,j}$</span>.</p></li></ul><p>Given the virtual height of all cells, your task is todetermine the minimum number of different real heightlevels.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains two positive integer numbers:<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$n$</span>, the number of rows andcolumns in the floor of the VR room respectively(<span class=\"tex2jax_process\">$m \\times n \\leq10^6$</span>).</p></li><li><p>The <span class=\"tex2jax_process\">$i$</span>-th line ofthe following <span class=\"tex2jax_process\">$m$</span> rowscontains <span class=\"tex2jax_process\">$n$</span> positiveinteger numbers <span class=\"tex2jax_process\">$H_{i,j}$</span> (<span class=\"tex2jax_process\">$H_{i,j} \\leq 10^9$</span>, the virtualheight of cells in the <span class=\"tex2jax_process\">$i$</span>-th row).</p></li></ul><h2>Output</h2><p>Display an integer number that is the minimum number of realheight levels of cells in the floor of the VR room.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains two positive integer numbers:<span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$n$</span>, the number of rows andcolumns in the floor of the VR room respectively(<span class=\"tex2jax_process\">$m \\times n \\leq10^6$</span>).</p></li><li><p>The <span class=\"tex2jax_process\">$i$</span>-th line ofthe following <span class=\"tex2jax_process\">$m$</span> rowscontains <span class=\"tex2jax_process\">$n$</span> positiveinteger numbers <span class=\"tex2jax_process\">$H_{i,j}$</span> (<span class=\"tex2jax_process\">$H_{i,j} \\leq 10^9$</span>, the virtualheight of cells in the <span class=\"tex2jax_process\">$i$</span>-th row).</p></li></ul>",
+    "text": "The first line contains two positive integer numbers: m and n, the number of rows and columns in the floor of the VR room respectively ($m * n <= 10^6$). The i-th line of the following m rows contains n positive integer numbers H_{i,j} (H_{i,j} <= 10^9, the virtual height of cells in the i-th row)."
+  },
+  "OutputSection": {
+    "html": "<p>Display an integer number that is the minimum number of realheight levels of cells in the floor of the VR room.</p>",
+    "text": "Display an integer number that is the minimum number of real height levels of cells in the floor of the VR room."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\n8 12 17\n17 20 7",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "512 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "source": "The 2017 ACM - ICPC Asia Ho Chi Minh City Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.14",
+    "shortest": "681",
+    "fullSolves": "153",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "201"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/slikar",
+  "ProblemTitle": "Slikar",
+  "ProblemSlug": "slikar",
+  "ProblemDescription": "The evil emperor Cactus has in his possession the Magic Keg and has flooded the Enchanted Forest! The Painter and the three little hedgehogs now have to return to the Beaver’s den where they will be safe from the water as quickly as possible! The map of the Enchanted Forest consists of R rows and C columns. Empty fields are represented by ‘.’ characters, flooded fields by ‘*’ and rocks by ‘X’. Additionally, the Beaver’s den is represented by ‘D’ and the Painter and the three little hedgehogs are shown as ‘S’. Every minute the Painter and the three little hedgehogs can move to one of the four neighbouring fields (up, down, left or right). Every minute the flood expands as well so that all empty fields that have at least one common side with a flooded field become flooded as well. Neither water nor the Painter and the three little hedgehogs can pass through rocks. Naturally, the Painter and the three little hedgehogs cannot pass through flooded fields, and water cannot flood the Beaver’s den. Write a program that will, given a map of the Enchanted Forest, output the shortest time needed for the Painter and the three little hedgehogs to safely reach the Beaver’s den. Note: The Painter and the three little hedgehogs cannot move into a field that is about to be flooded (in the same minute). Input The first line of input will contain two positive integers, R and C, smaller than or equal to 50. The following R lines will each contain C characters (‘.’, ‘*’, ‘X’, ‘D’ or ‘S’). The map will contain exactly one ‘D’ character and exactly one ‘S’ character. Output Output the shortest possible time needed for the Painter and the three little hedgehogs to safely reach the Beaver’s den. If this is impossible output the word “KAKTUS” on a line by itself. Clarification of the second sample test below: The best they can do is to go along the lower border and then the left border, and get flooded one minute before reaching the den.",
+  "ProblemDescriptionHtml": "<p>The evil emperor Cactus has in his possession the Magic Kegand has flooded the Enchanted Forest! The Painter and the threelittle hedgehogs now have to return to the Beaver’s den wherethey will be safe from the water as quickly as possible!</p><p>The map of the Enchanted Forest consists of R rows and Ccolumns. Empty fields are represented by ‘<tt class=\"ttfamily\">.</tt>’ characters, flooded fields by ‘<tt class=\"ttfamily\">*</tt>’ and rocks by ‘<tt class=\"ttfamily\">X</tt>’.Additionally, the Beaver’s den is represented by ‘<tt class=\"ttfamily\">D</tt>’ and the Painter and the three littlehedgehogs are shown as ‘<tt class=\"ttfamily\">S</tt>’.</p><p>Every minute the Painter and the three little hedgehogs canmove to one of the four neighbouring fields (up, down, left orright). Every minute the flood expands as well so that allempty fields that have at least one common side with a floodedfield become flooded as well. Neither water nor the Painter andthe three little hedgehogs can pass through rocks. Naturally,the Painter and the three little hedgehogs cannot pass throughflooded fields, and water cannot flood the Beaver’s den.</p><p>Write a program that will, given a map of the EnchantedForest, output the <b class=\"bfseries\">shortest</b> time neededfor the Painter and the three little hedgehogs to safely reachthe Beaver’s den.</p><p><b class=\"bfseries\">Note:</b> The Painter and the threelittle hedgehogs cannot move into a field that is about to beflooded (in the same minute).</p><h2>Input</h2><p>The first line of input will contain two positive integers,<span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span>, smaller than or equal to<span class=\"tex2jax_process\">$50$</span>. The following<span class=\"tex2jax_process\">$R$</span> lines will eachcontain <span class=\"tex2jax_process\">$C$</span> characters(‘<tt class=\"ttfamily\">.</tt>’, ‘<tt class=\"ttfamily\">*</tt>’,‘<tt class=\"ttfamily\">X</tt>’, ‘<tt class=\"ttfamily\">D</tt>’ or‘<tt class=\"ttfamily\">S</tt>’). The map will contain exactlyone ‘<tt class=\"ttfamily\">D</tt>’ character and exactly one‘<tt class=\"ttfamily\">S</tt>’ character.</p><h2>Output</h2><p>Output the shortest possible time needed for the Painter andthe three little hedgehogs to safely reach the Beaver’s den. Ifthis is impossible output the word “<tt class=\"ttfamily\">KAKTUS</tt>” on a line by itself.</p><p><b class=\"bfseries\">Clarification of the second sample testbelow:</b> The best they can do is to go along the lower borderand then the left border, and get flooded one minute beforereaching the den.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input will contain two positive integers,<span class=\"tex2jax_process\">$R$</span> and <span class=\"tex2jax_process\">$C$</span>, smaller than or equal to<span class=\"tex2jax_process\">$50$</span>. The following<span class=\"tex2jax_process\">$R$</span> lines will eachcontain <span class=\"tex2jax_process\">$C$</span> characters(‘<tt class=\"ttfamily\">.</tt>’, ‘<tt class=\"ttfamily\">*</tt>’,‘<tt class=\"ttfamily\">X</tt>’, ‘<tt class=\"ttfamily\">D</tt>’ or‘<tt class=\"ttfamily\">S</tt>’). The map will contain exactlyone ‘<tt class=\"ttfamily\">D</tt>’ character and exactly one‘<tt class=\"ttfamily\">S</tt>’ character.</p>",
+    "text": "The first line of input will contain two positive integers, R and C, smaller than or equal to 50. The following R lines will each contain C characters (‘.’, ‘*’, ‘X’, ‘D’ or ‘S’). The map will contain exactly one ‘D’ character and exactly one ‘S’ character."
+  },
+  "OutputSection": {
+    "html": "<p>Output the shortest possible time needed for the Painter andthe three little hedgehogs to safely reach the Beaver’s den. Ifthis is impossible output the word “<tt class=\"ttfamily\">KAKTUS</tt>” on a line by itself.</p><p><b class=\"bfseries\">Clarification of the second sample testbelow:</b> The best they can do is to go along the lower borderand then the left border, and get flooded one minute beforereaching the den.</p>",
+    "text": "Output the shortest possible time needed for the Painter and the three little hedgehogs to safely reach the Beaver’s den. If this is impossible output the word “KAKTUS” on a line by itself. Clarification of the second sample test below: The best they can do is to go along the lower border and then the left border, and get flooded one minute before reaching the den."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\nD.*\n...\n.S.",
+      "output": "3"
+    },
+    {
+      "input": "3 3\nD.*\n...\n..S",
+      "output": "KAKTUS"
+    },
+    {
+      "input": "3 6\nD...*.\n.X.X..\n....S*",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "source": "Croatian Open Competition in Informatics 2006/2007, contest #1",
+    "fastest": "0.00",
+    "shortest": "791",
+    "fullSolves": "412",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "451"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/animal",
+  "ProblemTitle": "Animal Classification",
+  "ProblemSlug": "animal",
+  "ProblemDescription": "Alice and Bob are biologists. They like to group animals using classification trees. A classification tree is a binary tree where the leaves are labeled by the animals. For example, Figure 1 below shows the classification of 5 animals (labeled as 1, 2, 3, 4, 5) by Alice and Bob. Alice’s classification has nine groups: \\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} , \\{ 2, 5\\} , \\{ 1, 2, 5\\} , \\{ 1, 2, 3, 5\\} and \\{ 1, 2, 3, 4, 5\\} . Bob’s classification also has nine groups: \\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} , \\{ 1, 5\\} , \\{ 2, 3\\} , \\{ 1, 2, 3, 5\\} and \\{ 1, 2, 3, 4, 5\\} . Figure 1: Illustration of Sample Input 1 As you can observe, Alice and Bob classify the animals differently. Carol is interested to know the number of common groups between the classifications of Alice and Bob. For the above example, there are 7 common groups. They are: \\{ 1\\} , \\{ 2\\} , \\{ 3\\} , \\{ 4\\} , \\{ 5\\} , \\{ 1, 2, 3, 5\\} and \\{ 1, 2, 3, 4, 5\\} . Carol usually counts the number of common goups by hand. On one day, an outer space alien came to our earth. He asked Alice and Bob to classify aliens in outer space. The number N of aliens can be as big as 100\\, 000. It is impossible to count the number of common goups by hand now. Can you make a program to help Carol? Input The input consists of three lines: one line with one integer N (1 <= N <= 100\\, 000) the classification tree of Alice the classification tree of Bob Note that both classification trees are leaf-labeled by 1 to N. The tree is represented by the parathesis encoding. (Note that the encoding only have numbers and 3 symbols, that is, ‘(’, ‘)’, ‘,’.) For the example in Figure 1, see Sample Input 1. Output Output one line with a single integer that represents the number of common groups between Alice and Bob’s classification trees.",
+  "ProblemDescriptionHtml": "<p>Alice and Bob are biologists. They like to group animalsusing classification trees. A classification tree is a binarytree where the leaves are labeled by the animals.</p><p>For example, Figure&nbsp;1 below shows the classification of<span class=\"tex2jax_process\">$5$</span> animals (labeled as<span class=\"tex2jax_process\">$1, 2, 3, 4, 5$</span>) by Aliceand Bob. Alice’s classification has nine groups: <span class=\"tex2jax_process\">$\\{ 1\\} $</span>, <span class=\"tex2jax_process\">$\\{ 2\\} $</span>, <span class=\"tex2jax_process\">$\\{ 3\\} $</span>, <span class=\"tex2jax_process\">$\\{ 4\\} $</span>, <span class=\"tex2jax_process\">$\\{ 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 2, 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 1, 2, 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 5\\} $</span> and <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 4, 5\\} $</span>. Bob’sclassification also has nine groups: <span class=\"tex2jax_process\">$\\{ 1\\} $</span>, <span class=\"tex2jax_process\">$\\{ 2\\} $</span>, <span class=\"tex2jax_process\">$\\{ 3\\} $</span>, <span class=\"tex2jax_process\">$\\{ 4\\} $</span>, <span class=\"tex2jax_process\">$\\{ 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 1, 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 2, 3\\} $</span>, <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 5\\} $</span> and <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 4, 5\\} $</span>.</p><div id=\"fig:animal1\" class=\"figure\"><center><img src=\"/problems/animal/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{example.png}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1</div></center></div><p>As you can observe, Alice and Bob classify the animalsdifferently. Carol is interested to know the number of commongroups between the classifications of Alice and Bob. For theabove example, there are <span class=\"tex2jax_process\">$7$</span> common groups. They are:<span class=\"tex2jax_process\">$\\{ 1\\} $</span>, <span class=\"tex2jax_process\">$\\{ 2\\} $</span>, <span class=\"tex2jax_process\">$\\{ 3\\} $</span>, <span class=\"tex2jax_process\">$\\{ 4\\} $</span>, <span class=\"tex2jax_process\">$\\{ 5\\} $</span>, <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 5\\} $</span> and <span class=\"tex2jax_process\">$\\{ 1, 2, 3, 4, 5\\} $</span>.</p><p>Carol usually counts the number of common goups by hand. Onone day, an outer space alien came to our earth. He asked Aliceand Bob to classify aliens in outer space. The number<span class=\"tex2jax_process\">$N$</span> of aliens can be asbig as <span class=\"tex2jax_process\">$100\\, 000$</span>. It isimpossible to count the number of common goups by hand now. Canyou make a program to help Carol?</p><h2>Input</h2><p>The input consists of three lines:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 100\\, 000$</span>)</p></li><li><p>the classification tree of Alice</p></li><li><p>the classification tree of Bob</p></li></ul><p>Note that both classification trees are leaf-labeled by<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. The tree is represented by theparathesis encoding. (Note that the encoding only have numbersand <span class=\"tex2jax_process\">$3$</span> symbols, that is,‘(’, ‘)’, ‘,’.) For the example in Figure&nbsp;1, see SampleInput 1.</p><h2>Output</h2><p>Output one line with a single integer that represents thenumber of common groups between Alice and Bob’s classificationtrees.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of three lines:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 100\\, 000$</span>)</p></li><li><p>the classification tree of Alice</p></li><li><p>the classification tree of Bob</p></li></ul><p>Note that both classification trees are leaf-labeled by<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. The tree is represented by theparathesis encoding. (Note that the encoding only have numbersand <span class=\"tex2jax_process\">$3$</span> symbols, that is,‘(’, ‘)’, ‘,’.) For the example in Figure&nbsp;1, see SampleInput 1.</p>",
+    "text": "The input consists of three lines: one line with one integer N (1 <= N <= 100\\, 000) the classification tree of Alice the classification tree of Bob Note that both classification trees are leaf-labeled by 1 to N. The tree is represented by the parathesis encoding. (Note that the encoding only have numbers and 3 symbols, that is, ‘(’, ‘)’, ‘,’.) For the example in Figure 1, see Sample Input 1."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line with a single integer that represents thenumber of common groups between Alice and Bob’s classificationtrees.</p>",
+    "text": "Output one line with a single integer that represents the number of common groups between Alice and Bob’s classification trees."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n((3,(1,(5,2))),4)\n(((5,1),(2,3)),4)",
+      "output": "7"
+    },
+    {
+      "input": "10\n(1,(2,(3,(4,(5,(6,(7,(8,(9,10)))))))))\n(((((((((1,2),3),4),5),6),7),8),9),10)",
+      "output": "11"
+    },
+    {
+      "input": "10\n(10,(9,(8,(7,(6,(5,(4,(3,(2,1)))))))))\n(((((((((1,2),3),4),5),6),7),8),9),10)",
+      "output": "19"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Wing-Kin Sung"
+    ],
+    "source": "ICPC SG Preliminary Contest 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "370",
+    "fullSolves": "336",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

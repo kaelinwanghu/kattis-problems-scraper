@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cutinline",
+  "ProblemTitle": "Cut in Line",
+  "ProblemSlug": "cutinline",
+  "ProblemDescription": "You are currently standing in line, waiting to buy some algorithm books at the university book shop. Of course, the line is incredibly long. Even worse, some of your fellow university students keep cutting in line! In fact, this has been going on for such a long time you are unsure of your current position in the line. Up until now, you have memorized how the line looked when you entered the line, what people have entered the line, and what people have left the line. Not only the first person in the line can leave – someone in the middle can leave if they grow tired of waiting. Write a program where you can input the data of how the line changed, and output how the line currently looks. Input The first line of the input contains the integer N (1 \\le N \\le 1000), the number of people currently in line. The next N lines contains the names of the person initially in the line, from the first to the last. The next line contains the integer C ($0 \\le C \\le 1000$) – the number of people who entered or left the line. The next C lines contain the events, in the order that the events happened. If someone cut in line, the event will be cut a b, where a is the name of the person who cut in line, and b is the name of the person they stand in front of. If someone left the line, the event will be leave a, where a is the name of the person who left the line. All names are single words of length at most 20 containing only lower-case letters a-z. No two people will have the same name. Nobody will ever leave the queue and then enter it again. Output Output the names of everyone in the line after all the events in the order they stand from first to last, one name per line. Explanation of sample 1 In the first example, the queue looks like this throughout the events: a b c d (initial) a e b c d (e cuts in front of b) a e b c (d leaves) e b c (a leaves) f e b c (f cuts in front of e).",
+  "ProblemDescriptionHtml": "<p>You are currently standing in line, waiting to buy somealgorithm books at the university book shop. Of course, theline is incredibly long. Even worse, some of your fellowuniversity students keep cutting in line! In fact, this hasbeen going on for such a long time you are unsure of yourcurrent position in the line.</p><p>Up until now, you have memorized how the line looked whenyou entered the line, what people have entered the line, andwhat people have left the line. Not only the first person inthe line can leave – someone in the middle can leave if theygrow tired of waiting.</p><p>Write a program where you can input the data of how the linechanged, and output how the line currently looks.</p><h2>Input</h2><p>The first line of the input contains the integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 1000$</span>), the number ofpeople currently in line. The next <span class=\"tex2jax_process\">$N$</span> lines contains the names of theperson initially in the line, from the first to the last.</p><p>The next line contains the integer <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$0\\le C \\le 1000$</span>) – the number of people who entered orleft the line.</p><p>The next <span class=\"tex2jax_process\">$C$</span> linescontain the events, in the order that the events happened. Ifsomeone cut in line, the event will be <tt class=\"ttfamily\">cuta b</tt>, where <tt class=\"ttfamily\">a</tt> is the name of theperson who cut in line, and <tt class=\"ttfamily\">b</tt> is thename of the person they stand in front of. If someone left theline, the event will be <tt class=\"ttfamily\">leave a</tt>,where <tt class=\"ttfamily\">a</tt> is the name of the person wholeft the line.</p><p>All names are single words of length at most <span class=\"tex2jax_process\">$20$</span> containing only lower-caseletters <tt class=\"ttfamily\">a-z</tt>. No two people will havethe same name. Nobody will ever leave the queue and then enterit again.</p><h2>Output</h2><p>Output the names of everyone in the line after all theevents in the order they stand from first to last, one name perline.</p><h2>Explanation of sample 1</h2><p>In the first example, the queue looks like this throughoutthe events:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">a b c d</tt> (initial)</p></li><li><p><tt class=\"ttfamily\">a e b c d</tt> (<tt class=\"ttfamily\">e</tt> cuts in front of <tt class=\"ttfamily\">b</tt>)</p></li><li><p><tt class=\"ttfamily\">a e b c</tt> (<tt class=\"ttfamily\">d</tt> leaves)</p></li><li><p><tt class=\"ttfamily\">e b c</tt> (<tt class=\"ttfamily\">a</tt> leaves)</p></li><li><p><tt class=\"ttfamily\">f e b c</tt> (<tt class=\"ttfamily\">f</tt> cuts in front of <tt class=\"ttfamily\">e</tt>).</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 1000$</span>), the number ofpeople currently in line. The next <span class=\"tex2jax_process\">$N$</span> lines contains the names of theperson initially in the line, from the first to the last.</p><p>The next line contains the integer <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$0\\le C \\le 1000$</span>) – the number of people who entered orleft the line.</p><p>The next <span class=\"tex2jax_process\">$C$</span> linescontain the events, in the order that the events happened. Ifsomeone cut in line, the event will be <tt class=\"ttfamily\">cuta b</tt>, where <tt class=\"ttfamily\">a</tt> is the name of theperson who cut in line, and <tt class=\"ttfamily\">b</tt> is thename of the person they stand in front of. If someone left theline, the event will be <tt class=\"ttfamily\">leave a</tt>,where <tt class=\"ttfamily\">a</tt> is the name of the person wholeft the line.</p><p>All names are single words of length at most <span class=\"tex2jax_process\">$20$</span> containing only lower-caseletters <tt class=\"ttfamily\">a-z</tt>. No two people will havethe same name. Nobody will ever leave the queue and then enterit again.</p>",
+    "text": "The first line of the input contains the integer N (1 \\le N \\le 1000), the number of people currently in line. The next N lines contains the names of the person initially in the line, from the first to the last. The next line contains the integer C ($0 \\le C \\le 1000$) – the number of people who entered or left the line. The next C lines contain the events, in the order that the events happened. If someone cut in line, the event will be cut a b, where a is the name of the person who cut in line, and b is the name of the person they stand in front of. If someone left the line, the event will be leave a, where a is the name of the person who left the line. All names are single words of length at most 20 containing only lower-case letters a-z. No two people will have the same name. Nobody will ever leave the queue and then enter it again."
+  },
+  "OutputSection": {
+    "html": "<p>Output the names of everyone in the line after all theevents in the order they stand from first to last, one name perline.</p><h2>Explanation of sample 1</h2><p>In the first example, the queue looks like this throughoutthe events:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">a b c d</tt> (initial)</p></li><li><p><tt class=\"ttfamily\">a e b c d</tt> (<tt class=\"ttfamily\">e</tt> cuts in front of <tt class=\"ttfamily\">b</tt>)</p></li><li><p><tt class=\"ttfamily\">a e b c</tt> (<tt class=\"ttfamily\">d</tt> leaves)</p></li><li><p><tt class=\"ttfamily\">e b c</tt> (<tt class=\"ttfamily\">a</tt> leaves)</p></li><li><p><tt class=\"ttfamily\">f e b c</tt> (<tt class=\"ttfamily\">f</tt> cuts in front of <tt class=\"ttfamily\">e</tt>).</p></li></ul>",
+    "text": "Output the names of everyone in the line after all the events in the order they stand from first to last, one name per line. Explanation of sample 1 In the first example, the queue looks like this throughout the events: a b c d (initial) a e b c d (e cuts in front of b) a e b c (d leaves) e b c (a leaves) f e b c (f cuts in front of e)."
+  },
+  "SampleIO": [
+    {
+      "input": "4\na\nb\nc\nd\n4\ncut e b\nleave d\nleave a\ncut f e",
+      "output": "f\ne\nb\nc"
+    },
+    {
+      "input": "5\nalf\nbeata\ncornelius\ndagmar\neloise\n5\nleave eloise\ncut fritiof cornelius\nleave dagmar\ncut germund alf\nleave cornelius",
+      "output": "germund\nalf\nbeata\nfritiof"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Principles of Algorithmic Problem Solving",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "106",
+    "fullSolves": "1593",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

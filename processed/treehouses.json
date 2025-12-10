@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/treehouses",
+  "ProblemTitle": "Treehouses",
+  "ProblemSlug": "treehouses",
+  "ProblemDescription": "In a rainforest there are n treehouses high in the forest canopy on different trees (numbered from 1 to n). The i-th tree’s location is at (x_ i, y_ i). The first e of them in the list are close enough to neighboring open land around the rainforest so that transportation between all of them is easy by foot. Some treehouses may already be connected by direct straight cables through the air that can allow transport between them. Residents want easy transportation between all the treehouses and the open land, by some combination of walking (between those near the open land), and using one or more cables between treehouses. This may require the addition of more cables. Since the cables are expensive, they would like to add the smallest possible length of cable. The height of a cable up two trees can be set so cables can criss-cross other cables, and not allow any snags or crashes. It is not safe to try to switch between two criss-crossed cables in mid-air! Input The input will start with the three integers n ($1 \\le n \\le 1\\, 000), e (1 \\le e \\le n), and p (0 \\le p \\le 1\\, 000), where p$ is the number of cables in place already. Next come n lines, each with two real numbers x and y (|x|, |y| \\le 10\\, 000) giving the location of a treehouse. The i-th coordinate pair is for the treehouse with ID i. All coordinate pairs are unique. Real numbers are stated as integers or include one digit after a decimal point. Next come p lines, each with two integers a, b, where 1 \\le a < b \\le n, giving the two treehouse ids of an existing cable between their trees. No ID pair will be repeated. Output The output is the minimum total length of new cable that achieves the connection goal, expressed with absolute or relative error less than 0.001.",
+  "ProblemDescriptionHtml": "<p>In a rainforest there are <span class=\"tex2jax_process\">$n$</span> treehouses high in the forestcanopy on different trees (numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>). The <span class=\"tex2jax_process\">$i$</span>-th tree’s location is at<span class=\"tex2jax_process\">$(x_ i, y_ i)$</span>. The first<span class=\"tex2jax_process\">$e$</span> of them in the listare close enough to neighboring open land around the rainforestso that transportation between all of them is easy by foot.Some treehouses may already be connected by direct straightcables through the air that can allow transport betweenthem.</p><p>Residents want easy transportation between all thetreehouses and the open land, by some combination of walking(between those near the open land), and using one or morecables between treehouses. This may require the addition ofmore cables. Since the cables are expensive, they would like toadd the smallest possible length of cable.</p><p>The height of a cable up two trees can be set so cables cancriss-cross other cables, and not allow any snags or crashes.It is not safe to try to switch between two criss-crossedcables in mid-air!</p><h2>Input</h2><p>The input will start with the three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1\\le e \\le n$</span>), and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0\\le p \\le 1\\, 000$</span>), where <span class=\"tex2jax_process\">$p$</span> is the number of cables in placealready.</p><p>Next come <span class=\"tex2jax_process\">$n$</span> lines,each with two real numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$|x|, |y| \\le 10\\, 000$</span>) giving thelocation of a treehouse. The <span class=\"tex2jax_process\">$i$</span>-th coordinate pair is for thetreehouse with ID <span class=\"tex2jax_process\">$i$</span>. Allcoordinate pairs are unique. Real numbers are stated asintegers or include one digit after a decimal point.</p><p>Next come <span class=\"tex2jax_process\">$p$</span> lines,each with two integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>, giving the twotreehouse ids of an existing cable between their trees. No IDpair will be repeated.</p><h2>Output</h2><p>The output is the minimum total length of new cable thatachieves the connection goal, expressed with absolute orrelative error less than <span class=\"tex2jax_process\">$0.001$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input will start with the three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$e$</span> (<span class=\"tex2jax_process\">$1\\le e \\le n$</span>), and <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0\\le p \\le 1\\, 000$</span>), where <span class=\"tex2jax_process\">$p$</span> is the number of cables in placealready.</p><p>Next come <span class=\"tex2jax_process\">$n$</span> lines,each with two real numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$|x|, |y| \\le 10\\, 000$</span>) giving thelocation of a treehouse. The <span class=\"tex2jax_process\">$i$</span>-th coordinate pair is for thetreehouse with ID <span class=\"tex2jax_process\">$i$</span>. Allcoordinate pairs are unique. Real numbers are stated asintegers or include one digit after a decimal point.</p><p>Next come <span class=\"tex2jax_process\">$p$</span> lines,each with two integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, where <span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>, giving the twotreehouse ids of an existing cable between their trees. No IDpair will be repeated.</p>",
+    "text": "The input will start with the three integers n ($1 \\le n \\le 1\\, 000), e (1 \\le e \\le n), and p (0 \\le p \\le 1\\, 000), where p$ is the number of cables in place already. Next come n lines, each with two real numbers x and y (|x|, |y| \\le 10\\, 000) giving the location of a treehouse. The i-th coordinate pair is for the treehouse with ID i. All coordinate pairs are unique. Real numbers are stated as integers or include one digit after a decimal point. Next come p lines, each with two integers a, b, where 1 \\le a < b \\le n, giving the two treehouse ids of an existing cable between their trees. No ID pair will be repeated."
+  },
+  "OutputSection": {
+    "html": "<p>The output is the minimum total length of new cable thatachieves the connection goal, expressed with absolute orrelative error less than <span class=\"tex2jax_process\">$0.001$</span>.</p>",
+    "text": "The output is the minimum total length of new cable that achieves the connection goal, expressed with absolute or relative error less than 0.001."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1 0\n0.0 0.0\n2.0 0.0\n1.0 2.0",
+      "output": "4.236067"
+    },
+    {
+      "input": "3 1 1\n0.0 0.0\n0.5 2.0\n2.5 2.0\n1 2",
+      "output": "2.000000"
+    },
+    {
+      "input": "3 2 0\n0.0 0.0\n2.0 0.0\n1.0 2.0",
+      "output": "2.236067"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "source": "2018 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "393",
+    "fullSolves": "666",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "762"
+    ]
+  }
+}

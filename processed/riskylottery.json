@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/riskylottery",
+  "ProblemTitle": "Risky Lottery",
+  "ProblemSlug": "riskylottery",
+  "ProblemDescription": "Prof. Peter decided to surprise his class by organizing a new lottery with a very peculiar system. He starts by announcing a small positive number M. Afterwards, each student is going to secretly write an integer from the set $\\{ 1, ..., M\\} $ on a slip of paper that is then folded. After everyone has selected a number, they reveal all choices and whoever wrote down the lowest unique number is the winner! For instance, if there are only three students in the class, two of them select number 2 and the other selects number 5, then the student who chose number 5 is the winner. The lottery was a success, but Prof. Peter is now wondering what strategy his students should have used. If everyone follows the same optimal randomized strategy, with which probability should each number be chosen so that they maximize their chances of winning? A strategy is optimal if, when everyone is following it, then no individual student can improve his winning probability by selecting a different strategy. Can you help Prof. Peter? Task Given N, the number of students in the class, and M, the largest number they can write down, determine the optimal randomized strategy (followed by all students). That is, determine the probability of selecting each number between 1 and M. Input There is one line with two integers: N, which is the number of students in the class, and M, which is the largest integer each student can choose. Constraints 3 <= N <= 7 Number of students in the class 1 <= M <= N+1 Maximum number that can be selected Output The output consists of M lines. Line k should have the probability of selecting number k. The result will be considered correct as long as the absolute error does not exceed 10^{-3}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/riskylottery/file/statement/en/img-0001.jpg\" alt=\"/problems/riskylottery/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Prof. Peter decided to surprise his class by organizing anew lottery with a very peculiar system.</p><p>He starts by announcing a small positivenumber&nbsp;<span class=\"tex2jax_process\">$M$</span>.Afterwards, each student is going to secretly write an integerfrom the set <span class=\"tex2jax_process\">$\\{ 1, ..., M\\}$</span> on a slip of paper that is then folded. After everyonehas selected a number, they reveal all choices and whoeverwrote down the lowest unique number is the winner! Forinstance, if there are only three students in the class, two ofthem select number <span class=\"tex2jax_process\">$2$</span> andthe other selects number <span class=\"tex2jax_process\">$5$</span>, then the student who chose number<span class=\"tex2jax_process\">$5$</span> is the winner.</p><p>The lottery was a success, but Prof. Peter is now wonderingwhat strategy his students should have used. If everyonefollows the same optimal randomized strategy, with whichprobability should each number be chosen so that they maximizetheir chances of winning? A strategy is optimal if, wheneveryone is following it, then no individual student canimprove his winning probability by selecting a differentstrategy. Can you help Prof. Peter?</p><h2>Task</h2><p>Given <span class=\"tex2jax_process\">$N$</span>, the numberof students in the class, and <span class=\"tex2jax_process\">$M$</span>, the largest number they can writedown, determine the optimal randomized strategy (followed byall students). That is, determine the probability of selectingeach number between <span class=\"tex2jax_process\">$1$</span>and <span class=\"tex2jax_process\">$M$</span>.</p><h2>Input</h2><p>There is one line with two integers: <span class=\"tex2jax_process\">$N$</span>, which is the number of studentsin the class, and <span class=\"tex2jax_process\">$M$</span>,which is the largest integer each student can choose.</p><h2>Constraints</h2><table cellspacing=\"0\" class=\"tabular\"><tbody><tr><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$N$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p>Number of students in the class</p></td></tr><tr><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$M$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$N+1$</span></p></td><td style=\"text-align:left\"><p>Maximum number that can be selected</p></td></tr></tbody></table><h2>Output</h2><p>The output consists of <span class=\"tex2jax_process\">$M$</span> lines. Line <span class=\"tex2jax_process\">$k$</span> should have the probability ofselecting number <span class=\"tex2jax_process\">$k$</span>.</p><p>The result will be considered correct as long as theabsolute error does not exceed <span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>There is one line with two integers: <span class=\"tex2jax_process\">$N$</span>, which is the number of studentsin the class, and <span class=\"tex2jax_process\">$M$</span>,which is the largest integer each student can choose.</p><h2>Constraints</h2><table cellspacing=\"0\" class=\"tabular\"><tbody><tr><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$N$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p>Number of students in the class</p></td></tr><tr><td style=\"text-align:right\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$M$</span></p></td><td style=\"text-align:center\"><p><span class=\"tex2jax_process\">$\\leq $</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$N+1$</span></p></td><td style=\"text-align:left\"><p>Maximum number that can be selected</p></td></tr></tbody></table>",
+    "text": "There is one line with two integers: N, which is the number of students in the class, and M, which is the largest integer each student can choose. Constraints 3 <= N <= 7 Number of students in the class 1 <= M <= N+1 Maximum number that can be selected"
+  },
+  "OutputSection": {
+    "html": "<p>The output consists of <span class=\"tex2jax_process\">$M$</span> lines. Line <span class=\"tex2jax_process\">$k$</span> should have the probability ofselecting number <span class=\"tex2jax_process\">$k$</span>.</p><p>The result will be considered correct as long as theabsolute error does not exceed <span class=\"tex2jax_process\">$10^{-3}$</span>.</p>",
+    "text": "The output consists of M lines. Line k should have the probability of selecting number k. The result will be considered correct as long as the absolute error does not exceed 10^{-3}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3",
+      "output": "0.46410\n0.26795\n0.26795"
+    },
+    {
+      "input": "7 1",
+      "output": "1.00000"
+    },
+    {
+      "input": "5 6",
+      "output": "0.35785\n0.31502\n0.19107\n0.09512\n0.03515\n0.00580"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Miguel Araújo"
+    ],
+    "source": "Southwestern Europe Regional Contest (SWERC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "654",
+    "fullSolves": "32",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

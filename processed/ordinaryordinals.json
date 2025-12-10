@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/ordinaryordinals",
+  "ProblemTitle": "Ordinary Ordinals",
+  "ProblemSlug": "ordinaryordinals",
+  "ProblemDescription": "Sets, sets, sets. Everything in math is just a set. Even the natural numbers can be represented as sets. For example, we can represent the the number 0 as the empty set \\{ \\} . The number 1 can be represented as \\{ \\{ \\} \\} . But what about 2? Consider $\\{ \\{ \\} , \\{ \\{ \\} \\} \\} $, the set containing both the empty set and \\{ \\{ \\} \\} . This is a nice choice for 2 for two reasons: we have that 0 and 1 are elements of 2 and we also have that 0 and 1 are subsets of 2. In general, for N>0 we can represent N as the set \\{ 0, 1, \\ldots , N-1\\} where we recursively apply the representations for 0, \\ldots , N-1. For example:\\begin{eqnarray*} 3 & = & \\{ 0, 1, 2\\} \\\\ & = & \\{ \\{ \\} , \\{ 0\\} , \\{ 0, 1\\} \\} \\\\ & = & \\{ \\{ \\} , \\{ \\{ \\} \\} , \\{ \\{ \\} , \\{ 0\\} \\} \\} \\\\ & = & \\{ \\{ \\} , \\{ \\{ \\} \\} , \\{ \\{ \\} , \\{ \\{ \\} \\} \\} \\} \\end{eqnarray*} Thus, for each $0 <= i < N, i$ is both a member of N and a subset of N. Another nice feature is the size of the set representing N is also N. But what is not so nice is the number of characters it takes to write such a set. Given a natural number N >= 0, how many braces and commas are required to write out the set representing N in the above manner? More specifically, let f(N) be the number of bracket and comma characters required to write out the set representing N. Since f(N) can be quite large, your job is to determine f(N) modulo some positive integer M. Input Input consists of two integers N ($0 <= N < 2^{63}) and M (1 <= M < 2^{31}$) as described above. Output Display the value of f(N) reduced modulo M. That is, the remainder that would be left if you divided f(N) by M.",
+  "ProblemDescriptionHtml": "<p>Sets, sets, sets. Everything in math is just a set. Even thenatural numbers can be represented as sets. For example, we canrepresent the the number <span class=\"tex2jax_process\">$0$</span> as the empty set <span class=\"tex2jax_process\">$\\{ \\} $</span>. The number <span class=\"tex2jax_process\">$1$</span> can be represented as <span class=\"tex2jax_process\">$\\{ \\{ \\} \\} $</span>.</p><p>But what about <span class=\"tex2jax_process\">$2$</span>?Consider <span class=\"tex2jax_process\">$\\{ \\{ \\} , \\{ \\{ \\} \\}\\} $</span>, the set containing both the empty set and<span class=\"tex2jax_process\">$\\{ \\{ \\} \\} $</span>. This is anice choice for <span class=\"tex2jax_process\">$2$</span> fortwo reasons: we have that <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$1$</span> are <em>elements</em> of<span class=\"tex2jax_process\">$2$</span> and we also have that<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$1$</span> are <em>subsets</em> of<span class=\"tex2jax_process\">$2$</span>.</p><p>In general, for <span class=\"tex2jax_process\">$N&gt;0$</span> we can represent <span class=\"tex2jax_process\">$N$</span> as the set <span class=\"tex2jax_process\">$\\{ 0, 1, \\ldots , N-1\\} $</span> where werecursively apply the representations for <span class=\"tex2jax_process\">$0, \\ldots , N-1$</span>. Forexample:</p><span class=\"tex2jax_process\">\\begin{eqnarray*} 3&amp; = &amp; \\{ 0, 1, 2\\} \\\\ &amp; = &amp; \\{ \\{ \\} , \\{ 0\\} ,\\{ 0, 1\\} \\} \\\\ &amp; = &amp; \\{ \\{ \\} , \\{ \\{ \\} \\} , \\{ \\{ \\}, \\{ 0\\} \\} \\} \\\\ &amp; = &amp; \\{ \\{ \\} , \\{ \\{ \\} \\} , \\{ \\{\\} , \\{ \\{ \\} \\} \\} \\} \\end{eqnarray*}</span><p>Thus, for each <span class=\"tex2jax_process\">$0 \\leq i &lt;N$</span>, <span class=\"tex2jax_process\">$i$</span> is both amember of <span class=\"tex2jax_process\">$N$</span> and a subsetof <span class=\"tex2jax_process\">$N$</span>. Another nicefeature is the size of the set representing <span class=\"tex2jax_process\">$N$</span> is also <span class=\"tex2jax_process\">$N$</span>. But what is not so nice is thenumber of characters it takes to write such a set. Given anatural number <span class=\"tex2jax_process\">$N \\geq 0$</span>,how many braces and commas are required to write out the setrepresenting <span class=\"tex2jax_process\">$N$</span> in theabove manner?</p><p>More specifically, let <span class=\"tex2jax_process\">$f(N)$</span> be the number of bracket andcomma characters required to write out the set representing<span class=\"tex2jax_process\">$N$</span>. Since <span class=\"tex2jax_process\">$f(N)$</span> can be quite large, your job isto determine <span class=\"tex2jax_process\">$f(N)$</span> modulosome positive integer <span class=\"tex2jax_process\">$M$</span>.</p><h2>Input</h2><p>Input consists of two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0\\leq N &lt; 2^{63}$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M &lt; 2^{31}$</span>) as described above.</p><h2>Output</h2><p>Display the value of <span class=\"tex2jax_process\">$f(N)$</span> reduced modulo <span class=\"tex2jax_process\">$M$</span>. That is, the remainder that wouldbe left if you divided <span class=\"tex2jax_process\">$f(N)$</span> by <span class=\"tex2jax_process\">$M$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0\\leq N &lt; 2^{63}$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M &lt; 2^{31}$</span>) as described above.</p>",
+    "text": "Input consists of two integers N ($0 <= N < 2^{63}) and M (1 <= M < 2^{31}$) as described above."
+  },
+  "OutputSection": {
+    "html": "<p>Display the value of <span class=\"tex2jax_process\">$f(N)$</span> reduced modulo <span class=\"tex2jax_process\">$M$</span>. That is, the remainder that wouldbe left if you divided <span class=\"tex2jax_process\">$f(N)$</span> by <span class=\"tex2jax_process\">$M$</span>.</p>",
+    "text": "Display the value of f(N) reduced modulo M. That is, the remainder that would be left if you divided f(N) by M."
+  },
+  "SampleIO": [
+    {
+      "input": "2 100",
+      "output": "9"
+    },
+    {
+      "input": "3 100",
+      "output": "19"
+    },
+    {
+      "input": "3 7",
+      "output": "5"
+    },
+    {
+      "input": "1000000000 1000000007",
+      "output": "851562505"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "University of Alberta Programming Contest 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "49",
+    "fullSolves": "188",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

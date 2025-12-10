@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/gallup",
+  "ProblemTitle": "Gallup",
+  "ProblemSlug": "gallup",
+  "ProblemDescription": "Often, we see results of gallups, like this: Prefer red: 3.5% Prefer green: 4.5% Prefer yellow: 22.0% Prefer blue: 70.0% and you begin to wonder: how many people did they really ask? If the numbers are simple, like 20%, 40%, and 40%, you know that they asked 5 people (or 10, or 15, or more, but we are interested in the minimum number of people). Your task is to write a program that reads sets of percentages and calculates the smallest number of people that could produce the given percentages. We know that this number is always less than $10\\, 000$. Input The input is a set of percentages. Each set is on a line of its own. Every line starts with an integer n ($0 \\le n \\le 20$) giving the number of percentages in the set. n = 0 will (only) appear as the final line of input, and you should not output anything for this line. For $n > 0, the percentages follow as n$ numbers; these numbers may have 0-5 decimals, and all percentages in a set have the same number of decimals. (If there are no decimals, there is no decimal point.) The percentages always add up to about 100% as there may be small rounding errors. Numbers are rounded when digits are removed; they are rounded upwards if the first removed digit is 5 or more. Thus, 4.472 is rounded to 4.47, 4.5, or 4, depending on how many digits you want. Output For each set of data, print a line starting with “Case i:”, where i is the data set’s number. Then follows a space and an integer giving the computed number of people. If no legal answer in the range 1-9999 exists, print “error” instead of the number.",
+  "ProblemDescriptionHtml": "<p>Often, we see results of gallups, like this:</p><ul class=\"itemize\"><li><p>Prefer red: 3.5%</p></li><li><p>Prefer green: 4.5%</p></li><li><p>Prefer yellow: 22.0%</p></li><li><p>Prefer blue: 70.0%</p></li></ul><p>and you begin to wonder: how many people did they reallyask? If the numbers are simple, like 20%, 40%, and 40%, youknow that they asked 5 people (or 10, or 15, or more, but weare interested in the minimum number of people).</p><p>Your task is to write a program that reads sets ofpercentages and calculates the smallest number of people thatcould produce the given percentages. We know that this numberis always less than <span class=\"tex2jax_process\">$10\\,000$</span>.</p><h2>Input</h2><p>The input is a set of percentages. Each set is on a line ofits own. Every line starts with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\le n \\le 20$</span>) giving the number of percentages in theset. <span class=\"tex2jax_process\">$n = 0$</span> will (only)appear as the final line of input, and you should not outputanything for this line. For <span class=\"tex2jax_process\">$n&gt; 0$</span>, the percentages follow as <span class=\"tex2jax_process\">$n$</span> numbers; these numbers may have0-5 decimals, and all percentages in a set have the same numberof decimals. (If there are no decimals, there is no decimalpoint.) The percentages always add up to about 100% as theremay be small rounding errors. Numbers are rounded when digitsare removed; they are rounded upwards if the first removeddigit is 5 or more. Thus, 4.472 is rounded to 4.47, 4.5, or 4,depending on how many digits you want.</p><h2>Output</h2><p>For each set of data, print a line starting with “Case<span class=\"tex2jax_process\">$i$</span>:”, where <span class=\"tex2jax_process\">$i$</span> is the data set’s number. Thenfollows a space and an integer giving the computed number ofpeople. If no legal answer in the range 1-9999 exists, print“<tt class=\"ttfamily\">error</tt>” instead of the number.</p>",
+  "InputSection": {
+    "html": "<p>The input is a set of percentages. Each set is on a line ofits own. Every line starts with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\le n \\le 20$</span>) giving the number of percentages in theset. <span class=\"tex2jax_process\">$n = 0$</span> will (only)appear as the final line of input, and you should not outputanything for this line. For <span class=\"tex2jax_process\">$n&gt; 0$</span>, the percentages follow as <span class=\"tex2jax_process\">$n$</span> numbers; these numbers may have0-5 decimals, and all percentages in a set have the same numberof decimals. (If there are no decimals, there is no decimalpoint.) The percentages always add up to about 100% as theremay be small rounding errors. Numbers are rounded when digitsare removed; they are rounded upwards if the first removeddigit is 5 or more. Thus, 4.472 is rounded to 4.47, 4.5, or 4,depending on how many digits you want.</p>",
+    "text": "The input is a set of percentages. Each set is on a line of its own. Every line starts with an integer n ($0 \\le n \\le 20$) giving the number of percentages in the set. n = 0 will (only) appear as the final line of input, and you should not output anything for this line. For $n > 0, the percentages follow as n$ numbers; these numbers may have 0-5 decimals, and all percentages in a set have the same number of decimals. (If there are no decimals, there is no decimal point.) The percentages always add up to about 100% as there may be small rounding errors. Numbers are rounded when digits are removed; they are rounded upwards if the first removed digit is 5 or more. Thus, 4.472 is rounded to 4.47, 4.5, or 4, depending on how many digits you want."
+  },
+  "OutputSection": {
+    "html": "<p>For each set of data, print a line starting with “Case<span class=\"tex2jax_process\">$i$</span>:”, where <span class=\"tex2jax_process\">$i$</span> is the data set’s number. Thenfollows a space and an integer giving the computed number ofpeople. If no legal answer in the range 1-9999 exists, print“<tt class=\"ttfamily\">error</tt>” instead of the number.</p>",
+    "text": "For each set of data, print a line starting with “Case i:”, where i is the data set’s number. Then follows a space and an integer giving the computed number of people. If no legal answer in the range 1-9999 exists, print “error” instead of the number."
+  },
+  "SampleIO": [
+    {
+      "input": "3 20 40 40\n3 33.3 33.3 33.3\n2 33 67\n1 100.0000\n4 3.75 4.25 22.00 70.00\n2 49 51\n2 50 51\n2 49 50\n0",
+      "output": "Case 1: 5\nCase 2: 3\nCase 3: 3\nCase 4: 1\nCase 5: 400\nCase 6: 35\nCase 7: 200\nCase 8: error"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "source": "Norwegian/Swedish Championships 2003",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "594",
+    "fullSolves": "76",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "110"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gathering",
+  "ProblemTitle": "Gathering",
+  "ProblemSlug": "gathering",
+  "ProblemDescription": "Picture by Radosław Drożdżewski via Wikimedia Commons, cc by-sa The citizens of Fictitia have had enough! The city keeps getting bigger and bigger, and all the more boring. Fictitia consists of horizontal and vertical streets only. The distance between each pair of neighboring parallel streets is always the same; we take this as the unit distance. Surely some variation could not hurt? In order to draw more support and make their unhappiness known to the municipality, a group of citizens has agreed to gather at an intersection of the city to protest. The question is: which intersection? Since there is not much difference between them, the idea was raised to select an intersection (x^*,y^*) that minimizes the total distance everyone has to travel. Since everyone lives close to an intersection, the individual distance travelled by someone who lives at (x,y) is given by |x-x^*|+|y-y^*|. However, this could present a problem for the people who live far away, since they might have trouble getting there in time. Therefore it was decided that the intersection should be at most a certain distance d away from everyone. Given that restriction, can you help them identify an intersection that minimizes the total distance everyone has to travel? Input The input consists of: one line with one integer n (2 <= n <= 100\\, 000), the number of citizens; n lines each with two integers x and y (0 <= x,y <= 10^9), the coordinates of each citizen’s house; one line with one integer d (0 <= d <= 2 * 10^9), the maximum distance that each citizen should have to travel. It is possible for multiple citizens to live at the same intersection. Output Output one line with a single integer: the smallest possible total distance that all citizens need to travel. If there is no intersection that everyone lives within a distance d of, output “impossible” instead.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/gathering/file/statement/en/img-0001.jpg\" alt=\"/problems/gathering/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://en.wikipedia.org/wiki/File:Airport_Oslo_Gardermoen_-_Meeting_point.jpg\">Picture</a> by Radosław Drożdżewski via Wikimedia Commons,cc by-sa</div></div>The citizens of Fictitia have had enough! The city keepsgetting bigger and bigger, and all the more boring. Fictitiaconsists of horizontal and vertical streets only. The distancebetween each pair of neighboring parallel streets is always thesame; we take this as the unit distance. Surely some variationcould not hurt?<p>In order to draw more support and make their unhappinessknown to the municipality, a group of citizens has agreed togather at an intersection of the city to protest. The questionis: which intersection? Since there is not much differencebetween them, the idea was raised to select an intersection<span class=\"tex2jax_process\">$(x^*,y^*)$</span> that minimizesthe total distance everyone has to travel. Since everyone livesclose to an intersection, the individual distance travelled bysomeone who lives at <span class=\"tex2jax_process\">$(x,y)$</span> is given by <span class=\"tex2jax_process\">$|x-x^*|+|y-y^*|$</span>.</p><p>However, this could present a problem for the people wholive far away, since they might have trouble getting there intime. Therefore it was decided that the intersection should beat most a certain distance <span class=\"tex2jax_process\">$d$</span> away from everyone. Given thatrestriction, can you help them identify an intersection thatminimizes the total distance everyone has to travel?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 100\\, 000$</span>), thenumber of citizens;</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines each withtwo integers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\leq x,y \\leq 10^9$</span>), thecoordinates of each citizen’s house;</p></li><li><p>one line with one integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0 \\leq d \\leq 2 \\cdot 10^9$</span>), themaximum distance that each citizen should have totravel.</p></li></ul><p>It is possible for multiple citizens to live at the sameintersection.</p><h2>Output</h2><p>Output one line with a single integer: the smallest possibletotal distance that all citizens need to travel. If there is nointersection that everyone lives within a distance <span class=\"tex2jax_process\">$d$</span> of, output “<tt class=\"ttfamily\">impossible</tt>” instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 100\\, 000$</span>), thenumber of citizens;</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines each withtwo integers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\leq x,y \\leq 10^9$</span>), thecoordinates of each citizen’s house;</p></li><li><p>one line with one integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0 \\leq d \\leq 2 \\cdot 10^9$</span>), themaximum distance that each citizen should have totravel.</p></li></ul><p>It is possible for multiple citizens to live at the sameintersection.</p>",
+    "text": "The input consists of: one line with one integer n (2 <= n <= 100\\, 000), the number of citizens; n lines each with two integers x and y (0 <= x,y <= 10^9), the coordinates of each citizen’s house; one line with one integer d (0 <= d <= 2 * 10^9), the maximum distance that each citizen should have to travel. It is possible for multiple citizens to live at the same intersection."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line with a single integer: the smallest possibletotal distance that all citizens need to travel. If there is nointersection that everyone lives within a distance <span class=\"tex2jax_process\">$d$</span> of, output “<tt class=\"ttfamily\">impossible</tt>” instead.</p>",
+    "text": "Output one line with a single integer: the smallest possible total distance that all citizens need to travel. If there is no intersection that everyone lives within a distance d of, output “impossible” instead."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 1\n4 1\n5 9\n2 6\n5 3\n10",
+      "output": "18"
+    },
+    {
+      "input": "5\n3 1\n4 1\n5 9\n2 6\n5 3\n5",
+      "output": "20"
+    },
+    {
+      "input": "5\n3 1\n4 1\n5 9\n2 6\n5 3\n4",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Thomas Beuman"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "1063",
+    "fullSolves": "64",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

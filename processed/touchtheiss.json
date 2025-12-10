@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/touchtheiss",
+  "ProblemTitle": "Touch The ISS",
+  "ProblemSlug": "touchtheiss",
+  "ProblemDescription": "In the wake of the preparations behind uniting North America to raid Area 51 to “see them aliens”, another strong front of individuals teamed up to accomplish a very different objective - to build a human pyramid to invade the International Space Station. Now, everyone knows that the strategy that would use the fewest people is everyone standing one on top of another in a single (1-dimensional) tower of humans, but this isn’t realistic for obvious reasons. So instead they’re going to have to build some sort of pyramid. But a standard pyramid is also unrealistic because each level of the pyramid (starting from the top) needs more people immediately below it. So an online think tank decided to combine these two ideas, and instead has decided to build a human structure of multiple levels of pillars of humans. In words, let’s assume that each pillar has s people, all with average height h. Then, for sake of simplicity, we assume that each pillar has height exactly H=s * h. The pillars that stand on the ground need no support. However, any pillar not on the ground needs to be supported by exactly u other pillars of equal height. See the sample visualizations for further clarity. Using the manpower you have at your disposal (the number of people who ticked “going” on the Facebook group - we’re going to call this number p), you must determine if it’s possible to reach the ISS, which is at a height h from the base of the structure. Yes, this is a math question. Input The first line of the input contains the integers p and a ($0 <= p <= 10^{10}, 1 <= a <= 10^6$), the total manpower that has signed up to do this, and the altitude of the ISS in meters. The second line contains the integers h, s and u ($1 <= h <= 10, 1 <= s <= p, 2 <= u <= 100$), the average height of a person participating in meters, the number of people per pillar, and the number of pillars needed to support each pillar. Don’t try to hardcode this - while the ISS typically stays at around > 400 km above sea level, the value of a could vary as you need to test for other heights. Output If the total number of people needed to build this pyramid to the ISS is less than the number of people you have available, print that number. If the number of people needed is too great, print “no”. Visualization of samples Figure 1: Visualization of sample 1 Figure 2: Visualization of sample 2",
+  "ProblemDescriptionHtml": "<p>In the wake of the preparations behind uniting North Americato raid Area <span class=\"tex2jax_process\">$51$</span> to “seethem aliens”, another strong front of individuals teamed up toaccomplish a very different objective - to build a humanpyramid to invade the International Space Station.</p><p>Now, everyone knows that the strategy that would use thefewest people is everyone standing one on top of another in asingle (1-dimensional) tower of humans, but this isn’trealistic for obvious reasons. So instead they’re going to haveto build some sort of pyramid. But a standard pyramid is alsounrealistic because each level of the pyramid (starting fromthe top) needs more people immediately below it. So an onlinethink tank decided to combine these two ideas, and instead hasdecided to build a human structure of multiple levels ofpillars of humans.</p><p>In words, let’s assume that each pillar has <span class=\"tex2jax_process\">$s$</span> people, all with average height<span class=\"tex2jax_process\">$h$</span>. Then, for sake ofsimplicity, we assume that each pillar has height exactly<span class=\"tex2jax_process\">$H=s \\cdot h$</span>. The pillarsthat stand on the ground need no support. However, any pillarnot on the ground needs to be supported by exactly <span class=\"tex2jax_process\">$u$</span> other pillars of equal height. Seethe sample visualizations for further clarity.</p><p>Using the manpower you have at your disposal (the number ofpeople who ticked “going” on the Facebook group - we’re goingto call this number <span class=\"tex2jax_process\">$p$</span>),you must determine if it’s possible to reach the ISS, which isat a height <span class=\"tex2jax_process\">$h$</span> from thebase of the structure.</p><p>Yes, this is a math question.</p><h2>Input</h2><p>The first line of the input contains the integers<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$0\\leq p \\leq 10^{10}$</span>, <span class=\"tex2jax_process\">$1\\leq a \\leq 10^6$</span>), the total manpower that has signedup to do this, and the altitude of the ISS in meters.</p><p>The second line contains the integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$u$</span> (<span class=\"tex2jax_process\">$1\\leq h \\leq 10$</span>, <span class=\"tex2jax_process\">$1 \\leq s\\leq p$</span>, <span class=\"tex2jax_process\">$2 \\leq u \\leq100$</span>), the average height of a person participating inmeters, the number of people per pillar, and the number ofpillars needed to support each pillar.</p><p>Don’t try to hardcode this - while the ISS typically staysat around &gt; <span class=\"tex2jax_process\">$400$</span> kmabove sea level, the value of <span class=\"tex2jax_process\">$a$</span> could vary as you need to test forother heights.</p><h2>Output</h2><p>If the total number of people needed to build this pyramidto the ISS is less than the number of people you haveavailable, print that number. If the number of people needed istoo great, print “no”.</p><h2>Visualization of samples</h2><div id=\"a0000000005\" class=\"figure\"><center><img src=\"/problems/touchtheiss/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample1}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualization of sample 1</div></center></div><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/touchtheiss/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample2}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 2</b>: Visualization of sample 2</div></center></div>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the integers<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$0\\leq p \\leq 10^{10}$</span>, <span class=\"tex2jax_process\">$1\\leq a \\leq 10^6$</span>), the total manpower that has signedup to do this, and the altitude of the ISS in meters.</p><p>The second line contains the integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$s$</span> and <span class=\"tex2jax_process\">$u$</span> (<span class=\"tex2jax_process\">$1\\leq h \\leq 10$</span>, <span class=\"tex2jax_process\">$1 \\leq s\\leq p$</span>, <span class=\"tex2jax_process\">$2 \\leq u \\leq100$</span>), the average height of a person participating inmeters, the number of people per pillar, and the number ofpillars needed to support each pillar.</p><p>Don’t try to hardcode this - while the ISS typically staysat around &gt; <span class=\"tex2jax_process\">$400$</span> kmabove sea level, the value of <span class=\"tex2jax_process\">$a$</span> could vary as you need to test forother heights.</p>",
+    "text": "The first line of the input contains the integers p and a ($0 <= p <= 10^{10}, 1 <= a <= 10^6$), the total manpower that has signed up to do this, and the altitude of the ISS in meters. The second line contains the integers h, s and u ($1 <= h <= 10, 1 <= s <= p, 2 <= u <= 100$), the average height of a person participating in meters, the number of people per pillar, and the number of pillars needed to support each pillar. Don’t try to hardcode this - while the ISS typically stays at around > 400 km above sea level, the value of a could vary as you need to test for other heights."
+  },
+  "OutputSection": {
+    "html": "<p>If the total number of people needed to build this pyramidto the ISS is less than the number of people you haveavailable, print that number. If the number of people needed istoo great, print “no”.</p><h2>Visualization of samples</h2><div id=\"a0000000005\" class=\"figure\"><center><img src=\"/problems/touchtheiss/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample1}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualization of sample 1</div></center></div><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/touchtheiss/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{sample2}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 2</b>: Visualization of sample 2</div></center></div>",
+    "text": "If the total number of people needed to build this pyramid to the ISS is less than the number of people you have available, print that number. If the number of people needed is too great, print “no”. Visualization of samples Figure 1: Visualization of sample 1 Figure 2: Visualization of sample 2"
+  },
+  "SampleIO": [
+    {
+      "input": "6 8\n2 2 2",
+      "output": "6"
+    },
+    {
+      "input": "5 8\n2 2 2",
+      "output": "no"
+    },
+    {
+      "input": "26 12\n2 2 3",
+      "output": "26"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "source": "CodePSU Spring 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "294",
+    "fullSolves": "4",
+    "ratio": "44%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "9"
+    ]
+  }
+}

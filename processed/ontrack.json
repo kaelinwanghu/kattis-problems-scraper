@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/ontrack",
+  "ProblemTitle": "Keeping On Track",
+  "ProblemSlug": "ontrack",
+  "ProblemDescription": "Acmar and Ibmar are at war! You are in charge of a rail network that transports important supplies throughout the great state of Acmar during this delicate time. The rail system is made up of a set of rail lines which meet at various junction points. While there is no limit to the number of rail lines that can meet at a junction, the network is set up so that there is only one path between any two junctions. You’ve tried to argue for some redundancy in the system, i.e., extra rail lines so that there are two or more paths connecting some junctions, but it’s wartime and budgets are tight. However, this may soon change as you’ve just been given some terrible news from double agents working in Ibmar: within the next month enemy spies plan to blow up one of the junctions! Unfortunately, the exact junction is not known, but knowing your enemy well you are certain that they will undoubtedly strike the critical junction, specifically the junction whose removal disconnects the most pairs of other remaining junctions in the system. You don’t have much time to act, so the most you can do is add one new line connecting two currently unconnected junctions, thereby reducing the number of disconnected pairs after the critical junction has been destroyed. Your job is to determine how to make the number of disconnected pairs as small as possible by adding in the best possible rail line. Input Input starts with a line containing an integer n ($2 <= n <= 10\\, 000$) indicating the number of rail lines in the system. Following that are n lines of the form i_1 i_2 indicating that a rail line connects junctions i_1 and i_2. Junctions are numbered consecutively starting at 0. All rail lines are two-way and no rail line appears more than once in the input. There is exactly one path between any two junction points given in the input. Output Display two values n_1 and n_2, where n_1 is the number of pairs of junctions which will be disconnected when the enemy destroys the critical junction, and n_2 is the number of pairs of junctions still disconnected after you add in the best possible rail line. There will never be more than one critical junction.",
+  "ProblemDescriptionHtml": "<p>Acmar and Ibmar are at war! You are in charge of a railnetwork that transports important supplies throughout the greatstate of Acmar during this delicate time. The rail system ismade up of a set of rail lines which meet at various junctionpoints. While there is no limit to the number of rail linesthat can meet at a junction, the network is set up so thatthere is only one path between any two junctions. You’ve triedto argue for some redundancy in the system, i.e., extra raillines so that there are two or more paths connecting somejunctions, but it’s wartime and budgets are tight.</p><p>However, this may soon change as you’ve just been given someterrible news from double agents working in Ibmar: within thenext month enemy spies plan to blow up one of the junctions!Unfortunately, the exact junction is not known, but knowingyour enemy well you are certain that they will undoubtedlystrike the <em>critical junction</em>, specifically thejunction whose removal disconnects the most pairs of otherremaining junctions in the system. You don’t have much time toact, so the most you can do is add one new line connecting twocurrently unconnected junctions, thereby reducing the number ofdisconnected pairs after the critical junction has beendestroyed. Your job is to determine how to make the number ofdisconnected pairs as small as possible by adding in the bestpossible rail line.</p><h2>Input</h2><p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 10\\, 000$</span>) indicating the number of raillines in the system. Following that are <span class=\"tex2jax_process\">$n$</span> lines of the form <span class=\"tex2jax_process\">$i_1$</span> <span class=\"tex2jax_process\">$i_2$</span> indicating that a rail lineconnects junctions <span class=\"tex2jax_process\">$i_1$</span>and <span class=\"tex2jax_process\">$i_2$</span>. Junctions arenumbered consecutively starting at <span class=\"tex2jax_process\">$0$</span>. All rail lines are two-way and norail line appears more than once in the input. There is exactlyone path between any two junction points given in theinput.</p><h2>Output</h2><p>Display two values <span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>, where <span class=\"tex2jax_process\">$n_1$</span> is the number of pairs ofjunctions which will be disconnected when the enemy destroysthe critical junction, and <span class=\"tex2jax_process\">$n_2$</span> is the number of pairs ofjunctions still disconnected after you add in the best possiblerail line. There will never be more than one criticaljunction.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 10\\, 000$</span>) indicating the number of raillines in the system. Following that are <span class=\"tex2jax_process\">$n$</span> lines of the form <span class=\"tex2jax_process\">$i_1$</span> <span class=\"tex2jax_process\">$i_2$</span> indicating that a rail lineconnects junctions <span class=\"tex2jax_process\">$i_1$</span>and <span class=\"tex2jax_process\">$i_2$</span>. Junctions arenumbered consecutively starting at <span class=\"tex2jax_process\">$0$</span>. All rail lines are two-way and norail line appears more than once in the input. There is exactlyone path between any two junction points given in theinput.</p>",
+    "text": "Input starts with a line containing an integer n ($2 <= n <= 10\\, 000$) indicating the number of rail lines in the system. Following that are n lines of the form i_1 i_2 indicating that a rail line connects junctions i_1 and i_2. Junctions are numbered consecutively starting at 0. All rail lines are two-way and no rail line appears more than once in the input. There is exactly one path between any two junction points given in the input."
+  },
+  "OutputSection": {
+    "html": "<p>Display two values <span class=\"tex2jax_process\">$n_1$</span> and <span class=\"tex2jax_process\">$n_2$</span>, where <span class=\"tex2jax_process\">$n_1$</span> is the number of pairs ofjunctions which will be disconnected when the enemy destroysthe critical junction, and <span class=\"tex2jax_process\">$n_2$</span> is the number of pairs ofjunctions still disconnected after you add in the best possiblerail line. There will never be more than one criticaljunction.</p>",
+    "text": "Display two values n_1 and n_2, where n_1 is the number of pairs of junctions which will be disconnected when the enemy destroys the critical junction, and n_2 is the number of pairs of junctions still disconnected after you add in the best possible rail line. There will never be more than one critical junction."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n0 1\n1 2\n2 3\n2 4\n4 5\n4 6",
+      "output": "11 5"
+    },
+    {
+      "input": "2\n2 1\n0 1",
+      "output": "1 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2017 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "695",
+    "fullSolves": "229",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

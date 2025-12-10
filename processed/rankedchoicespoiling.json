@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/rankedchoicespoiling",
+  "ProblemTitle": "Ranked Choice Spoiling",
+  "ProblemSlug": "rankedchoicespoiling",
+  "ProblemDescription": "Ranked choice voting, a way of determining the winner of an election, proceeds as follows: Each candidate (identified in this problem as A, B, C, etc.) is placed on the ballot. Each voter ranks the candidates from most to least favorite (e.g., B first, then A, then C last) and submits that ranking as their vote. Once all votes have been received, the first place votes for each candidate remaining on the ballot are tallied. If there is a candidate with more than half of the first place votes, that candidate is declared the winner. If no candidate has more than half of the first place votes, the candidate with the fewest first place votes is eliminated from the ballot, and the process returns to step 3 with the remaining candidates. (If there are multiple such candidates, the loser is the lexicographically last candidate, e.g., C is eliminated before B.) Spoiling refers to an additional candidate Z entering a race, thereby causing the winner to switch from one existing candidate to another candidate (who is not Z). Proponents of ranked choice voting claim that this type of election is less vulnerable to spoiling than the more common plurality voting (the candidate with the most votes wins). You are candidate A in an election against one or two other candidates, and you wish to prove them wrong by engineering a candidate Z to enter the election and spoil it in your favor. Suppose you knew every voter’s rankings for the existing candidates, and you were capable of engineering a candidate Z such that you had full control over where each voter inserts Z into their rankings. For a given set of such rankings, is it possible to engineer a candidate Z to spoil the election in your favor? Input The first line contains two integers n ($1 <= n <= 1\\, 000) and k (2 <= k <= 3), where n$ is the number of voters and k is the number of existing candidates. Each of the next n lines contains k space-separated capital letters (A, B, or C) indicating the rankings of each voter from first to last place. Each line will list each candidate exactly once (when $k = 2$, C is not present). Output Output a single integer, 1 if it is possible to create a candidate Z who spoils the election in favor of candidate A (or if A would already win the election), 0 otherwise.",
+  "ProblemDescriptionHtml": "<p>Ranked choice voting, a way of determining the winner of anelection, proceeds as follows:</p><ol class=\"enumerate\"><li><p>Each candidate (identified in this problem as <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt>, <tt class=\"ttfamily\"><b class=\"bfseries\">B</b></tt>, <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt>, etc.) is placedon the ballot.</p></li><li><p>Each voter ranks the candidates from most to leastfavorite (e.g., <tt class=\"ttfamily\"><b class=\"bfseries\">B</b></tt> first, then <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt>, then <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt> last) and submitsthat ranking as their vote.</p></li><li><p>Once all votes have been received, the first place votesfor each candidate remaining on the ballot are tallied. Ifthere is a candidate with more than half of the first placevotes, that candidate is declared the winner.</p></li><li><p>If no candidate has more than half of the first placevotes, the candidate with the fewest first place votes iseliminated from the ballot, and the process returns to step3 with the remaining candidates. (If there are multiplesuch candidates, the loser is the lexicographically lastcandidate, e.g., <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt> is eliminated before <tt class=\"ttfamily\"><b class=\"bfseries\">B</b></tt>.)</p></li></ol><p><em>Spoiling</em> refers to an additional candidate<tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt> entering arace, thereby causing the winner to switch from one existingcandidate to another candidate (who is not <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt>). Proponents ofranked choice voting claim that this type of election is lessvulnerable to spoiling than the more common plurality voting(the candidate with the most votes wins).</p><p>You are candidate <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt> in an election against one or two othercandidates, and you wish to prove them wrong by engineering acandidate <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt>to enter the election and spoil it in your favor. Suppose youknew every voter’s rankings for the existing candidates, andyou were capable of engineering a candidate <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt> such that you hadfull control over where each voter inserts <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt> into their rankings.For a given set of such rankings, is it possible to engineer acandidate <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt>to spoil the election in your favor?</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 1\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\leq k \\leq 3$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of voters and<span class=\"tex2jax_process\">$k$</span> is the number ofexisting candidates.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains <span class=\"tex2jax_process\">$k$</span>space-separated capital letters (<tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt>, <tt class=\"ttfamily\"><b class=\"bfseries\">B</b></tt>, or <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt>) indicating the rankings of each voterfrom first to last place. Each line will list each candidateexactly once (when <span class=\"tex2jax_process\">$k =2$</span>, <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt>is not present).</p><h2>Output</h2><p>Output a single integer, <span class=\"tex2jax_process\">$1$</span> if it is possible to create acandidate <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt>who spoils the election in favor of candidate <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt> (or if <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt> would already win theelection), 0 otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 1\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\leq k \\leq 3$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of voters and<span class=\"tex2jax_process\">$k$</span> is the number ofexisting candidates.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains <span class=\"tex2jax_process\">$k$</span>space-separated capital letters (<tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt>, <tt class=\"ttfamily\"><b class=\"bfseries\">B</b></tt>, or <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt>) indicating the rankings of each voterfrom first to last place. Each line will list each candidateexactly once (when <span class=\"tex2jax_process\">$k =2$</span>, <tt class=\"ttfamily\"><b class=\"bfseries\">C</b></tt>is not present).</p>",
+    "text": "The first line contains two integers n ($1 <= n <= 1\\, 000) and k (2 <= k <= 3), where n$ is the number of voters and k is the number of existing candidates. Each of the next n lines contains k space-separated capital letters (A, B, or C) indicating the rankings of each voter from first to last place. Each line will list each candidate exactly once (when $k = 2$, C is not present)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, <span class=\"tex2jax_process\">$1$</span> if it is possible to create acandidate <tt class=\"ttfamily\"><b class=\"bfseries\">Z</b></tt>who spoils the election in favor of candidate <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt> (or if <tt class=\"ttfamily\"><b class=\"bfseries\">A</b></tt> would already win theelection), 0 otherwise.</p>",
+    "text": "Output a single integer, 1 if it is possible to create a candidate Z who spoils the election in favor of candidate A (or if A would already win the election), 0 otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2\nB A\nA B\nA B\nB A\nB A",
+      "output": "1"
+    },
+    {
+      "input": "1 3\nA B C",
+      "output": "1"
+    },
+    {
+      "input": "8 3\nA B C\nB C A\nB C A\nB C A\nC B A\nC B A\nC B A\nC B A",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Nguyen"
+    ],
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1694",
+    "fullSolves": "26",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

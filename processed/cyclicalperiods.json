@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cyclicalperiods",
+  "ProblemTitle": "Cyclical Periods",
+  "ProblemSlug": "cyclicalperiods",
+  "ProblemDescription": "The image illustrates the superposition of four cycles a, b, c, and d of differing offsets and periods. It can be quickly seen that a appears every 3 steps with an offset of 3, b every 4 steps with an offset of 2, c every 7 steps with an offset of 5, and d every 11 steps with an offset of 4. Cycle d can be seen to have the longest period. The first sample input describes the case in the image. Given a sequence of strings of lowercase letters (arbitrary ordering of letters in each string) and their positions on the number line, your task is to determine which letter represents the cycle with the longest period. The number line will start at 1 and will not be longer than 65{,}536. Any letter that appears will appear at least twice, and it will appear on the entire number line at locations consistent with its offset and period. Input The first line contains an integer N ($2 <= N <= 65{,}536$), representing the number of strings on the number line. Each subsequent line describes a position on the number line that has at least one letter associated with it. Each description line begins with a positive integer P (1 <= P <= 65{,}536) representing the position on the number line followed by a space, and then the string of lowercase letters associated with this position. No letters will be repeated within a string, and the positions are strictly increasing from one line to the next. Output Print the single letter that represents the longest cycle length. In case of a tie, use the cycle that appears at the earliest position. If there is still a tie, use the letter that appears first in the string when the cycle is first discovered.",
+  "ProblemDescriptionHtml": "<div style=\"width:85.00%\" class=\"illustration\"><img src=\"/problems/cyclicalperiods/file/statement/en/img-0001.jpg\" alt=\"/problems/cyclicalperiods/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>The image illustrates the superposition of four cycles<span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, and <span class=\"tex2jax_process\">$d$</span> of differing offsets and periods.It can be quickly seen that <span class=\"tex2jax_process\">$a$</span> appears every 3 steps with anoffset of 3, <span class=\"tex2jax_process\">$b$</span> every 4steps with an offset of 2, <span class=\"tex2jax_process\">$c$</span> every 7 steps with an offset of 5,and <span class=\"tex2jax_process\">$d$</span> every 11 stepswith an offset of 4. Cycle <span class=\"tex2jax_process\">$d$</span> can be seen to have the longestperiod. The first sample input describes the case in the image.<p>Given a sequence of strings of lowercase letters (arbitraryordering of letters in each string) and their positions on thenumber line, your task is to determine which letter representsthe cycle with the longest period. The number line will startat 1 and will not be longer than <span class=\"tex2jax_process\">$65{,}536$</span>. Any letter that appearswill appear at least twice, and it will appear on the entirenumber line at locations consistent with its offset andperiod.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 65{,}536$</span>), representing the number ofstrings on the number line. Each subsequent line describes aposition on the number line that has at least one letterassociated with it. Each description line begins with apositive integer <span class=\"tex2jax_process\">$P$</span>(<span class=\"tex2jax_process\">$1 \\leq P \\leq 65{,}536$</span>)representing the position on the number line followed by aspace, and then the string of lowercase letters associated withthis position. No letters will be repeated within a string, andthe positions are strictly increasing from one line to thenext.</p><h2>Output</h2><p>Print the single letter that represents the longest cyclelength. In case of a tie, use the cycle that appears at theearliest position. If there is still a tie, use the letter thatappears first in the string when the cycle is firstdiscovered.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 65{,}536$</span>), representing the number ofstrings on the number line. Each subsequent line describes aposition on the number line that has at least one letterassociated with it. Each description line begins with apositive integer <span class=\"tex2jax_process\">$P$</span>(<span class=\"tex2jax_process\">$1 \\leq P \\leq 65{,}536$</span>)representing the position on the number line followed by aspace, and then the string of lowercase letters associated withthis position. No letters will be repeated within a string, andthe positions are strictly increasing from one line to thenext.</p>",
+    "text": "The first line contains an integer N ($2 <= N <= 65{,}536$), representing the number of strings on the number line. Each subsequent line describes a position on the number line that has at least one letter associated with it. Each description line begins with a positive integer P (1 <= P <= 65{,}536) representing the position on the number line followed by a space, and then the string of lowercase letters associated with this position. No letters will be repeated within a string, and the positions are strictly increasing from one line to the next."
+  },
+  "OutputSection": {
+    "html": "<p>Print the single letter that represents the longest cyclelength. In case of a tie, use the cycle that appears at theearliest position. If there is still a tie, use the letter thatappears first in the string when the cycle is firstdiscovered.</p>",
+    "text": "Print the single letter that represents the longest cycle length. In case of a tie, use the cycle that appears at the earliest position. If there is still a tie, use the letter that appears first in the string when the cycle is first discovered."
+  },
+  "SampleIO": [
+    {
+      "input": "18\n2 b\n3 a\n4 d\n5 c\n6 ab\n9 a\n10 b\n12 ac\n14 b\n15 ad\n18 ab\n19 c\n21 a\n22 b\n24 a\n26 bcd\n27 a\n30 ab",
+      "output": "d"
+    },
+    {
+      "input": "4\n1 pz\n2 d\n4 zp\n5 d",
+      "output": "z"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Charles Riedesel"
+    ],
+    "source": "North Central North America Regional Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "94",
+    "fullSolves": "230",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

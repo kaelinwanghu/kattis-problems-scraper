@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/edgarmine",
+  "ProblemTitle": "Edgar Mine",
+  "ProblemSlug": "edgarmine",
+  "ProblemDescription": "Illustration by John Henke The year is 1894. Mines has just acquired the Edgar Mine in Idaho Springs, Colorado and it’s your job as the mine foreman to see what Mines has just purchased. While exploring the mine, you notice that there are a few different strands of light bulbs all hanging at different heights from the ceiling of the mine shaft, and all of the lights are on, which is rather blinding (and wasteful). Electricity prices at the mine are extremely high due to the remote location. The previous electrical engineer for the mine has diagrams that provide the exact height from the floor (in meters) and luminosity of each light bulb (in lumens). The brightness of a light bulb B can be calculated using the inverse-square law:\\[ B = \\frac{L}{4 \\pi D^2} \\] where, $L=\\text {the luminosity (in lumens)}$, and $D = \\text {the distance from the bulb (in meters)}$. One lumen per square meter is known as a lux. Safety regulations require that each point along the mine is lit to a minimum of W lux by a single light bulb. If a point is lit to a total of W lux by two separate light bulbs, but neither light bulb would light that point to at least W lux by itself, the regulation has not been met. Can you determine the minimum number of light bulbs that must be turned on to follow the regulation? If a light bulb lights up the floor of the shaft directly below it with X lux, you can assume that it lights up the entire width of the shaft floor with X lux (i.e. no need to consider the width of the shaft). You are guaranteed that you will be able to fulfill the safety regulation with some combination of bulbs. Input The first line of input contains three space-separated integers: the length of the shaft (in meters), 1 <= S <= 10^6, the number of light bulbs $1 <= N <= 10^6$ and the required minimum brightness (in lux) 1 <= W <= 1\\, 000. Each of the next N lines contains three space-separated values containing information pertaining to the N^{th} bulb: the distance (an integer in meters) of the bulb from the shaft entrance $0 <= E <= S$, the height (a float in meters) of the bulb from the floor of the shaft $0 <= H <= 100$, and the luminosity (an integer in lumens) 0 <= L <= 10^6. Output The first (and only) line of output is the minimum number of light bulbs you can turn on to fulfill the safety regulation.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/edgarmine/file/statement/en/img-0001.png\" alt=\"/problems/edgarmine/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Illustration by John Henke</div></div><p>The year is 1894. Mines has just acquired the Edgar Mine inIdaho Springs, Colorado and it’s your job as the mine foremanto see what Mines has just purchased.</p><p>While exploring the mine, you notice that there are a fewdifferent strands of light bulbs all hanging at differentheights from the ceiling of the mine shaft, and all of thelights are on, which is rather blinding (and wasteful).Electricity prices at the mine are extremely high due to theremote location.</p><p>The previous electrical engineer for the mine has diagramsthat provide the exact height from the floor (in meters) andluminosity of each light bulb (in lumens). The brightness of alight bulb <span class=\"tex2jax_process\">$B$</span> can becalculated using the inverse-square law:</p><span class=\"tex2jax_process\">\\[ B = \\frac{L}{4 \\pi D^2} \\]</span><p>where,</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$L=\\text {the luminosity(in lumens)}$</span>, and</p></li><li><p><span class=\"tex2jax_process\">$D = \\text {the distancefrom the bulb (in meters)}$</span>.</p></li></ul><p>One lumen per square meter is known as a lux.</p><p>Safety regulations require that each point along the mine islit to a minimum of <span class=\"tex2jax_process\">$W$</span>lux by a single light bulb. If a point is lit to a total of<span class=\"tex2jax_process\">$W$</span> lux by two separatelight bulbs, but neither light bulb would light that point toat least <span class=\"tex2jax_process\">$W$</span> lux byitself, the regulation has not been met. Can you determine theminimum number of light bulbs that must be turned on to followthe regulation?</p><p>If a light bulb lights up the floor of the shaft directlybelow it with <span class=\"tex2jax_process\">$X$</span> lux, youcan assume that it lights up the entire width of the shaftfloor with <span class=\"tex2jax_process\">$X$</span> lux (i.e.no need to consider the width of the shaft). You are guaranteedthat you will be able to fulfill the safety regulation withsome combination of bulbs.</p><h2>Input</h2><p>The first line of input contains three space-separatedintegers: the length of the shaft (in meters), <span class=\"tex2jax_process\">$1 \\leq S \\leq 10^6$</span>, the number oflight bulbs <span class=\"tex2jax_process\">$1 \\leq N \\leq10^6$</span> and the required minimum brightness (in lux)<span class=\"tex2jax_process\">$1 \\leq W \\leq 1\\, 000$</span>.Each of the next <span class=\"tex2jax_process\">$N$</span> linescontains three space-separated values containing informationpertaining to the <span class=\"tex2jax_process\">$N^{th}$</span>bulb: the distance (an integer in meters) of the bulb from theshaft entrance <span class=\"tex2jax_process\">$0 \\leq E \\leqS$</span>, the height (a float in meters) of the bulb from thefloor of the shaft <span class=\"tex2jax_process\">$0 \\leq H \\leq100$</span>, and the luminosity (an integer in lumens)<span class=\"tex2jax_process\">$0 \\leq L \\leq 10^6$</span>.</p><h2>Output</h2><p>The first (and only) line of output is the minimum number oflight bulbs you can turn on to fulfill the safetyregulation.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three space-separatedintegers: the length of the shaft (in meters), <span class=\"tex2jax_process\">$1 \\leq S \\leq 10^6$</span>, the number oflight bulbs <span class=\"tex2jax_process\">$1 \\leq N \\leq10^6$</span> and the required minimum brightness (in lux)<span class=\"tex2jax_process\">$1 \\leq W \\leq 1\\, 000$</span>.Each of the next <span class=\"tex2jax_process\">$N$</span> linescontains three space-separated values containing informationpertaining to the <span class=\"tex2jax_process\">$N^{th}$</span>bulb: the distance (an integer in meters) of the bulb from theshaft entrance <span class=\"tex2jax_process\">$0 \\leq E \\leqS$</span>, the height (a float in meters) of the bulb from thefloor of the shaft <span class=\"tex2jax_process\">$0 \\leq H \\leq100$</span>, and the luminosity (an integer in lumens)<span class=\"tex2jax_process\">$0 \\leq L \\leq 10^6$</span>.</p>",
+    "text": "The first line of input contains three space-separated integers: the length of the shaft (in meters), 1 <= S <= 10^6, the number of light bulbs $1 <= N <= 10^6$ and the required minimum brightness (in lux) 1 <= W <= 1\\, 000. Each of the next N lines contains three space-separated values containing information pertaining to the N^{th} bulb: the distance (an integer in meters) of the bulb from the shaft entrance $0 <= E <= S$, the height (a float in meters) of the bulb from the floor of the shaft $0 <= H <= 100$, and the luminosity (an integer in lumens) 0 <= L <= 10^6."
+  },
+  "OutputSection": {
+    "html": "<p>The first (and only) line of output is the minimum number oflight bulbs you can turn on to fulfill the safetyregulation.</p>",
+    "text": "The first (and only) line of output is the minimum number of light bulbs you can turn on to fulfill the safety regulation."
+  },
+  "SampleIO": [
+    {
+      "input": "10 10 50\n2 0.5 3000\n4 0.5 3000\n6 0.5 3000\n8 0.5 3000\n9 1 2000\n1 2 4000\n2 4 5000\n4 1.25 4000\n8 3 10000\n10 5 10000",
+      "output": "3"
+    },
+    {
+      "input": "10 11 50\n2 0.5 3000\n4 0.5 3000\n6 0.5 3000\n8 0.5 3000\n9 1 2000\n1 2 4000\n2 4 5000\n4 1.25 4000\n8 3 10000\n10 5 10000\n9 0.5 75000",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Henke"
+    ],
+    "source": "CS@Mines High School Programming Competition 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.16",
+    "shortest": "173",
+    "fullSolves": "9",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

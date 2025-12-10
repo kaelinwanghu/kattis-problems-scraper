@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/gunslingers",
+  "ProblemTitle": "Gunslingers",
+  "ProblemSlug": "gunslingers",
+  "ProblemDescription": "There are n gunslingers named $G_1, G_2, \\ldots , G_n in an n$-way duel. Only one can make it out. The rules of the duel are as follows: The gunslingers stand in a circle in the order $G_1, G_2, \\ldots , G_n$ and take turns shooting in a cycle. (G_1 shoots if not eliminated, then G_2 shoots if not eliminated, and so on until G_n, skipping over eliminated gunslingers. Then the cycle repeats.) Each gunslinger G_i has a non-zero chance h_i to hit their target. On each gunslinger’s turn, they must aim and shoot at one other surviving gunslinger. If they hit, the target is eliminated. If they miss, nothing happens. (Gunslingers cannot intentionally miss and must aim at another gunslinger. They cannot shoot themselves.) After the shot, the turn goes to the next surviving gunslinger in the cycle. The duel ends when there is exactly one gunslinger remaining. That gunslinger wins. Each gunslinger wants to win, so they will aim at whichever target gives them the greatest chance of winning. Such a target is considered an optimal target. If a gunslinger misses, other gunslingers cannot identify who the target was. Therefore, when calculating an optimal target, a gunslinger does not care about what happens if they miss. (This is because if a gunslinger misses, the choice of target cannot influence any other gunslingers’ decisions, so it doesn’t matter who they had aimed at.) Additionally, if there are multiple optimal targets that would lead to the same winning chance, they will aim at the earliest gunslinger in the original input order. (E.g. If G_1, G_4, and G_5 are all optimal targets, the current gunslinger will aim at G_1 because 1 < 4 < 5.) All gunslingers are aware of the preference for aiming at earlier-input-order gunslingers. Calculate the winning chances for each gunslinger if all of them aim by the given rules and all know that all others aim by the given rules. Example Explanation of Sample 2: G_1 is guaranteed to lose, because no matter which other gunslinger they eliminate, the other gunslinger will immediately eliminate G_1 afterwards. Because aiming at either G_2 or G_3 yields the same optimal winning chance for G_1 (which is 0%), G_1 chooses to aim at G_2. G_2 is eliminated because G_1 cannot miss, so the turn goes to G_3. G_3 has only one valid target and eliminates G_1, leaving G_3 as the guaranteed winner. Figure 1: G_1 shoots at G_2, then G_3 shoots at G_1, leaving G_3 as the winner. Input The first line of input contains the integer 2 <= n <= 10, the number of gunslingers. The second line of input contains n decimal numbers with up to two decimal places, $0 < h_1, h_2, \\ldots , h_n <= 1, where h_i is chance for G_i$ to hit their target. Output Output should contain n lines. The i{\\text{th}} line should contain the probability that G_i wins the duel. Values must be within 10^{-6} of the correct answer to be accepted.",
+  "ProblemDescriptionHtml": "<p>There are <span class=\"tex2jax_process\">$n$</span>gunslingers named <span class=\"tex2jax_process\">$G_1, G_2,\\ldots , G_n$</span> in an <span class=\"tex2jax_process\">$n$</span>-way duel. Only one can make itout. The rules of the duel are as follows:</p><ol class=\"enumerate\"><li><p>The gunslingers stand in a circle in the order<span class=\"tex2jax_process\">$G_1, G_2, \\ldots ,G_n$</span> and take turns shooting in a cycle.(<span class=\"tex2jax_process\">$G_1$</span> shoots if noteliminated, then <span class=\"tex2jax_process\">$G_2$</span>shoots if not eliminated, and so on until <span class=\"tex2jax_process\">$G_n$</span>, skipping over eliminatedgunslingers. Then the cycle repeats.)</p></li><li><p>Each gunslinger <span class=\"tex2jax_process\">$G_i$</span> has a non-zero chance<span class=\"tex2jax_process\">$h_i$</span> to hit theirtarget. On each gunslinger’s turn, they must aim and shootat one other surviving gunslinger. If they hit, the targetis eliminated. If they miss, nothing happens.</p><p>(Gunslingers cannot intentionally miss and must aim atanother gunslinger. They cannot shoot themselves.)</p></li><li><p>After the shot, the turn goes to the next survivinggunslinger in the cycle.</p></li><li><p>The duel ends when there is exactly one gunslingerremaining. That gunslinger wins.</p></li></ol><p>Each gunslinger wants to win, so they will aim at whichevertarget gives them the greatest chance of winning. Such a targetis considered an optimal target.</p><p>If a gunslinger misses, other gunslingers <i class=\"itshape\">cannot</i> identify who the target was. Therefore,when calculating an optimal target, a gunslinger does not careabout what happens if they miss. (This is because if agunslinger misses, the choice of target cannot influence anyother gunslingers’ decisions, so it doesn’t matter who they hadaimed at.)</p><p>Additionally, if there are multiple optimal targets thatwould lead to the same winning chance, they will aim at theearliest gunslinger in the original input order. (E.g. If<span class=\"tex2jax_process\">$G_1$</span>, <span class=\"tex2jax_process\">$G_4$</span>, and <span class=\"tex2jax_process\">$G_5$</span> are all optimal targets, thecurrent gunslinger will aim at <span class=\"tex2jax_process\">$G_1$</span> because <span class=\"tex2jax_process\">$1 &lt; 4 &lt; 5$</span>.) All gunslingersare aware of the preference for aiming at earlier-input-ordergunslingers.</p><p>Calculate the winning chances for each gunslinger if all ofthem aim by the given rules and all know that all others aim bythe given rules.</p><h2>Example</h2><p><b class=\"bfseries\">Explanation of Sample 2:</b><br><span class=\"tex2jax_process\">$G_1$</span> is guaranteed tolose, because no matter which other gunslinger they eliminate,the other gunslinger will immediately eliminate <span class=\"tex2jax_process\">$G_1$</span> afterwards. Because aiming ateither <span class=\"tex2jax_process\">$G_2$</span> or<span class=\"tex2jax_process\">$G_3$</span> yields the sameoptimal winning chance for <span class=\"tex2jax_process\">$G_1$</span> (which is 0%), <span class=\"tex2jax_process\">$G_1$</span> chooses to aim at <span class=\"tex2jax_process\">$G_2$</span>. <span class=\"tex2jax_process\">$G_2$</span> is eliminated because<span class=\"tex2jax_process\">$G_1$</span> cannot miss, so theturn goes to <span class=\"tex2jax_process\">$G_3$</span>.<span class=\"tex2jax_process\">$G_3$</span> has only one validtarget and eliminates <span class=\"tex2jax_process\">$G_1$</span>, leaving <span class=\"tex2jax_process\">$G_3$</span> as the guaranteed winner.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/gunslingers/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=10cm]{sample2.png}\" style=\"width:10cm\"><div class=\"caption\"><b>Figure 1</b>: <span class=\"tex2jax_process\">$G_1$</span> shoots at <span class=\"tex2jax_process\">$G_2$</span>, then <span class=\"tex2jax_process\">$G_3$</span> shoots at <span class=\"tex2jax_process\">$G_1$</span>, leaving <span class=\"tex2jax_process\">$G_3$</span> as the winner.</div></center></div><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$2 \\leq n \\leq 10$</span>, the number ofgunslingers.<br>The second line of input contains <span class=\"tex2jax_process\">$n$</span> decimal numbers with up to twodecimal places, <span class=\"tex2jax_process\">$0 &lt; h_1, h_2,\\ldots , h_n \\leq 1$</span>, where <span class=\"tex2jax_process\">$h_i$</span> is chance for <span class=\"tex2jax_process\">$G_i$</span> to hit their target.</p><h2>Output</h2><p>Output should contain <span class=\"tex2jax_process\">$n$</span> lines.<br>The <span class=\"tex2jax_process\">$i{\\text{th}}$</span> lineshould contain the probability that <span class=\"tex2jax_process\">$G_i$</span> wins the duel. Values must bewithin <span class=\"tex2jax_process\">$10^{-6}$</span> of thecorrect answer to be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$2 \\leq n \\leq 10$</span>, the number ofgunslingers.<br>The second line of input contains <span class=\"tex2jax_process\">$n$</span> decimal numbers with up to twodecimal places, <span class=\"tex2jax_process\">$0 &lt; h_1, h_2,\\ldots , h_n \\leq 1$</span>, where <span class=\"tex2jax_process\">$h_i$</span> is chance for <span class=\"tex2jax_process\">$G_i$</span> to hit their target.</p>",
+    "text": "The first line of input contains the integer 2 <= n <= 10, the number of gunslingers. The second line of input contains n decimal numbers with up to two decimal places, $0 < h_1, h_2, \\ldots , h_n <= 1, where h_i is chance for G_i$ to hit their target."
+  },
+  "OutputSection": {
+    "html": "<p>Output should contain <span class=\"tex2jax_process\">$n$</span> lines.<br>The <span class=\"tex2jax_process\">$i{\\text{th}}$</span> lineshould contain the probability that <span class=\"tex2jax_process\">$G_i$</span> wins the duel. Values must bewithin <span class=\"tex2jax_process\">$10^{-6}$</span> of thecorrect answer to be accepted.</p>",
+    "text": "Output should contain n lines. The i{\\text{th}} line should contain the probability that G_i wins the duel. Values must be within 10^{-6} of the correct answer to be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n0.5 0.5",
+      "output": "0.6666666667\n0.3333333333"
+    },
+    {
+      "input": "3\n1.0 1.0 1.0",
+      "output": "0.0\n0.0\n1.0"
+    },
+    {
+      "input": "4\n1.0 0.5 1.0 1.0",
+      "output": "0.0\n0.0\n0.0\n1.0"
+    },
+    {
+      "input": "4\n0.9 0.9 0.5 0.8",
+      "output": "0.0424424460\n0.0671465764\n0.2986148178\n0.5917961598"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "John Zheng"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "968",
+    "fullSolves": "14",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

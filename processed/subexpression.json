@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/subexpression",
+  "ProblemTitle": "Common Subexpression Elimination",
+  "ProblemSlug": "subexpression",
+  "ProblemDescription": "Let the set \\Sigma consist of all words composed of 1–4 lower case letters, such as the words “a”, “b”, “f”, “aa”, “fun” and “kvqf”. Consider expressions according to the grammar with the two rules\\[ \\begin{array}{l} \\mathit{E} \\to f \\\\ \\mathit{E} \\to f(E,E) \\\\ \\end{array} \\] for every symbol $f \\in \\Sigma $. Any expression can easily be represented as a tree according to its syntax. For example, the expression a(b(f(a,a),b(f(a,a),f)),f(b(f(a,a),b(f(a,a),f)),f)) is represented by the tree on the left in the following figure: Last night you dreamt of a great invention which considerably reduces the size of the representation: use a graph instead of a tree, to share common subexpressions. For example, the expression above can be represented by the graph on the right in the figure. While the tree contains 21 nodes, the graph just contains 7 nodes. Since the tree on the left in the figure is also a graph, the representation using graphs is not necessarily unique. Given an expression, find a graph representing the expression with as few nodes as possible! Input The first line of the input contains the number c ($1 <= c <= 200$), the number of expressions. Each of the following c lines contains an expression according to the given syntax, without any whitespace. Its tree representation contains at most 50\\, 000 nodes. Output For each expression, print a single line containing a graph representation with as few nodes as possible. The graph representation is written down as a string by replacing the appropriate subexpressions with numbers. Each number points to the root node of the subexpression which should be inserted at that position. Nodes are numbered sequentially, starting with 1; this numbering includes just the nodes of the graph (not those which have been replaced by numbers). Numbers must point to nodes written down before (no forward pointers). For our example, we obtain a(b(f(a,4),b(3,f)),f(2,6)).",
+  "ProblemDescriptionHtml": "<p>Let the set <span class=\"tex2jax_process\">$\\Sigma $</span>consist of all words composed of 1–4 lower case letters, suchas the words “a”, “b”, “f”, “aa”, “fun” and “kvqf”. Considerexpressions according to the grammar with the tworules</p><span class=\"tex2jax_process\">\\[ \\begin{array}{l}\\mathit{E} \\to f \\\\ \\mathit{E} \\to f(E,E) \\\\ \\end{array}\\]</span><p>for every symbol <span class=\"tex2jax_process\">$f \\in \\Sigma$</span>. Any expression can easily be represented as a treeaccording to its syntax. For example, the expression<span class=\"tex2jax_process\">$a(b(f(a,a),b(f(a,a),f)),f(b(f(a,a),b(f(a,a),f)),f))$</span>is represented by the tree on the left in the followingfigure:</p><center><img src=\"/problems/subexpression/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{tree.png}\" style=\"width:80.00%\"></center><p>Last night you dreamt of a great invention whichconsiderably reduces the size of the representation: use agraph instead of a tree, to share common subexpressions. Forexample, the expression above can be represented by the graphon the right in the figure. While the tree contains 21 nodes,the graph just contains 7 nodes.</p><p>Since the tree on the left in the figure is also a graph,the representation using graphs is not necessarily unique.Given an expression, find a graph representing the expressionwith as few nodes as possible!</p><h2>Input</h2><p>The first line of the input contains the number <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq c \\leq 200$</span>), the number of expressions. Each ofthe following <span class=\"tex2jax_process\">$c$</span> linescontains an expression according to the given syntax, withoutany whitespace. Its tree representation contains at most<span class=\"tex2jax_process\">$50\\, 000$</span> nodes.</p><h2>Output</h2><p>For each expression, print a single line containing a graphrepresentation with as few nodes as possible.</p><p>The graph representation is written down as a string byreplacing the appropriate subexpressions with numbers. Eachnumber points to the root node of the subexpression whichshould be inserted at that position. Nodes are numberedsequentially, starting with 1; this numbering includes just thenodes of the graph (not those which have been replaced bynumbers). Numbers must point to nodes written down before (noforward pointers). For our example, we obtain <span class=\"tex2jax_process\">$a(b(f(a,4),b(3,f)),f(2,6))$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the number <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq c \\leq 200$</span>), the number of expressions. Each ofthe following <span class=\"tex2jax_process\">$c$</span> linescontains an expression according to the given syntax, withoutany whitespace. Its tree representation contains at most<span class=\"tex2jax_process\">$50\\, 000$</span> nodes.</p>",
+    "text": "The first line of the input contains the number c ($1 <= c <= 200$), the number of expressions. Each of the following c lines contains an expression according to the given syntax, without any whitespace. Its tree representation contains at most 50\\, 000 nodes."
+  },
+  "OutputSection": {
+    "html": "<p>For each expression, print a single line containing a graphrepresentation with as few nodes as possible.</p><p>The graph representation is written down as a string byreplacing the appropriate subexpressions with numbers. Eachnumber points to the root node of the subexpression whichshould be inserted at that position. Nodes are numberedsequentially, starting with 1; this numbering includes just thenodes of the graph (not those which have been replaced bynumbers). Numbers must point to nodes written down before (noforward pointers). For our example, we obtain <span class=\"tex2jax_process\">$a(b(f(a,4),b(3,f)),f(2,6))$</span>.</p>",
+    "text": "For each expression, print a single line containing a graph representation with as few nodes as possible. The graph representation is written down as a string by replacing the appropriate subexpressions with numbers. Each number points to the root node of the subexpression which should be inserted at that position. Nodes are numbered sequentially, starting with 1; this numbering includes just the nodes of the graph (not those which have been replaced by numbers). Numbers must point to nodes written down before (no forward pointers). For our example, we obtain a(b(f(a,4),b(3,f)),f(2,6))."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nthis(is(a,tiny),tree)\na(b(f(a,a),b(f(a,a),f)),f(b(f(a,a),b(f(a,a),f)),f))\nz(zz(zzzz(zz,z),zzzz(zz,z)),zzzz(zz(zzzz(zz,z),zzzz(zz,z)),z))",
+      "output": "this(is(a,tiny),tree)\na(b(f(a,4),b(3,f)),f(2,6))\nz(zz(zzzz(zz,z),3),zzzz(2,5))"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Walter Guttmann"
+    ],
+    "source": "Northwestern Europe Contest (NWERC) 2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.14",
+    "shortest": "668",
+    "fullSolves": "94",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

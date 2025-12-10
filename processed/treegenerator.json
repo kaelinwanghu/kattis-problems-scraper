@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/treegenerator",
+  "ProblemTitle": "Tree Number Generator",
+  "ProblemSlug": "treegenerator",
+  "ProblemDescription": "Image by Rajesh Misra One day Young Anna comes up with a whimsical idea of using a tree to create a number generator. The generator is created with a modulus m and an internal tree of n nodes numbered from 1 to n. Each tree node is assigned a single digit between 0 to 9. The generator provides a method Get(a, b) that can be used to produce an integer in [0, m). The two arguments a and b specify two tree nodes. The generator walks the path from a to b in the tree, concatenates all the digits along the path (including the digits of node a and b), and obtains a decimal integer v as a result of such digit concatenation. Note that v can be quite large and may contain leading zeroes. The return value of Get(a, b) is v modulo m. Given a tree and the value of m to be used by Anna’s number generator, calculate the return values of q queries Get(a, b). Input The first line of input has three integers n ($2 <= n <= 2 * 10^5), m (1 <= m <= 10^9), and q (1 <= q <= 2 * 10^5$). The next n - 1 lines describe the tree edges. Each line has two integers x, y (1 <= x, y <= n) listing an edge connecting node x and node y. It is guaranteed that those edges form a tree. The next n lines each have a single digit between 0 to 9. The ith digit is assigned to node i. The next q lines each have two integers a, b (1 <= a, b <= n) specifying a query $Get(a, b)$. Output For each Get(a, b) query output its return value on a single line.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/treegenerator/file/statement/en/img-0001.jpg\" alt=\"/problems/treegenerator/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.publicdomainpictures.net/en/view-image.php?image=165896picture=fractal-forest-6\">Rajesh Misra</a></div></div><p>One day Young Anna comes up with a whimsical idea of using atree to create a number generator. The generator is createdwith a modulus <span class=\"tex2jax_process\">$m$</span> and aninternal tree of <span class=\"tex2jax_process\">$n$</span> nodesnumbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. Each tree node isassigned a single digit between <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$9$</span>. The generator provides a method<span class=\"tex2jax_process\">$Get(a, b)$</span> that can beused to produce an integer in <span class=\"tex2jax_process\">$[0, m)$</span>. The two arguments<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> specify two tree nodes. Thegenerator walks the path from <span class=\"tex2jax_process\">$a$</span> to <span class=\"tex2jax_process\">$b$</span> in the tree, concatenates all thedigits along the path (including the digits of node<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>), and obtains a decimal integer<span class=\"tex2jax_process\">$v$</span> as a result of suchdigit concatenation. Note that <span class=\"tex2jax_process\">$v$</span> can be quite large and may containleading zeroes. The return value of <span class=\"tex2jax_process\">$Get(a, b)$</span> is <span class=\"tex2jax_process\">$v$</span> modulo <span class=\"tex2jax_process\">$m$</span>.</p><p>Given a tree and the value of <span class=\"tex2jax_process\">$m$</span> to be used by Anna’s numbergenerator, calculate the return values of <span class=\"tex2jax_process\">$q$</span> queries <span class=\"tex2jax_process\">$Get(a, b)$</span>.</p><h2>Input</h2><p>The first line of input has three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 2 \\cdot 10^5$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq m \\leq 10^9$</span>), and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^5$</span>).</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> linesdescribe the tree edges. Each line has two integers<span class=\"tex2jax_process\">$x, y$</span> (<span class=\"tex2jax_process\">$1 \\leq x, y \\leq n$</span>) listing an edgeconnecting node <span class=\"tex2jax_process\">$x$</span> andnode <span class=\"tex2jax_process\">$y$</span>. It is guaranteedthat those edges form a tree.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachhave a single digit between <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$9$</span>. The <span class=\"tex2jax_process\">$i$</span>th digit is assigned to node<span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines eachhave two integers <span class=\"tex2jax_process\">$a, b$</span>(<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>)specifying a query <span class=\"tex2jax_process\">$Get(a,b)$</span>.</p><h2>Output</h2><p>For each <span class=\"tex2jax_process\">$Get(a, b)$</span>query output its return value on a single line.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input has three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 2 \\cdot 10^5$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq m \\leq 10^9$</span>), and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^5$</span>).</p><p>The next <span class=\"tex2jax_process\">$n - 1$</span> linesdescribe the tree edges. Each line has two integers<span class=\"tex2jax_process\">$x, y$</span> (<span class=\"tex2jax_process\">$1 \\leq x, y \\leq n$</span>) listing an edgeconnecting node <span class=\"tex2jax_process\">$x$</span> andnode <span class=\"tex2jax_process\">$y$</span>. It is guaranteedthat those edges form a tree.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachhave a single digit between <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$9$</span>. The <span class=\"tex2jax_process\">$i$</span>th digit is assigned to node<span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines eachhave two integers <span class=\"tex2jax_process\">$a, b$</span>(<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>)specifying a query <span class=\"tex2jax_process\">$Get(a,b)$</span>.</p>",
+    "text": "The first line of input has three integers n ($2 <= n <= 2 * 10^5), m (1 <= m <= 10^9), and q (1 <= q <= 2 * 10^5). The next n - 1$ lines describe the tree edges. Each line has two integers x, y (1 <= x, y <= n) listing an edge connecting node x and node y. It is guaranteed that those edges form a tree. The next n lines each have a single digit between 0 to 9. The ith digit is assigned to node i. The next q lines each have two integers a, b (1 <= a, b <= n) specifying a query $Get(a, b)$."
+  },
+  "OutputSection": {
+    "html": "<p>For each <span class=\"tex2jax_process\">$Get(a, b)$</span>query output its return value on a single line.</p>",
+    "text": "For each Get(a, b) query output its return value on a single line."
+  },
+  "SampleIO": [
+    {
+      "input": "5 100 4\n1 2\n1 3\n1 4\n5 3\n1\n2\n3\n0\n4\n1 5\n5 1\n4 2\n3 3",
+      "output": "34\n31\n12\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "13 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "2021 ICPC North America Regionals (February 26 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.52",
+    "shortest": "1563",
+    "fullSolves": "61",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

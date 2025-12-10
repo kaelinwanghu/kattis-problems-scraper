@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dfaread",
+  "ProblemTitle": "Deterministic Finite Automata - Read",
+  "ProblemSlug": "dfaread",
+  "ProblemDescription": "You are given a deterministic finite automaton and a list of strings. For each string given, you should determine whether the automaton accepts or rejects the string. Input The first line of input contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that $n * c <= 100\\, 022, 1 <= s <= n, and 0 <= f <= n$. After that a line with the integer m follows, the number of strings to check, where $1 <= m <= 100\\, 000. Then m$ lines follow, each with a string to check. Each string is between 0 and 100\\, 000 characters in length and the total length of all strings combined is at most 100\\, 000. Each string will only consist of characters from the alphabet \\Sigma . Output For each string to check, output a line containing either accept or reject, depending on whether the string was accepted or rejected.",
+  "ProblemDescriptionHtml": "<p>You are given a deterministic finite automaton and a list ofstrings. For each string given, you should determine whetherthe automaton accepts or rejects the string.</p><h2>Input</h2><p>The first line of input contains four positive integers<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$n \\cdot c \\leq 100\\,022$</span>, <span class=\"tex2jax_process\">$1 \\leq s \\leqn$</span>, and <span class=\"tex2jax_process\">$0 \\leq f \\leqn$</span>.</p><p>After that a line with the integer <span class=\"tex2jax_process\">$m$</span> follows, the number of strings tocheck, where <span class=\"tex2jax_process\">$1 \\leq m \\leq 100\\,000$</span>. Then <span class=\"tex2jax_process\">$m$</span>lines follow, each with a string to check. Each string isbetween <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100\\, 000$</span> characters inlength and the total length of all strings combined is at most<span class=\"tex2jax_process\">$100\\, 000$</span>. Each stringwill only consist of characters from the alphabet <span class=\"tex2jax_process\">$\\Sigma $</span>.</p><h2>Output</h2><p>For each string to check, output a line containing either<tt class=\"ttfamily\">accept</tt> or <tt class=\"ttfamily\">reject</tt>, depending on whether the string wasaccepted or rejected.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains four positive integers<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$n \\cdot c \\leq 100\\,022$</span>, <span class=\"tex2jax_process\">$1 \\leq s \\leqn$</span>, and <span class=\"tex2jax_process\">$0 \\leq f \\leqn$</span>.</p><p>After that a line with the integer <span class=\"tex2jax_process\">$m$</span> follows, the number of strings tocheck, where <span class=\"tex2jax_process\">$1 \\leq m \\leq 100\\,000$</span>. Then <span class=\"tex2jax_process\">$m$</span>lines follow, each with a string to check. Each string isbetween <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100\\, 000$</span> characters inlength and the total length of all strings combined is at most<span class=\"tex2jax_process\">$100\\, 000$</span>. Each stringwill only consist of characters from the alphabet <span class=\"tex2jax_process\">$\\Sigma $</span>.</p>",
+    "text": "The first line of input contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that $n * c <= 100\\, 022, 1 <= s <= n, and 0 <= f <= n. After that a line with the integer m$ follows, the number of strings to check, where $1 <= m <= 100\\, 000. Then m$ lines follow, each with a string to check. Each string is between 0 and 100\\, 000 characters in length and the total length of all strings combined is at most 100\\, 000. Each string will only consist of characters from the alphabet \\Sigma ."
+  },
+  "OutputSection": {
+    "html": "<p>For each string to check, output a line containing either<tt class=\"ttfamily\">accept</tt> or <tt class=\"ttfamily\">reject</tt>, depending on whether the string wasaccepted or rejected.</p>",
+    "text": "For each string to check, output a line containing either accept or reject, depending on whether the string was accepted or rejected."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2 1 1\nab\n1\n1 2\n1 3\n3 3\n6\n\na\naa\nab\nabba\naabaababa",
+      "output": "accept\naccept\naccept\nreject\nreject\naccept"
+    },
+    {
+      "input": "1 4 1 0\nacgt\n\n1 1 1 1\n3\n\nagaga\ngattaca",
+      "output": "reject\nreject\nreject"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Arnar Bjarni Arnarson"
+    ],
+    "source": "E-402-STFO 2024 Module 2",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "157",
+    "fullSolves": "99",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/stringfactoring",
+  "ProblemTitle": "String Factoring",
+  "ProblemSlug": "stringfactoring",
+  "ProblemDescription": "Spotting patterns in seemingly random strings is a problem with many applications. E.g., in our efforts to understand the genome we investigate the structure of DNA strings. In data compression we are interested in finding repetitions, so the data can be represented more efficiently with pointers. Another plausible example arises from the area of artificial intelligence, as how to interpret information given to you in a language you do not know. The natural thing to do in order to decode the information message would be to look for repetitions in it. So if the SETI project (the Search for Extra Terrestrial Intelligence) ever get a signal in the H21-spectra, we need to know how to decompose it. One way of capturing the redundancy of a string is to find its factoring. If two or more identical substrings A follow each other in a string S, we can represent this aprt of S as the substring A, enclosed by parentheses, raised to the power of the number of repetitions. E.g., the string DOODOO can be factored as (DOO)^2, but also as (D(O)^2)^2. Naturally, the latter factoring is considered better since it cannot be factored any further. We say that a factoring is irreducible if it does not contain any consecutive repetition of a substring. A string may have several irreducible factorings, as seen by the example string POPPOP. It can be factored as (POP)^2, as well as PO(P)^2OP. The first factoring has a shorter representation and motivates the following definition. The weigh of a factoring equals the number of characters in it, excluding the parentheses and the exponents. Thus the weight of (POP)^2 is 3, whereas PO(P)^2OP has weight 5. A maximal facotring is a factoring with the smallest possible weight. It should be clear that a maximal factoring is always an irreducible one, but there may still be several maximal factorings. E.g., the string ABABA has two maximal factorings (AB)^2A and A(BA)^2. Input The input consists of a single line, containing a string of at least one, but at most 200 characters from the capital alphabet A-Z. Output Output the weight of a maximal factoring of the input string.",
+  "ProblemDescriptionHtml": "<p>Spotting patterns in seemingly random strings is a problemwith many applications. E.g., in our efforts to understand thegenome we investigate the structure of DNA strings. In datacompression we are interested in finding repetitions, so thedata can be represented more efficiently with pointers. Anotherplausible example arises from the area of artificialintelligence, as how to interpret information given to you in alanguage you do not know. The natural thing to do in order todecode the information message would be to look for repetitionsin it. So if the SETI project (the Search for Extra TerrestrialIntelligence) ever get a signal in the H21-spectra, we need toknow how to decompose it.</p><p>One way of capturing the redundancy of a string is to findits factoring. If two or more identical substrings <span class=\"tex2jax_process\">$A$</span> follow each other in a string<span class=\"tex2jax_process\">$S$</span>, we can represent thisaprt of <span class=\"tex2jax_process\">$S$</span> as thesubstring <span class=\"tex2jax_process\">$A$</span>, enclosed byparentheses, raised to the power of the number of repetitions.E.g., the string <span class=\"tex2jax_process\">$DOODOO$</span>can be factored as <span class=\"tex2jax_process\">$(DOO)^2$</span>, but also as <span class=\"tex2jax_process\">$(D(O)^2)^2$</span>. Naturally, the latterfactoring is considered better since it cannot be factored anyfurther. We say that a factoring is irreducible if it does notcontain any consecutive repetition of a substring. A string mayhave several irreducible factorings, as seen by the examplestring <span class=\"tex2jax_process\">$POPPOP$</span>. It can befactored as <span class=\"tex2jax_process\">$(POP)^2$</span>, aswell as <span class=\"tex2jax_process\">$PO(P)^2OP$</span>. Thefirst factoring has a shorter representation and motivates thefollowing definition. The <em>weigh</em> of a factoring equalsthe number of characters in it, <em>excluding</em> theparentheses and the exponents. Thus the weight of <span class=\"tex2jax_process\">$(POP)^2$</span> is <span class=\"tex2jax_process\">$3$</span>, whereas <span class=\"tex2jax_process\">$PO(P)^2OP$</span> has weight <span class=\"tex2jax_process\">$5$</span>. A <em>maximal</em> facotring is afactoring with the smallest possible weight. It should be clearthat a maximal factoring is always an irreducible one, butthere may still be several maximal factorings. E.g.,&nbsp;thestring <span class=\"tex2jax_process\">$ABABA$</span> has twomaximal factorings <span class=\"tex2jax_process\">$(AB)^2A$</span> and <span class=\"tex2jax_process\">$A(BA)^2$</span>.</p><h2>Input</h2><p>The input consists of a single line, containing a string ofat least one, but at most <span class=\"tex2jax_process\">$200$</span> characters from the capitalalphabet A-Z.</p><h2>Output</h2><p>Output the weight of a maximal factoring of the inputstring.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line, containing a string ofat least one, but at most <span class=\"tex2jax_process\">$200$</span> characters from the capitalalphabet A-Z.</p>",
+    "text": "The input consists of a single line, containing a string of at least one, but at most 200 characters from the capital alphabet A-Z."
+  },
+  "OutputSection": {
+    "html": "<p>Output the weight of a maximal factoring of the inputstring.</p>",
+    "text": "Output the weight of a maximal factoring of the input string."
+  },
+  "SampleIO": [
+    {
+      "input": "PRATTATTATTIC",
+      "output": "6"
+    },
+    {
+      "input": "GGGGGGGGG",
+      "output": "1"
+    },
+    {
+      "input": "PRIME",
+      "output": "5"
+    },
+    {
+      "input": "BABBABABBABBA",
+      "output": "6"
+    },
+    {
+      "input": "ARPARPARPARPAR",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "source": "Swedish Championships 2000",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "336",
+    "fullSolves": "196",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "232"
+    ]
+  }
+}

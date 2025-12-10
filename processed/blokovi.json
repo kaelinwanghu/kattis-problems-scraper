@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/blokovi",
+  "ProblemTitle": "Blokovi",
+  "ProblemSlug": "blokovi",
+  "ProblemDescription": "N rectangles with given masses $m_1, m_2, \\ldots , m_ N, fixed length l = 2 and height h$ are arranged in a Cartesian plane such that: rectangle edges are parallel to the coordinate axes; the y-coordinates of the lower horizontal edges are distinct and assume the following values: $0, h, 2h, 3h, ..., (N - 1)h$; the lowest rectangle’s lower left corner has coordinates (-2, 0), while the lower right corner coincides with the origin. The X-centre of a rectangle is the x-coordinate of the midpoint of its lower edge. The X-barycentre of one or more rectangles is the weighted average of their X-centres. It is computed as\\[ \\operatorname {Xbarycentre} = \\frac{\\sum _ i m_ i * \\operatorname {Xcentre}(i)}{\\sum _ i m_ i} \\] In other words, the mass of each rectangle is multiplied by its X-centre and the sum of these products is then divided by the total mass of the rectangles. An arrangement is stable if, for each rectangle A, the X-barycentre of the set of rectangles above A has distance at most 1 from the X-centre of A (i.e., is contained in the x-interval that covers A). Intuitively, stability of an arrangement can be understood as the precondition for the arrangement to not fall apart. The arrangement in the figure on the left is unstable since the X-barycentre of the top two rectangles falls outside the rectangle underneath (the distance of the X-barycentre to the X-centre of the underlying rectangle is greater than 1). The arrangement in the figure on the right is stable. Given the masses of all rectangles, find the largest (“rightmost”) possible x-coordinate of any rectangle corner in a stable arrangement. You are not allowed to change the order of rectangles (they are given from the lowest to the highest one). Input The first line of input contains the positive integer N (2 \\le N \\le 300\\, 000), the number of rectangles. Each of the next N lines contains a single positive integer less than 10\\, 000, the mass of a rectangle. The masses are given in order from the lowest to the highest rectangle. Output The first and only line of output must contain the required rightmost x-coordinate, with an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p><span class=\"tex2jax_process\">$N$</span> rectangles withgiven masses <span class=\"tex2jax_process\">$m_1, m_2, \\ldots ,m_ N$</span>, fixed length <span class=\"tex2jax_process\">$l =2$</span> and height <span class=\"tex2jax_process\">$h$</span>are arranged in a Cartesian plane such that:</p><ul class=\"itemize\"><li><p>rectangle edges are parallel to the coordinate axes;</p></li><li><p>the <span class=\"tex2jax_process\">$y$</span>-coordinatesof the lower horizontal edges are distinct and assume thefollowing values: <span class=\"tex2jax_process\">$0, h, 2h,3h, ..., (N - 1)h$</span>;</p></li><li><p>the lowest rectangle’s lower left corner has coordinates<span class=\"tex2jax_process\">$(-2, 0)$</span>, while thelower right corner coincides with the origin.</p></li></ul><div class=\"figure\"><center><img src=\"/problems/blokovi/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{fig1}\" style=\"width:30.00%\"> <img src=\"/problems/blokovi/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{fig2}\" style=\"width:30.00%\"></center></div><p>The <em><span class=\"tex2jax_process\">$X$</span>-centre</em>of a rectangle is the <span class=\"tex2jax_process\">$x$</span>-coordinate of the midpoint of itslower edge. The <em><span class=\"tex2jax_process\">$X$</span>-barycentre</em> of one or morerectangles is the weighted average of their <span class=\"tex2jax_process\">$X$</span>-centres. It is computedas</p><span class=\"tex2jax_process\">\\[ \\operatorname{Xbarycentre} = \\frac{\\sum _ i m_ i \\cdot \\operatorname{Xcentre}(i)}{\\sum _ i m_ i} \\]</span><p>In other words, the mass of each rectangle is multiplied byits <span class=\"tex2jax_process\">$X$</span>-centre and the sumof these products is then divided by the total mass of therectangles.</p><p>An arrangement is <em>stable</em> if, for each rectangle<span class=\"tex2jax_process\">$A$</span>, the <span class=\"tex2jax_process\">$X$</span>-barycentre of the set ofrectangles above <span class=\"tex2jax_process\">$A$</span> hasdistance at most <span class=\"tex2jax_process\">$1$</span> fromthe <span class=\"tex2jax_process\">$X$</span>-centre of<span class=\"tex2jax_process\">$A$</span> (i.e., is contained inthe x-interval that covers A).</p><p>Intuitively, stability of an arrangement can be understoodas the precondition for the arrangement to <em>not fallapart</em>. The arrangement in the figure on the left isunstable since the <span class=\"tex2jax_process\">$X$</span>-barycentre of the top tworectangles falls outside the rectangle underneath (the distanceof the <span class=\"tex2jax_process\">$X$</span>-barycentre tothe <span class=\"tex2jax_process\">$X$</span>-centre of theunderlying rectangle is greater than <span class=\"tex2jax_process\">$1$</span>). The arrangement in the figure onthe right is stable.</p><p>Given the masses of all rectangles, find the largest(“rightmost”) possible <span class=\"tex2jax_process\">$x$</span>-coordinate of any rectangle cornerin a stable arrangement. You are not allowed to change theorder of rectangles (they are given from the lowest to thehighest one).</p><h2>Input</h2><p>The first line of input contains the positive integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\le N \\le 300\\, 000$</span>), the numberof rectangles.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains a single positive integer less than <span class=\"tex2jax_process\">$10\\, 000$</span>, the mass of a rectangle.The masses are given in order <em>from the lowest to thehighest</em> rectangle.</p><h2>Output</h2><p>The first and only line of output must contain the requiredrightmost <span class=\"tex2jax_process\">$x$</span>-coordinate,with an absolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the positive integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2 \\le N \\le 300\\, 000$</span>), the numberof rectangles.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains a single positive integer less than <span class=\"tex2jax_process\">$10\\, 000$</span>, the mass of a rectangle.The masses are given in order <em>from the lowest to thehighest</em> rectangle.</p>",
+    "text": "The first line of input contains the positive integer N (2 \\le N \\le 300\\, 000), the number of rectangles. Each of the next N lines contains a single positive integer less than 10\\, 000, the mass of a rectangle. The masses are given in order from the lowest to the highest rectangle."
+  },
+  "OutputSection": {
+    "html": "<p>The first and only line of output must contain the requiredrightmost <span class=\"tex2jax_process\">$x$</span>-coordinate,with an absolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "The first and only line of output must contain the required rightmost x-coordinate, with an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1\n1",
+      "output": "1.00000000"
+    },
+    {
+      "input": "3\n1\n1\n1",
+      "output": "1.50000000"
+    },
+    {
+      "input": "3\n1\n1\n9",
+      "output": "1.90000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Anton Grbin"
+    ],
+    "source": "Croatian Open Competition in Informatics 2011/2012, contest #5",
+    "fastest": "0.02",
+    "shortest": "70",
+    "fullSolves": "17",
+    "ratio": "55%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

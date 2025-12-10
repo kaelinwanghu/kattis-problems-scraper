@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/deduplicatingfiles",
+  "ProblemTitle": "Deduplicating Files",
+  "ProblemSlug": "deduplicatingfiles",
+  "ProblemDescription": "Computer filesystems are often filled with multiple copies of identical files. These identical files take up unnecessary space, since one copy, plus appropriate file system links, are sufficient to represent all the copies. A simple way to combat this problem is to compare all pairs of files, removing all duplicates. Comparing all pairs of n files requires n(n-1)/2 comparisons, which can be quite large, since n may be very large. Compounding the problem is the fact that comparing two files is slow, especially if they are large and mostly the same. One way to reduce this cost is to convert each file to a short string (called a hash) using a deterministic hash function, and then compare these hashes (instead of whole files) to identify potential matches. If two hashes don’t match, neither do their corresponding files. If two hashes do match, it may be because their corresponding files are identical, or because there is a hash collision (two different files that produce the same hash). The most straightforward way to determine this is to compare the files directly. For this problem, write a program which determines file duplicates using hashing (to identify potential duplicates and eliminate impossible ones). The hash function is simple, taking as input the entire file, and producing as output one byte. The output is the exclusive or (XOR) of the ASCII value of every byte in the input. Input Input consists of up to 250 test cases. Each test case begins with an integer $1 <= n <= 500$ indicating the number of files. This is followed by n lines, each representing one file. Each line has 1 to 50 characters, using only the characters a–z, A–Z, space, and period (.). Input ends when n = 0. Output For each test case, print the number of unique files and the number of hash collisions between all pairs of files.",
+  "ProblemDescriptionHtml": "<p>Computer filesystems are often filled with multiple copiesof identical files. These identical files take up unnecessaryspace, since one copy, plus appropriate file system links, aresufficient to represent all the copies. A simple way to combatthis problem is to compare all pairs of files, removing allduplicates.</p><p>Comparing all pairs of <span class=\"tex2jax_process\">$n$</span> files requires <span class=\"tex2jax_process\">$n(n-1)/2$</span> comparisons, which can bequite large, since <span class=\"tex2jax_process\">$n$</span> maybe very large. Compounding the problem is the fact thatcomparing two files is slow, especially if they are large andmostly the same.</p><p>One way to reduce this cost is to convert each file to ashort string (called a hash) using a deterministic hashfunction, and then compare these hashes (instead of wholefiles) to identify potential matches. If two hashes don’tmatch, neither do their corresponding files. If two hashes domatch, it may be because their corresponding files areidentical, or because there is a hash collision (two differentfiles that produce the same hash). The most straightforward wayto determine this is to compare the files directly.</p><p>For this problem, write a program which determines fileduplicates using hashing (to identify potential duplicates andeliminate impossible ones). The hash function is simple, takingas input the entire file, and producing as output one byte. Theoutput is the exclusive or (XOR) of the ASCII value of everybyte in the input.</p><h2>Input</h2><p>Input consists of up to <span class=\"tex2jax_process\">$250$</span> test cases. Each test casebegins with an integer <span class=\"tex2jax_process\">$1 \\leq n\\leq 500$</span> indicating the number of files. This isfollowed by <span class=\"tex2jax_process\">$n$</span> lines,each representing one file. Each line has <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$50$</span> characters, using only thecharacters a–z, A–Z, space, and period (.). Input ends when<span class=\"tex2jax_process\">$n = 0$</span>.</p><h2>Output</h2><p>For each test case, print the number of unique files and thenumber of hash collisions between all pairs of files.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of up to <span class=\"tex2jax_process\">$250$</span> test cases. Each test casebegins with an integer <span class=\"tex2jax_process\">$1 \\leq n\\leq 500$</span> indicating the number of files. This isfollowed by <span class=\"tex2jax_process\">$n$</span> lines,each representing one file. Each line has <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$50$</span> characters, using only thecharacters a–z, A–Z, space, and period (.). Input ends when<span class=\"tex2jax_process\">$n = 0$</span>.</p>",
+    "text": "Input consists of up to 250 test cases. Each test case begins with an integer $1 <= n <= 500$ indicating the number of files. This is followed by n lines, each representing one file. Each line has 1 to 50 characters, using only the characters a–z, A–Z, space, and period (.). Input ends when n = 0."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, print the number of unique files and thenumber of hash collisions between all pairs of files.</p>",
+    "text": "For each test case, print the number of unique files and the number of hash collisions between all pairs of files."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nfour score and seven years ago\nscore four and seven years ago\nfour score and seven years ago\nask not what your country can do for you\n4\nthe quick brown fox jumped over the lazy dog\nover the lazy dog the quick brown fox jumped\nthe lazy quick fox jumped over the brown dog\nthe quick lazy dog over the brown fox jumped\n0",
+      "output": "3 2\n4 6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "245",
+    "fullSolves": "1165",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

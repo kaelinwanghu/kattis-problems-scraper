@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/drowssap",
+  "ProblemTitle": "Drowssap",
+  "ProblemSlug": "drowssap",
+  "ProblemDescription": "It’s a typical friday evening and Tyko is busy coding away at his dads computer. Tyko is coding all sorts of advanced programs such as machine learning algorithms, competitive programming problems and of course some nice sorting algorithm visualizers! \"Five more minutes, then you have to turn off the computer Tyko! That is enough screen time for today!\", Tyko hears from the kitchen. This is bad news! Not only will Tyko not get to enjoy programming more this evening but his fans will have to wait longer before he posts another sorting algorithm compilation. But fear not! Tyko has a plan. His dad being the tech-savvy guy he is, he has of course coded the password verification algorithm to the computer himself. Tyko has dug through all the files on the computer and found it, written below, in Python: def rotate(msg, amount): return ((msg >> amount) | (msg << (20 - amount))) & 0xfffff def transform(msg): msg = msg & 0xffffffffff a = msg & 0xfffff a = rotate(a, 6) a = a ^ 0xc21f3 a = a | 0xaaaaa b = (msg >> 20) & 0xfffff b = b ^ a b = b | 0xaaaaa b = b ^ 0xbf83f b = rotate(b, 6) a = a ^ b return (a << 20) | b If Tyko can find a password that when passed through the above transform function, produces the correct result, he can continue coding even after his dad has logged him out of the computer. Naturally, Tyko has already figured out how to do this but he is a little busy finding a way to distract his dad from finding out that he will continue to use the computer. Perhaps you can help Tyko? Input A single integer T ($0 <= T < 2^{40}$). Output A single integer X (0 <= X < 2^{40}) such that \\texttt{transform}(X)=T.",
+  "ProblemDescriptionHtml": "<p>It’s a typical friday evening and Tyko is busy coding awayat his dads computer. Tyko is coding all sorts of advancedprograms such as machine learning algorithms, competitiveprogramming problems and of course some nice sorting algorithmvisualizers!</p><p>\"Five more minutes, then you have to turn off the computerTyko! That is enough screen time for today!\", Tyko hears fromthe kitchen. This is bad news! Not only will Tyko not get toenjoy programming more this evening but his fans will have towait longer before he posts another sorting algorithmcompilation.</p><p>But fear not! Tyko has a plan. His dad being the tech-savvyguy he is, he has of course coded the password verificationalgorithm to the computer himself. Tyko has dug through all thefiles on the computer and found it, written below, inPython:</p><pre>    def rotate(msg, amount):return ((msg &gt;&gt; amount) | (msg &lt;&lt; (20 - amount))) &amp; 0xfffffdef transform(msg):msg = msg &amp; 0xffffffffffa = msg &amp; 0xfffffa = rotate(a, 6)a = a ^ 0xc21f3a = a | 0xaaaaab = (msg &gt;&gt; 20) &amp; 0xfffffb = b ^ ab = b | 0xaaaaab = b ^ 0xbf83fb = rotate(b, 6)a = a ^ breturn (a &lt;&lt; 20) | b</pre><p>If Tyko can find a password that when passed through theabove transform function, produces the correct result, he cancontinue coding even after his dad has logged him out of thecomputer.</p><p>Naturally, Tyko has already figured out how to do this buthe is a little busy finding a way to distract his dad fromfinding out that he will continue to use the computer. Perhapsyou can help Tyko?</p><h2>Input</h2><p>A single integer <span class=\"tex2jax_process\">$T$</span>(<span class=\"tex2jax_process\">$0 \\leq T &lt;2^{40}$</span>).</p><h2>Output</h2><p>A single integer <span class=\"tex2jax_process\">$X$</span>(<span class=\"tex2jax_process\">$0 \\leq X &lt; 2^{40}$</span>)such that <span class=\"tex2jax_process\">$\\texttt{transform}(X)=T$</span>.</p>",
+  "InputSection": {
+    "html": "<p>A single integer <span class=\"tex2jax_process\">$T$</span>(<span class=\"tex2jax_process\">$0 \\leq T &lt;2^{40}$</span>).</p>",
+    "text": "A single integer T ($0 <= T < 2^{40}$)."
+  },
+  "OutputSection": {
+    "html": "<p>A single integer <span class=\"tex2jax_process\">$X$</span>(<span class=\"tex2jax_process\">$0 \\leq X &lt; 2^{40}$</span>)such that <span class=\"tex2jax_process\">$\\texttt{transform}(X)=T$</span>.</p>",
+    "text": "A single integer X (0 <= X < 2^{40}) such that \\texttt{transform}(X)=T."
+  },
+  "SampleIO": [
+    {
+      "input": "820310525263",
+      "output": "587286992506"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Julius Thunström"
+    ],
+    "source": "LTH Challenge 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "86",
+    "fullSolves": "40",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

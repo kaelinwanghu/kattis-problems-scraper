@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/kitesurfing",
+  "ProblemTitle": "Kitesurfing",
+  "ProblemSlug": "kitesurfing",
+  "ProblemDescription": "Nora the kitesurfer is taking part in a race across the Frisian islands, a very long and thin archipelago in the north of the Netherlands. The race takes place on the water and follows a straight line from start to finish. Any islands on the route must be jumped over – it is not allowed to surf around them. The length of the race is s metres and the archipelago consists of a number of non-intersecting intervals between start and finish line. During the race, Nora can move in two different ways: Nora can surf between any two points at a speed of 1 metre per second, provided there are no islands between them. Nora can jump between any two points if they are at most d metres apart and neither of them is on an island. A jump always takes t seconds, regardless of distance covered. While it is not possible to land on or surf across the islands, it is still allowed to visit the end points of any island. Figure 1: Illustration of the two sample cases. Your task is to find the shortest possible time Nora can complete the race in. You may assume that no island is more than d metres long. In other words it is always possible to finish the race. Input The input consists of: One line with three integers s,d and t (1 \\le s,d,t \\le 10^9), where s is the length of the race in metres, d is the maximal jump distance in metres, and t is the time needed for each jump in seconds. One line with an integer n (0 \\le n \\le 500), the number of islands. n lines, the ith of which contains two integers $\\ell _ i and r_ i$ ($0 < \\ell _ i < r_ i < s and r_ i-\\ell _ i \\le d$), giving the boundaries of the ith island in metres, relative to the starting point. The islands do not touch and are given from left to right, that is $r_ i < \\ell _{i+1} for each valid i$. Output Output one number, the shortest possible time in seconds needed to complete the race. It can be shown that this number is always an integer.",
+  "ProblemDescriptionHtml": "<p>Nora the kitesurfer is taking part in a race across theFrisian islands, a very long and thin archipelago in the northof the Netherlands. The race takes place on the water andfollows a straight line from start to finish. Any islands onthe route must be jumped over – it is not allowed to surfaround them.</p><p>The length of the race is <span class=\"tex2jax_process\">$s$</span> metres and the archipelagoconsists of a number of non-intersecting intervals betweenstart and finish line. During the race, Nora can move in twodifferent ways:</p><ol class=\"enumerate\"><li><p>Nora can <em>surf</em> between any two points at a speedof <span class=\"tex2jax_process\">$1$</span> metre persecond, provided there are no islands between them.</p></li><li><p>Nora can <em>jump</em> between any two points if theyare at most <span class=\"tex2jax_process\">$d$</span> metresapart and neither of them is on an island. A jump alwaystakes <span class=\"tex2jax_process\">$t$</span> seconds,regardless of distance covered.</p></li></ol><p>While it is not possible to land on or surf across theislands, it is still allowed to visit the end points of anyisland.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/kitesurfing/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{samples}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the two sample cases.</div></center></div><p>Your task is to find the shortest possible time Nora cancomplete the race in. You may assume that no island is morethan <span class=\"tex2jax_process\">$d$</span> metres long. Inother words it is always possible to finish the race.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$s,d$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le s,d,t \\le 10^9$</span>), where<span class=\"tex2jax_process\">$s$</span> is the length ofthe race in metres, <span class=\"tex2jax_process\">$d$</span> is the maximal jump distancein metres, and <span class=\"tex2jax_process\">$t$</span> isthe time needed for each jump in seconds.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0 \\le n \\le 500$</span>), the number ofislands.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$\\ell _i$</span> and <span class=\"tex2jax_process\">$r_ i$</span>(<span class=\"tex2jax_process\">$0 &lt; \\ell _ i &lt; r_ i&lt; s$</span> and <span class=\"tex2jax_process\">$r_ i-\\ell_ i \\le d$</span>), giving the boundaries of the<span class=\"tex2jax_process\">$i$</span>th island inmetres, relative to the starting point.</p></li></ul><p>The islands do not touch and are given from left to right,that is <span class=\"tex2jax_process\">$r_ i &lt; \\ell_{i+1}$</span> for each valid <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>Output one number, the shortest possible time in secondsneeded to complete the race. It can be shown that this numberis always an integer.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$s,d$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le s,d,t \\le 10^9$</span>), where<span class=\"tex2jax_process\">$s$</span> is the length ofthe race in metres, <span class=\"tex2jax_process\">$d$</span> is the maximal jump distancein metres, and <span class=\"tex2jax_process\">$t$</span> isthe time needed for each jump in seconds.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0 \\le n \\le 500$</span>), the number ofislands.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$\\ell _i$</span> and <span class=\"tex2jax_process\">$r_ i$</span>(<span class=\"tex2jax_process\">$0 &lt; \\ell _ i &lt; r_ i&lt; s$</span> and <span class=\"tex2jax_process\">$r_ i-\\ell_ i \\le d$</span>), giving the boundaries of the<span class=\"tex2jax_process\">$i$</span>th island inmetres, relative to the starting point.</p></li></ul><p>The islands do not touch and are given from left to right,that is <span class=\"tex2jax_process\">$r_ i &lt; \\ell_{i+1}$</span> for each valid <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The input consists of: One line with three integers s,d and t (1 \\le s,d,t \\le 10^9), where s is the length of the race in metres, d is the maximal jump distance in metres, and t is the time needed for each jump in seconds. One line with an integer n (0 \\le n \\le 500), the number of islands. n lines, the ith of which contains two integers $\\ell _ i and r_ i$ ($0 < \\ell _ i < r_ i < s and r_ i-\\ell _ i \\le d$), giving the boundaries of the ith island in metres, relative to the starting point. The islands do not touch and are given from left to right, that is $r_ i < \\ell _{i+1} for each valid i$."
+  },
+  "OutputSection": {
+    "html": "<p>Output one number, the shortest possible time in secondsneeded to complete the race. It can be shown that this numberis always an integer.</p>",
+    "text": "Output one number, the shortest possible time in seconds needed to complete the race. It can be shown that this number is always an integer."
+  },
+  "SampleIO": [
+    {
+      "input": "9 3 4\n2\n2 4\n7 8",
+      "output": "11"
+    },
+    {
+      "input": "12 5 3\n3\n1 3\n5 7\n8 11",
+      "output": "9"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "931",
+    "fullSolves": "38",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

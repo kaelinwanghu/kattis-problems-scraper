@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/tenkindsofpeople",
+  "ProblemTitle": "10 Kinds of People",
+  "ProblemSlug": "tenkindsofpeople",
+  "ProblemDescription": "Remember that joke about “10 kinds of people in the world”? In case you don’t: There are 10 kinds of people in the world: those who don’t understand binary, those who think there are only binary and decimal, and those who realize there are other bases. This joke is about numbers in different bases, or radices. The notation for a number represented by digits D in base B is written as D_B. For example, 10_2 is the binary number 10 (which equals 2 in decimal), and 10_3 is the number 3 in decimal represented in base 3. The joke is funny because 10_2 = 2_{10}, but 10_3 = 3_{10}, and 10_4 = 4_{10} = 100_2. In this problem, we will dig a little deeper into that idea. You are given two numbers without specified bases. Your task is to determine whether there exist bases for each number such that their decimal values are equal. To represent a wider range of numbers, we use the following digit scheme: digits 0–9 represent values 0–9, letters a–z represent values 10–35, letters A–Z represent values 36–61. For example, $1Z_{62} = 62 + 61 = 123_{10}$. We will consider bases from 2 up to 7500. Even though we may not have enough characters to represent all digits in these bases, we can still find bases that make two numbers equal. For instance: The numbers 10 and 4000 are equal if 10 is in base 4000 and 4000 is in base 10, since both equal 4000 in decimal. Similarly, 10 and 4000 are equal if 10 is in base 500 and 4000 is in base 5, since both equal 500 in decimal. Input The first line contains an integer N, the number of pairs of numbers.\\[ 1 \\le N \\le 500 \\] Each of the next N lines contains two numbers A and B. Each number consists of 1 to 5 characters chosen from [0–9, a–z, A–Z]. Output For each pair, if there exist bases a and b such that A_a = B_b, output three decimal numbers:\\[ \\text{decimal value of } A_a, \\quad a, \\quad b \\] If there are multiple triples (A_a, a, b) that satisfy A_a = B_b, any one of them will be accepted. Otherwise, output:\\[ \\text{CANNOT MAKE EQUAL.} \\] Reminder: 2 \\le a, b \\le 7500.",
+  "ProblemDescriptionHtml": "<p>Remember that joke about “10 kinds of people in the world”?In case you don’t:</p><blockquote class=\"quote\">There are 10 kinds of people in the world:<ul class=\"itemize\"><li><p>those who don’t understand binary,</p></li><li><p>those who think there are only binary and decimal,</p></li><li><p>and those who realize there are other bases.</p></li></ul></blockquote><p>This joke is about numbers in different bases, or<em>radices</em>. The notation for a number represented bydigits <span class=\"tex2jax_process\">$D$</span> in base<span class=\"tex2jax_process\">$B$</span> is written as<span class=\"tex2jax_process\">$D_B$</span>. For example,<span class=\"tex2jax_process\">$10_2$</span> is the binarynumber 10 (which equals 2 in decimal), and <span class=\"tex2jax_process\">$10_3$</span> is the number 3 in decimalrepresented in base 3.</p><p>The joke is funny because <span class=\"tex2jax_process\">$10_2 = 2_{10}$</span>, but <span class=\"tex2jax_process\">$10_3 = 3_{10}$</span>, and <span class=\"tex2jax_process\">$10_4 = 4_{10} = 100_2$</span>.</p><p>In this problem, we will dig a little deeper into that idea.You are given two numbers without specified bases. Your task isto determine whether there exist bases for each number suchthat their decimal values are equal.</p><p>To represent a wider range of numbers, we use the followingdigit scheme:</p><ul class=\"itemize\"><li><p>digits <tt class=\"ttfamily\">0–9</tt> represent values0–9,</p></li><li><p>letters <tt class=\"ttfamily\">a–z</tt> represent values10–35,</p></li><li><p>letters <tt class=\"ttfamily\">A–Z</tt> represent values36–61.</p></li></ul><p>For example, <span class=\"tex2jax_process\">$1Z_{62} = 62 +61 = 123_{10}$</span>.</p><p>We will consider bases from 2 up to 7500. Even though we maynot have enough characters to represent all digits in thesebases, we can still find bases that make two numbers equal.</p><p>For instance:</p><ul class=\"itemize\"><li><p>The numbers <tt class=\"ttfamily\">10</tt> and <tt class=\"ttfamily\">4000</tt> are equal if <tt class=\"ttfamily\">10</tt> is in base 4000 and <tt class=\"ttfamily\">4000</tt> is in base 10, since both equal 4000in decimal.</p></li><li><p>Similarly, <tt class=\"ttfamily\">10</tt> and <tt class=\"ttfamily\">4000</tt> are equal if <tt class=\"ttfamily\">10</tt> is in base 500 and <tt class=\"ttfamily\">4000</tt> is in base 5, since both equal 500 indecimal.</p></li></ul><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span>, the number of pairs ofnumbers.</p><span class=\"tex2jax_process\">\\[ 1 \\le N \\le 500\\]</span><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains two numbers <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span>. Each number consists of 1 to 5characters chosen from <tt class=\"ttfamily\">[0–9, a–z,A–Z]</tt>.</p><h2>Output</h2><p>For each pair, if there exist bases <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> such that <span class=\"tex2jax_process\">$A_a = B_b$</span>, output three decimalnumbers:</p><span class=\"tex2jax_process\">\\[ \\text{decimalvalue of } A_a, \\quad a, \\quad b \\]</span><p>If there are multiple triples <span class=\"tex2jax_process\">$(A_a, a, b)$</span> that satisfy<span class=\"tex2jax_process\">$A_a = B_b$</span>, any one ofthem will be accepted. Otherwise, output:</p><span class=\"tex2jax_process\">\\[ \\text{CANNOT MAKE EQUAL.} \\]</span><p><b class=\"bfseries\">Reminder:</b> <span class=\"tex2jax_process\">$2 \\le a, b \\le 7500$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span>, the number of pairs ofnumbers.</p><span class=\"tex2jax_process\">\\[ 1 \\le N \\le 500\\]</span><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains two numbers <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span>. Each number consists of 1 to 5characters chosen from <tt class=\"ttfamily\">[0–9, a–z,A–Z]</tt>.</p>",
+    "text": "The first line contains an integer N, the number of pairs of numbers. \\[ 1 \\le N \\le 500 \\] Each of the next N lines contains two numbers A and B. Each number consists of 1 to 5 characters chosen from [0–9, a–z, A–Z]."
+  },
+  "OutputSection": {
+    "html": "<p>For each pair, if there exist bases <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> such that <span class=\"tex2jax_process\">$A_a = B_b$</span>, output three decimalnumbers:</p><span class=\"tex2jax_process\">\\[ \\text{decimalvalue of } A_a, \\quad a, \\quad b \\]</span><p>If there are multiple triples <span class=\"tex2jax_process\">$(A_a, a, b)$</span> that satisfy<span class=\"tex2jax_process\">$A_a = B_b$</span>, any one ofthem will be accepted. Otherwise, output:</p><span class=\"tex2jax_process\">\\[ \\text{CANNOT MAKE EQUAL.} \\]</span><p><b class=\"bfseries\">Reminder:</b> <span class=\"tex2jax_process\">$2 \\le a, b \\le 7500$</span>.</p>",
+    "text": "For each pair, if there exist bases a and b such that A_a = B_b, output three decimal numbers: \\[ \\text{decimal value of } A_a, \\quad a, \\quad b \\] If there are multiple triples (A_a, a, b) that satisfy A_a = B_b, any one of them will be accepted. Otherwise, output: \\[ \\text{CANNOT MAKE EQUAL.} \\] Reminder: 2 \\le a, b \\le 7500."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n11 10\n1Z 123\n10 4000\n1111 3333",
+      "output": "3 2 3\n123 62 10\n500 500 5\nCANNOT MAKE EQUAL"
+    },
+    {
+      "input": "4\n75 4GH\nteH9x eR8LJ\n231Tq jIhE7\nNVWng Oiing",
+      "output": "11275 1610 48\n490386017 64 76\nCANNOT MAKE EQUAL\nCANNOT MAKE EQUAL"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ben Reed"
+    ],
+    "source": "2025 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "359",
+    "fullSolves": "75",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

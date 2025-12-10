@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/tiltingtiles",
+  "ProblemTitle": "Tilting Tiles",
+  "ProblemSlug": "tiltingtiles",
+  "ProblemDescription": "You found a weird puzzle in a box with old toys in your attic. The puzzle forms a rectangular grid board made of h * w square cells. Some cells in that grid have a colored tile placed on them, as shown in Figure 1. Figure 1: Color tiles correspond to the starting arrangement in Sample Input 1. You are not yet sure what the exact goal of this puzzle is, but you started examining possible ways of rearranging the tiles. Their arrangement can be manipulated by tilting the grid in one of the four cardinal directions: to your left, to your right, towards you, or away from you. Tilting causes all the tiles to slide in the respective direction until they are blocked either by the boundary or by another tile. Given a starting and ending arrangement, determine whether there exists some sequence of tilts that transforms the former into the latter. Figure 2 illustrates tilting of the puzzle shown in Sample Input 1. Figure 2: Solution to Sample Input 1. Input The first line of input contains two integers h and w (1\\le h,w\\le 500) representing the height and width of the grid. Then follow h lines giving the starting arrangement from the top row to the bottom row. Each of these lines contains a string of length w describing cells on the row from left to right. If a cell is empty, the corresponding character is a dot (.). If there is a tile, the color of that tile is given, denoted by a lowercase letter (a-z). Different letters represent different colors, and tiles of the same color cannot be distinguished. After the starting arrangement, there is one empty line and then follows a description of the ending arrangement, consisting of h lines in the same format as for the starting arrangement. Output Output yes if a sequence of tilts exists that transforms the starting arrangement to the ending arrangement, and no otherwise.",
+  "ProblemDescriptionHtml": "<p>You found a weird puzzle in a box with old toys in yourattic. The puzzle forms a&nbsp;rectangular grid board made of<span class=\"tex2jax_process\">$h \\times w$</span> square cells.Some cells in that grid have a&nbsp;colored tile placed onthem, as shown in Figure&nbsp;1.</p><div id=\"fig:start\" class=\"figure\"><center><img src=\"/problems/tiltingtiles/file/statement/en/img-0001.png\" alt=\"\\includegraphics[height=1.8in]{tilting_0}\" style=\"height:1.8in\"><div class=\"caption\"><b>Figure 1</b>: Color tiles correspond to the startingarrangement in Sample Input 1.</div></center></div><p>You are not yet sure what the exact goal of this puzzle is,but you started examining possible ways of rearranging thetiles. Their arrangement can be manipulated by tilting the gridin one of the four cardinal directions: to your left, to yourright, towards you, or away from you. Tilting causes all thetiles to slide in the respective direction until they areblocked either by the boundary or by another tile. Givena&nbsp;starting and ending arrangement, determine whether thereexists some sequence of tilts that transforms the former intothe latter. Figure&nbsp;2 illustrates tilting of the puzzleshown in Sample Input 1.</p><div id=\"fig:tilt\" class=\"figure\"><center><img src=\"/problems/tiltingtiles/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.95\\textwidth ]{tilefig2}\" style=\"width:95.00%\"><div class=\"caption\"><b>Figure 2</b>: Solution to Sample Input 1.</div></center></div><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le h,w\\le 500$</span>) representing theheight and width of the grid. Then follow <span class=\"tex2jax_process\">$h$</span> lines giving the startingarrangement from the top row to the bottom row. Each of theselines contains a&nbsp;string of length <span class=\"tex2jax_process\">$w$</span> describing cells on the row fromleft to right. If a&nbsp;cell is empty, the correspondingcharacter is a dot (<tt class=\"ttfamily\">.</tt>). If there isa&nbsp;tile, the color of that tile is given, denoted bya&nbsp;lowercase letter (<tt class=\"ttfamily\">a</tt>-<tt class=\"ttfamily\">z</tt>). Different letters represent differentcolors, and tiles of the same color cannot bedistinguished.</p><p>After the starting arrangement, there is one empty line andthen follows a&nbsp;description of the ending arrangement,consisting of <span class=\"tex2jax_process\">$h$</span> lines inthe same format as for the starting arrangement.</p><h2>Output</h2><p>Output <tt class=\"ttfamily\">yes</tt> if a&nbsp;sequence oftilts exists that transforms the starting arrangement to theending arrangement, and <tt class=\"ttfamily\">no</tt>otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le h,w\\le 500$</span>) representing theheight and width of the grid. Then follow <span class=\"tex2jax_process\">$h$</span> lines giving the startingarrangement from the top row to the bottom row. Each of theselines contains a&nbsp;string of length <span class=\"tex2jax_process\">$w$</span> describing cells on the row fromleft to right. If a&nbsp;cell is empty, the correspondingcharacter is a dot (<tt class=\"ttfamily\">.</tt>). If there isa&nbsp;tile, the color of that tile is given, denoted bya&nbsp;lowercase letter (<tt class=\"ttfamily\">a</tt>-<tt class=\"ttfamily\">z</tt>). Different letters represent differentcolors, and tiles of the same color cannot bedistinguished.</p><p>After the starting arrangement, there is one empty line andthen follows a&nbsp;description of the ending arrangement,consisting of <span class=\"tex2jax_process\">$h$</span> lines inthe same format as for the starting arrangement.</p>",
+    "text": "The first line of input contains two integers h and w (1\\le h,w\\le 500) representing the height and width of the grid. Then follow h lines giving the starting arrangement from the top row to the bottom row. Each of these lines contains a string of length w describing cells on the row from left to right. If a cell is empty, the corresponding character is a dot (.). If there is a tile, the color of that tile is given, denoted by a lowercase letter (a-z). Different letters represent different colors, and tiles of the same color cannot be distinguished. After the starting arrangement, there is one empty line and then follows a description of the ending arrangement, consisting of h lines in the same format as for the starting arrangement."
+  },
+  "OutputSection": {
+    "html": "<p>Output <tt class=\"ttfamily\">yes</tt> if a&nbsp;sequence oftilts exists that transforms the starting arrangement to theending arrangement, and <tt class=\"ttfamily\">no</tt>otherwise.</p>",
+    "text": "Output yes if a sequence of tilts exists that transforms the starting arrangement to the ending arrangement, and no otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n.r..\nrgyb\n.b..\n.yr.\n\nyrbr\n..yr\n...g\n...b",
+      "output": "yes"
+    },
+    {
+      "input": "1 7\n....x..\n\n..x....",
+      "output": "no"
+    },
+    {
+      "input": "4 3\nyr.\n..b\nry.\nb..\n\n...\n..b\n.ry\nbyb",
+      "output": "no"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Paul Wild",
+      "Martin Kacer"
+    ],
+    "source": "ICPC World Finals 2023",
+    "fastest": "0.13",
+    "shortest": "2855",
+    "fullSolves": "8",
+    "ratio": "42%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

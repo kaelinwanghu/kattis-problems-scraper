@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/encryptedcounting",
+  "ProblemTitle": "encryptedcounting",
+  "ProblemSlug": "encryptedcounting",
+  "ProblemDescription": "You and your friends have devised a clever method of encrypting numbers and have been using the method to talk to each other for the past few days. Unfortunately, your decryption tool broke so you need to create a new one. The encryption is based on a sequence, where the next element of the sequence is derived by the “spoken” representation of the previous element. The encrypted version of a number, M, is derived by finding the M^{th} member of the sequence starting from some initial seed, S. To decrypt a ciphertext, C, one needs to find how many M iterations it took to reach that C from the given seed, S. Here is an example of how the sequence is generated: // Comments describe how the number on the left // was generated from the previous number. 0. 12 // \"12\" is our seed 1. 1112 // \"12\" is \"one one\" and \"one two\" -> 11, 12 -> 1112 2. 3112 // \"1112\" is \"three ones\" and \"one two\" -> 31, 12 -> 3112 3. 132112 // \"3112\" is \"one three\" and \"two ones\" and \"one two\" -> 132112 4. 1113122112 5. 311311222112 Your friend sends you a single line containing the seed, S, and the ciphertext, C. Output the decrypted number, M, which describes the number of iterations your encryption algorithm takes to reach C when starting at S. Input Two integers, S and C, that are separated by a space. S has less than 10 digits, and C has less than 200 digits. Suppose the input is: 12 132112 where S = 12 and C = 132112. You then need to calculate, M, which would be 3 in this case (since the third iteration of the seed produces 132112). Output Output a single integer, M, that is the number of iterations it takes to reach C from the seed S. The output for the above example would look like: 3",
+  "ProblemDescriptionHtml": "<p>You and your friends have devised a clever method ofencrypting numbers and have been using the method to talk toeach other for the past few days. Unfortunately, yourdecryption tool broke so you need to create a new one.</p><p>The encryption is based on a sequence, where the nextelement of the sequence is derived by the “spoken”representation of the previous element. The encrypted versionof a number, <span class=\"tex2jax_process\">$M$</span>, isderived by finding the <span class=\"tex2jax_process\">$M^{th}$</span> member of the sequencestarting from some initial seed, <span class=\"tex2jax_process\">$S$</span>. To decrypt a ciphertext,<span class=\"tex2jax_process\">$C$</span>, one needs to find howmany <span class=\"tex2jax_process\">$M$</span> iterations ittook to reach that <span class=\"tex2jax_process\">$C$</span>from the given seed, <span class=\"tex2jax_process\">$S$</span>.</p><p>Here is an example of how the sequence is generated:</p><pre>// Comments describe how the number on the left // was generated from the previous number.0. 12     // \"12\" is our seed1. 1112   // \"12\" is \"one one\" and \"one two\" -&gt; 11, 12 -&gt; 11122. 3112   // \"1112\" is \"three ones\" and \"one two\" -&gt; 31, 12 -&gt; 31123. 132112 // \"3112\" is \"one three\" and \"two ones\" and \"one two\" -&gt; 1321124. 11131221125. 311311222112</pre><p>Your friend sends you a single line containing the seed,<span class=\"tex2jax_process\">$S$</span>, and the ciphertext,<span class=\"tex2jax_process\">$C$</span>. Output the decryptednumber, <span class=\"tex2jax_process\">$M$</span>, whichdescribes the number of iterations your encryption algorithmtakes to reach <span class=\"tex2jax_process\">$C$</span> whenstarting at <span class=\"tex2jax_process\">$S$</span>.</p><h2>Input</h2><p>Two integers, <span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$C$</span>, that are separated bya space. <span class=\"tex2jax_process\">$S$</span> has less than<span class=\"tex2jax_process\">$10$</span> digits, and<span class=\"tex2jax_process\">$C$</span> has less than<span class=\"tex2jax_process\">$200$</span> digits. Suppose theinput is:</p><pre>12 132112</pre><p>where <span class=\"tex2jax_process\">$S = 12$</span> and<span class=\"tex2jax_process\">$C = 132112$</span>. You thenneed to calculate, <span class=\"tex2jax_process\">$M$</span>,which would be <span class=\"tex2jax_process\">$3$</span> in thiscase (since the third iteration of the seed produces<span class=\"tex2jax_process\">$132112$</span>).</p><h2>Output</h2><p>Output a single integer, <span class=\"tex2jax_process\">$M$</span>, that is the number of iterationsit takes to reach <span class=\"tex2jax_process\">$C$</span> fromthe seed <span class=\"tex2jax_process\">$S$</span>. The outputfor the above example would look like:</p><pre>3</pre>",
+  "InputSection": {
+    "html": "<p>Two integers, <span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$C$</span>, that are separated bya space. <span class=\"tex2jax_process\">$S$</span> has less than<span class=\"tex2jax_process\">$10$</span> digits, and<span class=\"tex2jax_process\">$C$</span> has less than<span class=\"tex2jax_process\">$200$</span> digits. Suppose theinput is:</p><pre>12 132112</pre><p>where <span class=\"tex2jax_process\">$S = 12$</span> and<span class=\"tex2jax_process\">$C = 132112$</span>. You thenneed to calculate, <span class=\"tex2jax_process\">$M$</span>,which would be <span class=\"tex2jax_process\">$3$</span> in thiscase (since the third iteration of the seed produces<span class=\"tex2jax_process\">$132112$</span>).</p>",
+    "text": "Two integers, S and C, that are separated by a space. S has less than 10 digits, and C has less than 200 digits. Suppose the input is: 12 132112 where S = 12 and C = 132112. You then need to calculate, M, which would be 3 in this case (since the third iteration of the seed produces 132112)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, <span class=\"tex2jax_process\">$M$</span>, that is the number of iterationsit takes to reach <span class=\"tex2jax_process\">$C$</span> fromthe seed <span class=\"tex2jax_process\">$S$</span>. The outputfor the above example would look like:</p><pre>3</pre>",
+    "text": "Output a single integer, M, that is the number of iterations it takes to reach C from the seed S. The output for the above example would look like: 3"
+  },
+  "SampleIO": [
+    {
+      "input": "12 132112",
+      "output": "3"
+    },
+    {
+      "input": "21 13211311123113112211",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Fisher Darling"
+    ],
+    "source": "CS@Mines High School Programming Competition 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "72",
+    "fullSolves": "70",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

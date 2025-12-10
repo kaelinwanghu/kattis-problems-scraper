@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/buttonbashing",
+  "ProblemTitle": "Button Bashing",
+  "ProblemSlug": "buttonbashing",
+  "ProblemDescription": "source: http://xkcd.com/1103 You recently acquired a new microwave, and noticed that it provides a large number of buttons to be able to quickly specify the time that the microwave should be running for. There are buttons both for adding time, and for subtracting time. You wonder how efficient you can be when entering cooking times: you want to minimize the number of required button presses. The microwave can be running for at least 0 seconds, and at most 1 hour. If a button press would result in a cooking time of less than 0 seconds, the microwave will set the cooking time to 0 seconds. If a button press would result in a cooking time of more than 1 hour, the microwave will set the cooking time to 1 hour. Initially, the microwave will run for 0 seconds. There will always be a button adding at least 1 second to the cooking time. Given the buttons that the microwave provides for entering cooking times, determine the least amount of button presses required to let the microwave run for a certain amount of time. If it is not possible to enter the desired cooking time precisely, determine the smallest achievable cooking time above the target, and the minimum number of button presses required for that cooking time, instead. The microwave does not allow to adjust the cooking time once it has started cooking. Input On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with two space-separated integers n and t (1 <= n <= 16 and $0 <= t <= 3\\, 600$): the number of buttons available to change the cooking time, and the desired cooking time in seconds, respectively. one line with n space-separated integers $b_ i (-3\\, 600 <= b_ i <= 3\\, 600$): the number of seconds added to the cooking time when button i is pressed. Output Per test case: one line with two space-separated integers: the minimum number of button presses required to reach the required cooking time, and the minimum number of extra seconds that the microwave must be running for, respectively.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/buttonbashing/file/statement/en/img-0001.png\" alt=\"/problems/buttonbashing/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">source: <a href=\"http://xkcd.com/1103\">http://xkcd.com/1103</a></div></div><p>You recently acquired a new microwave, and noticed that itprovides a large number of buttons to be able to quicklyspecify the time that the microwave should be running for.There are buttons both for adding time, and for subtractingtime. You wonder how efficient you can be when entering cookingtimes: you want to minimize the number of required buttonpresses.</p><p>The microwave can be running for at least 0 seconds, and atmost 1 hour. If a button press would result in a cooking timeof less than 0 seconds, the microwave will set the cooking timeto 0 seconds. If a button press would result in a cooking timeof more than 1 hour, the microwave will set the cooking time to1 hour. Initially, the microwave will run for 0 seconds. Therewill always be a button adding at least 1 second to the cookingtime.</p><p>Given the buttons that the microwave provides for enteringcooking times, determine the least amount of button pressesrequired to let the microwave run for a certain amount of time.If it is not possible to enter the desired cooking timeprecisely, determine the smallest achievable cooking time abovethe target, and the minimum number of button presses requiredfor that cooking time, instead. The microwave does not allow toadjust the cooking time once it has started cooking.</p><h2>Input</h2><p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with two space-separated integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 16$</span> and<span class=\"tex2jax_process\">$0 \\leq t \\leq 3\\,600$</span>): the number of buttons available to change thecooking time, and the desired cooking time in seconds,respectively.</p></li><li><p>one line with <span class=\"tex2jax_process\">$n$</span>space-separated integers <span class=\"tex2jax_process\">$b_i$</span> (<span class=\"tex2jax_process\">$-3\\, 600 \\leq b_i \\leq 3\\, 600$</span>): the number of seconds added to thecooking time when button <span class=\"tex2jax_process\">$i$</span> is pressed.</p></li></ul><h2>Output</h2><p>Per test case:</p><ul class=\"itemize\"><li><p>one line with two space-separated integers: the minimumnumber of button presses required to reach the requiredcooking time, and the minimum number of extra seconds thatthe microwave must be running for, respectively.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with two space-separated integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 16$</span> and<span class=\"tex2jax_process\">$0 \\leq t \\leq 3\\,600$</span>): the number of buttons available to change thecooking time, and the desired cooking time in seconds,respectively.</p></li><li><p>one line with <span class=\"tex2jax_process\">$n$</span>space-separated integers <span class=\"tex2jax_process\">$b_i$</span> (<span class=\"tex2jax_process\">$-3\\, 600 \\leq b_i \\leq 3\\, 600$</span>): the number of seconds added to thecooking time when button <span class=\"tex2jax_process\">$i$</span> is pressed.</p></li></ul>",
+    "text": "On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with two space-separated integers n and t (1 <= n <= 16 and $0 <= t <= 3\\, 600$): the number of buttons available to change the cooking time, and the desired cooking time in seconds, respectively. one line with n space-separated integers $b_ i (-3\\, 600 <= b_ i <= 3\\, 600$): the number of seconds added to the cooking time when button i is pressed."
+  },
+  "OutputSection": {
+    "html": "<p>Per test case:</p><ul class=\"itemize\"><li><p>one line with two space-separated integers: the minimumnumber of button presses required to reach the requiredcooking time, and the minimum number of extra seconds thatthe microwave must be running for, respectively.</p></li></ul>",
+    "text": "Per test case: one line with two space-separated integers: the minimum number of button presses required to reach the required cooking time, and the minimum number of extra seconds that the microwave must be running for, respectively."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n3 50\n-10 10 60\n1 50\n20",
+      "output": "2 0\n3 10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.8",
+    "difficultyLabel": "Medium",
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "145",
+    "fullSolves": "1559",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "1785"
+    ]
+  }
+}

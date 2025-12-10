@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/antennaanalysis",
+  "ProblemTitle": "Antenna Analysis",
+  "ProblemSlug": "antennaanalysis",
+  "ProblemDescription": "Åke has heard that there may be some suspicious 5G radiation in his city. To test this, he uses the antenna on his roof to measure the 5G level each day. However, he does not know how he should analyze the data. We are given the measurements for n consecutive days as a list of numbers $x_1, \\ldots , x_ n (where x_ i$ denotes the measurement for day i) and a constant c that measures how much Åke expects the radiation to vary from day to day. We want to find, for each day i, the most significant difference between the measurement on day i and any earlier day, after the expected variations are taken into account. More precisely, the goal is to find the maximum value of\\[ |x_ i-x_ j| - c * |i-j| \\] where j \\le i. I.e., we want to find a large difference in 5G level that has happened recently. Input The first line of input contains the two integers n and c ($1 \\le n \\le 4 * 10^5, 1 \\le c \\le 10^6$), the number of measurements and expected day-to-day variation. The second input line contains the n integers x_1,x_2,\\dots ,x_ n (1 \\le x_ i \\le 10^6 for i=1,2,\\dots ,n), giving the measurements of the n days. Output Output n integers y_1, \\ldots , y_ n, where y_ i is the most significant difference on day i.",
+  "ProblemDescriptionHtml": "<p>Åke has heard that there may be some suspicious 5G radiationin his city. To test this, he uses the antenna on his roof tomeasure the 5G level each day. However, he does not know how heshould analyze the data.</p><p>We are given the measurements for <span class=\"tex2jax_process\">$n$</span> consecutive days as a list ofnumbers <span class=\"tex2jax_process\">$x_1, \\ldots , x_n$</span> (where <span class=\"tex2jax_process\">$x_ i$</span>denotes the measurement for day <span class=\"tex2jax_process\">$i$</span>) and a constant <span class=\"tex2jax_process\">$c$</span> that measures how much Åke expectsthe radiation to vary from day to day. We want to find, foreach day <span class=\"tex2jax_process\">$i$</span>, the mostsignificant difference between the measurement on day<span class=\"tex2jax_process\">$i$</span> and any earlier day,after the expected variations are taken into account. Moreprecisely, the goal is to find the maximum valueof</p><span class=\"tex2jax_process\">\\[ |x_ i-x_ j| - c \\cdot|i-j| \\]</span><p>where <span class=\"tex2jax_process\">$j \\le i$</span>. I.e.,we want to find a large difference in 5G level that hashappened recently.</p><h2>Input</h2><p>The first line of input contains the two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 4 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$1 \\le c \\le 10^6$</span>), the number ofmeasurements and expected day-to-day variation. The secondinput line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x_1,x_2,\\dots ,x_ n$</span> (<span class=\"tex2jax_process\">$1 \\le x_ i \\le 10^6$</span> for <span class=\"tex2jax_process\">$i=1,2,\\dots ,n$</span>), giving themeasurements of the <span class=\"tex2jax_process\">$n$</span>days.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$y_1, \\ldots , y_ n$</span>,where <span class=\"tex2jax_process\">$y_ i$</span> is the mostsignificant difference on day <span class=\"tex2jax_process\">$i$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 4 \\cdot 10^5$</span>, <span class=\"tex2jax_process\">$1 \\le c \\le 10^6$</span>), the number ofmeasurements and expected day-to-day variation. The secondinput line contains the <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x_1,x_2,\\dots ,x_ n$</span> (<span class=\"tex2jax_process\">$1 \\le x_ i \\le 10^6$</span> for <span class=\"tex2jax_process\">$i=1,2,\\dots ,n$</span>), giving themeasurements of the <span class=\"tex2jax_process\">$n$</span>days.</p>",
+    "text": "The first line of input contains the two integers n and c ($1 \\le n \\le 4 * 10^5, 1 \\le c \\le 10^6$), the number of measurements and expected day-to-day variation. The second input line contains the n integers x_1,x_2,\\dots ,x_ n (1 \\le x_ i \\le 10^6 for i=1,2,\\dots ,n), giving the measurements of the n days."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> integers<span class=\"tex2jax_process\">$y_1, \\ldots , y_ n$</span>,where <span class=\"tex2jax_process\">$y_ i$</span> is the mostsignificant difference on day <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "Output n integers y_1, \\ldots , y_ n, where y_ i is the most significant difference on day i."
+  },
+  "SampleIO": [
+    {
+      "input": "5 1\n2 7 1 5 4",
+      "output": "0 4 5 3 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Antti Laaksonen"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "100",
+    "fullSolves": "439",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

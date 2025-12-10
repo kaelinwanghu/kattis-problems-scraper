@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/borgboogie",
+  "ProblemTitle": "Borg Boogie",
+  "ProblemSlug": "borgboogie",
+  "ProblemDescription": "Being a space captain can be a dangerous endeavour, especially when conducting missions in Borg space. Today your captain has been tasked with beaming aboard a Borg spaceship to see if he can discover anything useful. The Borg ship consist of rooms connected with passages of equal length, and with no more than one direct passage between any two rooms. It is possible to find a path from any room to any other. On the Borg ship there is also a sentry, placed there by the Borg eons ago. This sentry operates according to a rather unsophisticated algorithm, namely walking at random. This gives the sentry one advantage, however: You will never know where it is! More precisely, once every minute, the sentry chooses one of the neighbouring rooms with uniform probability, and walks quickly to this room. Your captain will also be spending exactly one minute in each room, and to minimise the chances that he will meet the sentry, you time his movement such that he and the sentry move at exactly the same time. Thus he will be caught by the sentry if and only if the two of them move into the same room at the same time, or if they try to swap rooms. Star Fleet has issued as a direct order the rooms your captain is to visit, and in the exact order. These rooms form a walk on the Borg ship, where each room may be visited several times. Star Fleet has also provided you with a map of the ship. The captain will be beamed down to the first room of the walk, and will be beamed back up from the last room. He risks capture in both these rooms. Now the captain starts wondering about the chances of success on this mission, hoping them to be very low indeed. After all, that makes it all the more interesting! Getting curious yourself, you decide you want to figure this out. Unfortunately the ship’s android is experiencing problems with his new emotion chip, and thus the task falls on you to compute the captain’s chances of success on this dangerous mission! Input One line with $2 <= N <= 500$ – the number of nodes. One line with $1 <= L <= 500$ – the number of rooms the captain must visit. One line with L integers describing the captain’s walk, i.e., they give the exact walk the captain must perform. N lines beginning with an integer n_ i – the number of neighbours of node i – followed by n_ i integers – the neighbours of node i, 0-indexed. Output The chance the captain will be able to complete his mission without being discovered by the Borg sentry. The answer should be correct within an absolute or relative error of 10^{-6}",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/borgboogie/file/statement/en/img-0001.jpg\" alt=\"/problems/borgboogie/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>Being a space captain can be a dangerous endeavour,especially when conducting missions in Borg space. Today yourcaptain has been tasked with beaming aboard a Borg spaceship tosee if he can discover anything useful. The Borg ship consistof rooms connected with passages of equal length, and with nomore than one direct passage between any two rooms. It ispossible to find a path from any room to any other.<p>On the Borg ship there is also a sentry, placed there by theBorg eons ago. This sentry operates according to a ratherunsophisticated algorithm, namely walking at random. This givesthe sentry one advantage, however: You will never know where itis! More precisely, once every minute, the sentry chooses oneof the neighbouring rooms with uniform probability, and walksquickly to this room. Your captain will also be spendingexactly one minute in each room, and to minimise the chancesthat he will meet the sentry, you time his movement such thathe and the sentry move at exactly the same time. Thus he willbe caught by the sentry if and only if the two of them moveinto the same room at the same time, or if they try to swaprooms.</p><p>Star Fleet has issued as a direct order the rooms yourcaptain is to visit, and in the exact order. These rooms form awalk on the Borg ship, where each room may be visited severaltimes. Star Fleet has also provided you with a map of the ship.The captain will be beamed down to the first room of the walk,and will be beamed back up from the last room. He risks capturein both these rooms.</p><p>Now the captain starts wondering about the chances ofsuccess on this mission, hoping them to be very low indeed.After all, that makes it all the more interesting! Gettingcurious yourself, you decide you want to figure this out.Unfortunately the ship’s android is experiencing problems withhis new emotion chip, and thus the task falls on you to computethe captain’s chances of success on this dangerous mission!</p><h2>Input</h2><p>One line with <span class=\"tex2jax_process\">$2 \\leq N \\leq500$</span> – the number of nodes.</p><p>One line with <span class=\"tex2jax_process\">$1 \\leq L \\leq500$</span> – the number of rooms the captain must visit.</p><p>One line with <span class=\"tex2jax_process\">$L$</span>integers describing the captain’s walk, i.e., they give theexact walk the captain must perform.</p><p><span class=\"tex2jax_process\">$N$</span> lines beginningwith an integer <span class=\"tex2jax_process\">$n_ i$</span> –the number of neighbours of node <span class=\"tex2jax_process\">$i$</span> – followed by <span class=\"tex2jax_process\">$n_ i$</span> integers – the neighbours ofnode <span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$0$</span>-indexed.</p><h2>Output</h2><p>The chance the captain will be able to complete his missionwithout being discovered by the Borg sentry. The answer shouldbe correct within an absolute or relative error of <span class=\"tex2jax_process\">$10^{-6}$</span></p>",
+  "InputSection": {
+    "html": "<p>One line with <span class=\"tex2jax_process\">$2 \\leq N \\leq500$</span> – the number of nodes.</p><p>One line with <span class=\"tex2jax_process\">$1 \\leq L \\leq500$</span> – the number of rooms the captain must visit.</p><p>One line with <span class=\"tex2jax_process\">$L$</span>integers describing the captain’s walk, i.e., they give theexact walk the captain must perform.</p><p><span class=\"tex2jax_process\">$N$</span> lines beginningwith an integer <span class=\"tex2jax_process\">$n_ i$</span> –the number of neighbours of node <span class=\"tex2jax_process\">$i$</span> – followed by <span class=\"tex2jax_process\">$n_ i$</span> integers – the neighbours ofnode <span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$0$</span>-indexed.</p>",
+    "text": "One line with $2 <= N <= 500 – the number of nodes. One line with 1 <= L <= 500 – the number of rooms the captain must visit. One line with L$ integers describing the captain’s walk, i.e., they give the exact walk the captain must perform. N lines beginning with an integer n_ i – the number of neighbours of node i – followed by n_ i integers – the neighbours of node i, 0-indexed."
+  },
+  "OutputSection": {
+    "html": "<p>The chance the captain will be able to complete his missionwithout being discovered by the Borg sentry. The answer shouldbe correct within an absolute or relative error of <span class=\"tex2jax_process\">$10^{-6}$</span></p>",
+    "text": "The chance the captain will be able to complete his mission without being discovered by the Borg sentry. The answer should be correct within an absolute or relative error of 10^{-6}"
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1\n0\n2 1 2\n1 0\n1 0",
+      "output": "0.5"
+    },
+    {
+      "input": "8\n6\n1 0 2 3 0 1\n7 1 2 3 4 5 6 7\n1 0\n2 0 3\n2 0 2\n1 0\n1 0\n1 0\n1 0",
+      "output": "0.0446429"
+    },
+    {
+      "input": "8\n7\n1 0 2 3 2 0 1\n7 1 2 3 4 5 6 7\n1 0\n2 0 3\n2 0 2\n1 0\n1 0\n1 0\n1 0",
+      "output": "0.177615"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jon Marius Venstad"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "690",
+    "fullSolves": "29",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

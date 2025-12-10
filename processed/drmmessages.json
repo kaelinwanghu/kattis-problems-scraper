@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/drmmessages",
+  "ProblemTitle": "DRM Messages",
+  "ProblemSlug": "drmmessages",
+  "ProblemDescription": "DRM Encryption is a new kind of encryption. Given an encrypted string (which we’ll call a DRM message), the decryption process involves three steps: Divide, Rotate and Merge. This process is described in the following example with the DRM message “EWPGAJRB”: Divide – First, divide the message in half to “EWPG” and “AJRB”. Rotate – For each half, calculate its rotation value by summing up the values of each character ($\\textrm{A} = 0, \\textrm{B} = 1, \\ldots , \\textrm{Z} = 25$). The rotation value of “EWPG” is $4 + 22 + 15 + 6 = 47. Rotate each character in “EWPG” 47$ positions forward (wrapping from Z to A when necessary) to obtain the new string “ZRKB”. Following the same process on “AJRB” results in “BKSC”. Merge – The last step is to combine these new strings (“ZRKB” and “BKSC”) by rotating each character in the first string by the value of the corresponding character in the second string. For the first position, rotating ‘Z’ by ‘B’ means moving it forward 1 character, which wraps it around to ‘A’. Continuing this process for every character results in the final decrypted message, “ABCD”. Input The input contains a single DRM message to be decrypted. All characters in the string are uppercase letters and the string’s length is even and $<= 15\\, 000$. Output Display the decrypted DRM message.",
+  "ProblemDescriptionHtml": "<p>DRM Encryption is a new kind of encryption. Given anencrypted string (which we’ll call a <em>DRM message</em>), thedecryption process involves three steps: Divide, Rotate andMerge. This process is described in the following example withthe DRM message “EWPGAJRB”:</p><dl class=\"description\"><dt>Divide</dt><dd><p>– First, divide the message in half to “EWPG” and“AJRB”.</p></dd><dt>Rotate</dt><dd><p>– For each half, calculate its rotation value by summingup the values of each character (<span class=\"tex2jax_process\">$\\textrm{A} = 0, \\textrm{B} = 1, \\ldots ,\\textrm{Z} = 25$</span>). The rotation value of “EWPG” is<span class=\"tex2jax_process\">$4 + 22 + 15 + 6 =47$</span>. Rotate each character in “EWPG” <span class=\"tex2jax_process\">$47$</span> positions forward (wrappingfrom Z to A when necessary) to obtain the new string“ZRKB”. Following the same process on “AJRB” results in“BKSC”.</p></dd><dt>Merge</dt><dd><p>– The last step is to combine these new strings (“ZRKB”and “BKSC”) by rotating each character in the first stringby the value of the corresponding character in the secondstring. For the first position, rotating ‘Z’ by ‘B’ meansmoving it forward 1 character, which wraps it around to‘A’. Continuing this process for every character results inthe final decrypted message, “ABCD”.</p></dd></dl><h2>Input</h2><p>The input contains a single DRM message to be decrypted. Allcharacters in the string are uppercase letters and the string’slength is even and <span class=\"tex2jax_process\">$\\leq 15\\,000$</span>.</p><h2>Output</h2><p>Display the decrypted DRM message.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a single DRM message to be decrypted. Allcharacters in the string are uppercase letters and the string’slength is even and <span class=\"tex2jax_process\">$\\leq 15\\,000$</span>.</p>",
+    "text": "The input contains a single DRM message to be decrypted. All characters in the string are uppercase letters and the string’s length is even and $<= 15\\, 000$."
+  },
+  "OutputSection": {
+    "html": "<p>Display the decrypted DRM message.</p>",
+    "text": "Display the decrypted DRM message."
+  },
+  "SampleIO": [
+    {
+      "input": "EWPGAJRB",
+      "output": "ABCD"
+    },
+    {
+      "input": "UEQBJPJCBUDGBNKCAHXCVERXUCVK",
+      "output": "ACMECNACONTEST"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2017 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "111",
+    "fullSolves": "3796",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

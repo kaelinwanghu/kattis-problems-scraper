@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/jewelheist",
+  "ProblemTitle": "Jewel Heist",
+  "ProblemSlug": "jewelheist",
+  "ProblemDescription": "Arsen Lupin, the master thief, aims to steal Evil Erwin’s jewels. Erwin has n jewels on display in his store. Every precious stone is of one of k distinct colors. The exposition is so large that we can treat it as the Euclidean plane with the jewels being distinct points. The display is secured by some quite expensive alarms. Lupin has invented a device: a big, robotic hand that can grab some of the Erwin’s jewels without triggering any of the alarms. The hand can make one (and only one) grab, taking all the jewels lying on some horizontal segment or below it (see the picture). Lupin could easily take all the jewels this way, but he knows that the more he takes, the harder it will be to get rid of them. He decided that the safest way is to take a set of jewels that does not contain all the k colors. Compute how many jewels Lupin can steal with one grab of his device, without taking jewels in every color. Input The first line of the input contains the number of test cases T, where 1 \\le T \\le 200. The descriptions of the test cases follow: Each test case starts with two integers n ($2 <= n <= 200\\, 000) and k (2 <= k <= n$) denoting the number of jewels and the number of distinct colors. The next n lines denote the jewels’ positions and colors. The j-th line contains three space-separated integers x_ j, y_ j, c_ j (1 <= x_ j, y_ j <= 10^9, 1 <= c_ j <= k) meaning that the j-th jewel lies at coordinates $(x_ j,y_ j) and has color c_ j$. You may assume that there is at least one stone of every color at the exposition. The sum of n across all T test cases is at most 10^{6} Output Print the answers to the test cases in the order in which they appear in the input. For each test case print a single line containing the maximum possible number of stolen jewels.",
+  "ProblemDescriptionHtml": "<p>Arsen Lupin, the master thief, aims to steal Evil Erwin’sjewels. Erwin has n jewels on display in his store. Everyprecious stone is of one of <span class=\"tex2jax_process\">$k$</span> distinct colors. The exposition isso large that we can treat it as the Euclidean plane with thejewels being distinct points. The display is secured by somequite expensive alarms.</p><p>Lupin has invented a device: a big, robotic hand that cangrab some of the Erwin’s jewels without triggering any of thealarms. The hand can make one (and only one) grab, taking allthe jewels lying on some horizontal segment or below it (seethe picture). Lupin could easily take all the jewels this way,but he knows that the more he takes, the harder it will be toget rid of them. He decided that the safest way is to take aset of jewels that does not contain all the <span class=\"tex2jax_process\">$k$</span> colors.</p><div class=\"figure\"><center><img src=\"/problems/jewelheist/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{img-020.png}\" style=\"width:50.00%\"></center></div><p>Compute how many jewels Lupin can steal with one grab of hisdevice, without taking jewels in every color.</p><h2>Input</h2><p>The first line of the input contains the number of testcases <span class=\"tex2jax_process\">$T$</span>, where<span class=\"tex2jax_process\">$1 \\le T \\le 200$</span>. Thedescriptions of the test cases follow:</p><p>Each test case starts with two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 200\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\leq k \\leq n$</span>) denoting the number of jewels and thenumber of distinct colors. The next <span class=\"tex2jax_process\">$n$</span> lines denote the jewels’ positionsand colors. The <span class=\"tex2jax_process\">$j$</span>-thline contains three space-separated integers <span class=\"tex2jax_process\">$x_ j, y_ j, c_ j$</span> (<span class=\"tex2jax_process\">$1 \\leq x_ j, y_ j \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1 \\leq c_ j \\leq k$</span>)meaning that the <span class=\"tex2jax_process\">$j$</span>-thjewel lies at coordinates <span class=\"tex2jax_process\">$(x_j,y_ j)$</span> and has color <span class=\"tex2jax_process\">$c_j$</span>.</p><p>You may assume that there is at least one stone of everycolor at the exposition. The sum of <span class=\"tex2jax_process\">$n$</span> across all <span class=\"tex2jax_process\">$T$</span> test cases is at most <span class=\"tex2jax_process\">$10^{6}$</span></p><h2>Output</h2><p>Print the answers to the test cases in the order in whichthey appear in the input. For each test case print a singleline containing the maximum possible number of stolenjewels.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains the number of testcases <span class=\"tex2jax_process\">$T$</span>, where<span class=\"tex2jax_process\">$1 \\le T \\le 200$</span>. Thedescriptions of the test cases follow:</p><p>Each test case starts with two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 200\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\leq k \\leq n$</span>) denoting the number of jewels and thenumber of distinct colors. The next <span class=\"tex2jax_process\">$n$</span> lines denote the jewels’ positionsand colors. The <span class=\"tex2jax_process\">$j$</span>-thline contains three space-separated integers <span class=\"tex2jax_process\">$x_ j, y_ j, c_ j$</span> (<span class=\"tex2jax_process\">$1 \\leq x_ j, y_ j \\leq 10^9$</span>,<span class=\"tex2jax_process\">$1 \\leq c_ j \\leq k$</span>)meaning that the <span class=\"tex2jax_process\">$j$</span>-thjewel lies at coordinates <span class=\"tex2jax_process\">$(x_j,y_ j)$</span> and has color <span class=\"tex2jax_process\">$c_j$</span>.</p><p>You may assume that there is at least one stone of everycolor at the exposition. The sum of <span class=\"tex2jax_process\">$n$</span> across all <span class=\"tex2jax_process\">$T$</span> test cases is at most <span class=\"tex2jax_process\">$10^{6}$</span></p>",
+    "text": "The first line of the input contains the number of test cases T, where 1 \\le T \\le 200. The descriptions of the test cases follow: Each test case starts with two integers n ($2 <= n <= 200\\, 000) and k (2 <= k <= n$) denoting the number of jewels and the number of distinct colors. The next n lines denote the jewels’ positions and colors. The j-th line contains three space-separated integers x_ j, y_ j, c_ j (1 <= x_ j, y_ j <= 10^9, 1 <= c_ j <= k) meaning that the j-th jewel lies at coordinates $(x_ j,y_ j) and has color c_ j$. You may assume that there is at least one stone of every color at the exposition. The sum of n across all T test cases is at most 10^{6}"
+  },
+  "OutputSection": {
+    "html": "<p>Print the answers to the test cases in the order in whichthey appear in the input. For each test case print a singleline containing the maximum possible number of stolenjewels.</p>",
+    "text": "Print the answers to the test cases in the order in which they appear in the input. For each test case print a single line containing the maximum possible number of stolen jewels."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n10 3\n1 2 3\n2 1 1\n2 4 2\n3 5 3\n4 4 2\n5 1 2\n6 3 1\n6 7 1\n7 2 3\n9 4 2",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "21 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Piotr Micek",
+      "Lech Duraj"
+    ],
+    "source": "Central Europe Regional Contest (CERC) 2012",
+    "fastest": "0.72",
+    "shortest": "1489",
+    "fullSolves": "52",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

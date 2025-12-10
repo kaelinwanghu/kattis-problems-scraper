@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/imageprocessing",
+  "ProblemTitle": "Image Processing",
+  "ProblemSlug": "imageprocessing",
+  "ProblemDescription": "Image editing software like Photoshop provide many image effects like blur, sharpen, and edge detection. These effects are commonly implemented through a kernel, a matrix describing a certain image effect. The kernel is applied to an image through convolution: flipping both the rows and columns of the kernel and then multiplying locationally similar entries and summing. For example, let’s say we have the 4 * 4 image $ \\begin{bmatrix} a & b & c & d \\\\ e & f & g & h \\\\ i & j & k & l \\\\ m & n & o & p \\end{bmatrix} $ and the 2 * 2 kernel $ \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}. $ After convolution, the resulting 3 * 3 image would be:\\[ \\begin{bmatrix} 4a+3b+2e+1f & 4b+3c+2f+1g & 4c+3d+2g+1h \\\\ 4e+3f+2i+1j & 4f+3g+2j+1k & 4g+3h+2k+1l \\\\ 4i+3j+2m+1n & 4j+3k+2n+1o & 4k+3l+2o+1p \\end{bmatrix} \\] A real-world example of this is the blur effect: \\[ \\Rightarrow \\frac{1}{9} \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix} \\Rightarrow \\] Photo by Michael Plotke cc by-sa 3.0 Input The first line of the input contains four integers, H, the height of the image, W, the width of the image, N, the height of the kernel, and M, the width of the kernel ($1 <= H <= 20, 1 <= W <= 20, 1 <= N <= H, 1 <= M <= W$). Each of the next H lines contains W integers, between 0 and 100 inclusive, representing the image. Each of the next N lines contains M integers, between 0 and 100 inclusive, representing the kernel. Output Output the resulting image after convolution, consisting of H-N+1 lines, each with W-M+1 integers.",
+  "ProblemDescriptionHtml": "<p>Image editing software like Photoshop provide many imageeffects like blur, sharpen, and edge detection. These effectsare commonly implemented through a kernel, a matrix describinga certain image effect. The kernel is applied to an imagethrough convolution: flipping both the rows and columns of thekernel and then multiplying locationally similar entries andsumming.</p><p>For example, let’s say we have the <span class=\"tex2jax_process\">$4 \\times 4$</span> image <span class=\"tex2jax_process\">$ \\begin{bmatrix} a &amp; b &amp; c &amp; d\\\\ e &amp; f &amp; g &amp; h \\\\ i &amp; j &amp; k &amp; l \\\\ m&amp; n &amp; o &amp; p \\end{bmatrix} $</span> and the<span class=\"tex2jax_process\">$2 \\times 2$</span> kernel<span class=\"tex2jax_process\">$ \\begin{bmatrix} 1 &amp; 2 \\\\ 3&amp; 4 \\end{bmatrix}. $</span></p><p>After convolution, the resulting <span class=\"tex2jax_process\">$3 \\times 3$</span> image wouldbe:</p><span class=\"tex2jax_process\">\\[ \\begin{bmatrix}4a+3b+2e+1f &amp; 4b+3c+2f+1g &amp; 4c+3d+2g+1h \\\\ 4e+3f+2i+1j&amp; 4f+3g+2j+1k &amp; 4g+3h+2k+1l \\\\ 4i+3j+2m+1n &amp;4j+3k+2n+1o &amp; 4k+3l+2o+1p \\end{bmatrix} \\]</span><p>A real-world example of this is the blur effect:</p><center><table cellspacing=\"0\" class=\"tabular\"><tbody><tr><td style=\"text-align:center\"><p><img src=\"/problems/imageprocessing/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{Vd-Orig.png}\" style=\"width:100.00%\"></p></td><td style=\"text-align:left\"><span class=\"tex2jax_process\">\\[ \\Rightarrow \\frac{1}{9}\\begin{bmatrix} 1 &amp; 1 &amp; 1 \\\\ 1 &amp; 1 &amp; 1 \\\\1 &amp; 1 &amp; 1 \\end{bmatrix} \\Rightarrow\\]</span></td><td style=\"text-align:center\"><p><img src=\"/problems/imageprocessing/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{Vd-Blur2.png}\" style=\"width:100.00%\"></p></td></tr></tbody></table><p><small class=\"tiny\"><a href=\"https://commons.wikimedia.org/wiki/File:Vd-Orig.png\">Photo</a>by Michael Plotke cc by-sa 3.0</small></p></center><h2>Input</h2><p>The first line of the input contains four integers,<span class=\"tex2jax_process\">$H$</span>, the height of theimage, <span class=\"tex2jax_process\">$W$</span>, the width ofthe image, <span class=\"tex2jax_process\">$N$</span>, the heightof the kernel, and <span class=\"tex2jax_process\">$M$</span>,the width of the kernel (<span class=\"tex2jax_process\">$1 \\leqH \\leq 20$</span>, <span class=\"tex2jax_process\">$1 \\leq W \\leq20$</span>, <span class=\"tex2jax_process\">$1 \\leq N \\leqH$</span>, <span class=\"tex2jax_process\">$1 \\leq M \\leqW$</span>).</p><p>Each of the next <span class=\"tex2jax_process\">$H$</span>lines contains <span class=\"tex2jax_process\">$W$</span>integers, between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100$</span> inclusive,representing the image.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains <span class=\"tex2jax_process\">$M$</span>integers, between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100$</span> inclusive,representing the kernel.</p><h2>Output</h2><p>Output the resulting image after convolution, consisting of<span class=\"tex2jax_process\">$H-N+1$</span> lines, each with<span class=\"tex2jax_process\">$W-M+1$</span> integers.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains four integers,<span class=\"tex2jax_process\">$H$</span>, the height of theimage, <span class=\"tex2jax_process\">$W$</span>, the width ofthe image, <span class=\"tex2jax_process\">$N$</span>, the heightof the kernel, and <span class=\"tex2jax_process\">$M$</span>,the width of the kernel (<span class=\"tex2jax_process\">$1 \\leqH \\leq 20$</span>, <span class=\"tex2jax_process\">$1 \\leq W \\leq20$</span>, <span class=\"tex2jax_process\">$1 \\leq N \\leqH$</span>, <span class=\"tex2jax_process\">$1 \\leq M \\leqW$</span>).</p><p>Each of the next <span class=\"tex2jax_process\">$H$</span>lines contains <span class=\"tex2jax_process\">$W$</span>integers, between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100$</span> inclusive,representing the image.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains <span class=\"tex2jax_process\">$M$</span>integers, between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$100$</span> inclusive,representing the kernel.</p>",
+    "text": "The first line of the input contains four integers, H, the height of the image, W, the width of the image, N, the height of the kernel, and M, the width of the kernel ($1 <= H <= 20, 1 <= W <= 20, 1 <= N <= H, 1 <= M <= W). Each of the next H$ lines contains W integers, between 0 and 100 inclusive, representing the image. Each of the next N lines contains M integers, between 0 and 100 inclusive, representing the kernel."
+  },
+  "OutputSection": {
+    "html": "<p>Output the resulting image after convolution, consisting of<span class=\"tex2jax_process\">$H-N+1$</span> lines, each with<span class=\"tex2jax_process\">$W-M+1$</span> integers.</p>",
+    "text": "Output the resulting image after convolution, consisting of H-N+1 lines, each with W-M+1 integers."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4 2 2\n1 2 3 4\n5 6 7 8\n9 10 11 12\n13 14 15 16\n1 2\n3 4",
+      "output": "26 36 46\n66 76 86\n106 116 126"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.9",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Wenli Looi"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "209",
+    "fullSolves": "1391",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

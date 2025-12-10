@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/racinggems",
+  "ProblemTitle": "Racing Gems",
+  "ProblemSlug": "racinggems",
+  "ProblemDescription": "You are playing a racing game. Your character starts at the X-axis line (y=0) and proceeds up the racetrack, which has a boundary at the lines x=0 and x=w. The finish is at y=h, and the game ends when you reach that line. You proceed at a fixed vertical velocity v, but you can control your horizontal velocity to be any value between -v/r and v/r, where r is a fixed ratio. You may change your horizontal velocity at any time, but your vertical velocity must remain fixed. There are gems at specific points on the race track. Your job is to collect as many gems as possible (they all have the same value). How many gems can you collect? You may start at any horizontal position you want (but your vertical position must be 0 at the start). Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line will contain four integers: n ($1 \\le n \\le 10^5) is the number of gems, r (1 \\le r \\le 10$) is the ratio of vertical velocity to maximum horizontal speed, w ($1 \\le w \\le 10^9$) is the width of the track, and h (1 \\le h \\le 10^9) is the height of the finish line. Following this will be n lines, each containing an integer x and y coordinate (0 \\le x \\le w, 1 \\le y \\le h), containing the coordinate of a gem. All gems will lie on the race track. None will be on the start line. Output Output a single integer on a line by itself representing the maximum number of gems that you can collect.",
+  "ProblemDescriptionHtml": "<p>You are playing a racing game. Your character starts at theX-axis line (<span class=\"tex2jax_process\">$y=0$</span>) andproceeds up the racetrack, which has a boundary at the lines<span class=\"tex2jax_process\">$x=0$</span> and <span class=\"tex2jax_process\">$x=w$</span>. The finish is at <span class=\"tex2jax_process\">$y=h$</span>, and the game ends when youreach that line. You proceed at a fixed vertical velocity<span class=\"tex2jax_process\">$v$</span>, but you can controlyour horizontal velocity to be any value between <span class=\"tex2jax_process\">$-v/r$</span> and <span class=\"tex2jax_process\">$v/r$</span>, where <span class=\"tex2jax_process\">$r$</span> is a fixed ratio. You may changeyour horizontal velocity at any time, but your verticalvelocity must remain fixed.</p><p>There are gems at specific points on the race track. Yourjob is to collect as many gems as possible (they all have thesame value).</p><p>How many gems can you collect? You may start at anyhorizontal position you want (but your vertical position mustbe <span class=\"tex2jax_process\">$0$</span> at the start).</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line will contain four integers: <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^5$</span>) is the number of gems, <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1\\le r \\le 10$</span>) is the ratio of vertical velocity tomaximum horizontal speed, <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 10^9$</span>) is the width of the track, and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1 \\le h \\le 10^9$</span>) is the height ofthe finish line. Following this will be <span class=\"tex2jax_process\">$n$</span> lines, each containing an integer<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinate (<span class=\"tex2jax_process\">$0 \\le x \\le w$</span>, <span class=\"tex2jax_process\">$1 \\le y \\le h$</span>), containing thecoordinate of a gem. All gems will lie on the race track. Nonewill be on the start line.</p><h2>Output</h2><p>Output a single integer on a line by itself representing themaximum number of gems that you can collect.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line will contain four integers: <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^5$</span>) is the number of gems, <span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1\\le r \\le 10$</span>) is the ratio of vertical velocity tomaximum horizontal speed, <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 10^9$</span>) is the width of the track, and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1 \\le h \\le 10^9$</span>) is the height ofthe finish line. Following this will be <span class=\"tex2jax_process\">$n$</span> lines, each containing an integer<span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> coordinate (<span class=\"tex2jax_process\">$0 \\le x \\le w$</span>, <span class=\"tex2jax_process\">$1 \\le y \\le h$</span>), containing thecoordinate of a gem. All gems will lie on the race track. Nonewill be on the start line.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line will contain four integers: n ($1 \\le n \\le 10^5) is the number of gems, r (1 \\le r \\le 10$) is the ratio of vertical velocity to maximum horizontal speed, w ($1 \\le w \\le 10^9$) is the width of the track, and h (1 \\le h \\le 10^9) is the height of the finish line. Following this will be n lines, each containing an integer x and y coordinate (0 \\le x \\le w, 1 \\le y \\le h), containing the coordinate of a gem. All gems will lie on the race track. None will be on the start line."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer on a line by itself representing themaximum number of gems that you can collect.</p>",
+    "text": "Output a single integer on a line by itself representing the maximum number of gems that you can collect."
+  },
+  "SampleIO": [
+    {
+      "input": "5 1 10 10\n8 8\n5 1\n4 6\n4 7\n7 9",
+      "output": "3"
+    },
+    {
+      "input": "5 1 100 100\n27 75\n79 77\n40 93\n62 41\n52 45",
+      "output": "3"
+    },
+    {
+      "input": "10 3 30 30\n14 9\n2 20\n3 23\n15 19\n13 5\n17 24\n6 16\n21 5\n14 10\n3 6",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "source": "2015 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "298",
+    "fullSolves": "60",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "79"
+    ]
+  }
+}

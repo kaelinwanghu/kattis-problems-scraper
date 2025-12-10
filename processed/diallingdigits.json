@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/diallingdigits",
+  "ProblemTitle": "Dialling Digits",
+  "ProblemSlug": "diallingdigits",
+  "ProblemDescription": "CC BY 2.0 by Elliot Brown on Flickr, modified Disaster struck at the Billboards And Phone-numbers Company! Due to a bug in their database system, they lost the corresponding mnemonic phrases for each of the registered phone numbers. These mnemonic phrases are typically used on billboards, to make a phone number for an advertisement easier to remember by people who read them. To dial the phone number from a mnemonic phrase, you simply have to press the number keys corresponding to each letter, as shown in Figure 1. For example, the phone number “1-800-BAPC” would be dialled as “1-800-2272”. Using this information and a given list of valid words, reconstruct the possible mnemonic phrases for each registered phone number. Each mnemonic phrase consists of exactly one word from the word list. In the input, you will only receive the part of the phone number that should be exactly linked to possible mnemonic phrases, so it does not include the “1-800-” prefix (or any other prefix). Figure 1: The keypad of a telephone, where some numbers are assigned several letters. Public Domain by Sakurambo on Wikimedia Commons, modified Input The input consists of: One line with two integers n and m (1 <= n, m <= 10^5, $n * m <= 10^5$), the number of words and the number of phone numbers. n lines, each with a word w ($1 <= |w| <= 10$), consisting only of English lowercase letters (a-z). The words are unique and given in alphabetical order. m lines, each with a phone number p (1 <= |p| <= 10), consisting only of digits that correspond to letters in a mnemonic phrase (2-9). Output For each phone number, output the number of words that are a valid mnemonic phrase for this phone number, followed by these words in alphabetical order.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/diallingdigits/file/statement/en/img-0001.jpg\" alt=\"/problems/diallingdigits/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC BY 2.0 by Elliot Brown on <a href=\"https://www.flickr.com/photos/39415781@N06/9549527964\">Flickr</a>,modified</div></div><p>Disaster struck at the Billboards And Phone-numbers Company!Due to a bug in their database system, they lost thecorresponding mnemonic phrases for each of the registered phonenumbers. These mnemonic phrases are typically used onbillboards, to make a phone number for an advertisement easierto remember by people who read them. To dial the phone numberfrom a mnemonic phrase, you simply have to press the numberkeys corresponding to each letter, as shown in Figure&nbsp;1.For example, the phone number “<tt class=\"ttfamily\">1-800-BAPC</tt>” would be dialled as “<tt class=\"ttfamily\">1-800-2272</tt>”.</p><p>Using this information and a given list of valid words,reconstruct the possible mnemonic phrases for each registeredphone number. Each mnemonic phrase consists of exactly one wordfrom the word list. In the input, you will only receive thepart of the phone number that should be exactly linked topossible mnemonic phrases, so it does not include the“<tt class=\"ttfamily\">1-800-</tt>” prefix (or any otherprefix).</p><div id=\"fig:keypad\" class=\"figure\"><center><img src=\"/problems/diallingdigits/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{keypad-simplified.pdf}\" style=\"width:45.00%\"><div class=\"caption\"><b>Figure 1</b>: The keypad of a telephone, where somenumbers are assigned several letters.</div><small class=\"tiny\">Public Domain by Sakurambo on<a href=\"https://commons.wikimedia.org/wiki/File:Telephone-keypad2.svg\">Wikimedia Commons</a>, modified</small></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span>,<span class=\"tex2jax_process\">$n \\cdot m \\leq10^5$</span>), the number of words and the number of phonenumbers.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a word <span class=\"tex2jax_process\">$w$</span>(<span class=\"tex2jax_process\">$1 \\leq |w| \\leq10$</span>), consisting only of English lowercase letters(<tt class=\"ttfamily\">a-z</tt>). The words are unique andgiven in alphabetical order.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith a phone number <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\leq |p| \\leq 10$</span>), consistingonly of digits that correspond to letters in a mnemonicphrase (<tt class=\"ttfamily\">2-9</tt>).</p></li></ul><h2>Output</h2><p>For each phone number, output the number of words that are avalid mnemonic phrase for this phone number, followed by thesewords in alphabetical order.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span>,<span class=\"tex2jax_process\">$n \\cdot m \\leq10^5$</span>), the number of words and the number of phonenumbers.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a word <span class=\"tex2jax_process\">$w$</span>(<span class=\"tex2jax_process\">$1 \\leq |w| \\leq10$</span>), consisting only of English lowercase letters(<tt class=\"ttfamily\">a-z</tt>). The words are unique andgiven in alphabetical order.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith a phone number <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\leq |p| \\leq 10$</span>), consistingonly of digits that correspond to letters in a mnemonicphrase (<tt class=\"ttfamily\">2-9</tt>).</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and m (1 <= n, m <= 10^5, $n * m <= 10^5$), the number of words and the number of phone numbers. n lines, each with a word w ($1 <= |w| <= 10$), consisting only of English lowercase letters (a-z). The words are unique and given in alphabetical order. m lines, each with a phone number p (1 <= |p| <= 10), consisting only of digits that correspond to letters in a mnemonic phrase (2-9)."
+  },
+  "OutputSection": {
+    "html": "<p>For each phone number, output the number of words that are avalid mnemonic phrase for this phone number, followed by thesewords in alphabetical order.</p>",
+    "text": "For each phone number, output the number of words that are a valid mnemonic phrase for this phone number, followed by these words in alphabetical order."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\nalgorithm\nbapc\nbenelux\ncontest\nprogaming\n2272\n424242\n2363589",
+      "output": "1 bapc\n0\n1 benelux"
+    },
+    {
+      "input": "3 1\npeer\nreds\nrefs\n7337",
+      "output": "3 peer reds refs"
+    },
+    {
+      "input": "7 3\nblack\njudge\nmy\nof\nquartz\nsphinx\nvow\n25225\n782789\n774466",
+      "output": "1 black\n1 quartz\n0"
+    },
+    {
+      "input": "5 1\nand\nbland\ne\nland\nof\n63",
+      "output": "1 of"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "105",
+    "fullSolves": "78",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/newmaths",
+  "ProblemTitle": "New Maths",
+  "ProblemSlug": "newmaths",
+  "ProblemDescription": "“Drat!” cursed Charles. “This stupid carry bar is not working in my Engine! I just tried to calculate the square of a number, but it’s wrong; all of the carries are lost.” “Hmm,” mused Ada, “arithmetic without carries! I wonder if I can figure out what your original input was, based on the result I see on the Engine.” Carryless addition, denoted by \\oplus , is the same as normal addition, except any carries are ignored (in base 10). Thus, 37 \\oplus 48 is 75, not 85. Carryless multiplication, denoted by \\otimes , is performed using the schoolboy algorithm for multiplication, column by column, but the intermediate additions are calculated using carryless addition. More formally, Let a_ m a_{m-1} \\ldots a_1 a_0 be the digits of a, where a_0 is its least significant digit. Similarly define b_ n b_{n-1} \\ldots b_1 b_0 be the digits of b. The digits of c = a \\otimes b are given by the following equation:\\[ c_ k = \\left( a_0 b_ k \\oplus a_1 b_{k-1} \\oplus *s \\oplus a_{k-1} b_1 \\oplus a_ k b_0 \\right) \\bmod {10}, \\] where any a_ i or b_ j is considered zero if i > m or j > n. For example, 9 \\otimes 1\\, 234 is 9\\, 876, 90 \\otimes 1\\, 234 is 98\\, 760, and 99 \\otimes 1\\, 234 is 97\\, 536. Given N, find the smallest positive integer a such that a \\otimes a = N. Input The input consists of a single line with a positive integer N, with at most 25 digits and no leading zeros. Output Print, on a single line, the least positive number a such that a \\otimes a = N. If there is no such a, print ‘-1’ instead.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/newmaths/file/statement/en/img-0001.png\" alt=\"/problems/newmaths/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>“Drat!” cursed Charles. “This stupid carry bar is notworking in my Engine! I just tried to calculate the square of anumber, but it’s wrong; all of the carries are lost.”</p><p>“Hmm,” mused Ada, “arithmetic without carries! I wonder if Ican figure out what your original input was, based on theresult I see on the Engine.”</p><p><em>Carryless addition</em>, denoted by <span class=\"tex2jax_process\">$\\oplus $</span>, is the same as normaladdition, except any carries are ignored (in base <span class=\"tex2jax_process\">$10$</span>). Thus, <span class=\"tex2jax_process\">$37 \\oplus 48$</span> is <span class=\"tex2jax_process\">$75$</span>, not <span class=\"tex2jax_process\">$85$</span>.</p><p><em>Carryless multiplication</em>, denoted by <span class=\"tex2jax_process\">$\\otimes $</span>, is performed using theschoolboy algorithm for multiplication, column by column, butthe intermediate additions are calculated using <em>carrylessaddition</em>. More formally, Let <span class=\"tex2jax_process\">$a_ m a_{m-1} \\ldots a_1 a_0$</span> be thedigits of <span class=\"tex2jax_process\">$a$</span>, where<span class=\"tex2jax_process\">$a_0$</span> is its leastsignificant digit. Similarly define <span class=\"tex2jax_process\">$b_ n b_{n-1} \\ldots b_1 b_0$</span> be thedigits of <span class=\"tex2jax_process\">$b$</span>. The digitsof <span class=\"tex2jax_process\">$c = a \\otimes b$</span> aregiven by the following equation:</p><span class=\"tex2jax_process\">\\[ c_ k = \\left( a_0 b_ k \\oplus a_1 b_{k-1}\\oplus \\cdots \\oplus a_{k-1} b_1 \\oplus a_ k b_0 \\right) \\bmod{10}, \\]</span><p>where any <span class=\"tex2jax_process\">$a_ i$</span> or<span class=\"tex2jax_process\">$b_ j$</span> is considered zeroif <span class=\"tex2jax_process\">$i &gt; m$</span> or<span class=\"tex2jax_process\">$j &gt; n$</span>. For example,<span class=\"tex2jax_process\">$9 \\otimes 1\\, 234$</span> is<span class=\"tex2jax_process\">$9\\, 876$</span>, <span class=\"tex2jax_process\">$90 \\otimes 1\\, 234$</span> is <span class=\"tex2jax_process\">$98\\, 760$</span>, and <span class=\"tex2jax_process\">$99 \\otimes 1\\, 234$</span> is <span class=\"tex2jax_process\">$97\\, 536$</span>.</p><p>Given <span class=\"tex2jax_process\">$N$</span>, find thesmallest positive integer <span class=\"tex2jax_process\">$a$</span> such that <span class=\"tex2jax_process\">$a \\otimes a = N$</span>.</p><h2>Input</h2><p>The input consists of a single line with a positive integer<span class=\"tex2jax_process\">$N$</span>, with at most<span class=\"tex2jax_process\">$25$</span> digits and no leadingzeros.</p><h2>Output</h2><p>Print, on a single line, the least positive number<span class=\"tex2jax_process\">$a$</span> such that <span class=\"tex2jax_process\">$a \\otimes a = N$</span>. If there is no such<span class=\"tex2jax_process\">$a$</span>, print ‘<tt class=\"tt\">-1</tt>’ instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line with a positive integer<span class=\"tex2jax_process\">$N$</span>, with at most<span class=\"tex2jax_process\">$25$</span> digits and no leadingzeros.</p>",
+    "text": "The input consists of a single line with a positive integer N, with at most 25 digits and no leading zeros."
+  },
+  "OutputSection": {
+    "html": "<p>Print, on a single line, the least positive number<span class=\"tex2jax_process\">$a$</span> such that <span class=\"tex2jax_process\">$a \\otimes a = N$</span>. If there is no such<span class=\"tex2jax_process\">$a$</span>, print ‘<tt class=\"tt\">-1</tt>’ instead.</p>",
+    "text": "Print, on a single line, the least positive number a such that a \\otimes a = N. If there is no such a, print ‘-1’ instead."
+  },
+  "SampleIO": [
+    {
+      "input": "6",
+      "output": "4"
+    },
+    {
+      "input": "149",
+      "output": "17"
+    },
+    {
+      "input": "123476544",
+      "output": "11112"
+    },
+    {
+      "input": "15",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Tomas Rokicki"
+    ],
+    "source": "ICPC North America Regional Contests 2019-11-09",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "535",
+    "fullSolves": "72",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/aliencodebreaking",
+  "ProblemTitle": "Alien Codebreaking",
+  "ProblemSlug": "aliencodebreaking",
+  "ProblemDescription": "You’ve intercepted encrypted communications between Martian diplomats. Since Martian diplomats are often spies, you decide to decrypt the messages. While the Martians have skilled rocket tech, they lag behind in number theory considerably, which compromises their encryption protocol. Fortunately for you, spies friendly to you have reverse engineered the Martian protocol. It turns out that the Martians are using a shift-based cipher combined with a very long one-time pad. More specifically, the decryption procedure works as follows: Step 1: Define the function $f(x) = (33x + 1) \\mod 2^{20}$. Further define $f^1(x) = f(x), f^2(x) = f(f(x)), f^3(x) = f(f(f(x)))$, and so on. Step 2: Create a X by X size grid, fill the upper left corner with f^1(0), the next cell to the right with f^2(0), f^3(0) etc. Once the top row is filled, continue to the cell below the upper left cell, and fill with f^{X+1}(0). Continue this process until all rows are filled. Step 3: Sum all the values in every column, and take those values mod 2^{20}. Step 4: Concatenate the base-10 representations of the column sums together, to get a very long base-10 number. For instance, if you had column sums of 10 and 12 for the first and second column, the leftmost four digits of the resulting value would be 1012. Step 5: Convert the result of step 4 from base 10 to base 27. This will yield the one-time pad the Martians used. Step 6: For each letter l of the intercepted message, shift the letter by the amount given by the corresponding digit of step 5, base 27. “Shifting” means to add the digit at the corresponding position of the pad to the value of the letter in the encrypted message and then to compute its remainder modulo 27. You may assume that both the encrypted and the decrypted message consist of only uppercase English characters ‘A’ through ‘Z’ and spaces, which are assigned values 0 \\ldots 26 (A = 0, B = 1, ... Z = 25, SPACE = 26). Thus, if the encrypted message has letter ‘D’ in position 3, and the 3^{\\text {rd}} base-27 digit of the pad is 25, then the decrypted letter after shifting would be $3 + 25 = 1 \\mod 27$ which is ‘B’. Step 7: Output the decrypted message. Input The first line of the input contains two positive integers, N (1 \\le N \\le 10^6), and X ($1 \\le X \\le 2.5 * 10^5$). It is guaranteed that the base 27 result of step 5 will be longer or equal to the length of the intercepted message. The second line of the input contains a string consisting of uppercase letters and spaces of length N, the encrypted text. Output Output the decrypted text.",
+  "ProblemDescriptionHtml": "<p>You’ve intercepted encrypted communications between Martiandiplomats. Since Martian diplomats are often spies, you decideto decrypt the messages. While the Martians have skilled rockettech, they lag behind in number theory considerably, whichcompromises their encryption protocol.</p><p>Fortunately for you, spies friendly to you have reverseengineered the Martian protocol. It turns out that the Martiansare using a shift-based cipher combined with a very longone-time pad. More specifically, the decryption procedure worksas follows:</p><div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/aliencodebreaking/file/statement/en/img-0001.png\" alt=\"/problems/aliencodebreaking/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>Step 1: Define the function <span class=\"tex2jax_process\">$f(x) = (33x + 1) \\mod2^{20}$</span>.<br></p><p>Further define <span class=\"tex2jax_process\">$f^1(x) =f(x)$</span>, &nbsp;<span class=\"tex2jax_process\">$f^2(x) =f(f(x))$</span>, &nbsp;<span class=\"tex2jax_process\">$f^3(x) =f(f(f(x)))$</span>, and so on.</p><p>Step 2: Create a <span class=\"tex2jax_process\">$X$</span> by<span class=\"tex2jax_process\">$X$</span> size grid, fill theupper left corner with <span class=\"tex2jax_process\">$f^1(0)$</span>, the next cell to the rightwith <span class=\"tex2jax_process\">$f^2(0)$</span>,<span class=\"tex2jax_process\">$f^3(0)$</span> etc. Once the toprow is filled, continue to the cell below the upper left cell,and fill with <span class=\"tex2jax_process\">$f^{X+1}(0)$</span>. Continue this processuntil all rows are filled.</p><p>Step 3: Sum all the values in every column, and take thosevalues mod <span class=\"tex2jax_process\">$2^{20}$</span>.</p><p>Step 4: Concatenate the base-10 representations of thecolumn sums together, to get a very long base-10 number. Forinstance, if you had column sums of <tt class=\"ttfamily\">10</tt> and <tt class=\"ttfamily\">12</tt> for thefirst and second column, the leftmost four digits of theresulting value would be <tt class=\"ttfamily\">1012</tt>.</p><p>Step 5: Convert the result of step 4 from base <span class=\"tex2jax_process\">$10$</span> to base <span class=\"tex2jax_process\">$27$</span>. This will yield the one-time padthe Martians used.</p><p>Step 6: For each letter <span class=\"tex2jax_process\">$l$</span> of the intercepted message, shiftthe letter by the amount given by the corresponding digit ofstep 5, base <span class=\"tex2jax_process\">$27$</span>.“Shifting” means to add the digit at the corresponding positionof the pad to the value of the letter in the encrypted messageand then to compute its remainder modulo <span class=\"tex2jax_process\">$27$</span>. You may assume that both theencrypted and the decrypted message consist of only uppercaseEnglish characters ‘<tt class=\"ttfamily\">A</tt>’ through‘<tt class=\"ttfamily\">Z</tt>’ and spaces, which are assignedvalues <span class=\"tex2jax_process\">$0 \\ldots 26$</span>(<tt class=\"ttfamily\">A = 0</tt>, <tt class=\"ttfamily\">B =1</tt>, ... <tt class=\"ttfamily\">Z = 25</tt>, <tt class=\"ttfamily\">SPACE = 26</tt>). Thus, if the encrypted message hasletter ‘<tt class=\"ttfamily\">D</tt>’ in position <span class=\"tex2jax_process\">$3$</span>, and the <span class=\"tex2jax_process\">$3^{\\text {rd}}$</span> base-<span class=\"tex2jax_process\">$27$</span> digit of the pad is <span class=\"tex2jax_process\">$25$</span>, then the decrypted letter aftershifting would be <span class=\"tex2jax_process\">$3 + 25 = 1\\mod 27$</span> which is ‘<tt class=\"ttfamily\">B</tt>’.</p><p>Step 7: Output the decrypted message.</p><h2>Input</h2><p>The first line of the input contains two positive integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 10^6$</span>), and <span class=\"tex2jax_process\">$X$</span> (<span class=\"tex2jax_process\">$1\\le X \\le 2.5 \\cdot 10^5$</span>). It is guaranteed that thebase <span class=\"tex2jax_process\">$27$</span> result of step 5will be longer or equal to the length of the interceptedmessage. The second line of the input contains a stringconsisting of uppercase letters and spaces of length<span class=\"tex2jax_process\">$N$</span>, the encryptedtext.</p><h2>Output</h2><p>Output the decrypted text.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two positive integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 10^6$</span>), and <span class=\"tex2jax_process\">$X$</span> (<span class=\"tex2jax_process\">$1\\le X \\le 2.5 \\cdot 10^5$</span>). It is guaranteed that thebase <span class=\"tex2jax_process\">$27$</span> result of step 5will be longer or equal to the length of the interceptedmessage. The second line of the input contains a stringconsisting of uppercase letters and spaces of length<span class=\"tex2jax_process\">$N$</span>, the encryptedtext.</p>",
+    "text": "The first line of the input contains two positive integers, N (1 \\le N \\le 10^6), and X ($1 \\le X \\le 2.5 * 10^5$). It is guaranteed that the base 27 result of step 5 will be longer or equal to the length of the intercepted message. The second line of the input contains a string consisting of uppercase letters and spaces of length N, the encrypted text."
+  },
+  "OutputSection": {
+    "html": "<p>Output the decrypted text.</p>",
+    "text": "Output the decrypted text."
+  },
+  "SampleIO": [
+    {
+      "input": "14 4\nJQ IRKEYFG EXQ",
+      "output": "THIS IS A TEST"
+    },
+    {
+      "input": "43 100000\nBLNAMOTPRRNIXRNMPIWHXDZTRQJXRKIAIEEIIPJLGZP",
+      "output": "FRIENDS ROMANS COUNTRYMEN LEND ME YOUR EARS"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "13 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Peter Steele"
+    ],
+    "source": "2017 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.36",
+    "shortest": "450",
+    "fullSolves": "40",
+    "ratio": "37%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

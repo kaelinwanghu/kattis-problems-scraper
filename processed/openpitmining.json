@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/openpitmining",
+  "ProblemTitle": "Open-Pit Mining",
+  "ProblemSlug": "openpitmining",
+  "ProblemDescription": "Open-pit mining is a surface mining technique of extracting rock or minerals from the earth by their removal from an open pit or borrow. Open-pit mines are used when deposits of commercially useful minerals or rocks are found near the surface. Automatic Computer Mining (ACM) is a company that would like to maximize its profits by open-pit mining. ACM has hired you to write a program that will determine the maximum profit it can achieve given the description of a piece of land. Each piece of land is modelled as a set of blocks of material. Block i has an associated value (v_ i), as well as a cost ($c_ i$), to dig that block from the land. Some blocks obstruct or bury other blocks. So for example if block i is obstructed by blocks j and k, then one must first dig up blocks j and k before block i can be dug up. A block can be dug up when it has no other blocks obstructing it. Input The first line of input is an integer N ($1 <= N <= 200$) which is the number of blocks. These blocks are numbered 1 through N. Then follow N lines describing these blocks. The ith such line describes block i and starts with two integers v_ i, c_ i denoting the value and cost of the ith block ($0 <= v_ i, c_ i <= 200$). Then a third integer $0 <= m_ i <= N-1$ on this line describes the number of blocks that block i obstructs. Following that are $m_ i$ distinct space separated integers between 1 and N (but excluding i) denoting the label(s) of the blocks that block i obstructs. You may assume that it is possible to dig up every block for some digging order. The sum of values m_ i over all blocks i will be at most 500. Output Output a single integer giving the maximum profit that ACM can achieve from the given piece of land.",
+  "ProblemDescriptionHtml": "<p>Open-pit mining is a surface mining technique of extractingrock or minerals from the earth by their removal from an openpit or borrow. Open-pit mines are used when deposits ofcommercially useful minerals or rocks are found near thesurface. Automatic Computer Mining (ACM) is a company thatwould like to maximize its profits by open-pit mining. ACM hashired you to write a program that will determine the maximumprofit it can achieve given the description of a piece ofland.</p><p>Each piece of land is modelled as a set of blocks ofmaterial. Block <span class=\"tex2jax_process\">$i$</span> has anassociated value (<span class=\"tex2jax_process\">$v_ i$</span>),as well as a cost (<span class=\"tex2jax_process\">$c_i$</span>), to dig that block from the land. Some blocksobstruct or bury other blocks. So for example if block<span class=\"tex2jax_process\">$i$</span> is obstructed byblocks <span class=\"tex2jax_process\">$j$</span> and<span class=\"tex2jax_process\">$k$</span>, then one must firstdig up blocks <span class=\"tex2jax_process\">$j$</span> and<span class=\"tex2jax_process\">$k$</span> before block<span class=\"tex2jax_process\">$i$</span> can be dug up. A blockcan be dug up when it has no other blocks obstructing it.</p><h2>Input</h2><p>The first line of input is an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200$</span>) which is the number of blocks. Theseblocks are numbered <span class=\"tex2jax_process\">$1$</span>through <span class=\"tex2jax_process\">$N$</span>.</p><p>Then follow <span class=\"tex2jax_process\">$N$</span> linesdescribing these blocks. The <span class=\"tex2jax_process\">$i$</span>th such line describes block<span class=\"tex2jax_process\">$i$</span> and starts with twointegers <span class=\"tex2jax_process\">$v_ i$</span>,<span class=\"tex2jax_process\">$c_ i$</span> denoting the valueand cost of the <span class=\"tex2jax_process\">$i$</span>thblock (<span class=\"tex2jax_process\">$0 \\leq v_ i, c_ i \\leq200$</span>).</p><p>Then a third integer <span class=\"tex2jax_process\">$0 \\leqm_ i \\leq N-1$</span> on this line describes the number ofblocks that block <span class=\"tex2jax_process\">$i$</span>obstructs. Following that are <span class=\"tex2jax_process\">$m_i$</span> distinct space separated integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span> (but excluding <span class=\"tex2jax_process\">$i$</span>) denoting the label(s) of theblocks that block <span class=\"tex2jax_process\">$i$</span>obstructs.</p><p>You may assume that it is possible to dig up every block forsome digging order. The sum of values <span class=\"tex2jax_process\">$m_ i$</span> over all blocks <span class=\"tex2jax_process\">$i$</span> will be at most <span class=\"tex2jax_process\">$500$</span>.</p><h2>Output</h2><p>Output a single integer giving the maximum profit that ACMcan achieve from the given piece of land.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input is an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200$</span>) which is the number of blocks. Theseblocks are numbered <span class=\"tex2jax_process\">$1$</span>through <span class=\"tex2jax_process\">$N$</span>.</p><p>Then follow <span class=\"tex2jax_process\">$N$</span> linesdescribing these blocks. The <span class=\"tex2jax_process\">$i$</span>th such line describes block<span class=\"tex2jax_process\">$i$</span> and starts with twointegers <span class=\"tex2jax_process\">$v_ i$</span>,<span class=\"tex2jax_process\">$c_ i$</span> denoting the valueand cost of the <span class=\"tex2jax_process\">$i$</span>thblock (<span class=\"tex2jax_process\">$0 \\leq v_ i, c_ i \\leq200$</span>).</p><p>Then a third integer <span class=\"tex2jax_process\">$0 \\leqm_ i \\leq N-1$</span> on this line describes the number ofblocks that block <span class=\"tex2jax_process\">$i$</span>obstructs. Following that are <span class=\"tex2jax_process\">$m_i$</span> distinct space separated integers between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span> (but excluding <span class=\"tex2jax_process\">$i$</span>) denoting the label(s) of theblocks that block <span class=\"tex2jax_process\">$i$</span>obstructs.</p><p>You may assume that it is possible to dig up every block forsome digging order. The sum of values <span class=\"tex2jax_process\">$m_ i$</span> over all blocks <span class=\"tex2jax_process\">$i$</span> will be at most <span class=\"tex2jax_process\">$500$</span>.</p>",
+    "text": "The first line of input is an integer N ($1 <= N <= 200$) which is the number of blocks. These blocks are numbered 1 through N. Then follow N lines describing these blocks. The ith such line describes block i and starts with two integers v_ i, c_ i denoting the value and cost of the ith block ($0 <= v_ i, c_ i <= 200). Then a third integer 0 <= m_ i <= N-1$ on this line describes the number of blocks that block i obstructs. Following that are $m_ i$ distinct space separated integers between 1 and N (but excluding i) denoting the label(s) of the blocks that block i obstructs. You may assume that it is possible to dig up every block for some digging order. The sum of values m_ i over all blocks i will be at most 500."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer giving the maximum profit that ACMcan achieve from the given piece of land.</p>",
+    "text": "Output a single integer giving the maximum profit that ACM can achieve from the given piece of land."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n0 3 2 2 3\n1 3 2 4 5\n4 8 1 4\n5 3 0\n9 2 0",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Brandon Fuller",
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1005",
+    "fullSolves": "300",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

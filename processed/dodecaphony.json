@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/dodecaphony",
+  "ProblemTitle": "Dodecaphony",
+  "ProblemSlug": "dodecaphony",
+  "ProblemDescription": "In the past century, a new style of music composition has emerged. Unlike more traditional methods based on keys and chords, the technique known as dodecaphony focuses on using all twelve notes equally. As a quick reminder, the twelve notes, in ascending order are,\\[ C, C\\sharp , D, D\\sharp , E, F, F\\sharp , G, G\\sharp , A, A\\sharp , B \\] The sequence then wraps around so that the next note after B is C and so on. For this problem, we’ll ignore equivalent notations that use flats, double sharps, or double flats. Each successive note above is considered one semitone away from the next. Now in our simplified version of dodecaphony, a melody is a permutation of the previous melody by one of three relations. First, we have transposition, where each note has been shifted up by n semitones. A retrograde is when the notes have their order reversed. Finally we have inversion about the first note of the melody. With inversions, the first note doesn’t change, but the rest of the notes are inverted such that the the interval (number of semitones) between that note and the first note is negated. For example, if F is our first note, and we want to invert an A\\sharp , which is 5 semitones higher, the inverted note would be a C, which is 5 semitones lower. Note that the first note in an inverted melody is always just the first note of the original melody. Given two melodies, can you tell what relation the second has to the first? Input The first line contains a single integer 2 <= l <= 50, the number of notes in each melody. The next two lines each contain l space separated notes. It is guaranteed that each note will be one of the twelve listed above. Output Output on a single line “Transposition” if the second melody is a transposition of the first, “Retrograde” if the second melody is the first melody reversed, “Inversion” if the second melody is an inversion of the first melody, else “Nonsense” if it is none of the other cases. If the second melody satisfies more than one relation, output the first valid relation in the order of “Transposition”, then “Retrograde”, then “Inversion”.",
+  "ProblemDescriptionHtml": "<p>In the past century, a new style of music composition hasemerged. Unlike more traditional methods based on keys andchords, the technique known as <i class=\"itshape\">dodecaphony</i> focuses on using all twelve notesequally. As a quick reminder, the twelve notes, in ascendingorder are,</p><span class=\"tex2jax_process\">\\[ C, C\\sharp , D,D\\sharp , E, F, F\\sharp , G, G\\sharp , A, A\\sharp , B \\]</span><p>The sequence then wraps around so that the next note after<span class=\"tex2jax_process\">$B$</span> is <span class=\"tex2jax_process\">$C$</span> and so on. For this problem, we’llignore equivalent notations that use flats, double sharps, ordouble flats.</p><p>Each successive note above is considered one <i class=\"itshape\">semitone</i> away from the next. Now in oursimplified version of dodecaphony, a melody is a permutation ofthe previous melody by one of three relations.</p><p>First, we have <i class=\"itshape\">transposition</i>, whereeach note has been shifted up by <span class=\"tex2jax_process\">$n$</span> semitones. A <i class=\"itshape\">retrograde</i> is when the notes have their orderreversed. Finally we have <i class=\"itshape\">inversion</i>about the first note of the melody. With inversions, the firstnote doesn’t change, but the rest of the notes are invertedsuch that the the interval (number of semitones) between thatnote and the first note is negated.</p><p>For example, if <span class=\"tex2jax_process\">$F$</span> isour first note, and we want to invert an <span class=\"tex2jax_process\">$A\\sharp $</span>, which is <span class=\"tex2jax_process\">$5$</span> semitones higher, the invertednote would be a <span class=\"tex2jax_process\">$C$</span>, whichis <span class=\"tex2jax_process\">$5$</span> semitones lower.Note that the first note in an inverted melody is always justthe first note of the original melody.</p><p>Given two melodies, can you tell what relation the secondhas to the first?</p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$2 \\leq l \\leq 50$</span>, the number ofnotes in each melody.</p><p>The next two lines each contain <span class=\"tex2jax_process\">$l$</span> space separated notes. It isguaranteed that each note will be one of the twelve listedabove.</p><h2>Output</h2><p>Output on a single line “Transposition” if the second melodyis a transposition of the first, “Retrograde” if the secondmelody is the first melody reversed, “Inversion” if the secondmelody is an inversion of the first melody, else “Nonsense” ifit is none of the other cases.</p><p>If the second melody satisfies more than one relation,output the first valid relation in the order of“Transposition”, then “Retrograde”, then “Inversion”.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$2 \\leq l \\leq 50$</span>, the number ofnotes in each melody.</p><p>The next two lines each contain <span class=\"tex2jax_process\">$l$</span> space separated notes. It isguaranteed that each note will be one of the twelve listedabove.</p>",
+    "text": "The first line contains a single integer 2 <= l <= 50, the number of notes in each melody. The next two lines each contain l space separated notes. It is guaranteed that each note will be one of the twelve listed above."
+  },
+  "OutputSection": {
+    "html": "<p>Output on a single line “Transposition” if the second melodyis a transposition of the first, “Retrograde” if the secondmelody is the first melody reversed, “Inversion” if the secondmelody is an inversion of the first melody, else “Nonsense” ifit is none of the other cases.</p><p>If the second melody satisfies more than one relation,output the first valid relation in the order of“Transposition”, then “Retrograde”, then “Inversion”.</p>",
+    "text": "Output on a single line “Transposition” if the second melody is a transposition of the first, “Retrograde” if the second melody is the first melody reversed, “Inversion” if the second melody is an inversion of the first melody, else “Nonsense” if it is none of the other cases. If the second melody satisfies more than one relation, output the first valid relation in the order of “Transposition”, then “Retrograde”, then “Inversion”."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nC E G\nD F# A",
+      "output": "Transposition"
+    },
+    {
+      "input": "7\nC C G G A A G\nC C F F D# D# F",
+      "output": "Inversion"
+    },
+    {
+      "input": "7\nA B C D E F G\nG F E D C B A",
+      "output": "Retrograde"
+    },
+    {
+      "input": "5\nC D E F G\nC C C C C",
+      "output": "Nonsense"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Martin Tran"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "313",
+    "fullSolves": "258",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

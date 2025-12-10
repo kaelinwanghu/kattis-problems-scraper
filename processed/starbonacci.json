@@ -1,0 +1,55 @@
+{
+  "URL": "https://open.kattis.com/problems/starbonacci",
+  "ProblemTitle": "Starbonacci",
+  "ProblemSlug": "starbonacci",
+  "ProblemDescription": "The Fibonacci numbers are quite famous and many might therefore recognise the sequence $1, 1, 2, 3, 5, 8, 13, 21, 34, \\dots $. But fewer know the story of the sequence and why Fibonacci was investigating it. Not to mention that the fact that Fibonacci was far from the first one to consider it. Various Indian individuals had discovered this sequence before him, in particular finding it to be the number of ways to compose poems with a particular stress structure. But back to Fibonacci. He was considering how rabbits reproduce over the course of several months. We will consider a similar model on rabbits. Suppose each rabbit lives for 3 years and each breeding pair has a pair of baby rabbits in their second and third year. We want to count the number of rabbits reaching adulthood each year. Then if we start with a single pair in the first year, that pair will have offspring that mature on year two and three. But the offspring that mature in year two will have their own offspring maturing in year three. Therefore the number of rabbits reaching adulthood in year three is 2. Similarly the fourth year will have 3, then 5 in year five and so on. The sequence we get is $1, 1, 2, 3, 5, \\dots $. Here we count the original pair in the first year. But what if we adjust the lifetime of a rabbit? What if a rabbit lives 4 years and thus has offspring three times total? Or lives m years? For example if m = 5 the sequence becomes $1, 1, 2, 4, 8, 15, 29, \\dots $. We want to consider this more general model and thus want to know for a given m and given year n the number of rabbits reaching adulthood that year. We consider the starting year to be year 1, so if m = 5 and n = 7 the answer is 29. Input The first line and only line of input contains two positive integers n, m, the number of the year to consider and the lifetime of the rabbits in years, as described above. You may assume that 1 <= n <= 10^{18} and $2 <= m <= 1\\, 000$. Output Print the number of rabbits reaching maturity in year n if rabbits live m years, as described above. As the answer might be huge, print it modulo 10^9 + 7.",
+  "ProblemDescriptionHtml": "<p>The Fibonacci numbers are quite famous and many mighttherefore recognise the sequence <span class=\"tex2jax_process\">$1, 1, 2, 3, 5, 8, 13, 21, 34, \\dots$</span>. But fewer know the story of the sequence and whyFibonacci was investigating it. Not to mention that the factthat Fibonacci was far from the first one to consider it.Various Indian individuals had discovered this sequence beforehim, in particular finding it to be the number of ways tocompose poems with a particular stress structure.</p><p>But back to Fibonacci. He was considering how rabbitsreproduce over the course of several months. We will consider asimilar model on rabbits. Suppose each rabbit lives for 3 yearsand each breeding pair has a pair of baby rabbits in theirsecond and third year. We want to count the number of rabbitsreaching adulthood each year.</p><p>Then if we start with a single pair in the first year, thatpair will have offspring that mature on year two and three. Butthe offspring that mature in year two will have their ownoffspring maturing in year three. Therefore the number ofrabbits reaching adulthood in year three is <span class=\"tex2jax_process\">$2$</span>. Similarly the fourth year willhave <span class=\"tex2jax_process\">$3$</span>, then<span class=\"tex2jax_process\">$5$</span> in year five and soon. The sequence we get is <span class=\"tex2jax_process\">$1, 1,2, 3, 5, \\dots $</span>. Here we count the original pair in thefirst year.</p><p>But what if we adjust the lifetime of a rabbit? What if arabbit lives <span class=\"tex2jax_process\">$4$</span> years andthus has offspring three times total? Or lives <span class=\"tex2jax_process\">$m$</span> years? For example if <span class=\"tex2jax_process\">$m = 5$</span> the sequence becomes<span class=\"tex2jax_process\">$1, 1, 2, 4, 8, 15, 29, \\dots$</span>.</p><p>We want to consider this more general model and thus want toknow for a given <span class=\"tex2jax_process\">$m$</span> andgiven year <span class=\"tex2jax_process\">$n$</span> the numberof rabbits reaching adulthood that year. We consider thestarting year to be year <span class=\"tex2jax_process\">$1$</span>, so if <span class=\"tex2jax_process\">$m = 5$</span> and <span class=\"tex2jax_process\">$n = 7$</span> the answer is <span class=\"tex2jax_process\">$29$</span>.</p><h2>Input</h2><p>The first line and only line of input contains two positiveintegers <span class=\"tex2jax_process\">$n, m$</span>, thenumber of the year to consider and the lifetime of the rabbitsin years, as described above. You may assume that <span class=\"tex2jax_process\">$1 \\leq n \\leq 10^{18}$</span> and<span class=\"tex2jax_process\">$2 \\leq m \\leq 1\\,000$</span>.</p><h2>Output</h2><p>Print the number of rabbits reaching maturity in year<span class=\"tex2jax_process\">$n$</span> if rabbits live<span class=\"tex2jax_process\">$m$</span> years, as describedabove. As the answer might be huge, print it modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line and only line of input contains two positiveintegers <span class=\"tex2jax_process\">$n, m$</span>, thenumber of the year to consider and the lifetime of the rabbitsin years, as described above. You may assume that <span class=\"tex2jax_process\">$1 \\leq n \\leq 10^{18}$</span> and<span class=\"tex2jax_process\">$2 \\leq m \\leq 1\\,000$</span>.</p>",
+    "text": "The first line and only line of input contains two positive integers n, m, the number of the year to consider and the lifetime of the rabbits in years, as described above. You may assume that 1 <= n <= 10^{18} and $2 <= m <= 1\\, 000$."
+  },
+  "OutputSection": {
+    "html": "<p>Print the number of rabbits reaching maturity in year<span class=\"tex2jax_process\">$n$</span> if rabbits live<span class=\"tex2jax_process\">$m$</span> years, as describedabove. As the answer might be huge, print it modulo<span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+    "text": "Print the number of rabbits reaching maturity in year n if rabbits live m years, as described above. As the answer might be huge, print it modulo 10^9 + 7."
+  },
+  "SampleIO": [
+    {
+      "input": "7 5",
+      "output": "29"
+    },
+    {
+      "input": "12 3",
+      "output": "144"
+    },
+    {
+      "input": "1000 100",
+      "output": "752264928"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín",
+      "Konráð Elí Sigurgeirsson"
+    ],
+    "source": "E-402-STFO 2025 Module 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.35",
+    "shortest": "756",
+    "fullSolves": "4",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

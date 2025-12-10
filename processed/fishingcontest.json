@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/fishingcontest",
+  "ProblemTitle": "Fishing Contest",
+  "ProblemSlug": "fishingcontest",
+  "ProblemDescription": "Ice fishing in Finland. License: CC BY-SA 3.0. Author: kallerna. In a fishing contest, the participants fish in a lake, represented as a 2D grid of dimension r * c. Each integer point in the grid contains fish. At point (x, y), fish first appear at second $t_{x, y} and disappear just before time t_{x, y} + k$ seconds. Outside of this time, no fish can be caught at this position. It takes no time to catch all the fish at a point, and all points contain the same amount of fish. Furthermore, moving to the point immediately north, west, south or east from the point you are currently at takes exactly 1 second (though you are not required to move). Assume that you start at some position (x_0, y_0) at second 1, and can catch fish until (and including) second l. From how many points in the lake can you catch fish, if you travel optimally on the lake? Input The input consists of: one line with the integers r, c, k and l (1 \\le r, c \\le 100, 1 \\le k \\le 5, 1 \\le l \\le 10^5), the dimensions of the lake, the number of seconds fish stays at a point, and the number of seconds you can catch fish. one line with the integers x_0 and y_0 (0 \\le x_0 < r, 0 \\le y_0 < c), your original position. r lines, the x’th of which contains c integers $t_{x, 0}, \\dots , t_{x, c - 1} (each between 1 and l$, inclusive), the times at which fish appears on points in the x’th row. Output Output the maximum number of points you could catch fish from.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/fishingcontest/file/statement/en/img-0001.JPG\" alt=\"/problems/fishingcontest/file/statement/en/img-0001.JPG\" class=\"illustration\"><div class=\"description\">Ice fishing in Finland. License: CC BY-SA 3.0. Author:<a href=\"https://commons.wikimedia.org/wiki/User:Kallerna\">kallerna</a>.</div></div>In a fishing contest, the participants fish in a lake,represented as a 2D grid of dimension <span class=\"tex2jax_process\">$r \\times c$</span>. Each integer point inthe grid contains fish.<p>At point <span class=\"tex2jax_process\">$(x, y)$</span>, fishfirst appear at second <span class=\"tex2jax_process\">$t_{x,y}$</span> and disappear just before time <span class=\"tex2jax_process\">$t_{x, y} + k$</span> seconds. Outside ofthis time, no fish can be caught at this position. It takes notime to catch all the fish at a point, and all points containthe same amount of fish. Furthermore, moving to the pointimmediately north, west, south or east from the point you arecurrently at takes exactly <span class=\"tex2jax_process\">$1$</span> second (though you are notrequired to move).</p><p>Assume that you start at some position <span class=\"tex2jax_process\">$(x_0, y_0)$</span> at second <span class=\"tex2jax_process\">$1$</span>, and can catch fish until (andincluding) second <span class=\"tex2jax_process\">$l$</span>.From how many points in the lake can you catch fish, if youtravel optimally on the lake?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with the integers <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$k$</span> and <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1 \\le r, c \\le 100$</span>, <span class=\"tex2jax_process\">$1 \\le k \\le 5$</span>, <span class=\"tex2jax_process\">$1 \\le l \\le 10^5$</span>), thedimensions of the lake, the number of seconds fish stays ata point, and the number of seconds you can catch fish.</p></li><li><p>one line with the integers <span class=\"tex2jax_process\">$x_0$</span> and <span class=\"tex2jax_process\">$y_0$</span> (<span class=\"tex2jax_process\">$0 \\le x_0 &lt; r$</span>, <span class=\"tex2jax_process\">$0 \\le y_0 &lt; c$</span>), your originalposition.</p></li><li><p><span class=\"tex2jax_process\">$r$</span> lines, the<span class=\"tex2jax_process\">$x$</span>’th of whichcontains <span class=\"tex2jax_process\">$c$</span> integers<span class=\"tex2jax_process\">$t_{x, 0}, \\dots , t_{x, c -1}$</span> (each between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$l$</span>, inclusive), the times atwhich fish appears on points in the <span class=\"tex2jax_process\">$x$</span>’th row.</p></li></ul><h2>Output</h2><p>Output the maximum number of points you could catch fishfrom.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with the integers <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$k$</span> and <span class=\"tex2jax_process\">$l$</span> (<span class=\"tex2jax_process\">$1 \\le r, c \\le 100$</span>, <span class=\"tex2jax_process\">$1 \\le k \\le 5$</span>, <span class=\"tex2jax_process\">$1 \\le l \\le 10^5$</span>), thedimensions of the lake, the number of seconds fish stays ata point, and the number of seconds you can catch fish.</p></li><li><p>one line with the integers <span class=\"tex2jax_process\">$x_0$</span> and <span class=\"tex2jax_process\">$y_0$</span> (<span class=\"tex2jax_process\">$0 \\le x_0 &lt; r$</span>, <span class=\"tex2jax_process\">$0 \\le y_0 &lt; c$</span>), your originalposition.</p></li><li><p><span class=\"tex2jax_process\">$r$</span> lines, the<span class=\"tex2jax_process\">$x$</span>’th of whichcontains <span class=\"tex2jax_process\">$c$</span> integers<span class=\"tex2jax_process\">$t_{x, 0}, \\dots , t_{x, c -1}$</span> (each between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$l$</span>, inclusive), the times atwhich fish appears on points in the <span class=\"tex2jax_process\">$x$</span>’th row.</p></li></ul>",
+    "text": "The input consists of: one line with the integers r, c, k and l (1 \\le r, c \\le 100, 1 \\le k \\le 5, 1 \\le l \\le 10^5), the dimensions of the lake, the number of seconds fish stays at a point, and the number of seconds you can catch fish. one line with the integers x_0 and y_0 (0 \\le x_0 < r, 0 \\le y_0 < c), your original position. r lines, the x’th of which contains c integers $t_{x, 0}, \\dots , t_{x, c - 1} (each between 1 and l$, inclusive), the times at which fish appears on points in the x’th row."
+  },
+  "OutputSection": {
+    "html": "<p>Output the maximum number of points you could catch fishfrom.</p>",
+    "text": "Output the maximum number of points you could catch fish from."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2 1 10\n0 0\n1 4\n3 2",
+      "output": "2"
+    },
+    {
+      "input": "2 3 5 6\n1 1\n1 1 6\n1 2 2",
+      "output": "5"
+    },
+    {
+      "input": "2 3 5 7\n1 1\n1 1 6\n1 2 2",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "LTH Challenge 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.77",
+    "shortest": "4057",
+    "fullSolves": "6",
+    "ratio": "14%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

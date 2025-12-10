@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/exponentiation",
+  "ProblemTitle": "Exponentiation",
+  "ProblemSlug": "exponentiation",
+  "ProblemDescription": "Image by callmetak on Freepik In her spare time, Zoe develops an online calculator. Unfortunately, the calculator was targeted by a denial-of-service attack last week. The attacker created a lot of integer variables, exponentiated them with each other, and tried to do a bunch of comparisons. The huge integers were too much for the server to handle, so it crashed. Before Zoe fixes the issue, she decides to actually perform the calculations that the attacker requested. There are n integer variables $x_1, x_2, \\dots , x_n. At the start, each variable is set to 2023$. You have to perform m instructions of the following two types: Operations, of the form “! i j”, where i != j. This means that x_i gets set to x_i^{x_j}. Queries, of the form “? i j”, where i != j. This means that you should print ‘>’ if x_i is greater than x_j, ‘=’ if x_i is equal to x_j, and ‘<’ if x_i is smaller than x_j. Consider the first sample. After the 5 operations, the values of the variables are:\\begin{align*} x_1& =\\left({2023}^{2023}\\right)^{{2023}^{2023}},& x_2& =\\left({2023}^{{2023}^{2023}}\\right)^{2023},& x_3& ={2023},& x_4& ={2023}^{2023}. \\end{align*} Input The input consists of: One line with two integers n and m (2 <= n <= 1000, 1 <= m <= 1000), the number of variables and the number of instructions. m lines, each containing a character c (either ‘!’ or ‘?’) and two integers i and j (1 <= i, j <= n, i != j), describing the instructions. Output For every query in the input, output its answer.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/exponentiation/file/statement/en/img-0001.jpg\" alt=\"/problems/exponentiation/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by callmetak on <a href=\"https://www.freepik.com/free-vector/year-2023-logo-fireworks-with-text-space-vector-illustration-celebrating-new-year_29660812.htm\">Freepik</a></div></div>In her spare time, Zoe develops an online calculator.Unfortunately, the calculator was targeted by adenial-of-service attack last week. The attacker created a lotof integer variables, exponentiated them with each other, andtried to do a bunch of comparisons. The huge integers were toomuch for the server to handle, so it crashed. Before Zoe fixesthe issue, she decides to actually perform the calculationsthat the attacker requested.<p>There are <span class=\"tex2jax_process\">$n$</span> integervariables <span class=\"tex2jax_process\">$x_1, x_2, \\dots ,x_n$</span>. At the start, each variable is set to <span class=\"tex2jax_process\">$2023$</span>. You have to perform<span class=\"tex2jax_process\">$m$</span> instructions of thefollowing two types:</p><ul class=\"itemize\"><li><p><i class=\"itshape\">Operations</i>, of the form“<tt class=\"ttfamily\">!&nbsp;<span class=\"tex2jax_process\">$i$</span>&nbsp;<span class=\"tex2jax_process\">$j$</span></tt>”, where <span class=\"tex2jax_process\">$i \\neq j$</span>. This means that<span class=\"tex2jax_process\">$x_i$</span> gets set to<span class=\"tex2jax_process\">$x_i^{x_j}$</span>.</p></li><li><p><i class=\"itshape\">Queries</i>, of the form “<tt class=\"ttfamily\">?&nbsp;<span class=\"tex2jax_process\">$i$</span>&nbsp;<span class=\"tex2jax_process\">$j$</span></tt>”, where <span class=\"tex2jax_process\">$i \\neq j$</span>. This means that youshould print ‘<tt>&gt;</tt>’ if <span class=\"tex2jax_process\">$x_i$</span> is greater than <span class=\"tex2jax_process\">$x_j$</span>, ‘<tt>=</tt>’ if<span class=\"tex2jax_process\">$x_i$</span> is equal to<span class=\"tex2jax_process\">$x_j$</span>, and‘<tt>&lt;</tt>’ if <span class=\"tex2jax_process\">$x_i$</span> is smaller than <span class=\"tex2jax_process\">$x_j$</span>.</p></li></ul><p>Consider the first sample. After the <span class=\"tex2jax_process\">$5$</span> operations, the values of thevariables are:</p><span class=\"tex2jax_process\">\\begin{align*}x_1&amp; =\\left({2023}^{2023}\\right)^{{2023}^{2023}},&amp;x_2&amp; =\\left({2023}^{{2023}^{2023}}\\right)^{2023},&amp;x_3&amp; ={2023},&amp; x_4&amp; ={2023}^{2023}.\\end{align*}</span><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 1000$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 1000$</span>), the numberof variables and the number of instructions.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachcontaining a character <span class=\"tex2jax_process\">$c$</span> (either ‘<tt class=\"ttfamily\">!</tt>’&nbsp;or&nbsp;‘<tt class=\"ttfamily\">?</tt>’) and two integers <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> (<span class=\"tex2jax_process\">$1 \\leq i, j \\leq n$</span>, <span class=\"tex2jax_process\">$i \\neq j$</span>), describing theinstructions.</p></li></ul><h2>Output</h2><p>For every query in the input, output its answer.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 1000$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 1000$</span>), the numberof variables and the number of instructions.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachcontaining a character <span class=\"tex2jax_process\">$c$</span> (either ‘<tt class=\"ttfamily\">!</tt>’&nbsp;or&nbsp;‘<tt class=\"ttfamily\">?</tt>’) and two integers <span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> (<span class=\"tex2jax_process\">$1 \\leq i, j \\leq n$</span>, <span class=\"tex2jax_process\">$i \\neq j$</span>), describing theinstructions.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and m (2 <= n <= 1000, 1 <= m <= 1000), the number of variables and the number of instructions. m lines, each containing a character c (either ‘!’ or ‘?’) and two integers i and j (1 <= i, j <= n, i != j), describing the instructions."
+  },
+  "OutputSection": {
+    "html": "<p>For every query in the input, output its answer.</p>",
+    "text": "For every query in the input, output its answer."
+  },
+  "SampleIO": [
+    {
+      "input": "4 8\n! 1 4\n! 2 1\n! 4 3\n! 1 4\n! 2 3\n? 3 4\n? 2 4\n? 2 1",
+      "output": "<\n>\n="
+    },
+    {
+      "input": "4 9\n! 2 4\n! 1 2\n? 3 1\n? 1 2\n! 2 3\n? 1 2\n! 1 3\n! 3 2\n? 1 3",
+      "output": "<\n>\n>\n<"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Reinier Schmiermann"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "618",
+    "fullSolves": "13",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/roundelays",
+  "ProblemTitle": "Roundelays",
+  "ProblemSlug": "roundelays",
+  "ProblemDescription": "Roundelay is a game where people dance in a circle holding hands, and some people might stand in the middle of the circle. You saw kids playing this game in two groups (two roundelays). Unfortunately, you completely forgot who was holding hands with whom. The only two things you remember are that both groups (including children holding hands and in the middle) had the same number of children, and the total number of children in the middle of the two roundelays was minimal across all possible hand-holding configurations. Each child’s position is given by a 2D coordinate in the xy-plane, and you can draw a line between the positions of every pair of kids holding hands such that no two lines cross each other. Each roundelay has at least three children holding hands with each other (i.e. not in the middle of the roundelay), and all these kids are facing the inside of the roundelay. When holding hands, their arms make an angle of less than 180^{\\circ } in the direction they are facing. Your task is to find out the number of children who were in the middle of the two roundelays. Figure 1: Example configuration of two roundelays. For example, in the figure above, there are 10 children with coordinates (1, 1), (-1, -1), (-1, 1), (1, -1), (0, -0.5), (4, 3), (4, 5), (6, 3), (6, 5), (5, 4.5). For this set of coordinates, the minimum number of children in the middle of the roundelays is 2. One way to achieve this is by the configuration shown in the picture. Note that, in general, roundelays do not have to be squares like in the above example. They can be any shape that satisfies the requirements in the problem statement (that is, they can be any convex polygon). Moreover, it is possible for a roundelay to have no children in the middle of it. Input The input starts with one line containing an even integer N (6 <= N <= 400), the number of children. This is followed by N lines, each containing two space-separated real numbers x_ i, y_ i ($0 <= \\left|x_ i\\right|, \\left|y_ i\\right| <= 10^5), where (x_ i, y_ i) represents the coordinates of the i$-th child. It is guaranteed that no two children have the same coordinates, and no line through two children passes within 10^{-6} of another child. It is also guaranteed that the two roundelays did not overlap, and neither roundelay was completely inside the other. Output Output one line containing a single integer m, the minimum number of children in the middle of the two roundelays across all possible hand-holding configurations.",
+  "ProblemDescriptionHtml": "<p>Roundelay is a game where people dance in a circle holdinghands, and some people might stand in the middle of the circle.You saw kids playing this game in two groups (two roundelays).Unfortunately, you completely forgot who was holding hands withwhom. The only two things you remember are that both groups(including children holding hands and in the middle) had thesame number of children, and the total number of children inthe middle of the two roundelays was minimal across allpossible hand-holding configurations.</p><p>Each child’s position is given by a 2D coordinate in the<span class=\"tex2jax_process\">$xy$</span>-plane, and you candraw a line between the positions of every pair of kids holdinghands such that no two lines cross each other. Each roundelayhas at least three children holding hands with each other (i.e.not in the middle of the roundelay), and all these kids arefacing the inside of the roundelay. When holding hands, theirarms make an angle of less than <span class=\"tex2jax_process\">$180^{\\circ }$</span> in the direction theyare facing. Your task is to find out the number of children whowere in the middle of the two roundelays.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/roundelays/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.6\\textwidth ]{roundelays.png}\" style=\"width:60.00%\"><div class=\"caption\"><b>Figure 1</b>: Example configuration of two roundelays.</div></center></div><p>For example, in the figure above, there are <span class=\"tex2jax_process\">$10$</span> children with coordinates<span class=\"tex2jax_process\">$(1, 1)$</span>, <span class=\"tex2jax_process\">$(-1, -1)$</span>, <span class=\"tex2jax_process\">$(-1, 1)$</span>, <span class=\"tex2jax_process\">$(1, -1)$</span>, <span class=\"tex2jax_process\">$(0, -0.5)$</span>, <span class=\"tex2jax_process\">$(4, 3)$</span>, <span class=\"tex2jax_process\">$(4, 5)$</span>, <span class=\"tex2jax_process\">$(6, 3)$</span>, <span class=\"tex2jax_process\">$(6, 5)$</span>, <span class=\"tex2jax_process\">$(5, 4.5)$</span>. For this set ofcoordinates, the minimum number of children in the middle ofthe roundelays is <span class=\"tex2jax_process\">$2$</span>. Oneway to achieve this is by the configuration shown in thepicture.</p><p>Note that, in general, roundelays do not have to be squareslike in the above example. They can be any shape that satisfiesthe requirements in the problem statement (that is, they can beany convex polygon). Moreover, it is possible for a roundelayto have no children in the middle of it.</p><h2>Input</h2><p>The input starts with one line containing an even integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$6 \\leq N \\leq 400$</span>), the number ofchildren.</p><p>This is followed by <span class=\"tex2jax_process\">$N$</span>lines, each containing two space-separated real numbers<span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq \\left|x_ i\\right|, \\left|y_ i\\right|\\leq 10^5$</span>), where <span class=\"tex2jax_process\">$(x_ i,y_ i)$</span> represents the coordinates of the <span class=\"tex2jax_process\">$i$</span>-th child.</p><p>It is guaranteed that no two children have the samecoordinates, and no line through two children passes within<span class=\"tex2jax_process\">$10^{-6}$</span> of anotherchild. It is also guaranteed that the two roundelays did notoverlap, and neither roundelay was completely inside theother.</p><h2>Output</h2><p>Output one line containing a single integer <span class=\"tex2jax_process\">$m$</span>, the minimum number of children inthe middle of the two roundelays across all possiblehand-holding configurations.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with one line containing an even integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$6 \\leq N \\leq 400$</span>), the number ofchildren.</p><p>This is followed by <span class=\"tex2jax_process\">$N$</span>lines, each containing two space-separated real numbers<span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span> (<span class=\"tex2jax_process\">$0 \\leq \\left|x_ i\\right|, \\left|y_ i\\right|\\leq 10^5$</span>), where <span class=\"tex2jax_process\">$(x_ i,y_ i)$</span> represents the coordinates of the <span class=\"tex2jax_process\">$i$</span>-th child.</p><p>It is guaranteed that no two children have the samecoordinates, and no line through two children passes within<span class=\"tex2jax_process\">$10^{-6}$</span> of anotherchild. It is also guaranteed that the two roundelays did notoverlap, and neither roundelay was completely inside theother.</p>",
+    "text": "The input starts with one line containing an even integer N (6 <= N <= 400), the number of children. This is followed by N lines, each containing two space-separated real numbers x_ i, y_ i ($0 <= \\left|x_ i\\right|, \\left|y_ i\\right| <= 10^5), where (x_ i, y_ i) represents the coordinates of the i$-th child. It is guaranteed that no two children have the same coordinates, and no line through two children passes within 10^{-6} of another child. It is also guaranteed that the two roundelays did not overlap, and neither roundelay was completely inside the other."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing a single integer <span class=\"tex2jax_process\">$m$</span>, the minimum number of children inthe middle of the two roundelays across all possiblehand-holding configurations.</p>",
+    "text": "Output one line containing a single integer m, the minimum number of children in the middle of the two roundelays across all possible hand-holding configurations."
+  },
+  "SampleIO": [
+    {
+      "input": "10\n1 1\n-1 -1\n-1 1\n1 -1\n0 -0.5\n4 3\n4 5\n6 3\n6 5\n5 4.5",
+      "output": "2"
+    },
+    {
+      "input": "6\n0 0\n0 2\n2 0\n-1 2\n-1 -2\n4 4",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Illia Shkirko"
+    ],
+    "source": "CodeSprint LA 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "1094",
+    "fullSolves": "23",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/tarotshamboast",
+  "ProblemTitle": "Tarot Sham Boast",
+  "ProblemSlug": "tarotshamboast",
+  "ProblemDescription": "Curse your rival! Every year at the annual Rock Paper Scissors tournament, you have made it to the final match. (Your Rock technique is unmatched, and your Paper cuts to the bone! Your Scissors need a little work, though.) But every year, he defeats you, even though his moves appear entirely random! And he claims to the press that he simply cannot be beaten. What is his secret? Fortunately, you think you have figured it out. This year, just before the tournament, you caught him visiting various shamans around town. Aha! He is using the supernatural against you! You figured two can play at this game. So you went and visited a set of fortune-tellers, who have each used a Tarot deck to predict a sequence that your rival will end up using, sometime during the match. However, your initial excitement has passed, and now you are feeling a little silly. This cannot possibly work, right? In the end it feels like you have paid good money for a fraudulent, random set of predictions. Oh well; you might as well keep an eye out for some of them during the match. But which predictions will you use? In the final match, you and your rival will play n rounds of Rock Paper Scissors. In each round, your rival and you will both choose one of the three options (Rock, Paper, or Scissors). Based on your selections, a winner of the round will be determined (exactly how is irrelevant to this problem). Given the length of the final match and the various predictions, sort them in order of how likely they are to appear sometime during the match as a contiguous sequence of options chosen by your rival, assuming he is choosing his symbol in each round independently and uniformly at random. Input The first line of input contains two integers n (1<= n <= 10^6), the number of rounds in the final match, and s ($1 <= s <= 10$), the number of sequences. The remaining s lines each describe a prediction, consisting of a string of characters ‘R’, ‘P’, and ‘S’. All predictions have the same length, which is between 1 and n characters long, inclusive, and no longer than 10^5. Output Display all of the predictions, sorted by decreasing likelihood of appearance sometime during the final match. In the case of tied predictions, display them in the same order as in the input.",
+  "ProblemDescriptionHtml": "<p>Curse your rival! Every year at the annual Rock PaperScissors tournament, you have made it to the final match. (YourRock technique is unmatched, and your Paper cuts to the bone!Your Scissors need a little work, though.) But every year, hedefeats you, even though his moves appear entirely random! Andhe claims to the press that he simply cannot be beaten. What ishis secret?</p><p>Fortunately, you think you have figured it out. This year,just before the tournament, you caught him visiting variousshamans around town. Aha! He is using the supernatural againstyou! You figured two can play at this game. So you went andvisited a set of fortune-tellers, who have each used a Tarotdeck to predict a sequence that your rival will end up using,sometime during the match.</p><p>However, your initial excitement has passed, and now you arefeeling a little silly. This cannot possibly work, right? Inthe end it feels like you have paid good money for afraudulent, random set of predictions. Oh well; you might aswell keep an eye out for some of them during the match. Butwhich predictions will you use?</p><p>In the final match, you and your rival will play<span class=\"tex2jax_process\">$n$</span> rounds of Rock PaperScissors. In each round, your rival and you will both chooseone of the three options (Rock, Paper, or Scissors). Based onyour selections, a winner of the round will be determined(exactly <em>how</em> is irrelevant to this problem).</p><p>Given the length of the final match and the variouspredictions, sort them in order of how likely they are toappear sometime during the match as a contiguous sequence ofoptions chosen by your rival, assuming he is choosing hissymbol in each round independently and uniformly at random.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^6$</span>), the number ofrounds in the final match, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq s \\leq 10$</span>), the number of sequences. The remaining<span class=\"tex2jax_process\">$s$</span> lines each describe aprediction, consisting of a string of characters ‘<tt class=\"ttfamily\">R</tt>’, ‘<tt class=\"ttfamily\">P</tt>’, and‘<tt class=\"ttfamily\">S</tt>’. All predictions have the samelength, which is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span> characters long, inclusive, and nolonger than <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>Output</h2><p>Display all of the predictions, sorted by decreasinglikelihood of appearance sometime during the final match. Inthe case of tied predictions, display them in the same order asin the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^6$</span>), the number ofrounds in the final match, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq s \\leq 10$</span>), the number of sequences. The remaining<span class=\"tex2jax_process\">$s$</span> lines each describe aprediction, consisting of a string of characters ‘<tt class=\"ttfamily\">R</tt>’, ‘<tt class=\"ttfamily\">P</tt>’, and‘<tt class=\"ttfamily\">S</tt>’. All predictions have the samelength, which is between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span> characters long, inclusive, and nolonger than <span class=\"tex2jax_process\">$10^5$</span>.</p>",
+    "text": "The first line of input contains two integers n (1<= n <= 10^6), the number of rounds in the final match, and s ($1 <= s <= 10$), the number of sequences. The remaining s lines each describe a prediction, consisting of a string of characters ‘R’, ‘P’, and ‘S’. All predictions have the same length, which is between 1 and n characters long, inclusive, and no longer than 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>Display all of the predictions, sorted by decreasinglikelihood of appearance sometime during the final match. Inthe case of tied predictions, display them in the same order asin the input.</p>",
+    "text": "Display all of the predictions, sorted by decreasing likelihood of appearance sometime during the final match. In the case of tied predictions, display them in the same order as in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\nPP\nRR\nPS\nSS",
+      "output": "PS\nPP\nRR\nSS"
+    },
+    {
+      "input": "20 3\nPRSPS\nSSSSS\nPPSPP",
+      "output": "PRSPS\nPPSPP\nSSSSS"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2017",
+    "fastest": "0.01",
+    "shortest": "730",
+    "fullSolves": "115",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "148"
+    ]
+  }
+}

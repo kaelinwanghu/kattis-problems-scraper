@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/polyominotiling",
+  "ProblemTitle": "Polyomino Tiling",
+  "ProblemSlug": "polyominotiling",
+  "ProblemDescription": "Part of a tiling for the first polyomino in the sample input. A polyomino is a nonempty connected union of unit squares without holes, where the corners of each unit square are at integer coordinates in the two-dimensional plane. A polyomino can be described by a string representation of its boundary. Starting at some integer coordinates on the polyomino’s boundary we can follow the boundary by taking unit steps up, right, down, or left. We represent each of these steps with the letters u, r, d, l, respectively. If we concatenate these letters while following the boundary of the polyomino until we reach the starting coordinates, then the concatenation is called the boundary string for the polyomino. Note that while following the boundary, only the starting coordinates may be visited twice, all other coordinates in the path must be visited exactly once. The cyclic rotations of the boundary string are obtained by starting at different coordinates on the boundary and proceeding in the same order as in the boundary string (either clockwise or counter-clockwise, but not both). For example, the cyclic rotations of urdl are urdl, rdlu, dlur, and lurd. For a string S, consisting of letters u, r, d, and l, define \\overline{S} as the string obtained by reversing the letters of S and changing each u to d, each d to u, each r to l, and each l to r. For example, for S=\\texttt{uruurrdl}, we have \\overline{S}=\\texttt{rullddld}. It can be proven that a polyomino will tile the plane by translations (i.e., without rotations nor reflections) if and only if a cyclic rotation of the boundary string B can be written as $B=X* Y* Z * \\overline{X} * \\overline{Y} * \\overline{Z} or B=X* Y * \\overline{X}* \\overline{Y}, where X,Y,Z$ are nonempty strings. Quite often, there may be many ways to rotate the boundary string and write it in one or both of these two forms. Given a boundary string for a polyomino, count the number of ways that each cyclic rotation B of the boundary string can be written as either $B=X* Y * \\overline{X} * \\overline{Y} or B=X* Y * Z* \\overline{X} * \\overline{Y} * \\overline{Z} where X, Y, and Z$ are nonempty strings. This count will be 0 if the polyomino cannot tile the plane by translations. Input Input consists of a single line containing two values k s, where k (4<= k<= 10\\, 000) is the length of the boundary string and s is the boundary string. The boundary string will consist of the letters u, r, d, and l. Output Print a single integer, the number of ways that each cyclic rotation of the boundary string can be written in the form $X * Y * \\overline{X} * \\overline{Y} or X * Y * Z * \\overline{X} * \\overline{Y} * \\overline{Z}$.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/polyominotiling/file/statement/en/img-0001.png\" alt=\"/problems/polyominotiling/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"><small class=\"footnotesize\">Part of a tiling for the firstpolyomino in the sample input.</small></div></div><p>A polyomino is a nonempty connected union of unit squareswithout holes, where the corners of each unit square are atinteger coordinates in the two-dimensional plane. A polyominocan be described by a string representation of its boundary.Starting at some integer coordinates on the polyomino’sboundary we can follow the boundary by taking unit steps up,right, down, or left. We represent each of these steps with theletters <tt class=\"ttfamily\">u</tt>, <tt class=\"ttfamily\">r</tt>, <tt class=\"ttfamily\">d</tt>, <tt class=\"ttfamily\">l</tt>, respectively. If we concatenate theseletters while following the boundary of the polyomino until wereach the starting coordinates, then the concatenation iscalled the boundary string for the polyomino. Note that whilefollowing the boundary, only the starting coordinates may bevisited twice, all other coordinates in the path must bevisited exactly once.</p><p>The cyclic rotations of the boundary string are obtained bystarting at different coordinates on the boundary andproceeding in the same order as in the boundary string (eitherclockwise or counter-clockwise, but not both). For example, thecyclic rotations of <tt class=\"ttfamily\">urdl</tt> are<tt class=\"ttfamily\">urdl</tt>, <tt class=\"ttfamily\">rdlu</tt>,<tt class=\"ttfamily\">dlur</tt>, and <tt class=\"ttfamily\">lurd</tt>.</p><p>For a string <span class=\"tex2jax_process\">$S$</span>,consisting of letters <tt class=\"ttfamily\">u</tt>, <tt class=\"ttfamily\">r</tt>, <tt class=\"ttfamily\">d</tt>, and <tt class=\"ttfamily\">l</tt>, define <span class=\"tex2jax_process\">$\\overline{S}$</span> as the string obtainedby reversing the letters of <span class=\"tex2jax_process\">$S$</span> and changing each <tt class=\"ttfamily\">u</tt> to <tt class=\"ttfamily\">d</tt>, each<tt class=\"ttfamily\">d</tt> to <tt class=\"ttfamily\">u</tt>,each <tt class=\"ttfamily\">r</tt> to <tt class=\"ttfamily\">l</tt>, and each <tt class=\"ttfamily\">l</tt> to<tt class=\"ttfamily\">r</tt>. For example, for <span class=\"tex2jax_process\">$S=\\texttt{uruurrdl}$</span>, we have<span class=\"tex2jax_process\">$\\overline{S}=\\texttt{rullddld}$</span>.</p><p>It can be proven that a polyomino will tile the plane bytranslations (i.e., without rotations nor reflections) if andonly if a cyclic rotation of the boundary string <span class=\"tex2jax_process\">$B$</span> can be written as <span class=\"tex2jax_process\">$B=X\\cdot Y\\cdot Z \\cdot \\overline{X} \\cdot\\overline{Y} \\cdot \\overline{Z}$</span> or <span class=\"tex2jax_process\">$B=X\\cdot Y \\cdot \\overline{X}\\cdot\\overline{Y}$</span>, where <span class=\"tex2jax_process\">$X,Y,Z$</span> are nonempty strings. Quiteoften, there may be many ways to rotate the boundary string andwrite it in one or both of these two forms.</p><p>Given a boundary string for a polyomino, count the number ofways that each cyclic rotation <span class=\"tex2jax_process\">$B$</span> of the boundary string can bewritten as either <span class=\"tex2jax_process\">$B=X\\cdot Y\\cdot \\overline{X} \\cdot \\overline{Y}$</span> or <span class=\"tex2jax_process\">$B=X\\cdot Y \\cdot Z\\cdot \\overline{X} \\cdot\\overline{Y} \\cdot \\overline{Z}$</span> where <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, and <span class=\"tex2jax_process\">$Z$</span> are nonempty strings. This countwill be <span class=\"tex2jax_process\">$0$</span> if thepolyomino cannot tile the plane by translations.</p><h2>Input</h2><p>Input consists of a single line containing two values<span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$s$</span>, where <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$4\\leq k\\leq 10\\, 000$</span>) is the lengthof the boundary string and <span class=\"tex2jax_process\">$s$</span> is the boundary string. Theboundary string will consist of the letters <tt class=\"ttfamily\">u</tt>, <tt class=\"ttfamily\">r</tt>, <tt class=\"ttfamily\">d</tt>, and <tt class=\"ttfamily\">l</tt>.</p><h2>Output</h2><p>Print a single integer, the number of ways that each cyclicrotation of the boundary string can be written in the form<span class=\"tex2jax_process\">$X \\cdot Y \\cdot \\overline{X}\\cdot \\overline{Y}$</span> or <span class=\"tex2jax_process\">$X\\cdot Y \\cdot Z \\cdot \\overline{X} \\cdot \\overline{Y} \\cdot\\overline{Z}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line containing two values<span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$s$</span>, where <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$4\\leq k\\leq 10\\, 000$</span>) is the lengthof the boundary string and <span class=\"tex2jax_process\">$s$</span> is the boundary string. Theboundary string will consist of the letters <tt class=\"ttfamily\">u</tt>, <tt class=\"ttfamily\">r</tt>, <tt class=\"ttfamily\">d</tt>, and <tt class=\"ttfamily\">l</tt>.</p>",
+    "text": "Input consists of a single line containing two values k s, where k (4<= k<= 10\\, 000) is the length of the boundary string and s is the boundary string. The boundary string will consist of the letters u, r, d, and l."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer, the number of ways that each cyclicrotation of the boundary string can be written in the form<span class=\"tex2jax_process\">$X \\cdot Y \\cdot \\overline{X}\\cdot \\overline{Y}$</span> or <span class=\"tex2jax_process\">$X\\cdot Y \\cdot Z \\cdot \\overline{X} \\cdot \\overline{Y} \\cdot\\overline{Z}$</span>.</p>",
+    "text": "Print a single integer, the number of ways that each cyclic rotation of the boundary string can be written in the form $X * Y * \\overline{X} * \\overline{Y} or X * Y * Z * \\overline{X} * \\overline{Y} * \\overline{Z}$."
+  },
+  "SampleIO": [
+    {
+      "input": "20 uurrrrdrdrdlldlullul",
+      "output": "6"
+    },
+    {
+      "input": "14 ururdrrdldllul",
+      "output": "4"
+    },
+    {
+      "input": "12 uurdrurddlll",
+      "output": "0"
+    },
+    {
+      "input": "8 urrrdlll",
+      "output": "16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Finn Lidbetter"
+    ],
+    "source": "2025 North America East Division Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.07",
+    "shortest": "1837",
+    "fullSolves": "7",
+    "ratio": "33%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

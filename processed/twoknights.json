@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/twoknights",
+  "ProblemTitle": "Two Knights' Poem",
+  "ProblemSlug": "twoknights",
+  "ProblemDescription": "Two chess knights have decided to collaborate on writing short, one-line poems. They have obtained the use of a laptop to type their poetry. The laptop keyboard is composed of 4 rows of 10 keys. 30 of these are symbol keys, 4 are Shift keys, and 6 are Space keys. +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ | Q | W | E | R | T | Y | U | I | O | P | | | | | | | | | | | | | q | w | e | r | t | y | u | i | o | p | +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ | A | S | D | F | G | H | J | K | L | : | | | | | | | | | | | | | a | s | d | f | g | h | j | k | l | ; | +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ | Z | X | C | V | B | N | M | < | > | ? | | | | | | | | | | | | | z | x | c | v | b | n | m | , | . | / | +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ | | | | | | | | | | | |Shift|Shift|Space|Space|Space|Space|Space|Space|Shift|Shift| | | | | | | | | | | | +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ Note that the Shift and Space keys, which are usually extra-wide keys on a keyboard, are treated here as multiple individual keys that each have the same effect. The knights will type the poem by making moves, one at a time, that are valid for a chess knight. A chess knight can move two positions vertically and then one horizontally, or one position vertically and then two horizontally. For example, from the D key, a knight can move to any of these keys: Q, Z, T, B, the second Shift key from the left, and the second Space key from the left. One knight always begins each poem on the left-most Shift key. The other knight always begins on the right-most Shift key. Either knight may move first, and either may make multiple consecutive moves. The knights cannot occupy the same key. Each move of a knight will type at most one character, adding to the poem. Landing on a symbol key or Space key will type one character. A knight landing on a symbol key types the upper value of that key when the other knight is on a Shift key; otherwise, the lower value is typed. Landing on a Space key always types a single space character, regardless of whether the other knight is on a Shift key. Landing on a Shift key does not add anything to the poem. Input There will be up to 10 test cases in the input. Each test case will consist of a string on a single line, representing a poem. Each poem will consist of 1 to 100 characters inclusive, using only characters from the symbol keys on the keyboard and spaces. No poem will begin or end with a space. The input will end with a line with a single asterisk (’*’). Output For each poem, output 1 if the knights can type the poem, or 0 if they cannot.",
+  "ProblemDescriptionHtml": "<p>Two chess knights have decided to collaborate on writingshort, one-line poems. They have obtained the use of a laptopto type their poetry. The laptop keyboard is composed of 4 rowsof 10 keys. 30 of these are symbol keys, 4 are <b class=\"bfseries\">Shift</b> keys, and 6 are <b class=\"bfseries\">Space</b> keys.</p><center><pre>+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+|  Q  |  W  |  E  |  R  |  T  |  Y  |  U  |  I  |  O  |  P  ||     |     |     |     |     |     |     |     |     |     ||  q  |  w  |  e  |  r  |  t  |  y  |  u  |  i  |  o  |  p  |+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+|  A  |  S  |  D  |  F  |  G  |  H  |  J  |  K  |  L  |  :  ||     |     |     |     |     |     |     |     |     |     ||  a  |  s  |  d  |  f  |  g  |  h  |  j  |  k  |  l  |  ;  |+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+|  Z  |  X  |  C  |  V  |  B  |  N  |  M  |  &lt;  |  &gt;  |  ?  ||     |     |     |     |     |     |     |     |     |     ||  z  |  x  |  c  |  v  |  b  |  n  |  m  |  ,  |  .  |  /  |+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+|     |     |     |     |     |     |     |     |     |     ||Shift|Shift|Space|Space|Space|Space|Space|Space|Shift|Shift||     |     |     |     |     |     |     |     |     |     |+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+</pre></center><p>Note that the <b class=\"bfseries\">Shift</b> and <b class=\"bfseries\">Space</b> keys, which are usually extra-wide keys ona keyboard, are treated here as multiple individual keys thateach have the same effect.</p><p>The knights will type the poem by making moves, one at atime, that are valid for a chess knight. A chess knight canmove two positions vertically and then one horizontally, or oneposition vertically and then two horizontally. For example,from the <b class=\"bfseries\">D</b> key, a knight can move toany of these keys: <b class=\"bfseries\">Q</b>, <b class=\"bfseries\">Z</b>, <b class=\"bfseries\">T</b>, <b class=\"bfseries\">B</b>, the second <b class=\"bfseries\">Shift</b> keyfrom the left, and the second <b class=\"bfseries\">Space</b> keyfrom the left.</p><p>One knight always begins each poem on the left-most<b class=\"bfseries\">Shift</b> key. The other knight alwaysbegins on the right-most <b class=\"bfseries\">Shift</b> key.Either knight may move first, and either may make multipleconsecutive moves. The knights cannot occupy the same key.</p><p>Each move of a knight will type at most one character,adding to the poem. Landing on a symbol key or <b class=\"bfseries\">Space</b> key will type one character. A knightlanding on a symbol key types the upper value of that key whenthe other knight is on a <b class=\"bfseries\">Shift</b> key;otherwise, the lower value is typed. Landing on a <b class=\"bfseries\">Space</b> key always types a single space character,regardless of whether the other knight is on a <b class=\"bfseries\">Shift</b> key. Landing on a <b class=\"bfseries\">Shift</b> key does not add anything to the poem.</p><h2>Input</h2><p>There will be up to 10 test cases in the input. Each testcase will consist of a string on a single line, representing apoem. Each poem will consist of 1 to 100 characters inclusive,using only characters from the symbol keys on the keyboard andspaces. No poem will begin or end with a space. The input willend with a line with a single asterisk (<tt class=\"ttfamily\">’*’</tt>).</p><h2>Output</h2><p>For each poem, output <tt class=\"ttfamily\">1</tt> if theknights can type the poem, or <tt class=\"ttfamily\">0</tt> ifthey cannot.</p>",
+  "InputSection": {
+    "html": "<p>There will be up to 10 test cases in the input. Each testcase will consist of a string on a single line, representing apoem. Each poem will consist of 1 to 100 characters inclusive,using only characters from the symbol keys on the keyboard andspaces. No poem will begin or end with a space. The input willend with a line with a single asterisk (<tt class=\"ttfamily\">’*’</tt>).</p>",
+    "text": "There will be up to 10 test cases in the input. Each test case will consist of a string on a single line, representing a poem. Each poem will consist of 1 to 100 characters inclusive, using only characters from the symbol keys on the keyboard and spaces. No poem will begin or end with a space. The input will end with a line with a single asterisk (’*’)."
+  },
+  "OutputSection": {
+    "html": "<p>For each poem, output <tt class=\"ttfamily\">1</tt> if theknights can type the poem, or <tt class=\"ttfamily\">0</tt> ifthey cannot.</p>",
+    "text": "For each poem, output 1 if the knights can type the poem, or 0 if they cannot."
+  },
+  "SampleIO": [
+    {
+      "input": "S,veA,eVE,aU\nS,veA,eVE,aUc\nCAlmimg eventa\nCAL\n*",
+      "output": "1\n0\n1\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "640",
+    "fullSolves": "97",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "123"
+    ]
+  }
+}

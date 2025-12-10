@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/succession",
+  "ProblemTitle": "Succession",
+  "ProblemSlug": "succession",
+  "ProblemDescription": "The king in Utopia has died without an heir. Now several nobles in the country claim the throne. The country law states that if the ruler has no heir, the person who is most related to the founder of the country should rule. To determine who is most related we measure the amount of blood in the veins of a claimant that comes from the founder. A person gets half the blood from the father and the other half from the mother. A child to the founder would have 1/2 royal blood, that child’s child with another parent who is not of royal lineage would have 1/4 royal blood, and so on. The person with the most blood from the founder is the one most related. Input The first line contains two integers, N ($2 \\le N \\le 50) and M (2 \\le M \\le 50$). The second line contains the name of the founder of Utopia. Then follows N lines describing a family relation. Each such line contains three names, separated with a single space. The first name is a child and the remaining two names are the parents of the child. Then follows M lines containing the names of those who claim the throne. All names in the input will be between 1 and 10 characters long and only contain the lowercase English letters ‘a’–‘z’. The founder will not appear among the claimants, nor be described as a child to someone else. Output A single line containing the name of the claimant with most blood from the founder. The input will be constructed so that the answer is unique. The family relations may not be realistic when considering sex, age etc. However, every child will have two unique parents and no one will be a descendent from themselves. No one will be listed as a child twice.",
+  "ProblemDescriptionHtml": "<p>The king in Utopia has died without an heir. Now severalnobles in the country claim the throne. The country law statesthat if the ruler has no heir, the person who is most relatedto the founder of the country should rule.</p><p>To determine who is most related we measure the amount ofblood in the veins of a claimant that comes from the founder. Aperson gets half the blood from the father and the other halffrom the mother. A child to the founder would have <span class=\"tex2jax_process\">$1/2$</span> royal blood, that child’s childwith another parent who is not of royal lineage would have<span class=\"tex2jax_process\">$1/4$</span> royal blood, and soon. The person with the most blood from the founder is the onemost related.</p><h2>Input</h2><p>The first line contains two integers, <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 50$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$2\\le M \\le 50$</span>). The second line contains the name of thefounder of Utopia.</p><p>Then follows <span class=\"tex2jax_process\">$N$</span> linesdescribing a family relation. Each such line contains threenames, separated with a single space. The first name is a childand the remaining two names are the parents of the child.</p><p>Then follows <span class=\"tex2jax_process\">$M$</span> linescontaining the names of those who claim the throne.</p><p>All names in the input will be between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10$</span> characters long and only containthe lowercase English letters ‘a’–‘z’. The founder will notappear among the claimants, nor be described as a child tosomeone else.</p><h2>Output</h2><p>A single line containing the name of the claimant with mostblood from the founder. The input will be constructed so thatthe answer is unique.</p><p><i class=\"itshape\">The family relations may not be realisticwhen considering sex, age etc. However, every child will havetwo unique parents and no one will be a descendent fromthemselves. No one will be listed as a child twice.</i></p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers, <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\le N \\le 50$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$2\\le M \\le 50$</span>). The second line contains the name of thefounder of Utopia.</p><p>Then follows <span class=\"tex2jax_process\">$N$</span> linesdescribing a family relation. Each such line contains threenames, separated with a single space. The first name is a childand the remaining two names are the parents of the child.</p><p>Then follows <span class=\"tex2jax_process\">$M$</span> linescontaining the names of those who claim the throne.</p><p>All names in the input will be between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10$</span> characters long and only containthe lowercase English letters ‘a’–‘z’. The founder will notappear among the claimants, nor be described as a child tosomeone else.</p>",
+    "text": "The first line contains two integers, N ($2 \\le N \\le 50) and M (2 \\le M \\le 50$). The second line contains the name of the founder of Utopia. Then follows N lines describing a family relation. Each such line contains three names, separated with a single space. The first name is a child and the remaining two names are the parents of the child. Then follows M lines containing the names of those who claim the throne. All names in the input will be between 1 and 10 characters long and only contain the lowercase English letters ‘a’–‘z’. The founder will not appear among the claimants, nor be described as a child to someone else."
+  },
+  "OutputSection": {
+    "html": "<p>A single line containing the name of the claimant with mostblood from the founder. The input will be constructed so thatthe answer is unique.</p><p><i class=\"itshape\">The family relations may not be realisticwhen considering sex, age etc. However, every child will havetwo unique parents and no one will be a descendent fromthemselves. No one will be listed as a child twice.</i></p>",
+    "text": "A single line containing the name of the claimant with most blood from the founder. The input will be constructed so that the answer is unique. The family relations may not be realistic when considering sex, age etc. However, every child will have two unique parents and no one will be a descendent from themselves. No one will be listed as a child twice."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5\nandrew\nbetsy andrew flora\ncarol andrew betsy\ndora andrew carol\nelena andrew dora\ncarol\ndora\nelena\nflora\ngloria",
+      "output": "elena"
+    },
+    {
+      "input": "9 2\nedwardi\ncharlesi edwardi diana\nphilip charlesi mistress\nwilhelm mary philip\nmatthew wilhelm helen\nedwardii charlesi laura\nalice laura charlesi\nhelen alice bernard\nhenrii edwardii roxane\ncharlesii elizabeth henrii\ncharlesii\nmatthew",
+      "output": "matthew"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jimmy Mårdell"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "121",
+    "fullSolves": "623",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

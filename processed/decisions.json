@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/decisions",
+  "ProblemTitle": "Decisions, Decisions",
+  "ProblemSlug": "decisions",
+  "ProblemDescription": "Let $x_0, \\ldots , x_{n-1} denote n$ boolean variables (i.e., variables taking only values 0 and 1). A binary decision diagram (BDD) over these variables is a diagrammatic representation of a boolean function f(x_0, \\ldots , x_{n-1}) as inputs. A BDD is a rooted binary tree such that all internal vertices v have precisely two children. The edges connecting an internal vertex v with its children are labelled with a 0 or 1 (exactly one of each). Each leaf vertex is also labelled with a 0 or 1. We note that a BDD may consist of a single vertex, which is considered to be both the root and a leaf vertex. Given input $(x_0, \\ldots , x_{n-1})$, the boolean function represented by the BDD is evaluated as follows. let v be the root vertex let $i \\leftarrow 0$ while v is not a leaf do replace v with the child vertex of v by traversing the edge labelled $x_ i$ increase i by 1 output the label of leaf vertex v Consider the function f(x_0,x_1,x_2) represented by the BDD above. To evaluate f(1,0,1), we start from the root, we descend along edges labelled 1, 0, and then 1. We reach a leaf vertex labelled 1, so f(1,0,1) = 1. A BDD is minimal if there is no way to replace any subtree of an internal vertex of the BDD by a single leaf vertex to get a new BDD defining the same boolean function. The BDD depicted above is minimal. It is a fact that for each boolean function f, there is a unique minimal BDD that represents the boolean function. In this problem, you are given an n-variable boolean function specified by a list of the $2^ n$ different values the function should take for various inputs. Compute the number of vertices in the minimal BDD representing this function. Input The first line of input consists of a single integer 1 <= n <= 18. Then one more line follows that contains 2^ n values (either 0 or 1) describing an n-variable boolean function. We think of these values as being indexed from 0 to 2^ n-1. The ith such value represents f(x_0, \\ldots , x_{n-1}) where x_ j is the jth least-significant bit of the binary representation of i. In other words, x_ j is the coefficient of 2^ j in the binary expansion of i. The third sample input below corresponds to the BDD depicted above. Output Output consists of a single integer m that is the number of vertices in the unique minimal BDD representing the boolean function from the input.",
+  "ProblemDescriptionHtml": "<p>Let <span class=\"tex2jax_process\">$x_0, \\ldots ,x_{n-1}$</span> denote <span class=\"tex2jax_process\">$n$</span>boolean variables (i.e., variables taking only values<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$1$</span>). A <em>binary decisiondiagram</em> (BDD) over these variables is a diagrammaticrepresentation of a boolean function <span class=\"tex2jax_process\">$f(x_0, \\ldots , x_{n-1})$</span> asinputs.</p><p>A BDD is a rooted binary tree such that all internalvertices <span class=\"tex2jax_process\">$v$</span> haveprecisely two children. The edges connecting an internal vertex<span class=\"tex2jax_process\">$v$</span> with its children arelabelled with a <span class=\"tex2jax_process\">$0$</span> or<span class=\"tex2jax_process\">$1$</span> (exactly one of each).Each leaf vertex is also labelled with a <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>. We note that a BDD may consist ofa single vertex, which is considered to be both the root and aleaf vertex.</p><center><img src=\"/problems/decisions/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.6\\textwidth ]{bdd_v2.pdf}\" style=\"width:60.00%\"></center><p>Given input <span class=\"tex2jax_process\">$(x_0, \\ldots ,x_{n-1})$</span>, the boolean function represented by the BDDis evaluated as follows.</p><ul class=\"itemize\"><li><p><b class=\"bf\">let</b> <span class=\"tex2jax_process\">$v$</span> be the root vertex</p></li><li><p><b class=\"bf\">let</b> <span class=\"tex2jax_process\">$i\\leftarrow 0$</span></p></li><li><p><b class=\"bf\">while</b> <span class=\"tex2jax_process\">$v$</span> is not a leaf <b class=\"bf\">do</b></p><ul class=\"itemize\"><li><p>replace <span class=\"tex2jax_process\">$v$</span>with the child vertex of <span class=\"tex2jax_process\">$v$</span> by traversing the edgelabelled <span class=\"tex2jax_process\">$x_i$</span></p></li><li><p>increase <span class=\"tex2jax_process\">$i$</span> by<span class=\"tex2jax_process\">$1$</span></p></li></ul></li><li><p><b class=\"bf\">output</b> the label of leaf vertex<span class=\"tex2jax_process\">$v$</span></p></li></ul><p>Consider the function <span class=\"tex2jax_process\">$f(x_0,x_1,x_2)$</span> represented by theBDD above. To evaluate <span class=\"tex2jax_process\">$f(1,0,1)$</span>, we start from the root, wedescend along edges labelled <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$0$</span>, and then <span class=\"tex2jax_process\">$1$</span>. We reach a leaf vertex labelled<span class=\"tex2jax_process\">$1$</span>, so <span class=\"tex2jax_process\">$f(1,0,1) = 1$</span>.</p><p>A BDD is <em>minimal</em> if there is no way to replace anysubtree of an internal vertex of the BDD by a single leafvertex to get a new BDD defining the same boolean function. TheBDD depicted above is minimal. It is a fact that for eachboolean function <span class=\"tex2jax_process\">$f$</span>,there is a unique minimal BDD that represents the booleanfunction.</p><p>In this problem, you are given an <span class=\"tex2jax_process\">$n$</span>-variable boolean functionspecified by a list of the <span class=\"tex2jax_process\">$2^n$</span> different values the function should take for variousinputs. Compute the number of vertices in the minimal BDDrepresenting this function.</p><h2>Input</h2><p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 18$</span>. Thenone more line follows that contains <span class=\"tex2jax_process\">$2^ n$</span> values (either <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>) describing an <span class=\"tex2jax_process\">$n$</span>-variable boolean function.</p><p>We think of these values as being indexed from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$2^ n-1$</span>. The <span class=\"tex2jax_process\">$i$</span>th such value represents<span class=\"tex2jax_process\">$f(x_0, \\ldots , x_{n-1})$</span>where <span class=\"tex2jax_process\">$x_ j$</span> is the<span class=\"tex2jax_process\">$j$</span>th least-significantbit of the binary representation of <span class=\"tex2jax_process\">$i$</span>. In other words, <span class=\"tex2jax_process\">$x_ j$</span> is the coefficient of<span class=\"tex2jax_process\">$2^ j$</span> in the binaryexpansion of <span class=\"tex2jax_process\">$i$</span>.</p><p>The third sample input below corresponds to the BDD depictedabove.</p><h2>Output</h2><p>Output consists of a single integer <span class=\"tex2jax_process\">$m$</span> that is the number of vertices inthe unique minimal BDD representing the boolean function fromthe input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of a single integer<span class=\"tex2jax_process\">$1 \\leq n \\leq 18$</span>. Thenone more line follows that contains <span class=\"tex2jax_process\">$2^ n$</span> values (either <span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>) describing an <span class=\"tex2jax_process\">$n$</span>-variable boolean function.</p><p>We think of these values as being indexed from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$2^ n-1$</span>. The <span class=\"tex2jax_process\">$i$</span>th such value represents<span class=\"tex2jax_process\">$f(x_0, \\ldots , x_{n-1})$</span>where <span class=\"tex2jax_process\">$x_ j$</span> is the<span class=\"tex2jax_process\">$j$</span>th least-significantbit of the binary representation of <span class=\"tex2jax_process\">$i$</span>. In other words, <span class=\"tex2jax_process\">$x_ j$</span> is the coefficient of<span class=\"tex2jax_process\">$2^ j$</span> in the binaryexpansion of <span class=\"tex2jax_process\">$i$</span>.</p><p>The third sample input below corresponds to the BDD depictedabove.</p>",
+    "text": "The first line of input consists of a single integer 1 <= n <= 18. Then one more line follows that contains 2^ n values (either 0 or 1) describing an n-variable boolean function. We think of these values as being indexed from 0 to 2^ n-1. The ith such value represents f(x_0, \\ldots , x_{n-1}) where x_ j is the jth least-significant bit of the binary representation of i. In other words, x_ j is the coefficient of 2^ j in the binary expansion of i. The third sample input below corresponds to the BDD depicted above."
+  },
+  "OutputSection": {
+    "html": "<p>Output consists of a single integer <span class=\"tex2jax_process\">$m$</span> that is the number of vertices inthe unique minimal BDD representing the boolean function fromthe input.</p>",
+    "text": "Output consists of a single integer m that is the number of vertices in the unique minimal BDD representing the boolean function from the input."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 1 0 1",
+      "output": "5"
+    },
+    {
+      "input": "2\n0 0 0 0",
+      "output": "1"
+    },
+    {
+      "input": "3\n1 0 1 0 1 1 1 0",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad",
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "126",
+    "fullSolves": "281",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

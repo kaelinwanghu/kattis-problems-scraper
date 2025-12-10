@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dinnertime",
+  "ProblemTitle": "Dinner Time",
+  "ProblemSlug": "dinnertime",
+  "ProblemDescription": "What a feast! Yams, cranberries, turkey, stuffing, pie. Yum! But the best is the potatoes and gravy. Holiday feasts can also be stressful: people argue about politics and ask too many nosy questions. To complicate things, your family is huge with 10^{18} members so it seems inevitable that some people will fight. As the main organizer, you decide the best way to reduce the number of arguments is to have everyone sit in a line so they don’t have to face anyone else. With such a large family, some help is needed to coordinate serving the food. The leftmost person in this seating arrangement starts with possession of both the potatoes and the gravy. Then a series of instructions are called, each saying to pass either the potatoes or the gravy a certain number of positions K. In doing so, the dish is passed exactly K people to the right. While this instruction is being carried out, the first K-1 of these people will momentarily have possession of the dish before they pass it along. The last of these K people will then retain the dish until another instruction is called out to pass it along. The next instruction, if any, will only be issued once this instruction has been fully carried out. When a person first gains possession of the potatoes, they immediately put some on their plate even if they are just one of the K-1 intermediate people passing the potatoes along during an instruction. At any point of time, if the person possessing the gravy also has potatoes on their plate then they pour the gravy over the potatoes. Unfortunately this means some people will not get gravy to put on their potatoes. Another reason to argue\\ldots Your job is to figure out the number of lucky people who poured gravy on their potatoes. Input The first line of input contains a single integer N (1 <= N <= 10^5) indicating the number of instructions that are called out. Each of the next N lines describes an instruction. Such a line begins with a character P or G indicating if the potatoes or gravy will be passed, followed by an integer K (1 <= K <= 10^{18}) indicating how far the dish should be passed in this instruction. The total number of steps each dish will be passed will be less than 10^{18}. If a dish does not reach a family member after all instructions are called, they will also will not be able to get both potatoes and gravy. Output Output the number of people that received potatoes and were able to pour gravy on their potatoes by the time all instructions have been completed.",
+  "ProblemDescriptionHtml": "<p>What a feast! Yams, cranberries, turkey, stuffing, pie. Yum!But the best is the potatoes and gravy.</p><p>Holiday feasts can also be stressful: people argue aboutpolitics and ask too many nosy questions. To complicate things,your family is <b class=\"bf\">huge</b> with <span class=\"tex2jax_process\">$10^{18}$</span> members so it seemsinevitable that some people will fight. As the main organizer,you decide the best way to reduce the number of arguments is tohave everyone sit in a line so they don’t have to face anyoneelse.</p><p>With such a large family, some help is needed to coordinateserving the food. The leftmost person in this seatingarrangement starts with possession of both the potatoes and thegravy. Then a series of instructions are called, each saying topass either the potatoes or the gravy a certain number ofpositions <span class=\"tex2jax_process\">$K$</span>. In doingso, the dish is passed exactly <span class=\"tex2jax_process\">$K$</span> people to the right. While thisinstruction is being carried out, the first <span class=\"tex2jax_process\">$K-1$</span> of these people will momentarilyhave possession of the dish before they pass it along. The lastof these <span class=\"tex2jax_process\">$K$</span> people willthen retain the dish until another instruction is called out topass it along. The next instruction, if any, will only beissued once this instruction has been fully carried out.</p><p>When a person first gains possession of the potatoes, theyimmediately put some on their plate even if they are just oneof the <span class=\"tex2jax_process\">$K-1$</span> intermediatepeople passing the potatoes along during an instruction. At anypoint of time, if the person possessing the gravy also haspotatoes on their plate then they pour the gravy over thepotatoes.</p><p>Unfortunately this means some people will not get gravy toput on their potatoes. Another reason to argue<span class=\"tex2jax_process\">$\\ldots $</span></p><p>Your job is to figure out the number of lucky people whopoured gravy on their potatoes.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>) indicating thenumber of instructions that are called out. Each of the next<span class=\"tex2jax_process\">$N$</span> lines describes aninstruction. Such a line begins with a character <tt class=\"ttfamily\">P</tt> or <tt class=\"ttfamily\">G</tt> indicating ifthe potatoes or gravy will be passed, followed by an integer<span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1 \\leq K \\leq 10^{18}$</span>) indicatinghow far the dish should be passed in this instruction.</p><p>The total number of steps each dish will be passed will beless than <span class=\"tex2jax_process\">$10^{18}$</span>. If adish does not reach a family member after all instructions arecalled, they will also will not be able to get both potatoesand gravy.</p><h2>Output</h2><p>Output the number of people that received potatoes and wereable to pour gravy on their potatoes by the time allinstructions have been completed.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>) indicating thenumber of instructions that are called out. Each of the next<span class=\"tex2jax_process\">$N$</span> lines describes aninstruction. Such a line begins with a character <tt class=\"ttfamily\">P</tt> or <tt class=\"ttfamily\">G</tt> indicating ifthe potatoes or gravy will be passed, followed by an integer<span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1 \\leq K \\leq 10^{18}$</span>) indicatinghow far the dish should be passed in this instruction.</p><p>The total number of steps each dish will be passed will beless than <span class=\"tex2jax_process\">$10^{18}$</span>. If adish does not reach a family member after all instructions arecalled, they will also will not be able to get both potatoesand gravy.</p>",
+    "text": "The first line of input contains a single integer N (1 <= N <= 10^5) indicating the number of instructions that are called out. Each of the next N lines describes an instruction. Such a line begins with a character P or G indicating if the potatoes or gravy will be passed, followed by an integer K (1 <= K <= 10^{18}) indicating how far the dish should be passed in this instruction. The total number of steps each dish will be passed will be less than 10^{18}. If a dish does not reach a family member after all instructions are called, they will also will not be able to get both potatoes and gravy."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of people that received potatoes and wereable to pour gravy on their potatoes by the time allinstructions have been completed.</p>",
+    "text": "Output the number of people that received potatoes and were able to pour gravy on their potatoes by the time all instructions have been completed."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nP 5\nG 7\nP 10",
+      "output": "7"
+    },
+    {
+      "input": "2\nG 10\nP 15",
+      "output": "2"
+    },
+    {
+      "input": "5\nG 1\nP 5\nG 10\nP 8\nG 10",
+      "output": "9"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "University of Alberta Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "162",
+    "fullSolves": "117",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

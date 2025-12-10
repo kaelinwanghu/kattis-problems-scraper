@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dotsboxes",
+  "ProblemTitle": "Dots and Boxes",
+  "ProblemSlug": "dotsboxes",
+  "ProblemDescription": "A game of Dots and Boxes. Alice and Bob are playing Dots and Boxes. The game is played on an N* N square lattice of dots, and they alternate drawing a line segment between horizontally or vertically adjacent dots that haven’t been connected before. Every time a unit square is formed by four line segments, the player who put down the last segment scores one point for that square. The game ends when the square lattice has been completely filled with line segments, and whoever scored the most points wins. Alice and Bob aren’t really in a competitive mood today, so they’ve just been playing for fun. Hence they aren’t following any specific game strategy, and, in particular, even if it’s possible to make a move that scores a point or is clearly superior in some way, they won’t necessarily make that move. But now they’ve been playing for a while and neither of them has scored a single point. If neither of them scores a point pretty soon, they may get bored. Given the current state of the game, how many moves could be made, in the worst case, before either Alice or Bob is guaranteed to have scored a point? Input Input starts with a line containing an integer N ($2 <= N <= 80$), the size of the square lattice. Then follows an ASCII representation of the current state of the game, 2N-1 rows high and 2N-1 columns wide, listed in row-major order. There are cells of four types (1 <= i,j <= N): Cell (2i-1,2j-1) is ‘*’, representing dot (i,j). Cell (2i,2j) is ‘.’, representing empty space. Cell (2i,2j-1) is ‘|’ if dots (i,j) and (i+1,j) have been connected by a line segment, and ‘.’ otherwise. Cell (2i-1,2j) is ‘-’ if dots (i,j) and (i,j+1) have been connected by a line segment, and ‘.’ otherwise. It is guaranteed that no player has scored a point, meaning that no unit squares have been formed. Output Output the number of moves that can be made, in the worst case, before either Alice or Bob is guaranteed to have scored a point.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/dotsboxes/file/statement/en/img-0001.jpg\" alt=\"/problems/dotsboxes/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A game of Dots and Boxes.</div></div><p>Alice and Bob are playing Dots and Boxes. The game is playedon an <span class=\"tex2jax_process\">$N\\times N$</span> squarelattice of dots, and they alternate drawing a line segmentbetween horizontally or vertically adjacent dots that haven’tbeen connected before. Every time a unit square is formed byfour line segments, the player who put down the last segmentscores one point for that square. The game ends when the squarelattice has been completely filled with line segments, andwhoever scored the most points wins.</p><p>Alice and Bob aren’t really in a competitive mood today, sothey’ve just been playing for fun. Hence they aren’t followingany specific game strategy, and, in particular, even if it’spossible to make a move that scores a point or is clearlysuperior in some way, they won’t necessarily make that move.But now they’ve been playing for a while and neither of themhas scored a single point. If neither of them scores a pointpretty soon, they may get bored. Given the current state of thegame, how many moves could be made, in the worst case, beforeeither Alice or Bob is guaranteed to have scored a point?</p><h2>Input</h2><p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 80$</span>), the size of the square lattice. Thenfollows an ASCII representation of the current state of thegame, <span class=\"tex2jax_process\">$2N-1$</span> rows high and<span class=\"tex2jax_process\">$2N-1$</span> columns wide,listed in row-major order. There are cells of four types(<span class=\"tex2jax_process\">$1 \\leq i,j \\leq N$</span>):</p><ul class=\"itemize\"><li><p>Cell <span class=\"tex2jax_process\">$(2i-1,2j-1)$</span>is ‘<tt class=\"ttfamily\">*</tt>’, representing dot<span class=\"tex2jax_process\">$(i,j)$</span>.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i,2j)$</span> is‘<tt class=\"ttfamily\">.</tt>’, representing emptyspace.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i,2j-1)$</span> is‘<tt class=\"ttfamily\">|</tt>’ if dots <span class=\"tex2jax_process\">$(i,j)$</span> and <span class=\"tex2jax_process\">$(i+1,j)$</span> have been connected by aline segment, and ‘<tt class=\"ttfamily\">.</tt>’otherwise.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i-1,2j)$</span> is‘<tt class=\"ttfamily\">-</tt>’ if dots <span class=\"tex2jax_process\">$(i,j)$</span> and <span class=\"tex2jax_process\">$(i,j+1)$</span> have been connected by aline segment, and ‘<tt class=\"ttfamily\">.</tt>’otherwise.</p></li></ul><p>It is guaranteed that no player has scored a point, meaningthat no unit squares have been formed.</p><h2>Output</h2><p>Output the number of moves that can be made, in the worstcase, before either Alice or Bob is guaranteed to have scored apoint.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 80$</span>), the size of the square lattice. Thenfollows an ASCII representation of the current state of thegame, <span class=\"tex2jax_process\">$2N-1$</span> rows high and<span class=\"tex2jax_process\">$2N-1$</span> columns wide,listed in row-major order. There are cells of four types(<span class=\"tex2jax_process\">$1 \\leq i,j \\leq N$</span>):</p><ul class=\"itemize\"><li><p>Cell <span class=\"tex2jax_process\">$(2i-1,2j-1)$</span>is ‘<tt class=\"ttfamily\">*</tt>’, representing dot<span class=\"tex2jax_process\">$(i,j)$</span>.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i,2j)$</span> is‘<tt class=\"ttfamily\">.</tt>’, representing emptyspace.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i,2j-1)$</span> is‘<tt class=\"ttfamily\">|</tt>’ if dots <span class=\"tex2jax_process\">$(i,j)$</span> and <span class=\"tex2jax_process\">$(i+1,j)$</span> have been connected by aline segment, and ‘<tt class=\"ttfamily\">.</tt>’otherwise.</p></li><li><p>Cell <span class=\"tex2jax_process\">$(2i-1,2j)$</span> is‘<tt class=\"ttfamily\">-</tt>’ if dots <span class=\"tex2jax_process\">$(i,j)$</span> and <span class=\"tex2jax_process\">$(i,j+1)$</span> have been connected by aline segment, and ‘<tt class=\"ttfamily\">.</tt>’otherwise.</p></li></ul><p>It is guaranteed that no player has scored a point, meaningthat no unit squares have been formed.</p>",
+    "text": "Input starts with a line containing an integer N ($2 <= N <= 80$), the size of the square lattice. Then follows an ASCII representation of the current state of the game, 2N-1 rows high and 2N-1 columns wide, listed in row-major order. There are cells of four types (1 <= i,j <= N): Cell (2i-1,2j-1) is ‘*’, representing dot (i,j). Cell (2i,2j) is ‘.’, representing empty space. Cell (2i,2j-1) is ‘|’ if dots (i,j) and (i+1,j) have been connected by a line segment, and ‘.’ otherwise. Cell (2i-1,2j) is ‘-’ if dots (i,j) and (i,j+1) have been connected by a line segment, and ‘.’ otherwise. It is guaranteed that no player has scored a point, meaning that no unit squares have been formed."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of moves that can be made, in the worstcase, before either Alice or Bob is guaranteed to have scored apoint.</p>",
+    "text": "Output the number of moves that can be made, in the worst case, before either Alice or Bob is guaranteed to have scored a point."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n*-*.*\n|.|.|\n*.*-*\n|...|\n*.*.*",
+      "output": "3"
+    },
+    {
+      "input": "2\n*.*\n...\n*.*",
+      "output": "4"
+    },
+    {
+      "input": "4\n*-*-*.*\n|...|..\n*-*-*-*\n|.....|\n*.*.*-*\n|.....|\n*-*-*-*",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bjarki Ágúst Guðmundsson"
+    ],
+    "source": "2016 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1148",
+    "fullSolves": "144",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

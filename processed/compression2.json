@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/compression2",
+  "ProblemTitle": "Compression",
+  "ProblemSlug": "compression2",
+  "ProblemDescription": "Image adapted from Wikimedia Commons, public domain Infinite Compression Plan Consortium (ICPC) has developed a new, great data compression strategy, called “Don’t Repeat Yourself” (DRY). DRY works on a string of characters, and if the string contains two consecutive instances of the same substring, it simply removes one of them. For example, in the string “alfalfa seeds”, it could remove one of the two “e” substrings in “seeds”, and one of the two “lfa” substrings in “alfalfa”, resulting in “alfa seds”. DRY can also take advantage of previous removals — for instance, in the string “seventeenth baggage”, it will first remove the duplicate “e” in “seventeenth” and the duplicate “g” in “baggage”, resulting in “sevententh bagage”, and then remove the duplicate “ent” in “sevententh” and “ag” in “bagage”, resulting in “seventh bage”. If there are multiple choices of repeating consecutive substrings to remove, DRY should choose in a way that results in the shortest possible final string. For example, in the string “ABBCDCABCDCD”, DRY has two choices — either removing the repeated “B” near the beginning, or the repeated “CD” at the end. If the “B” is removed, then DRY will be able to remove the repeated “ABCDC”, resulting in “ABCDCD”, from which the “CD” at the end will finally be removed, resulting in “ABCD”. However, if DRY removed the “CD” at the end first, it would be left with “ABBCDCABCD”, from which only the repeated “B” can be removed to obtain “ABCDCABCD” — and from that string nothing more can be removed. So, the correct choice for DRY is to begin by compressing the double “B”, and to finally end up with “ABCD”. ICPC observed that DRY obtains the best results on binary strings — that is, strings composed only of zeroes and ones. So, it has tasked you with implementing the best possible DRY algorithm working on binary strings. For any binary string, you should output a shortest string that can be obtained by repeatedly applying DRY to it. Input The input consists of a single line containing a nonempty string of length less than or equal to 10^5, consisting only of zeroes and ones. Output Output one line, containing a shortest possible result of running DRY on the input string. If there is more than one possible shortest result, any one will be accepted.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/compression2/file/statement/en/img-0001.jpg\" alt=\"/problems/compression2/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image adapted from <a href=\"https://commons.wikimedia.org/wiki/File:Handy_bench_vice_illustration.png\">Wikimedia Commons</a>, public domain</div></div>Infinite Compression Plan Consortium (ICPC) has developeda new, great data compression strategy, called “Don’t RepeatYourself” (DRY). DRY works on a string of characters, and ifthe string contains two consecutive instances of the samesubstring, it simply removes one of them. For example, in thestring “<tt class=\"ttfamily\">alfalfa seeds</tt>”, it couldremove one of the two “<tt class=\"ttfamily\">e</tt>” substringsin “<tt class=\"ttfamily\">seeds</tt>”, and one of the two“<tt class=\"ttfamily\">lfa</tt>” substrings in “<tt class=\"ttfamily\">alfalfa</tt>”, resulting in “<tt class=\"ttfamily\">alfa seds</tt>”. DRY can also take advantage ofprevious removals — for instance, in the string “<tt class=\"ttfamily\">seventeenth baggage</tt>”, it will first remove theduplicate “<tt class=\"ttfamily\">e</tt>” in “<tt class=\"ttfamily\">seventeenth</tt>” and the duplicate “<tt class=\"ttfamily\">g</tt>” in “<tt class=\"ttfamily\">baggage</tt>”,resulting in “<tt class=\"ttfamily\">sevententh bagage</tt>”, andthen remove the duplicate “<tt class=\"ttfamily\">ent</tt>” in“<tt class=\"ttfamily\">sevententh</tt>” and “<tt class=\"ttfamily\">ag</tt>” in “<tt class=\"ttfamily\">bagage</tt>”,resulting in “<tt class=\"ttfamily\">seventh bage</tt>”.<p>If there are multiple choices of repeating consecutivesubstrings to remove, DRY should choose in a way that resultsin the shortest possible final string. For example, in thestring “<tt class=\"ttfamily\">ABBCDCABCDCD</tt>”, DRY has twochoices — either removing the repeated “<tt class=\"ttfamily\">B</tt>” near the beginning, or the repeated“<tt class=\"ttfamily\">CD</tt>” at the end. If the “<tt class=\"ttfamily\">B</tt>” is removed, then DRY will be able to removethe repeated “<tt class=\"ttfamily\">ABCDC</tt>”, resulting in“<tt class=\"ttfamily\">ABCDCD</tt>”, from which the “<tt class=\"ttfamily\">CD</tt>” at the end will finally be removed,resulting in “<tt class=\"ttfamily\">ABCD</tt>”. However, if DRYremoved the “<tt class=\"ttfamily\">CD</tt>” at the end first, itwould be left with “<tt class=\"ttfamily\">ABBCDCABCD</tt>”, fromwhich only the repeated “<tt class=\"ttfamily\">B</tt>” can beremoved to obtain “<tt class=\"ttfamily\">ABCDCABCD</tt>” — andfrom that string nothing more can be removed. So, the correctchoice for DRY is to begin by compressing the double“<tt class=\"ttfamily\">B</tt>”, and to finally end up with“<tt class=\"ttfamily\">ABCD</tt>”.</p><p>ICPC observed that DRY obtains the best results on binarystrings — that is, strings composed only of zeroes and ones.So, it has tasked you with implementing the best possible DRYalgorithm working on binary strings. For any binary string, youshould output a shortest string that can be obtained byrepeatedly applying DRY to it.</p><h2>Input</h2><p>The input consists of a single line containing a nonemptystring of length less than or equal to <span class=\"tex2jax_process\">$10^5$</span>, consisting only of zeroes andones.</p><h2>Output</h2><p>Output one line, containing a shortest possible result ofrunning DRY on the input string. If there is more than onepossible shortest result, any one will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing a nonemptystring of length less than or equal to <span class=\"tex2jax_process\">$10^5$</span>, consisting only of zeroes andones.</p>",
+    "text": "The input consists of a single line containing a nonempty string of length less than or equal to 10^5, consisting only of zeroes and ones."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line, containing a shortest possible result ofrunning DRY on the input string. If there is more than onepossible shortest result, any one will be accepted.</p>",
+    "text": "Output one line, containing a shortest possible result of running DRY on the input string. If there is more than one possible shortest result, any one will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "1111",
+      "output": "1"
+    },
+    {
+      "input": "101",
+      "output": "101"
+    },
+    {
+      "input": "10110",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jakub Onufry Wojtaszczyk",
+      "Bob Roos"
+    ],
+    "source": "ICPC World Finals 2022",
+    "fastest": "0.00",
+    "shortest": "31",
+    "fullSolves": "83",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

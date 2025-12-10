@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/numbers",
+  "ProblemTitle": "Nice Numbers",
+  "ProblemSlug": "numbers",
+  "ProblemDescription": "Image from wikipedia commons cc by-sa 3.0 If you are familiar with the game 2048, this problem may make sense right away. Either way, we will define our own one-dimensional version of the game: You are given a list of numbers containing only powers of 2. You can “compress” this list by “pushing” it to the right. If two identical numbers are next to each other, push will cause them to merge. The “merge” in this context means that the two numbers are replaced by their sum. Each number can be merged only once—if they can merge with either of their neighbors, they merge with the one to the right. This process is evaluated from the right. For example, the list $[2, 2, 2, 2] will become [4,4]$ after one push. For another example, given a list [2,2,2], after a push, we end up with a new list [2, 4] and we cannot change it further by “pushing”. Now, some of these lists, after some number of pushes, may end up with a single element. Using the example: $[8, 2, 2, 4] \\Rightarrow [8, 4, 4] \\Rightarrow [8, 8] \\Rightarrow [16]$. If the list can be reduced to a single element list only by “pushing”, we call such a list nice. Your task is to take a given list and make it nice by adding some (maybe zero) elements from \\{ 2, 4, 8\\} . To make this problem a bit easier, the initial list can contain only numbers in the set $\\{ 2, 4, 8\\} $. Input The first line of input contains a single positive integer T <= 100 indicating the number of test cases. Next T lines each contains a string of length $1 <= L <= 100$, composed entirely of digits from the set \\{ 2, 4, 8\\} (our representation of the given list). Output For each test case, output a line containing the shortest nice list built out of the input list by inserting zero or more of digits from the set \\{ 2, 4, 8\\} . If there are multiple optimal solutions, output the lexicographically smallest one.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/numbers/file/statement/en/img-0001.png\" alt=\"/problems/numbers/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:2048_Monotonicity.png\">Image</a> from wikipedia commons cc by-sa 3.0</div></div>If you are familiar with the game 2048, this problem maymake sense right away.<p>Either way, we will define our own one-dimensional versionof the game:</p><p>You are given a list of numbers containing only powers of<span class=\"tex2jax_process\">$2$</span>. You can “compress”this list by “pushing” it to the right. If two identicalnumbers are next to each other, push will cause them to merge.The “merge” in this context means that the two numbers arereplaced by their sum. Each number can be merged only once—ifthey can merge with either of their neighbors, they merge withthe one to the right. This process is evaluated from the right.For example, the list <span class=\"tex2jax_process\">$[2, 2, 2,2]$</span> will become <span class=\"tex2jax_process\">$[4,4]$</span> after one push. For anotherexample, given a list <span class=\"tex2jax_process\">$[2,2,2]$</span>, after a push, we end upwith a new list <span class=\"tex2jax_process\">$[2, 4]$</span>and we cannot change it further by “pushing”.</p><p>Now, some of these lists, after some number of pushes, mayend up with a single element. Using the example: <span class=\"tex2jax_process\">$[8, 2, 2, 4] \\Rightarrow [8, 4, 4]\\Rightarrow [8, 8] \\Rightarrow [16]$</span>.</p><p>If the list can be reduced to a single element list only by“pushing”, we call such a list <b class=\"bfseries\">nice</b>.</p><p>Your task is to take a given list and make it <b class=\"bfseries\">nice</b> by adding some (maybe zero) elements from<span class=\"tex2jax_process\">$\\{ 2, 4, 8\\} $</span>. To makethis problem a bit easier, the initial list can contain onlynumbers in the set <span class=\"tex2jax_process\">$\\{ 2, 4, 8\\}$</span>.</p><h2>Input</h2><p>The first line of input contains a single positive integer<span class=\"tex2jax_process\">$T \\leq 100$</span> indicatingthe number of test cases. Next <span class=\"tex2jax_process\">$T$</span> lines each contains a string oflength <span class=\"tex2jax_process\">$1 \\leq L \\leq100$</span>, composed entirely of digits from the set<span class=\"tex2jax_process\">$\\{ 2, 4, 8\\} $</span> (ourrepresentation of the given list).</p><h2>Output</h2><p>For each test case, output a line containing the shortest<b class=\"bfseries\">nice</b> list built out of the input listby inserting zero or more of digits from the set <span class=\"tex2jax_process\">$\\{ 2, 4, 8\\} $</span>. If there are multipleoptimal solutions, output the lexicographically smallestone.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single positive integer<span class=\"tex2jax_process\">$T \\leq 100$</span> indicatingthe number of test cases. Next <span class=\"tex2jax_process\">$T$</span> lines each contains a string oflength <span class=\"tex2jax_process\">$1 \\leq L \\leq100$</span>, composed entirely of digits from the set<span class=\"tex2jax_process\">$\\{ 2, 4, 8\\} $</span> (ourrepresentation of the given list).</p>",
+    "text": "The first line of input contains a single positive integer T <= 100 indicating the number of test cases. Next T lines each contains a string of length $1 <= L <= 100$, composed entirely of digits from the set \\{ 2, 4, 8\\} (our representation of the given list)."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a line containing the shortest<b class=\"bfseries\">nice</b> list built out of the input listby inserting zero or more of digits from the set <span class=\"tex2jax_process\">$\\{ 2, 4, 8\\} $</span>. If there are multipleoptimal solutions, output the lexicographically smallestone.</p>",
+    "text": "For each test case, output a line containing the shortest nice list built out of the input list by inserting zero or more of digits from the set \\{ 2, 4, 8\\} . If there are multiple optimal solutions, output the lexicographically smallest one."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n222\n8224\n42424",
+      "output": "2222\n8224\n422422448"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Darko Aleksic"
+    ],
+    "source": "Rocky Mountain Regional Contest (RMRC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "608",
+    "fullSolves": "97",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

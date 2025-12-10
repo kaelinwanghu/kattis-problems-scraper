@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/jobqualifications",
+  "ProblemTitle": "Job Qualifications",
+  "ProblemSlug": "jobqualifications",
+  "ProblemDescription": "Sending in job applications is not the most exciting task. One important thing to determine is whether one is qualified based on the requirements the company lists. In order to make this whole process easier on yourself, you should write a program to take care of this. Obviously, companies only list true requirements, meaning that if you satisfy their requirements you should apply. However, if you do not satisfy them, then it is best not to bother. Would it not be silly to list a requirement that is not really required? Input The first line of input contains two non-negative integers n and m, where n is the number of qualifications you have and m is the number of job listings. Then n lines follow, each containing a string describing one of your qualifications. Finally, m job listings will follow. Each job listing starts with a line containing a non-negative integer k, the number of qualifications required for the job. Then k lines follow, each containing a string describing one of the required qualifications. Since humans can make mistakes when writing up lists, the same qualification may be listed multiple times in each job listing or in your list of qualifications. Each qualification is a string of lowercase English letters with length between 1 and 10 inclusive. In large inputs, the length of each qualification is at most 5 letters. The total number of qualifications in the input is at most 1\\, 000\\, 000. Output Output consists of m lines, each describing which action to take for a job listing, containing either apply or why bother?.",
+  "ProblemDescriptionHtml": "<p>Sending in job applications is not the most exciting task.One important thing to determine is whether one is qualifiedbased on the requirements the company lists. In order to makethis whole process easier on yourself, you should write aprogram to take care of this.</p><p>Obviously, companies only list true requirements, meaningthat if you satisfy their requirements you should apply.However, if you do not satisfy them, then it is best not tobother. Would it not be silly to list a requirement that is notreally required?</p><h2>Input</h2><p>The first line of input contains two non-negative integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of qualificationsyou have and <span class=\"tex2jax_process\">$m$</span> is thenumber of job listings. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each containing astring describing one of your qualifications. Finally,<span class=\"tex2jax_process\">$m$</span> job listings willfollow.</p><p>Each job listing starts with a line containing anon-negative integer <span class=\"tex2jax_process\">$k$</span>,the number of qualifications required for the job. Then<span class=\"tex2jax_process\">$k$</span> lines follow, eachcontaining a string describing one of the requiredqualifications.</p><p>Since humans can make mistakes when writing up lists, thesame qualification may be listed multiple times in each joblisting or in your list of qualifications.</p><p>Each qualification is a string of lowercase English letterswith length between <span class=\"tex2jax_process\">$1$</span>and <span class=\"tex2jax_process\">$10$</span> inclusive. Inlarge inputs, the length of each qualification is at most<span class=\"tex2jax_process\">$5$</span> letters.</p><p>The total number of qualifications in the input is at most<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>.</p><h2>Output</h2><p>Output consists of <span class=\"tex2jax_process\">$m$</span>lines, each describing which action to take for a job listing,containing either <tt class=\"ttfamily\">apply</tt> or <tt class=\"ttfamily\">why bother?</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two non-negative integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of qualificationsyou have and <span class=\"tex2jax_process\">$m$</span> is thenumber of job listings. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each containing astring describing one of your qualifications. Finally,<span class=\"tex2jax_process\">$m$</span> job listings willfollow.</p><p>Each job listing starts with a line containing anon-negative integer <span class=\"tex2jax_process\">$k$</span>,the number of qualifications required for the job. Then<span class=\"tex2jax_process\">$k$</span> lines follow, eachcontaining a string describing one of the requiredqualifications.</p><p>Since humans can make mistakes when writing up lists, thesame qualification may be listed multiple times in each joblisting or in your list of qualifications.</p><p>Each qualification is a string of lowercase English letterswith length between <span class=\"tex2jax_process\">$1$</span>and <span class=\"tex2jax_process\">$10$</span> inclusive. Inlarge inputs, the length of each qualification is at most<span class=\"tex2jax_process\">$5$</span> letters.</p><p>The total number of qualifications in the input is at most<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>.</p>",
+    "text": "The first line of input contains two non-negative integers n and m, where n is the number of qualifications you have and m is the number of job listings. Then n lines follow, each containing a string describing one of your qualifications. Finally, m job listings will follow. Each job listing starts with a line containing a non-negative integer k, the number of qualifications required for the job. Then k lines follow, each containing a string describing one of the required qualifications. Since humans can make mistakes when writing up lists, the same qualification may be listed multiple times in each job listing or in your list of qualifications. Each qualification is a string of lowercase English letters with length between 1 and 10 inclusive. In large inputs, the length of each qualification is at most 5 letters. The total number of qualifications in the input is at most 1\\, 000\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>Output consists of <span class=\"tex2jax_process\">$m$</span>lines, each describing which action to take for a job listing,containing either <tt class=\"ttfamily\">apply</tt> or <tt class=\"ttfamily\">why bother?</tt>.</p>",
+    "text": "Output consists of m lines, each describing which action to take for a job listing, containing either apply or why bother?."
+  },
+  "SampleIO": [
+    {
+      "input": "9 2\nfiveyears\ndegree\nenglish\nicelandic\njavascript\nfrontend\nhtml\ncss\nsql\n5\ncss\nenglish\nhtml\njavascript\nfrontend\n3\nicelandic\nsql\ndatastore",
+      "output": "apply\nwhy bother?"
+    },
+    {
+      "input": "5 5\na\nb\nc\nd\ne\n0\n1\na\n2\nb\nc\n3\nd\ne\nf\n5\nd\ne\nc\na\nb",
+      "output": "apply\napply\napply\nwhy bother?\napply"
+    },
+    {
+      "input": "0 2\n1\nbaremin\n0",
+      "output": "why bother?\napply"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnar Bjarni Arnarson",
+      "Atli Fannar Franklín"
+    ],
+    "source": "T-111-Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "79",
+    "fullSolves": "58",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

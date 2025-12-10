@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/heavyhauling",
+  "ProblemTitle": "Heavy Hauling",
+  "ProblemSlug": "heavyhauling",
+  "ProblemDescription": "The Parcel Retriever Robot. CC BY 2.0 by Enrique Dans on Flickr The warehouse of the Boxes And Parcels Center (BAPC) just received an official warning from the inspector: apparently, it does not conform to the latest safety requirements. In the past, it was allowed to stack multiple boxes at the same shelf location, but due to the potential fire hazard, this is no longer allowed. In a hurry, all employees of the BAPC are roused to move the boxes to distinct positions. After moving the boxes, the automated parcel retriever robot needs to be reprogrammed such that it knows the correct location of the boxes. Per box that is moved d positions, it takes d^2 time to do this reprogramming. Of course, the BAPC should be up and running as soon as possible after moving the boxes, so the boxes should be moved in such a way that this total reprogramming time is as small as possible. Calculate the minimal time for the reprogramming for an optimal moving of boxes. The warehouse of the BAPC is unbounded in both directions. As an example, consider Figure 1, corresponding to the first sample case. One box at position -1 is moved to the left, which costs 1 time for the reprogramming. The box at position 4 is moved one position to the right, to make place for one of the boxes at position 3, costing 1 time as well. Two boxes at position 3 are moved to the left (costing 1 and 4), and one box at position 3 is moved to the right (costing 1), making the total cost 1+1+1+4+1=8. Figure 1: Visualisation of the first sample case. Input The input consists of: One line with an integer n (1<= n<= 10^6), the number of boxes. One line with n integers x ($\\left| x \\right| <= 10^9$), the position of each box. The box positions are ordered non-decreasingly. Output Output the minimal time to reprogram the parcel retriever robot for an optimal moving of boxes.",
+  "ProblemDescriptionHtml": "<div style=\"width:32.00%\" class=\"illustration\"><img src=\"/problems/heavyhauling/file/statement/en/img-0001.jpg\" alt=\"/problems/heavyhauling/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">The Parcel Retriever Robot.<br>CC BY 2.0 by Enrique Dans on Flickr</div></div><p>The warehouse of the Boxes And Parcels Center (BAPC) justreceived an official warning from the inspector: apparently, itdoes not conform to the latest safety requirements. In thepast, it was allowed to stack multiple boxes at the same shelflocation, but due to the potential fire hazard, this is nolonger allowed. In a hurry, all employees of the BAPC areroused to move the boxes to distinct positions.</p><p>After moving the boxes, the automated parcel retriever robotneeds to be reprogrammed such that it knows the correctlocation of the boxes. Per box that is moved <span class=\"tex2jax_process\">$d$</span> positions, it takes <span class=\"tex2jax_process\">$d^2$</span> time to do this reprogramming.Of course, the BAPC should be up and running as soon aspossible after moving the boxes, so the boxes should be movedin such a way that this total reprogramming time is as small aspossible. Calculate the minimal time for the reprogramming foran optimal moving of boxes.</p><p>The warehouse of the BAPC is unbounded in bothdirections.</p><p>As an example, consider Figure&nbsp;1, corresponding to thefirst sample case. One box at position <span class=\"tex2jax_process\">$-1$</span> is moved to the left, which costs<span class=\"tex2jax_process\">$1$</span> time for thereprogramming. The box at position <span class=\"tex2jax_process\">$4$</span> is moved one position to theright, to make place for one of the boxes at position<span class=\"tex2jax_process\">$3$</span>, costing <span class=\"tex2jax_process\">$1$</span> time as well. Two boxes atposition <span class=\"tex2jax_process\">$3$</span> are moved tothe left (costing <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$4$</span>), and one box atposition <span class=\"tex2jax_process\">$3$</span> is moved tothe right (costing <span class=\"tex2jax_process\">$1$</span>),making the total cost <span class=\"tex2jax_process\">$1+1+1+4+1=8$</span>.</p><div id=\"fig:heavy-1\" class=\"figure\"><center><img src=\"/problems/heavyhauling/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{merged.pdf}\" style=\"width:45.00%\"><div class=\"caption\"><b>Figure 1</b>: Visualisation of the first sample case.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^6$</span>), the number ofboxes.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$x$</span>(<span class=\"tex2jax_process\">$\\left| x \\right| \\leq10^9$</span>), the position of each box. The box positionsare ordered non-decreasingly.</p></li></ul><h2>Output</h2><p>Output the minimal time to reprogram the parcel retrieverrobot for an optimal moving of boxes.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^6$</span>), the number ofboxes.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$x$</span>(<span class=\"tex2jax_process\">$\\left| x \\right| \\leq10^9$</span>), the position of each box. The box positionsare ordered non-decreasingly.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (1<= n<= 10^6), the number of boxes. One line with n integers x ($\\left| x \\right| <= 10^9$), the position of each box. The box positions are ordered non-decreasingly."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimal time to reprogram the parcel retrieverrobot for an optimal moving of boxes.</p>",
+    "text": "Output the minimal time to reprogram the parcel retriever robot for an optimal moving of boxes."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n-1 -1 3 3 3 3 4",
+      "output": "8"
+    },
+    {
+      "input": "8\n2 2 2 2 2 2 4 4",
+      "output": "24"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.11",
+    "shortest": "1429",
+    "fullSolves": "2",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

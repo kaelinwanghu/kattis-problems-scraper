@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/flagquiz",
+  "ProblemTitle": "Flag Quiz",
+  "ProblemSlug": "flagquiz",
+  "ProblemDescription": "In the intergalactic low budget streaming show “Flag quiz!”, contestants need to answer questions along the lines of “What are the joint colors, symbols and shapes occurring on the flags of Empire X?”. An empire in this context is simply some subset of entities on the same planet, or otherwise related, according to the fantasies of the Supreme Map Maker. For instance, according to the system set by the Supreme Map Maker, “Empire Earth Meridian 0” are all nations cut by the zeroth meridian on Earth. This is not necessarily the same system used locally on each planet, for instance the zeroth meridian goes through Stockholm in this system. Knowledge of geography, politics or culture can actually be an obstacle on your way to victory in this challenge! However, sometimes (actually, most of the time) you can figure out the answer to a quiz question just by looking at the alternatives. Being a low budget show, the underpaid quiz question authors strive to minimize their effort in coming up with the alternatives for each question. They construct each alternative by making a small number of changes to the correct answer, where a change consists of replacing one part of the correct answer with something else. For example, transforming “green, blue, stripes” into “green, yellow, stripes” has one single change, while changing the same answer into “life, universe, stripes” has two changes. The question authors never permute the parts, so order matters. In other words, transforming “green, blue, stripes” into “stripes, blue, green” has two changes even though they are both technically the same answer. Note that the answers are case sensitive, so “green, blue, stripes” and “Green, Blue, Stripes” need 3 changes. Your task is to write a program that automatically finds the most likely answers to questions constructed in this way. Define the incongruousity of an alternative as the maximum number of changes needed to transform that alternative into any of the other alternatives. We then seek the alternative(s) with the smallest incongruousity. Task Given a question and a set of potential answers to it, find the answer that is easiest to change into any other answer. Input The first line is the question to be answered. The next line contains one positive integer $1 <= N <= 100$, giving the number of answer alternatives. The next N lines contain one alternative each. The alternatives are lists of parts, separated by a comma and a space. All answers have the same number of parts, at most 100. All parts are strings of letters a-z and A-Z, digits 0-9 and spaces. Each part doesn’t contain leading or trailing spaces (except the space after a comma that separates 2 parts). The maximal length of a part is 50 characters. Output Output the alternative that requires the smallest maximum amount of changes to be turned into any other answer. If there are several least incongruous alternatives, output them all in the same order as in the input.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/flagquiz/file/statement/en/img-0001.jpg\" alt=\"/problems/flagquiz/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>In the intergalactic low budget streaming show “Flagquiz!”, contestants need to answer questions along the lines of“<em>What are the joint colors, symbols and shapes occurring onthe flags of Empire <span class=\"tex2jax_process\">$X$</span>?</em>”. An empire in this contextis simply some subset of entities on the same planet, orotherwise related, according to the fantasies of the SupremeMap Maker. For instance, according to the system set by theSupreme Map Maker, “Empire Earth Meridian 0” are all nationscut by the zeroth meridian on Earth. This is not necessarilythe same system used locally on each planet, for instance thezeroth meridian goes through Stockholm in this system.Knowledge of geography, politics or culture can actually be anobstacle on your way to victory in this challenge!<p>However, sometimes (actually, most of the time) you canfigure out the answer to a quiz question just by looking at thealternatives. Being a low budget show, the underpaid quizquestion authors strive to minimize their effort in coming upwith the alternatives for each question. They construct eachalternative by making a small number of changes to the correctanswer, where a change consists of replacing one part of thecorrect answer with something else. For example, transforming“green, blue, stripes” into “green, yellow, stripes” has onesingle change, while changing the same answer into “life,universe, stripes” has two changes. The question authors neverpermute the parts, so order matters. In other words,transforming “green, blue, stripes” into “stripes, blue, green”has two changes even though they are both technically the sameanswer. Note that the answers are case sensitive, so “green,blue, stripes” and “Green, Blue, Stripes” need 3 changes.</p><p>Your task is to write a program that automatically finds themost likely answers to questions constructed in this way.Define the <em>incongruousity</em> of an alternative as themaximum number of changes needed to transform that alternativeinto any of the other alternatives. We then seek thealternative(s) with the smallest incongruousity.</p><h2>Task</h2><p>Given a question and a set of potential answers to it, findthe answer that is easiest to change into any other answer.</p><h2>Input</h2><p>The first line is the question to be answered. The next linecontains one positive integer <span class=\"tex2jax_process\">$1\\leq N \\leq 100$</span>, giving the number of answeralternatives. The next <span class=\"tex2jax_process\">$N$</span>lines contain one alternative each. The alternatives are listsof parts, separated by a comma and a space. All answers havethe same number of parts, at most 100. All parts are strings ofletters <tt class=\"ttfamily\">a-z</tt> and <tt class=\"ttfamily\">A-Z</tt>, digits <tt class=\"ttfamily\">0-9</tt> andspaces. Each part doesn’t contain leading or trailing spaces(except the space after a comma that separates 2 parts). Themaximal length of a part is 50 characters.</p><h2>Output</h2><p>Output the alternative that requires the smallest maximumamount of changes to be turned into any other answer. If thereare several least incongruous alternatives, output them all inthe same order as in the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line is the question to be answered. The next linecontains one positive integer <span class=\"tex2jax_process\">$1\\leq N \\leq 100$</span>, giving the number of answeralternatives. The next <span class=\"tex2jax_process\">$N$</span>lines contain one alternative each. The alternatives are listsof parts, separated by a comma and a space. All answers havethe same number of parts, at most 100. All parts are strings ofletters <tt class=\"ttfamily\">a-z</tt> and <tt class=\"ttfamily\">A-Z</tt>, digits <tt class=\"ttfamily\">0-9</tt> andspaces. Each part doesn’t contain leading or trailing spaces(except the space after a comma that separates 2 parts). Themaximal length of a part is 50 characters.</p>",
+    "text": "The first line is the question to be answered. The next line contains one positive integer $1 <= N <= 100$, giving the number of answer alternatives. The next N lines contain one alternative each. The alternatives are lists of parts, separated by a comma and a space. All answers have the same number of parts, at most 100. All parts are strings of letters a-z and A-Z, digits 0-9 and spaces. Each part doesn’t contain leading or trailing spaces (except the space after a comma that separates 2 parts). The maximal length of a part is 50 characters."
+  },
+  "OutputSection": {
+    "html": "<p>Output the alternative that requires the smallest maximumamount of changes to be turned into any other answer. If thereare several least incongruous alternatives, output them all inthe same order as in the input.</p>",
+    "text": "Output the alternative that requires the smallest maximum amount of changes to be turned into any other answer. If there are several least incongruous alternatives, output them all in the same order as in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "The flag of the empire Angola?\n4\nGreen stripe, black stripe, yellow\nRed stripe, black stripe, yellow\nRed stripe, black stripe, white\nRed stripe, green stripe, yellow",
+      "output": "Red stripe, black stripe, yellow"
+    },
+    {
+      "input": "The flag of the Knights who say Ni?\n4\nBlack, white, pink, shrubbery\nBlack, white, red, shrubbery\nPink, white, red, shrubbery\nBlack, pink, red, shrubbery",
+      "output": "Black, white, red, shrubbery"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Emma Enström",
+      "Ulf Lundström"
+    ],
+    "source": "KTH Challenge 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "137",
+    "fullSolves": "713",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

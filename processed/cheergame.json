@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/cheergame",
+  "ProblemTitle": "Cheering Game",
+  "ProblemSlug": "cheergame",
+  "ProblemDescription": "One of the perhaps most important factors in deciding the winning team of a football match is the amount of cheers the teams get from their supporters. The Sportify football team is about to meet their worst opponent, Spoilify. As the manager of Sportify’s cheerleading squad, you have to decide on a cheerleading tactic which will ensure you the win. At your disposal you have n cheerleaders. Each cheerleader has energy to cheer for a total of t minutes of the 90 minute long game (the cheerleaders do not recover energy during the short half-time intermission). For each cheerleader you have to decide when in the game they should cheer. The cheerleading schedule for a match is divided into one minute intervals, and during each interval each cheerleader either cheers or does not cheer during the entire interval. If a team gets more cheers than the other team for 5 consecutive minutes of the game, that team will score a goal. The 5 minute count is then reset, so if a team gets more cheers than the other team for, say, 17 consecutive minutes, that team will score three goals. The 5 minute interval can not run over the half time intermission, e.g., getting more cheers than the other team from the 43’rd minute to the 49’th minute is not sufficient to score a goal. As an additional ace up your sleeve, you have spied on the Spoilify cheerleading team and know what their strategy for the game is. Based on this information, what is the best result that can be obtained? Input The first line of input consists of three integers 0 \\le n \\le 20, 1 \\le t \\le 90, and 0 \\le m \\le 1000. The meanings of n and t are described above, and m gives the number of time intervals that the Spoilify cheearleading team is active. Next follow m lines, each consisting of two integers a and b, $0 \\le a < b \\le 90$, indicating that a cheerleader from Spoilify is cheering from time a to time b of the match. These intervals may overlap or even be equal, meaning that several cheerleaders are active simultaneously. Output Output two integers A and B where A is the number of goals scored by the Sportify team and B is the number of goals scored by the Spoilify team, assuming you use an optimal cheerleading tactic. If there are many possible results, you should first attempt to maximize the score difference A-B, and if there are still many possible results, maximize your score A.",
+  "ProblemDescriptionHtml": "<p>One of the perhaps most important factors in deciding thewinning team of a football match is the amount of cheers theteams get from their supporters. The Sportify football team isabout to meet their worst opponent, Spoilify. As the manager ofSportify’s cheerleading squad, you have to decide on acheerleading tactic which will ensure you the win.</p><p>At your disposal you have <span class=\"tex2jax_process\">$n$</span> cheerleaders. Each cheerleader hasenergy to cheer for a total of <span class=\"tex2jax_process\">$t$</span> minutes of the 90 minute long game(the cheerleaders do not recover energy during the shorthalf-time intermission). For each cheerleader you have todecide when in the game they should cheer. The cheerleadingschedule for a match is divided into one minute intervals, andduring each interval each cheerleader either cheers or does notcheer during the entire interval.</p><p>If a team gets more cheers than the other team for 5consecutive minutes of the game, that team will score a goal.The 5 minute count is then reset, so if a team gets more cheersthan the other team for, say, 17 consecutive minutes, that teamwill score three goals. The 5 minute interval can not run overthe half time intermission, e.g., getting more cheers than theother team from the 43’rd minute to the 49’th minute is notsufficient to score a goal.</p><p>As an additional ace up your sleeve, you have spied on theSpoilify cheerleading team and know what their strategy for thegame is. Based on this information, what is the best resultthat can be obtained?</p><h2>Input</h2><p>The first line of input consists of three integers<span class=\"tex2jax_process\">$0 \\le n \\le 20$</span>,<span class=\"tex2jax_process\">$1 \\le t \\le 90$</span>, and<span class=\"tex2jax_process\">$0 \\le m \\le 1000$</span>. Themeanings of <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$t$</span> are described above,and <span class=\"tex2jax_process\">$m$</span> gives the numberof time intervals that the Spoilify cheearleading team isactive. Next follow <span class=\"tex2jax_process\">$m$</span>lines, each consisting of two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$0\\le a &lt; b \\le 90$</span>, indicating that a cheerleader fromSpoilify is cheering from time <span class=\"tex2jax_process\">$a$</span> to time <span class=\"tex2jax_process\">$b$</span> of the match. These intervals mayoverlap or even be equal, meaning that several cheerleaders areactive simultaneously.</p><h2>Output</h2><p>Output two integers <span class=\"tex2jax_process\">$A$</span>and <span class=\"tex2jax_process\">$B$</span> where <span class=\"tex2jax_process\">$A$</span> is the number of goals scored bythe Sportify team and <span class=\"tex2jax_process\">$B$</span>is the number of goals scored by the Spoilify team, assumingyou use an optimal cheerleading tactic. If there are manypossible results, you should first attempt to maximize thescore difference <span class=\"tex2jax_process\">$A-B$</span>,and if there are still many possible results, maximize yourscore <span class=\"tex2jax_process\">$A$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of three integers<span class=\"tex2jax_process\">$0 \\le n \\le 20$</span>,<span class=\"tex2jax_process\">$1 \\le t \\le 90$</span>, and<span class=\"tex2jax_process\">$0 \\le m \\le 1000$</span>. Themeanings of <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$t$</span> are described above,and <span class=\"tex2jax_process\">$m$</span> gives the numberof time intervals that the Spoilify cheearleading team isactive. Next follow <span class=\"tex2jax_process\">$m$</span>lines, each consisting of two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$0\\le a &lt; b \\le 90$</span>, indicating that a cheerleader fromSpoilify is cheering from time <span class=\"tex2jax_process\">$a$</span> to time <span class=\"tex2jax_process\">$b$</span> of the match. These intervals mayoverlap or even be equal, meaning that several cheerleaders areactive simultaneously.</p>",
+    "text": "The first line of input consists of three integers 0 \\le n \\le 20, 1 \\le t \\le 90, and 0 \\le m \\le 1000. The meanings of n and t are described above, and m gives the number of time intervals that the Spoilify cheearleading team is active. Next follow m lines, each consisting of two integers a and b, $0 \\le a < b \\le 90$, indicating that a cheerleader from Spoilify is cheering from time a to time b of the match. These intervals may overlap or even be equal, meaning that several cheerleaders are active simultaneously."
+  },
+  "OutputSection": {
+    "html": "<p>Output two integers <span class=\"tex2jax_process\">$A$</span>and <span class=\"tex2jax_process\">$B$</span> where <span class=\"tex2jax_process\">$A$</span> is the number of goals scored bythe Sportify team and <span class=\"tex2jax_process\">$B$</span>is the number of goals scored by the Spoilify team, assumingyou use an optimal cheerleading tactic. If there are manypossible results, you should first attempt to maximize thescore difference <span class=\"tex2jax_process\">$A-B$</span>,and if there are still many possible results, maximize yourscore <span class=\"tex2jax_process\">$A$</span>.</p>",
+    "text": "Output two integers A and B where A is the number of goals scored by the Sportify team and B is the number of goals scored by the Spoilify team, assuming you use an optimal cheerleading tactic. If there are many possible results, you should first attempt to maximize the score difference A-B, and if there are still many possible results, maximize your score A."
+  },
+  "SampleIO": [
+    {
+      "input": "1 31 2\n20 60\n50 90",
+      "output": "4 3"
+    },
+    {
+      "input": "2 5 3\n0 90\n0 90\n3 90",
+      "output": "0 17"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Gunnar Kreitz",
+      "Per Austrin"
+    ],
+    "source": "Spotify Challenge 2010",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1080",
+    "fullSolves": "68",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

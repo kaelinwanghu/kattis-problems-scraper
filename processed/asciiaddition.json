@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/asciiaddition",
+  "ProblemTitle": "ASCII Addition",
+  "ProblemSlug": "asciiaddition",
+  "ProblemDescription": "Nowadays, there are smartphone applications that instantly translate text and even solve math problems if you just point your phone’s camera at them. Your job is to implement a much simpler functionality reminiscent of the past – add two integers written down as ASCII art. An ASCII art is a matrix of characters, exactly 7 rows high, with each individual character either a dot or the lowercase letter x. An expression of the form $a + b is given, where both a and b$ are positive integers. The expression is converted into ASCII art by writing all the expression characters (the digits of a and b as well as the + sign) as $7 * 5$ matrices, and concatenating the matrices together with a single column of dot characters between consecutive individual matrices. The exact matrices corresponding to the digits and the + sign are as folows: xxxxx x...x x...x x...x x...x x...x xxxxx ....x ....x ....x ....x ....x ....x ....x xxxxx ....x ....x xxxxx x.... x.... xxxxx xxxxx ....x ....x xxxxx ....x ....x xxxxx x...x x...x x...x xxxxx ....x ....x ....x xxxxx x.... x.... xxxxx ....x ....x xxxxx xxxxx x.... x.... xxxxx x...x x...x xxxxx xxxxx ....x ....x ....x ....x ....x ....x xxxxx x...x x...x xxxxx x...x x...x xxxxx xxxxx x...x x...x xxxxx ....x ....x xxxxx ..... ..x.. ..x.. xxxxx ..x.. ..x.. ..... Given an ASCII art for an expression of the form a + b, find the result of the addition and write it out in the ASCII art form. Input Input consists of exactly 7 lines and contains the ASCII art for an expression of the form $a + b, where both a and b$ are positive integers consisting of at most 9 decimal digits and written without leading zeros. Output Output 7 lines containing ASCII art corresponding to the result of the addition, without leading zeros.",
+  "ProblemDescriptionHtml": "<p>Nowadays, there are smartphone applications that instantlytranslate text and even solve math problems if you just pointyour phone’s camera at them. Your job is to implement a muchsimpler functionality reminiscent of the past – add twointegers written down as ASCII art.</p><p>An ASCII art is a matrix of characters, exactly <span class=\"tex2jax_process\">$7$</span> rows high, with each individualcharacter either a dot or the lowercase letter <tt class=\"ttfamily\">x</tt>.</p><p>An expression of the form <span class=\"tex2jax_process\">$a +b$</span> is given, where both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are positive integers. Theexpression is converted into ASCII art by writing all theexpression characters (the digits of <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> as well as the <tt class=\"ttfamily\">+</tt> sign) as <span class=\"tex2jax_process\">$7\\times 5$</span> matrices, and concatenating the matricestogether with a single column of dot characters betweenconsecutive individual matrices. The exact matricescorresponding to the digits and the <tt class=\"ttfamily\">+</tt>sign are as folows:</p><div class=\"figure\"><center><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxxx...xx...xx...xx...xx...xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>....x....x....x....x....x....x....x</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxx....x....xxxxxxx....x....xxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxx....x....xxxxxx....x....xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>x...xx...xx...xxxxxx....x....x....x</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxxx....x....xxxxx....x....xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxxx....x....xxxxxx...xx...xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxx....x....x....x....x....x....x</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxxx...xx...xxxxxxx...xx...xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>xxxxxx...xx...xxxxxx....x....xxxxxx</pre></div><div style=\"width:51.0pt\" class=\"minipage\"><pre>.......x....x..xxxxx..x....x.......</pre></div></center></div><p>Given an ASCII art for an expression of the form<span class=\"tex2jax_process\">$a + b$</span>, find the resultof the addition and write it out in the ASCII art form.</p><h2>Input</h2><p>Input consists of exactly <span class=\"tex2jax_process\">$7$</span> lines and contains the ASCII artfor an expression of the form <span class=\"tex2jax_process\">$a+ b$</span>, where both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are positive integers consistingof at most <span class=\"tex2jax_process\">$9$</span> decimaldigits and written without leading zeros.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$7$</span> linescontaining ASCII art corresponding to the result of theaddition, without leading zeros.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of exactly <span class=\"tex2jax_process\">$7$</span> lines and contains the ASCII artfor an expression of the form <span class=\"tex2jax_process\">$a+ b$</span>, where both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are positive integers consistingof at most <span class=\"tex2jax_process\">$9$</span> decimaldigits and written without leading zeros.</p>",
+    "text": "Input consists of exactly 7 lines and contains the ASCII art for an expression of the form $a + b, where both a and b$ are positive integers consisting of at most 9 decimal digits and written without leading zeros."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$7$</span> linescontaining ASCII art corresponding to the result of theaddition, without leading zeros.</p>",
+    "text": "Output 7 lines containing ASCII art corresponding to the result of the addition, without leading zeros."
+  },
+  "SampleIO": [
+    {
+      "input": "....x.xxxxx.xxxxx.x...x.xxxxx.xxxxx.xxxxx.......xxxxx.xxxxx.xxxxx\n....x.....x.....x.x...x.x.....x.........x...x...x...x.x...x.x...x\n....x.....x.....x.x...x.x.....x.........x...x...x...x.x...x.x...x\n....x.xxxxx.xxxxx.xxxxx.xxxxx.xxxxx.....x.xxxxx.xxxxx.xxxxx.x...x\n....x.x.........x.....x.....x.x...x.....x...x...x...x.....x.x...x\n....x.x.........x.....x.....x.x...x.....x...x...x...x.....x.x...x\n....x.xxxxx.xxxxx.....x.xxxxx.xxxxx.....x.......xxxxx.xxxxx.xxxxx",
+      "output": "....x.xxxxx.xxxxx.xxxxx.x...x.xxxxx.xxxxx\n....x.....x.....x.x.....x...x.x.........x\n....x.....x.....x.x.....x...x.x.........x\n....x.xxxxx.xxxxx.xxxxx.xxxxx.xxxxx.....x\n....x.x.........x.....x.....x.....x.....x\n....x.x.........x.....x.....x.....x.....x\n....x.xxxxx.xxxxx.xxxxx.....x.xxxxx.....x"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "source": "Central Europe Regional Contest (CERC) 2015",
+    "fastest": "0.00",
+    "shortest": "491",
+    "fullSolves": "1168",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "1322"
+    ]
+  }
+}

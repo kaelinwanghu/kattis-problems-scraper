@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/easyascab",
+  "ProblemTitle": "As Easy as CAB",
+  "ProblemSlug": "easyascab",
+  "ProblemDescription": "We all know how to alphabetize a list of distinct words when you know the alphabet: One word may be a prefix of another longer word, in which case the shorter word always comes before the longer word. With any other two words there must be a first place in the words where their letters differ. Then the order of the words is determined by the lexicographical order of these first differing letters. How about the reverse problem: Can you find the lexicographic order of the alphabet from an ordered list of words? Suppose an alphabet exists where the following list of word strings is given in lexicographical order: cab cda ccc badca It is clear that c comes before b in the underlying alphabet because cab comes before badca. Similarly, we know a comes before d, because cab < cda, a comes before c because cab < ccc, and d comes before c because cda < ccc. The only ordering of the 4 alphabet characters that is possible is adcb. However, it may be that a list contains inconsistencies that make it impossible to be ordered under any proposed alphabet. For example, in the following list it must be that a comes before b in the alphabet since abc < bca, yet it also must be that b comes before a in the alphabet since bca < aca. abc bca cab aca Finally, some lists may not provide enough clues to derive a unique alphabet order, such as the following: dea cfb In this list, d comes before c but we don’t know about the relative positions of any of the other letters, so we are unable to uniquely discern the order of the alphabet characters. Input The first line of input will contain L and N, separated by a space, where L is a lowercase character $\\texttt{b} \\le L \\le \\texttt{z}$ representing the highest character in the English alphabet that appears in the derived alphabet, and N is an integer 1 <= N <= 1\\, 000 that is equal to the number of strings in the list. Each of the next N lines will contain a single nonempty string of length at most 1\\, 000, consisting only of characters in the derived alphabet. No two strings will be the same. Output If the input is consistent with a unique ordering of the alphabet, output a string that designates that ordered alphabet. If the data is inconsistent with any ordering, output IMPOSSIBLE. If the data is consistent with multiple orderings, output AMBIGUOUS.",
+  "ProblemDescriptionHtml": "<p>We all know how to alphabetize a list of distinct words whenyou know the alphabet: One word may be a prefix of anotherlonger word, in which case the shorter word always comes beforethe longer word. With any other two words there must be a firstplace in the words where their letters differ. Then the orderof the words is determined by the lexicographical order ofthese first differing letters.</p><p>How about the reverse problem: Can you find thelexicographic order of the alphabet from an ordered list ofwords? Suppose an alphabet exists where the following list ofword strings is given in lexicographical order:</p><pre>cabcdacccbadca</pre><p>It is clear that <tt class=\"ttfamily\">c</tt> comes before<tt class=\"ttfamily\">b</tt> in the underlying alphabet because<tt class=\"ttfamily\">cab</tt> comes before <tt class=\"ttfamily\">badca</tt>. Similarly, we know <tt class=\"ttfamily\">a</tt> comes before <tt class=\"ttfamily\">d</tt>,because <tt class=\"ttfamily\">cab</tt> &lt; <tt class=\"ttfamily\">cda</tt>, <tt class=\"ttfamily\">a</tt> comes before<tt class=\"ttfamily\">c</tt> because <tt class=\"ttfamily\">cab</tt> &lt; <tt class=\"ttfamily\">ccc</tt>, and<tt class=\"ttfamily\">d</tt> comes before <tt class=\"ttfamily\">c</tt> because <tt class=\"ttfamily\">cda</tt> &lt;<tt class=\"ttfamily\">ccc</tt>. The only ordering of the 4alphabet characters that is possible is <tt class=\"ttfamily\">adcb</tt>.</p><p>However, it may be that a list contains inconsistencies thatmake it impossible to be ordered under any proposed alphabet.For example, in the following list it must be that <tt class=\"ttfamily\">a</tt> comes before <tt class=\"ttfamily\">b</tt> inthe alphabet since <tt class=\"ttfamily\">abc</tt> &lt;<tt class=\"ttfamily\">bca</tt>, yet it also must be that<tt class=\"ttfamily\">b</tt> comes before <tt class=\"ttfamily\">a</tt> in the alphabet since <tt class=\"ttfamily\">bca</tt> &lt; <tt class=\"ttfamily\">aca</tt>.</p><pre>abcbcacabaca</pre><p>Finally, some lists may not provide enough clues to derive aunique alphabet order, such as the following:</p><pre>deacfb</pre><p>In this list, <tt class=\"ttfamily\">d</tt> comes before<tt class=\"ttfamily\">c</tt> but we don’t know about therelative positions of any of the other letters, so we areunable to uniquely discern the order of the alphabetcharacters.</p><h2>Input</h2><p>The first line of input will contain <span class=\"tex2jax_process\">$L$</span> and <span class=\"tex2jax_process\">$N$</span>, separated by a space, where<span class=\"tex2jax_process\">$L$</span> is a lowercasecharacter <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\texttt{b} \\le L \\le\\texttt{z}$</span></span> representing the highest character inthe English alphabet that appears in the derived alphabet, and<span class=\"tex2jax_process\">$N$</span> is an integer<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>that is equal to the number of strings in the list. Each of thenext <span class=\"tex2jax_process\">$N$</span> lines willcontain a single nonempty string of length at most <span class=\"tex2jax_process\">$1\\, 000$</span>, consisting only ofcharacters in the derived alphabet. No two strings will be thesame.</p><h2>Output</h2><p>If the input is consistent with a unique ordering of thealphabet, output a string that designates that orderedalphabet. If the data is inconsistent with any ordering, output<tt class=\"tt\">IMPOSSIBLE</tt>. If the data is consistent withmultiple orderings, output <tt class=\"tt\">AMBIGUOUS</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input will contain <span class=\"tex2jax_process\">$L$</span> and <span class=\"tex2jax_process\">$N$</span>, separated by a space, where<span class=\"tex2jax_process\">$L$</span> is a lowercasecharacter <span style=\"width:\" class=\"mbox\"><span class=\"tex2jax_process\">$\\texttt{b} \\le L \\le\\texttt{z}$</span></span> representing the highest character inthe English alphabet that appears in the derived alphabet, and<span class=\"tex2jax_process\">$N$</span> is an integer<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>that is equal to the number of strings in the list. Each of thenext <span class=\"tex2jax_process\">$N$</span> lines willcontain a single nonempty string of length at most <span class=\"tex2jax_process\">$1\\, 000$</span>, consisting only ofcharacters in the derived alphabet. No two strings will be thesame.</p>",
+    "text": "The first line of input will contain L and N, separated by a space, where L is a lowercase character $\\texttt{b} \\le L \\le \\texttt{z}$ representing the highest character in the English alphabet that appears in the derived alphabet, and N is an integer 1 <= N <= 1\\, 000 that is equal to the number of strings in the list. Each of the next N lines will contain a single nonempty string of length at most 1\\, 000, consisting only of characters in the derived alphabet. No two strings will be the same."
+  },
+  "OutputSection": {
+    "html": "<p>If the input is consistent with a unique ordering of thealphabet, output a string that designates that orderedalphabet. If the data is inconsistent with any ordering, output<tt class=\"tt\">IMPOSSIBLE</tt>. If the data is consistent withmultiple orderings, output <tt class=\"tt\">AMBIGUOUS</tt>.</p>",
+    "text": "If the input is consistent with a unique ordering of the alphabet, output a string that designates that ordered alphabet. If the data is inconsistent with any ordering, output IMPOSSIBLE. If the data is consistent with multiple orderings, output AMBIGUOUS."
+  },
+  "SampleIO": [
+    {
+      "input": "d 4\ncab\ncda\nccc\nbadca",
+      "output": "adcb"
+    },
+    {
+      "input": "c 4\nabc\nbca\ncab\naca",
+      "output": "IMPOSSIBLE"
+    },
+    {
+      "input": "f 2\ndea\ncfb",
+      "output": "AMBIGUOUS"
+    },
+    {
+      "input": "e 5\nebbce\ndbe\nadcd\nbc\ncd",
+      "output": "edabc"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "source": "2016 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "811",
+    "fullSolves": "185",
+    "ratio": "49%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "377"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/fuzzyfamilytree",
+  "ProblemTitle": "Fuzzy Family Tree",
+  "ProblemSlug": "fuzzyfamilytree",
+  "ProblemDescription": "Your friend Sue B. Tree, of the Rootingford Trees is facing a problem. Her clan of well-known algorithmic problem solvers has a large painting of their family tree hanging on the wall, tracing the lineage of the N family members all the way back to Enar E. Tree himself, known for the invention of the B-tree data structure. After some 32 generations or so, many names on the painting have faded so much that nobody knows exactly which vertex in the family tree belongs to the founder of the clan. Sue has managed to read the names of some adjacent pairs of names for which she knows which one of them is the parent of the other. Given the layout of the family tree and the list of known parental relations, can you help Sue figure out what vertices in the tree could possibly represent Enar E. Tree? It is known that each person (except Enar) has exactly one parent within the clan – causing cycles in the family tree is grounds for immediate excommunication. Input The first line contains the integer N ($1 \\le N \\le 100\\, 000$), the number of family members on the painting. Each family member is numbered between 0 and N - 1, inclusive. The next N - 1 lines describes the parental relations on the painting. Each line has the format a > b or a ? b, where $0 \\le a != b < N - 1$ are two integers. The first format means that Sue knows that a is the parent of b, while the second one means that Sue does not know which person is the parent of the other. It is guaranteed that there exists at least one vertex that could correspond to Enar. Output Output, in increasing order, the numbers of the family members on the painting who could be Enar, separated by spaces. Scoring Your solution will be tested on a set of test groups, each worth a number of points. To get the points for a test group you need to solve all test cases in the test group. Group Points Constraints 1 1 N \\le 1000 2 1 No additional constraints",
+  "ProblemDescriptionHtml": "<p>Your friend Sue B. Tree, of the Rootingford Trees is facinga problem. Her clan of well-known algorithmic problem solvershas a large painting of their family tree hanging on the wall,tracing the lineage of the <span class=\"tex2jax_process\">$N$</span> family members all the way back toEnar E. Tree himself, known for the invention of the B-treedata structure. After some <span class=\"tex2jax_process\">$32$</span> generations or so, many names onthe painting have faded so much that nobody knows exactly whichvertex in the family tree belongs to the founder of theclan.</p><p>Sue has managed to read the names of some adjacent pairs ofnames for which she knows which one of them is the parent ofthe other. Given the layout of the family tree and the list ofknown parental relations, can you help Sue figure out whatvertices in the tree could possibly represent Enar E. Tree? Itis known that each person (except Enar) has exactly one parentwithin the clan – causing cycles in the family tree is groundsfor immediate excommunication.</p><h2>Input</h2><p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 100\\, 000$</span>), the number of family members onthe painting. Each family member is numbered between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$N - 1$</span>, inclusive.</p><p>The next <span class=\"tex2jax_process\">$N - 1$</span> linesdescribes the parental relations on the painting. Each line hasthe format <tt class=\"ttfamily\">a &gt; b</tt> or <tt class=\"ttfamily\">a ? b</tt>, where <span class=\"tex2jax_process\">$0\\le a \\neq b &lt; N - 1$</span> are two integers. The firstformat means that Sue knows that <span class=\"tex2jax_process\">$a$</span> is the parent of <span class=\"tex2jax_process\">$b$</span>, while the second one means thatSue does not know which person is the parent of the other.</p><p>It is guaranteed that there exists at least one vertex thatcould correspond to Enar.</p><h2>Output</h2><p>Output, <b class=\"bfseries\">in increasing order</b>, thenumbers of the family members on the painting who could beEnar, separated by spaces.</p><h2>Scoring</h2><p>Your solution will be tested on a set of test groups, eachworth a number of points. To get the points for a test groupyou need to solve all test cases in the test group.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>Group</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Points</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$N \\le 1000$</span></p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>No additional constraints</p></td></tr></tbody></table>",
+  "InputSection": {
+    "html": "<p>The first line contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 100\\, 000$</span>), the number of family members onthe painting. Each family member is numbered between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$N - 1$</span>, inclusive.</p><p>The next <span class=\"tex2jax_process\">$N - 1$</span> linesdescribes the parental relations on the painting. Each line hasthe format <tt class=\"ttfamily\">a &gt; b</tt> or <tt class=\"ttfamily\">a ? b</tt>, where <span class=\"tex2jax_process\">$0\\le a \\neq b &lt; N - 1$</span> are two integers. The firstformat means that Sue knows that <span class=\"tex2jax_process\">$a$</span> is the parent of <span class=\"tex2jax_process\">$b$</span>, while the second one means thatSue does not know which person is the parent of the other.</p><p>It is guaranteed that there exists at least one vertex thatcould correspond to Enar.</p>",
+    "text": "The first line contains the integer N ($1 \\le N \\le 100\\, 000$), the number of family members on the painting. Each family member is numbered between 0 and N - 1, inclusive. The next N - 1 lines describes the parental relations on the painting. Each line has the format a > b or a ? b, where $0 \\le a != b < N - 1$ are two integers. The first format means that Sue knows that a is the parent of b, while the second one means that Sue does not know which person is the parent of the other. It is guaranteed that there exists at least one vertex that could correspond to Enar."
+  },
+  "OutputSection": {
+    "html": "<p>Output, <b class=\"bfseries\">in increasing order</b>, thenumbers of the family members on the painting who could beEnar, separated by spaces.</p><h2>Scoring</h2><p>Your solution will be tested on a set of test groups, eachworth a number of points. To get the points for a test groupyou need to solve all test cases in the test group.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>Group</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Points</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$N \\le 1000$</span></p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>No additional constraints</p></td></tr></tbody></table>",
+    "text": "Output, in increasing order, the numbers of the family members on the painting who could be Enar, separated by spaces. Scoring Your solution will be tested on a set of test groups, each worth a number of points. To get the points for a test group you need to solve all test cases in the test group. Group Points Constraints 1 1 N \\le 1000 2 1 No additional constraints"
+  },
+  "SampleIO": [
+    {
+      "input": "1",
+      "output": "0"
+    },
+    {
+      "input": "2\n0 > 1",
+      "output": "0"
+    },
+    {
+      "input": "2\n1 ? 0",
+      "output": "0 1"
+    },
+    {
+      "input": "3\n1 ? 2\n0 > 1",
+      "output": "0"
+    },
+    {
+      "input": "3\n1 ? 0\n1 > 2",
+      "output": "0 1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1 - 5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Principles of Algorithmic Problem Solving",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "457",
+    "fullSolves": "45",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

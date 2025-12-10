@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/undo",
+  "ProblemTitle": "Undo",
+  "ProblemSlug": "undo",
+  "ProblemDescription": "CC BY-NC-SA 2.0 by Robin Laurén on flickr Ivan is typing in his favorite text editor, Emin. The editor keeps track of a current string, and allows performing a series of operations. Ivan can type a letter, which gets added to the end of the string. Ivan can press the Backspace key, which causes the the character at the end of the string (if any) to be removed. Finally, Ivan can press the Undo key, which causes the most recent add or remove operation (which has not already been undone) to be undone. Once an operation has been undone, it is as if that operation never happened, and there is no way to redo it (other than simply pressing the appropriate key again). In particular, undo operations never affect previous undo operations. If there are no previous operations left to undo, Undo has no effect. Input The first line of input contains an integer n (0<= n<= 10^5), the number of operations. The next n lines specify one operation per line. Each operation is either Undo, Backspace, or a single upper- or lowercase letter. Output Output the string which is contained in the editor at the end of the editing session, followed by the character > to indicate the cursor. You may assume that the editor always starts out containing the empty string.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/undo/file/statement/en/img-0001.jpg\" alt=\"/problems/undo/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC BY-NC-SA 2.0 by Robin Laurén on <a href=\"https://www.flickr.com/photos/llauren/42440655\">flickr</a></div></div><p>Ivan is typing in his favorite text editor, Emin. The editorkeeps track of a current string, and allows performing a seriesof operations.</p><ol class=\"enumerate\"><li><p>Ivan can type a letter, which gets added to the end ofthe string.</p></li><li><p>Ivan can press the <tt class=\"ttfamily\">Backspace</tt>key, which causes the the character at the end of thestring (if any) to be removed.</p></li><li><p>Finally, Ivan can press the <tt class=\"ttfamily\">Undo</tt> key, which causes the most recent addor remove operation (which has not already been undone) tobe undone.</p></li></ol><p>Once an operation has been undone, it is as if thatoperation never happened, and there is no way to redo it (otherthan simply pressing the appropriate key again). In particular,undo operations never affect previous undo operations. If thereare no previous operations left to undo, <tt class=\"ttfamily\">Undo</tt> has no effect.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\leq n\\leq 10^5$</span>), the number ofoperations.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesspecify one operation per line. Each operation is either<tt class=\"ttfamily\">Undo</tt>, <tt class=\"ttfamily\">Backspace</tt>, or a single upper- or lowercaseletter.</p><h2>Output</h2><p>Output the string which is contained in the editor at theend of the editing session, followed by the character<tt class=\"ttfamily\">&gt;</tt> to indicate the cursor. You mayassume that the editor always starts out containing the emptystring.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\leq n\\leq 10^5$</span>), the number ofoperations.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesspecify one operation per line. Each operation is either<tt class=\"ttfamily\">Undo</tt>, <tt class=\"ttfamily\">Backspace</tt>, or a single upper- or lowercaseletter.</p>",
+    "text": "The first line of input contains an integer n (0<= n<= 10^5), the number of operations. The next n lines specify one operation per line. Each operation is either Undo, Backspace, or a single upper- or lowercase letter."
+  },
+  "OutputSection": {
+    "html": "<p>Output the string which is contained in the editor at theend of the editing session, followed by the character<tt class=\"ttfamily\">&gt;</tt> to indicate the cursor. You mayassume that the editor always starts out containing the emptystring.</p>",
+    "text": "Output the string which is contained in the editor at the end of the editing session, followed by the character > to indicate the cursor. You may assume that the editor always starts out containing the empty string."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nh\ni\np\nUndo",
+      "output": "hi>"
+    },
+    {
+      "input": "5\nh\ni\np\nBackspace\nUndo",
+      "output": "hip>"
+    },
+    {
+      "input": "12\nh\nm\nq\nUndo\ni\nBackspace\nx\nUndo\nUndo\nUndo\nUndo\ni",
+      "output": "hi>"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "Hendrix College Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "87",
+    "fullSolves": "69",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

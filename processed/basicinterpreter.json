@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/basicinterpreter",
+  "ProblemTitle": "BASIC Interpreter",
+  "ProblemSlug": "basicinterpreter",
+  "ProblemDescription": "The BASIC computer programming language has been popular for many years, and there have been dozens of ‘dialects’ of the language. It’s considered a high-level language and is typically interpreted (rather than compiled). For this problem, write an interpreter for a restricted dialect of BASIC. Here is a description of the language. Each input line contains one statement. Each statement begins with a non-negative integer, which we will call its label. Following the label is a single space and one of the following commands (with explanations following): LET X = <ARITHMETIC_STATEMENT> Assign the result of the arithmetic statement to variable X. IF <CONDITION> THEN GOTO L If the boolean given is true, then go to the statement labeled L, where L is a valid label. (If the condition is not true, continue execution to the statement with the next lowest label.) PRINT <PRINT_STATEMENT> Produce output, without an appended newline. PRINTLN <PRINT_STATEMENT> Produce output, with an appended newline. Here are details on types, variables, and the terms <ARITHMETIC_STATEMENT>, <CONDITION>, and <PRINT_STATEMENT> used above. All numeric values (in the input and for the variable representation) are signed 32-bit integers. All variables are single uppercase characters (A through Z). They are all global in scope, and are all initialized to zero before program execution begins. <ARITHMETIC_STATEMENT> is one of the following: X, X + Y, X - Y, X * Y, or X / Y. Here, X and Y each indicate either a variable or an integer. <CONDITION> is one of the following: X = Y, X > Y, X < Y, X <> Y, X <= Y, or X >= Y. Again, X and Y each indicate either a variable or an integer. Here, <> indicates inequality. <PRINT_STATEMENT> is either a variable name or a literal string delimited by double quotes. Inside the quotes, the string contains only alphanumeric characters (a-z, A-Z, 0-9) and spaces. In the signed 32-bit arithmetic, the usual rules of truncation towards zero (for division) and overflow (for addition and multiplication) and underflow (for subtraction) apply. The following examples illustrate these conditions: 5 / 2 = 2 65536 * 32768 = -2147483648 -1 / 2 = 0 -65536 * 32768 = -2147483648 2147483647 + 1 = -2147483648 -2147483648 * 2 = 0 -2147483648 - 1 = 2147483647 2147483647 * 2 = -2 Further, division by zero will not occur. Program execution begins with the statement having the smallest label, and proceeds with the statement having the next smallest label. (Unless a GOTO executes, in which case execution proceeds at the designated label.) The program halts after it has completed the statement with the largest label (which is guaranteed not to contain a GOTO). Input Input consists of a single program. Each line contains a single valid statement. Each pair of adjacent tokens in the input is separated by a single space. Integers in the input will all be in the range -2^{31} to 2^{31}-1. Input ends at end of file. Output Give the output (PRINT and PRINTLN statements) of the input program when it is executed.",
+  "ProblemDescriptionHtml": "<p>The BASIC computer programming language has been popular formany years, and there have been dozens of ‘dialects’ of thelanguage. It’s considered a high-level language and istypically interpreted (rather than compiled). For this problem,write an interpreter for a restricted dialect of BASIC. Here isa description of the language.</p><p>Each input line contains one statement. Each statementbegins with a non-negative integer, which we will call itslabel. Following the label is a single space and one of thefollowing commands (with explanations following):</p><ul class=\"itemize\"><li><p><tt>LET X = &lt;ARITHMETIC_STATEMENT&gt;</tt><br>Assign the result of the arithmetic statement to variable<tt>X</tt>.</p></li><li><p><tt>IF &lt;CONDITION&gt; THEN GOTO L</tt><br>If the boolean given is true, then go to the statementlabeled <tt>L</tt>, where <tt>L</tt> is a valid label. (Ifthe condition is not true, continue execution to thestatement with the next lowest label.)</p></li><li><p><tt>PRINT &lt;PRINT_STATEMENT&gt;</tt><br>Produce output, without an appended newline.</p></li><li><p><tt>PRINTLN &lt;PRINT_STATEMENT&gt;</tt><br>Produce output, with an appended newline.</p></li></ul><p>Here are details on types, variables, and the terms<tt>&lt;ARITHMETIC_STATEMENT&gt;</tt>,<tt>&lt;CONDITION&gt;</tt>, and<tt>&lt;PRINT_STATEMENT&gt;</tt> used above.</p><ul class=\"itemize\"><li><p>All numeric values (in the input and for the variablerepresentation) are signed 32-bit integers.</p></li><li><p>All variables are single uppercase characters(<tt>A</tt> through <tt>Z</tt>). They are all global inscope, and are all initialized to zero before programexecution begins.</p></li><li><p><tt>&lt;ARITHMETIC_STATEMENT&gt;</tt> is one of thefollowing: <tt>X</tt>, <tt>X + Y</tt>, <tt>X - Y</tt>,<tt>X * Y</tt>, or <tt>X / Y</tt>. Here, <tt>X</tt> and<tt>Y</tt> each indicate either a variable or aninteger.</p></li><li><p><tt>&lt;CONDITION&gt;</tt> is one of the following:<tt>X = Y</tt>, <tt>X &gt; Y</tt>, <tt>X &lt; Y</tt>, <tt>X&lt;&gt; Y</tt>, <tt>X &lt;= Y</tt>, or <tt>X &gt;= Y</tt>.Again, <tt>X</tt> and <tt>Y</tt> each indicate either avariable or an integer. Here, <tt>&lt;&gt;</tt> indicatesinequality.</p></li><li><p><tt>&lt;PRINT_STATEMENT&gt;</tt> is either a variablename or a literal string delimited by double quotes. Insidethe quotes, the string contains only alphanumericcharacters (a-z, A-Z, 0-9) and spaces.</p></li></ul><p>In the signed 32-bit arithmetic, the usual rules oftruncation towards zero (for division) and overflow (foraddition and multiplication) and underflow (for subtraction)apply. The following examples illustrate these conditions:</p><pre>5 / 2           = 2                  65536 * 32768   = -2147483648-1 / 2          = 0                  -65536 * 32768  = -21474836482147483647 + 1  = -2147483648        -2147483648 * 2 = 0-2147483648 - 1 = 2147483647         2147483647 * 2  = -2</pre><p>Further, division by zero will not occur.</p><p>Program execution begins with the statement having thesmallest label, and proceeds with the statement having the nextsmallest label. (Unless a <tt>GOTO</tt> executes, in which caseexecution proceeds at the designated label.) The program haltsafter it has completed the statement with the largest label(which is guaranteed not to contain a <tt>GOTO</tt>).</p><h2>Input</h2><p>Input consists of a single program. Each line contains asingle valid statement. Each pair of adjacent tokens in theinput is separated by a single space. Integers in the inputwill all be in the range <span class=\"tex2jax_process\">$-2^{31}$</span> to <span class=\"tex2jax_process\">$2^{31}-1$</span>. Input ends at end offile.</p><h2>Output</h2><p>Give the output (<tt>PRINT</tt> and <tt>PRINTLN</tt>statements) of the input program when it is executed.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single program. Each line contains asingle valid statement. Each pair of adjacent tokens in theinput is separated by a single space. Integers in the inputwill all be in the range <span class=\"tex2jax_process\">$-2^{31}$</span> to <span class=\"tex2jax_process\">$2^{31}-1$</span>. Input ends at end offile.</p>",
+    "text": "Input consists of a single program. Each line contains a single valid statement. Each pair of adjacent tokens in the input is separated by a single space. Integers in the input will all be in the range -2^{31} to 2^{31}-1. Input ends at end of file."
+  },
+  "OutputSection": {
+    "html": "<p>Give the output (<tt>PRINT</tt> and <tt>PRINTLN</tt>statements) of the input program when it is executed.</p>",
+    "text": "Give the output (PRINT and PRINTLN statements) of the input program when it is executed."
+  },
+  "SampleIO": [
+    {
+      "input": "10 LET A = 1\n20 PRINT \"HELLO THERE \"\n30 PRINTLN A\n40 LET A = A + 1\n50 IF A <= 5 THEN GOTO 20\n60 PRINTLN \"DONE\"",
+      "output": "HELLO THERE 1\nHELLO THERE 2\nHELLO THERE 3\nHELLO THERE 4\nHELLO THERE 5\nDONE"
+    },
+    {
+      "input": "40 PRINT P\n180 PRINTLN \"DONE\"\n130 PRINTLN \" IS PRIME\"\n60 LET X = D * D\n80 LET R = P / D\n100 LET R = P - R\n20 LET D = 1\n140 IF 1 = 1 THEN GOTO 180\n30 LET P = 111\n150 PRINTLN \" IS NOT PRIME\"\n170 PRINTLN \" IS A DIVISOR\"\n50 LET D = D + 1\n70 IF P < X THEN GOTO 130\n120 IF 1 = 1 THEN GOTO 50\n90 LET R = R * D\n110 IF R = 0 THEN GOTO 150\n10 PRINTLN \"PRIME TESTER\"\n160 PRINT D",
+      "output": "PRIME TESTER\n111 IS NOT PRIME\n3 IS A DIVISOR\nDONE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "422",
+    "fullSolves": "446",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

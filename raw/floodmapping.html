@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flood Mapping &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Flood Mapping
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="8480e7adabe2000793a4c6cc4700135a1f667dcc15c79878c278832f19ca776b" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Flood Mapping</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Flood Mapping</h1>
+                                                                                    
+  <div class="problembody">
+    <div style="width:35.00%" class="illustration">
+      <img src=
+      "/problems/floodmapping/file/statement/en/img-0001.jpg" alt=
+      "/problems/floodmapping/file/statement/en/img-0001.jpg"
+      class="illustration">
+      <div class="description">
+        Image by <a href=
+        "https://www.shutterstock.com/image-vector/mountain-landscape-river-flooded-tropical-forest-2306811639">
+        klyaksun (Shutterstock)</a>; Used under license
+      </div>
+    </div>
+    <p>With global warming and recurring episodes of flooding, it
+    will be important to create flood risk maps that indicate the
+    probability of flooding in any location. Land near a lake can
+    be particularly vulnerable since during heavy rains a lake’s
+    water level may rise and overflow its banks. Your challenge is
+    to make a first attempt at creating a flood map by calculating
+    the height of flooding (if any) at each location on a map after
+    the lakes depicted in the map have received specified amounts
+    of excess water.</p>
+    <p>The map of a region is a square and is divided into square
+    cells, each of which corresponds to <span class=
+    "tex2jax_process">$1~ \textrm{square}$</span> metre in the real
+    world. A cell represents either land (labelled ‘<tt class=
+    "ttfamily">L</tt>’) or water (labelled ‘<tt class=
+    "ttfamily">W</tt>’). A water cell is always part of a lake
+    (i.e., we don’t consider rivers or other bodies of water). Each
+    cell has a height in metres, meaning that all the land/water in
+    the <span class="tex2jax_process">$1~ \textrm{square}$</span>
+    metre represented by the cell has exactly that height (prior to
+    any rain).</p>
+    <p>Note that two map cells are considered adjacent if one is
+    directly north, south, east, or west of the other. Two cells
+    that are northeast, southeast, northwest, or southwest of each
+    other are not considered adjacent.</p>
+    <p>In addition to the map, you know the amount of excess water
+    received by each lake during a heavy rain event. When water is
+    added to a lake, the water is immediately distributed uniformly
+    over all the lake’s cells. When the height of the water in a
+    lake cell exceeds the height of an adjacent land cell, the
+    water spills onto the land cell, essentially transforming it
+    into an “adopted” lake cell, and now the height of the water is
+    uniform over the original and adopted lake cells. This
+    continues until no more land cells can be flooded by the lake.
+    (If a lake cell is at exactly the same height as an adjacent
+    land cell, the land cell is not flooded.)</p>
+    <p>Using all this information, identify the land cells that
+    will be flooded, and give the height of the flood water on each
+    such cell.</p>
+    <h3>Additional notes:</h3>
+    <ul class="itemize">
+      <li>
+        <p>Lakes are probably what you might expect: Any two
+        adjacent water cells belong to the same lake, and two
+        non-adjacent water cells belong to the same lake if it is
+        possible to travel from one to the other in two or more
+        steps, where each step is a move from a water cell to an
+        adjacent water cell.</p>
+      </li>
+      <li>
+        <p>Water cells belonging to the same lake all have the same
+        height, and two different lakes may or may not have
+        different heights.</p>
+      </li>
+      <li>
+        <p>Prior to a rain event, if a land cell and a lake cell
+        are adjacent, the land cell is always higher.</p>
+      </li>
+      <li>
+        <p>Water cannot move (directly) diagonally, and water
+        cannot flow off the map. (Think of the square region
+        depicted by a map as surrounded by infinitely high
+        invisible walls.)</p>
+      </li>
+    </ul>
+    <h2>Input</h2>
+    <p>The first line of input contains a positive integer,
+    <span class="tex2jax_process">$N,$</span> the size of the
+    map/region <span class="tex2jax_process">$(2 \leq N \leq
+    100).$</span> This is followed by three <span class=
+    "tex2jax_process">$N \times N$</span> matrices, each of which
+    is given as <span class="tex2jax_process">$N$</span> lines
+    containing <span class="tex2jax_process">$N$</span>
+    space-separated characters/values. The first matrix contains
+    only ‘<tt class="ttfamily">L</tt>’ and ‘<tt class=
+    "ttfamily">W</tt>’ characters, specifying the land and water
+    cells, respectively. The second matrix gives the height, in
+    metres, of each land or lake cell. Every height is an integer
+    in the interval <span class="tex2jax_process">$[0, 6\,
+    000].$</span> The third matrix specifies the excess water
+    received by each lake during a rain event. For each lake,
+    exactly one water cell receives all the excess water for that
+    lake (yes, we know, rain doesn’t work that way, but this is a
+    mathematical model), and the corresponding entry in the third
+    matrix is a positive integer no larger than <span class=
+    "tex2jax_process">$50\, 000,$</span> an amount of excess water
+    in cubic metres. All other entries in the third matrix
+    <span class="tex2jax_process">$\textrm{are}~ 0.$</span></p>
+    <p>To avoid some difficult cases, the input has the following
+    guarantees:</p>
+    <ul class="itemize">
+      <li>
+        <p>Two adjacent land cells will never have the same
+        height.</p>
+      </li>
+      <li>
+        <p>Starting from any land cell, repeatedly moving to an
+        adjacent lower cell eventually leads to a lake.</p>
+      </li>
+      <li>
+        <p>Water from one lake will never spill (directly or
+        indirectly) into another lake.</p>
+      </li>
+      <li>
+        <p>Flooding will never cause two lakes to merge
+        together.</p>
+      </li>
+      <li>
+        <p>The input always includes at least one land cell and at
+        least one water cell. (After a rain event, however, it is
+        possible that all land cells will be flooded.)</p>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>Output an <span class="tex2jax_process">$N \times N$</span>
+    matrix of characters/values indicating which land cells are
+    flooded and by how much water. As in the input, this matrix
+    should be given as <span class="tex2jax_process">$N$</span>
+    lines with <span class="tex2jax_process">$N$</span>
+    space-separated characters/values per line. Use ‘<tt class=
+    "ttfamily">W</tt>’ for an original lake cell, ‘<tt class=
+    "ttfamily">X</tt>’ for a non-flooded land cell, and a positive
+    integer for a flooded land cell: the height of the water on
+    that land cell, rounded up to the nearest integer.</p>
+    <h2>Explanation of Sample Input/Output</h2>
+    <p>The sample input has two lakes, one with <span class=
+    "tex2jax_process">$\textrm{height}~ 1$</span> near the top-left
+    consisting of six cells, and one with <span class=
+    "tex2jax_process">$\textrm{height}~ 10$</span> in the
+    bottom-right consisting of a single cell. The top-left lake
+    receives <span class="tex2jax_process">$27$</span> cubic metres
+    of excess water, and the small bottom-right lake receives
+    <span class="tex2jax_process">$5$</span> cubic metres. For the
+    small lake, there is no flooding for the first <span class=
+    "tex2jax_process">$4$</span> cubic metres as the water is
+    rising. However, the <span class=
+    "tex2jax_process">$5^{\mathrm{th}}$</span> cubic metre is
+    distributed half over the single water cell and half over the
+    adjacent land cell to its left with <span class=
+    "tex2jax_process">$\textrm{height}~ 14$</span>, so the land
+    cell is flooded by <span class="tex2jax_process">$0.5~
+    \textrm{metres,}$</span> which rounds up <span class=
+    "tex2jax_process">$\textrm{to}~ 1.$</span> For the larger lake,
+    the two adjacent land cells with <span class=
+    "tex2jax_process">$\textrm{height}~ 2$</span> are flooded with
+    <span class="tex2jax_process">$3~ \textrm{metres}$</span> of
+    water each (after rounding up), and the single adjacent land
+    cell with <span class="tex2jax_process">$\textrm{height}~
+    3$</span> is flooded with <span class="tex2jax_process">$2~
+    \textrm{metres}$</span> of water (after rounding up).</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>6
+L L L L L L
+L W W L L L
+W W W L L L
+W L L L L L
+L L L L L L
+L L L L L W
+10 5 8 9 10 17
+7 1 1 5 26 23
+1 1 1 14 20 30
+1 2 18 19 24 25
+2 3 17 21 18 22
+9 10 15 20 14 10
+0 0 0 0 0 0
+0 27 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 5
+</pre>
+        </td>
+        <td>
+          <pre>X X X X X X
+X W W X X X
+W W W X X X
+W 3 X X X X
+3 2 X X X X
+X X X X 1 W
+
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="floodmapping"
+                                                                                        data-submit-url="/problems/floodmapping/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="5078741700452679548601272859040451455214"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">3 seconds</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">5.9</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/floodmapping/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/floodmapping/file/statement/samples.zip" class="flex gap-3" download="floodmapping.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Authors"></i><a href="/problem-authors/Owen%20Kaser">Owen Kaser</a> and <a href="/problem-authors/Josee%20Tasse">Josee Tasse</a></span><span class="flex gap-3"><a href="/problem-sources/2024%20Atlantic%20Canadian%20Programming%20Competition">2024 Atlantic Canadian Programming Competition</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="8a19021b22fa6546a84dc17c2b00b52d6ba607c75fe82ca65d06365bf69e4f27" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/fastestavailableroute",
+  "ProblemTitle": "Fastest Available Route",
+  "ProblemSlug": "fastestavailableroute",
+  "ProblemDescription": "Your GPS has been directing you to an unknown destination for the past several hours. You are curious about where it will take you to, and how long the remaining drive will be. You try to look at the display of your GPS to find out. The screen of your GPS can be modeled as an w by h grid. Each cell represents an s meter by s meter square of actual space, where s is a power of 10. Each cell can display the following characters: @ indicates your current location is on the center of this square. $ indicates that your destination is on the center of this square. # is a cell that is not on your current path. . is a cell that is on your current path. We call these cells, as well as the start and end locations, path cells. Any lowercase Latin character is part of a label. The cell the character is on is not on your current path. You wish to find the total remaining distance until your destination arrives. Formally, let P_1, P_2, *s , P_ k be some sequence of cells on the GPS such that P_1 is your starting cell. P_ k is your ending cell. P_ i is a path cell, for every $1 < i < k$. P_{i-1} and P_ i are adjacent, for every $2 < i < k$. P_ i and P_ j are not adjacent, for every 1 <= i, j <= k such that i + 1 < j. All cells that are not equal to some P_ i are not path cells. It is guaranteed that such a sequence of cells exists. The length of the route represented by the GPS is the length of the shortest path that passes through the centers of $P_1, P_2, \\dots , P_ k$, in that order. Find the length of your route. Input The first line of input contains three space-separated integers h and w (1 <= h, w <= 580), the dimensions of your GPS’s display, and s ($10 <= s <= 10^{18}$), the scale of the GPS’s display. The following h lines each contain w characters, which are each one of the characters mentioned above. It is guaranteed that there will be exactly one @ and # in this grid. Output On a single line, output “Your destination will arrive in x meters” (without quotes), where “x” is replaced by the actual length of the path.",
+  "ProblemDescriptionHtml": "<p>Your GPS has been directing you to an unknown destinationfor the past several hours. You are curious about where it willtake you to, and how long the remaining drive will be. You tryto look at the display of your GPS to find out.</p><p>The screen of your GPS can be modeled as an <span class=\"tex2jax_process\">$w$</span> by <span class=\"tex2jax_process\">$h$</span> grid. Each cell represents an<span class=\"tex2jax_process\">$s$</span> meter by <span class=\"tex2jax_process\">$s$</span> meter square of actual space,where <span class=\"tex2jax_process\">$s$</span> is a power of10. Each cell can display the following characters:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">@</tt> indicates your currentlocation is on the center of this square.</p></li><li><p><tt class=\"ttfamily\">$</tt> indicates that yourdestination is on the center of this square.</p></li><li><p><tt class=\"ttfamily\">#</tt> is a cell that is not onyour current path.</p></li><li><p><tt class=\"ttfamily\">.</tt> is a cell that is on yourcurrent path. We call these cells, as well as the start andend locations, <em>path cells</em>.</p></li><li><p>Any lowercase Latin character is part of a label. Thecell the character is on is not on your current path.</p></li></ul><p>You wish to find the total remaining distance until yourdestination arrives. Formally, let <span class=\"tex2jax_process\">$P_1, P_2, \\cdots , P_ k$</span> be somesequence of cells on the GPS such that</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$P_1$</span> is yourstarting cell.</p></li><li><p><span class=\"tex2jax_process\">$P_ k$</span> is yourending cell.</p></li><li><p><span class=\"tex2jax_process\">$P_ i$</span> is a pathcell, for every <span class=\"tex2jax_process\">$1 &lt; i&lt; k$</span>.</p></li><li><p><span class=\"tex2jax_process\">$P_{i-1}$</span> and<span class=\"tex2jax_process\">$P_ i$</span> are adjacent,for every <span class=\"tex2jax_process\">$2 &lt; i &lt;k$</span>.</p></li><li><p><span class=\"tex2jax_process\">$P_ i$</span> and<span class=\"tex2jax_process\">$P_ j$</span> are<em>not</em> adjacent, for every <span class=\"tex2jax_process\">$1 \\leq i, j \\leq k$</span> such that<span class=\"tex2jax_process\">$i + 1 &lt; j$</span>.</p></li><li><p>All cells that are not equal to some <span class=\"tex2jax_process\">$P_ i$</span> are not path cells.</p></li></ul><p>It is guaranteed that such a sequence of cells exists.</p><p>The <em>length</em> of the route represented by the GPS isthe length of the shortest path that passes through the centersof <span class=\"tex2jax_process\">$P_1, P_2, \\dots , P_k$</span>, in that order. Find the length of your route.</p><h2>Input</h2><p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$h$</span> and<span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq h, w \\leq 580$</span>), thedimensions of your GPS’s display, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$10\\leq s \\leq 10^{18}$</span>), the scale of the GPS’sdisplay.</p><p>The following <span class=\"tex2jax_process\">$h$</span> lineseach contain <span class=\"tex2jax_process\">$w$</span>characters, which are each one of the characters mentionedabove. It is guaranteed that there will be exactly one<tt class=\"ttfamily\">@</tt> and <tt class=\"ttfamily\">#</tt> inthis grid.</p><h2>Output</h2><p>On a single line, output “<tt class=\"ttfamily\">Yourdestination will arrive in x meters</tt>” (without quotes),where “<tt class=\"ttfamily\">x</tt>” is replaced by the actuallength of the path.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three space-separatedintegers <span class=\"tex2jax_process\">$h$</span> and<span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1 \\leq h, w \\leq 580$</span>), thedimensions of your GPS’s display, and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$10\\leq s \\leq 10^{18}$</span>), the scale of the GPS’sdisplay.</p><p>The following <span class=\"tex2jax_process\">$h$</span> lineseach contain <span class=\"tex2jax_process\">$w$</span>characters, which are each one of the characters mentionedabove. It is guaranteed that there will be exactly one<tt class=\"ttfamily\">@</tt> and <tt class=\"ttfamily\">#</tt> inthis grid.</p>",
+    "text": "The first line of input contains three space-separated integers h and w (1 <= h, w <= 580), the dimensions of your GPS’s display, and s ($10 <= s <= 10^{18}$), the scale of the GPS’s display. The following h lines each contain w characters, which are each one of the characters mentioned above. It is guaranteed that there will be exactly one @ and # in this grid."
+  },
+  "OutputSection": {
+    "html": "<p>On a single line, output “<tt class=\"ttfamily\">Yourdestination will arrive in x meters</tt>” (without quotes),where “<tt class=\"ttfamily\">x</tt>” is replaced by the actuallength of the path.</p>",
+    "text": "On a single line, output “Your destination will arrive in x meters” (without quotes), where “x” is replaced by the actual length of the path."
+  },
+  "SampleIO": [
+    {
+      "input": "10 20 10\n#########$###maize##\nmandela##.###hq#####\n#county##.......####\n###############.####\n##moonlight####.####\n##acres########.####\n###############.####\n###############.####\n###@............####\n####bons#burgers####",
+      "output": "Your destination will arrive in 260 meters"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Dan Alden Baterisna"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "83",
+    "fullSolves": "196",
+    "ratio": "93%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

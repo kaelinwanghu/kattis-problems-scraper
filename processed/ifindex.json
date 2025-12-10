@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/ifindex",
+  "ProblemTitle": "If Index",
+  "ProblemSlug": "ifindex",
+  "ProblemDescription": "Ekko is working on his time-traveling machine to reunite with Powder in a parallel universe. To achieve this, he must write code in a peculiar programming language called C-IF. C-IF has an extremely minimalistic syntax: the only keyword is if, and the only allowed characters are {, and }, which must always be properly matched. A C-IF program is considered valid if: It consists only of if, {, and }. It is balanced, which means there are an equal number of { and } characters, and we can pair up each { with a } such that the { character shows up first. For example, if{{}} and ifif{if} are valid C-IF programs, while xxx, {if, and }if{ are not. Ekko measures how annoying a C-IF program is using its if-index, defined as follows: For each if, compute its nesting depth, defined as the number of {} layers enclosing it Given the array of nesting depths, which has n elements, we define the if-index as the element which occupies position number $\\lfloor \\frac{n + 1}{2}\\rfloor $ after we sort the elements in non-decreasing order (where the first element has index 1 and the last element has index n) If there are no if statements in the program, we define the if-index to be -1 Help Ekko compute the if-index for a valid C-IF program. Input The only line of input is a string S \\ (|S| \\le 5000), a valid C-IF program. Output Output one line containing a single number, the if-index of the program S.",
+  "ProblemDescriptionHtml": "<p>Ekko is working on his time-traveling machine to reunitewith Powder in a parallel universe. To achieve this, he mustwrite code in a peculiar programming language called C-IF.</p><p>C-IF has an extremely minimalistic syntax: the only keywordis <tt class=\"ttfamily\">if</tt>, and the only allowedcharacters are <tt class=\"ttfamily\">{</tt>, and <tt class=\"ttfamily\">}</tt>, which must always be properly matched. AC-IF program is considered valid if:</p><ul class=\"itemize\"><li><p>It consists only of <tt class=\"ttfamily\">if</tt>,<tt class=\"ttfamily\">{</tt>, and <tt class=\"ttfamily\">}</tt>.</p></li><li><p>It is <i class=\"itshape\">balanced</i>, which means thereare an equal number of <tt class=\"ttfamily\">{</tt> and<tt class=\"ttfamily\">}</tt> characters, and we can pair upeach <tt class=\"ttfamily\">{</tt> with a <tt class=\"ttfamily\">}</tt> such that the <tt class=\"ttfamily\">{</tt>character shows up first.</p></li></ul><p>For example, <tt class=\"ttfamily\">if{{}}</tt> and <tt class=\"ttfamily\">ifif{if}</tt> are valid C-IF programs, while<tt class=\"ttfamily\">xxx</tt>, <tt class=\"ttfamily\">{if</tt>,and <tt class=\"ttfamily\">}if{</tt> are not.</p><p>Ekko measures how annoying a C-IF program is using itsif-index, defined as follows:</p><ul class=\"itemize\"><li><p>For each <tt class=\"ttfamily\">if</tt>, compute itsnesting depth, defined as the number of <tt class=\"ttfamily\">{}</tt> layers enclosing it</p></li><li><p>Given the array of nesting depths, which has<span class=\"tex2jax_process\">$n$</span> elements, wedefine the if-index as the element which occupies positionnumber <span class=\"tex2jax_process\">$\\lfloor \\frac{n +1}{2}\\rfloor $</span> after we sort the elements innon-decreasing order (where the first element has index<span class=\"tex2jax_process\">$1$</span> and the lastelement has index <span class=\"tex2jax_process\">$n$</span>)</p></li><li><p>If there are no <tt class=\"ttfamily\">if</tt> statementsin the program, we define the if-index to be <span class=\"tex2jax_process\">$-1$</span></p></li></ul><p>Help Ekko compute the if-index for a valid C-IF program.</p><h2>Input</h2><p>The only line of input is a string <span class=\"tex2jax_process\">$S \\ (|S| \\le 5000)$</span>, a valid C-IFprogram.</p><h2>Output</h2><p>Output one line containing a single number, the if-index ofthe program <span class=\"tex2jax_process\">$S$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The only line of input is a string <span class=\"tex2jax_process\">$S \\ (|S| \\le 5000)$</span>, a valid C-IFprogram.</p>",
+    "text": "The only line of input is a string S \\ (|S| \\le 5000), a valid C-IF program."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line containing a single number, the if-index ofthe program <span class=\"tex2jax_process\">$S$</span>.</p>",
+    "text": "Output one line containing a single number, the if-index of the program S."
+  },
+  "SampleIO": [
+    {
+      "input": "if",
+      "output": "0"
+    },
+    {
+      "input": "if{{ifif}if{if}}",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Eric Wang",
+      "Harry Zhou"
+    ],
+    "source": "CodeSprint LA 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "68",
+    "fullSolves": "57",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

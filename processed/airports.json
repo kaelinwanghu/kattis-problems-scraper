@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/airports",
+  "ProblemTitle": "Airports",
+  "ProblemSlug": "airports",
+  "ProblemDescription": "An airline company offers flights out of n airports. The flight time between any given pair of airports is known, but may differ on direction due to things like wind or geography. Upon landing at a given airport, a plane must be inspected before it can be flown again. This inspection time is dependent on the airport at which the inspection is taking place. Given a set of m flights that the airline company must realize, determine the minimum number of planes that the company needs to purchase. The airline may add unscheduled flights to move the airplanes around if that would reduce the total number of planes needed. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains two integers n and m ($2 \\le n, m \\le 500). The next line contains n$ space-separated nonnegative integers less than or equal to 10^6, where the i^{\\text {th}} integer denotes the amount of time (in minutes) that an inspection takes at airport i. Each of the next n lines contains n space-separated nonnegative integers less than or equal to 10^6. On the i^{\\text {th}} line, The j^{\\text {th}} integer indicates the amount of time it takes to fly from airport i to airport j. It takes no time to fly from an airport to itself. Note that the flight time from airport i to j is not necessarily the same as the flight time from airport j to i. The next m lines contain three space-separated integers, s, f, and t, ($1 \\le s, f \\le n, s \\ne f, 1 \\le t \\le 10^6)$ indicating that a flight must start at airport s, end at airport f, and fly out from airport s at exactly time t heading directly to airport f. Output Output a single positive integer indicating the minimum number of planes the airline company must purchase in order to realize the m requested flights.",
+  "ProblemDescriptionHtml": "<p>An airline company offers flights out of <span class=\"tex2jax_process\">$n$</span> airports. The flight time betweenany given pair of airports is known, but may differ ondirection due to things like wind or geography. Upon landing ata given airport, a plane must be inspected before it can beflown again. This inspection time is dependent on the airportat which the inspection is taking place.</p><p>Given a set of <span class=\"tex2jax_process\">$m$</span>flights that the airline company must realize, determine theminimum number of planes that the company needs to purchase.The airline may add unscheduled flights to move the airplanesaround if that would reduce the total number of planesneeded.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n, m \\le 500$</span>). The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated nonnegativeintegers less than or equal to <span class=\"tex2jax_process\">$10^6$</span>, where the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> integer denotes theamount of time (in minutes) that an inspection takes at airport<span class=\"tex2jax_process\">$i$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains <span class=\"tex2jax_process\">$n$</span>space-separated nonnegative integers less than or equal to<span class=\"tex2jax_process\">$10^6$</span>. On the<span class=\"tex2jax_process\">$i^{\\text {th}}$</span> line, The<span class=\"tex2jax_process\">$j^{\\text {th}}$</span> integerindicates the amount of time it takes to fly from airport<span class=\"tex2jax_process\">$i$</span> to airport<span class=\"tex2jax_process\">$j$</span>. It takes no time tofly from an airport to itself. Note that the flight time fromairport <span class=\"tex2jax_process\">$i$</span> to<span class=\"tex2jax_process\">$j$</span> is not necessarily thesame as the flight time from airport <span class=\"tex2jax_process\">$j$</span> to <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$m$</span> linescontain three space-separated integers, <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$f$</span>, and <span class=\"tex2jax_process\">$t$</span>, (<span class=\"tex2jax_process\">$1\\le s, f \\le n$</span>, <span class=\"tex2jax_process\">$s \\nef$</span>, <span class=\"tex2jax_process\">$1 \\le t \\le10^6)$</span> indicating that a flight must start at airport<span class=\"tex2jax_process\">$s$</span>, end at airport<span class=\"tex2jax_process\">$f$</span>, and fly out fromairport <span class=\"tex2jax_process\">$s$</span> at exactlytime <span class=\"tex2jax_process\">$t$</span> heading directlyto airport <span class=\"tex2jax_process\">$f$</span>.</p><h2>Output</h2><p>Output a single positive integer indicating the minimumnumber of planes the airline company must purchase in order torealize the <span class=\"tex2jax_process\">$m$</span> requestedflights.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\le n, m \\le 500$</span>). The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated nonnegativeintegers less than or equal to <span class=\"tex2jax_process\">$10^6$</span>, where the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> integer denotes theamount of time (in minutes) that an inspection takes at airport<span class=\"tex2jax_process\">$i$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains <span class=\"tex2jax_process\">$n$</span>space-separated nonnegative integers less than or equal to<span class=\"tex2jax_process\">$10^6$</span>. On the<span class=\"tex2jax_process\">$i^{\\text {th}}$</span> line, The<span class=\"tex2jax_process\">$j^{\\text {th}}$</span> integerindicates the amount of time it takes to fly from airport<span class=\"tex2jax_process\">$i$</span> to airport<span class=\"tex2jax_process\">$j$</span>. It takes no time tofly from an airport to itself. Note that the flight time fromairport <span class=\"tex2jax_process\">$i$</span> to<span class=\"tex2jax_process\">$j$</span> is not necessarily thesame as the flight time from airport <span class=\"tex2jax_process\">$j$</span> to <span class=\"tex2jax_process\">$i$</span>.</p><p>The next <span class=\"tex2jax_process\">$m$</span> linescontain three space-separated integers, <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$f$</span>, and <span class=\"tex2jax_process\">$t$</span>, (<span class=\"tex2jax_process\">$1\\le s, f \\le n$</span>, <span class=\"tex2jax_process\">$s \\nef$</span>, <span class=\"tex2jax_process\">$1 \\le t \\le10^6)$</span> indicating that a flight must start at airport<span class=\"tex2jax_process\">$s$</span>, end at airport<span class=\"tex2jax_process\">$f$</span>, and fly out fromairport <span class=\"tex2jax_process\">$s$</span> at exactlytime <span class=\"tex2jax_process\">$t$</span> heading directlyto airport <span class=\"tex2jax_process\">$f$</span>.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains two integers n and m ($2 \\le n, m \\le 500). The next line contains n$ space-separated nonnegative integers less than or equal to 10^6, where the i^{\\text {th}} integer denotes the amount of time (in minutes) that an inspection takes at airport i. Each of the next n lines contains n space-separated nonnegative integers less than or equal to 10^6. On the i^{\\text {th}} line, The j^{\\text {th}} integer indicates the amount of time it takes to fly from airport i to airport j. It takes no time to fly from an airport to itself. Note that the flight time from airport i to j is not necessarily the same as the flight time from airport j to i. The next m lines contain three space-separated integers, s, f, and t, ($1 \\le s, f \\le n, s \\ne f, 1 \\le t \\le 10^6)$ indicating that a flight must start at airport s, end at airport f, and fly out from airport s at exactly time t heading directly to airport f."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single positive integer indicating the minimumnumber of planes the airline company must purchase in order torealize the <span class=\"tex2jax_process\">$m$</span> requestedflights.</p>",
+    "text": "Output a single positive integer indicating the minimum number of planes the airline company must purchase in order to realize the m requested flights."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n1 1\n0 1\n1 0\n1 2 1\n2 1 1",
+      "output": "2"
+    },
+    {
+      "input": "2 2\n1 1\n0 1\n1 0\n1 2 1\n2 1 3",
+      "output": "1"
+    },
+    {
+      "input": "5 5\n72 54 71 94 23\n0 443 912 226 714\n18 0 776 347 810\n707 60 0 48 923\n933 373 881 0 329\n39 511 151 364 0\n4 2 174\n2 1 583\n4 3 151\n1 4 841\n4 3 993",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "source": "2015 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "808",
+    "fullSolves": "263",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "335"
+    ]
+  }
+}

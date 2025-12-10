@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/conveyorbeltinspection",
+  "ProblemTitle": "Conveyor Belt Inspection",
+  "ProblemSlug": "conveyorbeltinspection",
+  "ProblemDescription": "A company that makes conveyor belts keeps n * m of them in a warehouse that can be represented as a grid with n lines and m columns. Each conveyor belt occupies exactly one position on the grid and can be pointing north (N), south (S), east (E) or west (W). If an object is at grid position (i, j), in 1 second this object will be in position (i-1, j) if the conveyor belt in this position points north, (i+1, j) if it points south, (i, j-1) if it points east and (i, j+1) if it points west. Notice that this new position can be outside the grid, in which case the object would exit the grid. João has an internship as a conveyor belt inspector and needs to inspect all conveyor belts on the grid. This is his first internship and he has no idea what he’s doing, therefore he decides to gather insignificant information about the conveyor belts. Let’s call f(x) how many seconds it takes for an object starting on conveyor belt x to either exit the grid or visit a position it already occupied. João wants to know the sum of f(x) for all conveyor belts on the grid. João is too lazy and will neither simulate the process nor write a program that does. Help him gather the information he needs. Input The first line of input will consist of two integers n and m ($1 <= n, m <= 10^3$), the number of lines and number of columns on the grid, respectively. Then n lines will follow. The i-th line will contain m letters. The j-th letter can be N, S, E or W, and represents in which direction the conveyor belt at position (i, j) is pointing. Output Print a single integer, the sum of f(x) for all conveyor belts on the grid.",
+  "ProblemDescriptionHtml": "<p>A company that makes conveyor belts keeps <span class=\"tex2jax_process\">$n \\cdot m$</span> of them in a warehousethat can be represented as a grid with <span class=\"tex2jax_process\">$n$</span> lines and <span class=\"tex2jax_process\">$m$</span> columns. Each conveyor beltoccupies exactly one position on the grid and can be pointingnorth (<b class=\"bfseries\">N</b>), south (<b class=\"bfseries\">S</b>), east (<b class=\"bfseries\">E</b>) or west(<b class=\"bfseries\">W</b>).</p><p>If an object is at grid position <span class=\"tex2jax_process\">$(i, j)$</span>, in <span class=\"tex2jax_process\">$1$</span> second this object will be inposition <span class=\"tex2jax_process\">$(i-1, j)$</span> if theconveyor belt in this position points north, <span class=\"tex2jax_process\">$(i+1, j)$</span> if it points south,<span class=\"tex2jax_process\">$(i, j-1)$</span> if it pointseast and <span class=\"tex2jax_process\">$(i, j+1)$</span> if itpoints west. Notice that this new position can be outside thegrid, in which case the object would exit the grid.</p><p>João has an internship as a conveyor belt inspector andneeds to inspect all conveyor belts on the grid. This is hisfirst internship and he has no idea what he’s doing, thereforehe decides to gather insignificant information about theconveyor belts.</p><p>Let’s call <span class=\"tex2jax_process\">$f(x)$</span> howmany seconds it takes for an object starting on conveyor belt<span class=\"tex2jax_process\">$x$</span> to either exit thegrid or visit a position it already occupied. João wants toknow the sum of <span class=\"tex2jax_process\">$f(x)$</span> forall conveyor belts on the grid.</p><p>João is too lazy and will neither simulate the process norwrite a program that does. Help him gather the information heneeds.</p><h2>Input</h2><p>The first line of input will consist of two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n, m \\leq 10^3$</span>), the number of lines and number ofcolumns on the grid, respectively.</p><p>Then <span class=\"tex2jax_process\">$n$</span> lines willfollow. The <span class=\"tex2jax_process\">$i$</span>-th linewill contain <span class=\"tex2jax_process\">$m$</span> letters.The <span class=\"tex2jax_process\">$j$</span>-th letter can beN, S, E or W, and represents in which direction the conveyorbelt at position <span class=\"tex2jax_process\">$(i, j)$</span>is pointing.</p><h2>Output</h2><p>Print a single integer, the sum of <span class=\"tex2jax_process\">$f(x)$</span> for all conveyor belts on thegrid.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input will consist of two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n, m \\leq 10^3$</span>), the number of lines and number ofcolumns on the grid, respectively.</p><p>Then <span class=\"tex2jax_process\">$n$</span> lines willfollow. The <span class=\"tex2jax_process\">$i$</span>-th linewill contain <span class=\"tex2jax_process\">$m$</span> letters.The <span class=\"tex2jax_process\">$j$</span>-th letter can beN, S, E or W, and represents in which direction the conveyorbelt at position <span class=\"tex2jax_process\">$(i, j)$</span>is pointing.</p>",
+    "text": "The first line of input will consist of two integers n and m ($1 <= n, m <= 10^3$), the number of lines and number of columns on the grid, respectively. Then n lines will follow. The i-th line will contain m letters. The j-th letter can be N, S, E or W, and represents in which direction the conveyor belt at position (i, j) is pointing."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer, the sum of <span class=\"tex2jax_process\">$f(x)$</span> for all conveyor belts on thegrid.</p>",
+    "text": "Print a single integer, the sum of f(x) for all conveyor belts on the grid."
+  },
+  "SampleIO": [
+    {
+      "input": "1 3\nWWW",
+      "output": "6"
+    },
+    {
+      "input": "3 3\nEES\nNNS\nNWW",
+      "output": "73"
+    },
+    {
+      "input": "3 3\nESN\nNWW\nNNW",
+      "output": "38"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.1",
+    "difficultyLabel": "Hard",
+    "source": "VTEX Code Cup 2019",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.03",
+    "shortest": "1068",
+    "fullSolves": "104",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "pt",
+        "name": "Português"
+      }
+    ],
+    "authors": [
+      "165"
+    ]
+  }
+}

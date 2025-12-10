@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/redoks",
+  "ProblemTitle": "Redoks",
+  "ProblemSlug": "redoks",
+  "ProblemDescription": "Luka is not paying attention in class again, while the teacher is explaining redox reactions. Instead of paying attention, he is playing with analog dials. An analog dial is a small device which always shows one digit between 0 and 9. It also contains a small button which increases the number by 1 (unless it is 9, in which case it is changed to 0). Luka has N such dials on his desk, numbered 1 to N left to right, and two sheets of paper for him to write on. Luka’s game starts with him setting the dials in some starting configuration, which he then writes onto the first sheet. Luka then does the following M times: Choose two integers A and B (1 \\le A \\le B \\le N) and write them down on the first sheet. Calculate the sum of numbers on dials between A and B (inclusive), and write the sum down on the second sheet. Press the button once on all dials between A and B. Just as he had finished his game, the teacher noticed him, and took away all his dials and the second sheet of paper. Given the contents of the first sheet, help him calculate the numbers on the second sheet. Input The first line contains two integers N and M ($1 \\le N \\le 250\\, 000, 1 \\le M \\le 100\\, 000$). The second line contains the initial configuration of the dials, N digits with no spaces. The first digit is the number initially on dial 1, the second digit the number on dial 2 and so on. Each of the following M lines contains two integers A and B ($1 \\le A \\le B \\le N$). Output Output M lines, the sums calculated by Luka, in order in which he calculated them.",
+  "ProblemDescriptionHtml": "<p>Luka is not paying attention in class again, while theteacher is explaining redox reactions. Instead of payingattention, he is playing with analog dials.</p><p>An analog dial is a small device which always shows onedigit between <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$9$</span>. It also contains asmall button which increases the number by <span class=\"tex2jax_process\">$1$</span> (unless it is <span class=\"tex2jax_process\">$9$</span>, in which case it is changed to<span class=\"tex2jax_process\">$0$</span>).</p><p>Luka has <span class=\"tex2jax_process\">$N$</span> such dialson his desk, numbered <span class=\"tex2jax_process\">$1$</span>to <span class=\"tex2jax_process\">$N$</span> left to right, andtwo sheets of paper for him to write on.</p><p>Luka’s game starts with him setting the dials in somestarting configuration, which he then writes onto the firstsheet. Luka then does the following <span class=\"tex2jax_process\">$M$</span> times:</p><ul class=\"itemize\"><li><p>Choose two integers <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> (<span class=\"tex2jax_process\">$1 \\le A \\le B \\le N$</span>) and writethem down on the first sheet.</p></li><li><p>Calculate the sum of numbers on dials between<span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> (inclusive), and write the sumdown on the second sheet.</p></li><li><p>Press the button once on all dials between <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span>.</p></li></ul><p>Just as he had finished his game, the teacher noticed him,and took away all his dials and the second sheet of paper.</p><p>Given the contents of the first sheet, help him calculatethe numbers on the second sheet.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 250\\, 000$</span>, <span class=\"tex2jax_process\">$1\\le M \\le 100\\, 000$</span>).</p><p>The second line contains the initial configuration of thedials, <span class=\"tex2jax_process\">$N$</span> digits with nospaces. The first digit is the number initially on dial<span class=\"tex2jax_process\">$1$</span>, the second digit thenumber on dial <span class=\"tex2jax_process\">$2$</span> and soon.</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains two integers<span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> (<span class=\"tex2jax_process\">$1\\le A \\le B \\le N$</span>).</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$M$</span> lines, thesums calculated by Luka, in order in which he calculatedthem.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 250\\, 000$</span>, <span class=\"tex2jax_process\">$1\\le M \\le 100\\, 000$</span>).</p><p>The second line contains the initial configuration of thedials, <span class=\"tex2jax_process\">$N$</span> digits with nospaces. The first digit is the number initially on dial<span class=\"tex2jax_process\">$1$</span>, the second digit thenumber on dial <span class=\"tex2jax_process\">$2$</span> and soon.</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains two integers<span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> (<span class=\"tex2jax_process\">$1\\le A \\le B \\le N$</span>).</p>",
+    "text": "The first line contains two integers N and M ($1 \\le N \\le 250\\, 000, 1 \\le M \\le 100\\, 000$). The second line contains the initial configuration of the dials, N digits with no spaces. The first digit is the number initially on dial 1, the second digit the number on dial 2 and so on. Each of the following M lines contains two integers A and B ($1 \\le A \\le B \\le N$)."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$M$</span> lines, thesums calculated by Luka, in order in which he calculatedthem.</p>",
+    "text": "Output M lines, the sums calculated by Luka, in order in which he calculated them."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3\n1234\n1 4\n1 4\n1 4",
+      "output": "10\n14\n18"
+    },
+    {
+      "input": "4 4\n1234\n1 1\n1 2\n1 3\n1 4",
+      "output": "1\n4\n9\n16"
+    },
+    {
+      "input": "7 5\n9081337\n1 3\n3 7\n1 3\n3 7\n1 3",
+      "output": "17\n23\n1\n19\n5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "source": "Croatian Open Competition in Informatics 2007/2008, contest #3",
+    "fastest": "0.23",
+    "shortest": "1083",
+    "fullSolves": "26",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "42"
+    ]
+  }
+}

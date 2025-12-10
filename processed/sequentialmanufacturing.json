@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/sequentialmanufacturing",
+  "ProblemTitle": "Sequential Manufacturing",
+  "ProblemSlug": "sequentialmanufacturing",
+  "ProblemDescription": "A certain manufacturing process consists of N different machines, through which raw material pass in order until it becomes the manufactured goods. The i’th machine takes T_ i seconds to process a good when input. A good moves automatically through the system once input into the first system. To give the system some tolerance with regards to timing, each machine i has an input area where K_ i items waiting to be processed by that machine can be stored. This means that when machine i finishes processing a good, it is either passed on immediately to machine i + 1 if it is free, and otherwise placed in its input area until that machine becomes free and can process the good. If a machine finishes a good, and the next machine is currently being used, and its input area is full, the system shuts down. If a machine and the one after it finish processing an item at the same time, that item does not need to be put in the input area of the second machine first. You just got a huge order of goods, and now wonder – how quickly can you finish manufacturing these goods, without the system shutting down? You have an infinite supply of raw materials, and can choose at which times you put in items in machine 1. Input The first line contains the two integers N ($1 \\le N \\le 1\\, 000$), the number of machines, and P (1 \\le P \\le 10^9), the number of items that should be produced. The next line contains the processing times T_1, \\dots , T_ N (1 \\le T_ i \\le 10^9), which are all integers. The next line contains the sizes of the input areas K_2, \\dots , K_ N (1 \\le K_ i \\le 10^9), which are all integers. Note that the first machine does not have an input area. Output Output the number of seconds it takes to manufacture all the requested items. Manufacturing is considered complete when the last item has been processed by the last machine.",
+  "ProblemDescriptionHtml": "<p>A certain manufacturing process consists of <span class=\"tex2jax_process\">$N$</span> different machines, through whichraw material pass in order until it becomes the manufacturedgoods. The <span class=\"tex2jax_process\">$i$</span>’th machinetakes <span class=\"tex2jax_process\">$T_ i$</span> seconds toprocess a good when input.</p><p>A good moves automatically through the system once inputinto the first system. To give the system some tolerance withregards to timing, each machine <span class=\"tex2jax_process\">$i$</span> has an input area where<span class=\"tex2jax_process\">$K_ i$</span> items waiting to beprocessed by that machine can be stored. This means that whenmachine <span class=\"tex2jax_process\">$i$</span> finishesprocessing a good, it is either passed on immediately tomachine <span class=\"tex2jax_process\">$i + 1$</span> if it isfree, and otherwise placed in its input area until that machinebecomes free and can process the good. If a machine finishes agood, and the next machine is currently being used, and itsinput area is full, the system shuts down. If a machine and theone after it finish processing an item at the same time, thatitem does not need to be put in the input area of the secondmachine first.</p><p>You just got a huge order of goods, and now wonder – howquickly can you finish manufacturing these goods, without thesystem shutting down? You have an infinite supply of rawmaterials, and can choose at which times you put in items inmachine <span class=\"tex2jax_process\">$1$</span>.</p><h2>Input</h2><p>The first line contains the two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 1\\, 000$</span>), the number of machines, and<span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$1 \\le P \\le 10^9$</span>), the number ofitems that should be produced.</p><p>The next line contains the processing times <span class=\"tex2jax_process\">$T_1$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$T_ N$</span> (<span class=\"tex2jax_process\">$1 \\le T_ i \\le 10^9$</span>), which are allintegers.</p><p>The next line contains the sizes of the input areas<span class=\"tex2jax_process\">$K_2$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$K_ N$</span> (<span class=\"tex2jax_process\">$1 \\le K_ i \\le 10^9$</span>), which are allintegers. Note that the first machine does not have an inputarea.</p><h2>Output</h2><p>Output the number of seconds it takes to manufacture all therequested items. Manufacturing is considered complete when thelast item has been processed by the last machine.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 1\\, 000$</span>), the number of machines, and<span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$1 \\le P \\le 10^9$</span>), the number ofitems that should be produced.</p><p>The next line contains the processing times <span class=\"tex2jax_process\">$T_1$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$T_ N$</span> (<span class=\"tex2jax_process\">$1 \\le T_ i \\le 10^9$</span>), which are allintegers.</p><p>The next line contains the sizes of the input areas<span class=\"tex2jax_process\">$K_2$</span>, <span class=\"tex2jax_process\">$\\dots $</span>, <span class=\"tex2jax_process\">$K_ N$</span> (<span class=\"tex2jax_process\">$1 \\le K_ i \\le 10^9$</span>), which are allintegers. Note that the first machine does not have an inputarea.</p>",
+    "text": "The first line contains the two integers N ($1 \\le N \\le 1\\, 000$), the number of machines, and P (1 \\le P \\le 10^9), the number of items that should be produced. The next line contains the processing times T_1, \\dots , T_ N (1 \\le T_ i \\le 10^9), which are all integers. The next line contains the sizes of the input areas K_2, \\dots , K_ N (1 \\le K_ i \\le 10^9), which are all integers. Note that the first machine does not have an input area."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of seconds it takes to manufacture all therequested items. Manufacturing is considered complete when thelast item has been processed by the last machine.</p>",
+    "text": "Output the number of seconds it takes to manufacture all the requested items. Manufacturing is considered complete when the last item has been processed by the last machine."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\n1 5\n100",
+      "output": "16"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "SANDVIK Challenge 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "50",
+    "fullSolves": "263",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

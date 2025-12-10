@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/flashingfluorescents",
+  "ProblemTitle": "Flashing Fluorescents",
+  "ProblemSlug": "flashingfluorescents",
+  "ProblemDescription": "You have n lights, each with its own button, in a line. Pressing a light’s button will toggle that light’s state; if the light is on, it will turn off, and if the light is off, it will turn on. The lights change at 1 second timesteps. You can press a button at any time, but it will not take effect until the next timestep. Before each timestep, you may choose to push at most one button (you may also choose to not press any button). Pushing a button will affect not just the light in question, but all lights down the line. More specifically, if you choose to press the $i^\\textrm {th} button right before the k^\\textrm {th}$ timestep, then the (i+m)^\\textrm {th} light will toggle on the $(k+m)^\\textrm {th} timestep (with i+m \\le n). For example, if you press button 5 just before time 19, then light 5 will toggle at time 19, light 6 will toggle at time 20, light 7 will toggle at time 21$, and so on. If you push a button that will take effect at the same time as its light would have toggled due to an earlier button press, then the two cancel each other out, including subsequent toggles. Suppose there are three lights, all of which are off at the start. If you press the first button before the first timestep, this will happen in three timesteps: Now, suppose you press the first button before the first timestep, and then the second button between the first and second timesteps. The button press will cancel out the propagation, and this will happen (note that the propagation will go no further): Now, suppose you press the first button before the first timestep, and then the third button between the first and second timesteps. All three lights will be on at the second timestep (but not the third): You wish to turn on all the lights. What is the earliest time you could possibly see all of the lights turned on? Note that if the lights are all on at time t but not at time t+1 due to this propagation, t is still the correct answer. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will consist of a single string S ($1 \\le |S| \\le 16). The string S$ will contain only the characters 1 and 0, where 1 represents that that light is initially on, and 0 represents that that light is initially off. The first character is light 1, the next is light 2, and so on. Output Output a single integer, which is the earliest time at which all of the lights are on.",
+  "ProblemDescriptionHtml": "<p>You have <span class=\"tex2jax_process\">$n$</span> lights,each with its own button, in a line. Pressing a light’s buttonwill toggle that light’s state; if the light is on, it willturn off, and if the light is off, it will turn on. The lightschange at <span class=\"tex2jax_process\">$1$</span> secondtimesteps. You can press a button at any time, but it will nottake effect until the next timestep. Before each timestep, youmay choose to push at most one button (you may also choose tonot press any button).</p><p>Pushing a button will affect not just the light in question,but all lights down the line. More specifically, if you chooseto press the <span class=\"tex2jax_process\">$i^\\textrm{th}$</span> button right before the <span class=\"tex2jax_process\">$k^\\textrm {th}$</span> timestep, then the<span class=\"tex2jax_process\">$(i+m)^\\textrm {th}$</span> lightwill toggle on the <span class=\"tex2jax_process\">$(k+m)^\\textrm{th}$</span> timestep (with <span class=\"tex2jax_process\">$i+m\\le n$</span>). For example, if you press button <span class=\"tex2jax_process\">$5$</span> just before time <span class=\"tex2jax_process\">$19$</span>, then light <span class=\"tex2jax_process\">$5$</span> will toggle at time <span class=\"tex2jax_process\">$19$</span>, light <span class=\"tex2jax_process\">$6$</span> will toggle at time <span class=\"tex2jax_process\">$20$</span>, light <span class=\"tex2jax_process\">$7$</span> will toggle at time <span class=\"tex2jax_process\">$21$</span>, and so on. If you push a buttonthat will take effect at the same time as its light would havetoggled due to an earlier button press, then the two canceleach other out, including subsequent toggles.</p><p>Suppose there are three lights, all of which are off at thestart. If you press the first button before the first timestep,this will happen in three timesteps:</p><center><img src=\"/problems/flashingfluorescents/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.7\\textwidth ]{flashing1.jpg}\" style=\"width:70.00%\"></center><p>Now, suppose you press the first button before the firsttimestep, and then the second button between the first andsecond timesteps. The button press will cancel out thepropagation, and this will happen (note that the propagationwill go no further):</p><center><img src=\"/problems/flashingfluorescents/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=0.7\\textwidth ]{flashing2.jpg}\" style=\"width:70.00%\"></center><p><br>Now, suppose you press the first button before the firsttimestep, and then the third button between the first andsecond timesteps. All three lights will be on at the secondtimestep (but not the third):</p><center><img src=\"/problems/flashingfluorescents/file/statement/en/img-0003.jpg\" alt=\"\\includegraphics[width=0.7\\textwidth ]{flashing3.jpg}\" style=\"width:70.00%\"></center><p>You wish to turn on all the lights. What is the earliesttime you could possibly see all of the lights turned on? Notethat if the lights are all on at time <span class=\"tex2jax_process\">$t$</span> but not at time <span class=\"tex2jax_process\">$t+1$</span> due to this propagation,<span class=\"tex2jax_process\">$t$</span> is still the correctanswer.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will consist of a single string <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1\\le |S| \\le 16$</span>). The string <span class=\"tex2jax_process\">$S$</span> will contain only the characters<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$0$</span>, where <span class=\"tex2jax_process\">$1$</span> represents that that light isinitially on, and <span class=\"tex2jax_process\">$0$</span>represents that that light is initially off. The firstcharacter is light <span class=\"tex2jax_process\">$1$</span>,the next is light <span class=\"tex2jax_process\">$2$</span>, andso on.</p><h2>Output</h2><p>Output a single integer, which is the earliest time at whichall of the lights are on.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will consist of a single string <span class=\"tex2jax_process\">$S$</span> (<span class=\"tex2jax_process\">$1\\le |S| \\le 16$</span>). The string <span class=\"tex2jax_process\">$S$</span> will contain only the characters<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$0$</span>, where <span class=\"tex2jax_process\">$1$</span> represents that that light isinitially on, and <span class=\"tex2jax_process\">$0$</span>represents that that light is initially off. The firstcharacter is light <span class=\"tex2jax_process\">$1$</span>,the next is light <span class=\"tex2jax_process\">$2$</span>, andso on.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will consist of a single string S ($1 \\le |S| \\le 16). The string S$ will contain only the characters 1 and 0, where 1 represents that that light is initially on, and 0 represents that that light is initially off. The first character is light 1, the next is light 2, and so on."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the earliest time at whichall of the lights are on.</p>",
+    "text": "Output a single integer, which is the earliest time at which all of the lights are on."
+  },
+  "SampleIO": [
+    {
+      "input": "1101",
+      "output": "1"
+    },
+    {
+      "input": "1",
+      "output": "0"
+    },
+    {
+      "input": "000",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "362",
+    "fullSolves": "133",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "175"
+    ]
+  }
+}

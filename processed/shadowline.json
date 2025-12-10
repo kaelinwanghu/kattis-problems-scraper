@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/shadowline",
+  "ProblemTitle": "Shadow Line",
+  "ProblemSlug": "shadowline",
+  "ProblemDescription": "You have a point light source at the origin in the 2D plane. To the right there is an infinitely tall wall. There are some opaque vertical line segments between the light source and the wall. As a result, each line segment casts a shadow onto the wall. All of these shadows overlap to form one or more intervals on the wall. Now imagine moving the light source along the x-axis in the negative direction, effectively pulling the light further away from all the objects in a straight line. As the light source moves, the shadows move as well, potentially changing the number of shaded intervals on the wall. Your job is to compute the sum of the lengths of the intervals along the x-axis for which the light source creates a single shaded interval on the wall. Input The first line of input contains two integers n ($1 <= n <= 3\\, 000) and w (2 <= w <= 10^6), where n$ is the number of opaque vertical segments, and w is the x-coordinate of the infinitely tall wall. Each of the next n lines contains three integers x ($0 < x < w), y_{low} and y_{high} (-10^6 <= y_{low} < y_{high} <= 10^6$). Each set of three integers describes a line segment from (x,y_{low}) to (x,y_{high}). All y-coordinates will be unique. No two line segments will intersect or overlap. Output Output a single number, which is the sum of the lengths of the intervals along the x-axis for which the light source creates a single shaded interval on the wall. If this sum includes an unbounded interval (i.e. there is a single shaded interval when the light source is infinitely far away), print -1 instead. Your answer will be accepted if the absolute or relative error is within 10^{-6} of the judge’s answer.",
+  "ProblemDescriptionHtml": "<p>You have a point light source at the origin in the 2D plane.To the right there is an infinitely tall wall. There are someopaque vertical line segments between the light source and thewall. As a result, each line segment casts a shadow onto thewall. All of these shadows overlap to form one or moreintervals on the wall.</p><div class=\"figure\"><center><img src=\"/problems/shadowline/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.65\\textwidth ]{shadowline.png}\" style=\"width:65.00%\"></center></div><p>Now imagine moving the light source along the <span class=\"tex2jax_process\">$x$</span>-axis in the negative direction,effectively pulling the light further away from all the objectsin a straight line. As the light source moves, the shadows moveas well, potentially changing the number of shaded intervals onthe wall. Your job is to compute the sum of the lengths of theintervals along the <span class=\"tex2jax_process\">$x$</span>-axis for which the light sourcecreates a single shaded interval on the wall.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 3\\, 000$</span>) and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$2\\leq w \\leq 10^6$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of opaque verticalsegments, and <span class=\"tex2jax_process\">$w$</span> is the<span class=\"tex2jax_process\">$x$</span>-coordinate of theinfinitely tall wall.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0&lt; x &lt; w$</span>), <span class=\"tex2jax_process\">$y_{low}$</span> and <span class=\"tex2jax_process\">$y_{high}$</span> (<span class=\"tex2jax_process\">$-10^6 \\leq y_{low} &lt; y_{high} \\leq10^6$</span>). Each set of three integers describes a linesegment from <span class=\"tex2jax_process\">$(x,y_{low})$</span>to <span class=\"tex2jax_process\">$(x,y_{high})$</span>. All<span class=\"tex2jax_process\">$y$</span>-coordinates will beunique. No two line segments will intersect or overlap.</p><h2>Output</h2><p>Output a single number, which is the sum of the lengths ofthe intervals along the <span class=\"tex2jax_process\">$x$</span>-axis for which the light sourcecreates a single shaded interval on the wall. If this sumincludes an unbounded interval (i.e. there is a single shadedinterval when the light source is infinitely far away), print<span class=\"tex2jax_process\">$-1$</span> instead. Your answerwill be accepted if the absolute or relative error is within<span class=\"tex2jax_process\">$10^{-6}$</span> of the judge’sanswer.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 3\\, 000$</span>) and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$2\\leq w \\leq 10^6$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of opaque verticalsegments, and <span class=\"tex2jax_process\">$w$</span> is the<span class=\"tex2jax_process\">$x$</span>-coordinate of theinfinitely tall wall.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains three integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0&lt; x &lt; w$</span>), <span class=\"tex2jax_process\">$y_{low}$</span> and <span class=\"tex2jax_process\">$y_{high}$</span> (<span class=\"tex2jax_process\">$-10^6 \\leq y_{low} &lt; y_{high} \\leq10^6$</span>). Each set of three integers describes a linesegment from <span class=\"tex2jax_process\">$(x,y_{low})$</span>to <span class=\"tex2jax_process\">$(x,y_{high})$</span>. All<span class=\"tex2jax_process\">$y$</span>-coordinates will beunique. No two line segments will intersect or overlap.</p>",
+    "text": "The first line of input contains two integers n ($1 <= n <= 3\\, 000) and w (2 <= w <= 10^6), where n$ is the number of opaque vertical segments, and w is the x-coordinate of the infinitely tall wall. Each of the next n lines contains three integers x ($0 < x < w), y_{low} and y_{high} (-10^6 <= y_{low} < y_{high} <= 10^6$). Each set of three integers describes a line segment from (x,y_{low}) to (x,y_{high}). All y-coordinates will be unique. No two line segments will intersect or overlap."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single number, which is the sum of the lengths ofthe intervals along the <span class=\"tex2jax_process\">$x$</span>-axis for which the light sourcecreates a single shaded interval on the wall. If this sumincludes an unbounded interval (i.e. there is a single shadedinterval when the light source is infinitely far away), print<span class=\"tex2jax_process\">$-1$</span> instead. Your answerwill be accepted if the absolute or relative error is within<span class=\"tex2jax_process\">$10^{-6}$</span> of the judge’sanswer.</p>",
+    "text": "Output a single number, which is the sum of the lengths of the intervals along the x-axis for which the light source creates a single shaded interval on the wall. If this sum includes an unbounded interval (i.e. there is a single shaded interval when the light source is infinitely far away), print -1 instead. Your answer will be accepted if the absolute or relative error is within 10^{-6} of the judge’s answer."
+  },
+  "SampleIO": [
+    {
+      "input": "3 20\n2 1 3\n6 -4 2\n12 -10 -5",
+      "output": "16.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "8 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Nguyen"
+    ],
+    "source": "2024 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.54",
+    "shortest": "1436",
+    "fullSolves": "26",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

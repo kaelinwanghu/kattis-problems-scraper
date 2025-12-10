@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/foodprocessor",
+  "ProblemTitle": "Food Processor",
+  "ProblemSlug": "foodprocessor",
+  "ProblemDescription": "You have a food processor with a variety of blades that can be attached to it, as well as some food you would like to process into smaller pieces. The food processor can have one blade attached at any time. Each blade processes food by reducing its average piece size at a particular exponential rate, but it also has a maximum average piece size requirement; if the average piece size of the food is too big for the blade, the food processor will get stuck. Given a starting average food piece size, a target average piece size, and a set of blades for your food processor, determine the minimum amount of processing time needed to process your food into the target average piece size. Note that we only care about the time spent actively processing food; we do not track time spent switching out blades or loading/unloading the food processor. Input The first line of input contains three integers s, t, and n ($1 \\le t < s \\le 10^6, 1 \\le n \\le 10^5$), where s is the starting average piece size, t is the target average piece size, and n is the number of blades. Each of the next n lines contains two integers m and h ($1 \\le m, h \\le 10^6$). These are the blades, where m is the maximum average piece size of the blade and h is the number of seconds the blade needs to halve the average piece size. Output Output a single number, which is the minimum amount of time in seconds needed to process the food to the target average piece size. If it is not possible to reach the target, output -1. Your answer should have a relative error of at most 10^{-5}.",
+  "ProblemDescriptionHtml": "<p>You have a food processor with a variety of blades that canbe attached to it, as well as some food you would like toprocess into smaller pieces.</p><p>The food processor can have one blade attached at any time.Each blade processes food by reducing its average piece size ata particular exponential rate, but it also has a maximumaverage piece size requirement; if the average piece size ofthe food is too big for the blade, the food processor will getstuck. Given a starting average food piece size, a targetaverage piece size, and a set of blades for your foodprocessor, determine the minimum amount of processing timeneeded to process your food into the target average piecesize.</p><p>Note that we only care about the time spent activelyprocessing food; we do not track time spent switching outblades or loading/unloading the food processor.</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$t$</span>, and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le t &lt; s \\le 10^6, 1 \\le n \\le 10^5$</span>), where<span class=\"tex2jax_process\">$s$</span> is the startingaverage piece size, <span class=\"tex2jax_process\">$t$</span> isthe target average piece size, and <span class=\"tex2jax_process\">$n$</span> is the number of blades.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains two integers <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le m, h \\le 10^6$</span>). These are the blades, where<span class=\"tex2jax_process\">$m$</span> is the maximum averagepiece size of the blade and <span class=\"tex2jax_process\">$h$</span> is the number of seconds the bladeneeds to halve the average piece size.</p><h2>Output</h2><p>Output a single number, which is the minimum amount of timein seconds needed to process the food to the target averagepiece size. If it is not possible to reach the target, output<span class=\"tex2jax_process\">$-1$</span>. Your answer shouldhave a <i class=\"itshape\">relative</i> error of at most<span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$t$</span>, and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le t &lt; s \\le 10^6, 1 \\le n \\le 10^5$</span>), where<span class=\"tex2jax_process\">$s$</span> is the startingaverage piece size, <span class=\"tex2jax_process\">$t$</span> isthe target average piece size, and <span class=\"tex2jax_process\">$n$</span> is the number of blades.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains two integers <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le m, h \\le 10^6$</span>). These are the blades, where<span class=\"tex2jax_process\">$m$</span> is the maximum averagepiece size of the blade and <span class=\"tex2jax_process\">$h$</span> is the number of seconds the bladeneeds to halve the average piece size.</p>",
+    "text": "The first line of input contains three integers s, t, and n ($1 \\le t < s \\le 10^6, 1 \\le n \\le 10^5$), where s is the starting average piece size, t is the target average piece size, and n is the number of blades. Each of the next n lines contains two integers m and h ($1 \\le m, h \\le 10^6$). These are the blades, where m is the maximum average piece size of the blade and h is the number of seconds the blade needs to halve the average piece size."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single number, which is the minimum amount of timein seconds needed to process the food to the target averagepiece size. If it is not possible to reach the target, output<span class=\"tex2jax_process\">$-1$</span>. Your answer shouldhave a <i class=\"itshape\">relative</i> error of at most<span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+    "text": "Output a single number, which is the minimum amount of time in seconds needed to process the food to the target average piece size. If it is not possible to reach the target, output -1. Your answer should have a relative error of at most 10^{-5}."
+  },
+  "SampleIO": [
+    {
+      "input": "10 1 2\n10 10\n4 5",
+      "output": "23.219281"
+    },
+    {
+      "input": "10000 9999 1\n10000 1",
+      "output": "1.4427671804501932E-4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andy Nguyen"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "382",
+    "fullSolves": "142",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

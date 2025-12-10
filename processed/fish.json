@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/fish",
+  "ProblemTitle": "Friendly Interactive SHell",
+  "ProblemSlug": "fish",
+  "ProblemDescription": "You might have heard about the friendly interactive shell - fish. It’s terminal based, but a bit friendlier to new users who can’t remember the commands they typed before. Fish can use your history of commands for command completion: pressing up (“^”) finds the last command you ran that shares the prefix you have already typed (a string is a prefix of itself). If you press up again you go another step back in time, finding the second last command that shares the prefix of what you typed. If there are no more matching commands you stay at the oldest matching command. When a series of consecutive up-presses is ended, either by typing some other character or by pressing enter to run the current command, the matching command from the history replaces everything that was typed in the current input. When you press enter the current input is added to the command history. The command history does not contain up-characters (“^”) since command completion is always performed before the enter-key is processed. The input to this problem contains the characters a user typed in a fish terminal, separated into lines. After each line, the user pressed enter. Your task is to output the resulting command history. Input The first line of the input contains a single number n, where 1 <= n <= 100\\, 000. Then follows n lines with the user input. Each line consists of characters from the alphabet $\\big [a-zA-Z0-9.^ -\\big ]$, i.e. English lower and upper case letters, digits, “-”, “ ”, “.” and the symbol “^” denoting the up key. No command begins or ends with a space. The input is guaranteed to contain at most 10^6 characters. Output For each command in the input output a line with the completed command (where all “^” are expanded). The total amount of output is guaranteed to be at most 10^6 characters. Sample Explanation In Sample Input 1 your first command is “python”. Your next command gets auto completed to “python”, and then you write “ main.py”, which is appended to your command making “python main.py”. The last command completes the first up press to “python main.py”, then “ -n 10” is typed which becomes “python main.py -n 10”. In Sample Input 2 your first two commands are “python” and “java”. The third command becomes auto completed to java, your previous command. The fourth command completes to “python” since it was your third last command. For your fifth command the third last command auto completed is now “java”. In Sample Input 3 no commands are in your history, so your up presses have no effect and only the non up presses count to your command making “python”.",
+  "ProblemDescriptionHtml": "<p>You might have heard about the friendly interactive shell -fish. It’s terminal based, but a bit friendlier to new userswho can’t remember the commands they typed before. Fish can useyour history of commands for command completion: pressing up(“<tt>^</tt>”) finds the last command you ran that shares theprefix you have already typed (a string is a prefix ofitself).</p><p>If you press up again you go another step back in time,finding the second last command that shares the prefix of whatyou typed. If there are no more matching commands you stay atthe oldest matching command.</p><p>When a series of consecutive up-presses is ended, either bytyping some other character or by pressing enter to run thecurrent command, the matching command from the history replaceseverything that was typed in the current input.</p><p>When you press enter the current input is added to thecommand history. The command history does not containup-characters (“<tt>^</tt>”) since command completion is alwaysperformed before the enter-key is processed.</p><p>The input to this problem contains the characters a usertyped in a fish terminal, separated into lines. After eachline, the user pressed enter. Your task is to output theresulting command history.</p><h2>Input</h2><p>The first line of the input contains a single number<span class=\"tex2jax_process\">$n$</span>, where <span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>.</p><p>Then follows <span class=\"tex2jax_process\">$n$</span> lineswith the user input. Each line consists of characters from thealphabet <span class=\"tex2jax_process\">$\\big[$</span><tt>a-zA-Z0-9.^ -</tt><span class=\"tex2jax_process\">$\\big ]$</span>, i.e. English lower and uppercase letters, digits, “<tt>-</tt>”, “ ”, “<tt>.</tt>” and thesymbol “<tt>^</tt>” denoting the up key. No command begins orends with a space.</p><p>The input is guaranteed to contain at most <span class=\"tex2jax_process\">$10^6$</span> characters.</p><h2>Output</h2><p>For each command in the input output a line with thecompleted command (where all “<tt>^</tt>” are expanded). Thetotal amount of output is guaranteed to be at most <span class=\"tex2jax_process\">$10^6$</span> characters.</p><h2>Sample Explanation</h2><p>In Sample Input <span class=\"tex2jax_process\">$1$</span>your first command is “python”. Your next command gets autocompleted to “python”, and then you write “ main.py”, which isappended to your command making “python main.py”. The lastcommand completes the first up press to “python main.py”, then“ -n 10” is typed which becomes “python main.py -n 10”.</p><p>In Sample Input <span class=\"tex2jax_process\">$2$</span>your first two commands are “python” and “java”. The thirdcommand becomes auto completed to java, your previous command.The fourth command completes to “python” since it was yourthird last command. For your fifth command the third lastcommand auto completed is now “java”.</p><p>In Sample Input <span class=\"tex2jax_process\">$3$</span> nocommands are in your history, so your up presses have no effectand only the non up presses count to your command making“python”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains a single number<span class=\"tex2jax_process\">$n$</span>, where <span class=\"tex2jax_process\">$1 \\leq n \\leq 100\\, 000$</span>.</p><p>Then follows <span class=\"tex2jax_process\">$n$</span> lineswith the user input. Each line consists of characters from thealphabet <span class=\"tex2jax_process\">$\\big[$</span><tt>a-zA-Z0-9.^ -</tt><span class=\"tex2jax_process\">$\\big ]$</span>, i.e. English lower and uppercase letters, digits, “<tt>-</tt>”, “ ”, “<tt>.</tt>” and thesymbol “<tt>^</tt>” denoting the up key. No command begins orends with a space.</p><p>The input is guaranteed to contain at most <span class=\"tex2jax_process\">$10^6$</span> characters.</p>",
+    "text": "The first line of the input contains a single number n, where 1 <= n <= 100\\, 000. Then follows n lines with the user input. Each line consists of characters from the alphabet $\\big [a-zA-Z0-9.^ -\\big ]$, i.e. English lower and upper case letters, digits, “-”, “ ”, “.” and the symbol “^” denoting the up key. No command begins or ends with a space. The input is guaranteed to contain at most 10^6 characters."
+  },
+  "OutputSection": {
+    "html": "<p>For each command in the input output a line with thecompleted command (where all “<tt>^</tt>” are expanded). Thetotal amount of output is guaranteed to be at most <span class=\"tex2jax_process\">$10^6$</span> characters.</p><h2>Sample Explanation</h2><p>In Sample Input <span class=\"tex2jax_process\">$1$</span>your first command is “python”. Your next command gets autocompleted to “python”, and then you write “ main.py”, which isappended to your command making “python main.py”. The lastcommand completes the first up press to “python main.py”, then“ -n 10” is typed which becomes “python main.py -n 10”.</p><p>In Sample Input <span class=\"tex2jax_process\">$2$</span>your first two commands are “python” and “java”. The thirdcommand becomes auto completed to java, your previous command.The fourth command completes to “python” since it was yourthird last command. For your fifth command the third lastcommand auto completed is now “java”.</p><p>In Sample Input <span class=\"tex2jax_process\">$3$</span> nocommands are in your history, so your up presses have no effectand only the non up presses count to your command making“python”.</p>",
+    "text": "For each command in the input output a line with the completed command (where all “^” are expanded). The total amount of output is guaranteed to be at most 10^6 characters. Sample Explanation In Sample Input 1 your first command is “python”. Your next command gets auto completed to “python”, and then you write “ main.py”, which is appended to your command making “python main.py”. The last command completes the first up press to “python main.py”, then “ -n 10” is typed which becomes “python main.py -n 10”. In Sample Input 2 your first two commands are “python” and “java”. The third command becomes auto completed to java, your previous command. The fourth command completes to “python” since it was your third last command. For your fifth command the third last command auto completed is now “java”. In Sample Input 3 no commands are in your history, so your up presses have no effect and only the non up presses count to your command making “python”."
+  },
+  "SampleIO": [
+    {
+      "input": "3\npython\np^ main.py\n^ -n 10",
+      "output": "python\npython main.py\npython main.py -n 10"
+    },
+    {
+      "input": "5\npython\njava\n^\n^^^\n^^^",
+      "output": "python\njava\njava\npython\njava"
+    },
+    {
+      "input": "1\n^^^^^pyt^^hon",
+      "output": "python"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Måns Magnusson"
+    ],
+    "source": "LTH Challenge 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "622",
+    "fullSolves": "28",
+    "ratio": "51%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

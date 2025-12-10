@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/replicate",
+  "ProblemTitle": "Replicate Replicate Rfplicbte",
+  "ProblemSlug": "replicate",
+  "ProblemDescription": "The owner of the Automatic Cellular Manufacturing corporation has just patented a new process for the mass production of identical parts. Her approach uses a two-dimensional lattice of two-state cells, each of which is either “empty” or “filled.” The exact details are, of course, proprietary. Initially, a set of cells in the lattice is filled with a copy of the part that is to be reproduced. In a sequence of discrete steps, each cell in the lattice simultaneously updates its state by examining its own state and those of its eight surrounding neighbors. If an odd number of these nine cells are filled, the cell’s state in the next time step will be filled, otherwise it will be empty. Figure 1 shows several steps in the replication process for a simple pattern consisting of three filled cells. Figure 1: The replication process. However, a bug has crept into the process. After each update step, one cell in the lattice might spontaneously flip its state. For instance, Figure 2 shows what might happen if a cell flipped its state after the first time step and another flipped its state after the third time step. Figure 2: Errors in the replication process. This figure corresponds to Sample Input 1. Unfortunately, the original patterns were lost, and only the (possibly corrupted) results of the replication remain. Can you write a program to determine a smallest possible nonempty initial pattern that could have resulted in a given final pattern? Input The first line of input contains two integers w ($1 \\le w \\le 300) and h (1 \\le h \\le 300), where w and h$ are the width and height of the bounding box of the final pattern. Following that are h lines, each containing w characters, giving the final pattern. Each character is either ‘.’ (representing an empty cell) or ‘#’ (representing a filled cell). There is at least one filled cell in the first row, in the last row, in the first column, and in the last column. Output Display a minimum-size nonempty pattern that could have resulted in the given pattern, assuming that at each stage of the replication process at most one cell spontaneously changed state. The size of a pattern is the area of its bounding box. If there is more than one possible minimum-size nonempty starting pattern, any one will be accepted. Use the character ‘.’ for empty cells and ‘#’ for filled cells. Use the minimum number of rows and columns needed to display the pattern.",
+  "ProblemDescriptionHtml": "<p>The owner of the Automatic Cellular Manufacturingcorporation has just patented a new process for the massproduction of identical parts. Her approach uses atwo-dimensional lattice of two-state cells, each of which iseither “empty” or “filled.” The exact details are, of course,proprietary.</p><p>Initially, a set of cells in the lattice is filled with acopy of the part that is to be reproduced. In a sequence ofdiscrete steps, each cell in the lattice simultaneously updatesits state by examining its own state and those of its eightsurrounding neighbors. If an odd number of these nine cells arefilled, the cell’s state in the next time step will be filled,otherwise it will be empty. Figure&nbsp;1 shows several stepsin the replication process for a simple pattern consisting ofthree filled cells.</p><div id=\"replicate fig 1\" class=\"figure\"><p><img src=\"/problems/replicate/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{fig1}\" style=\"width:100.00%\"></p><div class=\"caption\"><b>Figure 1</b>: The replication process.</div></div><p>However, a bug has crept into the process. After each updatestep, one cell in the lattice might spontaneously flip itsstate. For instance, Figure&nbsp;2 shows what might happen if acell flipped its state after the first time step and anotherflipped its state after the third time step.</p><div id=\"replicate fig 2\" class=\"figure\"><p><img src=\"/problems/replicate/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{fig2}\" style=\"width:100.00%\"></p><div class=\"caption\"><b>Figure 2</b>: Errors in the replication process. Thisfigure corresponds to Sample Input 1.</div></div><p>Unfortunately, the original patterns were lost, and only the(possibly corrupted) results of the replication remain. Can youwrite a program to determine a smallest possible nonemptyinitial pattern that could have resulted in a given finalpattern?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 300$</span>) and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le h \\le 300$</span>), where <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> are the width and height of thebounding box of the final pattern. Following that are<span class=\"tex2jax_process\">$h$</span> lines, each containing<span class=\"tex2jax_process\">$w$</span> characters, giving thefinal pattern. Each character is either ‘<tt class=\"ttfamily\">.</tt>’&nbsp; (representing an empty cell) or‘<tt class=\"ttfamily\">#</tt>’ (representing a filled cell).There is at least one filled cell in the first row, in the lastrow, in the first column, and in the last column.</p><h2>Output</h2><p>Display a minimum-size nonempty pattern that could haveresulted in the given pattern, assuming that at each stage ofthe replication process at most one cell spontaneously changedstate. The size of a pattern is the area of its bounding box.If there is more than one possible minimum-size nonemptystarting pattern, any one will be accepted. Use the character‘<tt class=\"ttfamily\">.</tt>’&nbsp;for empty cells and‘<tt class=\"ttfamily\">#</tt>’ for filled cells. Use the minimumnumber of rows and columns needed to display the pattern.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le w \\le 300$</span>) and <span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1\\le h \\le 300$</span>), where <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$h$</span> are the width and height of thebounding box of the final pattern. Following that are<span class=\"tex2jax_process\">$h$</span> lines, each containing<span class=\"tex2jax_process\">$w$</span> characters, giving thefinal pattern. Each character is either ‘<tt class=\"ttfamily\">.</tt>’&nbsp; (representing an empty cell) or‘<tt class=\"ttfamily\">#</tt>’ (representing a filled cell).There is at least one filled cell in the first row, in the lastrow, in the first column, and in the last column.</p>",
+    "text": "The first line of input contains two integers w ($1 \\le w \\le 300) and h (1 \\le h \\le 300), where w and h$ are the width and height of the bounding box of the final pattern. Following that are h lines, each containing w characters, giving the final pattern. Each character is either ‘.’ (representing an empty cell) or ‘#’ (representing a filled cell). There is at least one filled cell in the first row, in the last row, in the first column, and in the last column."
+  },
+  "OutputSection": {
+    "html": "<p>Display a minimum-size nonempty pattern that could haveresulted in the given pattern, assuming that at each stage ofthe replication process at most one cell spontaneously changedstate. The size of a pattern is the area of its bounding box.If there is more than one possible minimum-size nonemptystarting pattern, any one will be accepted. Use the character‘<tt class=\"ttfamily\">.</tt>’&nbsp;for empty cells and‘<tt class=\"ttfamily\">#</tt>’ for filled cells. Use the minimumnumber of rows and columns needed to display the pattern.</p>",
+    "text": "Display a minimum-size nonempty pattern that could have resulted in the given pattern, assuming that at each stage of the replication process at most one cell spontaneously changed state. The size of a pattern is the area of its bounding box. If there is more than one possible minimum-size nonempty starting pattern, any one will be accepted. Use the character ‘.’ for empty cells and ‘#’ for filled cells. Use the minimum number of rows and columns needed to display the pattern."
+  },
+  "SampleIO": [
+    {
+      "input": "10 10\n.#...#...#\n##..##..##\n##.#.##...\n##.#.##...\n.#...#####\n...##..#.#\n......###.\n##.#.##...\n#..#..#..#\n##..##..##",
+      "output": ".#\n##"
+    },
+    {
+      "input": "8 8\n##..#.##\n#.####.#\n.#.#.#..\n.##.#.##\n.#.#.#..\n.##.#.##\n#..#.###\n##.#.##.",
+      "output": "####\n#..#\n#.##\n###."
+    },
+    {
+      "input": "5 4\n#....\n..###\n..###\n..###",
+      "output": "#"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2017",
+    "fastest": "0.03",
+    "shortest": "1345",
+    "fullSolves": "109",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "125"
+    ]
+  }
+}

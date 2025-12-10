@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/watchyourstep",
+  "ProblemTitle": "Watch Where You Step",
+  "ProblemSlug": "watchyourstep",
+  "ProblemDescription": "You are an employee at the local zoo and have recently been promoted from excretory extraction to overseeing the layout of all the sidewalks throughout the property. Currently all the sidewalks are 1-way, and the zoo is set up in various zones. Each zone is made up of a set of attractions (elephant enclosure, lizard house, etc.), and within any one zone you can get from any attraction to any other attraction in the zone using one or more sidewalks. Once you take a sidewalk from one zone to another you can never return to the zone you left. However, it is possible to walk to every zone in a single visit to the zoo. The original designers thought this arrangement was very important to help control the flow of visitors to the zoo. The members of the board of directors have come to you with a problem. They agree with the original designers in the use of zones, but they feel that more one-way sidewalks could be included to make the zoo a little more patron-friendly. They would like you to figure out the maximum number of sidewalks that could be added so as not to introduce a path between any two attractions which didn’t have one between them before. For example, consider the small zoo shown in Figure 1, with 7 attractions labeled 1 (the “Camel Castle”) through 7 (the “Hippo Hippodrome”). Currently attractions 1, 2, 3 and 4 form one zone and 5, 6 and 7 form another. You can add sidewalks from 1, 2, 3 or 4 to either 5, 6 or 7, but adding a sidewalk from (say) 7 to 1 would allow patrons to get from 7 to 1, which was impossible previously. Note that you can also add sidewalks between all attractions within a zone which don’t already exist (for example, from 1 to 3 or from 2 to 4). The total number of possible new sidewalks for this zoo would be 21. Figure 1: Sample zoo. This example corresponds to Sample Input 1. Input Input starts with a line containing an integer n ($1 <= n <= 2\\, 500$), the number of attractions, labeled 1 to n. After this are n lines each containing n integers. If the j^{th} integer on the i^{th} of these lines is a 1 it indicates that there is a one-way sidewalk from attraction i to attraction j; otherwise this integer will be a 0 indicating no such sidewalk is present. There is never a sidewalk from an attraction to itself. Output Display the maximum number of new one-way sidewalks that could be added to the zoo.",
+  "ProblemDescriptionHtml": "<p>You are an employee at the local zoo and have recently beenpromoted from excretory extraction to overseeing the layout ofall the sidewalks throughout the property. Currently all thesidewalks are <span class=\"tex2jax_process\">$1$</span>-way, andthe zoo is set up in various <em>zones</em>. Each zone is madeup of a set of <em>attractions</em> (elephant enclosure, lizardhouse, etc.), and within any one zone you can get from anyattraction to any other attraction in the zone using one ormore sidewalks. Once you take a sidewalk from one zone toanother you can never return to the zone you left. However, itis possible to walk to every zone in a single visit to the zoo.The original designers thought this arrangement was veryimportant to help control the flow of visitors to the zoo.</p><p>The members of the board of directors have come to you witha problem. They agree with the original designers in the use ofzones, but they feel that more one-way sidewalks could beincluded to make the zoo a little more patron-friendly. Theywould like you to figure out the maximum number of sidewalksthat could be added so as not to introduce a path between anytwo attractions which didn’t have one between them before.</p><p>For example, consider the small zoo shown in Figure 1, with<span class=\"tex2jax_process\">$7$</span> attractions labeled<span class=\"tex2jax_process\">$1$</span> (the “Camel Castle”)through <span class=\"tex2jax_process\">$7$</span> (the “HippoHippodrome”). Currently attractions <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$4$</span> form one zone and <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$6$</span> and <span class=\"tex2jax_process\">$7$</span> form another. You can addsidewalks from <span class=\"tex2jax_process\">$1$</span>,<span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span> or <span class=\"tex2jax_process\">$4$</span> to either <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$6$</span> or <span class=\"tex2jax_process\">$7$</span>, but adding a sidewalk from (say)<span class=\"tex2jax_process\">$7$</span> to <span class=\"tex2jax_process\">$1$</span> would allow patrons to get from<span class=\"tex2jax_process\">$7$</span> to <span class=\"tex2jax_process\">$1$</span>, which was impossible previously.Note that you can also add sidewalks between all attractionswithin a zone which don’t already exist (for example, from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$3$</span> or from <span class=\"tex2jax_process\">$2$</span> to <span class=\"tex2jax_process\">$4$</span>). The total number of possible newsidewalks for this zoo would be <span class=\"tex2jax_process\">$21$</span>.</p><div id=\"fig:zoo\" class=\"figure\"><center><img src=\"/problems/watchyourstep/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.5\\textwidth ]{finalzoo.png}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample zoo. This example corresponds toSample Input <span class=\"tex2jax_process\">$1$</span>.</div></center></div><h2>Input</h2><p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2\\, 500$</span>), the number of attractions,labeled <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. After this are<span class=\"tex2jax_process\">$n$</span> lines each containing<span class=\"tex2jax_process\">$n$</span> integers. If the<span class=\"tex2jax_process\">$j^{th}$</span> integer on the<span class=\"tex2jax_process\">$i^{th}$</span> of these lines isa <span class=\"tex2jax_process\">$1$</span> it indicates thatthere is a one-way sidewalk from attraction <span class=\"tex2jax_process\">$i$</span> to attraction <span class=\"tex2jax_process\">$j$</span>; otherwise this integer will be a<span class=\"tex2jax_process\">$0$</span> indicating no suchsidewalk is present. There is never a sidewalk from anattraction to itself.</p><h2>Output</h2><p>Display the maximum number of new one-way sidewalks thatcould be added to the zoo.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2\\, 500$</span>), the number of attractions,labeled <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>. After this are<span class=\"tex2jax_process\">$n$</span> lines each containing<span class=\"tex2jax_process\">$n$</span> integers. If the<span class=\"tex2jax_process\">$j^{th}$</span> integer on the<span class=\"tex2jax_process\">$i^{th}$</span> of these lines isa <span class=\"tex2jax_process\">$1$</span> it indicates thatthere is a one-way sidewalk from attraction <span class=\"tex2jax_process\">$i$</span> to attraction <span class=\"tex2jax_process\">$j$</span>; otherwise this integer will be a<span class=\"tex2jax_process\">$0$</span> indicating no suchsidewalk is present. There is never a sidewalk from anattraction to itself.</p>",
+    "text": "Input starts with a line containing an integer n ($1 <= n <= 2\\, 500$), the number of attractions, labeled 1 to n. After this are n lines each containing n integers. If the j^{th} integer on the i^{th} of these lines is a 1 it indicates that there is a one-way sidewalk from attraction i to attraction j; otherwise this integer will be a 0 indicating no such sidewalk is present. There is never a sidewalk from an attraction to itself."
+  },
+  "OutputSection": {
+    "html": "<p>Display the maximum number of new one-way sidewalks thatcould be added to the zoo.</p>",
+    "text": "Display the maximum number of new one-way sidewalks that could be added to the zoo."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n0 1 0 0 0 0 0\n0 0 1 0 1 0 0\n1 0 0 1 0 0 0\n1 0 0 0 0 0 0\n0 0 0 0 0 1 0\n0 0 0 0 0 0 1\n0 0 0 0 1 0 0",
+      "output": "21"
+    },
+    {
+      "input": "5\n0 1 0 0 0\n0 0 1 0 0\n0 0 0 1 0\n0 0 0 0 1\n0 0 0 0 0",
+      "output": "6"
+    },
+    {
+      "input": "2\n0 1\n1 0",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "8 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bob Roos"
+    ],
+    "source": "2018 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.06",
+    "shortest": "634",
+    "fullSolves": "122",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

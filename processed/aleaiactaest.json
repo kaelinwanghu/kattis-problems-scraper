@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/aleaiactaest",
+  "ProblemTitle": "Alea Iacta Est",
+  "ProblemSlug": "aleaiactaest",
+  "ProblemDescription": "You play a game with multiple fair six-sided dice. Each die’s face displays a single symbol. The objective of the game is to roll the dice and create a valid word from the symbols on top of each die. If you cannot form a word, you may reroll the dice for another attempt. Figure 1: Five dice making a valid word corresponding to Sample Input 1. Suppose there are five dice: one of them contains letters A, B, C, D, E, and P (abbreviated as ABCDEP), and the other dice contain letters AEHOXU, AISOLR, ABCDEF, and ABCSCC. The first roll yields the following letters on the tops of respective dice: P, X, R, E, and S. As it is impossible to arrange these letters into a valid word, you decide to keep the P, S, and E, and reroll the other dice, in an attempt to make words like PARSE, PAUSE, PHASE, POISE, PROSE, PULSE, or PURSE. The two dice yield E and A, resulting in the following five letters: P, E, A, E, and S. You still cannot think of a valid word, so you decide to keep four letters and reroll only the last die, which has three sides with letter C. By doing so, there is a 50\\% chance that it will be possible to make a final valid word: PEACE, as shown in Figure 1. When you roll a die, it lands on any one of its faces with equal probability. What is the expected number of rolls needed to make a valid word, assuming you use an optimal strategy? Input The first line of input contains two numbers d and w, where d ($1 <= d <= 6) is the number of dice and w (1 <= w <= 2 * 10^5$) is the number of valid words in the dictionary. The following d lines each have 6 symbols, one for each face of the die. The final w lines contain w distinct valid words in the dictionary. Every word has exactly d symbols. All symbols in the input are either uppercase letters (A–Z) or digits (0–9). Output If it is possible to make a valid word, output the expected number of rolls needed to make a valid word when using an optimal strategy. Otherwise, output impossible. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>You play a game with multiple fair six-sided dice. Eachdie’s face displays a single symbol. The objective of the gameis to roll the dice and create a valid word from the symbols ontop of each die. If you cannot form a word, you may reroll thedice for another attempt.</p><div id=\"alea:dice\" class=\"figure\"><center><img src=\"/problems/aleaiactaest/file/statement/en/img-0001.png\" alt=\"\\includegraphics[height=1.8in]{alea}\" style=\"height:1.8in\"><div class=\"caption\"><b>Figure 1</b>: Five dice making a valid wordcorresponding to Sample Input 1.</div></center></div><p>Suppose there are five dice: one of them contains letters<tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>,<tt class=\"ttfamily\">C</tt>, <tt class=\"ttfamily\">D</tt>,<tt class=\"ttfamily\">E</tt>, and <tt class=\"ttfamily\">P</tt>(abbreviated as <tt class=\"ttfamily\">ABCDEP</tt>), and theother dice contain letters <tt class=\"ttfamily\">AEHOXU</tt>,<tt class=\"ttfamily\">AISOLR</tt>, <tt class=\"ttfamily\">ABCDEF</tt>, and <tt class=\"ttfamily\">ABCSCC</tt>.The first roll yields the following letters on the tops ofrespective dice: <tt class=\"ttfamily\">P</tt>, <tt class=\"ttfamily\">X</tt>, <tt class=\"ttfamily\">R</tt>, <tt class=\"ttfamily\">E</tt>, and <tt class=\"ttfamily\">S</tt>. As it isimpossible to arrange these letters into a valid word, youdecide to keep the <tt class=\"ttfamily\">P</tt>, <tt class=\"ttfamily\">S</tt>, and <tt class=\"ttfamily\">E</tt>, and rerollthe other dice, in an attempt to make words like <tt class=\"ttfamily\">PARSE</tt>, <tt class=\"ttfamily\">PAUSE</tt>,<tt class=\"ttfamily\">PHASE</tt>, <tt class=\"ttfamily\">POISE</tt>, <tt class=\"ttfamily\">PROSE</tt>,<tt class=\"ttfamily\">PULSE</tt>, or <tt class=\"ttfamily\">PURSE</tt>. The two dice yield <tt class=\"ttfamily\">E</tt> and <tt class=\"ttfamily\">A</tt>, resulting inthe following five letters: <tt class=\"ttfamily\">P</tt>,<tt class=\"ttfamily\">E</tt>, <tt class=\"ttfamily\">A</tt>,<tt class=\"ttfamily\">E</tt>, and <tt class=\"ttfamily\">S</tt>.You still cannot think of a valid word, so you decide to keepfour letters and reroll only the last die, which has threesides with letter <tt class=\"ttfamily\">C</tt>. By doing so,there is a <span class=\"tex2jax_process\">$50\\% $</span> chancethat it will be possible to make a final valid word: <tt class=\"ttfamily\">PEACE</tt>, as shown in Figure 1.</p><p>When you roll a die, it lands on any one of its faces withequal probability. What is the expected number of rolls neededto make a valid word, assuming you use an optimal strategy?</p><h2>Input</h2><p>The first line of input contains two numbers <span class=\"tex2jax_process\">$d$</span> and <span class=\"tex2jax_process\">$w$</span>, where <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq d \\leq 6$</span>) is the number of dice and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq w \\leq 2 \\cdot 10^5$</span>) is the number of valid wordsin the dictionary. The following <span class=\"tex2jax_process\">$d$</span> lines each have <span class=\"tex2jax_process\">$6$</span> symbols, one for each face of thedie. The final <span class=\"tex2jax_process\">$w$</span> linescontain <span class=\"tex2jax_process\">$w$</span> distinct validwords in the dictionary. Every word has exactly <span class=\"tex2jax_process\">$d$</span> symbols.</p><p>All symbols in the input are either uppercase letters(<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) ordigits (<tt class=\"ttfamily\">0</tt>–<tt class=\"ttfamily\">9</tt>).</p><h2>Output</h2><p>If it is possible to make a valid word, output the expectednumber of rolls needed to make a valid word when using anoptimal strategy. Otherwise, output <tt class=\"ttfamily\">impossible</tt>. Your answer should have an absoluteor relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two numbers <span class=\"tex2jax_process\">$d$</span> and <span class=\"tex2jax_process\">$w$</span>, where <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq d \\leq 6$</span>) is the number of dice and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq w \\leq 2 \\cdot 10^5$</span>) is the number of valid wordsin the dictionary. The following <span class=\"tex2jax_process\">$d$</span> lines each have <span class=\"tex2jax_process\">$6$</span> symbols, one for each face of thedie. The final <span class=\"tex2jax_process\">$w$</span> linescontain <span class=\"tex2jax_process\">$w$</span> distinct validwords in the dictionary. Every word has exactly <span class=\"tex2jax_process\">$d$</span> symbols.</p><p>All symbols in the input are either uppercase letters(<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) ordigits (<tt class=\"ttfamily\">0</tt>–<tt class=\"ttfamily\">9</tt>).</p>",
+    "text": "The first line of input contains two numbers d and w, where d ($1 <= d <= 6) is the number of dice and w (1 <= w <= 2 * 10^5$) is the number of valid words in the dictionary. The following d lines each have 6 symbols, one for each face of the die. The final w lines contain w distinct valid words in the dictionary. Every word has exactly d symbols. All symbols in the input are either uppercase letters (A–Z) or digits (0–9)."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to make a valid word, output the expectednumber of rolls needed to make a valid word when using anoptimal strategy. Otherwise, output <tt class=\"ttfamily\">impossible</tt>. Your answer should have an absoluteor relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "If it is possible to make a valid word, output the expected number of rolls needed to make a valid word when using an optimal strategy. Otherwise, output impossible. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "5 8\nABCDEP\nAEHOXU\nAISOLR\nABCDEF\nABCSCC\nPARSE\nPAUSE\nPHASE\nPOISE\nPROSE\nPULSE\nPURSE\nPEACE",
+      "output": "9.677887141"
+    },
+    {
+      "input": "2 1\nAAAAAA\nBBBBBB\nAB",
+      "output": "1.0"
+    },
+    {
+      "input": "3 1\n123456\n123456\n123456\n666",
+      "output": "10.555444555"
+    },
+    {
+      "input": "2 1\nABCDEF\nGHI234\nAB",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnav Sastry",
+      "Martin Kacer"
+    ],
+    "source": "ICPC World Finals 2023",
+    "fastest": "0.32",
+    "shortest": "1858",
+    "fullSolves": "16",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/doublesort",
+  "ProblemTitle": "Double Sort",
+  "ProblemSlug": "doublesort",
+  "ProblemDescription": "Given two integers n and m (n \\le m), you generate a sequence of n integers as follows: First, choose n distinct integers between 1 and m, inclusive. Sort these numbers in non-decreasing order. Take the difference sequence, which transforms a sequence a_1, a_2, a_3, \\ldots into a_1, a_2-a_1, a_3-a_2, \\ldots Sort the difference sequence in non-decreasing order. Take the prefix sums of the sorted difference sequence to get the final sequence. This transforms a sequence b_1, b_2, b_3, \\ldots into b_1, b_2+b_1, b_3+b_2+b_1, \\ldots For example, with $n = 3 and m = 10$: Suppose we initially chose 6, 2, 9. The sequence in order is 2, 6, 9. The difference sequence is 2, 4, 3. The sorted difference sequence is 2, 3, 4. The prefix sums of the sorted difference sequence are 2, 5, 9. Suppose you chose a uniformly random set of distinct integers for step 1. Compute the expected value for each index in the final sequence. Input The single line of input contains two integers n ($1 \\le n \\le 50) and m (n \\le m \\le 10\\, 000), where n$ is the size of the sequence, and all of the initial integers chosen are in the range from 1 to m. Output Output n lines. Each line contains a single real number, which is the expected value at that index of the final sequence. Each answer is accepted with absolute or relative error at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>Given two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n \\le m$</span>), you generate a sequence of<span class=\"tex2jax_process\">$n$</span> integers asfollows:</p><ol class=\"enumerate\"><li><p>First, choose <span class=\"tex2jax_process\">$n$</span>distinct integers between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$m$</span>, inclusive.</p></li><li><p>Sort these numbers in non-decreasing order.</p></li><li><p>Take the difference sequence, which transforms asequence <span class=\"tex2jax_process\">$a_1$</span>,<span class=\"tex2jax_process\">$a_2$</span>, <span class=\"tex2jax_process\">$a_3$</span>, <span class=\"tex2jax_process\">$\\ldots $</span> into <span class=\"tex2jax_process\">$a_1$</span>, <span class=\"tex2jax_process\">$a_2-a_1$</span>, <span class=\"tex2jax_process\">$a_3-a_2$</span>, <span class=\"tex2jax_process\">$\\ldots $</span></p></li><li><p>Sort the difference sequence in non-decreasingorder.</p></li><li><p>Take the prefix sums of the sorted difference sequenceto get the final sequence. This transforms a sequence<span class=\"tex2jax_process\">$b_1$</span>, <span class=\"tex2jax_process\">$b_2$</span>, <span class=\"tex2jax_process\">$b_3$</span>, <span class=\"tex2jax_process\">$\\ldots $</span> into <span class=\"tex2jax_process\">$b_1$</span>, <span class=\"tex2jax_process\">$b_2+b_1$</span>, <span class=\"tex2jax_process\">$b_3+b_2+b_1$</span>, <span class=\"tex2jax_process\">$\\ldots $</span></p></li></ol><p>For example, with <span class=\"tex2jax_process\">$n =3$</span> and <span class=\"tex2jax_process\">$m =10$</span>:</p><ol class=\"enumerate\"><li><p>Suppose we initially chose <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$9$</span>.</p></li><li><p>The sequence in order is <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$6$</span>, <span class=\"tex2jax_process\">$9$</span>.</p></li><li><p>The difference sequence is <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$3$</span>.</p></li><li><p>The sorted difference sequence is <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$4$</span>.</p></li><li><p>The prefix sums of the sorted difference sequence are<span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$9$</span>.</p></li></ol><p>Suppose you chose a uniformly random set of distinctintegers for step <span class=\"tex2jax_process\">$1$</span>.Compute the expected value for each index in the finalsequence.</p><h2>Input</h2><p>The single line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 50$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n\\le m \\le 10\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the size of the sequence, andall of the initial integers chosen are in the range from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$m$</span>.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> lines. Eachline contains a single real number, which is the expected valueat that index of the final sequence. Each answer is acceptedwith absolute or relative error at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 50$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n\\le m \\le 10\\, 000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the size of the sequence, andall of the initial integers chosen are in the range from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$m$</span>.</p>",
+    "text": "The single line of input contains two integers n ($1 \\le n \\le 50) and m (n \\le m \\le 10\\, 000), where n$ is the size of the sequence, and all of the initial integers chosen are in the range from 1 to m."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> lines. Eachline contains a single real number, which is the expected valueat that index of the final sequence. Each answer is acceptedwith absolute or relative error at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output n lines. Each line contains a single real number, which is the expected value at that index of the final sequence. Each answer is accepted with absolute or relative error at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5",
+      "output": "1\n2.3\n4.5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lewin Gan"
+    ],
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "942",
+    "fullSolves": "15",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

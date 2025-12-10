@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/hyperspacejumps",
+  "ProblemTitle": "Hyperspace Jumps",
+  "ProblemSlug": "hyperspacejumps",
+  "ProblemDescription": "The Foundation novel by Issac Asimov (1951) has ships that travel faster than light with hyperspace jumps. In these interrelated stories, there are known paths that can be taken but destinations that can not be reached directly with just one jump. This leads one to the realization that it is not the distance between locations that is important, but the number of jumps. With this in mind, your task is to determine how many different ways there may be to get to a given destination from a set starting point if you were limited to no more than a certain number of jumps. You will be provided with a chart showing pairs of planets that can be reached with a single jump (in either direction). Input On the first line you will be given a non-negative number, d, for the distance you are restricted to, as measured in jumps. The second line will contain a number, n, (d<=n<=500) that indicates how many jumps are listed in the chart that will be provided in the next n lines of input. Jumps will be described by pairs of numbers that will indicate the planets at the ends of the jumps (guaranteed that the two planets will not be the same). Your starting planet will be identified with the number 0 and your destination will be the endpoint with the maximum value. Each line of the chart will have the format: a b, (0<=a,b<=500). The order of possible jumps in the chart is arbitrary, and the direction is also arbitrary. Output Print a single integer indicating the maximum number of paths you are able to choose from in your trip. None of the paths should include the same planet twice, but should progressively lead toward and end at the destination..",
+  "ProblemDescriptionHtml": "<p>The Foundation novel by Issac Asimov (1951) has ships thattravel faster than light with <em>hyperspace jumps</em>. Inthese interrelated stories, there are known paths that can betaken but destinations that can not be reached directly withjust one jump. This leads one to the realization that it is notthe distance between locations that is important, but thenumber of jumps. With this in mind, your task is to determinehow many different ways there may be to get to a givendestination from a set starting point if you were limited to nomore than a certain number of jumps.</p><p>You will be provided with a chart showing pairs of planetsthat can be reached with a single jump (in eitherdirection).</p><h2>Input</h2><p>On the first line you will be given a non-negative number,<span class=\"tex2jax_process\">$d$</span>, for the distance youare restricted to, as measured in jumps. The second line willcontain a number, <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$(d&lt;=n&lt;=500)$</span> thatindicates how many jumps are listed in the chart that will beprovided in the next <span class=\"tex2jax_process\">$n$</span>lines of input. Jumps will be described by pairs of numbersthat will indicate the planets at the ends of the jumps(guaranteed that the two planets will not be the same). Yourstarting planet will be identified with the number 0 and yourdestination will be the endpoint with the maximum value. Eachline of the chart will have the format: <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$(0&lt;=a,b&lt;=500)$</span>. The order ofpossible jumps in the chart is arbitrary, and the direction isalso arbitrary.</p><h2>Output</h2><p>Print a single integer indicating the maximum number ofpaths you are able to choose from in your trip. None of thepaths should include the same planet twice, but shouldprogressively lead toward and end at the destination..</p>",
+  "InputSection": {
+    "html": "<p>On the first line you will be given a non-negative number,<span class=\"tex2jax_process\">$d$</span>, for the distance youare restricted to, as measured in jumps. The second line willcontain a number, <span class=\"tex2jax_process\">$n$</span>,<span class=\"tex2jax_process\">$(d&lt;=n&lt;=500)$</span> thatindicates how many jumps are listed in the chart that will beprovided in the next <span class=\"tex2jax_process\">$n$</span>lines of input. Jumps will be described by pairs of numbersthat will indicate the planets at the ends of the jumps(guaranteed that the two planets will not be the same). Yourstarting planet will be identified with the number 0 and yourdestination will be the endpoint with the maximum value. Eachline of the chart will have the format: <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$(0&lt;=a,b&lt;=500)$</span>. The order ofpossible jumps in the chart is arbitrary, and the direction isalso arbitrary.</p>",
+    "text": "On the first line you will be given a non-negative number, d, for the distance you are restricted to, as measured in jumps. The second line will contain a number, n, (d<=n<=500) that indicates how many jumps are listed in the chart that will be provided in the next n lines of input. Jumps will be described by pairs of numbers that will indicate the planets at the ends of the jumps (guaranteed that the two planets will not be the same). Your starting planet will be identified with the number 0 and your destination will be the endpoint with the maximum value. Each line of the chart will have the format: a b, (0<=a,b<=500). The order of possible jumps in the chart is arbitrary, and the direction is also arbitrary."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer indicating the maximum number ofpaths you are able to choose from in your trip. None of thepaths should include the same planet twice, but shouldprogressively lead toward and end at the destination..</p>",
+    "text": "Print a single integer indicating the maximum number of paths you are able to choose from in your trip. None of the paths should include the same planet twice, but should progressively lead toward and end at the destination.."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n7\n0 2\n0 15\n2 15\n15 100\n30 15\n30 0\n100 30",
+      "output": "5"
+    },
+    {
+      "input": "4\n7\n0 2\n0 15\n2 15\n15 100\n30 15\n30 0\n100 30",
+      "output": "19"
+    },
+    {
+      "input": "4\n7\n100 30\n30 0\n30 15\n15 100\n2 15\n0 15\n0 2",
+      "output": "19"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Chuck Riedesel",
+      "Jeff Ifland"
+    ],
+    "source": "NCNA HSC 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "318",
+    "fullSolves": "5",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

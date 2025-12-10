@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/sequencediscrepancy",
+  "ProblemTitle": "Sequence Discrepancy",
+  "ProblemSlug": "sequencediscrepancy",
+  "ProblemDescription": "Bob has recently been working on developing some new random number generators. In particular, he wants his random number generators to be able to generate points in the unit square. Unfortunately, Bob is having some trouble measuring how good his different generators are, so he’s asked for your help to implement one such measure. One test often used to measure the randomness of a generator is by measuring its discrepancy. In particular, given a sequence of points $P=\\{ (x_1, y_1), (x_2, y_2), \\dots , (x_n, y_n)\\} $ in the unit square, the discrepancy of the sequence with respect to a rectangle R=[0, v_1]* [0, v_2] is the absolute difference between the area of the rectangle R and the proportion of the points (x_i, y_i) that are in R. Mathematically, we can write this as\\[ D(P, R)=\\left|\\frac{\\sharp \\{ (x_i, y_i)\\in R\\} }{n} - A(R) \\right| \\] where A(R) is the area of the rectangle R and $\\sharp \\{ (x_i, y_i)\\in R\\} is the number of points in R$. Finally, given a set of rectangles whose lower left corner is (0, 0), the discrepancy of the sequence P with respect to the set of rectangles is the maximum discrepancy of any rectangle in the set. Your task is to compute this discrepancy for a sequence of points and set of rectangles that Bob gives you. Input The input consists of a single test case. The first line contains two integers n and m (1<= n<= 1\\, 000, 1<= m<= 1\\, 000) separated by a space, where n is the number of points in the sequence and m is the number of rectangles. This is followed by n lines, each containing two real numbers x and y (0<= x, y<= 1) representing a point in the sequence. Finally, the input will end with m lines each containing two real numbers x and y (0<= x, y<= 1) representing the upper right corner $(x, y)$ of a rectangle whose lower left corner is at the origin (0, 0). Output Output the discrepancy of the sequence with respect to the set of rectangles. Your answer will be considered correct if it is within 10^{-6} of the correct answer.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/sequencediscrepancy/file/statement/en/img-0001.png\" alt=\"/problems/sequencediscrepancy/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>Bob has recently been working on developing some new randomnumber generators. In particular, he wants his random numbergenerators to be able to generate points in the unit square.Unfortunately, Bob is having some trouble measuring how goodhis different generators are, so he’s asked for your help toimplement one such measure.</p><p>One test often used to measure the randomness of a generatoris by measuring its <i class=\"itshape\">discrepancy</i>. Inparticular, given a sequence of points <span class=\"tex2jax_process\">$P=\\{ (x_1, y_1), (x_2, y_2), \\dots , (x_n,y_n)\\} $</span> in the unit square, the discrepancy of thesequence with respect to a rectangle <span class=\"tex2jax_process\">$R=[0, v_1]\\times [0, v_2]$</span> is theabsolute difference between the area of the rectangle<span class=\"tex2jax_process\">$R$</span> and the proportion ofthe points <span class=\"tex2jax_process\">$(x_i, y_i)$</span>that are in <span class=\"tex2jax_process\">$R$</span>.Mathematically, we can write this as</p><span class=\"tex2jax_process\">\\[ D(P, R)=\\left|\\frac{\\sharp \\{ (x_i,y_i)\\in R\\} }{n} - A(R) \\right| \\]</span><p>where <span class=\"tex2jax_process\">$A(R)$</span> is thearea of the rectangle <span class=\"tex2jax_process\">$R$</span>and <span class=\"tex2jax_process\">$\\sharp \\{ (x_i, y_i)\\in R\\}$</span> is the number of points in <span class=\"tex2jax_process\">$R$</span>.</p><p>Finally, given a set of rectangles whose lower left corneris <span class=\"tex2jax_process\">$(0, 0)$</span>, thediscrepancy of the sequence <span class=\"tex2jax_process\">$P$</span> with respect to the set ofrectangles is the maximum discrepancy of any rectangle in theset.</p><p>Your task is to compute this discrepancy for a sequence ofpoints and set of rectangles that Bob gives you.</p><h2>Input</h2><p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq m\\leq 1\\, 000$</span>) separated by aspace, where <span class=\"tex2jax_process\">$n$</span> is thenumber of points in the sequence and <span class=\"tex2jax_process\">$m$</span> is the number of rectangles.</p><p>This is followed by <span class=\"tex2jax_process\">$n$</span>lines, each containing two real numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x, y\\leq 1$</span>) representing apoint in the sequence.</p><p>Finally, the input will end with <span class=\"tex2jax_process\">$m$</span> lines each containing two realnumbers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x, y\\leq 1$</span>) representing theupper right corner <span class=\"tex2jax_process\">$(x,y)$</span> of a rectangle whose lower left corner is at theorigin <span class=\"tex2jax_process\">$(0, 0)$</span>.</p><h2>Output</h2><p>Output the discrepancy of the sequence with respect to theset of rectangles. Your answer will be considered correct if itis within <span class=\"tex2jax_process\">$10^{-6}$</span> of thecorrect answer.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 1\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq m\\leq 1\\, 000$</span>) separated by aspace, where <span class=\"tex2jax_process\">$n$</span> is thenumber of points in the sequence and <span class=\"tex2jax_process\">$m$</span> is the number of rectangles.</p><p>This is followed by <span class=\"tex2jax_process\">$n$</span>lines, each containing two real numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x, y\\leq 1$</span>) representing apoint in the sequence.</p><p>Finally, the input will end with <span class=\"tex2jax_process\">$m$</span> lines each containing two realnumbers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0\\leq x, y\\leq 1$</span>) representing theupper right corner <span class=\"tex2jax_process\">$(x,y)$</span> of a rectangle whose lower left corner is at theorigin <span class=\"tex2jax_process\">$(0, 0)$</span>.</p>",
+    "text": "The input consists of a single test case. The first line contains two integers n and m (1<= n<= 1\\, 000, 1<= m<= 1\\, 000) separated by a space, where n is the number of points in the sequence and m is the number of rectangles. This is followed by n lines, each containing two real numbers x and y (0<= x, y<= 1) representing a point in the sequence. Finally, the input will end with m lines each containing two real numbers x and y (0<= x, y<= 1) representing the upper right corner $(x, y)$ of a rectangle whose lower left corner is at the origin (0, 0)."
+  },
+  "OutputSection": {
+    "html": "<p>Output the discrepancy of the sequence with respect to theset of rectangles. Your answer will be considered correct if itis within <span class=\"tex2jax_process\">$10^{-6}$</span> of thecorrect answer.</p>",
+    "text": "Output the discrepancy of the sequence with respect to the set of rectangles. Your answer will be considered correct if it is within 10^{-6} of the correct answer."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n0.5 0.5\n0.8 0.8\n0.4 0.4\n1.0 1.0",
+      "output": "0.16"
+    },
+    {
+      "input": "4 4\n0.25 0.25\n0.7 0.25\n0.4 0.9\n0.9 0.7\n0.3 0.3\n0.5 1\n1 0.5\n0.9 0.9",
+      "output": "0.19"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Calvin Godfrey"
+    ],
+    "source": "2021 Virginia Tech High School Programming Contest (Practice)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "620",
+    "fullSolves": "2",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

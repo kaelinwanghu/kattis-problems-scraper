@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/runningroutes",
+  "ProblemTitle": "Running Routes",
+  "ProblemSlug": "runningroutes",
+  "ProblemDescription": "The administrators at Polygonal School want to increase enrollment, but they are unsure if their gym can support having more students. Unlike a normal, boring, rectangular gym, the gym floor at Polygonal is a regular n-sided polygon! They affectionately refer to the polygon as P. The coach has drawn several running paths on the floor of the gym. Each running path is a straight line segment connecting two distinct vertices of P. During gym class, the coach assigns each student a different running path, and the student then runs back and forth along their assigned path throughout the class period. The coach does not want students to collide, so each student’s path must not intersect any other student’s path. Two paths intersect if they share a common point (including an endpoint). Given a description of the running paths in P, compute the maximum number of students that can run in gym class simultaneously. Figure 1: Illustrations of the two sample inputs, with possible solutions highlighted in thick red lines. Solid black lines represent running paths that are not assigned to a student, and dashed black lines are used to show the boundary of P in places where no running path exists. Input The first line contains an integer n ($3 \\le n \\le 500), the number of vertices in P$. (The vertices are numbered in increasing order around P.) Then follows n lines of n integers each, representing a n * n symmetric binary matrix which we’ll call M. The j^{\\text {th}} integer on the i^{\\text {th}} line M_{ij} is 1 if a running path exists between vertices i and j of the polygon, and 0 otherwise. It is guaranteed that for all $1 \\le i,j \\le n, M_{ij} = M_{ji} and M_{ii}=0$. Output Print the maximum number of students that can be assigned to run simultaneously on the running paths, given the above constraints.",
+  "ProblemDescriptionHtml": "<p>The administrators at Polygonal School want to increaseenrollment, but they are unsure if their gym can support havingmore students. Unlike a normal, boring, rectangular gym, thegym floor at Polygonal is a regular <span class=\"tex2jax_process\">$n$</span>-sided polygon! They affectionatelyrefer to the polygon as <span class=\"tex2jax_process\">$P$</span>.</p><p>The coach has drawn several running paths on the floor ofthe gym. Each running path is a straight line segmentconnecting two distinct vertices of <span class=\"tex2jax_process\">$P$</span>. During gym class, the coachassigns each student a different running path, and the studentthen runs back and forth along their assigned path throughoutthe class period. The coach does not want students to collide,so each student’s path must not intersect any other student’spath. Two paths intersect if they share a common point(including an endpoint).</p><p>Given a description of the running paths in <span class=\"tex2jax_process\">$P$</span>, compute the maximum number ofstudents that can run in gym class simultaneously.</p><div id=\"img:runningroutes\" class=\"figure\"><center><img src=\"/problems/runningroutes/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{samples}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustrations of the two sample inputs,with possible solutions highlighted in thick red lines.Solid black lines represent running paths that are notassigned to a student, and dashed black lines are used toshow the boundary of <span class=\"tex2jax_process\">$P$</span> in places where no runningpath exists.</div></center></div><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 500$</span>), the number of vertices in <span class=\"tex2jax_process\">$P$</span>. (The vertices are numbered inincreasing order around <span class=\"tex2jax_process\">$P$</span>.) Then follows <span class=\"tex2jax_process\">$n$</span> lines of <span class=\"tex2jax_process\">$n$</span> integers each, representing a<span class=\"tex2jax_process\">$n \\times n$</span> symmetricbinary matrix which we’ll call <span class=\"tex2jax_process\">$M$</span>. The <span class=\"tex2jax_process\">$j^{\\text {th}}$</span> integer on the<span class=\"tex2jax_process\">$i^{\\text {th}}$</span> line<span class=\"tex2jax_process\">$M_{ij}$</span> is <span class=\"tex2jax_process\">$1$</span> if a running path exists betweenvertices <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span> of the polygon, and<span class=\"tex2jax_process\">$0$</span> otherwise. It isguaranteed that for all <span class=\"tex2jax_process\">$1 \\lei,j \\le n$</span>, <span class=\"tex2jax_process\">$M_{ij} =M_{ji}$</span> and <span class=\"tex2jax_process\">$M_{ii}=0$</span>.</p><h2>Output</h2><p>Print the maximum number of students that can be assigned torun simultaneously on the running paths, given the aboveconstraints.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\le n \\le 500$</span>), the number of vertices in <span class=\"tex2jax_process\">$P$</span>. (The vertices are numbered inincreasing order around <span class=\"tex2jax_process\">$P$</span>.) Then follows <span class=\"tex2jax_process\">$n$</span> lines of <span class=\"tex2jax_process\">$n$</span> integers each, representing a<span class=\"tex2jax_process\">$n \\times n$</span> symmetricbinary matrix which we’ll call <span class=\"tex2jax_process\">$M$</span>. The <span class=\"tex2jax_process\">$j^{\\text {th}}$</span> integer on the<span class=\"tex2jax_process\">$i^{\\text {th}}$</span> line<span class=\"tex2jax_process\">$M_{ij}$</span> is <span class=\"tex2jax_process\">$1$</span> if a running path exists betweenvertices <span class=\"tex2jax_process\">$i$</span> and<span class=\"tex2jax_process\">$j$</span> of the polygon, and<span class=\"tex2jax_process\">$0$</span> otherwise. It isguaranteed that for all <span class=\"tex2jax_process\">$1 \\lei,j \\le n$</span>, <span class=\"tex2jax_process\">$M_{ij} =M_{ji}$</span> and <span class=\"tex2jax_process\">$M_{ii}=0$</span>.</p>",
+    "text": "The first line contains an integer n ($3 \\le n \\le 500), the number of vertices in P$. (The vertices are numbered in increasing order around P.) Then follows n lines of n integers each, representing a n * n symmetric binary matrix which we’ll call M. The j^{\\text {th}} integer on the i^{\\text {th}} line M_{ij} is 1 if a running path exists between vertices i and j of the polygon, and 0 otherwise. It is guaranteed that for all $1 \\le i,j \\le n, M_{ij} = M_{ji} and M_{ii}=0$."
+  },
+  "OutputSection": {
+    "html": "<p>Print the maximum number of students that can be assigned torun simultaneously on the running paths, given the aboveconstraints.</p>",
+    "text": "Print the maximum number of students that can be assigned to run simultaneously on the running paths, given the above constraints."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n0 1 1\n1 0 1\n1 1 0",
+      "output": "1"
+    },
+    {
+      "input": "6\n0 0 0 1 0 0\n0 0 0 0 1 1\n0 0 0 0 1 1\n1 0 0 0 0 0\n0 1 1 0 0 0\n0 1 1 0 0 0",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "12 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nathan Mytelka"
+    ],
+    "source": "2019 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "220",
+    "fullSolves": "278",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

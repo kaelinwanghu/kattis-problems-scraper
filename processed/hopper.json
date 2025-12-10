@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/hopper",
+  "ProblemTitle": "Hopper",
+  "ProblemSlug": "hopper",
+  "ProblemDescription": "A hopper is a virtual creature that visits Java programs and explores their arrays. Scientists observed a hopper and came to the following conclusions: a hopper only visits arrays with integer entries, a hopper always explores a sequence of array elements using the following rules: a hopper cannot jump too far, that is, the next element is always at most D indices away (how far a hopper can jump depends on the length of its legs), a hopper doesn’t like big changes in values—the next element differs from the current element by at most M, more precisely the absolute value of the difference is at most M (how big a change in values a hopper can handle depends on the length of its arms), and a hopper never visits the same element twice. a hopper will explore the array with the longest exploration sequence. The scientists now need to prepare arrays for further study of hoppers and they need your help. They want a program that given an array and values D and M computes the length of the longest exploration sequence in the array. Input The first line contains three numbers n, D, M, where n is the length of the array (as described above, D is the maximum length of a jump the hopper can make, and M is the maximum difference in values a hopper can handle). The next line contains n integers—the entries of the array. We have $1 <= D <= 7, 1 <= M <= 10\\, 000, 1 <= n <= 1\\, 000$ and the integers in the array are between -1\\, 000\\, 000 and 1\\, 000\\, 000. Output The output contains one line—the length of the longest exploration sequence. The hopper can start and end at any location and the length is computed as the number of visited locations.",
+  "ProblemDescriptionHtml": "<p>A hopper is a virtual creature that visits Java programs andexplores their arrays. Scientists observed a hopper and came tothe following conclusions:</p><ul class=\"itemize\"><li><p>a hopper only visits arrays with integer entries,</p></li><li><p>a hopper always explores a sequence of array elementsusing the following rules:</p><ul class=\"itemize\"><li><p>a hopper cannot jump too far, that is, the nextelement is always at most <span class=\"tex2jax_process\">$D$</span> indices away (how far ahopper can jump depends on the length of its legs),</p></li><li><p>a hopper doesn’t like big changes in values—the nextelement differs from the current element by at most<span class=\"tex2jax_process\">$M$</span>, moreprecisely the absolute value of the difference is atmost <span class=\"tex2jax_process\">$M$</span> (how biga change in values a hopper can handle depends on thelength of its arms), and</p></li><li><p>a hopper never visits the same element twice.</p></li></ul></li><li><p>a hopper will explore the array with the longestexploration sequence.</p></li></ul><p>The scientists now need to prepare arrays for further studyof hoppers and they need your help. They want a program thatgiven an array and values <span class=\"tex2jax_process\">$D$</span> and <span class=\"tex2jax_process\">$M$</span> computes the length of the longestexploration sequence in the array.</p><h2>Input</h2><p>The first line contains three numbers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$D$</span>, <span class=\"tex2jax_process\">$M$</span>, where <span class=\"tex2jax_process\">$n$</span> is the length of the array (asdescribed above, <span class=\"tex2jax_process\">$D$</span> isthe maximum length of a jump the hopper can make, and<span class=\"tex2jax_process\">$M$</span> is the maximumdifference in values a hopper can handle). The next linecontains <span class=\"tex2jax_process\">$n$</span> integers—theentries of the array. We have <span class=\"tex2jax_process\">$1\\leq D \\leq 7$</span>, <span class=\"tex2jax_process\">$1 \\leq M\\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq n\\leq 1\\, 000$</span> and the integers in the array are between<span class=\"tex2jax_process\">$-1\\, 000\\, 000$</span> and<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>.</p><h2>Output</h2><p>The output contains one line—the length of the longestexploration sequence. The hopper can start and end at anylocation and the length is computed as the number of visitedlocations.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three numbers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$D$</span>, <span class=\"tex2jax_process\">$M$</span>, where <span class=\"tex2jax_process\">$n$</span> is the length of the array (asdescribed above, <span class=\"tex2jax_process\">$D$</span> isthe maximum length of a jump the hopper can make, and<span class=\"tex2jax_process\">$M$</span> is the maximumdifference in values a hopper can handle). The next linecontains <span class=\"tex2jax_process\">$n$</span> integers—theentries of the array. We have <span class=\"tex2jax_process\">$1\\leq D \\leq 7$</span>, <span class=\"tex2jax_process\">$1 \\leq M\\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq n\\leq 1\\, 000$</span> and the integers in the array are between<span class=\"tex2jax_process\">$-1\\, 000\\, 000$</span> and<span class=\"tex2jax_process\">$1\\, 000\\, 000$</span>.</p>",
+    "text": "The first line contains three numbers n, D, M, where n is the length of the array (as described above, D is the maximum length of a jump the hopper can make, and M is the maximum difference in values a hopper can handle). The next line contains n integers—the entries of the array. We have $1 <= D <= 7, 1 <= M <= 10\\, 000, 1 <= n <= 1\\, 000$ and the integers in the array are between -1\\, 000\\, 000 and 1\\, 000\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>The output contains one line—the length of the longestexploration sequence. The hopper can start and end at anylocation and the length is computed as the number of visitedlocations.</p>",
+    "text": "The output contains one line—the length of the longest exploration sequence. The hopper can start and end at any location and the length is computed as the number of visited locations."
+  },
+  "SampleIO": [
+    {
+      "input": "8 3 1\n1 7 8 2 6 4 3 5",
+      "output": "8"
+    },
+    {
+      "input": "8 2 1\n1 7 8 2 6 4 3 5",
+      "output": "3"
+    },
+    {
+      "input": "8 1 1\n1 7 8 2 6 4 3 5",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "14 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.5",
+    "difficultyLabel": "Hard",
+    "source": "Northeast North America Regional 2014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "1645",
+    "fullSolves": "25",
+    "ratio": "5%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "524"
+    ]
+  }
+}

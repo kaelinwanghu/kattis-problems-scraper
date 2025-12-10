@@ -1,0 +1,61 @@
+{
+  "URL": "https://open.kattis.com/problems/walkingonsunshine",
+  "ProblemTitle": "Walking on Sunshine",
+  "ProblemSlug": "walkingonsunshine",
+  "ProblemDescription": "I’m walking on sunshine, and it don’t feel good – my eyes hurt! Baku has plenty of sunshine. If you walk away from the sun, or at least perpendicular to its rays, it does not shine in your eyes. For this problem assume that the sun shines from the south. Walking west or east or in any direction between west and east with a northward component avoids looking into the sun. Your eyes will hurt if you walk in any direction with a southward component. Baku also has many rectangular areas of shade, and staying in these protects your eyes regardless of which direction you walk in. For example, Figure 1 shows two shaded areas. Find the minimum distance you need to walk with the sun shining in your eyes to get from the contest location to the awards ceremony location. Figure 1: Sample Input 1 and a path that minimizes the sun shining in your eyes. Input The first line of input contains five integers n, x_c, y_c, x_a, and y_a, where n ($0 <= n <= 10^5$) is the number of shaded areas, (x_c,y_c) is the location of the contest, and (x_a,y_a) is the location of the awards ceremony ($-10^6 <= x_c, y_c, x_a, y_a <= 10^6$). The sun shines in the direction (0,1) from south towards north. You look into the sun if you walk in direction (x,y) for any y < 0 and any x. The next n lines describe the shaded areas, which are axis-aligned rectangles. Each of these lines contains four integers x_1, y_1, x_2, and y_2 (-10^6 <= x_1 < x_2 <= 10^6; $-10^6 <= y_1 < y_2 <= 10^6$). The southwest corner of the rectangle is (x_1,y_1) and its northeast corner is (x_2,y_2). The rectangles describing the shaded areas do not touch or intersect. Output Output the minimum distance you have to walk with the sun shining in your eyes. Your answer must have an absolute or relative error of at most 10^{-7}.",
+  "ProblemDescriptionHtml": "<p>I’m walking on sunshine, and it don’t feel good – my eyeshurt!</p><p>Baku has plenty of sunshine. If you walk away from the sun,or at least perpendicular to its rays, it does not shine inyour eyes. For this problem assume that the sun shines from thesouth. Walking west or east or in any direction between westand east with a northward component avoids looking into thesun. Your eyes will hurt if you walk in any direction with asouthward component.</p><p>Baku also has many rectangular areas of shade, and stayingin these protects your eyes regardless of which direction youwalk in. For example, Figure&nbsp;1 shows two shaded areas.</p><p>Find the minimum distance you need to walk with the sunshining in your eyes to get from the contest location to theawards ceremony location.</p><div id=\"fig:walking:sample1\" class=\"figure\"><center><img src=\"/problems/walkingonsunshine/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.61]{sample1.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Sample Input 1 and a path that minimizesthe sun shining in your eyes.</div></center></div><h2>Input</h2><p>The first line of input contains five integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x_c$</span>, <span class=\"tex2jax_process\">$y_c$</span>, <span class=\"tex2jax_process\">$x_a$</span>, and <span class=\"tex2jax_process\">$y_a$</span>, where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\leq n \\leq 10^5$</span>) is the number of shaded areas,<span class=\"tex2jax_process\">$(x_c,y_c)$</span> is thelocation of the contest, and <span class=\"tex2jax_process\">$(x_a,y_a)$</span> is the location of theawards ceremony (<span class=\"tex2jax_process\">$-10^6 \\leq x_c,y_c, x_a, y_a \\leq 10^6$</span>). The sun shines in thedirection <span class=\"tex2jax_process\">$(0,1)$</span> fromsouth towards north. You look into the sun if you walk indirection <span class=\"tex2jax_process\">$(x,y)$</span> for any<span class=\"tex2jax_process\">$y &lt; 0$</span> and any<span class=\"tex2jax_process\">$x$</span>.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesdescribe the shaded areas, which are axis-aligned rectangles.Each of these lines contains four integers <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, and <span class=\"tex2jax_process\">$y_2$</span> (<span class=\"tex2jax_process\">$-10^6 \\leq x_1 &lt; x_2 \\leq 10^6$</span>;<span class=\"tex2jax_process\">$-10^6 \\leq y_1 &lt; y_2 \\leq10^6$</span>). The southwest corner of the rectangle is<span class=\"tex2jax_process\">$(x_1,y_1)$</span> and itsnortheast corner is <span class=\"tex2jax_process\">$(x_2,y_2)$</span>. The rectangles describingthe shaded areas do not touch or intersect.</p><h2>Output</h2><p>Output the minimum distance you have to walk with the sunshining in your eyes. Your answer must have an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-7}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains five integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x_c$</span>, <span class=\"tex2jax_process\">$y_c$</span>, <span class=\"tex2jax_process\">$x_a$</span>, and <span class=\"tex2jax_process\">$y_a$</span>, where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0\\leq n \\leq 10^5$</span>) is the number of shaded areas,<span class=\"tex2jax_process\">$(x_c,y_c)$</span> is thelocation of the contest, and <span class=\"tex2jax_process\">$(x_a,y_a)$</span> is the location of theawards ceremony (<span class=\"tex2jax_process\">$-10^6 \\leq x_c,y_c, x_a, y_a \\leq 10^6$</span>). The sun shines in thedirection <span class=\"tex2jax_process\">$(0,1)$</span> fromsouth towards north. You look into the sun if you walk indirection <span class=\"tex2jax_process\">$(x,y)$</span> for any<span class=\"tex2jax_process\">$y &lt; 0$</span> and any<span class=\"tex2jax_process\">$x$</span>.</p><p>The next <span class=\"tex2jax_process\">$n$</span> linesdescribe the shaded areas, which are axis-aligned rectangles.Each of these lines contains four integers <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, and <span class=\"tex2jax_process\">$y_2$</span> (<span class=\"tex2jax_process\">$-10^6 \\leq x_1 &lt; x_2 \\leq 10^6$</span>;<span class=\"tex2jax_process\">$-10^6 \\leq y_1 &lt; y_2 \\leq10^6$</span>). The southwest corner of the rectangle is<span class=\"tex2jax_process\">$(x_1,y_1)$</span> and itsnortheast corner is <span class=\"tex2jax_process\">$(x_2,y_2)$</span>. The rectangles describingthe shaded areas do not touch or intersect.</p>",
+    "text": "The first line of input contains five integers n, x_c, y_c, x_a, and y_a, where n ($0 <= n <= 10^5$) is the number of shaded areas, (x_c,y_c) is the location of the contest, and (x_a,y_a) is the location of the awards ceremony ($-10^6 <= x_c, y_c, x_a, y_a <= 10^6$). The sun shines in the direction (0,1) from south towards north. You look into the sun if you walk in direction (x,y) for any y < 0 and any x. The next n lines describe the shaded areas, which are axis-aligned rectangles. Each of these lines contains four integers x_1, y_1, x_2, and y_2 (-10^6 <= x_1 < x_2 <= 10^6; $-10^6 <= y_1 < y_2 <= 10^6$). The southwest corner of the rectangle is (x_1,y_1) and its northeast corner is (x_2,y_2). The rectangles describing the shaded areas do not touch or intersect."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum distance you have to walk with the sunshining in your eyes. Your answer must have an absolute orrelative error of at most <span class=\"tex2jax_process\">$10^{-7}$</span>.</p>",
+    "text": "Output the minimum distance you have to walk with the sun shining in your eyes. Your answer must have an absolute or relative error of at most 10^{-7}."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1 7 5 1\n3 6 5 9\n2 3 6 5",
+      "output": "3.0"
+    },
+    {
+      "input": "2 0 10 10 0\n2 7 3 8\n4 3 8 5",
+      "output": "7.0"
+    },
+    {
+      "input": "2 11 -1 -1 11\n2 7 3 8\n4 3 8 5",
+      "output": "0.0"
+    },
+    {
+      "input": "3 1 5 9 5\n-5 6 2 9\n4 7 12 8\n1 1 7 3",
+      "output": "0.0"
+    },
+    {
+      "input": "3 1 7 9 3\n2 6 3 8\n4 4 5 6\n6 2 7 4",
+      "output": "0.0"
+    },
+    {
+      "input": "1 0 0 0 0\n-5 -5 5 5",
+      "output": "0.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Jakub Onufry Wojtaszczyk"
+    ],
+    "source": "ICPC World Finals 2025",
+    "fastest": "0.01",
+    "shortest": "239",
+    "fullSolves": "151",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

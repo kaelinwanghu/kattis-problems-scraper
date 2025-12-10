@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/addingwords",
+  "ProblemTitle": "Adding Words",
+  "ProblemSlug": "addingwords",
+  "ProblemDescription": "Psychologists at Wassamatta University believe that humans are able to more easily deal with words than with numbers. So they have devised experiments to find out if this is true. In an interesting twist, one of their experiments deals with using words which represent numbers. Rather than adding numbers, they want to add words. You are a research programmer on the project, and your job is to write a program that demonstrates this ability. Input Input is a sequence of up to 2000 commands, one per line, ending at end of file. Each command is a definition, a calculation, or a clear. All tokens within a command are separated by single spaces. A definition has the format def x y where x is a variable name and y is a an integer in the range [-1\\, 000, 1\\, 000]. No two variables are ever defined to have the same numeric value at the same time. If x had been defined previously, defining it again erases its old definition. Variable names are up to 30 lowercase characters, each character from the range a to z. A calculation command starts with the word calc, and is followed by one to 15 more variable names separated by addition or subtraction operators. The end of a calc command is an equals sign. For example: calc foo + bar - car = The clear command instructs your program to forget all of its definitions. Output Your program should produce no output for definitions, but for calculations it should produce the value of the calculation. If there is not a word for the result, or some word in the calculation has not been defined, then the result of the calculation should be unknown. The word unknown is never used as a variable in the input.",
+  "ProblemDescriptionHtml": "<p>Psychologists at Wassamatta University believe that humansare able to more easily deal with words than with numbers. Sothey have devised experiments to find out if this is true. Inan interesting twist, one of their experiments deals with usingwords which represent numbers. Rather than adding numbers, theywant to add words. You are a research programmer on theproject, and your job is to write a program that demonstratesthis ability.</p><h2>Input</h2><p>Input is a sequence of up to <span class=\"tex2jax_process\">$2000$</span> commands, one per line, endingat end of file. Each command is a definition, a calculation, ora clear. All tokens within a command are separated by singlespaces.</p><p>A definition has the format <tt class=\"tt\">def x y</tt>where <tt class=\"tt\">x</tt> is a variable name and <tt class=\"tt\">y</tt> is a an integer in the range <span class=\"tex2jax_process\">$[-1\\, 000, 1\\, 000]$</span>. No twovariables are ever defined to have the same numeric value atthe same time. If <tt class=\"tt\">x</tt> had been definedpreviously, defining it again erases its old definition.Variable names are up to <span class=\"tex2jax_process\">$30$</span> lowercase characters, eachcharacter from the range a to z.</p><p>A calculation command starts with the word <tt class=\"tt\">calc</tt>, and is followed by one to <span class=\"tex2jax_process\">$15$</span> more variable names separated byaddition or subtraction operators. The end of a <tt class=\"tt\">calc</tt> command is an equals sign. For example:</p><center><tt class=\"tt\">calc foo + bar - car =</tt></center><p>The <tt class=\"tt\">clear</tt> command instructs your programto forget all of its definitions.</p><h2>Output</h2><p>Your program should produce no output for definitions, butfor calculations it should produce the value of thecalculation. If there is not a word for the result, or someword in the calculation has not been defined, then the resultof the calculation should be <tt class=\"tt\">unknown</tt>. Theword <tt class=\"tt\">unknown</tt> is never used as a variable inthe input.</p>",
+  "InputSection": {
+    "html": "<p>Input is a sequence of up to <span class=\"tex2jax_process\">$2000$</span> commands, one per line, endingat end of file. Each command is a definition, a calculation, ora clear. All tokens within a command are separated by singlespaces.</p><p>A definition has the format <tt class=\"tt\">def x y</tt>where <tt class=\"tt\">x</tt> is a variable name and <tt class=\"tt\">y</tt> is a an integer in the range <span class=\"tex2jax_process\">$[-1\\, 000, 1\\, 000]$</span>. No twovariables are ever defined to have the same numeric value atthe same time. If <tt class=\"tt\">x</tt> had been definedpreviously, defining it again erases its old definition.Variable names are up to <span class=\"tex2jax_process\">$30$</span> lowercase characters, eachcharacter from the range a to z.</p><p>A calculation command starts with the word <tt class=\"tt\">calc</tt>, and is followed by one to <span class=\"tex2jax_process\">$15$</span> more variable names separated byaddition or subtraction operators. The end of a <tt class=\"tt\">calc</tt> command is an equals sign. For example:</p><center><tt class=\"tt\">calc foo + bar - car =</tt></center><p>The <tt class=\"tt\">clear</tt> command instructs your programto forget all of its definitions.</p>",
+    "text": "Input is a sequence of up to 2000 commands, one per line, ending at end of file. Each command is a definition, a calculation, or a clear. All tokens within a command are separated by single spaces. A definition has the format def x y where x is a variable name and y is a an integer in the range [-1\\, 000, 1\\, 000]. No two variables are ever defined to have the same numeric value at the same time. If x had been defined previously, defining it again erases its old definition. Variable names are up to 30 lowercase characters, each character from the range a to z. A calculation command starts with the word calc, and is followed by one to 15 more variable names separated by addition or subtraction operators. The end of a calc command is an equals sign. For example: calc foo + bar - car = The clear command instructs your program to forget all of its definitions."
+  },
+  "OutputSection": {
+    "html": "<p>Your program should produce no output for definitions, butfor calculations it should produce the value of thecalculation. If there is not a word for the result, or someword in the calculation has not been defined, then the resultof the calculation should be <tt class=\"tt\">unknown</tt>. Theword <tt class=\"tt\">unknown</tt> is never used as a variable inthe input.</p>",
+    "text": "Your program should produce no output for definitions, but for calculations it should produce the value of the calculation. If there is not a word for the result, or some word in the calculation has not been defined, then the result of the calculation should be unknown. The word unknown is never used as a variable in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "def foo 3\ncalc foo + bar =\ndef bar 7\ndef programming 10\ncalc foo + bar =\ndef is 4\ndef fun 8\ncalc programming - is + fun =\ndef fun 1\ncalc programming - is + fun =\nclear",
+      "output": "foo + bar = unknown\nfoo + bar = programming\nprogramming - is + fun = unknown\nprogramming - is + fun = bar"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "187",
+    "fullSolves": "4658",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

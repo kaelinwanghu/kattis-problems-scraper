@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/linearrecurrence",
+  "ProblemTitle": "Linear Recurrences",
+  "ProblemSlug": "linearrecurrence",
+  "ProblemDescription": "Input The first line of input contains an integer 1 \\le N \\le 40, the degree of the recurrence. The next line of input contains N+1 integers a_0, a_1, \\ldots , a_ N indicating that the linear recurrence is $x_{t} = a_0 + \\sum _{i=1}^ N a_ i x_{t-i}. The next line contains N integers x_0, \\ldots , x_{N-1}$ giving the initial values for the recursion. All the coefficients a_0, \\ldots , a_ N and initial values $x_0, \\ldots , x_{N-1} are integers between -10^9 and 10^9$ (inclusive). The next line contains an integer 1 \\le Q \\le 10, the number of queries. Then follow Q lines of queries. Each query consists of two integers T, M where 0 \\le T \\le 10^{18} gives the index and 1 \\le M \\le 10^{9} is a moduli. Output For each query T, M, output a line containing $x_ T \\bmod M$.",
+  "ProblemDescriptionHtml": "<h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$1 \\le N \\le 40$</span>, the degree of therecurrence. The next line of input contains <span class=\"tex2jax_process\">$N+1$</span> integers <span class=\"tex2jax_process\">$a_0, a_1, \\ldots , a_ N$</span> indicatingthat the linear recurrence is <span class=\"tex2jax_process\">$x_{t} = a_0 + \\sum _{i=1}^ N a_ ix_{t-i}$</span>. The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$x_0, \\ldots , x_{N-1}$</span> giving theinitial values for the recursion. All the coefficients<span class=\"tex2jax_process\">$a_0, \\ldots , a_ N$</span> andinitial values <span class=\"tex2jax_process\">$x_0, \\ldots ,x_{N-1}$</span> are integers between <span class=\"tex2jax_process\">$-10^9$</span> and <span class=\"tex2jax_process\">$10^9$</span> (inclusive).</p><p>The next line contains an integer <span class=\"tex2jax_process\">$1 \\le Q \\le 10$</span>, the number ofqueries. Then follow <span class=\"tex2jax_process\">$Q$</span>lines of queries. Each query consists of two integers<span class=\"tex2jax_process\">$T$</span>, <span class=\"tex2jax_process\">$M$</span> where <span class=\"tex2jax_process\">$0 \\le T \\le 10^{18}$</span> gives the indexand <span class=\"tex2jax_process\">$1 \\le M \\le 10^{9}$</span>is a moduli.</p><h2>Output</h2><p>For each query <span class=\"tex2jax_process\">$T$</span>,<span class=\"tex2jax_process\">$M$</span>, output a linecontaining <span class=\"tex2jax_process\">$x_ T \\bmodM$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$1 \\le N \\le 40$</span>, the degree of therecurrence. The next line of input contains <span class=\"tex2jax_process\">$N+1$</span> integers <span class=\"tex2jax_process\">$a_0, a_1, \\ldots , a_ N$</span> indicatingthat the linear recurrence is <span class=\"tex2jax_process\">$x_{t} = a_0 + \\sum _{i=1}^ N a_ ix_{t-i}$</span>. The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$x_0, \\ldots , x_{N-1}$</span> giving theinitial values for the recursion. All the coefficients<span class=\"tex2jax_process\">$a_0, \\ldots , a_ N$</span> andinitial values <span class=\"tex2jax_process\">$x_0, \\ldots ,x_{N-1}$</span> are integers between <span class=\"tex2jax_process\">$-10^9$</span> and <span class=\"tex2jax_process\">$10^9$</span> (inclusive).</p><p>The next line contains an integer <span class=\"tex2jax_process\">$1 \\le Q \\le 10$</span>, the number ofqueries. Then follow <span class=\"tex2jax_process\">$Q$</span>lines of queries. Each query consists of two integers<span class=\"tex2jax_process\">$T$</span>, <span class=\"tex2jax_process\">$M$</span> where <span class=\"tex2jax_process\">$0 \\le T \\le 10^{18}$</span> gives the indexand <span class=\"tex2jax_process\">$1 \\le M \\le 10^{9}$</span>is a moduli.</p>",
+    "text": "The first line of input contains an integer 1 \\le N \\le 40, the degree of the recurrence. The next line of input contains N+1 integers a_0, a_1, \\ldots , a_ N indicating that the linear recurrence is $x_{t} = a_0 + \\sum _{i=1}^ N a_ i x_{t-i}. The next line contains N integers x_0, \\ldots , x_{N-1}$ giving the initial values for the recursion. All the coefficients a_0, \\ldots , a_ N and initial values $x_0, \\ldots , x_{N-1} are integers between -10^9 and 10^9 (inclusive). The next line contains an integer 1 \\le Q \\le 10$, the number of queries. Then follow Q lines of queries. Each query consists of two integers T, M where 0 \\le T \\le 10^{18} gives the index and 1 \\le M \\le 10^{9} is a moduli."
+  },
+  "OutputSection": {
+    "html": "<p>For each query <span class=\"tex2jax_process\">$T$</span>,<span class=\"tex2jax_process\">$M$</span>, output a linecontaining <span class=\"tex2jax_process\">$x_ T \\bmodM$</span>.</p>",
+    "text": "For each query T, M, output a line containing $x_ T \\bmod M$."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n0 1 1\n0 1\n6\n1 100000\n2 100000\n3 100000\n4 100000\n5 100000\n6 100000",
+      "output": "1\n1\n2\n3\n5\n8"
+    },
+    {
+      "input": "2\n5 7 9\n36713 5637282\n4\n1 10000\n1375 1\n3781 23\n34683447233 1571385",
+      "output": "7282\n0\n16\n299255"
+    },
+    {
+      "input": "3\n1 2 3 4\n0 0 0\n1\n42424242424242 1000000",
+      "output": "552200"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "KTH CSC Popup spring 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.01",
+    "shortest": "476",
+    "fullSolves": "262",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

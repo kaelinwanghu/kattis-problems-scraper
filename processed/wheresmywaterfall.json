@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/wheresmywaterfall",
+  "ProblemTitle": "Where's My Waterfall?",
+  "ProblemSlug": "wheresmywaterfall",
+  "ProblemDescription": "As a level designer for Super Mawio Bros, you have been creating maps for Mawio to play on, each with some combination of blank spaces, bricks, and item boxes for Mawio to navigate on his way to save Princess Pweach. You want to make some of the maps more interesting, so you decide to add some waterfalls to them. These waterfalls naturally cascade around the bricks and item boxes that you have already placed as they flow down from the top of the screen. Currently, the map contains nothing but bricks, item boxes, and blank spaces. Waterfalls will be placed at certain column numbers at the top of the screen. Given this information, output an updated map with the waterfalls displayed. Water flows straight down unless it is obstructed by a brick or item box. When water is obstructed by an obstacle, it will flow to both the right and the left of each obstacle, unless those locations are also obstructed. When water flows to the bottom of the map, it stops flowing at the spot it hits the bottom at. In the current representation of the map, blank spaces are represented by the character ‘O’, bricks by the character ‘#’, and item boxes by the character ‘?’. In the updated representation, water should be represented by the character ‘\\sim ’. There will be no bricks nor item blocks on the top layer of a level. Input The first line containing three space separated integers n, m, and k ($1 <= n,m <= 1\\, 000, 1 <= k <= m). n and m$ represent the number of rows and columns in the map respectively. k represents the number of waterfalls that are to be added. The second line contains k space-separated integers with each integer representing the column position p_ k (0 <= p_ k < m) of a waterfall that needs to be added at the top of the map. The next n lines each contain m characters. These n lines represent the n * m map of the level. Blank spaces are represented by the character ‘O’, bricks by the character ‘#’, and item boxes by the character ‘?’. Output Output n lines with each line containing m characters. These lines should represent a map that is updated to show the paths of the waterfalls, where water is represented by the character ‘$\\sim $’.",
+  "ProblemDescriptionHtml": "<p>As a level designer for Super Mawio Bros, you have beencreating maps for Mawio to play on, each with some combinationof blank spaces, bricks, and item boxes for Mawio to navigateon his way to save Princess Pweach. You want to make some ofthe maps more interesting, so you decide to add some waterfallsto them. These waterfalls naturally cascade around the bricksand item boxes that you have already placed as they flow downfrom the top of the screen.</p><p>Currently, the map contains nothing but bricks, item boxes,and blank spaces. Waterfalls will be placed at certain columnnumbers at the top of the screen. Given this information,output an updated map with the waterfalls displayed. Waterflows straight down unless it is obstructed by a brick or itembox. When water is obstructed by an obstacle, it will flow toboth the right and the left of each obstacle, unless thoselocations are also obstructed. When water flows to the bottomof the map, it stops flowing at the spot it hits the bottomat.</p><p>In the current representation of the map, blank spaces arerepresented by the character ‘O’, bricks by the character ‘#’,and item boxes by the character ‘?’. In the updatedrepresentation, water should be represented by the character‘<span class=\"tex2jax_process\">$\\sim $</span>’. There will beno bricks nor item blocks on the top layer of a level.</p><h2>Input</h2><p>The first line containing three space separated integers<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n,m \\leq 1\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq k \\leq m$</span>). <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> represent the number of rows andcolumns in the map respectively. <span class=\"tex2jax_process\">$k$</span> represents the number ofwaterfalls that are to be added.<br>The second line contains <span class=\"tex2jax_process\">$k$</span> space-separated integers with eachinteger representing the column position <span class=\"tex2jax_process\">$p_ k$</span> (<span class=\"tex2jax_process\">$0 \\leq p_ k &lt; m$</span>) of a waterfallthat needs to be added at the top of the map.<br>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain <span class=\"tex2jax_process\">$m$</span> characters.These <span class=\"tex2jax_process\">$n$</span> lines representthe <span class=\"tex2jax_process\">$n \\times m$</span> map ofthe level. Blank spaces are represented by the character ‘O’,bricks by the character ‘#’, and item boxes by the character‘?’.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> lines witheach line containing <span class=\"tex2jax_process\">$m$</span>characters. These lines should represent a map that is updatedto show the paths of the waterfalls, where water is representedby the character ‘<span class=\"tex2jax_process\">$\\sim$</span>’.</p>",
+  "InputSection": {
+    "html": "<p>The first line containing three space separated integers<span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq n,m \\leq 1\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq k \\leq m$</span>). <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> represent the number of rows andcolumns in the map respectively. <span class=\"tex2jax_process\">$k$</span> represents the number ofwaterfalls that are to be added.<br>The second line contains <span class=\"tex2jax_process\">$k$</span> space-separated integers with eachinteger representing the column position <span class=\"tex2jax_process\">$p_ k$</span> (<span class=\"tex2jax_process\">$0 \\leq p_ k &lt; m$</span>) of a waterfallthat needs to be added at the top of the map.<br>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain <span class=\"tex2jax_process\">$m$</span> characters.These <span class=\"tex2jax_process\">$n$</span> lines representthe <span class=\"tex2jax_process\">$n \\times m$</span> map ofthe level. Blank spaces are represented by the character ‘O’,bricks by the character ‘#’, and item boxes by the character‘?’.</p>",
+    "text": "The first line containing three space separated integers n, m, and k ($1 <= n,m <= 1\\, 000, 1 <= k <= m). n and m$ represent the number of rows and columns in the map respectively. k represents the number of waterfalls that are to be added. The second line contains k space-separated integers with each integer representing the column position p_ k (0 <= p_ k < m) of a waterfall that needs to be added at the top of the map. The next n lines each contain m characters. These n lines represent the n * m map of the level. Blank spaces are represented by the character ‘O’, bricks by the character ‘#’, and item boxes by the character ‘?’."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> lines witheach line containing <span class=\"tex2jax_process\">$m$</span>characters. These lines should represent a map that is updatedto show the paths of the waterfalls, where water is representedby the character ‘<span class=\"tex2jax_process\">$\\sim$</span>’.</p>",
+    "text": "Output n lines with each line containing m characters. These lines should represent a map that is updated to show the paths of the waterfalls, where water is represented by the character ‘$\\sim $’."
+  },
+  "SampleIO": [
+    {
+      "input": "8 20 3\n2 9 15\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOOOOOOO?OOOOO\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOOOOOO###OOOO\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOO##O?#O#?O##\nOOOOOOOOOOOOOOOOOOOO\n####################",
+      "output": "OO~OOOOOO~OOOOO~OOOO\nOO~OOOOOO~OOOO?~OOOO\nOO~OOOOOO~OO~~~~~OOO\nOO~OOOOOO~OO~###~OOO\nOO~OOOOO~~~~~~~~~~OO\nOO~OOOOO~##~?#~#?~##\n~~~~~~~~~~~~~~~~~~~~\n####################"
+    },
+    {
+      "input": "8 20 1\n14\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOOOOOOO?OOOOO\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOOOOOO###OOOO\nOOOOOOOOOOOOOOOOOOOO\nOOOOOOOOO##??#O#?O##\nO########OOOOOOOOOOO\n#OOOOOOOOOOOOOOOO###",
+      "output": "OOOOOOOOOOOOO~~~OOOO\nOOOOOOOOOOOOO~?~OOOO\nOOOOOOOOOOOO~~~~~OOO\nOOOOOOOOOOOO~###~OOO\nOOOOOOOO~~~~~~~~~~OO\n~~~~~~~~~##??#~#?~##\n~########OOOOO~O~~~~\n#OOOOOOOOOOOOO~O~###"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Carson Cox"
+    ],
+    "source": "CodeSprint LA 2023 Beginner",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "168",
+    "fullSolves": "191",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

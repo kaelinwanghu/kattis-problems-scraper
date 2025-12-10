@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/graphrepresentation",
+  "ProblemTitle": "Graph representation",
+  "ProblemSlug": "graphrepresentation",
+  "ProblemDescription": "Tuan has studied a matrix multiplication. Remember that when multiplying two matrices $A = \\{ a_{ik}\\} and B = \\{ b_{kj}\\} with sizes of m* p and p* n$ respectively, we get matrix C = \\{ c_{ij}\\} size m* n, where $c_{ij}=\\sum ^{p}_{k=1} a_{ik} b_{kj}.$ After discovering a variety of matrices, Tuan sees that the adjacency matrix of some undirected pseudographs could be represented by the product of two (0,1)-vectors, so one can reduce memory space to represent the graph. For example, the matrix\\[ A = \\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} \\] can be represented as product of two vectors as follows\\[ \\begin{bmatrix} 1 \\\\ 1 \\\\ 0 \\end{bmatrix} \\begin{bmatrix} 1 & 1 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} \\] Your task is to write a program to compute the number of connected components of a given undirected pseudograph, that is represented by the product of two (0,1)-vectors. Input The input consists of several datasets. The first line of the input contains the number of datasets, which is a positive number and is not greater than 30. The following lines describe the datasets. Each dataset is described by the following lines: The first line contains the integer number n (1 <= n <= 10^4) – the number vertices of a given undirected pseudograph. The next two lines, each one contains n numbers (0 or 1), describe two vectors whose product gives an adjacency matrix of the given graph. The data ensures that the product of the two given vectors yields an adjacency matrix of some undirected pseudograph. Output For each dataset, write out on one line the number of connected components.",
+  "ProblemDescriptionHtml": "<p>Tuan has studied a matrix multiplication. Remember that whenmultiplying two matrices <span class=\"tex2jax_process\">$A = \\{a_{ik}\\} $</span> and <span class=\"tex2jax_process\">$B = \\{b_{kj}\\} $</span> with sizes of <span class=\"tex2jax_process\">$m\\times p$</span> and <span class=\"tex2jax_process\">$p\\times n$</span> respectively, we getmatrix <span class=\"tex2jax_process\">$C = \\{ c_{ij}\\} $</span>size <span class=\"tex2jax_process\">$m\\times n$</span>,where</p><p><span class=\"tex2jax_process\">$c_{ij}=\\sum ^{p}_{k=1} a_{ik}b_{kj}.$</span></p><p>After discovering a variety of matrices, Tuan sees that theadjacency matrix of some undirected pseudographs could berepresented by the product of two (0,1)-vectors, so one canreduce memory space to represent the graph. For example, thematrix</p><span class=\"tex2jax_process\">\\[ A = \\begin{bmatrix}1 &amp; 1 &amp; 0 \\\\ 1 &amp; 1 &amp; 0 \\\\ 0 &amp; 0 &amp; 0\\end{bmatrix} \\]</span><p>can be represented as product of two vectors asfollows</p><span class=\"tex2jax_process\">\\[ \\begin{bmatrix} 1\\\\ 1 \\\\ 0 \\end{bmatrix} \\begin{bmatrix} 1 &amp; 1 &amp; 0\\end{bmatrix} = \\begin{bmatrix} 1 &amp; 1 &amp; 0 \\\\ 1 &amp; 1&amp; 0 \\\\ 0 &amp; 0 &amp; 0 \\end{bmatrix} \\]</span><p>Your task is to write a program to compute the number ofconnected components of a given undirected pseudograph, that isrepresented by the product of two (0,1)-vectors.</p><h2>Input</h2><p>The input consists of several datasets. The first line ofthe input contains the number of datasets, which is a positivenumber and is not greater than 30. The following lines describethe datasets.</p><p>Each dataset is described by the following lines:</p><ul class=\"itemize\"><li><p>The first line contains the integer number <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^4$</span>) – the numbervertices of a given undirected pseudograph.</p></li><li><p>The next two lines, each one contains <span class=\"tex2jax_process\">$n$</span> numbers (0 or 1), describe twovectors whose product gives an adjacency matrix of thegiven graph. The data ensures that the product of the twogiven vectors yields an adjacency matrix of some undirectedpseudograph.</p></li></ul><h2>Output</h2><p>For each dataset, write out on one line the number ofconnected components.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of several datasets. The first line ofthe input contains the number of datasets, which is a positivenumber and is not greater than 30. The following lines describethe datasets.</p><p>Each dataset is described by the following lines:</p><ul class=\"itemize\"><li><p>The first line contains the integer number <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^4$</span>) – the numbervertices of a given undirected pseudograph.</p></li><li><p>The next two lines, each one contains <span class=\"tex2jax_process\">$n$</span> numbers (0 or 1), describe twovectors whose product gives an adjacency matrix of thegiven graph. The data ensures that the product of the twogiven vectors yields an adjacency matrix of some undirectedpseudograph.</p></li></ul>",
+    "text": "The input consists of several datasets. The first line of the input contains the number of datasets, which is a positive number and is not greater than 30. The following lines describe the datasets. Each dataset is described by the following lines: The first line contains the integer number n (1 <= n <= 10^4) – the number vertices of a given undirected pseudograph. The next two lines, each one contains n numbers (0 or 1), describe two vectors whose product gives an adjacency matrix of the given graph. The data ensures that the product of the two given vectors yields an adjacency matrix of some undirected pseudograph."
+  },
+  "OutputSection": {
+    "html": "<p>For each dataset, write out on one line the number ofconnected components.</p>",
+    "text": "For each dataset, write out on one line the number of connected components."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n3\n1 1 0\n1 1 0",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "256 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "source": "The 2017 ACM-ICPC Vietnam Northern Provincial Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "230",
+    "fullSolves": "158",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "203"
+    ]
+  }
+}

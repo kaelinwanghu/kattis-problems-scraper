@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/losingleaves",
+  "ProblemTitle": "Losing Leaves",
+  "ProblemSlug": "losingleaves",
+  "ProblemDescription": "Here at the Benelux Advanced Phone Company (BAPC), we are the proud owners of the largest telephone network in the Benelux area. Unfortunately, our network has become too large for us to manage properly. As such, we have decided to sell part of our network. Figure 1: Visualization of the second sample input. The network of the BAPC consists of interconnected transmission nodes. One transmission node is marked as the central switch. All other nodes have exactly one upstream transmission node. For each transmission node, if we follow the upstream connections, we will finally end up at the central switch. A node is considered a customer transmission node when it is a leaf, i.e. when it has no downstream nodes. When selling parts of our network, integrity must be maintained. That means that whenever we sell a transmission node X, we also have to sell nodes downstream of X. Overall, BAPC decided to sell exactly k transmission nodes. While there may be many options to choose these k nodes, we actually want to make our lives as easy as possible: After selling, we want to minimize the number of customer transmission nodes in our network, while maintaining the network’s integrity. As an example, consider the second sample case, visualized in Figure 1. The three striped red nodes are sold, and the two bold green nodes are the remaining customer nodes. Input The input consists of: One line with two integers n and k (0<= k < n<= 10^6), the number of transmission nodes, and the number of nodes to sell. n-1 lines, the ith of which contains one integer p_i (0 <= p_i < i) indicating that transmission node i (1 <= i < n) has an outgoing connection to node p_i. The transmission nodes are numbered from 0 to n - 1, inclusive. Node 0 is always the central switch. Output Output the minimum number of customer transmission nodes after selling k transmission nodes. Note that if the central switch is the only remaining node, it also counts as a customer node.",
+  "ProblemDescriptionHtml": "<p>Here at the Benelux Advanced Phone Company (BAPC), we arethe proud owners of the largest telephone network in theBenelux area. Unfortunately, our network has become too largefor us to manage properly. As such, we have decided to sellpart of our network.</p><center><span style=\"float:right\"><img src=\"/problems/losingleaves/file/statement/en/img-0001.png\" alt=\"\\includegraphics{figure.pdf}\" style=\"width:; height:\"></span><div class=\"caption\"><span style=\"float:right\"><b>Figure 1</b>: Visualization ofthe second sample input.</span></div></center><p>The network of the BAPC consists of interconnectedtransmission nodes. One transmission node is marked as thecentral switch. All other nodes have exactly one upstreamtransmission node. For each transmission node, if we follow theupstream connections, we will finally end up at the centralswitch. A node is considered a customer transmission node whenit is a leaf,&nbsp;i.e.&nbsp;when it has no downstreamnodes.</p><p>When selling parts of our network, integrity must bemaintained. That means that whenever we sell a transmissionnode <span class=\"tex2jax_process\">$X$</span>, we also have tosell nodes downstream of <span class=\"tex2jax_process\">$X$</span>.</p><p>Overall, BAPC decided to sell exactly <span class=\"tex2jax_process\">$k$</span> transmission nodes. While theremay be many options to choose these <span class=\"tex2jax_process\">$k$</span> nodes, we actually want to makeour lives as easy as possible: After selling, we want tominimize the number of customer transmission nodes in ournetwork, while maintaining the network’s integrity.</p><p>As an example, consider the second sample case, visualizedin Figure&nbsp;1. The three striped red nodes are sold, and thetwo bold green nodes are the remaining customer nodes.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k &lt; n\\leq 10^6$</span>), thenumber of transmission nodes, and the number of nodes tosell.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains one integer <span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0 \\leq p_i &lt; i$</span>) indicatingthat transmission node <span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\leq i &lt; n$</span>) has an outgoingconnection to node <span class=\"tex2jax_process\">$p_i$</span>.</p></li></ul><p>The transmission nodes are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>, inclusive. Node <span class=\"tex2jax_process\">$0$</span> is always the central switch.</p><h2>Output</h2><p>Output the minimum number of customer transmission nodesafter selling <span class=\"tex2jax_process\">$k$</span>transmission nodes. Note that if the central switch is the onlyremaining node, it also counts as a customer node.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k &lt; n\\leq 10^6$</span>), thenumber of transmission nodes, and the number of nodes tosell.</p></li><li><p><span class=\"tex2jax_process\">$n-1$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains one integer <span class=\"tex2jax_process\">$p_i$</span> (<span class=\"tex2jax_process\">$0 \\leq p_i &lt; i$</span>) indicatingthat transmission node <span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1 \\leq i &lt; n$</span>) has an outgoingconnection to node <span class=\"tex2jax_process\">$p_i$</span>.</p></li></ul><p>The transmission nodes are numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$n - 1$</span>, inclusive. Node <span class=\"tex2jax_process\">$0$</span> is always the central switch.</p>",
+    "text": "The input consists of: One line with two integers n and k (0<= k < n<= 10^6), the number of transmission nodes, and the number of nodes to sell. n-1 lines, the ith of which contains one integer p_i (0 <= p_i < i) indicating that transmission node i (1 <= i < n) has an outgoing connection to node p_i. The transmission nodes are numbered from 0 to n - 1, inclusive. Node 0 is always the central switch."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of customer transmission nodesafter selling <span class=\"tex2jax_process\">$k$</span>transmission nodes. Note that if the central switch is the onlyremaining node, it also counts as a customer node.</p>",
+    "text": "Output the minimum number of customer transmission nodes after selling k transmission nodes. Note that if the central switch is the only remaining node, it also counts as a customer node."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2\n0\n0\n1\n1",
+      "output": "1"
+    },
+    {
+      "input": "9 3\n0\n0\n1\n1\n1\n4\n5\n6",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "13 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.22",
+    "shortest": "464",
+    "fullSolves": "10",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

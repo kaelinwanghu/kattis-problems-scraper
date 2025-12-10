@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/exceedinglimits",
+  "ProblemTitle": "Exceeding Limits",
+  "ProblemSlug": "exceedinglimits",
+  "ProblemDescription": "Tim’s arch-nemesis: the trajectcontrole. CC BY-NC-SA 2.0 by DutchRoadMovies on Flickr Tim needs to reach the Binary Analog Probing Conference (BAPC) on time, but he is running late. He is not sure if he can even make it on time without exceeding the speed limit! He does not like speeding, so he would like to minimize the amount that he needs to speed and plans his route accordingly. If he decides to speed by $x\\text{~ km/h}$, he will exceed the speed limit everywhere by exactly $x\\text{~ km/h}$. Help Tim find the minimal amount that he needs to speed by to get to the BAPC in time. As an example, consider the first sample case. Without speeding, Tim will take $\\frac{400}{40} + \\frac{300}{20} = 25\\text{~ hours} to drive from intersection 1, via intersection 3, to intersection 4$. In order to arrive in time, he will need to exceed the speed limit by 10\\text{~ km/h}, in which case his driving time will be $\\frac{400}{40+10} + \\frac{300}{20+10} = 18\\text{~ hours}$, following the same route. Input The input consists of: One line with three integers n, m, and t (2 <= n <= 10^4, 1 <= m <= 10^5, 1 <= t <= 10^5), the number of intersections, the number of roads, and the time within which Tim needs to reach his destination. m lines, each with four integers a, b, \\ell , and v (1 <= a, b <= n, a != b, 1 <= \\ell , v <= 10^5). Each line indicates a bidirectional road between intersections a and b with length \\ell in km and speed limit v in km/h. The intersections are numbered between 1 and n, inclusive. Tim will start at intersection 1 and drive to intersection n, which is guaranteed to be reachable. Output Output how much Tim needs to exceed the speed limit, in km/h. If Tim can reach his destination without speeding, output 0. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:25.00%\" class=\"illustration\"><img src=\"/problems/exceedinglimits/file/statement/en/img-0001.jpg\" alt=\"/problems/exceedinglimits/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Tim’s arch-nemesis:<br>the <em>trajectcontrole</em>.<br>CC BY-NC-SA 2.0 by DutchRoadMovies on <a href=\"https://www.flickr.com/photos/138457806@N03/25798762608/\">Flickr</a></div></div><p>Tim needs to reach the Binary Analog Probing Conference(BAPC) on time, but he is running late. He is not sure if hecan even make it on time without exceeding the speed limit! Hedoes not like speeding, so he would like to minimize the amountthat he needs to speed and plans his route accordingly. If hedecides to speed by <span class=\"tex2jax_process\">$x\\text{~km/h}$</span>, he will exceed the speed limit everywhere byexactly <span class=\"tex2jax_process\">$x\\text{~km/h}$</span>.</p><p>Help Tim find the minimal amount that he needs to speed byto get to the BAPC in time.</p><p>As an example, consider the first sample case. Withoutspeeding, Tim will take <span class=\"tex2jax_process\">$\\frac{400}{40} + \\frac{300}{20} = 25\\text{~hours}$</span> to drive from intersection <span class=\"tex2jax_process\">$1$</span>, via intersection <span class=\"tex2jax_process\">$3$</span>, to intersection <span class=\"tex2jax_process\">$4$</span>. In order to arrive in time, hewill need to exceed the speed limit by <span class=\"tex2jax_process\">$10\\text{~ km/h}$</span>, in which case hisdriving time will be <span class=\"tex2jax_process\">$\\frac{400}{40+10} + \\frac{300}{20+10} =18\\text{~ hours}$</span>, following the same route.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^4$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq t \\leq 10^5$</span>), the numberof intersections, the number of roads, and the time withinwhich Tim needs to reach his destination.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$\\ell $</span>, and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>, <span class=\"tex2jax_process\">$1 \\leq \\ell , v \\leq 10^5$</span>). Eachline indicates a bidirectional road between intersections<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> with length <span class=\"tex2jax_process\">$\\ell $</span> in km and speed limit<span class=\"tex2jax_process\">$v$</span> in km/h.</p></li></ul><p>The intersections are numbered between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>, inclusive.</p><p>Tim will start at intersection <span class=\"tex2jax_process\">$1$</span> and drive to intersection<span class=\"tex2jax_process\">$n$</span>, which is guaranteedto be reachable.</p><h2>Output</h2><p>Output how much Tim needs to exceed the speed limit, inkm/h. If Tim can reach his destination without speeding, output<span class=\"tex2jax_process\">$0$</span>.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^4$</span>, <span class=\"tex2jax_process\">$1 \\leq m \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq t \\leq 10^5$</span>), the numberof intersections, the number of roads, and the time withinwhich Tim needs to reach his destination.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith four integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$\\ell $</span>, and <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$a \\neq b$</span>, <span class=\"tex2jax_process\">$1 \\leq \\ell , v \\leq 10^5$</span>). Eachline indicates a bidirectional road between intersections<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> with length <span class=\"tex2jax_process\">$\\ell $</span> in km and speed limit<span class=\"tex2jax_process\">$v$</span> in km/h.</p></li></ul><p>The intersections are numbered between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>, inclusive.</p><p>Tim will start at intersection <span class=\"tex2jax_process\">$1$</span> and drive to intersection<span class=\"tex2jax_process\">$n$</span>, which is guaranteedto be reachable.</p>",
+    "text": "The input consists of: One line with three integers n, m, and t (2 <= n <= 10^4, 1 <= m <= 10^5, 1 <= t <= 10^5), the number of intersections, the number of roads, and the time within which Tim needs to reach his destination. m lines, each with four integers a, b, \\ell , and v (1 <= a, b <= n, a != b, 1 <= \\ell , v <= 10^5). Each line indicates a bidirectional road between intersections a and b with length \\ell in km and speed limit v in km/h. The intersections are numbered between 1 and n, inclusive. Tim will start at intersection 1 and drive to intersection n, which is guaranteed to be reachable."
+  },
+  "OutputSection": {
+    "html": "<p>Output how much Tim needs to exceed the speed limit, inkm/h. If Tim can reach his destination without speeding, output<span class=\"tex2jax_process\">$0$</span>.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output how much Tim needs to exceed the speed limit, in km/h. If Tim can reach his destination without speeding, output 0. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4 18\n1 2 800 40\n1 3 400 40\n4 2 500 50\n4 3 300 20",
+      "output": "10"
+    },
+    {
+      "input": "4 3 100\n1 2 300 15\n2 3 500 20\n3 4 300 30",
+      "output": "0"
+    },
+    {
+      "input": "4 4 10\n1 2 200 50\n2 3 300 30\n2 3 400 15\n3 4 500 50",
+      "output": "56.9041576"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Maarten Sijm"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.23",
+    "shortest": "470",
+    "fullSolves": "19",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

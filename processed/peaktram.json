@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/peaktram",
+  "ProblemTitle": "Peak Tram",
+  "ProblemSlug": "peaktram",
+  "ProblemDescription": "Inspired by the Peak Tram in Hong Kong, you are going to build your own peak tram on a hill, together with the buildings near it. The peak tram and the buildings are aligned on a straight line. The peak tram is at position 0 on the line. There are n buildings, where building i is at position i on the line (i=1,2,\\dots ,n). Let the height of building i be h_ i. The peak tram starts ascending from height 0, and the passengers would look at the building that first touches the horizontal ray from the peak tram at the current height. In other words, building i is visible some time during the ascent if and only if h_ i > h_ j for all j < i (i.e., no other buildings are blocking the sight). Assume the hill is sufficiently tall so the peak tram can always ascend to at least the height of the tallest building. Figure 1: The figure shows the peak tram (leftmost) and 5 buildings. The buildings in grey are visible during the ascent. It demonstrates an optimal answer to the sample input, with resultant heights of 5, 6, 4, 9, 6. You want the passengers to enjoy the view from the peak tram, so there should be at least k buildings that are visible some time during the ascent. However, the problem is that you do not have any building yet, and you now have to build those n buildings (i.e., you have to choose h_ i). Each building i has a preferred height p_ i and a cost per height difference c_ i. The cost for making the height of building i to be h_ i is given by $|h_ i - p_ i| * c_ i. Also the heights h_ i$ you choose must be positive integers. Your task is to determine the minimum total cost so that at least k buildings are visible during the ascent. Input The first line of the input contains two integers n and k ($1 <= k <= n <= 70$). Each of the following n lines contains two integers p_ i and c_ i (1 <= p_ i <= 10^9, 1 <= c_ i <= 1\\, 000). Output Output one integer, the minimum total cost so that at least k buildings are visible during the ascent.",
+  "ProblemDescriptionHtml": "<p>Inspired by the Peak Tram in Hong Kong, you are going tobuild your own peak tram on a hill, together with the buildingsnear it. The peak tram and the buildings are aligned on astraight line. The peak tram is at position <span class=\"tex2jax_process\">$0$</span> on the line. There are<span class=\"tex2jax_process\">$n$</span> buildings, wherebuilding <span class=\"tex2jax_process\">$i$</span> is atposition <span class=\"tex2jax_process\">$i$</span> on the line(<span class=\"tex2jax_process\">$i=1,2,\\dots ,n$</span>). Letthe height of building <span class=\"tex2jax_process\">$i$</span>be <span class=\"tex2jax_process\">$h_ i$</span>. The peak tramstarts ascending from height <span class=\"tex2jax_process\">$0$</span>, and the passengers would look atthe building that first touches the horizontal ray from thepeak tram at the current height. In other words, building<span class=\"tex2jax_process\">$i$</span> is visible some timeduring the ascent if and only if <span class=\"tex2jax_process\">$h_ i &gt; h_ j$</span> for all <span class=\"tex2jax_process\">$j &lt; i$</span> (i.e., no other buildingsare blocking the sight). Assume the hill is sufficiently tallso the peak tram can always ascend to at least the height ofthe tallest building.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/peaktram/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.55\\textwidth ]{tram}\" style=\"width:55.00%\"><div class=\"caption\"><b>Figure 1</b>: The figure shows the peak tram(leftmost) and <span class=\"tex2jax_process\">$5$</span>buildings. The buildings in grey are visible during theascent. It demonstrates an optimal answer to the sampleinput, with resultant heights of <span class=\"tex2jax_process\">$5, 6, 4, 9, 6$</span>.</div></center></div><p>You want the passengers to enjoy the view from the peaktram, so there should be at least <span class=\"tex2jax_process\">$k$</span> buildings that are visible sometime during the ascent. However, the problem is that you do nothave any building yet, and you now have to build those<span class=\"tex2jax_process\">$n$</span> buildings (i.e., youhave to choose <span class=\"tex2jax_process\">$h_ i$</span>).Each building <span class=\"tex2jax_process\">$i$</span> has apreferred height <span class=\"tex2jax_process\">$p_ i$</span>and a cost per height difference <span class=\"tex2jax_process\">$c_ i$</span>. The cost for making the heightof building <span class=\"tex2jax_process\">$i$</span> to be<span class=\"tex2jax_process\">$h_ i$</span> is given by<span class=\"tex2jax_process\">$|h_ i - p_ i| \\times c_i$</span>. Also the heights <span class=\"tex2jax_process\">$h_i$</span> you choose must be positive integers. Your task is todetermine the minimum total cost so that at least <span class=\"tex2jax_process\">$k$</span> buildings are visible during theascent.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq k \\leq n \\leq 70$</span>). Each of the following<span class=\"tex2jax_process\">$n$</span> lines contains twointegers <span class=\"tex2jax_process\">$p_ i$</span> and<span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq p_ i \\leq 10^9$</span>, <span class=\"tex2jax_process\">$1 \\leq c_ i \\leq 1\\, 000$</span>).</p><h2>Output</h2><p>Output one integer, the minimum total cost so that at least<span class=\"tex2jax_process\">$k$</span> buildings are visibleduring the ascent.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\leq k \\leq n \\leq 70$</span>). Each of the following<span class=\"tex2jax_process\">$n$</span> lines contains twointegers <span class=\"tex2jax_process\">$p_ i$</span> and<span class=\"tex2jax_process\">$c_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq p_ i \\leq 10^9$</span>, <span class=\"tex2jax_process\">$1 \\leq c_ i \\leq 1\\, 000$</span>).</p>",
+    "text": "The first line of the input contains two integers n and k ($1 <= k <= n <= 70$). Each of the following n lines contains two integers p_ i and c_ i (1 <= p_ i <= 10^9, 1 <= c_ i <= 1\\, 000)."
+  },
+  "OutputSection": {
+    "html": "<p>Output one integer, the minimum total cost so that at least<span class=\"tex2jax_process\">$k$</span> buildings are visibleduring the ascent.</p>",
+    "text": "Output one integer, the minimum total cost so that at least k buildings are visible during the ascent."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n5 3\n3 2\n4 8\n9 4\n6 2",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Li Cheuk Ting"
+    ],
+    "source": "Hong Kong Regional Contest 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "1123",
+    "fullSolves": "50",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

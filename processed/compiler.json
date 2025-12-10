@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/compiler",
+  "ProblemTitle": "Compiler",
+  "ProblemSlug": "compiler",
+  "ProblemDescription": "One thing almost all computers have in common, whether it is a simple stack-based calculator, a 6502 powered BBC Micro, or a brand new Android phone, every modern computer requires programs that turn either high-level languages or assembly language into machine code. UKIEPC recently designed their own processor. While very easy to load programs onto, it is not as complex as some, since it has only one aim: show a number on an innovative laser display board! The available memory consists of three 8-bit registers: A, X, and Y, plus an infinite stack. At program start these registers are initialised to unknown values, and the stack is empty. The processor supports six unique instructions: PH <reg>: push the contents of the register (i.e. A, X, or Y) onto the stack. PL <reg>: pop a value off the stack into the register. The program will terminate if this instruction is called when the stack is empty. AD: pop two values off the stack, and push the lowest 8 bits of their sum onto the stack. ZE <reg>: set the register equal to zero. ST <reg>: set the register equal to one. DI <reg>: send the value of the register to the laser display board and exit. Due to memory constraints, the maximum number of instructions that can be written to disk is 40. Further instructions will not be executed. Given a number, write a program to output the number on the laser display board. Input One line containing an integer N (0 \\le N \\le 255), the number to output. Output At most 40 lines, each containing one valid instruction. When run in sequence the lines should output the number N. The last instruction should be a DI.",
+  "ProblemDescriptionHtml": "<p>One thing almost all computers have in common, whether it isa simple stack-based calculator, a 6502 powered BBC Micro, or abrand new Android phone, every modern computer requiresprograms that turn either high-level languages or assemblylanguage into machine code.</p><p>UKIEPC recently designed their own processor. While veryeasy to load programs onto, it is not as complex as some, sinceit has only one aim: show a number on an innovative laserdisplay board!</p><p>The available memory consists of three <span class=\"tex2jax_process\">$8$</span>-bit registers: <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">X</tt>, and <tt class=\"ttfamily\">Y</tt>, plus an infinite stack. At program startthese registers are initialised to unknown values, and thestack is empty.</p><p>The processor supports six unique instructions:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">PH &lt;reg&gt;</tt>: push thecontents of the register (i.e.&nbsp;<tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">X</tt>, or<tt class=\"ttfamily\">Y</tt>) onto the stack.</p></li><li><p><tt class=\"ttfamily\">PL &lt;reg&gt;</tt>: pop a valueoff the stack into the register. The program will terminateif this instruction is called when the stack is empty.</p></li><li><p><tt class=\"ttfamily\">AD</tt>: pop two values off thestack, and push the lowest <span class=\"tex2jax_process\">$8$</span> bits of their sum onto thestack.</p></li><li><p><tt class=\"ttfamily\">ZE &lt;reg&gt;</tt>: set theregister equal to zero.</p></li><li><p><tt class=\"ttfamily\">ST &lt;reg&gt;</tt>: set theregister equal to one.</p></li><li><p><tt class=\"ttfamily\">DI &lt;reg&gt;</tt>: send the valueof the register to the laser display board and exit.</p></li></ul><p>Due to memory constraints, the maximum number ofinstructions that can be written to disk is <span class=\"tex2jax_process\">$40$</span>. Further instructions will not beexecuted.</p><p>Given a number, write a program to output the number on thelaser display board.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0 \\le N \\le 255$</span>), the number tooutput.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>At most <span class=\"tex2jax_process\">$40$</span> lines,each containing one valid instruction.</p><p>When run in sequence the lines should output the number<span class=\"tex2jax_process\">$N$</span>. The lastinstruction should be a <tt class=\"ttfamily\">DI</tt>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$0 \\le N \\le 255$</span>), the number tooutput.</p></li></ul>",
+    "text": "One line containing an integer N (0 \\le N \\le 255), the number to output."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>At most <span class=\"tex2jax_process\">$40$</span> lines,each containing one valid instruction.</p><p>When run in sequence the lines should output the number<span class=\"tex2jax_process\">$N$</span>. The lastinstruction should be a <tt class=\"ttfamily\">DI</tt>.</p></li></ul>",
+    "text": "At most 40 lines, each containing one valid instruction. When run in sequence the lines should output the number N. The last instruction should be a DI."
+  },
+  "SampleIO": [
+    {
+      "input": "2",
+      "output": "ST A\nST X\nPH A\nPH X\nAD\nPL Y\nDI Y"
+    },
+    {
+      "input": "5",
+      "output": "ST X\nPH X\nPH X\nPH X\nAD\nPL Y\nPH Y\nPH Y\nAD\nAD\nPL A\nDI A"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jim Grimmett"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "428",
+    "fullSolves": "88",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

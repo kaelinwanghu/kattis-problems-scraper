@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/dfaenumeration",
+  "ProblemTitle": "Deterministic Finite Automata - Enumeration",
+  "ProblemSlug": "dfaenumeration",
+  "ProblemDescription": "You are given a deterministic finite automaton that accepts the language \\mathcal{L}. You will then be given queries asking for the number of words in \\mathcal{L} with a specified length, which you should answer in the order they are given. Input The input contains the description of a deterministic finite automaton. The first line contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that 1 <= n <= 2\\, 000, 1 <= s <= n, and 0 <= f <= n. Finally, the input will contain an integer m and then m lines. The i-th line will contain \\ell _i, for 1 <= i <= m, querying for the number of words with length $\\ell _i in \\mathcal{L}$. You may assume that $\\ell _i * n <= 500\\, 000 for each i$. Output For each of the m queries, output the number of words with the specified length in \\mathcal{L}. As these numbers can be quite large, output them modulo 1\\, 000\\, 000\\, 007.",
+  "ProblemDescriptionHtml": "<p>You are given a deterministic finite automaton that acceptsthe language <span class=\"tex2jax_process\">$\\mathcal{L}$</span>. You will then be givenqueries asking for the number of words in <span class=\"tex2jax_process\">$\\mathcal{L}$</span> with a specified length,which you should answer in the order they are given.</p><h2>Input</h2><p>The input contains the description of a deterministic finiteautomaton.</p><p>The first line contains four positive integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$1 \\leq n \\leq 2\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>, and<span class=\"tex2jax_process\">$0 \\leq f \\leq n$</span>.</p><p>Finally, the input will contain an integer <span class=\"tex2jax_process\">$m$</span> and then <span class=\"tex2jax_process\">$m$</span> lines. The <span class=\"tex2jax_process\">$i$</span>-th line will contain <span class=\"tex2jax_process\">$\\ell _i$</span>, for <span class=\"tex2jax_process\">$1 \\leq i \\leq m$</span>, querying for thenumber of words with length <span class=\"tex2jax_process\">$\\ell_i$</span> in <span class=\"tex2jax_process\">$\\mathcal{L}$</span>. You may assume that<span class=\"tex2jax_process\">$\\ell _i \\cdot n \\leq 500\\,000$</span> for each <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>For each of the <span class=\"tex2jax_process\">$m$</span>queries, output the number of words with the specified lengthin <span class=\"tex2jax_process\">$\\mathcal{L}$</span>. As thesenumbers can be quite large, output them modulo <span class=\"tex2jax_process\">$1\\, 000\\, 000\\, 007$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains the description of a deterministic finiteautomaton.</p><p>The first line contains four positive integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$s$</span>, and <span class=\"tex2jax_process\">$f$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of states,<span class=\"tex2jax_process\">$c$</span> is the size of thealphabet, <span class=\"tex2jax_process\">$s$</span> is theinitial state, and <span class=\"tex2jax_process\">$f$</span> isthe number of final states. The second line consists of astring <span class=\"tex2jax_process\">$\\Sigma = \\Sigma _1\\Sigma_2\\dots \\Sigma _c$</span> of <span class=\"tex2jax_process\">$c$</span> distinct symbols, each of which isa lowercase english character. The third line consists of<span class=\"tex2jax_process\">$f$</span> distinct positiveintegers, the set of final states. Then <span class=\"tex2jax_process\">$n$</span> lines follow, each with<span class=\"tex2jax_process\">$c$</span> positive integers,describing the symbol table. The <span class=\"tex2jax_process\">$j$</span>-th integer on the <span class=\"tex2jax_process\">$i$</span>-th of those lines represents thestate transitioned to from state <span class=\"tex2jax_process\">$i$</span> upon reading <span class=\"tex2jax_process\">$\\Sigma _j$</span>.</p><p>Each state is an integer between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$n$</span>. It is guaranteed that<span class=\"tex2jax_process\">$1 \\leq n \\leq 2\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\leq s \\leq n$</span>, and<span class=\"tex2jax_process\">$0 \\leq f \\leq n$</span>.</p><p>Finally, the input will contain an integer <span class=\"tex2jax_process\">$m$</span> and then <span class=\"tex2jax_process\">$m$</span> lines. The <span class=\"tex2jax_process\">$i$</span>-th line will contain <span class=\"tex2jax_process\">$\\ell _i$</span>, for <span class=\"tex2jax_process\">$1 \\leq i \\leq m$</span>, querying for thenumber of words with length <span class=\"tex2jax_process\">$\\ell_i$</span> in <span class=\"tex2jax_process\">$\\mathcal{L}$</span>. You may assume that<span class=\"tex2jax_process\">$\\ell _i \\cdot n \\leq 500\\,000$</span> for each <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The input contains the description of a deterministic finite automaton. The first line contains four positive integers n, c, s, and f, where n is the number of states, c is the size of the alphabet, s is the initial state, and f is the number of final states. The second line consists of a string $\\Sigma = \\Sigma _1\\Sigma _2\\dots \\Sigma _c of c$ distinct symbols, each of which is a lowercase english character. The third line consists of f distinct positive integers, the set of final states. Then n lines follow, each with c positive integers, describing the symbol table. The j-th integer on the i-th of those lines represents the state transitioned to from state i upon reading \\Sigma _j. Each state is an integer between 1 and n. It is guaranteed that 1 <= n <= 2\\, 000, 1 <= s <= n, and 0 <= f <= n. Finally, the input will contain an integer m and then m lines. The i-th line will contain \\ell _i, for 1 <= i <= m, querying for the number of words with length $\\ell _i in \\mathcal{L}$. You may assume that $\\ell _i * n <= 500\\, 000 for each i$."
+  },
+  "OutputSection": {
+    "html": "<p>For each of the <span class=\"tex2jax_process\">$m$</span>queries, output the number of words with the specified lengthin <span class=\"tex2jax_process\">$\\mathcal{L}$</span>. As thesenumbers can be quite large, output them modulo <span class=\"tex2jax_process\">$1\\, 000\\, 000\\, 007$</span>.</p>",
+    "text": "For each of the m queries, output the number of words with the specified length in \\mathcal{L}. As these numbers can be quite large, output them modulo 1\\, 000\\, 000\\, 007."
+  },
+  "SampleIO": [
+    {
+      "input": "5 2 1 2\nab\n4 5\n2 3\n3 4\n4 5\n5 4\n4 4\n5\n0\n1\n2\n3\n4",
+      "output": "0\n0\n3\n8\n16"
+    },
+    {
+      "input": "2 4 1 1\nacgt\n1\n2 2 2 2\n2 2 2 2\n3\n0\n1\n2",
+      "output": "1\n0\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnar Bjarni Arnarson"
+    ],
+    "source": "E-402-STFO 2024 Module 2",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "684",
+    "fullSolves": "11",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

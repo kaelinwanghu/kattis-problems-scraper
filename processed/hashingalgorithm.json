@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/hashingalgorithm",
+  "ProblemTitle": "Hashing Algorithm",
+  "ProblemSlug": "hashingalgorithm",
+  "ProblemDescription": "You’re researching an equivalence relation on strings. Let F(A) be the multiset of all substrings of A, and G(A) be the set of all distinct substrings of A. Two strings A and B are isomorphic to each other if there exists a bijective mapping \\phi : G(A) \\to G(B) such that \\phi (F(A)) = F(B). Unfortunately, there are O(n^2) possible substrings for a string of length n, so you decide to use a hashing algorithm to check for isomorphism. The algorithm works as follows: Let F(A) be the multiset of all substrings of A. For example, $F(\\texttt{aba}) = \\{ \\texttt{a}, \\texttt{b}, \\texttt{a}, \\texttt{ab}, \\texttt{ba}, \\texttt{aba}\\} $. Let G(A) be the set of all distinct substrings of A. For example, $G(\\texttt{aba}) = \\{ \\texttt{a}, \\texttt{b}, \\texttt{ab}, \\texttt{ba}, \\texttt{aba}\\} $. Let C(A, B) be the number of substrings of A that is equal to B. Equivalently, it is the number of times B occurs in F(A). For example, C(\\texttt{aba}, \\texttt{a}) = 2 and $C(\\texttt{aba}, \\texttt{ab}) = 1$. The hash of a string A is defined as $H(A) = \\sum _{B \\in G(A)} C(A, B)^2 \\bmod 998\\, 244\\, 353$. In other words, it is the sum of the squares of the number of times each distinct substring appears in A, modulo 998\\, 244\\, 353. For example, $H(\\texttt{aba}) = 2^2 + 1^2 + 1^2 + 1^2 + 1^2 = 8$. You have multiple strings S, and you want to compute the hash value H(S) for each of them. Find them! Input The input starts with a line containing an integer C, denoting the number of test cases ($1 <= C <= 300\\, 000$). Each test case consists of a single line containing a string S, consisting of lowercase English letters ($1 \\le |S| \\le 300\\, 000$). The sum of lengths of all strings over all test cases does not exceed 300\\, 000. Output For each test case, output a single line containing an integer H(S), denoting the hash value of S.",
+  "ProblemDescriptionHtml": "<p>You’re researching an equivalence relation on strings. Let<span class=\"tex2jax_process\">$F(A)$</span> be the<em>multiset</em> of all substrings of <span class=\"tex2jax_process\">$A$</span>, and <span class=\"tex2jax_process\">$G(A)$</span> be the <em>set</em> of all<b class=\"bfseries\">distinct</b> substrings of <span class=\"tex2jax_process\">$A$</span>. Two strings <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> are <em>isomorphic</em> to eachother if there exists a bijective mapping <span class=\"tex2jax_process\">$\\phi : G(A) \\to G(B)$</span> such that<span class=\"tex2jax_process\">$\\phi (F(A)) = F(B)$</span>.</p><p>Unfortunately, there are <span class=\"tex2jax_process\">$O(n^2)$</span> possible substrings for astring of length <span class=\"tex2jax_process\">$n$</span>, soyou decide to use a hashing algorithm to check for isomorphism.The algorithm works as follows:</p><ul class=\"itemize\"><li><p>Let <span class=\"tex2jax_process\">$F(A)$</span> be the<em>multiset</em> of all substrings of <span class=\"tex2jax_process\">$A$</span>.</p><p>For example, <span class=\"tex2jax_process\">$F(\\texttt{aba}) = \\{ \\texttt{a},\\texttt{b}, \\texttt{a}, \\texttt{ab}, \\texttt{ba},\\texttt{aba}\\} $</span>.</p></li><li><p>Let <span class=\"tex2jax_process\">$G(A)$</span> be the<em>set</em> of all <b class=\"bfseries\">distinct</b>substrings of <span class=\"tex2jax_process\">$A$</span>.</p><p>For example, <span class=\"tex2jax_process\">$G(\\texttt{aba}) = \\{ \\texttt{a},\\texttt{b}, \\texttt{ab}, \\texttt{ba}, \\texttt{aba}\\}$</span>.</p></li><li><p>Let <span class=\"tex2jax_process\">$C(A, B)$</span> bethe number of substrings of <span class=\"tex2jax_process\">$A$</span> that is equal to <span class=\"tex2jax_process\">$B$</span>. Equivalently, it is thenumber of times <span class=\"tex2jax_process\">$B$</span>occurs in <span class=\"tex2jax_process\">$F(A)$</span>.</p><p>For example, <span class=\"tex2jax_process\">$C(\\texttt{aba}, \\texttt{a}) = 2$</span>and <span class=\"tex2jax_process\">$C(\\texttt{aba},\\texttt{ab}) = 1$</span>.</p></li><li><p>The hash of a string <span class=\"tex2jax_process\">$A$</span> is defined as <span class=\"tex2jax_process\">$H(A) = \\sum _{B \\in G(A)} C(A, B)^2\\bmod 998\\, 244\\, 353$</span>. In other words, it is thesum of the squares of the number of times each distinctsubstring appears in <span class=\"tex2jax_process\">$A$</span>, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p><p>For example, <span class=\"tex2jax_process\">$H(\\texttt{aba}) = 2^2 + 1^2 + 1^2 + 1^2+ 1^2 = 8$</span>.</p></li></ul><p>You have multiple strings <span class=\"tex2jax_process\">$S$</span>, and you want to compute the hashvalue <span class=\"tex2jax_process\">$H(S)$</span> for each ofthem. Find them!</p><h2>Input</h2><p>The input starts with a line containing an integer<span class=\"tex2jax_process\">$C$</span>, denoting the numberof test cases (<span class=\"tex2jax_process\">$1 \\leq C \\leq300\\, 000$</span>).</p><p>Each test case consists of a single line containing a string<span class=\"tex2jax_process\">$S$</span>, consisting oflowercase English letters (<span class=\"tex2jax_process\">$1 \\le|S| \\le 300\\, 000$</span>). The sum of lengths of all stringsover all test cases does not exceed <span class=\"tex2jax_process\">$300\\, 000$</span>.</p><h2>Output</h2><p>For each test case, output a single line containing aninteger <span class=\"tex2jax_process\">$H(S)$</span>, denotingthe hash value of <span class=\"tex2jax_process\">$S$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a line containing an integer<span class=\"tex2jax_process\">$C$</span>, denoting the numberof test cases (<span class=\"tex2jax_process\">$1 \\leq C \\leq300\\, 000$</span>).</p><p>Each test case consists of a single line containing a string<span class=\"tex2jax_process\">$S$</span>, consisting oflowercase English letters (<span class=\"tex2jax_process\">$1 \\le|S| \\le 300\\, 000$</span>). The sum of lengths of all stringsover all test cases does not exceed <span class=\"tex2jax_process\">$300\\, 000$</span>.</p>",
+    "text": "The input starts with a line containing an integer C, denoting the number of test cases ($1 <= C <= 300\\, 000$). Each test case consists of a single line containing a string S, consisting of lowercase English letters ($1 \\le |S| \\le 300\\, 000$). The sum of lengths of all strings over all test cases does not exceed 300\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a single line containing aninteger <span class=\"tex2jax_process\">$H(S)$</span>, denotingthe hash value of <span class=\"tex2jax_process\">$S$</span>.</p>",
+    "text": "For each test case, output a single line containing an integer H(S), denoting the hash value of S."
+  },
+  "SampleIO": [
+    {
+      "input": "3\naaa\nabc\naba",
+      "output": "14\n6\n8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "1338",
+    "fullSolves": "29",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

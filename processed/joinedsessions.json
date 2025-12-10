@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/joinedsessions",
+  "ProblemTitle": "Joined Sessions",
+  "ProblemSlug": "joinedsessions",
+  "ProblemDescription": "Lucy is very lazy. Her boss asked her to go to a conference and of course she wants her to go to as many meetings as possible. But Lucy is lazy and so she decides to choose her meetings such that all other meetings overlap with at least one of the meetings she is attending. This way, her boss cannot complain as there is no way for her to attend additional meetings. While reading the schedule of the conference, Lucy finds out that even with this approach of choosing the meetings there are quite many meetings she has to attend. Luckily, her good friend Max is one of the organisers of the conference and in particular responsible for the timetable. Max is unfortunately not able to cancel meetings or to reschedule them, but he can help Lucy in another way. Since the meetings are normally boring, nobody will pay too much attention if the topic changes. Therefore, whenever there are two meetings that overlap, he can combine them into a single meeting instead. Two meetings a and b overlap if $\\text{start}(a) \\le \\text{start}(b) \\le \\text{end}(a)$ or vice versa, and when they are combined the new meeting will start at time $\\min (\\text{start}(a),\\text{start}(b))$ and end at time $\\max (\\text{end}(a),\\text{end}(b))$. Max can then repeat this merging process and it is even possible to further combine these combined meetings with other meetings. Non-overlapping meetings cannot be combined as then people would notice that someone is tampering with the schedule. Lucy now wonders if she can reduce the number of meetings she has to attend with this method. If it is possible, how many such merges are necessary to reduce this number by at least one? Input The input consists of: One line with an integer n (2 <= n <= 10^6), the number of meetings. n lines describing the meetings, each with two integers a and b (0 <= a <= b <= 10^9), where a is the start time and b the end time of one of the given meetings. Output If it is possible to reduce the number of meetings Lucy has to attend, then output the minimum number of merging operations needed to do so. Otherwise output impossible.",
+  "ProblemDescriptionHtml": "<p>Lucy is very lazy. Her boss asked her to go to a conferenceand of course she wants her to go to as many meetings aspossible. But Lucy is lazy and so she decides to choose hermeetings such that all other meetings overlap with at least oneof the meetings she is attending. This way, her boss cannotcomplain as there is no way for her to attend additionalmeetings.</p><p>While reading the schedule of the conference, Lucy finds outthat even with this approach of choosing the meetings there arequite many meetings she has to attend. Luckily, her good friendMax is one of the organisers of the conference and inparticular responsible for the timetable. Max is unfortunatelynot able to cancel meetings or to reschedule them, but he canhelp Lucy in another way.</p><p>Since the meetings are normally boring, nobody will pay toomuch attention if the topic changes. Therefore, whenever thereare two meetings that overlap, he can combine them into asingle meeting instead. Two meetings <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> overlap if <span class=\"tex2jax_process\">$\\text{start}(a) \\le \\text{start}(b) \\le\\text{end}(a)$</span> or vice versa, and when they are combinedthe new meeting will start at time <span class=\"tex2jax_process\">$\\min(\\text{start}(a),\\text{start}(b))$</span> and end at time<span class=\"tex2jax_process\">$\\max(\\text{end}(a),\\text{end}(b))$</span>. Max can then repeat thismerging process and it is even possible to further combinethese combined meetings with other meetings. Non-overlappingmeetings cannot be combined as then people would notice thatsomeone is tampering with the schedule.</p><p>Lucy now wonders if she can reduce the number of meetingsshe has to attend with this method. If it is possible, how manysuch merges are necessary to reduce this number by at leastone?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^6$</span>), the numberof meetings.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> linesdescribing the meetings, each with two integers<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$0 \\leq a \\leq b \\leq 10^9$</span>),where <span class=\"tex2jax_process\">$a$</span> is the starttime and <span class=\"tex2jax_process\">$b$</span> the endtime of one of the given meetings.</p></li></ul><h2>Output</h2><p>If it is possible to reduce the number of meetings Lucy hasto attend, then output the minimum number of merging operationsneeded to do so. Otherwise output <tt class=\"ttfamily\">impossible</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10^6$</span>), the numberof meetings.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> linesdescribing the meetings, each with two integers<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$0 \\leq a \\leq b \\leq 10^9$</span>),where <span class=\"tex2jax_process\">$a$</span> is the starttime and <span class=\"tex2jax_process\">$b$</span> the endtime of one of the given meetings.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (2 <= n <= 10^6), the number of meetings. n lines describing the meetings, each with two integers a and b (0 <= a <= b <= 10^9), where a is the start time and b the end time of one of the given meetings."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to reduce the number of meetings Lucy hasto attend, then output the minimum number of merging operationsneeded to do so. Otherwise output <tt class=\"ttfamily\">impossible</tt>.</p>",
+    "text": "If it is possible to reduce the number of meetings Lucy has to attend, then output the minimum number of merging operations needed to do so. Otherwise output impossible."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n1 3\n2 5\n4 7\n6 9",
+      "output": "1"
+    },
+    {
+      "input": "5\n1 3\n4 7\n8 10\n2 5\n6 9",
+      "output": "2"
+    },
+    {
+      "input": "3\n1 2\n2 3\n3 4",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Felicia Lucke"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "2199",
+    "fullSolves": "1",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

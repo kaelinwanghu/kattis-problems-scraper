@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/stopcard",
+  "ProblemTitle": "StopCard",
+  "ProblemSlug": "stopcard",
+  "ProblemDescription": "Created with Imgflip GIF Generator Jacob is playing a very odd solo card game called StopCard. In this game, the deck consists of n cards where every card has one unique integer written on one side of it. The deck is shuffled randomly before the game is played. During each turn of the game, Jacob can choose to either take a card off the top of the deck and read that value, or not take a card off the deck and end the game. His final score for the game is the value of the last card taken from the deck. The deck will always have at least one card, and the first turn of the game must always be to draw the top card of the deck. Jacob has a basic understanding of optimal stopping theory, so he devises a plan to play the game somewhat effectively. His plan is to keep drawing cards for a predetermined number (c) of times, then to keep going until he sees a card that is larger than all the cards he previously saw, then to stop. His score will be the value written on that card. If he never sees a larger value on a card than the first cards he skipped, he would continue drawing until the deck runs out and would be left with a score equal to the number on the last card in the deck. What is Jacob’s expected score under this strategy? Input The input consists of a single test case. The first line contains two integers n and c denoting the number of cards in the deck ($0 < n \\le 64) and c$ is the number of cards Jacob will definitely draw ($0 \\le c < n). The second line contains n distinct integers a_ i (0 \\le a_ i \\le 10\\, 000$) - the numbers written on the cards in the deck, which may be given in any order. Output Output the expected score under Jacob’s strategy. Your answer will be considered correct if its absolute or relative error does not exceed 10^{-5}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/stopcard/file/statement/en/img-0001.png\" alt=\"/problems/stopcard/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Created with <a href=\"https://imgflip.com/gifgenerator\">Imgflip GIFGenerator</a></div></div><p>Jacob is playing a very odd solo card game called StopCard.In this game, the deck consists of <span class=\"tex2jax_process\">$n$</span> cards where every card has oneunique integer written on one side of it. The deck is shuffledrandomly before the game is played. During each turn of thegame, Jacob can choose to either take a card off the top of thedeck and read that value, or not take a card off the deck andend the game. His final score for the game is the value of thelast card taken from the deck. The deck will always have atleast one card, and the first turn of the game must always beto draw the top card of the deck.</p><p>Jacob has a basic understanding of optimal stopping theory,so he devises a plan to play the game somewhat effectively. Hisplan is to keep drawing cards for a predetermined number(<span class=\"tex2jax_process\">$c$</span>) of times, then tokeep going until he sees a card that is larger than all thecards he previously saw, then to stop. His score will be thevalue written on that card. If he never sees a larger value ona card than the first cards he skipped, he would continuedrawing until the deck runs out and would be left with a scoreequal to the number on the last card in the deck.</p><p>What is Jacob’s expected score under this strategy?</p><h2>Input</h2><p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$c$</span> denoting thenumber of cards in the deck (<span class=\"tex2jax_process\">$0&lt; n \\le 64$</span>) and <span class=\"tex2jax_process\">$c$</span> is the number of cards Jacob willdefinitely draw (<span class=\"tex2jax_process\">$0 \\le c &lt;n$</span>). The second line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$0 \\le a_ i \\le 10\\, 000$</span>) - thenumbers written on the cards in the deck, which may be given inany order.</p><h2>Output</h2><p>Output the expected score under Jacob’s strategy. Youranswer will be considered correct if its absolute or relativeerror does not exceed <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$c$</span> denoting thenumber of cards in the deck (<span class=\"tex2jax_process\">$0&lt; n \\le 64$</span>) and <span class=\"tex2jax_process\">$c$</span> is the number of cards Jacob willdefinitely draw (<span class=\"tex2jax_process\">$0 \\le c &lt;n$</span>). The second line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$a_ i$</span> (<span class=\"tex2jax_process\">$0 \\le a_ i \\le 10\\, 000$</span>) - thenumbers written on the cards in the deck, which may be given inany order.</p>",
+    "text": "The input consists of a single test case. The first line contains two integers n and c denoting the number of cards in the deck ($0 < n \\le 64) and c$ is the number of cards Jacob will definitely draw ($0 \\le c < n). The second line contains n distinct integers a_ i (0 \\le a_ i \\le 10\\, 000$) - the numbers written on the cards in the deck, which may be given in any order."
+  },
+  "OutputSection": {
+    "html": "<p>Output the expected score under Jacob’s strategy. Youranswer will be considered correct if its absolute or relativeerror does not exceed <span class=\"tex2jax_process\">$10^{-5}$</span>.</p>",
+    "text": "Output the expected score under Jacob’s strategy. Your answer will be considered correct if its absolute or relative error does not exceed 10^{-5}."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1\n0 1",
+      "output": "0.500000"
+    },
+    {
+      "input": "4 2\n0 4 8 6",
+      "output": "5.500000"
+    },
+    {
+      "input": "15 7\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15",
+      "output": "11.266667"
+    },
+    {
+      "input": "5 0\n10000 9832 3242 2 42",
+      "output": "4623.6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jacob Merizia"
+    ],
+    "source": "2017 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "329",
+    "fullSolves": "65",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

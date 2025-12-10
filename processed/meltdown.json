@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/meltdown",
+  "ProblemTitle": "Meltdown",
+  "ProblemSlug": "meltdown",
+  "ProblemDescription": "A polygon is lowered at a constant speed of v metres per minute from the air into a liquid that dissolves it at a constant speed of c metres per minute from all sides. Given a point (x,y) inside the polygon that moves with the polygon, determine when the liquid reaches the point. The border between air and liquid always has y-coordinate 0, and the liquid only eats away from the sides of the polygon in 2 dimensions. The polygon does not rotate as it is lowered into the liquid, and at time 0, it is not touching the liquid. Unlike the polygon, which is flat (2-dimensional), the liquid exists in three dimensions. Therefore, the liquid seeps into cavities in the polygon. For example, if the polygon is “cup-shaped”, the liquid can get “inside” the cup, as in the diagram below. Input The input consists of several test cases. The first line of each test case contains the five integers N, x, y, v, and c, where 3 <= N <= 30, -100 <= x <= 100, 1 <= y <= 100, and 1 <= c < v <= 10. The following N lines of the test case each contain one vertex of the polygon. The i-th line contains the two integers x, y, where -100 <= x <= 100, 1 <= y <= 100. The vertices of the polygon are given in counter-clockwise order. The border of the polygon does not intersect or touch itself, and the point (x,y) lies strictly inside the polygon—it does not lie on the border of the polygon. Input is terminated by a line containing 0 0 0 0 0. These zeros are not a test case and should not be processed. Output For each test case, output the first time in minutes that the liquid reaches the specified point, rounded to four decimal places.",
+  "ProblemDescriptionHtml": "<p>A polygon is lowered at a constant speed of <span class=\"tex2jax_process\">$v$</span> metres per minute from the airinto a liquid that dissolves it at a constant speed of<span class=\"tex2jax_process\">$c$</span> metres per minute fromall sides. Given a point <span class=\"tex2jax_process\">$(x,y)$</span> inside the polygon that moveswith the polygon, determine when the liquid reaches thepoint.</p><p>The border between air and liquid always has y-coordinate 0,and the liquid only eats away from the sides of the polygon in2 dimensions. The polygon does not rotate as it is lowered intothe liquid, and at time 0, it is not touching the liquid.</p><p>Unlike the polygon, which is flat (2-dimensional), theliquid exists in three dimensions. Therefore, the liquid seepsinto cavities in the polygon. For example, if the polygon is“cup-shaped”, the liquid can get “inside” the cup, as in thediagram below.</p><center><img src=\"/problems/meltdown/file/statement/en/img-0001.png\" alt=\"\\includegraphics{Ddiag}\" style=\"width:; height:\"></center><h2>Input</h2><p>The input consists of several test cases.</p><p>The first line of each test case contains the five integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$c$</span>, where <span class=\"tex2jax_process\">$3 \\leq N \\leq 30$</span>, <span class=\"tex2jax_process\">$-100 \\leq x \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq y \\leq 100$</span>, and <span class=\"tex2jax_process\">$1 \\leq c &lt; v \\leq 10$</span>.</p><p>The following <span class=\"tex2jax_process\">$N$</span> linesof the test case each contain one vertex of the polygon. The<span class=\"tex2jax_process\">$i$</span>-th line contains thetwo integers <span class=\"tex2jax_process\">$x$</span>,<span class=\"tex2jax_process\">$y$</span>, where <span class=\"tex2jax_process\">$-100 \\leq x \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq y \\leq 100$</span>.</p><p>The vertices of the polygon are given in counter-clockwiseorder. The border of the polygon does not intersect or touchitself, and the point <span class=\"tex2jax_process\">$(x,y)$</span> lies strictly inside thepolygon—it does not lie on the border of the polygon.</p><p>Input is terminated by a line containing <tt class=\"ttfamily\">0 0 0 0 0</tt>. These zeros are not a test case andshould not be processed.</p><h2>Output</h2><p>For each test case, output the first time in minutes thatthe liquid reaches the specified point, rounded to four decimalplaces.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of several test cases.</p><p>The first line of each test case contains the five integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$c$</span>, where <span class=\"tex2jax_process\">$3 \\leq N \\leq 30$</span>, <span class=\"tex2jax_process\">$-100 \\leq x \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq y \\leq 100$</span>, and <span class=\"tex2jax_process\">$1 \\leq c &lt; v \\leq 10$</span>.</p><p>The following <span class=\"tex2jax_process\">$N$</span> linesof the test case each contain one vertex of the polygon. The<span class=\"tex2jax_process\">$i$</span>-th line contains thetwo integers <span class=\"tex2jax_process\">$x$</span>,<span class=\"tex2jax_process\">$y$</span>, where <span class=\"tex2jax_process\">$-100 \\leq x \\leq 100$</span>, <span class=\"tex2jax_process\">$1 \\leq y \\leq 100$</span>.</p><p>The vertices of the polygon are given in counter-clockwiseorder. The border of the polygon does not intersect or touchitself, and the point <span class=\"tex2jax_process\">$(x,y)$</span> lies strictly inside thepolygon—it does not lie on the border of the polygon.</p><p>Input is terminated by a line containing <tt class=\"ttfamily\">0 0 0 0 0</tt>. These zeros are not a test case andshould not be processed.</p>",
+    "text": "The input consists of several test cases. The first line of each test case contains the five integers N, x, y, v, and c, where 3 <= N <= 30, -100 <= x <= 100, 1 <= y <= 100, and 1 <= c < v <= 10. The following N lines of the test case each contain one vertex of the polygon. The i-th line contains the two integers x, y, where -100 <= x <= 100, 1 <= y <= 100. The vertices of the polygon are given in counter-clockwise order. The border of the polygon does not intersect or touch itself, and the point (x,y) lies strictly inside the polygon—it does not lie on the border of the polygon. Input is terminated by a line containing 0 0 0 0 0. These zeros are not a test case and should not be processed."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output the first time in minutes thatthe liquid reaches the specified point, rounded to four decimalplaces.</p>",
+    "text": "For each test case, output the first time in minutes that the liquid reaches the specified point, rounded to four decimal places."
+  },
+  "SampleIO": [
+    {
+      "input": "4 0 50 2 1\n-1 10\n1 10\n1 90\n-1 90\n0 0 0 0 0",
+      "output": "25.8660"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Malcolm Sharpe"
+    ],
+    "source": "Waterloo Programming Contest 2009-10-03",
+    "fastest": "0.00",
+    "shortest": "534",
+    "fullSolves": "44",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

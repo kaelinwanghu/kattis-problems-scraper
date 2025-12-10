@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/hastyhash",
+  "ProblemTitle": "Hasty Hash",
+  "ProblemSlug": "hastyhash",
+  "ProblemDescription": "Hubert the dastardly villain is at it again. In order to foil his evil plot (to take over the world, of course—the details are unimportant), you need to use his credentials to log into his doomsday device and cancel the countdown. (Of course, all doomsday devices these days are IoT-enabled and come with a web-based administrative console.) Fortunately for you (and the world), Hubert knows far less about security than he does about plotting world domination. After taking him out for drinks and asking a few leading questions, you now know that his password is a string of exactly 5 uppercase English letters; unfortunately, he passed out before you could extract the actual password. But you also managed to hack into his server and steal a hashed version of his password. Based on some questions Hubert asked on StackOverflow, you suspect he used the FNV-1a hash algorithm for this purpose, perhaps under the misguided apprehension that it would be more secure to use a hash algorithm that no one else uses. Your job now is to figure out what passwords could possibly result in the given hash. If you can narrow it down to just a few, trying each one should be no problem. The 32-bit FNV-1a hash algorithm takes as input a list of bytes and produces a 32-bit hash value, as follows: Initialize \\mathit{hash} to the FNV offset basis (defined below). For each byte b in the input, from first to last: Set \\mathit{hash} to the bitwise exclusive or (XOR) of itself with b. Multiply \\mathit{hash} by the FNV prime and reduce the result modulo 2^{32}. Output the value of \\mathit{hash}. For the 32-bit version of FNV-1a, the FNV offset basis and FNV prime are defined as follows: FNV offset basis = $2\\, 166\\, 136\\, 261$ FNV prime = $2^{24} + 2^8 + 147 = 16\\, 777\\, 619$ Input The first and only line of input contains an integer n, where $0 <= n < 2^{32}$. Output Output all strings of exactly 5 uppercase letters which hash to n, one per line. If there are multiple such strings, output them in lexicographic (dictionary) order. If there are no such strings, print impossible.",
+  "ProblemDescriptionHtml": "<p>Hubert the dastardly villain is at it again. In order tofoil his evil plot (to take over the world, of course—thedetails are unimportant), you need to use his credentials tolog into his doomsday device and cancel the countdown. (Ofcourse, all doomsday devices these days are IoT-enabled andcome with a web-based administrative console.)</p><p>Fortunately for you (and the world), Hubert knows far lessabout security than he does about plotting world domination.After taking him out for drinks and asking a few leadingquestions, you now know that his password is a string ofexactly <span class=\"tex2jax_process\">$5$</span> uppercaseEnglish letters; unfortunately, he passed out before you couldextract the actual password. But you also managed to hack intohis server and steal a hashed version of his password. Based onsome questions Hubert asked on StackOverflow, you suspect heused the FNV-1a hash algorithm for this purpose, perhaps underthe misguided apprehension that it would be more secure to usea hash algorithm that no one else uses. Your job now is tofigure out what passwords could possibly result in the givenhash. If you can narrow it down to just a few, trying each oneshould be no problem.</p><p>The <span class=\"tex2jax_process\">$32$</span>-bit FNV-1ahash algorithm takes as input a list of bytes and produces a<span class=\"tex2jax_process\">$32$</span>-bit hash value, asfollows:</p><ul class=\"itemize\"><li><p>Initialize <span class=\"tex2jax_process\">$\\mathit{hash}$</span> to the <em>FNVoffset basis</em> (defined below).</p></li><li><p>For each byte <span class=\"tex2jax_process\">$b$</span>in the input, from first to last:</p><ul class=\"itemize\"><li><p>Set <span class=\"tex2jax_process\">$\\mathit{hash}$</span> to the bitwiseexclusive or (XOR) of itself with <span class=\"tex2jax_process\">$b$</span>.</p></li><li><p>Multiply <span class=\"tex2jax_process\">$\\mathit{hash}$</span> by the <em>FNVprime</em> and reduce the result modulo <span class=\"tex2jax_process\">$2^{32}$</span>.</p></li></ul></li><li><p>Output the value of <span class=\"tex2jax_process\">$\\mathit{hash}$</span>.</p></li></ul><p>For the <span class=\"tex2jax_process\">$32$</span>-bitversion of FNV-1a, the <em>FNV offset basis</em> and <em>FNVprime</em> are defined as follows:</p><ul class=\"itemize\"><li><p>FNV offset basis = <span class=\"tex2jax_process\">$2\\,166\\, 136\\, 261$</span></p></li><li><p>FNV prime = <span class=\"tex2jax_process\">$2^{24} + 2^8+ 147 = 16\\, 777\\, 619$</span></p></li></ul><h2>Input</h2><p>The first and only line of input contains aninteger&nbsp;<span class=\"tex2jax_process\">$n$</span>, where<span class=\"tex2jax_process\">$0 \\leq n &lt;2^{32}$</span>.</p><h2>Output</h2><p>Output all strings of exactly <span class=\"tex2jax_process\">$5$</span> uppercase letters which hash to<span class=\"tex2jax_process\">$n$</span>, one per line. Ifthere are multiple such strings, output them in lexicographic(dictionary) order. If there are no such strings, print<tt class=\"ttfamily\">impossible</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first and only line of input contains aninteger&nbsp;<span class=\"tex2jax_process\">$n$</span>, where<span class=\"tex2jax_process\">$0 \\leq n &lt;2^{32}$</span>.</p>",
+    "text": "The first and only line of input contains an integer n, where $0 <= n < 2^{32}$."
+  },
+  "OutputSection": {
+    "html": "<p>Output all strings of exactly <span class=\"tex2jax_process\">$5$</span> uppercase letters which hash to<span class=\"tex2jax_process\">$n$</span>, one per line. Ifthere are multiple such strings, output them in lexicographic(dictionary) order. If there are no such strings, print<tt class=\"ttfamily\">impossible</tt>.</p>",
+    "text": "Output all strings of exactly 5 uppercase letters which hash to n, one per line. If there are multiple such strings, output them in lexicographic (dictionary) order. If there are no such strings, print impossible."
+  },
+  "SampleIO": [
+    {
+      "input": "2118017030",
+      "output": "HORSE"
+    },
+    {
+      "input": "123456789",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "Consortium for Computing Sciences in Colleges Mid-South Programming Contest 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "242",
+    "fullSolves": "26",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

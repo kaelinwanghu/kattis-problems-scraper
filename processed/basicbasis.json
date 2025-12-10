@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/basicbasis",
+  "ProblemTitle": "Basic Basis",
+  "ProblemSlug": "basicbasis",
+  "ProblemDescription": "You are given a sequence of n bit strings b_1, b_2, \\ldots , b_ n, each with k * 4 bits. You are also given another sequence of m bit strings a_1, a_2, \\ldots , a_ m, each also with k * 4 bits. Let f(x) denote the minimum index i such that it is possible to take a non-empty subset of b_1, b_2, \\ldots , b_ i, XOR them all together, and get x. If there is no such index, $f(x) = -1$. Print the values $f(a_1), f(a_2), \\ldots , f(a_ m)$. Input The first line of input contains three integers n ($1 \\le n \\le 1\\, 000), m (1 \\le m \\le 1\\, 000) and k (1 \\le k \\le 40), where n$ is the length of sequence b, m is the length of sequence a, and the elements of both sequences are bit strings with k * 4 bits. Each of the next n lines contains a hexadecimal representation of b_ i as a string of length k. The strings consist only of hexadecimal digits (‘0’–‘9’ and ‘a’–‘f’). Then, each of the next m lines contains a hexadecimal representation of a_ i in the same format as above. Output Output m lines with a single integer on each line, where the integer on the ith line is f(a_ i).",
+  "ProblemDescriptionHtml": "<p>You are given a sequence of <span class=\"tex2jax_process\">$n$</span> bit strings <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_ n$</span>, each with<span class=\"tex2jax_process\">$k \\times 4$</span> bits.</p><p>You are also given another sequence of <span class=\"tex2jax_process\">$m$</span> bit strings <span class=\"tex2jax_process\">$a_1, a_2, \\ldots , a_ m$</span>, each alsowith <span class=\"tex2jax_process\">$k \\times 4$</span>bits.</p><p>Let <span class=\"tex2jax_process\">$f(x)$</span> denote theminimum index <span class=\"tex2jax_process\">$i$</span> suchthat it is possible to take a non-empty subset of <span class=\"tex2jax_process\">$b_1, b_2, \\ldots , b_ i$</span>, XOR themall together, and get <span class=\"tex2jax_process\">$x$</span>.If there is no such index, <span class=\"tex2jax_process\">$f(x)= -1$</span>.</p><p>Print the values <span class=\"tex2jax_process\">$f(a_1),f(a_2), \\ldots , f(a_ m)$</span>.</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le 1\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 40$</span>), where <span class=\"tex2jax_process\">$n$</span> is the length of sequence<span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$m$</span> is the length of sequence<span class=\"tex2jax_process\">$a$</span>, and the elements ofboth sequences are bit strings with <span class=\"tex2jax_process\">$k \\times 4$</span> bits.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a hexadecimal representation of <span class=\"tex2jax_process\">$b_ i$</span> as a string of length<span class=\"tex2jax_process\">$k$</span>. The strings consistonly of hexadecimal digits (‘<tt class=\"ttfamily\">0</tt>’–‘<tt class=\"ttfamily\">9</tt>’ and‘<tt class=\"ttfamily\">a</tt>’–‘<tt class=\"ttfamily\">f</tt>’).</p><p>Then, each of the next <span class=\"tex2jax_process\">$m$</span> lines contains a hexadecimalrepresentation of <span class=\"tex2jax_process\">$a_ i$</span>in the same format as above.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$m$</span> lines with asingle integer on each line, where the integer on the<span class=\"tex2jax_process\">$i$</span>th line is <span class=\"tex2jax_process\">$f(a_ i)$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le m \\le 1\\, 000$</span>) and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1\\le k \\le 40$</span>), where <span class=\"tex2jax_process\">$n$</span> is the length of sequence<span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$m$</span> is the length of sequence<span class=\"tex2jax_process\">$a$</span>, and the elements ofboth sequences are bit strings with <span class=\"tex2jax_process\">$k \\times 4$</span> bits.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a hexadecimal representation of <span class=\"tex2jax_process\">$b_ i$</span> as a string of length<span class=\"tex2jax_process\">$k$</span>. The strings consistonly of hexadecimal digits (‘<tt class=\"ttfamily\">0</tt>’–‘<tt class=\"ttfamily\">9</tt>’ and‘<tt class=\"ttfamily\">a</tt>’–‘<tt class=\"ttfamily\">f</tt>’).</p><p>Then, each of the next <span class=\"tex2jax_process\">$m$</span> lines contains a hexadecimalrepresentation of <span class=\"tex2jax_process\">$a_ i$</span>in the same format as above.</p>",
+    "text": "The first line of input contains three integers n ($1 \\le n \\le 1\\, 000), m (1 \\le m \\le 1\\, 000) and k (1 \\le k \\le 40), where n$ is the length of sequence b, m is the length of sequence a, and the elements of both sequences are bit strings with k * 4 bits. Each of the next n lines contains a hexadecimal representation of b_ i as a string of length k. The strings consist only of hexadecimal digits (‘0’–‘9’ and ‘a’–‘f’). Then, each of the next m lines contains a hexadecimal representation of a_ i in the same format as above."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$m$</span> lines with asingle integer on each line, where the integer on the<span class=\"tex2jax_process\">$i$</span>th line is <span class=\"tex2jax_process\">$f(a_ i)$</span>.</p>",
+    "text": "Output m lines with a single integer on each line, where the integer on the ith line is f(a_ i)."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5 2\n02\ne1\nfa\n02\ne3\n1b\ne1\nff",
+      "output": "1\n2\n3\n2\n-1"
+    },
+    {
+      "input": "5 6 2\n01\n02\n04\n08\n10\n01\n02\n03\n04\n05\n64",
+      "output": "1\n2\n2\n3\n3\n-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "source": "2020 ICPC North America Regionals (March 6 2021)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "760",
+    "fullSolves": "47",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "70"
+    ]
+  }
+}

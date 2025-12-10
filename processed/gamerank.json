@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/gamerank",
+  "ProblemTitle": "Game Rank",
+  "ProblemSlug": "gamerank",
+  "ProblemDescription": "Picture by Gonkasth on DeviantArt, cc by-nd The gaming company Sandstorm is developing an online two player game. You have been asked to implement the ranking system. All players have a rank determining their playing strength which gets updated after every game played. There are 25 regular ranks, and an extra rank, “Legend”, above that. The ranks are numbered in decreasing order, 25 being the lowest rank, 1 the second highest rank, and Legend the highest rank. Each rank has a certain number of “stars” that one needs to gain before advancing to the next rank. If a player wins a game, she gains a star. If before the game the player was on rank 6-25, and this was the third or more consecutive win, she gains an additional bonus star for that win. When she has all the stars for her rank (see list below) and gains another star, she will instead gain one rank and have one star on the new rank. For instance, if before a winning game the player had all the stars on her current rank, she will after the game have gained one rank and have 1 or 2 stars (depending on whether she got a bonus star) on the new rank. If on the other hand she had all stars except one on a rank, and won a game that also gave her a bonus star, she would gain one rank and have 1 star on the new rank. If a player on rank 1-20 loses a game, she loses a star. If a player has zero stars on a rank and loses a star, she will lose a rank and have all stars minus one on the rank below. However, one can never drop below rank 20 (losing a game at rank 20 with no stars will have no effect). If a player reaches the Legend rank, she will stay legend no matter how many losses she incurs afterwards. The number of stars on each rank are as follows: Rank 25-21: 2 stars Rank 20-16: 3 stars Rank 15-11: 4 stars Rank 10-1: 5 stars A player starts at rank 25 with no stars. Given the match history of a player, what is her rank at the end of the sequence of matches? Input The input consists of a single line describing the sequence of matches. Each character corresponds to one game; ‘W’ represents a win and ‘L’ a loss. The length of the line is between 1 and 10\\, 000 characters (inclusive). Output Output a single line containing a rank after having played the given sequence of games; either an integer between 1 and 25 or “Legend”.",
+  "ProblemDescriptionHtml": "<div style=\"width:37.00%\" class=\"illustration\"><img src=\"/problems/gamerank/file/statement/en/img-0001.png\" alt=\"/problems/gamerank/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"><a href=\"http://gonkasth.deviantart.com/art/Hearthstone-Heroes-of-Warcraft-ICON-625272708\">Picture</a> by Gonkasth on DeviantArt, cc by-nd</div></div>The gaming company Sandstorm is developing an online twoplayer game. You have been asked to implement the rankingsystem. All players have a rank determining their playingstrength which gets updated after every game played. There are<span class=\"tex2jax_process\">$25$</span> regular ranks, and anextra rank, “Legend”, above that. The ranks are numbered indecreasing order, <span class=\"tex2jax_process\">$25$</span>being the lowest rank, <span class=\"tex2jax_process\">$1$</span>the second highest rank, and Legend the highest rank.<p>Each rank has a certain number of “stars” that one needs togain before advancing to the next rank. If a player wins agame, she gains a star. If before the game the player was onrank <span class=\"tex2jax_process\">$6$</span>-<span class=\"tex2jax_process\">$25$</span>, and this was the third or moreconsecutive win, she gains an additional bonus star for thatwin. When she has all the stars for her rank (see list below)and gains another star, she will instead gain one rank and haveone star on the new rank.</p><p>For instance, if before a winning game the player had allthe stars on her current rank, she will after the game havegained one rank and have <span class=\"tex2jax_process\">$1$</span> or <span class=\"tex2jax_process\">$2$</span> stars (depending on whether shegot a bonus star) on the new rank. If on the other hand she hadall stars except one on a rank, and won a game that also gaveher a bonus star, she would gain one rank and have <span class=\"tex2jax_process\">$1$</span> star on the new rank.</p><p>If a player on rank <span class=\"tex2jax_process\">$1$</span>-<span class=\"tex2jax_process\">$20$</span> loses a game, she loses a star.If a player has zero stars on a rank and loses a star, she willlose a rank and have all stars minus one on the rank below.However, one can never drop below rank <span class=\"tex2jax_process\">$20$</span> (losing a game at rank<span class=\"tex2jax_process\">$20$</span> with no stars willhave no effect).</p><p>If a player reaches the Legend rank, she will stay legend nomatter how many losses she incurs afterwards.</p><p>The number of stars on each rank are as follows:</p><ul class=\"itemize\"><li><p>Rank <span class=\"tex2jax_process\">$25$</span>-<span class=\"tex2jax_process\">$21$</span>: <span class=\"tex2jax_process\">$2$</span> stars</p></li><li><p>Rank <span class=\"tex2jax_process\">$20$</span>-<span class=\"tex2jax_process\">$16$</span>: <span class=\"tex2jax_process\">$3$</span> stars</p></li><li><p>Rank <span class=\"tex2jax_process\">$15$</span>-<span class=\"tex2jax_process\">$11$</span>: <span class=\"tex2jax_process\">$4$</span> stars</p></li><li><p>Rank <span class=\"tex2jax_process\">$10$</span>-<span class=\"tex2jax_process\">$1$</span>: <span class=\"tex2jax_process\">$5$</span> stars</p></li></ul><p>A player starts at rank <span class=\"tex2jax_process\">$25$</span> with no stars. Given the matchhistory of a player, what is her rank at the end of thesequence of matches?</p><h2>Input</h2><p>The input consists of a single line describing the sequenceof matches. Each character corresponds to one game; ‘<tt class=\"ttfamily\">W</tt>’ represents a win and ‘<tt class=\"ttfamily\">L</tt>’ a loss. The length of the line is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span> characters (inclusive).</p><h2>Output</h2><p>Output a single line containing a rank after having playedthe given sequence of games; either an integer between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$25$</span> or “<tt class=\"ttfamily\">Legend</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line describing the sequenceof matches. Each character corresponds to one game; ‘<tt class=\"ttfamily\">W</tt>’ represents a win and ‘<tt class=\"ttfamily\">L</tt>’ a loss. The length of the line is between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span> characters (inclusive).</p>",
+    "text": "The input consists of a single line describing the sequence of matches. Each character corresponds to one game; ‘W’ represents a win and ‘L’ a loss. The length of the line is between 1 and 10\\, 000 characters (inclusive)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing a rank after having playedthe given sequence of games; either an integer between<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$25$</span> or “<tt class=\"ttfamily\">Legend</tt>”.</p>",
+    "text": "Output a single line containing a rank after having played the given sequence of games; either an integer between 1 and 25 or “Legend”."
+  },
+  "SampleIO": [
+    {
+      "input": "WW",
+      "output": "25"
+    },
+    {
+      "input": "WWW",
+      "output": "24"
+    },
+    {
+      "input": "WWWW",
+      "output": "23"
+    },
+    {
+      "input": "WLWLWLWL",
+      "output": "24"
+    },
+    {
+      "input": "WWWWWWWWWLLWW",
+      "output": "19"
+    },
+    {
+      "input": "WWWWWWWWWLWWL",
+      "output": "18"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jimmy Mårdell"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "227",
+    "fullSolves": "1465",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

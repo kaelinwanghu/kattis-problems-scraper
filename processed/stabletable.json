@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/stabletable",
+  "ProblemTitle": "Stable Table",
+  "ProblemSlug": "stabletable",
+  "ProblemDescription": "Avant-garde carpenter Mort S. Tenon specializes in assembling furniture out of odd-shaped pieces of wood. Using strong glue and cleverly-hidden weights and floor anchors, Tenon can make tables that appear to defy gravity, as shown in Figure b. He begins by creating a rectangular block composed of pieces of wood whose vertical cross-sections are rectilinear polygons, that is, polygons whose sides are either horizontal or vertical. Some of these pieces may have holes containing other pieces. Then he removes as many pieces as possible, leaving a structure consisting of the smallest possible number of stable pieces that include the entire top surface of the rectangular block. For aesthetic reasons (something having to do with patterns of wood grain), Mort never has more than two pieces forming the table’s top surface. Figure a shows an initial rectangular block with cuts. By removing the pieces numbered 1 and 2, 4 through 7, and 11 and 12, he produces the stable table shown in Figure b. A piece is considered stable if either it is directly in contact with the floor or at least one of its horizontal edges lies above and is in contact with a horizontal edge of a stable piece. The region of contact between two adjacent pieces must have positive area in order for the contact to be stable; contact only along a corner is not sufficient. (a) Original rectangular block (b) A five-piece stable table Figure 1: Illustration of Sample Input 1 Given a description of the initial rectangular block of pieces, help Mort determine a stable table with the minimum number of pieces. Input The first line of input contains two positive integers h and w ($1 \\le h,w \\le 100$), the height and width of the initial block of pieces. Each of the remaining h lines contains w positive integers describing which piece is associated with each 1* 1 unit of the block. Pieces all have distinct numbers from 1 up through the number of pieces in the block. There can be at most 9\\, 902 pieces since the first row of input can have at most two piece numbers. Pieces may have holes containing other pieces; each piece is connected using shared edges among the $1* 1$ units comprising the piece. Output Output a single integer equal to the minimum number of pieces in a stable table.",
+  "ProblemDescriptionHtml": "<p>Avant-garde carpenter Mort S. Tenon specializes inassembling furniture out of odd-shaped pieces of wood. Usingstrong glue and cleverly-hidden weights and floor anchors,Tenon can make tables that appear to defy gravity, as shown inFigure b. He begins by creating a rectangular block composed ofpieces of wood whose vertical cross-sections are rectilinearpolygons, that is, polygons whose sides are either horizontalor vertical. Some of these pieces may have holes containingother pieces. Then he removes as many pieces as possible,leaving a structure consisting of the smallest possible numberof stable pieces that include the entire top surface of therectangular block. For aesthetic reasons (something having todo with patterns of wood grain), Mort never has more than twopieces forming the table’s top surface.</p><p>Figure a shows an initial rectangular block with cuts. Byremoving the pieces numbered <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$4$</span> through <span class=\"tex2jax_process\">$7$</span>, and <span class=\"tex2jax_process\">$11$</span> and <span class=\"tex2jax_process\">$12$</span>, he produces the stable tableshown in Figure b. A piece is considered stable if either it isdirectly in contact with the floor or at least one of itshorizontal edges lies above and is in contact with a horizontaledge of a stable piece. The region of contact between twoadjacent pieces must have positive area in order for thecontact to be stable; contact only along a corner is notsufficient.</p><div id=\"a0000000004\" class=\"figure\"><center><table class=\"subfigure\" id=\"fig:before\" style=\"display:inline-table\"><tbody><tr><td><img src=\"/problems/stabletable/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=.45\\textwidth ]{before.jpg}\" style=\"width:45.00%\"></td></tr><tr><td style=\"text-align:center\">(a) <span>Originalrectangular block</span></td></tr></tbody></table><table class=\"subfigure\" id=\"fig:after\" style=\"display:inline-table\"><tbody><tr><td><img src=\"/problems/stabletable/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=.45\\textwidth ]{after.jpg}\" style=\"width:45.00%\"></td></tr><tr><td style=\"text-align:center\">(b) <span>A five-piecestable table</span></td></tr></tbody></table><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1</div></center></div><p>Given a description of the initial rectangular block ofpieces, help Mort determine a stable table with the minimumnumber of pieces.</p><h2>Input</h2><p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le h,w \\le 100$</span>), the height and width of the initialblock of pieces. Each of the remaining <span class=\"tex2jax_process\">$h$</span> lines contains <span class=\"tex2jax_process\">$w$</span> positive integers describing whichpiece is associated with each <span class=\"tex2jax_process\">$1\\times 1$</span> unit of the block. Piecesall have distinct numbers from <span class=\"tex2jax_process\">$1$</span> up through the number of pieces inthe block. There can be at most <span class=\"tex2jax_process\">$9\\, 902$</span> pieces since the first rowof input can have at most two piece numbers. Pieces may haveholes containing other pieces; each piece is connected usingshared edges among the <span class=\"tex2jax_process\">$1\\times1$</span> units comprising the piece.</p><h2>Output</h2><p>Output a single integer equal to the minimum number ofpieces in a stable table.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$h$</span> and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\le h,w \\le 100$</span>), the height and width of the initialblock of pieces. Each of the remaining <span class=\"tex2jax_process\">$h$</span> lines contains <span class=\"tex2jax_process\">$w$</span> positive integers describing whichpiece is associated with each <span class=\"tex2jax_process\">$1\\times 1$</span> unit of the block. Piecesall have distinct numbers from <span class=\"tex2jax_process\">$1$</span> up through the number of pieces inthe block. There can be at most <span class=\"tex2jax_process\">$9\\, 902$</span> pieces since the first rowof input can have at most two piece numbers. Pieces may haveholes containing other pieces; each piece is connected usingshared edges among the <span class=\"tex2jax_process\">$1\\times1$</span> units comprising the piece.</p>",
+    "text": "The first line of input contains two positive integers h and w ($1 \\le h,w \\le 100$), the height and width of the initial block of pieces. Each of the remaining h lines contains w positive integers describing which piece is associated with each 1* 1 unit of the block. Pieces all have distinct numbers from 1 up through the number of pieces in the block. There can be at most 9\\, 902 pieces since the first row of input can have at most two piece numbers. Pieces may have holes containing other pieces; each piece is connected using shared edges among the $1* 1$ units comprising the piece."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer equal to the minimum number ofpieces in a stable table.</p>",
+    "text": "Output a single integer equal to the minimum number of pieces in a stable table."
+  },
+  "SampleIO": [
+    {
+      "input": "8 12\n13 13 13 13 13 13 13 13 3 3 3 3\n13 13 13 13 13 13 13 13 3 2 2 3\n13 13 13 1 1 13 13 13 3 3 3 3\n13 13 13 1 1 13 13 13 8 11 11 11\n13 13 13 13 13 7 8 8 8 11 11 11\n13 13 13 13 13 7 9 9 9 11 11 11\n4 4 4 4 6 6 10 10 10 11 12 12\n5 5 5 5 6 6 10 12 12 12 12 12",
+      "output": "5"
+    },
+    {
+      "input": "3 4\n8 8 8 8\n5 6 7 8\n1 2 3 4",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2021 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1031",
+    "fullSolves": "68",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Association for Cool Machineries (Part 1) &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Association for Cool Machineries (Part 1)
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Association for Cool Machineries (Part 1)</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Association for Cool Machineries (Part 1)</h1>
+                                                                                    
+  <div class="problembody">
+    <p>You are the boss of <span class="scshape">ACM</span>
+    (Association for Cool Machineries), an upstanding company with
+    a single goal of world domination.</p>
+
+    <p>Like all other world domination oriented villains, you dream
+    of having a gigantic evil robot doing evil deeds. I mean, is
+    there anyone who can resist the urge of having your own
+    personal gigantic laser-firing robot? Thus, it is to your
+    ultimate joy when the scientific committee of <span class=
+    "scshape">ACM</span> told you about their success in inventing
+    a prototype for the GL-bot (shorthand for Giant Laser
+    Robot).</p>
+
+    <p>As a demonstration, they have placed GL-bot on a field
+    modeled as an <span class="tex2jax_process">$N \times N$</span>
+    grid. Each cell in the grid is either empty or impassable. All
+    cells on the borders of the grid are impassable. GL-bot is
+    initially located on one of these empty cells.</p>
+
+    <p>The GL-bot’s behavior is programmed with a string of length
+    at most <span class="tex2jax_process">$N$</span>. Each
+    character in the string is either <tt class=
+    "ttfamily">&lt;</tt>, <tt class="ttfamily">&gt;</tt>,
+    <tt class="ttfamily">^</tt>, or <tt class="ttfamily">v</tt>,
+    denoting four directions of movement. GL-bot will continuously
+    move on the grid according to this string. The movement works
+    as follows. GL-bot considers the characters in the string one
+    by one, starting from the first character until the last
+    character, and then loop back to the first character and
+    repeat. GL-bot performs a movement depending on the character
+    being considered (for the images below, black cells denote
+    impassable cells, while white cells denote empty cells):</p>
+
+    <ul class="itemize">
+      <li>
+        <p><tt class="ttfamily">&lt;</tt>: GL-bot moves to the left
+        one step, if able.</p>
+
+        <p><img src=
+        "/problems/cool1/file/statement/en/img-0001.jpg" alt=
+        "\includegraphics{left.jpg}" style="width:; height:"></p>
+      </li>
+
+      <li>
+        <p><tt class="ttfamily">&gt;</tt>: GL-bot moves to the
+        right one step, if able.</p>
+
+        <p><img src=
+        "/problems/cool1/file/statement/en/img-0002.jpg" alt=
+        "\includegraphics{right.jpg}" style="width:; height:"></p>
+      </li>
+
+      <li>
+        <p><tt class="ttfamily">v</tt>: GL-bot moves down one step,
+        if able.</p>
+
+        <p><img src=
+        "/problems/cool1/file/statement/en/img-0003.jpg" alt=
+        "\includegraphics{down.jpg}" style="width:; height:"></p>
+      </li>
+
+      <li>
+        <p><tt class="ttfamily">^</tt>: GL-bot moves up one step,
+        if able.</p>
+
+        <p><img src=
+        "/problems/cool1/file/statement/en/img-0004.jpg" alt=
+        "\includegraphics{up.jpg}" style="width:; height:"></p>
+      </li>
+    </ul>
+
+    <p>More specifically, GL-bot moves one cell from its current
+    location to the location as determined by the character.
+    However, if the new location is impassable, the robot does not
+    perform the move, and this movement is skipped. GL-bot then
+    considers the next character in the program.</p>
+
+    <p>The trail of GL-bot is the (possibly infinite) sequence of
+    (possibly non-distinct) cells of the grid that GL-bot traverses
+    in order. The trail can be viewed to be generated as follows:
+    initially, before GL-bot performs any movement, the trail
+    contains one element: the initial location of GL-bot. Whenever
+    GL-bot moves into a different cell, the new location of GL-bot
+    is added to the trail. In particular, this implies that no two
+    consecutive cells in the trail are the same — if the robot is
+    unable to move in a particular direction because it was
+    occupied by an impassable cell, the trail is not extended.</p>
+
+    <p>You giggle giddily as you watch GL-bot move. For some
+    program and for some grid configuration, GL-bot will never stop
+    moving, no matter how long time has passed. It can be proven
+    that in this case, the trail will eventually end up repeating a
+    continuous subsequence of itself. But you…, you don’t see such
+    a thing. What you see is a robot that moves perpetually, as if
+    it is sapient. Your fascination with GL-bot leaves the
+    scientific committee worried, as GL-bot is not actually sapient
+    yet (it just needs a few more tweaks). Thus, they attempt to
+    convince you by showing that the movement is simply follows a
+    pattern. If the length of the trail of the robot is finite, you
+    should output <span class="tex2jax_process">$1$</span>.
+    Otherwise, let <span class="tex2jax_process">$X$</span> be the
+    smallest integer such that the suffix of the trail will be a
+    repetition of a continuous subsequence of the trail of length
+    exactly <span class="tex2jax_process">$X$</span>. Find
+    <span class="tex2jax_process">$X$</span>.</p>
+
+    <h2>Input</h2>
+
+    <p>The first line contains a non-negative integer <span class=
+    "tex2jax_process">$3 \leq N \leq 200$</span>, denoting both the
+    dimension of the field and the maximum possible length of
+    GL-bot’s program.</p>
+
+    <p>The next line contains a non-empty string of length at most
+    <span class="tex2jax_process">$N$</span>, consisting only of
+    the characters <tt class="ttfamily">&lt;</tt>, <tt class=
+    "ttfamily">&gt;</tt>, <tt class="ttfamily">^</tt>, and
+    <tt class="ttfamily">v</tt>. This string denotes GL-bot’s
+    program.</p>
+
+    <p>Thereafter follows <span class="tex2jax_process">$N$</span>
+    lines, each consists of a string consisting of <span class=
+    "tex2jax_process">$N$</span> characters. Each line describes a
+    row of the grid — the <span class=
+    "tex2jax_process">$j$</span>-th character of the <span class=
+    "tex2jax_process">$i$</span>-th line denotes the content of the
+    cell located at the <span class="tex2jax_process">$i$</span>-th
+    row from the top and <span class=
+    "tex2jax_process">$j$</span>-th column from the left, and is
+    either one of these:</p>
+
+    <ul class="itemize">
+      <li>
+        <p><tt class="ttfamily">#</tt>: denotes an impassable
+        cell.</p>
+      </li>
+
+      <li>
+        <p><tt class="ttfamily">.</tt>: denotes an empty cell.</p>
+      </li>
+
+      <li>
+        <p><tt class="ttfamily">R</tt>: denotes an empty cell on
+        which the robot initially resides.</p>
+      </li>
+    </ul>
+
+    <p>It is guaranteed that the grid will contain exactly one
+    character R, and that the first and final rows and columns
+    consist entirely of the character <tt class=
+    "ttfamily">#</tt>.</p>
+
+    <h2>Output</h2>
+
+    <p>If the robot’s trail is of finite length, print a single
+    integer <span class="tex2jax_process">$1$</span>. Otherwise,
+    print a single integer <span class="tex2jax_process">$X$</span>
+    as described in the problem statement.</p>
+
+    <h3>Sample Data Explanation</h3>
+
+    <p>In the first example, the trail of the robot is illustrated
+    as follows:</p>
+
+    <p><img src="/problems/cool1/file/statement/en/img-0005.jpg"
+    alt="\includegraphics[scale=0.25]{example1.jpg}" style=
+    "width:; height:"></p>
+
+    <p>Hence, <span class="tex2jax_process">$X=2$</span> in this
+    case.</p>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+
+        <th>Sample Output 1</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+6
+&gt;^&lt;^
+######
+#.#..#
+#....#
+#..R.#
+#....#
+######
+</pre>
+        </td>
+
+        <td>
+          <pre>
+2
+</pre>
+        </td>
+      </tr>
+    </table>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+
+        <th>Sample Output 2</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+4
+v&lt;^&gt;
+####
+#.R#
+#..#
+####
+</pre>
+        </td>
+
+        <td>
+          <pre>
+4
+</pre>
+        </td>
+      </tr>
+    </table>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 3</th>
+
+        <th>Sample Output 3</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+4
+&lt;&lt;&lt;
+####
+#.R#
+#..#
+####
+</pre>
+        </td>
+
+        <td>
+          <pre>
+1
+</pre>
+        </td>
+      </tr>
+    </table>
+
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 4</th>
+
+        <th>Sample Output 4</th>
+      </tr>
+
+      <tr>
+        <td>
+          <pre>
+5
+&lt;&lt;&gt;&gt;
+#####
+#R..#
+#####
+#####
+#####
+</pre>
+        </td>
+
+        <td>
+          <pre>
+4
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="cool1"
+                                                                                        data-submit-url="/problems/cool1/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="1411217305209587368917237744617535728601"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">7.0</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/cool1/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/cool1/file/statement/samples.zip" class="flex gap-3" download="cool1.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Irvan%20Jahja">Irvan Jahja</a></span><span class="flex gap-3"><a href="/problem-sources/2015%20ACM%20ICPC%20Singapore%20Regional">2015 ACM ICPC Singapore Regional</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="6b31c80894ac64e3751b7789ee51f053b756b2c0c60b69517d9fe5a8141e7f53" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

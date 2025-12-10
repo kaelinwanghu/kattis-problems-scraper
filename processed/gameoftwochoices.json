@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/gameoftwochoices",
+  "ProblemTitle": "Game of Two Choices",
+  "ProblemSlug": "gameoftwochoices",
+  "ProblemDescription": "You are playing a game against SoCCat! The game is played on a directed graph G = (V, E) with N vertices, numbered from 1 to N. We denote (u \\to v) as a directed edge from vertex u to vertex v. We denote N(u) as the set of vertices such that there is an edge from u to the vertices in N(u). In other words, $N(u) = \\{ v \\mid (u \\to v) \\in E\\} $. Initially, a token is placed on some vertex S, and the game score is 0. Each turn, Suppose the token is on vertex u. If |N(u)| = 0, the game ends. If |N(u)| = 1, the token moves to the only vertex in N(u). The game score increases by 1. If |N(u)| >= 2, you must choose two different vertices $v_1, v_2 \\in N(u) such that v_1 != v_2$. Then, SoCCat can choose to either move the token to v_1 or v_2. The game score increases by 1. You would like to play the game as long as possible, so you want to maximize the game score. SoCCat would like to end the game as soon as possible, so they want to minimize the game score. Assuming both you and SoCCat play optimally, what is the maximum game score you can achieve? If the game can be played indefinitely, output -1. Otherwise, output the maximum game score. Compute the above for all S from 1 to N! Input The first line of the input contains two integers N and M ($1 <= N <= 200\\, 000, 1 <= M <= 400\\, 000$), the number of vertices and the number of edges in the graph. The next M lines each contain two integers u_i and v_i (1 <= u_i, v_i <= N, u_i != v_i), denoting a directed edge (u_i \\to v_i) from vertex u_i to vertex v_i. It is guaranteed that $(u_i \\to v_i) != (u_j \\to v_j) for all i != j$. It is possible for the graph to be disconnected or contain cycles. Output Output N integers. The S-th integer (1 <= S <= N) should be the maximum game score you can achieve when the token is initially placed on vertex S, assuming both you and SoCCat play optimally. If the game can be played indefinitely when the token is initially placed on vertex S, output -1 instead.",
+  "ProblemDescriptionHtml": "<p>You are playing a game against SoCCat!</p><p>The game is played on a <em>directed graph</em> <span class=\"tex2jax_process\">$G = (V, E)$</span> with <span class=\"tex2jax_process\">$N$</span> vertices, numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>. We denote <span class=\"tex2jax_process\">$(u \\to v)$</span> as a directed edge fromvertex <span class=\"tex2jax_process\">$u$</span> to vertex<span class=\"tex2jax_process\">$v$</span>. We denote<span class=\"tex2jax_process\">$N(u)$</span> as the set ofvertices such that there is an edge from <span class=\"tex2jax_process\">$u$</span> to the vertices in <span class=\"tex2jax_process\">$N(u)$</span>. In other words, <span class=\"tex2jax_process\">$N(u) = \\{ v \\mid (u \\to v) \\in E\\}$</span>.</p><p>Initially, a token is placed on some vertex <span class=\"tex2jax_process\">$S$</span>, and the game score is<span class=\"tex2jax_process\">$0$</span>. Each turn,</p><ul class=\"itemize\"><li><p>Suppose the token is on vertex <span class=\"tex2jax_process\">$u$</span>.</p></li><li><p>If <span class=\"tex2jax_process\">$|N(u)| = 0$</span>,the game ends.</p></li><li><p>If <span class=\"tex2jax_process\">$|N(u)| = 1$</span>,the token moves to the only vertex in <span class=\"tex2jax_process\">$N(u)$</span>. The game score increasesby <span class=\"tex2jax_process\">$1$</span>.</p></li><li><p>If <span class=\"tex2jax_process\">$|N(u)| \\geq 2$</span>,you must choose <b class=\"bfseries\">two different</b>vertices <span class=\"tex2jax_process\">$v_1, v_2 \\inN(u)$</span> such that <span class=\"tex2jax_process\">$v_1\\neq v_2$</span>. Then, SoCCat can choose to either movethe token to <span class=\"tex2jax_process\">$v_1$</span> or<span class=\"tex2jax_process\">$v_2$</span>. The game scoreincreases by <span class=\"tex2jax_process\">$1$</span>.</p></li></ul><p>You would like to play the game as long as possible, so youwant to maximize the game score. SoCCat would like to end thegame as soon as possible, so they want to minimize the gamescore. Assuming both you and SoCCat play optimally, what is themaximum game score you can achieve? If the game can be playedindefinitely, output <tt class=\"ttfamily\">-1</tt>. Otherwise,output the maximum game score.</p><p>Compute the above for all <span class=\"tex2jax_process\">$S$</span> from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>!</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq M \\leq 400\\, 000$</span>), the number of vertices and thenumber of edges in the graph.</p><p>The next <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u_i$</span>and <span class=\"tex2jax_process\">$v_i$</span> (<span class=\"tex2jax_process\">$1 \\leq u_i, v_i \\leq N$</span>, <span class=\"tex2jax_process\">$u_i \\neq v_i$</span>), denoting a directededge <span class=\"tex2jax_process\">$(u_i \\to v_i)$</span> fromvertex <span class=\"tex2jax_process\">$u_i$</span> to vertex<span class=\"tex2jax_process\">$v_i$</span>.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$(u_i\\to v_i) \\neq (u_j \\to v_j)$</span> for all <span class=\"tex2jax_process\">$i \\neq j$</span>. <b class=\"bfseries\">It ispossible for the graph to be disconnected or containcycles.</b></p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N$</span> integers.The <span class=\"tex2jax_process\">$S$</span>-th integer(<span class=\"tex2jax_process\">$1 \\leq S \\leq N$</span>) shouldbe the maximum game score you can achieve when the token isinitially placed on vertex <span class=\"tex2jax_process\">$S$</span>, assuming both you and SoCCat playoptimally. If the game can be played indefinitely when thetoken is initially placed on vertex <span class=\"tex2jax_process\">$S$</span>, output <tt class=\"ttfamily\">-1</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 200\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq M \\leq 400\\, 000$</span>), the number of vertices and thenumber of edges in the graph.</p><p>The next <span class=\"tex2jax_process\">$M$</span> lines eachcontain two integers <span class=\"tex2jax_process\">$u_i$</span>and <span class=\"tex2jax_process\">$v_i$</span> (<span class=\"tex2jax_process\">$1 \\leq u_i, v_i \\leq N$</span>, <span class=\"tex2jax_process\">$u_i \\neq v_i$</span>), denoting a directededge <span class=\"tex2jax_process\">$(u_i \\to v_i)$</span> fromvertex <span class=\"tex2jax_process\">$u_i$</span> to vertex<span class=\"tex2jax_process\">$v_i$</span>.</p><p>It is guaranteed that <span class=\"tex2jax_process\">$(u_i\\to v_i) \\neq (u_j \\to v_j)$</span> for all <span class=\"tex2jax_process\">$i \\neq j$</span>. <b class=\"bfseries\">It ispossible for the graph to be disconnected or containcycles.</b></p>",
+    "text": "The first line of the input contains two integers N and M ($1 <= N <= 200\\, 000, 1 <= M <= 400\\, 000$), the number of vertices and the number of edges in the graph. The next M lines each contain two integers u_i and v_i (1 <= u_i, v_i <= N, u_i != v_i), denoting a directed edge (u_i \\to v_i) from vertex u_i to vertex v_i. It is guaranteed that $(u_i \\to v_i) != (u_j \\to v_j) for all i != j$. It is possible for the graph to be disconnected or contain cycles."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N$</span> integers.The <span class=\"tex2jax_process\">$S$</span>-th integer(<span class=\"tex2jax_process\">$1 \\leq S \\leq N$</span>) shouldbe the maximum game score you can achieve when the token isinitially placed on vertex <span class=\"tex2jax_process\">$S$</span>, assuming both you and SoCCat playoptimally. If the game can be played indefinitely when thetoken is initially placed on vertex <span class=\"tex2jax_process\">$S$</span>, output <tt class=\"ttfamily\">-1</tt> instead.</p>",
+    "text": "Output N integers. The S-th integer (1 <= S <= N) should be the maximum game score you can achieve when the token is initially placed on vertex S, assuming both you and SoCCat play optimally. If the game can be played indefinitely when the token is initially placed on vertex S, output -1 instead."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1 2\n2 3\n1 3",
+      "output": "1 1 0"
+    },
+    {
+      "input": "3 3\n1 2\n2 3\n3 1",
+      "output": "-1 -1 -1"
+    },
+    {
+      "input": "6 6\n2 1\n3 2\n4 5\n5 6\n6 4\n4 2",
+      "output": "0 1 2 2 4 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "536",
+    "fullSolves": "9",
+    "ratio": "56%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

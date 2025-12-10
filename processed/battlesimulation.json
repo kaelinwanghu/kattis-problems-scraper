@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/battlesimulation",
+  "ProblemTitle": "Battle Simulation",
+  "ProblemSlug": "battlesimulation",
+  "ProblemDescription": "Picture by Bandai Namco via Wikimedia Commons A terrible monster is rampaging through Neo Tokyo 5! The Earth Defense Force (EDF) has sent a mech unit1 to defeat the monster. Because there is only a single mech unit available after previous monster rampages, the EDF has decided to simulate the upcoming battle between the mech and the monster before launching an assault. The EDF noted that the monster’s attack pattern can be simulated by a series of moves that it performs in succession. When denoting each of its moves with a single letter, the attack pattern can be simulated as a single string, which should be read from left to right. The monster has the following moves: Rake, denoted by the letter ‘R’; Bite, denoted by the letter ‘B’; Laser breath, denoted by the letter ‘L’. In order to defeat the monster, the mech must perform a counter move per move that the monster makes: Slice, denoted by the letter ‘S’, counters the monster’s rake; Kick, denoted by the letter ‘K’, counters the monster’s bite; Shield, denoted by the letter ‘H’, counters the monster’s laser breath; However, there is one catch. When the monster performs a subsequent combination of the three moves Rake, Bite and Laser breath, in any order, it becomes a very powerful attack for which the mech must perform a single counter move called Combo breaker, denoted by the letter ‘C’. A single Combo breaker absorbs the entire combination of three moves. Any following moves from the monster will have to be countered separately or as part of a new combination. A move of the monster can never be part of more than one combination. Through extensive analysis of the monster’s past behaviour, the EDF is now able to reliably predict the actions of the monster ahead of time. You are given a string representing the moves that the monster will use when battling the mech. The EDF needs you to write a program that outputs the sequence of moves that the mech must perform in order to defeat the monster. Input A single line containing a string of at least 1 and at most 1\\, 000\\, 000 characters, consisting of the letters ‘R’, ‘B’ and ‘L’. Output Output a single string consisting of the letters denoting the moves that are to be made in succession by the mech in order to defeat the monster.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/battlesimulation/file/statement/en/img-0001.jpg\" alt=\"/problems/battlesimulation/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:Godzilla_-_PS4-PS3_-_Ultimate_mayhem_(E3_Trailer)_-_Kiryu_v_Goji.png\"><small class=\"tiny\">Picture by Bandai Namco via WikimediaCommons</small></a></div></div><p>A terrible monster is rampaging through Neo Tokyo 5! TheEarth Defense Force (EDF) has sent a mech unit<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> to defeat the monster. Because thereis only a single mech unit available after previous monsterrampages, the EDF has decided to simulate the upcoming battlebetween the mech and the monster before launching an assault.The EDF noted that the monster’s attack pattern can besimulated by a series of moves that it performs in succession.When denoting each of its moves with a single letter, theattack pattern can be simulated as a single string, whichshould be read from left to right. The monster has thefollowing moves:</p><ul class=\"itemize\"><li><p>Rake, denoted by the letter ‘<tt class=\"ttfamily\">R</tt>’;</p></li><li><p>Bite, denoted by the letter ‘<tt class=\"ttfamily\">B</tt>’;</p></li><li><p>Laser breath, denoted by the letter ‘<tt class=\"ttfamily\">L</tt>’.</p></li></ul><p>In order to defeat the monster, the mech must perform acounter move per move that the monster makes:</p><ul class=\"itemize\"><li><p>Slice, denoted by the letter ‘<tt class=\"ttfamily\">S</tt>’, counters the monster’s rake;</p></li><li><p>Kick, denoted by the letter ‘<tt class=\"ttfamily\">K</tt>’, counters the monster’s bite;</p></li><li><p>Shield, denoted by the letter ‘<tt class=\"ttfamily\">H</tt>’, counters the monster’s laserbreath;</p></li></ul><p>However, there is one catch. When the monster performs asubsequent combination of the three moves <em>Rake</em>,<em>Bite</em> and <em>Laser breath</em>, in any order, itbecomes a very powerful attack for which the mech must performa single counter move called <em>Combo breaker</em>, denoted bythe letter ‘<tt class=\"ttfamily\">C</tt>’. A single <em>Combobreaker</em> absorbs the entire combination of three moves. Anyfollowing moves from the monster will have to be counteredseparately or as part of a new combination. A move of themonster can never be part of more than one combination.</p><p>Through extensive analysis of the monster’s past behaviour,the EDF is now able to reliably predict the actions of themonster ahead of time. You are given a string representing themoves that the monster will use when battling the mech. The EDFneeds you to write a program that outputs the sequence of movesthat the mech must perform in order to defeat the monster.</p><h2>Input</h2><p>A single line containing a string of at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$1\\, 000\\, 000$</span> characters, consistingof the letters ‘<tt class=\"ttfamily\">R</tt>’, ‘<tt class=\"ttfamily\">B</tt>’ and ‘<tt class=\"ttfamily\">L</tt>’.</p><h2>Output</h2><p>Output a single string consisting of the letters denotingthe moves that are to be made in succession by the mech inorder to defeat the monster.</p>",
+  "InputSection": {
+    "html": "<p>A single line containing a string of at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$1\\, 000\\, 000$</span> characters, consistingof the letters ‘<tt class=\"ttfamily\">R</tt>’, ‘<tt class=\"ttfamily\">B</tt>’ and ‘<tt class=\"ttfamily\">L</tt>’.</p>",
+    "text": "A single line containing a string of at least 1 and at most 1\\, 000\\, 000 characters, consisting of the letters ‘R’, ‘B’ and ‘L’."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single string consisting of the letters denotingthe moves that are to be made in succession by the mech inorder to defeat the monster.</p>",
+    "text": "Output a single string consisting of the letters denoting the moves that are to be made in succession by the mech in order to defeat the monster."
+  },
+  "SampleIO": [
+    {
+      "input": "RRBBBLLR",
+      "output": "SSKKKHHS"
+    },
+    {
+      "input": "RBLLLBRR",
+      "output": "CHCS"
+    },
+    {
+      "input": "RBLBR",
+      "output": "CKS"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Boaz Pat-El"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "49",
+    "fullSolves": "2323",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

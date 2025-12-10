@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/vinnualag",
+  "ProblemTitle": "Vinnuálag",
+  "ProblemSlug": "vinnualag",
+  "ProblemDescription": "Knowing all you do now about the ÁFLV course you think to yourself how much effort you would have had to exert, had you worked the same amount every week of the course? That’s exactly what we’ll consider here. To clarify, same effort every week means equally many seconds are spent working on course projects every week. Each week projects are assigned, and since the course is over you know how many seconds each project takes to finish. Each project gives some number of points and each week has a value s which says how many points are needed to get a perfect 10. If you get less than s points, the grade is calculated as $10 * (1 - (1 - x/s)^2) where x$ are the number of points gotten. We will also assume that the projects are always completed in the order they are given. Half-finished projects give no points. Furthermore only the k best grades out of n count for the final grade, and each week has equal weight. The weeks count for 75\\% of the final grade, against a 25\\% exam. To be safe we want the find the level of effort that makes the project grade at least 4.75 to get a pass even with the minimal passing exam score. Thus the question is now, how many seconds a week do you need? 1 Input The first line of input contains integers n and 1 <= k <= n, the number of weeks in the course and how many weeks count for the final grade. Next there are 3n lines, each three lines describing one week. The first line contains two integers $0 <= s <= 10^9 and m$, where s is the score needed to get a 10 that week and m is the number of projects assigned that week. The next line contains m integers 0 <= t_ i <= 10\\, 000, the number of seconds needed to complete each project. The third and final line contains m integers 0 <= s_ i <= 10\\, 000, the score awarded for each project. You may assume that with enough time investment, it is possible to achieve a perfect score of 10 every week. The total number of projects will be at most 10^5. 2 Output Print the minimum number of seconds needed per week to pass the course. It is guaranteed that the answer is the same for all course grades in $[4.75 - 10^{-6}, 4.75 + 10^{-6}]$ Score Group Points Constraints 1 20 n = 1 2 20 m = 1 each week 3 20 The number of projects is at most 1\\, 000 and each week takes at most 1\\, 000 seconds to complete. 4 40 No further constraints",
+  "ProblemDescriptionHtml": "<p>Knowing all you do now about the ÁFLV course you think toyourself how much effort you would have had to exert, had youworked the same amount every week of the course? That’s exactlywhat we’ll consider here. To clarify, same effort every weekmeans equally many seconds are spent working on course projectsevery week.</p><p>Each week projects are assigned, and since the course isover you know how many seconds each project takes to finish.Each project gives some number of points and each week has avalue <span class=\"tex2jax_process\">$s$</span> which says howmany points are needed to get a perfect <span class=\"tex2jax_process\">$10$</span>. If you get less than<span class=\"tex2jax_process\">$s$</span> points, the grade iscalculated as <span class=\"tex2jax_process\">$10 \\cdot (1 - (1 -x/s)^2)$</span> where <span class=\"tex2jax_process\">$x$</span>are the number of points gotten. We will also assume that theprojects are always completed in the order they are given.Half-finished projects give no points.</p><p>Furthermore only the <span class=\"tex2jax_process\">$k$</span> best grades out of <span class=\"tex2jax_process\">$n$</span> count for the final grade, andeach week has equal weight. The weeks count for <span class=\"tex2jax_process\">$75\\% $</span> of the final grade, against a<span class=\"tex2jax_process\">$25\\% $</span> exam. To be safewe want the find the level of effort that makes the projectgrade at least <span class=\"tex2jax_process\">$4.75$</span> toget a pass even with the minimal passing exam score.</p><p>Thus the question is now, how many seconds a week do youneed?</p><h2>1 Input</h2><p>The first line of input contains integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$1 \\leq k \\leq n$</span>, the number of weeksin the course and how many weeks count for the final grade.Next there are <span class=\"tex2jax_process\">$3n$</span> lines,each three lines describing one week. The first line containstwo integers <span class=\"tex2jax_process\">$0 \\leq s \\leq10^9$</span> and <span class=\"tex2jax_process\">$m$</span>,where <span class=\"tex2jax_process\">$s$</span> is the scoreneeded to get a <span class=\"tex2jax_process\">$10$</span> thatweek and <span class=\"tex2jax_process\">$m$</span> is the numberof projects assigned that week. The next line contains<span class=\"tex2jax_process\">$m$</span> integers <span class=\"tex2jax_process\">$0 \\leq t_ i \\leq 10\\, 000$</span>, thenumber of seconds needed to complete each project. The thirdand final line contains <span class=\"tex2jax_process\">$m$</span> integers <span class=\"tex2jax_process\">$0 \\leq s_ i \\leq 10\\, 000$</span>, the scoreawarded for each project. You may assume that with enough timeinvestment, it is possible to achieve a perfect score of<span class=\"tex2jax_process\">$10$</span> every week. The totalnumber of projects will be at most <span class=\"tex2jax_process\">$10^5$</span>.</p><h2>2 Output</h2><p>Print the minimum number of seconds needed per week to passthe course. It is guaranteed that the answer is the same forall course grades in <span class=\"tex2jax_process\">$[4.75 -10^{-6}, 4.75 + 10^{-6}]$</span></p><h2>Score</h2><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>Group</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Points</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>1</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>20</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$n = 1$</span></p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>2</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>20</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p><span class=\"tex2jax_process\">$m = 1$</span> eachweek</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black\"><p>3</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>20</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black\"><p>The number of projects is at most <span class=\"tex2jax_process\">$1\\, 000$</span> and each week takes atmost <span class=\"tex2jax_process\">$1\\, 000$</span>seconds to complete.</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>4</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>40</p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px\"><p>No further constraints</p></td></tr></tbody></table>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n10 3\n5 5 5\n5 5 5\n4 2\n20 20\n2 2\n8 2\n8 8\n4 4",
+      "output": "8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4 - 4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnar Bjarni Arnarson",
+      "Atli Fannar Franklín"
+    ],
+    "source": "Reykjavík University ÁFLV 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "486",
+    "fullSolves": "17",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

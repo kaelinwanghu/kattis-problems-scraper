@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/incompletesort",
+  "ProblemTitle": "Incomplete Sort",
+  "ProblemSlug": "incompletesort",
+  "ProblemDescription": "Merge sort is a sorting algorithm. It works by splitting an array in half, sorting both halves recursively and then merging those halves together to sort the entire array. Your friend is working on an implementation of the merge sort algorithm, but unfortunately he is not quite there yet: he can only sort half of the array! In great despair he turns to you for help: can you use his unfinished code to write an algorithm that sorts an array completely? In its current state, your friend’s code is a sorting function that can be run on arbitrary sub-arrays, as long as it is precisely half as long as the original array. It then correctly sorts this sub-array. You decide to play around with this function, so you start with a jumbled array and try to sort it (see figure). After choosing 3 sub-arrays and using them as input for the sorting function, you end up with a sorted array. Interestingly, it seems that no matter what the original array you use is, you can always sort it completely by invoking your friend’s sorting function only 3 times. You decide that this makes for a good challenge: you want to extend the code to work for a full array, making at most three calls to the sorting function. Now you need to figure out which sub-arrays to sort! Given an array of length n, output at most three sub-arrays of length \\tfrac {1}{2}n so that sorting these sub-arrays in order will result in a sorted array. It is guaranteed that this is always possible. \\begin{align*} \\begin{array}{ccc}\\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline 3 & 8 & 4 & 7 & 1 & 5 & 2 & 6 \\\\ \\end{array}& \\Longrightarrow & \\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline 3 & 4 & 5 & 7 & 1 & 6 & 2 & 8 \\\\ \\end{array}\\\\ \\downarrow & \\phantom\\sum & \\uparrow \\\\ \\hspace{0.5625cm} \\begin{array}{|c|c|} \\hline 8 & 4 \\\\ \\end{array} \\hspace{1.125cm} \\begin{array}{|c|} \\hline 5 \\\\ \\end{array} \\hspace{0.5625cm} \\begin{array}{|c|} \\hline 6 \\\\ \\end{array}& \\longrightarrow & \\hspace{0.5625cm} \\begin{array}{|c|c|} \\hline 4 & 5 \\\\ \\end{array} \\hspace{1.125cm} \\begin{array}{|c|} \\hline 6 \\\\ \\end{array} \\hspace{0.5625cm} \\begin{array}{|c|} \\hline 8 \\\\ \\end{array}\\end{array}\\end{align*} Figure 1: First sorting step of sample output 1 Input One line containing a single integer n (4<= n<= 10^5) divisible by 4, the length of the array. One line containing n unique integers a (1<= a <= n), the array to be sorted. Output The output consists of: One line containing the number of function calls f (0<= f <= 3). f lines, each containing $\\tfrac {1}{2}n unique integers i (1<= i <= n$), the indices determining the sub-array to be sorted at each of the function calls. If there are multiple valid solutions, you may output any one of them. You do not have to minimise f.",
+  "ProblemDescriptionHtml": "<p>Merge sort is a sorting algorithm. It works by splitting anarray in half, sorting both halves recursively and then mergingthose halves together to sort the entire array. Your friend isworking on an implementation of the merge sort algorithm, butunfortunately he is not quite there yet: he can only sort halfof the array! In great despair he turns to you for help: canyou use his unfinished code to write an algorithm that sorts anarray completely?</p><p>In its current state, your friend’s code is a sortingfunction that can be run on arbitrary sub-arrays, as long as itis precisely half as long as the original array. It thencorrectly sorts this sub-array. You decide to play around withthis function, so you start with a jumbled array and try tosort it (see figure). After choosing <span class=\"tex2jax_process\">$3$</span> sub-arrays and using them as inputfor the sorting function, you end up with a sorted array.Interestingly, it seems that no matter what the original arrayyou use is, you can always sort it completely by invoking yourfriend’s sorting function only <span class=\"tex2jax_process\">$3$</span> times. You decide that this makesfor a good challenge: you want to extend the code to work for afull array, making at most three calls to the sortingfunction.</p><p>Now you need to figure out which sub-arrays to sort! Givenan array of length <span class=\"tex2jax_process\">$n$</span>,output at most three sub-arrays of length <span class=\"tex2jax_process\">$\\tfrac {1}{2}n$</span> so that sorting thesesub-arrays in order will result in a sorted array. It isguaranteed that this is always possible.</p><div id=\"a0000000004\" class=\"figure\"><span class=\"tex2jax_process\">\\begin{align*}\\begin{array}{ccc}\\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline 3&amp; 8 &amp; 4 &amp; 7 &amp; 1 &amp; 5 &amp; 2 &amp; 6 \\\\\\end{array}&amp; \\Longrightarrow &amp;\\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline 3 &amp; 4 &amp; 5&amp; 7 &amp; 1 &amp; 6 &amp; 2 &amp; 8 \\\\ \\end{array}\\\\\\downarrow &amp; \\phantom\\sum &amp; \\uparrow \\\\\\hspace{0.5625cm} \\begin{array}{|c|c|} \\hline 8 &amp; 4 \\\\\\end{array} \\hspace{1.125cm} \\begin{array}{|c|} \\hline 5 \\\\\\end{array} \\hspace{0.5625cm} \\begin{array}{|c|} \\hline 6 \\\\\\end{array}&amp; \\longrightarrow &amp; \\hspace{0.5625cm}\\begin{array}{|c|c|} \\hline 4 &amp; 5 \\\\ \\end{array}\\hspace{1.125cm} \\begin{array}{|c|} \\hline 6 \\\\ \\end{array}\\hspace{0.5625cm} \\begin{array}{|c|} \\hline 8 \\\\\\end{array}\\end{array}\\end{align*}</span><div class=\"caption\"><b>Figure 1</b>: First sorting step of sample output 1</div></div><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$4\\leq n\\leq 10^5$</span>) divisible by<span class=\"tex2jax_process\">$4$</span>, the length of thearray.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$n$</span> unique integers <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\leq a \\leq n$</span>), the array to besorted.</p></li></ul><h2>Output</h2><p>The output consists of:</p><ul class=\"itemize\"><li><p>One line containing the number of function calls<span class=\"tex2jax_process\">$f$</span> (<span class=\"tex2jax_process\">$0\\leq f \\leq 3$</span>).</p></li><li><p><span class=\"tex2jax_process\">$f$</span> lines, eachcontaining <span class=\"tex2jax_process\">$\\tfrac{1}{2}n$</span> unique integers <span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1\\leq i \\leq n$</span>), the indicesdetermining the sub-array to be sorted at each of thefunction calls.</p></li></ul><p>If there are multiple valid solutions, you may output anyone of them. You do not have to minimise <span class=\"tex2jax_process\">$f$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$4\\leq n\\leq 10^5$</span>) divisible by<span class=\"tex2jax_process\">$4$</span>, the length of thearray.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$n$</span> unique integers <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\leq a \\leq n$</span>), the array to besorted.</p></li></ul>",
+    "text": "One line containing a single integer n (4<= n<= 10^5) divisible by 4, the length of the array. One line containing n unique integers a (1<= a <= n), the array to be sorted."
+  },
+  "OutputSection": {
+    "html": "<p>The output consists of:</p><ul class=\"itemize\"><li><p>One line containing the number of function calls<span class=\"tex2jax_process\">$f$</span> (<span class=\"tex2jax_process\">$0\\leq f \\leq 3$</span>).</p></li><li><p><span class=\"tex2jax_process\">$f$</span> lines, eachcontaining <span class=\"tex2jax_process\">$\\tfrac{1}{2}n$</span> unique integers <span class=\"tex2jax_process\">$i$</span> (<span class=\"tex2jax_process\">$1\\leq i \\leq n$</span>), the indicesdetermining the sub-array to be sorted at each of thefunction calls.</p></li></ul><p>If there are multiple valid solutions, you may output anyone of them. You do not have to minimise <span class=\"tex2jax_process\">$f$</span>.</p>",
+    "text": "The output consists of: One line containing the number of function calls f (0<= f <= 3). f lines, each containing $\\tfrac {1}{2}n unique integers i (1<= i <= n$), the indices determining the sub-array to be sorted at each of the function calls. If there are multiple valid solutions, you may output any one of them. You do not have to minimise f."
+  },
+  "SampleIO": [
+    {
+      "input": "8\n3 8 4 7 1 5 2 6",
+      "output": "3\n2 3 6 8\n1 3 4 5\n2 4 5 7"
+    },
+    {
+      "input": "4\n1 4 3 2",
+      "output": "3\n3 4\n2 3\n3 4"
+    },
+    {
+      "input": "8\n1 4 8 7 5 6 3 2",
+      "output": "2\n3 5 6 8\n2 3 4 7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jorke de Vlas"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "369",
+    "fullSolves": "75",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

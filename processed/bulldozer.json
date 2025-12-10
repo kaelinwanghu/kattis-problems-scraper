@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/bulldozer",
+  "ProblemTitle": "Bulldozer",
+  "ProblemSlug": "bulldozer",
+  "ProblemDescription": "You are tasked with bulldozing some buildings that stand along a long, straight road. The buildings are modelled as evenly spaced stacks of identical square blocks along an infinite line. Your powerful bulldozer is capable of moving any one of these blocks one unit of distance to the left or to the right. This may push other blocks out of the way, and blocks which sit atop moving blocks will move along. Blocks which are pushed over a gap fall down until they reach either the ground or another block. For instance, consider the stacks of blocks shown on the left in Figure 1 below. If you push the block labelled C to the right, the blocks D and E would be pushed along to the right, since they are in the way. Blocks A, B and F would also move along because they are sitting on top of moving blocks. After pushing C to the right, E would be sitting over a gap, so E and F drop down to fill that gap. The resulting stacks are shown in the middle of Figure 1. Pushing block C one further step to the right would result in the configuration shown on the right. Your goal is to level all the buildings: bulldoze until all stacks are of height at most 1, i.e., all blocks are on the ground. Note that the road stretches out infinitely far on either side, so this is always possible. Given the initial heights of the stacks, determine the smallest number of moves you need to make to level all the buildings, where a move consists of using the bulldozer to push one block one step to the left or right. Figure 1: Illustration of a configuration of stacks of blocks, and the results of pushing the block labelled C towards the right twice (the blocks labelled A–F are coloured and labelled only for illustrative purposes). Input The input consists of: One line with an integer n (1 \\le n <= 2 * 10^5), the number of stacks of blocks. One line with n integers $a_1, \\ldots , a_ n (0 <= a_ i <= 10^9 for each i$), the initial heights of the stacks from left to right. The example shown on the left in Figure 1 could be given by $3, 5, 3, 4, 1, 1, 0, 0, 1, 1$, but it could also be left- or right-padded with additional zeros. Output Output the minimum number of moves required to level every building.",
+  "ProblemDescriptionHtml": "<p>You are tasked with bulldozing some buildings that standalong a long, straight road. The buildings are modelled asevenly spaced stacks of identical square blocks along aninfinite line. Your powerful bulldozer is capable of moving anyone of these blocks one unit of distance to the left or to theright. This may push other blocks out of the way, and blockswhich sit atop moving blocks will move along. Blocks which arepushed over a gap fall down until they reach either the groundor another block.</p><p>For instance, consider the stacks of blocks shown on theleft in Figure&nbsp;1 below. If you push the block labelled Cto the right, the blocks D and E would be pushed along to theright, since they are in the way. Blocks A, B and F would alsomove along because they are sitting on top of moving blocks.After pushing C to the right, E would be sitting over a gap, soE and F drop down to fill that gap. The resulting stacks areshown in the middle of Figure&nbsp;1. Pushing block C onefurther step to the right would result in the configurationshown on the right.</p><p>Your goal is to <em>level</em> all the buildings: bulldozeuntil all stacks are of height at most <span class=\"tex2jax_process\">$1$</span>, i.e., all blocks are on theground. Note that the road stretches out infinitely far oneither side, so this is always possible.</p><p>Given the initial heights of the stacks, determine thesmallest number of moves you need to make to level all thebuildings, where a move consists of using the bulldozer to pushone block one step to the left or right.</p><div id=\"fig:bulldozer\" class=\"figure\"><center><img src=\"/problems/bulldozer/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{fig1}\" style=\"width:30.00%\">   <img src=\"/problems/bulldozer/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{fig2}\" style=\"width:30.00%\">   <img src=\"/problems/bulldozer/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{fig3}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of a configuration ofstacks of blocks, and the results of pushing the blocklabelled C towards the right twice (the blocks labelledA–F are coloured and labelled only for illustrativepurposes).</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\leq 2 \\cdot 10^5$</span>), thenumber of stacks of blocks.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq10^9$</span> for each <span class=\"tex2jax_process\">$i$</span>), the initial heights of thestacks from left to right.</p></li></ul><p>The example shown on the left in Figure&nbsp;1 could begiven by <span class=\"tex2jax_process\">$3, 5, 3, 4, 1, 1, 0, 0,1, 1$</span>, but it could also be left- or right-padded withadditional zeros.</p><h2>Output</h2><p>Output the minimum number of moves required to level everybuilding.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\leq 2 \\cdot 10^5$</span>), thenumber of stacks of blocks.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq10^9$</span> for each <span class=\"tex2jax_process\">$i$</span>), the initial heights of thestacks from left to right.</p></li></ul><p>The example shown on the left in Figure&nbsp;1 could begiven by <span class=\"tex2jax_process\">$3, 5, 3, 4, 1, 1, 0, 0,1, 1$</span>, but it could also be left- or right-padded withadditional zeros.</p>",
+    "text": "The input consists of: One line with an integer n (1 \\le n <= 2 * 10^5), the number of stacks of blocks. One line with n integers $a_1, \\ldots , a_ n (0 <= a_ i <= 10^9 for each i$), the initial heights of the stacks from left to right. The example shown on the left in Figure 1 could be given by $3, 5, 3, 4, 1, 1, 0, 0, 1, 1$, but it could also be left- or right-padded with additional zeros."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of moves required to level everybuilding.</p>",
+    "text": "Output the minimum number of moves required to level every building."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 1 2 1 1",
+      "output": "2"
+    },
+    {
+      "input": "5\n1 4 3 1 1",
+      "output": "7"
+    },
+    {
+      "input": "9\n1 0 0 0 6 0 0 0 1",
+      "output": "5"
+    },
+    {
+      "input": "10\n1 3 0 0 1 9 1 1 1 1",
+      "output": "13"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mees de Vries"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "1213",
+    "fullSolves": "9",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

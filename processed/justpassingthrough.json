@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/justpassingthrough",
+  "ProblemTitle": "Just Passing Through",
+  "ProblemSlug": "justpassingthrough",
+  "ProblemDescription": "Justin and Fred are taking a road trip, traveling from West to East across their state. They have a few Road Trip Rules: They must have an awesome time! The trip must begin somewhere along the Western edge of the state and finish somewhere along the Eastern edge of the state. Each step in their trip must move them either directly East, diagonally Northeast, or diagonally Southeast. They want to travel through exactly n “passes” (defined below). Due to Fred’s sensitivity to higher elevations, they wish to minimize the cumulative sum of elevations during the trip. They must have an awesome time! Because Justin and Fred are traveling Eastward, a “pass” is any location with strictly lower elevations to its East and West and strictly higher elevations to its North and South. Consider the elevation map shown in Figure 1. Undrivable locations (either due to water or stubborn insistence on staying in-state) are shown in black, while passes are shown as gray. Locations adjacent to the border or to undrivable locations are not eligible for considerations as passes. Figure 1: A sample elevation map Input The input begins with three integers r c n representing the number of rows and columns in the representation of the state’s topography (3 <= r, c <= 500) and the exact number of passes to be crossed (0 <= n <= 10). The next r lines each contain c elevation entries. Undrivable locations are represented by -1, and all other elevations are between 0 and 1\\, 000. There is guaranteed to be at least one drivable location on both the Eastern and Western borders. Output Output the sum of the elevations along the optimal path which satisfies the Road Trip Rules. If no such path exists, output impossible.",
+  "ProblemDescriptionHtml": "<p>Justin and Fred are taking a road trip, traveling from Westto East across their state. They have a few Road TripRules:</p><ol class=\"enumerate\"><li><p>They must have an awesome time!</p></li><li><p>The trip must begin somewhere along the Western edge ofthe state and finish somewhere along the Eastern edge ofthe state.</p></li><li><p>Each step in their trip must move them either directlyEast, diagonally Northeast, or diagonally Southeast.</p></li><li><p>They want to travel through exactly <span class=\"tex2jax_process\">$n$</span> “passes” (defined below).</p></li><li><p>Due to Fred’s sensitivity to higher elevations, theywish to minimize the cumulative sum of elevations duringthe trip.</p></li><li><p>They must have an awesome time!</p></li></ol><p>Because Justin and Fred are traveling Eastward, a “pass” isany location with strictly lower elevations to its East andWest and strictly higher elevations to its North and South.Consider the elevation map shown in Figure 1. Undrivablelocations (either due to water or stubborn insistence onstaying in-state) are shown in black, while passes are shown asgray. Locations adjacent to the border or to undrivablelocations are not eligible for considerations as passes.</p><div id=\"fig1:just\" class=\"figure\"><center><img src=\"/problems/justpassingthrough/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.33\\textwidth ]{pic1}\" style=\"width:33.00%\"><div class=\"caption\"><b>Figure 1</b>: A sample elevation map</div></center></div><h2>Input</h2><p>The input begins with three integers <span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$n$</span> representing the number of rowsand columns in the representation of the state’s topography(<span class=\"tex2jax_process\">$3 \\leq r, c \\leq 500$</span>)and the exact number of passes to be crossed (<span class=\"tex2jax_process\">$0 \\leq n \\leq 10$</span>). The next<span class=\"tex2jax_process\">$r$</span> lines each contain<span class=\"tex2jax_process\">$c$</span> elevation entries.Undrivable locations are represented by <span class=\"tex2jax_process\">$-1$</span>, and all other elevations arebetween <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span>. There isguaranteed to be at least one drivable location on both theEastern and Western borders.</p><h2>Output</h2><p>Output the sum of the elevations along the optimal pathwhich satisfies the Road Trip Rules. If no such path exists,output <tt class=\"ttfamily\">impossible</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with three integers <span class=\"tex2jax_process\">$r$</span> <span class=\"tex2jax_process\">$c$</span> <span class=\"tex2jax_process\">$n$</span> representing the number of rowsand columns in the representation of the state’s topography(<span class=\"tex2jax_process\">$3 \\leq r, c \\leq 500$</span>)and the exact number of passes to be crossed (<span class=\"tex2jax_process\">$0 \\leq n \\leq 10$</span>). The next<span class=\"tex2jax_process\">$r$</span> lines each contain<span class=\"tex2jax_process\">$c$</span> elevation entries.Undrivable locations are represented by <span class=\"tex2jax_process\">$-1$</span>, and all other elevations arebetween <span class=\"tex2jax_process\">$0$</span> and<span class=\"tex2jax_process\">$1\\, 000$</span>. There isguaranteed to be at least one drivable location on both theEastern and Western borders.</p>",
+    "text": "The input begins with three integers r c n representing the number of rows and columns in the representation of the state’s topography (3 <= r, c <= 500) and the exact number of passes to be crossed (0 <= n <= 10). The next r lines each contain c elevation entries. Undrivable locations are represented by -1, and all other elevations are between 0 and 1\\, 000. There is guaranteed to be at least one drivable location on both the Eastern and Western borders."
+  },
+  "OutputSection": {
+    "html": "<p>Output the sum of the elevations along the optimal pathwhich satisfies the Road Trip Rules. If no such path exists,output <tt class=\"ttfamily\">impossible</tt>.</p>",
+    "text": "Output the sum of the elevations along the optimal path which satisfies the Road Trip Rules. If no such path exists, output impossible."
+  },
+  "SampleIO": [
+    {
+      "input": "5 7 2\n-1 -1 2 5 4 3 1\n3 4 1 4 1 2 1\n3 4 5 5 3 4 5\n2 3 2 1 2 3 2\n-1 5 4 1 4 4 2",
+      "output": "14"
+    },
+    {
+      "input": "4 3 1\n3 4 5\n2 4 2\n1 5 4\n1 1 1",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bob Roos"
+    ],
+    "source": "2019 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.03",
+    "shortest": "964",
+    "fullSolves": "297",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

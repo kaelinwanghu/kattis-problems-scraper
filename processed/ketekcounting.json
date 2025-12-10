@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/ketekcounting",
+  "ProblemTitle": "Ketek Counting",
+  "ProblemSlug": "ketekcounting",
+  "ProblemDescription": "Define a Ketek to be a sentence that reads the same forwards and backwards, by word. For example, ‘fall leaves after leaves fall’ is a Ketek since the words in reverse order are the same as the original order. Given a string consisting of lower-case letters and the character ‘?’, count the number of distinct Keteks you can make by replacing every ‘?’ with lower-case letters (one letter per ‘?’), and optionally adding spaces between any letters. Note that a Ketek cannot contain any ?’s; they all must be replaced exclusively by lower-case letters. For example, if we start with the string ‘ababa’, we can form 3 different Keteks: ‘ababa’, ‘a bab a’ and ‘a b a b a’. If we start with the string ‘?x?z’ instead, we can form 703 different Keteks: There are $26^2 = 676$ ways to replace the ?’s and form a one-word Ketek. Add spaces to form ‘? x? z’. There are 26 ways to form a Ketek (the first ‘?’ must be z; the other can be any lower-case letter). Add a space to form ‘?x ?z’. There is no way to form a Ketek. Add spaces to form ‘? x ? z’. There is one way to form a Ketek (the first ‘?’ must be z; the second must be x). The total is $676 + 26 + 0 + 1 = 703$. Two Keteks are different if they have a different number of words, or there is some word index where the words are not the same. Input The single line of input contains a string s ($1 \\le |s| \\le 30\\, 000$), which consists of lower-case letters (‘a’–‘z’) and the character ‘?’. Output Output the number of distinct Keteks that can be formed by replacing the ?’s with lower-case letters and adding spaces. Since this number may be large, output it modulo $998\\, 244\\, 353$.",
+  "ProblemDescriptionHtml": "<p>Define a <em>Ketek</em> to be a sentence that reads the sameforwards and backwards, by word. For example, ‘fall leavesafter leaves fall’ is a <em>Ketek</em> since the words inreverse order are the same as the original order.</p><p>Given a string consisting of lower-case letters and thecharacter ‘<tt class=\"tt\">?</tt>’, count the number of distinct<em>Keteks</em> you can make by replacing every ‘<tt class=\"tt\">?</tt>’ with lower-case letters (one letter per‘<tt class=\"tt\">?</tt>’), and optionally adding spaces betweenany letters. Note that a <em>Ketek</em> cannot contain any<tt class=\"tt\">?</tt>’s; they all must be replaced exclusivelyby lower-case letters.</p><p>For example, if we start with the string ‘<tt class=\"tt\">ababa</tt>’, we can form 3 different <em>Keteks</em>:<span style=\"width:\" class=\"mbox\">‘<tt class=\"tt\">ababa</tt>’</span>, <span style=\"width:\" class=\"mbox\">‘<tt class=\"tt\">a bab a</tt>’</span> and <span style=\"width:\" class=\"mbox\">‘<tt class=\"tt\">a b a ba</tt>’</span>.</p><p>If we start with the string ‘<tt class=\"tt\">?x?z</tt>’instead, we can form 703 different <em>Keteks</em>:</p><ul class=\"itemize\"><li><p>There are <span class=\"tex2jax_process\">$26^2 =676$</span> ways to replace the <tt class=\"tt\">?</tt>’s andform a one-word <em>Ketek</em>.</p></li><li><p>Add spaces to form ‘<tt>? x? z</tt>’. There are<span class=\"tex2jax_process\">$26$</span> ways to form a<em>Ketek</em> (the first ‘<tt class=\"tt\">?</tt>’ must be<tt class=\"tt\">z</tt>; the other can be any lower-caseletter).</p></li><li><p>Add a space to form ‘<tt>?x ?z</tt>’. There is no way toform a <em>Ketek</em>.</p></li><li><p>Add spaces to form ‘<tt>? x ? z</tt>’. There is one wayto form a <em>Ketek</em> (the first ‘<tt class=\"tt\">?</tt>’must be <tt class=\"tt\">z</tt>; the second must be<tt class=\"tt\">x</tt>).</p></li></ul><p>The total is <span class=\"tex2jax_process\">$676 + 26 + 0 + 1= 703$</span>.</p><p>Two <em>Keteks</em> are different if they have a differentnumber of words, or there is some word index where the wordsare not the same.</p><p><br></p><h2>Input</h2><p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\le |s| \\le 30\\, 000$</span>), which consists of lower-caseletters (‘<tt class=\"ttfamily\">a</tt>’–‘<tt class=\"ttfamily\">z</tt>’) and the character ‘<tt class=\"tt\">?</tt>’.</p><h2>Output</h2><p>Output the number of distinct <em>Keteks</em> that can beformed by replacing the <tt class=\"tt\">?</tt>’s with lower-caseletters and adding spaces. Since this number may be large,output it modulo <span class=\"tex2jax_process\">$998\\, 244\\,353$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\le |s| \\le 30\\, 000$</span>), which consists of lower-caseletters (‘<tt class=\"ttfamily\">a</tt>’–‘<tt class=\"ttfamily\">z</tt>’) and the character ‘<tt class=\"tt\">?</tt>’.</p>",
+    "text": "The single line of input contains a string s ($1 \\le |s| \\le 30\\, 000$), which consists of lower-case letters (‘a’–‘z’) and the character ‘?’."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of distinct <em>Keteks</em> that can beformed by replacing the <tt class=\"tt\">?</tt>’s with lower-caseletters and adding spaces. Since this number may be large,output it modulo <span class=\"tex2jax_process\">$998\\, 244\\,353$</span>.</p>",
+    "text": "Output the number of distinct Keteks that can be formed by replacing the ?’s with lower-case letters and adding spaces. Since this number may be large, output it modulo $998\\, 244\\, 353$."
+  },
+  "SampleIO": [
+    {
+      "input": "ababa",
+      "output": "3"
+    },
+    {
+      "input": "?x?z",
+      "output": "703"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "64 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lewin Gan"
+    ],
+    "source": "ICPC North America Championship 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "1001",
+    "fullSolves": "40",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

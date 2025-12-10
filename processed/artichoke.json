@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/artichoke",
+  "ProblemTitle": "Amalgamated Artichokes",
+  "ProblemSlug": "artichoke",
+  "ProblemDescription": "Picture by Hans Hillewaert via Wikimedia Commons Fatima Cynara is an analyst at Amalgamated Artichokes (AA). As with any company, AA has had some very good times as well as some bad ones. Fatima does trending analysis of the stock prices for AA, and she wants to determine the largest decline in stock prices over various time spans. For example, if over a span of time the stock prices were 19, 12, 13, 11, 20 and 14, then the largest decline would be 8 between the first and fourth price. If the last price had been 10 instead of 14, then the largest decline would have been 10 between the last two prices. Fatima has done some previous analyses and has found that the stock price over any period of time can be modelled reasonably accurately with the following equation:\\[ \\operatorname {price}(k) = p * (\\sin (a * k+b) + \\cos (c * k+d) + 2) \\] where p, a, b, c and d are constants. Fatima would like you to write a program to determine the largest price decline over a given sequence of prices. Figure 1 illustrates the price function for Sample Input 1. You have to consider the prices only for integer values of k. Figure 1: Sample Input 1. The largest decline occurs from the fourth to the seventh price. Input The input consists of a single line containing 6 integers p ($1 \\le p \\le 1\\, 000), a, b, c, d (0 \\le a, b, c, d \\le 1\\, 000) and n (1 \\le n \\le 10^6). The first 5$ integers are described above. The sequence of stock prices to consider is $\\operatorname {price(1)}, \\operatorname {price(2)}, \\ldots , \\operatorname {price}(n)$. Output Display the maximum decline in the stock prices. If there is no decline, display the number 0. Your output should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:42.00%\" class=\"illustration\"><img src=\"/problems/artichoke/file/statement/en/img-0001.jpg\" alt=\"/problems/artichoke/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture by Hans Hillewaert via Wikimedia Commons</div></div>Fatima Cynara is an analyst at Amalgamated Artichokes(AA). As with any company, AA has had some very good times aswell as some bad ones. Fatima does trending analysis of thestock prices for AA, and she wants to determine the largestdecline in stock prices over various time spans. For example,if over a span of time the stock prices were <span class=\"tex2jax_process\">$19$</span>, <span class=\"tex2jax_process\">$12$</span>, <span class=\"tex2jax_process\">$13$</span>, <span class=\"tex2jax_process\">$11$</span>, <span class=\"tex2jax_process\">$20$</span> and <span class=\"tex2jax_process\">$14$</span>, then the largest decline wouldbe <span class=\"tex2jax_process\">$8$</span> between the firstand fourth price. If the last price had been <span class=\"tex2jax_process\">$10$</span> instead of <span class=\"tex2jax_process\">$14$</span>, then the largest decline wouldhave been <span class=\"tex2jax_process\">$10$</span> between thelast two prices.<p>Fatima has done some previous analyses and has found thatthe stock price over any period of time can be modelledreasonably accurately with the followingequation:</p><span class=\"tex2jax_process\">\\[ \\operatorname{price}(k) = p \\cdot (\\sin (a \\cdot k+b) + \\cos (c \\cdot k+d) +2) \\]</span><p>where <span class=\"tex2jax_process\">$p$</span>, <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$d$</span> are constants. Fatima would likeyou to write a program to determine the largest price declineover a given sequence of prices. Figure&nbsp;1 illustrates theprice function for Sample Input&nbsp;1. You have to considerthe prices only for integer values of <span class=\"tex2jax_process\">$k$</span>.</p><div id=\"fig:art fig\" class=\"figure\"><center><img src=\"/problems/artichoke/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.9\\textwidth ]{sample1}\" style=\"width:90.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample Input 1. The largest declineoccurs from the fourth to the seventh price.</div></center></div><h2>Input</h2><p>The input consists of a single line containing <span class=\"tex2jax_process\">$6$</span> integers <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le p \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le a, b, c, d \\le 1\\, 000$</span>) and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^6$</span>). The first <span class=\"tex2jax_process\">$5$</span> integers are described above. Thesequence of stock prices to consider is <span class=\"tex2jax_process\">$\\operatorname {price(1)}, \\operatorname{price(2)}, \\ldots , \\operatorname {price}(n)$</span>.</p><h2>Output</h2><p>Display the maximum decline in the stock prices. If there isno decline, display the number <span class=\"tex2jax_process\">$0$</span>. Your output should have anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single line containing <span class=\"tex2jax_process\">$6$</span> integers <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1\\le p \\le 1\\, 000$</span>), <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le a, b, c, d \\le 1\\, 000$</span>) and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^6$</span>). The first <span class=\"tex2jax_process\">$5$</span> integers are described above. Thesequence of stock prices to consider is <span class=\"tex2jax_process\">$\\operatorname {price(1)}, \\operatorname{price(2)}, \\ldots , \\operatorname {price}(n)$</span>.</p>",
+    "text": "The input consists of a single line containing 6 integers p ($1 \\le p \\le 1\\, 000), a, b, c, d (0 \\le a, b, c, d \\le 1\\, 000) and n (1 \\le n \\le 10^6). The first 5$ integers are described above. The sequence of stock prices to consider is $\\operatorname {price(1)}, \\operatorname {price(2)}, \\ldots , \\operatorname {price}(n)$."
+  },
+  "OutputSection": {
+    "html": "<p>Display the maximum decline in the stock prices. If there isno decline, display the number <span class=\"tex2jax_process\">$0$</span>. Your output should have anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Display the maximum decline in the stock prices. If there is no decline, display the number 0. Your output should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "42 1 23 4 8 10",
+      "output": "104.855110477"
+    },
+    {
+      "input": "100 7 615 998 801 3",
+      "output": "0.00"
+    },
+    {
+      "input": "100 432 406 867 60 1000",
+      "output": "399.303813"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.3",
+    "difficultyLabel": "Easy",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2015",
+    "fastest": "0.00",
+    "shortest": "120",
+    "fullSolves": "3040",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "3450"
+    ]
+  }
+}

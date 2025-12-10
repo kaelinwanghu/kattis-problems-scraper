@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/inplacesorting",
+  "ProblemTitle": "In-place Sorting",
+  "ProblemSlug": "inplacesorting",
+  "ProblemDescription": "CC BY-SA 4.0 by Balu Ertl on Wikimedia Woe is you – for your algorithms class you have to write a sorting algorithm, but you missed the relevant lecture! The subject was in-place sorting algorithms, which you deduce must be algorithms that leave each input number in its place and yet somehow also sort the sequence. Of course you cannot change any of the numbers either, then the result would just be a different sequence. But then it hits you: if you flip a 6 upside-down, it becomes a 9, and vice versa! Certainly no one can complain about this since you changed none of the digits! The deadline to hand in the exercise is in five hours. Try to implement this sorting algorithm before then! Input The input consists of: A line with an integer n (2 <= n <= 10\\, 000), the number of integers in the input sequence. n lines, the ith of which contains a positive integer x_i (1<= x_i <= 10^{18}), the ith number of the sequence. Output If the sequence cannot be sorted in non-decreasing order by flipping some of the digits 6 or 9 in the input1, output “impossible”. Otherwise, output “possible” followed by the sorted sequence – each number on its own line. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/inplacesorting/file/statement/en/img-0001.png\" alt=\"/problems/inplacesorting/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">CC BY-SA 4.0 by Balu Ertl on Wikimedia</div></div><p>Woe is you – for your algorithms class you have to write asorting algorithm, but you missed the relevant lecture! Thesubject was in-place sorting algorithms, which you deduce mustbe algorithms that leave each input number in its place and yetsomehow also sort the sequence.</p><p>Of course you cannot change any of the numbers either, thenthe result would just be a different sequence. But then it hitsyou: if you flip a 6 upside-down, it becomes a 9, and viceversa! Certainly no one can complain about this since youchanged none of the digits! The deadline to hand in theexercise is in five hours. Try to implement this sortingalgorithm before then!</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>A line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10\\, 000$</span>), thenumber of integers in the input sequence.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains a positive integer <span class=\"tex2jax_process\">$x_i$</span> (<span class=\"tex2jax_process\">$1\\leq x_i \\leq 10^{18}$</span>), the<span class=\"tex2jax_process\">$i$</span>th number of thesequence.</p></li></ul><h2>Output</h2><p>If the sequence cannot be sorted in non-decreasing order byflipping some of the digits <span class=\"tex2jax_process\">$6$</span> or <span class=\"tex2jax_process\">$9$</span> in the input<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a>, output“<tt class=\"ttfamily\">impossible</tt>”. Otherwise, output“<tt class=\"ttfamily\">possible</tt>” followed by the sortedsequence – each number on its own line.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>A line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 10\\, 000$</span>), thenumber of integers in the input sequence.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains a positive integer <span class=\"tex2jax_process\">$x_i$</span> (<span class=\"tex2jax_process\">$1\\leq x_i \\leq 10^{18}$</span>), the<span class=\"tex2jax_process\">$i$</span>th number of thesequence.</p></li></ul>",
+    "text": "The input consists of: A line with an integer n (2 <= n <= 10\\, 000), the number of integers in the input sequence. n lines, the ith of which contains a positive integer x_i (1<= x_i <= 10^{18}), the ith number of the sequence."
+  },
+  "OutputSection": {
+    "html": "<p>If the sequence cannot be sorted in non-decreasing order byflipping some of the digits <span class=\"tex2jax_process\">$6$</span> or <span class=\"tex2jax_process\">$9$</span> in the input<a href=\"#a0000000004\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a>, output“<tt class=\"ttfamily\">impossible</tt>”. Otherwise, output“<tt class=\"ttfamily\">possible</tt>” followed by the sortedsequence – each number on its own line.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+    "text": "If the sequence cannot be sorted in non-decreasing order by flipping some of the digits 6 or 9 in the input1, output “impossible”. Otherwise, output “possible” followed by the sorted sequence – each number on its own line. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n9\n7\n7\n9",
+      "output": "possible\n6\n7\n7\n9"
+    },
+    {
+      "input": "4\n97\n96\n66\n160",
+      "output": "possible\n67\n69\n99\n190"
+    },
+    {
+      "input": "3\n80\n97\n79",
+      "output": "impossible"
+    },
+    {
+      "input": "2\n197\n166",
+      "output": "possible\n167\n169"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Timon Knigge"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "524",
+    "fullSolves": "11",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/celltowers",
+  "ProblemTitle": "Cell Towers",
+  "ProblemSlug": "celltowers",
+  "ProblemDescription": "Cell phones generally provide service by connecting to a nearby cellular tower. At any given time there may be several towers in range. The cell phone, however, will only connect to the one with the best signal strength. The purpose of this problem is to track a traveler carrying a cell phone. At each mile marker along a road, you will note which tower the cell phone is using, and report when it is different from the previous marker. The position of towers will be specified as X-Y coordinates in miles relative to some arbitrary origin. The traveler will travel down a road composed of straight line segments laid end to end. The road will not intersect itself. Assume that there are markers occurring every mile along the road, with mile marker zero being at the starting point. If the road ends at least 0.5 miles past the last mile marker, the end of the road is labeled with the next mile. For instance: If the road is 8.6 miles long, the endpoint is labeled as mile 9. If the road is 8.2 miles long, regular mile marker 8 is the last. If d is the distance to a tower with power p, the signal strength for the tower will be calculated as:\\[ \\text{strength} = \\text{round}\\left(\\frac{p}{d^2}\\right) \\] A tower will never be placed at the position of a mile marker. If towers tie in signal strength, choose the one whose label comes first alphabetically. Input The input consists of at least one dataset, followed by a line containing only 0. Each dataset starts with two integers T and R: 1 <= T <= 10 is the number of towers. 1 <= R <= 10 is the number of segments in the road. Next, T lines follow, each with three integers: the x-coordinate, y-coordinate, and power of a tower. Towers are implicitly labeled A, B, C, ... Then follows a line with 2(R+1) integers representing the x and y coordinates of the R+1 points defining the road. All coordinates are integers from 0 to 100. Tower powers are between 1 and 1,000,000. No two coordinate pairs are equal. Output For each road, output a single line. It contains ordered pairs of the form (mile,tower) separated by a single space.",
+  "ProblemDescriptionHtml": "<p>Cell phones generally provide service by connecting to anearby cellular tower. At any given time there may be severaltowers in range. The cell phone, however, will only connect tothe one with the best signal strength.</p><p>The purpose of this problem is to track a traveler carryinga cell phone. At each mile marker along a road, you will notewhich tower the cell phone is using, and report when it isdifferent from the previous marker.</p><p>The position of towers will be specified as X-Y coordinatesin miles relative to some arbitrary origin. The traveler willtravel down a road composed of straight line segments laid endto end. The road will not intersect itself.</p><p>Assume that there are markers occurring every mile along theroad, with mile marker zero being at the starting point. If theroad ends at least 0.5 miles past the last mile marker, the endof the road is labeled with the next mile. For instance:</p><ul class=\"itemize\"><li><p>If the road is 8.6 miles long, the endpoint is labeledas mile 9.</p></li><li><p>If the road is 8.2 miles long, regular mile marker 8 isthe last.</p></li></ul><p>If <span class=\"tex2jax_process\">$d$</span> is the distanceto a tower with power <span class=\"tex2jax_process\">$p$</span>,the signal strength for the tower will be calculatedas:</p><span class=\"tex2jax_process\">\\[ \\text{strength} =\\text{round}\\left(\\frac{p}{d^2}\\right) \\]</span><p>A tower will never be placed at the position of a milemarker. If towers tie in signal strength, choose the one whoselabel comes first alphabetically.</p><h2>Input</h2><p>The input consists of at least one dataset, followed by aline containing only <tt class=\"ttfamily\">0</tt>.</p><p>Each dataset starts with two integers <span class=\"tex2jax_process\">$T$</span> and <span class=\"tex2jax_process\">$R$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq T \\leq 10$</span>is the number of towers.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq R \\leq 10$</span>is the number of segments in the road.</p></li></ul><p>Next, <span class=\"tex2jax_process\">$T$</span> lines follow,each with three integers: the x-coordinate, y-coordinate, andpower of a tower. Towers are implicitly labeled <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>, <tt class=\"ttfamily\">C</tt>, ...</p><p>Then follows a line with <span class=\"tex2jax_process\">$2(R+1)$</span> integers representing the xand y coordinates of the <span class=\"tex2jax_process\">$R+1$</span> points defining the road.</p><p>All coordinates are integers from 0 to 100. Tower powers arebetween 1 and 1,000,000. No two coordinate pairs are equal.</p><h2>Output</h2><p>For each road, output a single line. It contains orderedpairs of the form <tt class=\"ttfamily\">(mile,tower)</tt>separated by a single space.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of at least one dataset, followed by aline containing only <tt class=\"ttfamily\">0</tt>.</p><p>Each dataset starts with two integers <span class=\"tex2jax_process\">$T$</span> and <span class=\"tex2jax_process\">$R$</span>:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq T \\leq 10$</span>is the number of towers.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq R \\leq 10$</span>is the number of segments in the road.</p></li></ul><p>Next, <span class=\"tex2jax_process\">$T$</span> lines follow,each with three integers: the x-coordinate, y-coordinate, andpower of a tower. Towers are implicitly labeled <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>, <tt class=\"ttfamily\">C</tt>, ...</p><p>Then follows a line with <span class=\"tex2jax_process\">$2(R+1)$</span> integers representing the xand y coordinates of the <span class=\"tex2jax_process\">$R+1$</span> points defining the road.</p><p>All coordinates are integers from 0 to 100. Tower powers arebetween 1 and 1,000,000. No two coordinate pairs are equal.</p>",
+    "text": "The input consists of at least one dataset, followed by a line containing only 0. Each dataset starts with two integers T and R: 1 <= T <= 10 is the number of towers. 1 <= R <= 10 is the number of segments in the road. Next, T lines follow, each with three integers: the x-coordinate, y-coordinate, and power of a tower. Towers are implicitly labeled A, B, C, ... Then follows a line with 2(R+1) integers representing the x and y coordinates of the R+1 points defining the road. All coordinates are integers from 0 to 100. Tower powers are between 1 and 1,000,000. No two coordinate pairs are equal."
+  },
+  "OutputSection": {
+    "html": "<p>For each road, output a single line. It contains orderedpairs of the form <tt class=\"ttfamily\">(mile,tower)</tt>separated by a single space.</p>",
+    "text": "For each road, output a single line. It contains ordered pairs of the form (mile,tower) separated by a single space."
+  },
+  "SampleIO": [
+    {
+      "input": "2 5\n1 4 1000\n5 4 1000\n1 5 3 5 3 3 5 3 5 1 1 1\n0",
+      "output": "(0,A) (5,B) (10,A)"
+    },
+    {
+      "input": "3 2\n0 0 1000\n6 0 600\n6 6 1000\n1 1 5 5 5 2\n0",
+      "output": "(0,A) (3,C) (9,B)"
+    },
+    {
+      "input": "3 2\n0 0 1000\n6 0 300\n6 6 1000\n2 2 5 5 5 2\n0",
+      "output": "(0,A) (2,C)"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Gabriel Foust"
+    ],
+    "source": "2009 ACM Mid-Central USA Regional Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "623",
+    "fullSolves": "3",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

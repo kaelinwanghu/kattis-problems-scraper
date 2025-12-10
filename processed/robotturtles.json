@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/robotturtles",
+  "ProblemTitle": "Robot Turtles",
+  "ProblemSlug": "robotturtles",
+  "ProblemDescription": "Robot Turtles is one of Theta’s favorite games. In this game, kindergarteners learn how to “code” by creating programs that move a turtle from a starting field to a diamond. Robot Turtles is reportedly the most successful game funded by the Kickstarter incubator. Players must develop a program consisting of “instructions” that brings a turtle from a starting location to a goal (a diamond). An adult will then “execute” this program by moving the turtle based on the given instructions. Robot Turtles is played on an 8 * 8 board. There is one turtle (marked with the letter T), which always starts out at the bottom-left field, facing right. The board contains empty squares (marked as .), castles made out of rock (C), and castles made out of ice (I). The diamond is marked with a D. The turtle may move only onto empty squares and the square on which the diamond is located. A turtle program contains 4 kinds of instructions, marked by a single letter. F The turtle moves one field forward in the direction it is facing. If the turtle faces a castle or the border of the board, a program error occurs. R The turtle turns 90 degrees to the right (the turtle will just turn and stay on the same field). L The turtle turns 90 degrees to the left (the turtle will just turn and stay on the same field). X The turtle fires a laser in the direction it is facing. If the square it is facing contains an ice castle, the ice castle will melt and the square will turn into an empty square. Otherwise, a program error occurs. The turtle will not move or change direction. It is a program error to fire the laser at empty squares, rock castles or outside the board. Input The input consists of 8 lines, which represents the board, with each line representing one row. The turtle will always start out at the bottom-left. There will be exactly 1 diamond. There will be no more than 10 ice castles. Output Output the shortest valid turtle program whose execution (without program error) brings the turtle from the starting location to the diamond! If there are multiple such programs of equal length, you may output any of them! Output no solution if it is not possible for the turtle to reach the diamond!",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/robotturtles/file/statement/en/img-0001.jpg\" alt=\"/problems/robotturtles/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Robot Turtles is one of Theta’s favorite games. In thisgame, kindergarteners learn how to “code” by creating programsthat move a turtle from a starting field to a diamond. RobotTurtles is reportedly the most successful game funded by theKickstarter incubator.</p><p>Players must develop a program consisting of “instructions”that brings a turtle from a starting location to a goal (adiamond). An adult will then “execute” this program by movingthe turtle based on the given instructions.</p><p>Robot Turtles is played on an <span class=\"tex2jax_process\">$8 \\times 8$</span> board. There is oneturtle (marked with the letter <tt class=\"ttfamily\">T</tt>),which always starts out at the bottom-left field, facing right.The board contains empty squares (marked as <tt class=\"ttfamily\">.</tt>), castles made out of rock (<tt class=\"ttfamily\">C</tt>), and castles made out of ice (<tt class=\"ttfamily\">I</tt>). The diamond is marked with a <tt class=\"ttfamily\">D</tt>. The turtle may move only onto empty squaresand the square on which the diamond is located.</p><p>A turtle program contains <span class=\"tex2jax_process\">$4$</span> kinds of instructions, marked by asingle letter.</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">F</tt> The turtle moves one fieldforward in the direction it is facing. If the turtle facesa castle or the border of the board, a program erroroccurs.</p></li><li><p><tt class=\"ttfamily\">R</tt> The turtle turns<span class=\"tex2jax_process\">$90$</span> degrees to theright (the turtle will just turn and stay on the samefield).</p></li><li><p><tt class=\"ttfamily\">L</tt> The turtle turns<span class=\"tex2jax_process\">$90$</span> degrees to theleft (the turtle will just turn and stay on the samefield).</p></li><li><p><tt class=\"ttfamily\">X</tt> The turtle fires a laser inthe direction it is facing. If the square it is facingcontains an ice castle, the ice castle will melt and thesquare will turn into an empty square. Otherwise, a programerror occurs. The turtle will not move or change direction.It is a program error to fire the laser at empty squares,rock castles or outside the board.</p></li></ul><h2>Input</h2><p>The input consists of <span class=\"tex2jax_process\">$8$</span> lines, which represents the board,with each line representing one row. The turtle will alwaysstart out at the bottom-left. There will be exactly<span class=\"tex2jax_process\">$1$</span> diamond. There will beno more than <span class=\"tex2jax_process\">$10$</span> icecastles.</p><h2>Output</h2><p>Output the shortest valid turtle program whose execution(without program error) brings the turtle from the startinglocation to the diamond! If there are multiple such programs ofequal length, you may output any of them!</p><p>Output <tt class=\"ttfamily\">no solution</tt> if it is notpossible for the turtle to reach the diamond!</p>",
+  "InputSection": {
+    "html": "<p>The input consists of <span class=\"tex2jax_process\">$8$</span> lines, which represents the board,with each line representing one row. The turtle will alwaysstart out at the bottom-left. There will be exactly<span class=\"tex2jax_process\">$1$</span> diamond. There will beno more than <span class=\"tex2jax_process\">$10$</span> icecastles.</p>",
+    "text": "The input consists of 8 lines, which represents the board, with each line representing one row. The turtle will always start out at the bottom-left. There will be exactly 1 diamond. There will be no more than 10 ice castles."
+  },
+  "OutputSection": {
+    "html": "<p>Output the shortest valid turtle program whose execution(without program error) brings the turtle from the startinglocation to the diamond! If there are multiple such programs ofequal length, you may output any of them!</p><p>Output <tt class=\"ttfamily\">no solution</tt> if it is notpossible for the turtle to reach the diamond!</p>",
+    "text": "Output the shortest valid turtle program whose execution (without program error) brings the turtle from the starting location to the diamond! If there are multiple such programs of equal length, you may output any of them! Output no solution if it is not possible for the turtle to reach the diamond!"
+  },
+  "SampleIO": [
+    {
+      "input": "........\n........\n........\n...CC...\n..C.DC..\n.C..C...\nC.IC....\nT.C.....",
+      "output": "FLFRXFLFRFLFRF"
+    },
+    {
+      "input": "........\n........\n........\n...CC...\n..CIDC..\n.CI.C...\nC.IC....\nT.C.....",
+      "output": "FLFRXFLXFRFLXFRF"
+    },
+    {
+      "input": "........\n........\n........\n...CCD..\n..C..C..\n.C..I...\nC.IC....\nT.C.....",
+      "output": "FLFRXFLFRFXFFFLFFLF"
+    },
+    {
+      "input": "........\n........\n........\nCCCCC...\n..C.DC..\n..C.C...\nC.IC....\nT.C.....",
+      "output": "no solution"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Godmar Back"
+    ],
+    "source": "2016 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "933",
+    "fullSolves": "444",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/bracketnotation",
+  "ProblemTitle": "Alternative Bracket Notation",
+  "ProblemSlug": "bracketnotation",
+  "ProblemDescription": "Balanced closed bracket or parenthesis statements are ones where each opening bracket is matched with a closed bracket later in the string. Notice how each closed parenthesis matches to the most recent unmatched open parenthesis. Define an alternative bracket notation as follows: each bracket pair corresponds to a header in the form of “start,end:” where start and end are indices of the new string itself! The index start is the index of the character immediately after the ‘:’, and end is the index past the last header corresponding to the last bracket pair contained in this bracket pair. By taking a substring(start, end) of the new notation, you get an alternative bracket sequence describing all of the pairs of brackets contained by the brackets corresponding to the “start,end:”! Since an empty pair of brackets has nothing inside, in their header, start and end will be the same. Each index takes up as many characters in the string as they do when they are base 10 numbers. (For example, the index 42 will take up 2 characters). The indices in the new string start from 0. All of the indices found in the alternative bracket notation string are absolute indices from the beginning of the new string. Consider this parenthetical statement: (()) Here is it, in our new, alternate bracket notation: 4,8:8,8: In this example, there are two sets of matching parenthesis, the outer one and the inner one. The outer one appears before the inner one, since the start bracket appears first. So, the header for the outer brackets will appear before the header for the inner bracket. The header 4,8: represents the outer bracket, while the header 8,8: represents the inner bracket. The substring from the 4th character to 7th character is 8,8:, which represents what is contained inside the outer bracket. Note that 5,11:11,11: could also be a legitimate alternate notation, but we want the shortest one, which is why 4,8:8,8: is the correct answer. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The input will consist of a single line, containing a string s, which consists only of open and closed parentheses. The string s will be between 2 and 4\\, 000 characters long. There will be no spaces. The string s is guaranteed to be balanced. Output Output the string s in our new alternative bracket notation. If there’s more than one way to represent s in the new notation, choose the shortest representation, which will be unique.",
+  "ProblemDescriptionHtml": "<p>Balanced closed bracket or parenthesis statements are oneswhere each opening bracket is matched with a closed bracketlater in the string.</p><center><img src=\"/problems/bracketnotation/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=.3\\linewidth ]{parens.jpg}\" style=\"width:.3\"></center><p>Notice how each closed parenthesis matches to the mostrecent unmatched open parenthesis.</p><p>Define an alternative bracket notation as follows: eachbracket pair corresponds to a header in the form of“<em>start</em>,<em>end</em>:” where <em>start</em> and<em>end</em> are indices of the new string itself! The index<em>start</em> is the index of the character immediately afterthe ‘:’, and <em>end</em> is the index past the last headercorresponding to the last bracket pair contained in thisbracket pair. By taking a substring(<em>start</em>,<em>end</em>) of the new notation, you get an alternativebracket sequence describing all of the pairs of bracketscontained by the brackets corresponding to the“<em>start</em>,<em>end</em>:”! Since an empty pair of bracketshas nothing inside, in their header, <em>start</em> and<em>end</em> will be the same.</p><p>Each index takes up as many characters in the string as theydo when they are base <span class=\"tex2jax_process\">$10$</span>numbers. (For example, the index <span class=\"tex2jax_process\">$42$</span> will take up <span class=\"tex2jax_process\">$2$</span> characters). The indices in thenew string start from <span class=\"tex2jax_process\">$0$</span>.All of the indices found in the alternative bracket notationstring are absolute indices from the beginning of the newstring.</p><p>Consider this parenthetical statement: <tt class=\"ttfamily\">(())</tt></p><p>Here is it, in our new, alternate bracket notation:<tt class=\"ttfamily\">4,8:8,8:</tt></p><p>In this example, there are two sets of matching parenthesis,the outer one and the inner one. The outer one appears beforethe inner one, since the start bracket appears first. So, theheader for the outer brackets will appear before the header forthe inner bracket. The header <tt class=\"ttfamily\">4,8:</tt>represents the outer bracket, while the header <tt class=\"ttfamily\">8,8:</tt> represents the inner bracket. Thesubstring from the <span class=\"tex2jax_process\">$4$</span>thcharacter to <span class=\"tex2jax_process\">$7$</span>thcharacter is <tt class=\"ttfamily\">8,8:</tt>, which representswhat is contained inside the outer bracket. Note that<tt class=\"ttfamily\">5,11:11,11:</tt> could also be alegitimate alternate notation, but we want the shortest one,which is why <tt class=\"ttfamily\">4,8:8,8:</tt> is the correctanswer.</p><center><img src=\"/problems/bracketnotation/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=.5\\linewidth ]{alternate.jpg}\" style=\"width:.5\"></center><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Theinput will consist of a single line, containing a string<span class=\"tex2jax_process\">$s$</span>, which consists onlyof open and closed parentheses. The string <span class=\"tex2jax_process\">$s$</span> will be between <span class=\"tex2jax_process\">$2$</span> and <span class=\"tex2jax_process\">$4\\, 000$</span> characters long. There willbe no spaces. The string <span class=\"tex2jax_process\">$s$</span> is guaranteed to be balanced.</p><h2>Output</h2><p>Output the string <span class=\"tex2jax_process\">$s$</span>in our new alternative bracket notation. If there’s more thanone way to represent <span class=\"tex2jax_process\">$s$</span>in the new notation, choose the shortest representation, whichwill be unique.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Theinput will consist of a single line, containing a string<span class=\"tex2jax_process\">$s$</span>, which consists onlyof open and closed parentheses. The string <span class=\"tex2jax_process\">$s$</span> will be between <span class=\"tex2jax_process\">$2$</span> and <span class=\"tex2jax_process\">$4\\, 000$</span> characters long. There willbe no spaces. The string <span class=\"tex2jax_process\">$s$</span> is guaranteed to be balanced.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The input will consist of a single line, containing a string s, which consists only of open and closed parentheses. The string s will be between 2 and 4\\, 000 characters long. There will be no spaces. The string s is guaranteed to be balanced."
+  },
+  "OutputSection": {
+    "html": "<p>Output the string <span class=\"tex2jax_process\">$s$</span>in our new alternative bracket notation. If there’s more thanone way to represent <span class=\"tex2jax_process\">$s$</span>in the new notation, choose the shortest representation, whichwill be unique.</p>",
+    "text": "Output the string s in our new alternative bracket notation. If there’s more than one way to represent s in the new notation, choose the shortest representation, which will be unique."
+  },
+  "SampleIO": [
+    {
+      "input": "(())",
+      "output": "4,8:8,8:"
+    },
+    {
+      "input": "()",
+      "output": "4,4:"
+    },
+    {
+      "input": "((())(()))()",
+      "output": "5,29:11,17:17,17:23,29:29,29:35,35:"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "source": "North American Invitational Programming Contest (NAIPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "654",
+    "fullSolves": "103",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "132"
+    ]
+  }
+}

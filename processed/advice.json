@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/advice",
+  "ProblemTitle": "Advice",
+  "ProblemSlug": "advice",
+  "ProblemDescription": "Image created using ChatGPT Gabriel Bruce’s lifelong dream is to become a professional baseball pitcher. Gabe, as he is known to his friends, started practicing by throwing ping pong balls and eventually worked his way up to cantaloupes. This led his family to think that he was a picky eater, so they boiled his cantaloupes from then on. Eventually, Gabe Bruce was accepted onto a team consisting entirely of pitchers, the Anti-Cantaloupe Pitching Collective. The team is utterly hopeless, what with their complete inability to run or bat, and what’s worse, they despise cantaloupes! Tragically, Gabe has had to hide his friendship with Mr. Booth, the talking boiled cantaloupe (actually, Gabe is on a first-name basis with him, so he calls him Abe). This is a shame, since Abe Booth is full of valuable wisdom about everything baseball-related. For instance, just the other day, Mr. Booth said ‘ACPC’. At first glance, you might think that this is exactly the type of thing a boiled cantaloupe would say, but upon closer inspection, it contains a hidden message. Define f to be a function which takes a nonempty string of uppercase letters and produces a nonempty string of uppercase letters as follows: First the sum of the letters is calculated, where for the purposes of this sum ‘A’ is 1, ‘B’ is 2, ‘C’ is 3, …, ‘Z’ is 26. Then, we take the sum modulo m, where m is a fixed positive integer agreed upon by Gabe and Abe, equal to the ideal number of seconds that a cantaloupe of Mr. Booth’s weight and size should be boiled, and then take the result modulo the length of the string, and remove that many letters from the beginning of the string. Finally, each letter is replaced by the letter which comes after it in alphabetical order, except for ‘Z’, which is replaced by ‘A’. Now consider applying f to ‘ACPC’ with $m = 7.$ Since ‘A’, ‘C’ and ‘P’ respectively map to 1, 3 and 16, the sum of ‘ACPC’ is $1 + 3 + 16 + 3 = 23. Modding this by an m value of 7 gets us 2, and modding 2 by 4,$ the length of the string, also gives 2, meaning the first 2 characters are removed to form ‘PC’. Finally, doing the letter replacement, we get ‘QD’. Of course! An invaluable piece of pitching advice! Not only does applying f to the wisdom of Mr. Booth yield excellent tips for baseball improvement, Gabe has discovered that f can be applied multiple times for even better results. Continuing our previous example, suppose that f is applied to ‘QD’, still with the fixed value of m = 7. The letter sum is $17 + 4 = 21, modding this by m gets us 0, and modding this by 2, the length of ‘QD’, also gets us 0.$ Therefore, no letters are removed, and after the letter replacement, the result is ‘RE’. Now, Gabe has hidden his cantaloupe companion in his pocket and all he needs is a program that can apply f to the sayings of Mr. Booth one or more times. That way, he can get the program implanted inside him and become a cyborg who is too swole to control. Input The first line of input contains three space-separated positive integers, n, t and m, each of which will be no more than 10^5. The second and final line contains a string S of n uppercase letters. Output Output the string obtained by successively applying f to S for t times, using the provided value of m for each function application.",
+  "ProblemDescriptionHtml": "<div style=\"width:31.00%\" class=\"illustration\"><img src=\"/problems/advice/file/statement/en/img-0001.jpg\" alt=\"/problems/advice/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image created using <a href=\"https://chatgpt.com\">ChatGPT</a></div></div><p>Gabriel Bruce’s lifelong dream is to become a professionalbaseball pitcher. Gabe, as he is known to his friends, startedpracticing by throwing ping pong balls and eventually workedhis way up to cantaloupes. This led his family to think that hewas a picky eater, so they boiled his cantaloupes from thenon.</p><p>Eventually, Gabe Bruce was accepted onto a team consistingentirely of pitchers, the Anti-Cantaloupe Pitching Collective.The team is utterly hopeless, what with their completeinability to run or bat, and what’s worse, they despisecantaloupes! Tragically, Gabe has had to hide his friendshipwith Mr. Booth, the talking boiled cantaloupe (actually, Gabeis on a first-name basis with him, so he calls him Abe). Thisis a shame, since Abe Booth is full of valuable wisdom abouteverything baseball-related.</p><p>For instance, just the other day, Mr. Booth said ‘<tt class=\"ttfamily\">ACPC</tt>’. At first glance, you might think thatthis is exactly the type of thing a boiled cantaloupe wouldsay, but upon closer inspection, it contains a hidden message.Define <span class=\"tex2jax_process\">$f$</span> to be afunction which takes a nonempty string of uppercase letters andproduces a nonempty string of uppercase letters as follows:First the sum of the letters is calculated, where for thepurposes of this sum ‘<tt class=\"ttfamily\">A</tt>’ is<span class=\"tex2jax_process\">$1,$</span> ‘<tt class=\"ttfamily\">B</tt>’ is <span class=\"tex2jax_process\">$2,$</span>‘<tt class=\"ttfamily\">C</tt>’ is <span class=\"tex2jax_process\">$3,$</span> …, ‘<tt class=\"ttfamily\">Z</tt>’is <span class=\"tex2jax_process\">$26.$</span> Then, we take thesum modulo <span class=\"tex2jax_process\">$m,$</span> where<span class=\"tex2jax_process\">$m$</span> is a fixed positiveinteger agreed upon by Gabe and Abe, equal to the ideal numberof seconds that a cantaloupe of Mr. Booth’s weight and sizeshould be boiled, and then take the result modulo the length ofthe string, and remove that many letters from the beginning ofthe string. Finally, each letter is replaced by the letterwhich comes after it in alphabetical order, except for‘<tt class=\"ttfamily\">Z</tt>’, which is replaced by ‘<tt class=\"ttfamily\">A</tt>’. Now consider applying <span class=\"tex2jax_process\">$f$</span> to ‘<tt class=\"ttfamily\">ACPC</tt>’ with <span class=\"tex2jax_process\">$m =7.$</span> Since ‘<tt class=\"ttfamily\">A</tt>’, ‘<tt class=\"ttfamily\">C</tt>’ and ‘<tt class=\"ttfamily\">P</tt>’respectively map to <span class=\"tex2jax_process\">$1,$</span><span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$16,$</span> the sum of ‘<tt class=\"ttfamily\">ACPC</tt>’ is <span class=\"tex2jax_process\">$1 + 3 +16 + 3 = 23.$</span> Modding this by an <span class=\"tex2jax_process\">$m$</span> value of <span class=\"tex2jax_process\">$7$</span> gets us <span class=\"tex2jax_process\">$2,$</span> and modding <span class=\"tex2jax_process\">$2$</span> by <span class=\"tex2jax_process\">$4,$</span> the length of the string, alsogives <span class=\"tex2jax_process\">$2,$</span> meaning thefirst <span class=\"tex2jax_process\">$2$</span> characters areremoved to form ‘<tt class=\"ttfamily\">PC</tt>’. Finally, doingthe letter replacement, we get ‘<tt class=\"ttfamily\">QD</tt>’.Of course! An invaluable piece of pitching advice!</p><p>Not only does applying <span class=\"tex2jax_process\">$f$</span> to the wisdom of Mr. Booth yieldexcellent tips for baseball improvement, Gabe has discoveredthat <span class=\"tex2jax_process\">$f$</span> can be appliedmultiple times for even better results. Continuing our previousexample, suppose that <span class=\"tex2jax_process\">$f$</span>is applied to ‘<tt class=\"ttfamily\">QD</tt>’, still with thefixed value of <span class=\"tex2jax_process\">$m = 7.$</span>The letter sum is <span class=\"tex2jax_process\">$17 + 4 =21,$</span> modding this by <span class=\"tex2jax_process\">$m$</span> gets us <span class=\"tex2jax_process\">$0,$</span> and modding this by <span class=\"tex2jax_process\">$2,$</span> the length of ‘<tt class=\"ttfamily\">QD</tt>’, also gets us <span class=\"tex2jax_process\">$0.$</span> Therefore, no letters areremoved, and after the letter replacement, the result is‘<tt class=\"ttfamily\">RE</tt>’.</p><p>Now, Gabe has hidden his cantaloupe companion in his pocketand all he needs is a program that can apply <span class=\"tex2jax_process\">$f$</span> to the sayings of Mr. Booth one ormore times. That way, he can get the program implanted insidehim and become a cyborg who is too swole to control.</p><h2>Input</h2><p>The first line of input contains three space-separatedpositive integers, <span class=\"tex2jax_process\">$n,$</span><span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$m,$</span> each of which will be no morethan <span class=\"tex2jax_process\">$10^5.$</span> The secondand final line contains a string <span class=\"tex2jax_process\">$S$</span> of <span class=\"tex2jax_process\">$n$</span> uppercase letters.</p><h2>Output</h2><p>Output the string obtained by successively applying<span class=\"tex2jax_process\">$f$</span> to <span class=\"tex2jax_process\">$S$</span> for <span class=\"tex2jax_process\">$t$</span> times, using the provided value of<span class=\"tex2jax_process\">$m$</span> for each functionapplication.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three space-separatedpositive integers, <span class=\"tex2jax_process\">$n,$</span><span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$m,$</span> each of which will be no morethan <span class=\"tex2jax_process\">$10^5.$</span> The secondand final line contains a string <span class=\"tex2jax_process\">$S$</span> of <span class=\"tex2jax_process\">$n$</span> uppercase letters.</p>",
+    "text": "The first line of input contains three space-separated positive integers, n, t and m, each of which will be no more than 10^5. The second and final line contains a string S of n uppercase letters."
+  },
+  "OutputSection": {
+    "html": "<p>Output the string obtained by successively applying<span class=\"tex2jax_process\">$f$</span> to <span class=\"tex2jax_process\">$S$</span> for <span class=\"tex2jax_process\">$t$</span> times, using the provided value of<span class=\"tex2jax_process\">$m$</span> for each functionapplication.</p>",
+    "text": "Output the string obtained by successively applying f to S for t times, using the provided value of m for each function application."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1 7\nACPC",
+      "output": "QD"
+    },
+    {
+      "input": "4 2 7\nACPC",
+      "output": "RE"
+    },
+    {
+      "input": "12 3 17\nTHROWTHEBALL",
+      "output": "O"
+    },
+    {
+      "input": "5 9 16\nTYVRK",
+      "output": "CHEAT"
+    },
+    {
+      "input": "4 3 11\nPORK",
+      "output": "RUN"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Isaac Lee"
+    ],
+    "source": "2025 Atlantic Canadian Programming Competition",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "639",
+    "fullSolves": "10",
+    "ratio": "34%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

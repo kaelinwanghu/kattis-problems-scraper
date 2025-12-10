@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/barshelf",
+  "ProblemTitle": "Bar Shelf",
+  "ProblemSlug": "barshelf",
+  "ProblemDescription": "A perfectly civilised arrangement of bottles. Detail from Dictionnaire encyclopédique de l’épicerie et des industries annexes by Albert Seigneurie, 1904, p. 117. Public domain. Organ pipes, the von Trapp children, staircases—oh, how Quark loves these things. For they are neatly arranged ascending order, the very signal of cleanliness, structure, civilisation. Quark is your fellow bartender at Meson, the longest bar in the galaxy. Were it up to Quark, the bottles on the bar shelf would all be neatly and properly ordered, left-to-right, and in ascending order. You disagree with Quark. As far as you can tell, the bar’s patrons appreciate Meson’s welcoming atmosphere of carefully orchestrated insouciance. Surely, a certain amount messiness on the bar shelf is important for that image. This has led to long discussions between you and Quark about how messy the shelf can be. He concedes that a bottle placed to the left of one that is just slightly smaller doesn’t look very messy at all. On the other hand, you have to admit that very big size differences do look way too messy. Finally, you have agreed on the following rule: Three bottles, not necessarily adjacent, are a messy trio if the one to the left is at least twice as large as the middle one, which in turn is at least twice as large as the one to the right. For instance, in the image below, the bottles have height 4, 5, 2, 1, and 3, from left to right. The bottles of height 4, 2, and 1 form a messy trio (because $\\frac12 * 4 >= 2>= 2* 1), and so do 5, 2, and 1$. The messiness of the entire shelf is the number of messy trios, in this case 2. Input The input consists of two lines. On the first line, the number n of bottles on the shelf, with n>= 1. On the second line, n integers, separated by space, giving the height (in nanometres) of each bottle from left to right. Each height is an integer between 1 and 10^9. Output Output a single integer: the messiness of the shelf. Note that this number can be quite large, but no larger than \\binom {n}{3}, which for our largest input is bounded by 2 * 10^{15}. Scoring Your score depends on the length of the shelf that you can handle within the time limit. You get one point for n<= 100, another for n<= 5\\, 000, and yet another for $n<= 200\\, 000. The maximum score is 3$ points.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/barshelf/file/statement/en/img-0001.png\" alt=\"/problems/barshelf/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">A perfectly civilised arrangement of bottles. Detail from<em>Dictionnaire encyclopédique de l’épicerie et desindustries annexes</em> by Albert Seigneurie, 1904,p.&nbsp;117. Public domain.</div></div><p>Organ pipes, the von Trapp children, staircases—oh, howQuark loves these things. For they are neatly arrangedascending order, the very signal of cleanliness, structure,<em>civilisation</em>. Quark is your fellow bartender at<em>Meson</em>, the longest bar in the galaxy. Were it up toQuark, the bottles on the bar shelf would all be neatly andproperly ordered, left-to-right, and in ascending order.</p><p>You disagree with Quark. As far as you can tell, the bar’spatrons appreciate <em>Meson</em>’s welcoming atmosphere ofcarefully orchestrated insouciance. Surely, a certain amountmessiness on the bar shelf is important for that image.</p><p>This has led to long discussions between you and Quark abouthow messy the shelf can be. He concedes that a bottle placed tothe left of one that is just slightly smaller doesn’t look verymessy at all. On the other hand, you have to admit that verybig size differences do look way too messy. Finally, you haveagreed on the following rule: Three bottles, not necessarilyadjacent, are a <em>messy trio</em> if the one to the left isat least twice as large as the middle one, which in turn is atleast twice as large as the one to the right.</p><p>For instance, in the image below, the bottles have height<span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$1$</span>, and <span class=\"tex2jax_process\">$3$</span>, from left to right. The bottlesof height <span class=\"tex2jax_process\">$4$</span>,<span class=\"tex2jax_process\">$2$</span>, and <span class=\"tex2jax_process\">$1$</span> form a messy trio (because<span class=\"tex2jax_process\">$\\frac12 \\cdot 4 \\geq 2\\geq2\\cdot 1$</span>), and so do <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$2$</span>, and <span class=\"tex2jax_process\">$1$</span>. The messiness of the entire shelfis the number of messy trios, in this case <span class=\"tex2jax_process\">$2$</span>.</p><p><img src=\"/problems/barshelf/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width= 0.3\\textwidth ]{img/messy_bottles.png}\" style=\"width:30.00%\"></p><h2>Input</h2><p>The input consists of two lines. On the first line, thenumber <span class=\"tex2jax_process\">$n$</span> of bottles onthe shelf, with <span class=\"tex2jax_process\">$n\\geq 1$</span>.On the second line, <span class=\"tex2jax_process\">$n$</span>integers, separated by space, giving the height (in nanometres)of each bottle from left to right. Each height is an integerbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^9$</span>.</p><h2>Output</h2><p>Output a single integer: the messiness of the shelf. Notethat this number can be quite large, but no larger than<span class=\"tex2jax_process\">$\\binom {n}{3}$</span>, which forour largest input is bounded by <span class=\"tex2jax_process\">$2 \\cdot 10^{15}$</span>.</p><h2>Scoring</h2><p>Your score depends on the length of the shelf that you canhandle within the time limit. You get one point for<span class=\"tex2jax_process\">$n\\leq 100$</span>, another for<span class=\"tex2jax_process\">$n\\leq 5\\, 000$</span>, and yetanother for <span class=\"tex2jax_process\">$n\\leq 200\\,000$</span>. The maximum score is <span class=\"tex2jax_process\">$3$</span>&nbsp;points.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines. On the first line, thenumber <span class=\"tex2jax_process\">$n$</span> of bottles onthe shelf, with <span class=\"tex2jax_process\">$n\\geq 1$</span>.On the second line, <span class=\"tex2jax_process\">$n$</span>integers, separated by space, giving the height (in nanometres)of each bottle from left to right. Each height is an integerbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10^9$</span>.</p>",
+    "text": "The input consists of two lines. On the first line, the number n of bottles on the shelf, with n>= 1. On the second line, n integers, separated by space, giving the height (in nanometres) of each bottle from left to right. Each height is an integer between 1 and 10^9."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer: the messiness of the shelf. Notethat this number can be quite large, but no larger than<span class=\"tex2jax_process\">$\\binom {n}{3}$</span>, which forour largest input is bounded by <span class=\"tex2jax_process\">$2 \\cdot 10^{15}$</span>.</p><h2>Scoring</h2><p>Your score depends on the length of the shelf that you canhandle within the time limit. You get one point for<span class=\"tex2jax_process\">$n\\leq 100$</span>, another for<span class=\"tex2jax_process\">$n\\leq 5\\, 000$</span>, and yetanother for <span class=\"tex2jax_process\">$n\\leq 200\\,000$</span>. The maximum score is <span class=\"tex2jax_process\">$3$</span>&nbsp;points.</p>",
+    "text": "Output a single integer: the messiness of the shelf. Note that this number can be quite large, but no larger than \\binom {n}{3}, which for our largest input is bounded by 2 * 10^{15}. Scoring Your score depends on the length of the shelf that you can handle within the time limit. You get one point for n<= 100, another for n<= 5\\, 000, and yet another for $n<= 200\\, 000. The maximum score is 3$ points."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n4 5 2 1 3",
+      "output": "2"
+    },
+    {
+      "input": "4\n10 5 5 2",
+      "output": "2"
+    },
+    {
+      "input": "3\n1 2 4",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.4 - 6.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Thore Husfeldt",
+      "Simon Lindholm"
+    ],
+    "source": "Will Code for Drinks 2019/2",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "464",
+    "fullSolves": "228",
+    "ratio": "39%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

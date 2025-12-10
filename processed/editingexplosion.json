@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/editingexplosion",
+  "ProblemTitle": "Editing Explosion",
+  "ProblemSlug": "editingexplosion",
+  "ProblemDescription": "Charles complains to Ada, “That Keats! So many spelling errors in this manuscript! How will I get them all fixed?” Ada responds, “I’ve got a routine in the Engine that will help you. For a given word, it considers small errors and finds all the words that are close to that word, so they can be looked up in a lexicon of English. Here, hold my tea and watch this.” Ada punches and threads cards furiously, then starts the Engine. Steam pours out of the boilers, and the Engine rumbles softly then more quickly, shaking the room, until finally an overloaded cam jams and the machine comes to a sudden halt. “Hmm,” Ada muses, “I thought I had that worked out.” The Levenshtein Distance between two strings is the smallest number of simple one-letter operations needed to change one string to the other. The operations are: Adding a letter anywhere in the string. Removing a letter from anywhere in the string. Changing any letter in the string to any other letter. You are given an input string on the alphabet ‘A’-‘Z’ and a Levenshtein distance. Output the count of distinct strings on the alphabet ‘A’-‘Z’, that are at exactly that Levenshtein distance from the input string. Since this number may be large, output it modulo the prime 998\\, 244\\, 353. Input The single line of input contains a string s ($1 \\le |s| \\le 10, s$ contains only upper-case letters) followed by a space, and then an integer d ($0 \\le d \\le 10), where s$ is the string in question and d is the Levenshtein distance of interest. Output Output a single integer, which is the count of distinct strings that are at Levenshtein distance d from the input string s, in the alphabet ‘A’-‘Z’, modulo 998\\, 244\\, 353. Note that the empty string is considered a valid result string.",
+  "ProblemDescriptionHtml": "<blockquote class=\"quote\"><p><i class=\"itshape\">Charles complains to Ada, “That Keats!So many spelling errors in this manuscript! How will I getthem all fixed?”</i></p><p><i class=\"itshape\">Ada responds, “I’ve got a routine inthe Engine that will help you. For a given word, it considerssmall errors and finds all the words that are close to thatword, so they can be looked up in a lexicon of English. Here,hold my tea and watch this.”</i></p><p><i class=\"itshape\">Ada punches and threads cardsfuriously, then starts the Engine. Steam pours out of theboilers, and the Engine rumbles softly then more quickly,shaking the room, until finally an overloaded cam jams andthe machine comes to a sudden halt.</i></p><p><i class=\"itshape\">“Hmm,” Ada muses, “I thought I had thatworked out.”</i></p></blockquote><p>The Levenshtein Distance between two strings is the smallestnumber of simple one-letter operations needed to change onestring to the other. The operations are:</p><ul class=\"itemize\"><li><p>Adding a letter anywhere in the string.</p></li><li><p>Removing a letter from anywhere in the string.</p></li><li><p>Changing any letter in the string to any otherletter.</p></li></ul><p>You are given an input string on the alphabet ‘<tt class=\"tt\">A</tt>’-‘<tt class=\"tt\">Z</tt>’ and a Levenshteindistance. Output the count of distinct strings on the alphabet‘<tt class=\"tt\">A</tt>’-‘<tt class=\"tt\">Z</tt>’, that are atexactly that Levenshtein distance from the input string. Sincethis number may be large, output it modulo the prime<span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>.</p><h2>Input</h2><p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\le |s| \\le 10$</span>, <span class=\"tex2jax_process\">$s$</span> contains only upper-case letters)followed by a space, and then an integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le d \\le 10$</span>), where <span class=\"tex2jax_process\">$s$</span> is the string in question and<span class=\"tex2jax_process\">$d$</span> is the Levenshteindistance of interest.</p><h2>Output</h2><p>Output a single integer, which is the count of distinctstrings that are at Levenshtein distance <span class=\"tex2jax_process\">$d$</span> from the input string <span class=\"tex2jax_process\">$s$</span>, in the alphabet ‘<tt class=\"tt\">A</tt>’-‘<tt class=\"tt\">Z</tt>’, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>. Note that the emptystring is considered a valid result string.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains a string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\le |s| \\le 10$</span>, <span class=\"tex2jax_process\">$s$</span> contains only upper-case letters)followed by a space, and then an integer <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\le d \\le 10$</span>), where <span class=\"tex2jax_process\">$s$</span> is the string in question and<span class=\"tex2jax_process\">$d$</span> is the Levenshteindistance of interest.</p>",
+    "text": "The single line of input contains a string s ($1 \\le |s| \\le 10, s$ contains only upper-case letters) followed by a space, and then an integer d ($0 \\le d \\le 10), where s$ is the string in question and d is the Levenshtein distance of interest."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the count of distinctstrings that are at Levenshtein distance <span class=\"tex2jax_process\">$d$</span> from the input string <span class=\"tex2jax_process\">$s$</span>, in the alphabet ‘<tt class=\"tt\">A</tt>’-‘<tt class=\"tt\">Z</tt>’, modulo <span class=\"tex2jax_process\">$998\\, 244\\, 353$</span>. Note that the emptystring is considered a valid result string.</p>",
+    "text": "Output a single integer, which is the count of distinct strings that are at Levenshtein distance d from the input string s, in the alphabet ‘A’-‘Z’, modulo 998\\, 244\\, 353. Note that the empty string is considered a valid result string."
+  },
+  "SampleIO": [
+    {
+      "input": "ICPC 1",
+      "output": "230"
+    },
+    {
+      "input": "PROGRAMMER 10",
+      "output": "110123966"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "10 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "source": "North America Championship 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "255",
+    "fullSolves": "74",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "90"
+    ]
+  }
+}

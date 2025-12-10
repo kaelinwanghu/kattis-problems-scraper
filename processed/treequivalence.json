@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/treequivalence",
+  "ProblemTitle": "Treequivalence",
+  "ProblemSlug": "treequivalence",
+  "ProblemDescription": "The following grammar describes a textual notation for a tree with (not necessarily unique) vertex labels: tree ::= label tree ::= label ( subtrees ) subtrees ::= tree subtrees ::= subtrees , tree label ::= A | B | C | ... | Z That is, the representation of a tree consists of a label (which is an uppercase letter) or a label followed by a bracketed ordered list of trees separated by commas. In order to draw such a tree on paper, we must write each label on the page, such that the labels for the subtrees of a vertex are positioned counter-clockwise about the vertex. The labels must be positioned such that non-intersecting line segments connect each vertex to each of its subtrees. That is to say, we draw the normal planar representation of the tree, preserving the order of subtrees. Beyond these constraints, the position, shape, and size of the representation is arbitrary. For example, a possible graphical representation for A(B(C,D),E) is shown in Figure 1. Figure 1: Graphical representation of A(B(C,D),E) Given the textual representation for two trees, you are to determine whether or not they are equivalent. That is, do they share a common paper representation? Input The first line of input contains t \\le 400, the number of test cases. Each test case consists of two lines, each specifying a tree in the notation described above. Each line will contain at most 200 characters, and no white space. Output For each test case, output a line containing “same” or “different” as appropriate.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/treequivalence/file/statement/en/img-0001.png\" alt=\"/problems/treequivalence/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>The following grammar describes a textual notation for atree with (not necessarily unique) vertex labels:</p><pre>   tree ::= labeltree ::= label ( subtrees )subtrees ::= treesubtrees ::= subtrees , treelabel ::= A | B | C | ... | Z</pre><p>That is, the representation of a tree consists of a label(which is an uppercase letter) or a label followed by abracketed ordered list of trees separated by commas.</p><p>In order to draw such a tree on paper, we must write eachlabel on the page, such that the labels for the subtrees of avertex are positioned counter-clockwise about the vertex. Thelabels must be positioned such that non-intersecting linesegments connect each vertex to each of its subtrees. That isto say, we draw the normal planar representation of the tree,preserving the order of subtrees. Beyond these constraints, theposition, shape, and size of the representation isarbitrary.</p><p>For example, a possible graphical representation for<tt class=\"ttfamily\">A(B(C,D),E)</tt> is shown inFigure&nbsp;1.</p><div id=\"fig:treequiv\" class=\"figure\"><center><img src=\"/problems/treequivalence/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.15\\textwidth ]{fig}\" style=\"width:15.00%\"><div class=\"caption\"><b>Figure 1</b>: Graphical representation of <tt class=\"ttfamily\">A(B(C,D),E)</tt></div></center></div><p>Given the textual representation for two trees, you are todetermine whether or not they are equivalent. That is, do theyshare a common paper representation?</p><h2>Input</h2><p>The first line of input contains <span class=\"tex2jax_process\">$t \\le 400$</span>, the number of test cases.Each test case consists of two lines, each specifying a tree inthe notation described above. Each line will contain at most<span class=\"tex2jax_process\">$200$</span> characters, and nowhite space.</p><h2>Output</h2><p>For each test case, output a line containing “same” or“different” as appropriate.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains <span class=\"tex2jax_process\">$t \\le 400$</span>, the number of test cases.Each test case consists of two lines, each specifying a tree inthe notation described above. Each line will contain at most<span class=\"tex2jax_process\">$200$</span> characters, and nowhite space.</p>",
+    "text": "The first line of input contains t \\le 400, the number of test cases. Each test case consists of two lines, each specifying a tree in the notation described above. Each line will contain at most 200 characters, and no white space."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output a line containing “same” or“different” as appropriate.</p>",
+    "text": "For each test case, output a line containing “same” or “different” as appropriate."
+  },
+  "SampleIO": [
+    {
+      "input": "2\nA(B(C,D),E)\nE(A,B(C,D))\nA(B(C,D),E)\nE(A(B(C,D)))",
+      "output": "different\nsame"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Gordon V. Cormack"
+    ],
+    "source": "Waterloo Programming Contest 2004-09-25",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.01",
+    "shortest": "961",
+    "fullSolves": "24",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

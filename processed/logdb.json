@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/logdb",
+  "ProblemTitle": "LogDB",
+  "ProblemSlug": "logdb",
+  "ProblemDescription": "A LogDB database is filled with facts. A fact is a name with a body consisting of a parenthesized list of names. This is similar to a function call: fact1(arg1,arg2,arg_3,4,4) thing(p1,arg2,p3) where fact1 is the name of the fact and the list of names in the body are the arguments of the fact. thing is another fact. The names in the list are separated by commas and optional whitespace. There will be at least one name in the list. Names consist of alphanumeric characters (a–z, A–Z, 0–9) plus ‘_’. However, the name of a fact and the names in the body cannot start with an ‘_’. When comparing names, case is considered important. Names, parentheses, and commas may be preceded and followed by whitespace. However a fact or query cannot be split across lines. Facts with different numbers of arguments are different facts. A fact may appear multiple times in the database. Queries are like facts except the argument list can contain variables. Variables are names that start with ‘_’. A query searches the database for facts with the same name as the query that have the same number of arguments as the query and where the names in the fact body match the names in the query body in their respective positions. A variable consisting of only ‘_’ is special and will match any name. A variable other than ‘_’ will also match any name but if that variable appears more than once in a query, the names in the fact must be the same. A query: fact1(arg1,_,_,_check,_check) will match fact1(arg1,arg2,arg_3,4,4). Variables are only defined in the query they appear in. They are not necessarily related if they are in different queries. Input The input consists of two sections: facts and queries. Judged data has no syntax errors. The fact section consists of a series of lines of at most 200 characters. That section is terminated by a blank line. Each line consists of facts which may (or may not) be separated by whitespace. The fact section will consist of no more than 200 lines. The query section consists of a series of lines of at most 200 characters. That section is terminated by end-of-file. Each line is a query. The query section will consist of no more than 200 lines. Output For each query print the number of facts returned by the query as an integer with no leading or trailing whitespace and no unnecessary leading zeros. If a matching fact appears multiple times in the database, count each occurrence.",
+  "ProblemDescriptionHtml": "<p>A LogDB database is filled with facts. A fact is a name witha body consisting of a parenthesized list of names. This issimilar to a function call:</p><pre>fact1(arg1,arg2,arg_3,4,4) thing(p1,arg2,p3)</pre><p>where <tt>fact1</tt> is the name of the fact and the list ofnames in the body are the arguments of the fact. <tt>thing</tt>is another fact.</p><p>The names in the list are separated by commas and optionalwhitespace. There will be at least one name in the list.</p><p>Names consist of alphanumeric characters (a–z, A–Z, 0–9)plus ‘<tt>_</tt>’. However, the name of a fact and the names inthe body cannot start with an ‘<tt>_</tt>’. When comparingnames, case is considered important.</p><p>Names, parentheses, and commas may be preceded and followedby whitespace. However a fact or query cannot be split acrosslines.</p><p>Facts with different numbers of arguments are differentfacts.</p><p>A fact may appear multiple times in the database.</p><p>Queries are like facts except the argument list can containvariables. Variables are names that start with‘<tt>_</tt>’.</p><p>A query searches the database for facts with the same nameas the query that have the same number of arguments as thequery and where the names in the fact body match the names inthe query body in their respective positions.</p><p>A variable consisting of only ‘<tt>_</tt>’ is special andwill match any name.</p><p>A variable other than ‘<tt>_</tt>’ will also match any namebut if that variable appears more than once in a query, thenames in the fact must be the same.</p><p>A query:</p><pre>fact1(arg1,_,_,_check,_check)</pre><p>will match <tt>fact1(arg1,arg2,arg_3,4,4)</tt>.</p><p>Variables are only defined in the query they appear in. Theyare not necessarily related if they are in differentqueries.</p><h2>Input</h2><p>The input consists of two sections: facts and queries.Judged data has no syntax errors.</p><p>The fact section consists of a series of lines of at most<span class=\"tex2jax_process\">$200$</span> characters. Thatsection is terminated by a blank line. Each line consists offacts which may (or may not) be separated by whitespace. Thefact section will consist of no more than <span class=\"tex2jax_process\">$200$</span> lines.</p><p>The query section consists of a series of lines of at most<span class=\"tex2jax_process\">$200$</span> characters. Thatsection is terminated by end-of-file. Each line is a query. Thequery section will consist of no more than <span class=\"tex2jax_process\">$200$</span> lines.</p><h2>Output</h2><p>For each query print the number of facts returned by thequery as an integer with no leading or trailing whitespace andno unnecessary leading zeros. If a matching fact appearsmultiple times in the database, count each occurrence.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two sections: facts and queries.Judged data has no syntax errors.</p><p>The fact section consists of a series of lines of at most<span class=\"tex2jax_process\">$200$</span> characters. Thatsection is terminated by a blank line. Each line consists offacts which may (or may not) be separated by whitespace. Thefact section will consist of no more than <span class=\"tex2jax_process\">$200$</span> lines.</p><p>The query section consists of a series of lines of at most<span class=\"tex2jax_process\">$200$</span> characters. Thatsection is terminated by end-of-file. Each line is a query. Thequery section will consist of no more than <span class=\"tex2jax_process\">$200$</span> lines.</p>",
+    "text": "The input consists of two sections: facts and queries. Judged data has no syntax errors. The fact section consists of a series of lines of at most 200 characters. That section is terminated by a blank line. Each line consists of facts which may (or may not) be separated by whitespace. The fact section will consist of no more than 200 lines. The query section consists of a series of lines of at most 200 characters. That section is terminated by end-of-file. Each line is a query. The query section will consist of no more than 200 lines."
+  },
+  "OutputSection": {
+    "html": "<p>For each query print the number of facts returned by thequery as an integer with no leading or trailing whitespace andno unnecessary leading zeros. If a matching fact appearsmultiple times in the database, count each occurrence.</p>",
+    "text": "For each query print the number of facts returned by the query as an integer with no leading or trailing whitespace and no unnecessary leading zeros. If a matching fact appears multiple times in the database, count each occurrence."
+  },
+  "SampleIO": [
+    {
+      "input": "test(arg1, arg2,arg3) test(1,2,3,not4)5(five) five_seven(john_smith,10_17_57)\nfoo(1,2,3,4) foo(5,6,7,8) foo(1,2,7,8)arc(80) foo(abc,xyz)\nbar(1,2) bar (7,8) zoom(8,7)\narc(80) nofoo(alpha,d1,d2,d1,d4,d1)\nfoo(bar,spam) foo(more,less)\n\ntest(_,_,_,_)\narc(80)\n  foo(bar,_)\n  foo(_,spam)\n  foo(_,less)\n  nofoo(_,_p1,_,_p1,_,_p1)\n  foo(bar,less)\nfoo(_,_,_,_)\nfoo(_,_,_30,_40) \nfoo(_,_,_30,_40)\nfoo(_,_,_30,_40)\nfoo(_x,_,_30,_40)\nfoo(_,_,_30,_40)",
+      "output": "1\n2\n1\n1\n1\n1\n0\n3\n3\n3\n3\n3\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bob Logan"
+    ],
+    "source": "2020-2021 North Central North America and Southern California ICPC Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.00",
+    "shortest": "497",
+    "fullSolves": "91",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/towerofnoiha",
+  "ProblemTitle": "Tower of noiHa",
+  "ProblemSlug": "towerofnoiha",
+  "ProblemDescription": "Tower of Hanoi via Wikimedia Commons, CC BY-SA 3.0 Lucas believes that at six years old, his son is ready to learn some basic algorithms. To start, he chose one of the most beautiful techniques: recursion, and to illustrate it, he picked the well-known recursion game: the Tower of Hanoi. The Tower of Hanoi is a mathematical game consisting of three rods and a number of disks of various diameters, which can slide onto any rod. The puzzle begins with the disks stacked on the first rod in order of size, the smallest at the top, thus approximating a conical shape. The objective of the puzzle is to transfer the entire stack to the last rod, obeying the following rules: Only one disk may be moved at a time. Each move consists of taking the top disk from one of the stacks and placing it on top of another stack or on an empty rod. No disk may be placed on top of a disk smaller than itself. Lucas knows that the minimal number of moves required to solve a Tower of Hanoi puzzle is 2^n-1, where n is the number of disks. What’s more, the optimal moves are unique, which means that n and the number of moves that have been done uniquely represent the current state of the game, given that the disks are always moved optimally. Lucas was showing his son how to solve the game step by step. He has already done the first k optimal moves. Since it will still take a while to finish, he took a short break to grab some snacks. Unfortunately, when he came back, he found that his naughty little son has done a big “move”: knowing that the goal is to transfer all disks from the first rod to the last rod, his son literally transferred “all disks from the first rod to the last rod” in one move (without changing their respective order), see figure 1. Figure 1: Layout of the game before and after the son’s big “move”. Lucas believes that he can still use this as a teaching opportunity. He decides to solve the game still using only “valid” moves. However, he wonders what is the current minimum number of moves required to solve the game. Since he is also busy dealing with his son, he needs your help! Note that a “valid” move is still well-defined even if the given state is invalid. That is, you can only move one top disk at a time, and you cannot place it on top of another disk that is smaller than it. In particular, it is valid to put a disk of size a on top of a rod that contains a disk of size b ($b < a$) if the top disk on this rod has size c (a < c). Input The first line contains an integer n ($1 <= n<= 200\\, 000$), the number of disks in the game. The second line contains an integer k (0<= k<= 2^n - 1), the number of optimal moves Lucas did prior to the big move. Note that k is given in binary. Output Output one integer in binary, the minimum number of moves required to finish the game.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/towerofnoiha/file/statement/en/img-0001.jpeg\" alt=\"/problems/towerofnoiha/file/statement/en/img-0001.jpeg\" class=\"illustration\"><div class=\"description\">Tower of Hanoi via <a href=\"https://commons.wikimedia.org/wiki/File:Tower_of_Hanoi.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA3.0</a></div></div>Lucas believes that at six years old, his son is ready tolearn some basic algorithms. To start, he chose one of the mostbeautiful techniques: recursion, and to illustrate it, hepicked the well-known recursion game: the Tower of Hanoi.<p>The Tower of Hanoi is a mathematical game consisting ofthree rods and a number of disks of various diameters, whichcan slide onto any rod. The puzzle begins with the disksstacked on the first rod in order of size, the smallest at thetop, thus approximating a conical shape. The objective of thepuzzle is to transfer the entire stack to the last rod, obeyingthe following rules:</p><ul class=\"itemize\"><li><p>Only one disk may be moved at a time.</p></li><li><p>Each move consists of taking the top disk from one ofthe stacks and placing it on top of another stack or on anempty rod.</p></li><li><p>No disk may be placed on top of a disk smaller thanitself.</p></li></ul><p>Lucas knows that the minimal number of moves required tosolve a Tower of Hanoi puzzle is <span class=\"tex2jax_process\">$2^n-1$</span>, where <span class=\"tex2jax_process\">$n$</span> is the number of disks. What’smore, the optimal moves are unique, which means that<span class=\"tex2jax_process\">$n$</span> and the number ofmoves that have been done uniquely represent the current stateof the game, given that the disks are always movedoptimally.</p><p>Lucas was showing his son how to solve the game step bystep. He has already done the first <span class=\"tex2jax_process\">$k$</span> optimal moves. Since it will stilltake a while to finish, he took a short break to grab somesnacks. Unfortunately, when he came back, he found that hisnaughty little son has done a big “move”: knowing that the goalis to transfer all disks from the first rod to the last rod,his son literally transferred “all disks from the first rod tothe last rod” in one move (without changing their respectiveorder), see figure 1.</p><div id=\"towerofnoiha:hanoi_game\" class=\"figure\"><center><img src=\"/problems/towerofnoiha/file/statement/en/img-0002.png\" alt=\"\\includegraphics[scale=0.45]{hanoifigure}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Layout of the game before and after theson’s big “move”.</div></center></div><p>Lucas believes that he can still use this as a teachingopportunity. He decides to solve the game still using only“valid” moves. However, he wonders what is the current minimumnumber of moves required to solve the game. Since he is alsobusy dealing with his son, he needs your help!</p><p>Note that a “valid” move is still well-defined even if thegiven state is invalid. That is, you can only move one top diskat a time, and you cannot place it on top of another disk thatis smaller than it. In particular, it is valid to put a disk ofsize <span class=\"tex2jax_process\">$a$</span> on top of a rodthat contains a disk of size <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$b&lt; a$</span>) if the top disk on this rod has size<span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$a &lt; c$</span>).</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 200\\, 000$</span>), the number of disks in thegame.</p><p>The second line contains an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k\\leq 2^n - 1$</span>), the number ofoptimal moves Lucas did prior to the big move. Note that<span class=\"tex2jax_process\">$k$</span> is given inbinary.</p><h2>Output</h2><p>Output one integer in binary, the minimum number of movesrequired to finish the game.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 200\\, 000$</span>), the number of disks in thegame.</p><p>The second line contains an integer <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\leq k\\leq 2^n - 1$</span>), the number ofoptimal moves Lucas did prior to the big move. Note that<span class=\"tex2jax_process\">$k$</span> is given inbinary.</p>",
+    "text": "The first line contains an integer n ($1 <= n<= 200\\, 000$), the number of disks in the game. The second line contains an integer k (0<= k<= 2^n - 1), the number of optimal moves Lucas did prior to the big move. Note that k is given in binary."
+  },
+  "OutputSection": {
+    "html": "<p>Output one integer in binary, the minimum number of movesrequired to finish the game.</p>",
+    "text": "Output one integer in binary, the minimum number of moves required to finish the game."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n0",
+      "output": "0"
+    },
+    {
+      "input": "3\n10",
+      "output": "110"
+    },
+    {
+      "input": "5\n11011",
+      "output": "11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "source": "ICPC World Finals 2024",
+    "fastest": "0.02",
+    "shortest": "2480",
+    "fullSolves": "17",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "23"
+    ]
+  }
+}

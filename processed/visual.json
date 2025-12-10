@@ -1,0 +1,53 @@
+{
+  "URL": "https://open.kattis.com/problems/visual",
+  "ProblemTitle": "Visual Python++",
+  "ProblemSlug": "visual",
+  "ProblemDescription": "In the recently proposed Visual Python++ programming language, a block of statements is represented as a rectangle of characters with top-left corner in row r_1 and column c_1, and bottom-right corner in row r_2 and column c_2. All characters at locations $(r, c) with r_1 <= r <= r_2 and c_1 <= c <= c_2$ are then considered to belong to that block. Among these locations, the ones with $r = r_1 or r = r_2$ or c = c_1 or c = c_2 are called a border. Statement blocks can be nested (rectangles contained in other rectangles) to an arbitrary level. In a syntactically correct program, every two statement blocks are either nested (one contained in the other) or disjoint (not overlapping). In both cases, their borders may not overlap. Programmers are not expected to draw the many rectangles contained in a typical program – this takes too long, and Visual Python++ would not have a chance to become the next ICPC programming language. So a programmer only has to put one character ‘\\ulcorner ’ in the top-left corner of the rectangle and one character ‘\\lrcorner ’ in the bottom-right corner. The parser will automatically match up the appropriate corners to obtain the nesting structure of the program. Your team has just been awarded a five-hour contract to develop this part of the parser. Input The first line of the input contains an integer n ($1 <= n <= 10^5$), the number of corner pairs. Each of the next n lines contains two integers r and c (1 <= r, c <= 10^9), specifying that there is a top-left corner in row r and column c of the program you are parsing. Following that are n lines specifying the bottom-right corners in the same way. All corner locations are distinct. Output Display n lines, each containing one integer. A number j in line i means that the i^{\\text {th}} top-left corner and the j^{\\text {th}} bottom-right corner form one rectangle. Top-left and bottom-right corners are each numbered from 1 to n in the order they appear in the input. The output must be a permutation of the numbers from 1 to n such that the matching results in properly nested rectangles. If there is more than one valid matching, any one will be accepted. If no such matching exists, display syntax error.",
+  "ProblemDescriptionHtml": "<p>In the recently proposed Visual Python++ programminglanguage, a&nbsp;block of statements is represented asa&nbsp;rectangle of characters with top-left corner in row<span class=\"tex2jax_process\">$r_1$</span> and column<span class=\"tex2jax_process\">$c_1$</span>, and bottom-rightcorner in row <span class=\"tex2jax_process\">$r_2$</span> andcolumn <span class=\"tex2jax_process\">$c_2$</span>. Allcharacters at locations <span class=\"tex2jax_process\">$(r,c)$</span> with <span class=\"tex2jax_process\">$r_1 \\leq r \\leqr_2$</span> and <span class=\"tex2jax_process\">$c_1 \\leq c \\leqc_2$</span> are then considered to belong to that block. Amongthese locations, the ones with <span class=\"tex2jax_process\">$r= r_1$</span> or <span class=\"tex2jax_process\">$r = r_2$</span>or <span class=\"tex2jax_process\">$c = c_1$</span> or<span class=\"tex2jax_process\">$c = c_2$</span> are calleda&nbsp;border.</p><p>Statement blocks can be nested (rectangles contained inother rectangles) to an arbitrary level. Ina&nbsp;syntactically correct program, every two statementblocks are either nested (one contained in the other) ordisjoint (not overlapping). In both cases, their borders maynot overlap.</p><p>Programmers are not expected to draw the many rectanglescontained in a typical program – this takes too long, andVisual Python++ would not have a&nbsp;chance to become the nextICPC programming language. So a programmer only has to put onecharacter ‘<span class=\"tex2jax_process\">$\\ulcorner $</span>’in the top-left corner of the rectangle and one character‘<span class=\"tex2jax_process\">$\\lrcorner $</span>’ in thebottom-right corner. The parser will automatically match up theappropriate corners to obtain the nesting structure of theprogram.</p><p>Your team has just been awarded a five-hour contract todevelop this part of the parser.</p><h2>Input</h2><p>The first line of the input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>), the number of corner pairs. Each ofthe next <span class=\"tex2jax_process\">$n$</span> linescontains two integers <span class=\"tex2jax_process\">$r$</span>and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\leq r, c \\leq 10^9$</span>), specifyingthat there is a top-left corner in row <span class=\"tex2jax_process\">$r$</span> and column <span class=\"tex2jax_process\">$c$</span> of the program you are parsing.Following that are <span class=\"tex2jax_process\">$n$</span>lines specifying the bottom-right corners in the same way. Allcorner locations are distinct.</p><h2>Output</h2><p>Display <span class=\"tex2jax_process\">$n$</span> lines, eachcontaining one integer. A number <span class=\"tex2jax_process\">$j$</span> in line <span class=\"tex2jax_process\">$i$</span> means that the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> top-left corner andthe <span class=\"tex2jax_process\">$j^{\\text {th}}$</span>bottom-right corner form one rectangle. Top-left andbottom-right corners are each numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order they appear in theinput. The output must be a&nbsp;permutation of the numbersfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> such that the matching results inproperly nested rectangles. If there is more than one validmatching, any one will be accepted. If no such matching exists,display <tt class=\"ttfamily\">syntax error</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>), the number of corner pairs. Each ofthe next <span class=\"tex2jax_process\">$n$</span> linescontains two integers <span class=\"tex2jax_process\">$r$</span>and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1 \\leq r, c \\leq 10^9$</span>), specifyingthat there is a top-left corner in row <span class=\"tex2jax_process\">$r$</span> and column <span class=\"tex2jax_process\">$c$</span> of the program you are parsing.Following that are <span class=\"tex2jax_process\">$n$</span>lines specifying the bottom-right corners in the same way. Allcorner locations are distinct.</p>",
+    "text": "The first line of the input contains an integer n ($1 <= n <= 10^5$), the number of corner pairs. Each of the next n lines contains two integers r and c (1 <= r, c <= 10^9), specifying that there is a top-left corner in row r and column c of the program you are parsing. Following that are n lines specifying the bottom-right corners in the same way. All corner locations are distinct."
+  },
+  "OutputSection": {
+    "html": "<p>Display <span class=\"tex2jax_process\">$n$</span> lines, eachcontaining one integer. A number <span class=\"tex2jax_process\">$j$</span> in line <span class=\"tex2jax_process\">$i$</span> means that the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> top-left corner andthe <span class=\"tex2jax_process\">$j^{\\text {th}}$</span>bottom-right corner form one rectangle. Top-left andbottom-right corners are each numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order they appear in theinput. The output must be a&nbsp;permutation of the numbersfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> such that the matching results inproperly nested rectangles. If there is more than one validmatching, any one will be accepted. If no such matching exists,display <tt class=\"ttfamily\">syntax error</tt>.</p>",
+    "text": "Display n lines, each containing one integer. A number j in line i means that the i^{\\text {th}} top-left corner and the j^{\\text {th}} bottom-right corner form one rectangle. Top-left and bottom-right corners are each numbered from 1 to n in the order they appear in the input. The output must be a permutation of the numbers from 1 to n such that the matching results in properly nested rectangles. If there is more than one valid matching, any one will be accepted. If no such matching exists, display syntax error."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n4 7\n9 8\n14 17\n19 18",
+      "output": "2\n1"
+    },
+    {
+      "input": "2\n4 7\n14 17\n9 8\n19 18",
+      "output": "1\n2"
+    },
+    {
+      "input": "2\n4 8\n9 7\n14 18\n19 17",
+      "output": "syntax error"
+    },
+    {
+      "input": "3\n1 1\n4 8\n8 4\n10 6\n6 10\n10 10",
+      "output": "syntax error"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "source": "International Collegiate Programming Contest (ACM-ICPC) World Finals 2017",
+    "fastest": "0.11",
+    "shortest": "1309",
+    "fullSolves": "154",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "210"
+    ]
+  }
+}

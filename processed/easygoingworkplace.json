@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/easygoingworkplace",
+  "ProblemTitle": "Easygoing Workplace",
+  "ProblemSlug": "easygoingworkplace",
+  "ProblemDescription": "In the company \"Work Life Balance\", there are N employees numbered 1 to N, where employee 1 is the CEO of the company, and for 2 <= i <= N, employee i has a direct superior B_i. For two employees a, b, we say that employee b is a subordinate of employee a if and only if there exists a positive integer $k >= 2 and a sequence u_1 = b, u_2, \\dots , u_k = a such that for each 1 <= i <= k - 1$, employee u_{i + 1} is the direct superior of employee u_i. Each employee also has a work tolerance level A_i. Every day, the N employees will go to the office in some order. When employee i gets to work, if he sees that at most A_i of his subordinates are doing work, he will do work as well. Otherwise, he will sit in the office and slack off. One day, the CEO of the company felt like maintaining a balance of work and slacking at the workplace, so he wonders if the N employees could come to the office in some order such that exactly K of them do work. Please help him find such an order, or determine that it is impossible. Input The first line of input contains an two integers N, K $(1 <= N <= 5 * 10^5, 0 <= K <= N)$, the number of employees and the target number of employees doing work. The second line of input contains N integers $A_1, A_2, \\dots , A_N (0 <= A_i <= N - 1)$. The third line of input contains N - 1 integers $B_2, B_3, \\dots , B_N (1 <= B_i < i)$. Output If it is not possible to find an order for the employees to go to the office such that exactly K of them do work, output -1. Otherwise, output a permutation of integers from 1 to N, P_1, P_2, \\dots , P_N in a single line, separated by spaces, such that if the employees go to office in the order $P_1, P_2, \\dots , P_N, exactly K$ of them will be doing work. If there are multiple solutions, output any of them.",
+  "ProblemDescriptionHtml": "<p>In the company \"Work Life Balance\", there are <span class=\"tex2jax_process\">$N$</span> employees numbered 1 to<span class=\"tex2jax_process\">$N$</span>, where employee 1 isthe CEO of the company, and for <span class=\"tex2jax_process\">$2 \\leq i \\leq N$</span>, employee<span class=\"tex2jax_process\">$i$</span> has a direct superior<span class=\"tex2jax_process\">$B_i$</span>. For two employees<span class=\"tex2jax_process\">$a, b$</span>, we say thatemployee <span class=\"tex2jax_process\">$b$</span> is asubordinate of employee <span class=\"tex2jax_process\">$a$</span> if and only if there exists apositive integer <span class=\"tex2jax_process\">$k \\geq2$</span> and a sequence <span class=\"tex2jax_process\">$u_1 =b, u_2, \\dots , u_k = a$</span> such that for each <span class=\"tex2jax_process\">$1 \\leq i \\leq k - 1$</span>, employee<span class=\"tex2jax_process\">$u_{i + 1}$</span> is the directsuperior of employee <span class=\"tex2jax_process\">$u_i$</span>. Each employee also has a worktolerance level <span class=\"tex2jax_process\">$A_i$</span>.</p><p>Every day, the <span class=\"tex2jax_process\">$N$</span>employees will go to the office in some order. When employee<span class=\"tex2jax_process\">$i$</span> gets to work, if hesees that at most <span class=\"tex2jax_process\">$A_i$</span> ofhis subordinates are doing work, he will do work as well.Otherwise, he will sit in the office and slack off. One day,the CEO of the company felt like maintaining a balance of workand slacking at the workplace, so he wonders if the<span class=\"tex2jax_process\">$N$</span> employees could cometo the office in some order such that exactly <span class=\"tex2jax_process\">$K$</span> of them do work. Please help himfind such an order, or determine that it is impossible.</p><h2>Input</h2><p>The first line of input contains an two integers<span class=\"tex2jax_process\">$N, K$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 5 \\cdot 10^5, 0 \\leq K \\leqN)$</span>, the number of employees and the target number ofemployees doing work.</p><p>The second line of input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$A_1, A_2, \\dots , A_N (0 \\leq A_i \\leq N -1)$</span>.</p><p>The third line of input contains <span class=\"tex2jax_process\">$N - 1$</span> integers <span class=\"tex2jax_process\">$B_2, B_3, \\dots , B_N (1 \\leq B_i &lt;i)$</span>.</p><h2>Output</h2><p>If it is not possible to find an order for the employees togo to the office such that exactly <span class=\"tex2jax_process\">$K$</span> of them do work, output<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output a permutation of integers from 1 to<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$P_1, P_2, \\dots , P_N$</span> in a singleline, separated by spaces, such that if the employees go tooffice in the order <span class=\"tex2jax_process\">$P_1, P_2,\\dots , P_N$</span>, exactly <span class=\"tex2jax_process\">$K$</span> of them will be doing work. Ifthere are multiple solutions, output any of them.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an two integers<span class=\"tex2jax_process\">$N, K$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 5 \\cdot 10^5, 0 \\leq K \\leqN)$</span>, the number of employees and the target number ofemployees doing work.</p><p>The second line of input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$A_1, A_2, \\dots , A_N (0 \\leq A_i \\leq N -1)$</span>.</p><p>The third line of input contains <span class=\"tex2jax_process\">$N - 1$</span> integers <span class=\"tex2jax_process\">$B_2, B_3, \\dots , B_N (1 \\leq B_i &lt;i)$</span>.</p>",
+    "text": "The first line of input contains an two integers N, K $(1 <= N <= 5 * 10^5, 0 <= K <= N)$, the number of employees and the target number of employees doing work. The second line of input contains N integers $A_1, A_2, \\dots , A_N (0 <= A_i <= N - 1). The third line of input contains N - 1 integers B_2, B_3, \\dots , B_N (1 <= B_i < i)$."
+  },
+  "OutputSection": {
+    "html": "<p>If it is not possible to find an order for the employees togo to the office such that exactly <span class=\"tex2jax_process\">$K$</span> of them do work, output<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output a permutation of integers from 1 to<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$P_1, P_2, \\dots , P_N$</span> in a singleline, separated by spaces, such that if the employees go tooffice in the order <span class=\"tex2jax_process\">$P_1, P_2,\\dots , P_N$</span>, exactly <span class=\"tex2jax_process\">$K$</span> of them will be doing work. Ifthere are multiple solutions, output any of them.</p>",
+    "text": "If it is not possible to find an order for the employees to go to the office such that exactly K of them do work, output -1. Otherwise, output a permutation of integers from 1 to N, P_1, P_2, \\dots , P_N in a single line, separated by spaces, such that if the employees go to office in the order $P_1, P_2, \\dots , P_N, exactly K$ of them will be doing work. If there are multiple solutions, output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "5 3\n3 2 1 2 2 \n1 2 2 1",
+      "output": "-1"
+    },
+    {
+      "input": "7 5\n4 2 0 0 3 0 1 \n1 2 1 2 2 3",
+      "output": "7 3 6 5 2 1 4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ng Yu Peng"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.16",
+    "shortest": "526",
+    "fullSolves": "19",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

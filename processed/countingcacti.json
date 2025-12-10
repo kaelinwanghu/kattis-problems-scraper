@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/countingcacti",
+  "ProblemTitle": "Counting Cacti",
+  "ProblemSlug": "countingcacti",
+  "ProblemDescription": "As fun as hanging around the saloon may be, research won’t finish itself. In an attempt to survey how hazardous the desert may be, Gus has requested assistance collecting statistics about the cacti growing in different areas; of course, due to the lack of adequate technology, the counting must be based on sketches drawn by the best artist in the west, Alonzo. The dimensions of each sketch are r by c, they consist of a solid background represented by ‘.’, and an undetermined amount of cacti. Alonzo drew each cactus as a simple rectangle with ‘|’ on the left and right edge, ‘-’ on the top and bottom edge, and ‘+’ in each corner. Note, some of the drawn cacti may extend past the edge of the sketch and cacti may be obscured by other cacti. The inside of each drawn cactus may contain any amount of spines represented by ‘*’, any spot inside a cactus that is not covered by another cactus and is not a spine will be represented by a space. By Gus’s instructions, you are to count the maximum number of visible cacti in Alonzo’s sketch. A cactus is considered visible only if part of its interior is seen in the sketch. If a cactus has multiple disjoint visible sections, count each as its own visible cactus–Gus hypothesizes that this will provide an upper bound on how many cacti may be in the desert. Additionally, to better understand how hazardous the visible cacti are, you’ve been requested to count the largest number of visible spines on any of the visible cacti you previously counted. Input The first line of input contains two integers 3 \\le r, c \\le 250, indicating the dimensions of a sketch. The next r lines of input make up Alonzo’s sketch, each line contains c characters. Every character will be from the set (., ‘ ’, *, -, +, |), representing a part of the sketch as described above. Output Output in a single line, the maximum number of visible cacti in the sketch Alonzo drew, and the largest number of spines that appeared on a single visible cactus.",
+  "ProblemDescriptionHtml": "<p>As fun as hanging around the saloon may be, research won’tfinish itself. In an attempt to survey how hazardous the desertmay be, Gus has requested assistance collecting statisticsabout the cacti growing in different areas; of course, due tothe lack of adequate technology, the counting must be based onsketches drawn by the best artist in the west, Alonzo.</p><p>The dimensions of each sketch are <span class=\"tex2jax_process\">$r$</span> by <span class=\"tex2jax_process\">$c$</span>, they consist of a solidbackground represented by ‘.’, and an undetermined amount ofcacti.</p><p>Alonzo drew each cactus as a simple rectangle with ‘|’ onthe left and right edge, ‘-’ on the top and bottom edge, and‘+’ in each corner. Note, some of the drawn cacti may extendpast the edge of the sketch and cacti may be obscured by othercacti.</p><p>The inside of each drawn cactus may contain any amount ofspines represented by ‘*’, any spot inside a cactus that is notcovered by another cactus and is not a spine will berepresented by a space.</p><p>By Gus’s instructions, you are to count the maximum numberof visible cacti in Alonzo’s sketch. A cactus is consideredvisible only if part of its interior is seen in the sketch. Ifa cactus has multiple disjoint visible sections, count each asits own visible cactus–Gus hypothesizes that this will providean upper bound on how many cacti may be in the desert.</p><p>Additionally, to better understand how hazardous the visiblecacti are, you’ve been requested to count the largest number ofvisible spines on any of the visible cacti you previouslycounted.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$3 \\le r, c \\le 250$</span>, indicating thedimensions of a sketch.</p><p>The next <span class=\"tex2jax_process\">$r$</span> lines ofinput make up Alonzo’s sketch, each line contains <span class=\"tex2jax_process\">$c$</span> characters. Every character willbe from the set (., ‘ ’, *, -, +, |), representing a part ofthe sketch as described above.</p><h2>Output</h2><p>Output in a single line, the maximum number of visible cactiin the sketch Alonzo drew, and the largest number of spinesthat appeared on a single visible cactus.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$3 \\le r, c \\le 250$</span>, indicating thedimensions of a sketch.</p><p>The next <span class=\"tex2jax_process\">$r$</span> lines ofinput make up Alonzo’s sketch, each line contains <span class=\"tex2jax_process\">$c$</span> characters. Every character willbe from the set (., ‘ ’, *, -, +, |), representing a part ofthe sketch as described above.</p>",
+    "text": "The first line of input contains two integers 3 \\le r, c \\le 250, indicating the dimensions of a sketch. The next r lines of input make up Alonzo’s sketch, each line contains c characters. Every character will be from the set (., ‘ ’, *, -, +, |), representing a part of the sketch as described above."
+  },
+  "OutputSection": {
+    "html": "<p>Output in a single line, the maximum number of visible cactiin the sketch Alonzo drew, and the largest number of spinesthat appeared on a single visible cactus.</p>",
+    "text": "Output in a single line, the maximum number of visible cacti in the sketch Alonzo drew, and the largest number of spines that appeared on a single visible cactus."
+  },
+  "SampleIO": [
+    {
+      "input": "6 7\n.......\n.+---+.\n.| * |.\n.|*  |.\n.+---+.\n.......",
+      "output": "1 2"
+    },
+    {
+      "input": "5 7\n.......\n+-----+\n|*+-+*|\n+-| |-+\n..+-+..",
+      "output": "3 1"
+    },
+    {
+      "input": "10 49\n-+ |.....| +-+.........+-+.........+-+.........+-\n |-+.....+-| |.........| |.........| |.........| \n |.........| |..+------| |...+--+..| |..+------| \n-+...+-+...+-+..|***** | |...|  |..+-+..|      +-\n |...| |...| |..|******| |...+--+..| |..|      | \n |...+-+...| |..|******| |.........| |..|      | \n-+.........| |..|******+-+...+-----| |..|      +-\n |...+-+...| |..+------| |...|     | |..+------| \n |...| |...| |.........| |...|     | |.........| \n-+...| |...+-+.........+-+...+-----+-+.........+-",
+      "output": "20 23"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Grayden Price"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "643",
+    "fullSolves": "26",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

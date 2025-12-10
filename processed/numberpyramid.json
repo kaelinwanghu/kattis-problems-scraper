@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/numberpyramid",
+  "ProblemTitle": "Number Pyramid",
+  "ProblemSlug": "numberpyramid",
+  "ProblemDescription": "Uneedtoth, Inc. is a company that makes mathematical games for elementary school students, and Pam D. Monium has just been put in charge of their latest product: Number Pyramids. The game consists of cards each containing a pyramid of squares, some filled with numbers and some empty (see the first card on the left in Fig 1). The object of the game is to find values that go in each of the empty squares so that the value in every square (except those on the bottom) is the sum of the values in the two squares below it. To keep things, well, elementary, the final values in the squares are always integers that are < 100 in absolute value. The cards are also set up so that they can be solved by multiple passes through the card, each pass going from the top to the bottom row and left to right in each row, filling in any value that can be determined by its neighbors. An example of this is shown in the remaining three cards in Fig 1. Note that there may be other ways to solve a given card, but if a unique solution cannot be found using this method, the card should not be issued to the students. Pam calls cards like this “ambiguous”. Figure 1: Sample Number Pyramid card and one way to solve it. Things seemed to be going smoothly for Pam, with machines in Uneedtoth’s factory spitting out card after card. But when Pam started doing some product testing she noticed that there was a glitch in the machine and some of the cards were either ambiguous, or led to contradictory values for one or more squares. For example, if the card on the left in Fig 1 was missing the 6 in the lower left corner, that card would be ambiguous as it would allow multiple solutions; if that card had a 5 in the rightmost square in the last row, or a 3 in the rightmost square in the second from the top row, each of these would lead to a contradiction and the card would have no solution. Finally, if the 18 was changed to a -90, there would be no solution as one of the values solved for would be outside of the range -99,\\ \\ldots ,\\ 99 As Pam sees it, there are two paths she could take now. The first is to ignore the testing and ship out the cards, relying on American children’s terrible math skills to give her enough time to find another job; or she can have someone write software to detect the bad cards and remove them. After much soul searching and a look at her bank account she’s decided on the latter and has come to you for help. Input The input begins with a line n ($2 <= n <= 100$) which is the number of rows on a pyramid card. Following this are n lines specifying the rows of the pyramid. The first line containing a single value, the second line two values, and so on. All values v will be integers in the range -99 <= v <= 100, where the special value of 100 indicates an empty square. Output Output one of three things: if the card has multiple solutions with all values in the range -99,\\ \\ldots ,\\ 99, output ambiguous; if the card has no solution, or has a solution with one or more values outside the range -99,\\ \\ldots ,\\ 99, output no solution; otherwise output solvable and then output the solution using the format shown in the Sample Output.",
+  "ProblemDescriptionHtml": "<p>Uneedtoth, Inc. is a company that makes mathematical gamesfor elementary school students, and Pam D. Monium has just beenput in charge of their latest product: Number Pyramids. Thegame consists of cards each containing a pyramid of squares,some filled with numbers and some empty (see the first card onthe left in Fig 1). The object of the game is to find valuesthat go in each of the empty squares so that the value in everysquare (except those on the bottom) is the sum of the values inthe two squares below it. To keep things, well, elementary, thefinal values in the squares are always integers that are<span class=\"tex2jax_process\">$&lt; 100$</span> in absolutevalue. The cards are also set up so that they can be solved bymultiple passes through the card, each pass going from the topto the bottom row and left to right in each row, filling in anyvalue that can be determined by its neighbors. An example ofthis is shown in the remaining three cards in Fig 1. Note thatthere may be other ways to solve a given card, but if a uniquesolution cannot be found using this method, the card should notbe issued to the students. Pam calls cards like this“ambiguous”.</p><div id=\"fig:np1\" class=\"figure\"><center><img src=\"/problems/numberpyramid/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.95\\textwidth ]{numberpyramid1}\" style=\"width:95.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample Number Pyramid card and one wayto solve it.</div></center></div><p>Things seemed to be going smoothly for Pam, with machines inUneedtoth’s factory spitting out card after card. But when Pamstarted doing some product testing she noticed that there was aglitch in the machine and some of the cards were eitherambiguous, or led to contradictory values for one or moresquares. For example, if the card on the left in Fig 1 wasmissing the <span class=\"tex2jax_process\">$6$</span> in thelower left corner, that card would be ambiguous as it wouldallow multiple solutions; if that card had a <span class=\"tex2jax_process\">$5$</span> in the rightmost square in thelast row, or a <span class=\"tex2jax_process\">$3$</span> in therightmost square in the second from the top row, each of thesewould lead to a contradiction and the card would have nosolution. Finally, if the <span class=\"tex2jax_process\">$18$</span> was changed to a <span class=\"tex2jax_process\">$-90$</span>, there would be no solution asone of the values solved for would be outside of the range<span class=\"tex2jax_process\">$-99,\\ \\ldots ,\\ 99$</span></p><p>As Pam sees it, there are two paths she could take now. Thefirst is to ignore the testing and ship out the cards, relyingon American children’s terrible math skills to give her enoughtime to find another job; or she can have someone writesoftware to detect the bad cards and remove them. After muchsoul searching and a look at her bank account she’s decided onthe latter and has come to you for help.</p><h2>Input</h2><p>The input begins with a line <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 100$</span>) which is the number of rows on apyramid card. Following this are <span class=\"tex2jax_process\">$n$</span> lines specifying the rows of thepyramid. The first line containing a single value, the secondline two values, and so on. All values <span class=\"tex2jax_process\">$v$</span> will be integers in the range<span class=\"tex2jax_process\">$-99 \\leq v \\leq 100$</span>,where the special value of <span class=\"tex2jax_process\">$100$</span> indicates an empty square.</p><h2>Output</h2><p>Output one of three things: if the card has multiplesolutions with all values in the range <span class=\"tex2jax_process\">$-99,\\ \\ldots ,\\ 99$</span>, output<tt class=\"tt\">ambiguous</tt>; if the card has no solution, orhas a solution with one or more values outside the range<span class=\"tex2jax_process\">$-99,\\ \\ldots ,\\ 99$</span>,output <tt class=\"tt\">no solution</tt>; otherwise output<tt class=\"tt\">solvable</tt> and then output the solution usingthe format shown in the Sample Output.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with a line <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 100$</span>) which is the number of rows on apyramid card. Following this are <span class=\"tex2jax_process\">$n$</span> lines specifying the rows of thepyramid. The first line containing a single value, the secondline two values, and so on. All values <span class=\"tex2jax_process\">$v$</span> will be integers in the range<span class=\"tex2jax_process\">$-99 \\leq v \\leq 100$</span>,where the special value of <span class=\"tex2jax_process\">$100$</span> indicates an empty square.</p>",
+    "text": "The input begins with a line n ($2 <= n <= 100$) which is the number of rows on a pyramid card. Following this are n lines specifying the rows of the pyramid. The first line containing a single value, the second line two values, and so on. All values v will be integers in the range -99 <= v <= 100, where the special value of 100 indicates an empty square."
+  },
+  "OutputSection": {
+    "html": "<p>Output one of three things: if the card has multiplesolutions with all values in the range <span class=\"tex2jax_process\">$-99,\\ \\ldots ,\\ 99$</span>, output<tt class=\"tt\">ambiguous</tt>; if the card has no solution, orhas a solution with one or more values outside the range<span class=\"tex2jax_process\">$-99,\\ \\ldots ,\\ 99$</span>,output <tt class=\"tt\">no solution</tt>; otherwise output<tt class=\"tt\">solvable</tt> and then output the solution usingthe format shown in the Sample Output.</p>",
+    "text": "Output one of three things: if the card has multiple solutions with all values in the range -99,\\ \\ldots ,\\ 99, output ambiguous; if the card has no solution, or has a solution with one or more values outside the range -99,\\ \\ldots ,\\ 99, output no solution; otherwise output solvable and then output the solution using the format shown in the Sample Output."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n15\n18 100\n100 100 -6\n100 100 -3 100\n100 100 100 -5 100\n6 100 100 100 100 100",
+      "output": "solvable\n15 \n18 -3 \n15 3 -6 \n9 6 -3 -3 \n5 4 2 -5 2 \n6 -1 5 -3 -2 4"
+    },
+    {
+      "input": "2\n100\n10 100",
+      "output": "ambiguous"
+    },
+    {
+      "input": "2\n10\n10 10",
+      "output": "no solution"
+    },
+    {
+      "input": "2\n100\n51 51",
+      "output": "no solution"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "John Bonomo"
+    ],
+    "source": "2025 North America East Division Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1089",
+    "fullSolves": "115",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

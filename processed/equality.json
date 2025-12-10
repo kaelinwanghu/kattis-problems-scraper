@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/equality",
+  "ProblemTitle": "Equality Control",
+  "ProblemSlug": "equality",
+  "ProblemDescription": "In programming contest circles, one of the most important roles is that of the Chief Equality Officer (CEO). This person is responsible for making sure that every team has an equal chance of winning the contest. Since last year’s NWERC the current CEO, Gregor, has thought at length about how to make the contest even more fair and equal. His answer is to introduce a new programming language as the only one allowed for submissions. This way, no team will be disadvantaged by not having mastered any of the allowed languages. This language is called Balloon, short for Building A Long List Of Ordinary Numbers. Its only data type is the list of integers. To keep the language fast, it contains only four instructions: [x_1,…,x_ n] is the constructor for lists. It returns the integers inside the brackets in their given order. concat(<Expr_1>,<Expr_2>) returns a list of all the integers returned when evaluating the expression <Expr_1> followed by all of the integers returned when evaluating <Expr_2>. shuffle(<Expr>) returns a list of all the integers returned by <Expr>, rearranged according to a uniformly random permutation, i.e., each permutation of the elements is used with equal probability. sorted(<Expr>) returns a list of all the integers returned by <Expr>, rearranged into non-decreasing order. As an example, consider the first expression of Sample Input 1. The two shuffle exressions both take the list [1,2] as input and return one of the lists [1,2] and [2,1], each with probability 0.5 (independently of each other). The outer concat operator takes the two returned lists as its input and returns their concatenation. I.e., it returns one of the lists [1,2,1,2], [1,2,2,1], [2,1,1,2], and [2,1,2,1], each with probability 0.25. Naturally, we cannot use byte-by-byte output comparison any more when teams submit their solutions in Balloon, as its output is probabilistic. The judge server instead has to check whether a submitted program is equivalent to the sample solution created by the judges. Two programs are equivalent if for any list L of integers, both programs have an equal probability of returning L. It is your task to determine whether two given Balloon programs are equivalent. Input The input consists of: One line containing a string A, the first program. One line containing a string B, the second program. Each program is a syntactically valid Balloon program with between 3 and 10^6 characters, and contains neither spacing nor empty lists (i.e., the strings “ ” or “[]” do not occur in the input). Each integer in each program is greater than 0 and less than 10^{9}. Output If the two programs are equivalent, output “equal”, otherwise output “not equal”.",
+  "ProblemDescriptionHtml": "<p>In programming contest circles, one of the most importantroles is that of the Chief Equality Officer (CEO). This personis responsible for making sure that every team has an equalchance of winning the contest. Since last year’s NWERC thecurrent CEO, Gregor, has thought at length about how to makethe contest even more fair and equal.</p><p>His answer is to introduce a new programming language as theonly one allowed for submissions. This way, no team will bedisadvantaged by not having mastered any of the allowedlanguages. This language is called <span class=\"scshape\">Balloon</span>, short for Building A Long List OfOrdinary Numbers. Its only data type is the list of integers.To keep the language fast, it contains only fourinstructions:</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">[x<span class=\"tex2jax_process\">$_1$</span>,…,x<span class=\"tex2jax_process\">$_ n$</span>]</tt> is the constructor forlists. It returns the integers inside the brackets in theirgiven order.</p></li><li><p><tt class=\"ttfamily\">concat(&lt;Expr<span class=\"tex2jax_process\">$_1$</span>&gt;,&lt;Expr<span class=\"tex2jax_process\">$_2$</span>&gt;)</tt> returns a list ofall the integers returned when evaluating the expression<tt class=\"ttfamily\">&lt;Expr<span class=\"tex2jax_process\">$_1$</span>&gt;</tt> followed by all ofthe integers returned when evaluating <tt class=\"ttfamily\">&lt;Expr<span class=\"tex2jax_process\">$_2$</span>&gt;</tt>.</p></li><li><p><tt class=\"ttfamily\">shuffle(&lt;Expr&gt;)</tt> returnsa list of all the integers returned by <tt class=\"ttfamily\">&lt;Expr&gt;</tt>, rearranged according to auniformly random permutation, i.e., each permutation of theelements is used with equal probability.</p></li><li><p><tt class=\"ttfamily\">sorted(&lt;Expr&gt;)</tt> returns alist of all the integers returned by <tt class=\"ttfamily\">&lt;Expr&gt;</tt>, rearranged intonon-decreasing order.</p></li></ul><p>As an example, consider the first expression of Sample Input1. The two shuffle exressions both take the list <tt class=\"ttfamily\">[1,2]</tt> as input and return one of the lists<tt class=\"ttfamily\">[1,2]</tt> and <tt class=\"ttfamily\">[2,1]</tt>, each with probability <span class=\"tex2jax_process\">$0.5$</span> (independently of each other).The outer concat operator takes the two returned lists as itsinput and returns their concatenation. I.e., it returns one ofthe lists <tt class=\"ttfamily\">[1,2,1,2]</tt>, <tt class=\"ttfamily\">[1,2,2,1]</tt>, <tt class=\"ttfamily\">[2,1,1,2]</tt>,and <tt class=\"ttfamily\">[2,1,2,1]</tt>, each with probability<span class=\"tex2jax_process\">$0.25$</span>.</p><p>Naturally, we cannot use byte-by-byte output comparison anymore when teams submit their solutions in <span class=\"scshape\">Balloon</span>, as its output is probabilistic. Thejudge server instead has to check whether a submitted programis equivalent to the sample solution created by the judges. Twoprograms are equivalent if for any list <span class=\"tex2jax_process\">$L$</span> of integers, both programs have anequal probability of returning <span class=\"tex2jax_process\">$L$</span>.</p><p>It is your task to determine whether two given <span class=\"scshape\">Balloon</span> programs are equivalent.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing a string <tt class=\"ttfamily\">A</tt>, the first program.</p></li><li><p>One line containing a string <tt class=\"ttfamily\">B</tt>, the second program.</p></li></ul><p>Each program is a syntactically valid <span class=\"scshape\">Balloon</span> program with between <span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$10^6$</span> characters, and containsneither spacing nor empty lists (i.e., the strings “ ” or“<tt class=\"ttfamily\">[]</tt>” do not occur in the input).</p><p>Each integer in each program is greater than <span class=\"tex2jax_process\">$0$</span> and less than <span class=\"tex2jax_process\">$10^{9}$</span>.</p><h2>Output</h2><p>If the two programs are equivalent, output “<tt class=\"ttfamily\">equal</tt>”, otherwise output “<tt class=\"ttfamily\">not equal</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing a string <tt class=\"ttfamily\">A</tt>, the first program.</p></li><li><p>One line containing a string <tt class=\"ttfamily\">B</tt>, the second program.</p></li></ul><p>Each program is a syntactically valid <span class=\"scshape\">Balloon</span> program with between <span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$10^6$</span> characters, and containsneither spacing nor empty lists (i.e., the strings “ ” or“<tt class=\"ttfamily\">[]</tt>” do not occur in the input).</p><p>Each integer in each program is greater than <span class=\"tex2jax_process\">$0$</span> and less than <span class=\"tex2jax_process\">$10^{9}$</span>.</p>",
+    "text": "The input consists of: One line containing a string A, the first program. One line containing a string B, the second program. Each program is a syntactically valid Balloon program with between 3 and 10^6 characters, and contains neither spacing nor empty lists (i.e., the strings “ ” or “[]” do not occur in the input). Each integer in each program is greater than 0 and less than 10^{9}."
+  },
+  "OutputSection": {
+    "html": "<p>If the two programs are equivalent, output “<tt class=\"ttfamily\">equal</tt>”, otherwise output “<tt class=\"ttfamily\">not equal</tt>”.</p>",
+    "text": "If the two programs are equivalent, output “equal”, otherwise output “not equal”."
+  },
+  "SampleIO": [
+    {
+      "input": "concat(shuffle([1,2]),shuffle([1,2]))\nshuffle([1,2,1,2])",
+      "output": "not equal"
+    },
+    {
+      "input": "sorted(concat([3,2,1],[4,5,6]))\n[1,2,3,4,5,6]",
+      "output": "equal"
+    },
+    {
+      "input": "concat(sorted([4,3,2,1]),shuffle([1]))\nconcat(concat([1,2,3],shuffle([4])),sorted([1]))",
+      "output": "equal"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Lee"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "991",
+    "fullSolves": "108",
+    "ratio": "64%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

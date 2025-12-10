@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/attendance",
+  "ProblemTitle": "Attendance",
+  "ProblemSlug": "attendance",
+  "ProblemDescription": "It is the first day of school at Liking University, or “Lku” for short. Lku administration is very strict with attendance, especially on the first day. In order to verify everyone’s attendance, the Lku’s principal has made an attendance list. He then asked to all students to stand in line to his office in order to mark everyone’s attendance. The principal would go through the list, top-down and inspect if the person in front of him was the one currently on top the list. This inspection takes exactly one second. If it was, then the principal would strike the name from the list. Regardless of whether the student’s name would match or not with the one on top the list, the student in front of the queue would be asked to go somewhere somewhere else in the line. This implies going to an arbitrary position in the line, e.g. going to the back, somewhere in the middle or the front (continue standing on the same spot). The student can decide which position he or she wants to go to. The list itself was written hastily and had several flaws – some students could be left out from it and some students’ names could appear on the list more than once. Knowing the contents of the list and the position of each student within the initial line, what is the minimal time that it can take for every name to be stricken from the attendance list if the students choose their new positions in the queue optimally? Input The first line of input contains two integers N and M $(1 <= N, M <= 3 * 10^5)$ – the total number of students in the line and the number of names on the list respectively. The second line contains M integers a_1, a_2, \\dots , a_ M (1 <= a_ i <= N) – the names of students as they appear in the list (top-down). The third line contains N integers b_1, b_2, \\dots , b_ N (1 <= b_ i <= N) – the initial order of the students as they appear in line, where b_ i is the name of i:th student in the line (b_1 is the name of the first student in the line). The students are numbered between 1 and N. Output The output consists of two lines: The first line of output is K – the minimal number of inspections that the principal needs to do. The second line of the output consists of K integers. For every inspection, output a number for which position in the line the student has to go back to after the inspection. If there are multiple solutions which result in minimal number of inspections, then output any of them.",
+  "ProblemDescriptionHtml": "<p>It is the first day of school at Liking University, or “Lku”for short. Lku administration is very strict with attendance,especially on the first day. In order to verify everyone’sattendance, the Lku’s principal has made an attendance list. Hethen asked to all students to stand in line to his office inorder to mark everyone’s attendance.</p><p>The principal would go through the list, top-down and<b class=\"bfseries\">inspect</b> if the person in front of himwas the one currently on top the list. This <b class=\"bfseries\">inspection</b> takes exactly one second. If it was,then the principal would strike the name from the list.Regardless of whether the student’s name would match or notwith the one on top the list, the student in front of the queuewould be asked to go somewhere somewhere else in the line. Thisimplies going to an arbitrary position in the line, e.g. goingto the back, somewhere in the middle or the front (continuestanding on the same spot). The student can decide whichposition he or she wants to go to.</p><p>The list itself was written hastily and had several flaws –some students could be left out from it and some students’names could appear on the list more than once. Knowing thecontents of the list and the position of each student withinthe initial line, what is the minimal time that it can take forevery name to be stricken from the attendance list if thestudents choose their new positions in the queue optimally?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> <span class=\"tex2jax_process\">$(1\\leq N, M \\leq 3 \\cdot 10^5)$</span> – the total number ofstudents in the line and the number of names on the listrespectively.</p><p>The second line contains <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ M$</span> <span class=\"tex2jax_process\">$(1 \\leq a_ i \\leq N)$</span> – the names ofstudents as they appear in the list (top-down).</p><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\dots , b_ N$</span> <span class=\"tex2jax_process\">$(1 \\leq b_ i \\leq N)$</span> – the initialorder of the students as they appear in line, where<span class=\"tex2jax_process\">$b_ i$</span> is the name of<span class=\"tex2jax_process\">$i$</span>:th student in the line(<span class=\"tex2jax_process\">$b_1$</span> is the name of thefirst student in the line).</p><p>The students are numbered between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span>.</p><h2>Output</h2><p>The output consists of two lines:</p><ul class=\"itemize\"><li><p>The first line of output is <span class=\"tex2jax_process\">$K$</span> – the minimal number of<b class=\"bfseries\">inspections</b> that the principalneeds to do.</p></li><li><p>The second line of the output consists of <span class=\"tex2jax_process\">$K$</span> integers. For every <b class=\"bfseries\">inspection</b>, output a number for whichposition in the line the student has to go back to afterthe inspection.</p></li></ul><p>If there are multiple solutions which result in minimalnumber of inspections, then output any of them.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> <span class=\"tex2jax_process\">$(1\\leq N, M \\leq 3 \\cdot 10^5)$</span> – the total number ofstudents in the line and the number of names on the listrespectively.</p><p>The second line contains <span class=\"tex2jax_process\">$M$</span> integers <span class=\"tex2jax_process\">$a_1, a_2, \\dots , a_ M$</span> <span class=\"tex2jax_process\">$(1 \\leq a_ i \\leq N)$</span> – the names ofstudents as they appear in the list (top-down).</p><p>The third line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$b_1, b_2, \\dots , b_ N$</span> <span class=\"tex2jax_process\">$(1 \\leq b_ i \\leq N)$</span> – the initialorder of the students as they appear in line, where<span class=\"tex2jax_process\">$b_ i$</span> is the name of<span class=\"tex2jax_process\">$i$</span>:th student in the line(<span class=\"tex2jax_process\">$b_1$</span> is the name of thefirst student in the line).</p><p>The students are numbered between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$N$</span>.</p>",
+    "text": "The first line of input contains two integers N and M $(1 <= N, M <= 3 * 10^5)$ – the total number of students in the line and the number of names on the list respectively. The second line contains M integers a_1, a_2, \\dots , a_ M (1 <= a_ i <= N) – the names of students as they appear in the list (top-down). The third line contains N integers b_1, b_2, \\dots , b_ N (1 <= b_ i <= N) – the initial order of the students as they appear in line, where b_ i is the name of i:th student in the line (b_1 is the name of the first student in the line). The students are numbered between 1 and N."
+  },
+  "OutputSection": {
+    "html": "<p>The output consists of two lines:</p><ul class=\"itemize\"><li><p>The first line of output is <span class=\"tex2jax_process\">$K$</span> – the minimal number of<b class=\"bfseries\">inspections</b> that the principalneeds to do.</p></li><li><p>The second line of the output consists of <span class=\"tex2jax_process\">$K$</span> integers. For every <b class=\"bfseries\">inspection</b>, output a number for whichposition in the line the student has to go back to afterthe inspection.</p></li></ul><p>If there are multiple solutions which result in minimalnumber of inspections, then output any of them.</p>",
+    "text": "The output consists of two lines: The first line of output is K – the minimal number of inspections that the principal needs to do. The second line of the output consists of K integers. For every inspection, output a number for which position in the line the student has to go back to after the inspection. If there are multiple solutions which result in minimal number of inspections, then output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "1 1\n1\n1",
+      "output": "1\n1"
+    },
+    {
+      "input": "4 5\n4 1 2 4 4\n4 3 2 1",
+      "output": "7\n4 4 2 4 4 1 4"
+    },
+    {
+      "input": "2 2\n1 2\n2 1",
+      "output": "3\n2 2 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Vladimir Valyukh"
+    ],
+    "source": "LiU Coding Challenge 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "972",
+    "fullSolves": "16",
+    "ratio": "22%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

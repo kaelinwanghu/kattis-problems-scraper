@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/aqueducts",
+  "ProblemTitle": "Aqueduct Construction",
+  "ProblemSlug": "aqueducts",
+  "ProblemDescription": "After conquering Britannia, the great Roman general Agricola decided all of his new cities should take advantage of the natural springs found aplenty. He appointed his advisor Wessus Waterus to try to find a way to get each town a fresh supply of water. There are many springs and many towns and between each are the natural hills and valleys of Roman Britain. Wessus doesn’t want to waste the Imperial coin. He has been tasked with linking each town to a spring by a series of aqueducts using as little material as possible. Water, as we know, only flows downhill so any aqueduct must go from a higher point to a lower; intervening hills, springs and towns are no problem since they can be tunnelled through and on. The only requirement is that all aqueduct components start and end on hilltops. Any spring must only serve one town, but the Romans are clever enough to find a way for aqueducts to pass each other. Roman engineering is excellent, but has its limits: aqueducts can only be of a limited length. Input One line containing four integers: n,s,t and q where 0 < n \\le 500 is the number of hills, $1 \\le s \\le 40 is the number of springs, 1 \\le t \\le s$ is the number of towns and q ($1 \\le q \\le 3* 10^6$) is the maximum aqueduct length. N more lines, each giving the space-separated integers x_ i, y_ i, h_ i: the coordinates and height of a hill (0 \\le |x|, |y|, h \\le 10^6). These hills are numbered 1 to n in the order given. One line containing s space-separated integers i_ j (1 \\le i_ j \\le n), each representing the number of a hill on which a spring can be found. One line containing t space-separated integers i_ j (1 \\le i_ j \\le n), each giving the number of a hill on which the town can be found. Each hill may only have at most one spring or one town. Output Output one line with one real number, denoting the minimum total length of all aqueducts needed to supply each town with fresh water from its own unique spring or IMPOSSIBLE if there is no way to achieve this. Your answer should be correct up to an absolute or relative precision of 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>After conquering Britannia, the great Roman general Agricoladecided all of his new cities should take advantage of thenatural springs found aplenty. He appointed his advisor WessusWaterus to try to find a way to get each town a fresh supply ofwater.</p><p>There are many springs and many towns and between each arethe natural hills and valleys of Roman Britain. Wessus doesn’twant to waste the Imperial coin. He has been tasked withlinking each town to a spring by a series of aqueducts using aslittle material as possible. Water, as we know, only flowsdownhill so any aqueduct must go from a higher point to alower; intervening hills, springs and towns are no problemsince they can be tunnelled through and on. The onlyrequirement is that all aqueduct components start and end onhilltops.</p><p>Any spring must only serve one town, but the Romans areclever enough to find a way for aqueducts to pass each other.Roman engineering is excellent, but has its limits: aqueductscan only be of a limited length.</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing four integers: <span class=\"tex2jax_process\">$n,s,t$</span> and <span class=\"tex2jax_process\">$q$</span> where <span class=\"tex2jax_process\">$0 &lt; n \\le 500$</span> is the numberof hills, <span class=\"tex2jax_process\">$1 \\le s \\le40$</span> is the number of springs, <span class=\"tex2jax_process\">$1 \\le t \\le s$</span> is the number oftowns and <span class=\"tex2jax_process\">$q$</span>(<span class=\"tex2jax_process\">$1 \\le q \\le 3\\cdot10^6$</span>) is the maximum aqueduct length.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> more lines,each giving the space-separated integers <span class=\"tex2jax_process\">$x_ i, y_ i, h_ i$</span>: thecoordinates and height of a hill (<span class=\"tex2jax_process\">$0 \\le |x|, |y|, h \\le 10^6$</span>).These hills are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order given.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s$</span> space-separated integers<span class=\"tex2jax_process\">$i_ j$</span> (<span class=\"tex2jax_process\">$1 \\le i_ j \\le n$</span>), eachrepresenting the number of a hill on which a spring can befound.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$t$</span> space-separated integers<span class=\"tex2jax_process\">$i_ j$</span> (<span class=\"tex2jax_process\">$1 \\le i_ j \\le n$</span>), each givingthe number of a hill on which the town can be found.</p></li></ul><p>Each hill may only have at most one spring or one town.</p><h2>Output</h2><p>Output one line with one real number, denoting the minimumtotal length of all aqueducts needed to supply each town withfresh water from its own unique spring or <tt class=\"ttfamily\">IMPOSSIBLE</tt> if there is no way to achieve this.Your answer should be correct up to an absolute or relativeprecision of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing four integers: <span class=\"tex2jax_process\">$n,s,t$</span> and <span class=\"tex2jax_process\">$q$</span> where <span class=\"tex2jax_process\">$0 &lt; n \\le 500$</span> is the numberof hills, <span class=\"tex2jax_process\">$1 \\le s \\le40$</span> is the number of springs, <span class=\"tex2jax_process\">$1 \\le t \\le s$</span> is the number oftowns and <span class=\"tex2jax_process\">$q$</span>(<span class=\"tex2jax_process\">$1 \\le q \\le 3\\cdot10^6$</span>) is the maximum aqueduct length.</p></li><li><p><span class=\"tex2jax_process\">$N$</span> more lines,each giving the space-separated integers <span class=\"tex2jax_process\">$x_ i, y_ i, h_ i$</span>: thecoordinates and height of a hill (<span class=\"tex2jax_process\">$0 \\le |x|, |y|, h \\le 10^6$</span>).These hills are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span> in the order given.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$s$</span> space-separated integers<span class=\"tex2jax_process\">$i_ j$</span> (<span class=\"tex2jax_process\">$1 \\le i_ j \\le n$</span>), eachrepresenting the number of a hill on which a spring can befound.</p></li><li><p>One line containing <span class=\"tex2jax_process\">$t$</span> space-separated integers<span class=\"tex2jax_process\">$i_ j$</span> (<span class=\"tex2jax_process\">$1 \\le i_ j \\le n$</span>), each givingthe number of a hill on which the town can be found.</p></li></ul><p>Each hill may only have at most one spring or one town.</p>",
+    "text": "One line containing four integers: n,s,t and q where 0 < n \\le 500 is the number of hills, $1 \\le s \\le 40 is the number of springs, 1 \\le t \\le s$ is the number of towns and q ($1 \\le q \\le 3* 10^6$) is the maximum aqueduct length. N more lines, each giving the space-separated integers x_ i, y_ i, h_ i: the coordinates and height of a hill (0 \\le |x|, |y|, h \\le 10^6). These hills are numbered 1 to n in the order given. One line containing s space-separated integers i_ j (1 \\le i_ j \\le n), each representing the number of a hill on which a spring can be found. One line containing t space-separated integers i_ j (1 \\le i_ j \\le n), each giving the number of a hill on which the town can be found. Each hill may only have at most one spring or one town."
+  },
+  "OutputSection": {
+    "html": "<p>Output one line with one real number, denoting the minimumtotal length of all aqueducts needed to supply each town withfresh water from its own unique spring or <tt class=\"ttfamily\">IMPOSSIBLE</tt> if there is no way to achieve this.Your answer should be correct up to an absolute or relativeprecision of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output one line with one real number, denoting the minimum total length of all aqueducts needed to supply each town with fresh water from its own unique spring or IMPOSSIBLE if there is no way to achieve this. Your answer should be correct up to an absolute or relative precision of 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "6 2 2 8\n0 0 6\n3 4 7\n0 8 8\n6 8 8\n6 0 6\n6 4 8\n3 4\n1 5",
+      "output": "20.396078"
+    },
+    {
+      "input": "4 2 2 3\n1 3 2\n3 3 2\n2 1 1\n2 6 1\n1 2\n3 4",
+      "output": "IMPOSSIBLE"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jim Grimmett"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1947",
+    "fullSolves": "127",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

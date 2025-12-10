@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/bagoftiles",
+  "ProblemTitle": "Bag of Tiles",
+  "ProblemSlug": "bagoftiles",
+  "ProblemDescription": "You and your friend are playing a game involving chance, and you are interested in the odds of winning the game. The game proceeds as follows: Your friend chooses m tiles, each labeled with a positive integer. He shows them to you, and puts them in a bag. He then chooses an integer 0 <= n <= m, and tells you what it is. You choose an integer t (the ‘target’), and tell your friend what it is. Your friend reaches into the bag (without looking!) and draws out n of the tiles, all at once. If the sum of the drawn tiles equals t, you win. Otherwise, you lose. Write a program that determines the odds of you winning at this game. Assume that, when drawing out n tiles, each tile in the bag has the same probability of being chosen. Input Input starts with an integer 1 <= g <= 200 indicating the number of games that follow. Each game description has three lines. The first contains an integer 0 < m <= 30, indicating the number of tiles in the bag. The second line contains m labels of the tiles in the bag. Each tile’s label will be an integer in the range 1 to 10,000. The third line contains the two integers n and t, where 0<= n<= m and 0<= t < 10\\, 000. Output For each game, print the odds that you win that game. Print the odds in the form “Game n – a : b”, where a represents the number of possible draws that would cause you to win, and b represents the number of possible draws that would cause you to lose.",
+  "ProblemDescriptionHtml": "<p>You and your friend are playing a game involving chance, andyou are interested in the odds of winning the game. The gameproceeds as follows:</p><ul class=\"itemize\"><li><p>Your friend chooses <span class=\"tex2jax_process\">$m$</span> tiles, each labeled with apositive integer. He shows them to you, and puts them in abag. He then chooses an integer <span class=\"tex2jax_process\">$0 \\leq n \\leq m$</span>, and tells youwhat it is.</p></li><li><p>You choose an integer <span class=\"tex2jax_process\">$t$</span> (the ‘target’), and tell yourfriend what it is.</p></li><li><p>Your friend reaches into the bag (without looking!) anddraws out <span class=\"tex2jax_process\">$n$</span> of thetiles, all at once.</p></li><li><p>If the sum of the drawn tiles equals <span class=\"tex2jax_process\">$t$</span>, you win. Otherwise, youlose.</p></li></ul><p>Write a program that determines the odds of you winning atthis game. Assume that, when drawing out <span class=\"tex2jax_process\">$n$</span> tiles, each tile in the bag hasthe same probability of being chosen.</p><h2>Input</h2><p>Input starts with an integer <span class=\"tex2jax_process\">$1 \\leq g \\leq 200$</span> indicating thenumber of games that follow. Each game description has threelines. The first contains an integer <span class=\"tex2jax_process\">$0 &lt; m \\leq 30$</span>, indicating thenumber of tiles in the bag. The second line contains<span class=\"tex2jax_process\">$m$</span> labels of the tiles inthe bag. Each tile’s label will be an integer in the range 1 to10,000. The third line contains the two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span>, where <span class=\"tex2jax_process\">$0\\leq n\\leq m$</span> and <span class=\"tex2jax_process\">$0\\leq t &lt; 10\\, 000$</span>.</p><h2>Output</h2><p>For each game, print the odds that you win that game. Printthe odds in the form “<tt class=\"tt\">Game <span class=\"tex2jax_process\">$n$</span> – <span class=\"tex2jax_process\">$a$</span>&nbsp;:&nbsp;<span class=\"tex2jax_process\">$b$</span></tt>”, where <span class=\"tex2jax_process\">$a$</span> represents the number of possibledraws that would cause you to win, and <span class=\"tex2jax_process\">$b$</span> represents the number of possibledraws that would cause you to lose.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with an integer <span class=\"tex2jax_process\">$1 \\leq g \\leq 200$</span> indicating thenumber of games that follow. Each game description has threelines. The first contains an integer <span class=\"tex2jax_process\">$0 &lt; m \\leq 30$</span>, indicating thenumber of tiles in the bag. The second line contains<span class=\"tex2jax_process\">$m$</span> labels of the tiles inthe bag. Each tile’s label will be an integer in the range 1 to10,000. The third line contains the two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span>, where <span class=\"tex2jax_process\">$0\\leq n\\leq m$</span> and <span class=\"tex2jax_process\">$0\\leq t &lt; 10\\, 000$</span>.</p>",
+    "text": "Input starts with an integer 1 <= g <= 200 indicating the number of games that follow. Each game description has three lines. The first contains an integer 0 < m <= 30, indicating the number of tiles in the bag. The second line contains m labels of the tiles in the bag. Each tile’s label will be an integer in the range 1 to 10,000. The third line contains the two integers n and t, where 0<= n<= m and 0<= t < 10\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>For each game, print the odds that you win that game. Printthe odds in the form “<tt class=\"tt\">Game <span class=\"tex2jax_process\">$n$</span> – <span class=\"tex2jax_process\">$a$</span>&nbsp;:&nbsp;<span class=\"tex2jax_process\">$b$</span></tt>”, where <span class=\"tex2jax_process\">$a$</span> represents the number of possibledraws that would cause you to win, and <span class=\"tex2jax_process\">$b$</span> represents the number of possibledraws that would cause you to lose.</p>",
+    "text": "For each game, print the odds that you win that game. Print the odds in the form “Game n – a : b”, where a represents the number of possible draws that would cause you to win, and b represents the number of possible draws that would cause you to lose."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n2\n1 2\n2 3\n2\n2 3\n2 3\n5\n1 2 3 4 5\n2 5\n10\n1 2 2 2 2 2 2 2 2 2\n3 6\n10\n1 2 2 2 2 2 2 2 2 2\n0 0",
+      "output": "Game 1 -- 1 : 0\nGame 2 -- 0 : 1\nGame 3 -- 2 : 8\nGame 4 -- 84 : 36\nGame 5 -- 1 : 0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Swedish ICPC Qualifier 2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.02",
+    "shortest": "254",
+    "fullSolves": "458",
+    "ratio": "78%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

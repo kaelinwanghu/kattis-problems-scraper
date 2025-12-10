@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/stafraennhengilas",
+  "ProblemTitle": "Digital Padlock",
+  "ProblemSlug": "stafraennhengilas",
+  "ProblemDescription": "Image by Santeri Viinamäki, commons.wikimedia.org To improve your computer security you put a large lock on your computer, so that it cannot be turned on without opening that combination lock first. But now there is a bit of an issue as the competition is starting real soon, and you need to get the lock open as fast as possible! To open the lock, each wheel on the lock needs to be turned one step at a time until it shows the correct number out of the M available numbers. The wheels can be turned either up or down to increase or decrease the shown number by 1, except M increases to 1 and 1 decreases to M. To speed things along you can also place a finger along a contiguous interval of wheels and move them all up or down by one in a single step. For example, you could go from 1, 2, 3, 2 to 2, 3, 4, 2 by turning the first three wheels together. But you cannot turn the first and fourth wheel together without turning the second and third wheels as well. How many steps does it take to open the lock at a minimum? Input The first line of input contains two integers 1 <= N, M <= 10^5, separated by spaces. N denotes the number of wheels and M the number of possible values on each wheel. Next there are two lines, each with N numbers, each of them at least 1 and at most M. The first line gives the values visible on each wheel of the lock in order while the second gives the values needed on each wheel to unlock the lock. Output Print the minimum number of steps needed to open the lock. Explanation of samples In the first sample we start by turning the first two wheels up by two steps and the last two down by two steps. This is a total of four steps and we end up with 3, 4, 3, 2, 3 showing on the lock. Then we only have to turn the first wheel up twice and the last down twice, which gives 8 steps in total. In the second sample we start by rotating all wheels up by one to get $2, 2, 2, 2, 2$. Then we just have to turn the middle wheel down twice. First it shows 2, then 1 and then 8 as each wheel has 8 numbers. This means 8 and 1 will be adjacent. In total this takes 3 steps.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/stafraennhengilas/file/statement/en/img-0001.jpg\" alt=\"/problems/stafraennhengilas/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by Santeri Viinamäki, <a href=\"https://commons.wikimedia.org/wiki/File:Locked_computer_laptop.jpg\">commons.wikimedia.org</a></div></div><p>To improve your computer security you put a large lock onyour computer, so that it cannot be turned on without openingthat combination lock first.</p><p>But now there is a bit of an issue as the competition isstarting real soon, and you need to get the lock open as fastas possible!</p><p>To open the lock, each wheel on the lock needs to be turnedone step at a time until it shows the correct number out of the<span class=\"tex2jax_process\">$M$</span> available numbers. Thewheels can be turned either up or down to increase or decreasethe shown number by <span class=\"tex2jax_process\">$1$</span>,except <span class=\"tex2jax_process\">$M$</span> increases to<span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$1$</span> decreases to <span class=\"tex2jax_process\">$M$</span>.</p><p>To speed things along you can also place a finger along acontiguous interval of wheels and move them all up or down byone in a single step. For example, you could go from<span class=\"tex2jax_process\">$1, 2, 3, 2$</span> to<span class=\"tex2jax_process\">$2, 3, 4, 2$</span> by turningthe first three wheels together. But you cannot turn the firstand fourth wheel together without turning the second and thirdwheels as well.</p><p>How many steps does it take to open the lock at aminimum?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$1 \\leq N, M \\leq 10^5$</span>, separated byspaces. <span class=\"tex2jax_process\">$N$</span> denotes thenumber of wheels and <span class=\"tex2jax_process\">$M$</span>the number of possible values on each wheel. Next there are twolines, each with <span class=\"tex2jax_process\">$N$</span>numbers, each of them at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$M$</span>. The first line gives the valuesvisible on each wheel of the lock in order while the secondgives the values needed on each wheel to unlock the lock.</p><h2>Output</h2><p>Print the minimum number of steps needed to open thelock.</p><h2>Explanation of samples</h2><p>In the first sample we start by turning the first two wheelsup by two steps and the last two down by two steps. This is atotal of four steps and we end up with <span class=\"tex2jax_process\">$3, 4, 3, 2, 3$</span> showing on the lock.Then we only have to turn the first wheel up twice and the lastdown twice, which gives <span class=\"tex2jax_process\">$8$</span> steps in total.<br></p><p>In the second sample we start by rotating all wheels up byone to get <span class=\"tex2jax_process\">$2, 2, 2, 2,2$</span>. Then we just have to turn the middle wheel downtwice. First it shows <span class=\"tex2jax_process\">$2$</span>,then <span class=\"tex2jax_process\">$1$</span> and then<span class=\"tex2jax_process\">$8$</span> as each wheel has<span class=\"tex2jax_process\">$8$</span> numbers. This means<span class=\"tex2jax_process\">$8$</span> and <span class=\"tex2jax_process\">$1$</span> will be adjacent. In total thistakes <span class=\"tex2jax_process\">$3$</span> steps.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$1 \\leq N, M \\leq 10^5$</span>, separated byspaces. <span class=\"tex2jax_process\">$N$</span> denotes thenumber of wheels and <span class=\"tex2jax_process\">$M$</span>the number of possible values on each wheel. Next there are twolines, each with <span class=\"tex2jax_process\">$N$</span>numbers, each of them at least <span class=\"tex2jax_process\">$1$</span> and at most <span class=\"tex2jax_process\">$M$</span>. The first line gives the valuesvisible on each wheel of the lock in order while the secondgives the values needed on each wheel to unlock the lock.</p>",
+    "text": "The first line of input contains two integers 1 <= N, M <= 10^5, separated by spaces. N denotes the number of wheels and M the number of possible values on each wheel. Next there are two lines, each with N numbers, each of them at least 1 and at most M. The first line gives the values visible on each wheel of the lock in order while the second gives the values needed on each wheel to unlock the lock."
+  },
+  "OutputSection": {
+    "html": "<p>Print the minimum number of steps needed to open thelock.</p><h2>Explanation of samples</h2><p>In the first sample we start by turning the first two wheelsup by two steps and the last two down by two steps. This is atotal of four steps and we end up with <span class=\"tex2jax_process\">$3, 4, 3, 2, 3$</span> showing on the lock.Then we only have to turn the first wheel up twice and the lastdown twice, which gives <span class=\"tex2jax_process\">$8$</span> steps in total.<br></p><p>In the second sample we start by rotating all wheels up byone to get <span class=\"tex2jax_process\">$2, 2, 2, 2,2$</span>. Then we just have to turn the middle wheel downtwice. First it shows <span class=\"tex2jax_process\">$2$</span>,then <span class=\"tex2jax_process\">$1$</span> and then<span class=\"tex2jax_process\">$8$</span> as each wheel has<span class=\"tex2jax_process\">$8$</span> numbers. This means<span class=\"tex2jax_process\">$8$</span> and <span class=\"tex2jax_process\">$1$</span> will be adjacent. In total thistakes <span class=\"tex2jax_process\">$3$</span> steps.</p>",
+    "text": "Print the minimum number of steps needed to open the lock. Explanation of samples In the first sample we start by turning the first two wheels up by two steps and the last two down by two steps. This is a total of four steps and we end up with 3, 4, 3, 2, 3 showing on the lock. Then we only have to turn the first wheel up twice and the last down twice, which gives 8 steps in total. In the second sample we start by rotating all wheels up by one to get $2, 2, 2, 2, 2$. Then we just have to turn the middle wheel down twice. First it shows 2, then 1 and then 8 as each wheel has 8 numbers. This means 8 and 1 will be adjacent. In total this takes 3 steps."
+  },
+  "SampleIO": [
+    {
+      "input": "5 10\n1 2 3 4 5\n5 4 3 2 1",
+      "output": "8"
+    },
+    {
+      "input": "5 8\n1 1 1 1 1\n2 2 8 2 2",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín",
+      "Magni Steinn Þorbjörnsson"
+    ],
+    "source": "Forritunarkeppni Háskólanna á Íslandi 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "218",
+    "fullSolves": "2",
+    "ratio": "40%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

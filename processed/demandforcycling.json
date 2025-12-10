@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/demandforcycling",
+  "ProblemTitle": "Demand for Cycling",
+  "ProblemSlug": "demandforcycling",
+  "ProblemDescription": "In the Grid City of Perpendicular Cycling (GCPC for short), cars have never been popular. Instead, everyone uses various kinds of bicycles to make their way around the city. This is not the only feature of GCPC. Following an ancient city design used in different places since at least 2600 BC, all streets are going in one of the cardinal directions (i.e. either north/south or east/west) and therefore only meet at right angles. The city council is planning on adding a new bike path surrounding the entire city to accommodate the strong demand for good cycling infrastructure. This new bike path should respect the historic grid system and should therefore only consist of segments parallel to one of the cardinal directions. In order to minimize the construction cost and also the travel time for cyclists, the council wants this new bike path to be as short as possible. The council already prepared the outline of the city but now needs help in finding such a shortest bike path. For simplicity, you may assume that the bike path has width zero and may have distance zero to any point on the outline of the city. Figure 1: Illustration of the first sample. The gray area represents the city and the black contour an optimal bike path. The given bike path has length 20. It can be shown that there is no shorter one that satisfies the requirements. Input The input consists of: One line with an integer n (4 <= n <= 10^5), the number of points of the outline of the city. n lines, each with two integers x and y (1 <= x,y <= 10^9), the coordinates of the points. Additionally, the following is guaranteed: The points of the city’s outline are given in counterclockwise order. Two consecutive points have either the same x-coordinate or the same y-coordinate. No three consecutive points are collinear. The outline of the city does not intersect itself. Output Output an integer m (m<= n), the number of points of the bike path, followed by m lines containing the coordinates of the bike path in counterclockwise order. Note that two consecutive points must have either the same x-coordinate or the same y-coordinate, and that no three consecutive points may be collinear. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<p>In the Grid City of Perpendicular Cycling (GCPC for short),cars have never been popular. Instead, everyone uses variouskinds of bicycles to make their way around the city. This isnot the only feature of GCPC. Following an ancient city designused in different places since <a href=\"https://en.wikipedia.org/wiki/Grid_plan\">at least 2600 BC</a>,all streets are going in one of the cardinal directions (i.e.either north/south or east/west) and therefore only meet atright angles.</p><p>The city council is planning on adding a new bike pathsurrounding the entire city to accommodate the strong demandfor good cycling infrastructure. This new bike path shouldrespect the historic grid system and should therefore onlyconsist of segments parallel to one of the cardinaldirections.</p><p>In order to minimize the construction cost and also thetravel time for cyclists, the council wants this new bike pathto be as short as possible. The council already prepared theoutline of the city but now needs help in finding such ashortest bike path. For simplicity, you may assume that thebike path has width zero and may have distance zero to anypoint on the outline of the city.</p><div id=\"fig:sample\" class=\"figure\"><center><img src=\"/problems/demandforcycling/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{sample.pdf}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the first sample. Thegray area represents the city and the black contour anoptimal bike path. The given bike path has length<span class=\"tex2jax_process\">$20$</span>. It can beshown that there is no shorter one that satisfies therequirements.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$4 \\leq n \\leq 10^5$</span>), the numberof points of the outline of the city.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$x$</span>and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1 \\leq x,y \\leq 10^9$</span>), thecoordinates of the points.</p></li></ul><p>Additionally, the following is guaranteed:</p><ul class=\"itemize\"><li><p>The points of the city’s outline are given incounterclockwise order.</p></li><li><p>Two consecutive points have either the same x-coordinateor the same y-coordinate.</p></li><li><p>No three consecutive points are collinear.</p></li><li><p>The outline of the city does not intersect itself.</p></li></ul><h2>Output</h2><p>Output an integer <span class=\"tex2jax_process\">$m$</span>(<span class=\"tex2jax_process\">$m\\leq n$</span>), the number ofpoints of the bike path, followed by <span class=\"tex2jax_process\">$m$</span> lines containing the coordinatesof the bike path in counterclockwise order. Note that twoconsecutive points must have either the same x-coordinate orthe same y-coordinate, and that no three consecutive points maybe collinear.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$4 \\leq n \\leq 10^5$</span>), the numberof points of the outline of the city.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith two integers <span class=\"tex2jax_process\">$x$</span>and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1 \\leq x,y \\leq 10^9$</span>), thecoordinates of the points.</p></li></ul><p>Additionally, the following is guaranteed:</p><ul class=\"itemize\"><li><p>The points of the city’s outline are given incounterclockwise order.</p></li><li><p>Two consecutive points have either the same x-coordinateor the same y-coordinate.</p></li><li><p>No three consecutive points are collinear.</p></li><li><p>The outline of the city does not intersect itself.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (4 <= n <= 10^5), the number of points of the outline of the city. n lines, each with two integers x and y (1 <= x,y <= 10^9), the coordinates of the points. Additionally, the following is guaranteed: The points of the city’s outline are given in counterclockwise order. Two consecutive points have either the same x-coordinate or the same y-coordinate. No three consecutive points are collinear. The outline of the city does not intersect itself."
+  },
+  "OutputSection": {
+    "html": "<p>Output an integer <span class=\"tex2jax_process\">$m$</span>(<span class=\"tex2jax_process\">$m\\leq n$</span>), the number ofpoints of the bike path, followed by <span class=\"tex2jax_process\">$m$</span> lines containing the coordinatesof the bike path in counterclockwise order. Note that twoconsecutive points must have either the same x-coordinate orthe same y-coordinate, and that no three consecutive points maybe collinear.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+    "text": "Output an integer m (m<= n), the number of points of the bike path, followed by m lines containing the coordinates of the bike path in counterclockwise order. Note that two consecutive points must have either the same x-coordinate or the same y-coordinate, and that no three consecutive points may be collinear. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "8\n1 2\n3 2\n3 4\n5 4\n5 1\n7 1\n7 5\n1 5",
+      "output": "6\n7 5\n1 5\n1 2\n5 2\n5 1\n7 1"
+    },
+    {
+      "input": "8\n1 1\n4 1\n4 3\n3 3\n3 4\n2 4\n2 2\n1 2",
+      "output": "8\n4 3\n3 3\n3 4\n2 4\n2 2\n1 2\n1 1\n4 1"
+    },
+    {
+      "input": "12\n1 3\n1 2\n2 2\n2 1\n3 1\n3 2\n4 2\n4 3\n3 3\n3 4\n2 4\n2 3",
+      "output": "12\n4 3\n3 3\n3 4\n2 4\n2 3\n1 3\n1 2\n2 2\n2 1\n3 1\n3 2\n4 2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jannik Olbrich"
+    ],
+    "source": "German Collegiate Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "132",
+    "fullSolves": "17",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

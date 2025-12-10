@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/woodensigns",
+  "ProblemTitle": "Wooden Signs",
+  "ProblemSlug": "woodensigns",
+  "ProblemDescription": "A carpenter has received an order for a wooden directional sign. Each board must be aligned vertically with the previous one, either to the basis of the previous arrowhead or to the opposite side, being fixed there with a specially designed screw. The two boards must overlap. The carpenter wrote down a sequence of integers to encode the sketch sent by the designer but the sequence does not determine a unique model and he has thrown away the original sketch. What looked like a trivial task turned out a big jigsaw to him. The sequence (with 1+N elements) encodes the (N) arrows from the bottom to the top of the sign. The first element is the position of the left side of the bottom arrow. The remaining N elements define the positions where the arrowheads start, from bottom to top: the i-th element is the position where the i-th arrowhead basis is. For instance, the two signs depicted (on the left and on the right) could be encoded by 2 6 5 1 4. Since a board must be aligned vertically with the previous one (either to the basis of the previous arrowhead or to the opposite side), if the sequence was 2 6 5 1 4 3, the fifth arrow could be fixed (in any of the depicted signs) with a screw either at 1 (pointing to the right) or at 4 (pointing to the left), with the arrowhead basis at 3. If the sequence was 2 3 1, the second arrow could only be fixed with a screw at 3, pointing to the left, because consecutive boards must overlap. All arrowheads are similar and the designer told the carpenter that their bases stand in different vertical lines, as well as the left side of the bottom arrow, altogether forming a permutation of $1 \\ldots (N+1)$. That is why the carpenter overlooked the details and just wrote down the permutation (e.g., 2 6 5 1 4 3). Task Given the sequence of numbers the carpenter wrote down, compute the number of directional arrows signs that can be crafted. Since the number can be very large, you must write it modulo $2^{31}-1 =2\\, 147\\, 483\\, 647$. The second integer in the sequence is always greater than the first one (the bottom arrow points to the right always). Input The first line has one integer N and the second line contains a permutation of the integers from 1 to N+1. Integers in the same line are separated by a single space. Constraints 1 <= N < 2000 — The number of Arrows. Output The output has a single line with the number (modulo $2^{31}-1 =2\\, 147\\, 483\\, 647$) of distinct signs that can be described by the given permutation.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/woodensigns/file/statement/en/img-0001.png\" alt=\"/problems/woodensigns/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>A carpenter has received an order for a wooden directionalsign. Each board must be aligned vertically with the previousone, either to the basis of the previous arrowhead or to theopposite side, being fixed there with a specially designedscrew. The two boards must overlap.</p><p>The carpenter wrote down a sequence of integers to encodethe sketch sent by the designer but the sequence does notdetermine a unique model and he has thrown away the originalsketch. What looked like a trivial task turned out a big jigsawto him.</p><div class=\"figure\"><center><img src=\"/problems/woodensigns/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.85\\textwidth ]{Setas_explain_3.png}\" style=\"width:85.00%\"></center></div><p>The sequence (with <span class=\"tex2jax_process\">$1+N$</span> elements) encodes the(<span class=\"tex2jax_process\">$N$</span>) arrows from thebottom to the top of the sign. The first element is theposition of the left side of the bottom arrow. The remaining<span class=\"tex2jax_process\">$N$</span> elements define thepositions where the arrowheads start, from bottom to top: the<span class=\"tex2jax_process\">$i$</span>-th element is theposition where the <span class=\"tex2jax_process\">$i$</span>-tharrowhead basis is. For instance, the two signs depicted (onthe left and on the right) could be encoded by <tt>2 6 5 14</tt>.</p><p>Since a board must be aligned vertically with the previousone (either to the basis of the previous arrowhead or to theopposite side), if the sequence was <tt>2 6 5 1 4 3</tt>, thefifth arrow could be fixed (in any of the depicted signs) witha screw either at <span class=\"tex2jax_process\">$1$</span>(pointing to the right) or at <span class=\"tex2jax_process\">$4$</span> (pointing to the left), with thearrowhead basis at <span class=\"tex2jax_process\">$3$</span>.</p><p>If the sequence was <tt>2 3 1</tt>, the second arrow couldonly be fixed with a screw at <span class=\"tex2jax_process\">$3$</span>, pointing to the left, becauseconsecutive boards must overlap.</p><div class=\"figure\"><center><img src=\"/problems/woodensigns/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{Setas_explain_231_overlap.png}\" style=\"width:30.00%\"></center></div><p>All arrowheads are similar and the designer told thecarpenter that their bases stand in different vertical lines,as well as the left side of the bottom arrow, altogetherforming a permutation of <span class=\"tex2jax_process\">$1\\ldots (N+1)$</span>. That is why the carpenter overlooked thedetails and just wrote down the permutation (e.g., <tt>2 6 5 14 3</tt>).</p><h2>Task</h2><p>Given the sequence of numbers the carpenter wrote down,compute the number of directional arrows signs that can becrafted. Since the number can be very large, you must write itmodulo <span class=\"tex2jax_process\">$2^{31}-1 =2\\, 147\\, 483\\,647$</span>. The second integer in the sequence is alwaysgreater than the first one (the bottom arrow points to theright always).</p><h2>Input</h2><p>The first line has one integer <span class=\"tex2jax_process\">$N$</span> and the second line contains apermutation of the integers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N+1$</span>. Integers in the same line areseparated by a single space.</p><h2>Constraints</h2><p><span class=\"tex2jax_process\">$1 \\leq N &lt; 2000$</span> —The number of Arrows.</p><h2>Output</h2><p>The output has a single line with the number (<b class=\"bf\">modulo <span class=\"tex2jax_process\">$2^{31}-1 =2\\, 147\\,483\\, 647$</span></b>) of distinct signs that can be describedby the given permutation.</p>",
+  "InputSection": {
+    "html": "<p>The first line has one integer <span class=\"tex2jax_process\">$N$</span> and the second line contains apermutation of the integers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N+1$</span>. Integers in the same line areseparated by a single space.</p><h2>Constraints</h2><p><span class=\"tex2jax_process\">$1 \\leq N &lt; 2000$</span> —The number of Arrows.</p>",
+    "text": "The first line has one integer N and the second line contains a permutation of the integers from 1 to N+1. Integers in the same line are separated by a single space. Constraints 1 <= N < 2000 — The number of Arrows."
+  },
+  "OutputSection": {
+    "html": "<p>The output has a single line with the number (<b class=\"bf\">modulo <span class=\"tex2jax_process\">$2^{31}-1 =2\\, 147\\,483\\, 647$</span></b>) of distinct signs that can be describedby the given permutation.</p>",
+    "text": "The output has a single line with the number (modulo $2^{31}-1 =2\\, 147\\, 483\\, 647$) of distinct signs that can be described by the given permutation."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n2 6 5 1 4 3",
+      "output": "6"
+    },
+    {
+      "input": "2\n2 3 1",
+      "output": "1"
+    },
+    {
+      "input": "20\n3 21 10 15 6 9 2 5 20 13 17 19 14 7 11 18 16 12 1 8 4",
+      "output": "1887"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.6",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ana Paula Tomás"
+    ],
+    "source": "Southwestern Europe Regional Contest (SWERC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "354",
+    "fullSolves": "143",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/zoninghouses",
+  "ProblemTitle": "Zoning Houses",
+  "ProblemSlug": "zoninghouses",
+  "ProblemDescription": "Given a registry of all houses in your state or province, you would like to know the minimum size of an axis-aligned square zone such that every house in a range of addresses lies in the zone or on its border. The zoning is a bit lenient and you can ignore any one house from the range to make the zone smaller. The addresses are given as integers from 1..n. Zoning requests are given as a consecutive range of houses. A valid zone is the smallest axis-aligned square that contains all of the points in the range, ignoring at most one. Given the (x,y) locations of houses in your state or province, and a list of zoning requests, you must figure out for each request: What is the length of a side of the smallest axis-aligned square zone that contains all of the houses in the zoning request, possibly ignoring one house? Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line containing two integers n and q ($1 \\le n,q \\le 10^5), where n$ is the number of houses, and q is the number of zoning requests. The next n lines will each contain two integers, x and y (-10^9 \\le x,y \\le 10^9), which are the (x,y) coordinates of a house in your state or province. The address of this house corresponds with the order in the input. The first house has address 1, the second house has address 2, and so on. No two houses will be at the same location. The next q lines will contain two integers a and b (1 \\le a < b \\le n), which represents a zoning request for houses with addresses in the range [a..b] inclusive. Output Output q lines. On each line print the answer to one of the zoning requests, in order: the side length of the smallest axis-aligned square that contains all of the points of houses with those addresses, if at most one house can be ignored.",
+  "ProblemDescriptionHtml": "<p>Given a registry of all houses in your state or province,you would like to know the minimum size of an axis-alignedsquare zone such that every house in a range of addresses liesin the zone or on its border. The zoning is a bit lenient andyou can ignore any one house from the range to make the zonesmaller.</p><p>The addresses are given as integers from <span class=\"tex2jax_process\">$1..n$</span>. Zoning requests are given as aconsecutive range of houses. A valid zone is the smallestaxis-aligned square that contains all of the points in therange, ignoring at most one.</p><p>Given the (<span class=\"tex2jax_process\">$x,y$</span>)locations of houses in your state or province, and a list ofzoning requests, you must figure out for each request: What isthe length of a side of the smallest axis-aligned square zonethat contains all of the houses in the zoning request, possiblyignoring one house?</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line containing two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n,q \\le 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of houses, and<span class=\"tex2jax_process\">$q$</span> is the number ofzoning requests.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines willeach contain two integers, <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x,y \\le 10^9$</span>), which arethe (<span class=\"tex2jax_process\">$x$</span>,<span class=\"tex2jax_process\">$y$</span>) coordinates of a house in yourstate or province. The address of this house corresponds withthe order in the input. The first house has address<span class=\"tex2jax_process\">$1$</span>, the second house hasaddress <span class=\"tex2jax_process\">$2$</span>, and so on. Notwo houses will be at the same location.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines willcontain two integers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>), whichrepresents a zoning request for houses with addresses in therange <span class=\"tex2jax_process\">$[a..b]$</span>inclusive.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$q$</span> lines. Oneach line print the answer to one of the zoning requests, inorder: the side length of the smallest axis-aligned square thatcontains all of the points of houses with those addresses, ifat most one house can be ignored.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line containing two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\le n,q \\le 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of houses, and<span class=\"tex2jax_process\">$q$</span> is the number ofzoning requests.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines willeach contain two integers, <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$-10^9 \\le x,y \\le 10^9$</span>), which arethe (<span class=\"tex2jax_process\">$x$</span>,<span class=\"tex2jax_process\">$y$</span>) coordinates of a house in yourstate or province. The address of this house corresponds withthe order in the input. The first house has address<span class=\"tex2jax_process\">$1$</span>, the second house hasaddress <span class=\"tex2jax_process\">$2$</span>, and so on. Notwo houses will be at the same location.</p><p>The next <span class=\"tex2jax_process\">$q$</span> lines willcontain two integers <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1 \\le a &lt; b \\le n$</span>), whichrepresents a zoning request for houses with addresses in therange <span class=\"tex2jax_process\">$[a..b]$</span>inclusive.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line containing two integers n and q ($1 \\le n,q \\le 10^5), where n$ is the number of houses, and q is the number of zoning requests. The next n lines will each contain two integers, x and y (-10^9 \\le x,y \\le 10^9), which are the (x,y) coordinates of a house in your state or province. The address of this house corresponds with the order in the input. The first house has address 1, the second house has address 2, and so on. No two houses will be at the same location. The next q lines will contain two integers a and b (1 \\le a < b \\le n), which represents a zoning request for houses with addresses in the range [a..b] inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$q$</span> lines. Oneach line print the answer to one of the zoning requests, inorder: the side length of the smallest axis-aligned square thatcontains all of the points of houses with those addresses, ifat most one house can be ignored.</p>",
+    "text": "Output q lines. On each line print the answer to one of the zoning requests, in order: the side length of the smallest axis-aligned square that contains all of the points of houses with those addresses, if at most one house can be ignored."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n1 0\n0 1\n1000 1\n1 3\n2 3",
+      "output": "1\n0"
+    },
+    {
+      "input": "4 2\n0 0\n1000 1000\n300 300\n1 1\n1 3\n2 4",
+      "output": "300\n299"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "1636",
+    "fullSolves": "212",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "299"
+    ]
+  }
+}

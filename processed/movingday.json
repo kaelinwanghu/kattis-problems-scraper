@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/movingday",
+  "ProblemTitle": "Moving Day",
+  "ProblemSlug": "movingday",
+  "ProblemDescription": "It’s that time of the year when students head back to school, which will usually involve moving lots of stuff, and packing lots of that stuff into boxes. However, before we go through that effort, it would be nice to know whether the boxes we have are the right size! A box has three dimensions, l, w, and h, and a box’s volume v is simply l* w * h. We have many small items to pack, and we don’t care about their exact geometry: we know that, as long as a box has a volume of, at least, \\mathbf{V}, we will be able to pack all those items into that single box. So, given a box i, and its volume v_ i, then the difference $d_ i=v_ i-\\mathbf{V}$ can tell us whether the box is big enough or not to pack all the items. If d_ i is greater than or equal to zero, the box is big enough; otherwise, the box is too small. So, we want to answer a simple question: given multiple boxes, is the largest box (by volume) large enough to store all our items? For example, suppose \\mathbf{V}=10 and we have three boxes, A, B, and C, with dimensions (1,1,2), (2,2,2), and (3,2,1), respectively. Their volumes will be v_ A=2, v_ B=8, and v_ C=6, which means the largest box is B. Unfortunately, $d_ B=v_ B-\\mathbf{V}=8-10=-2$, which means our largest box is not large enough. On the other hand, suppose \\mathbf{V}=980, and we had four boxes, W, X, Y, and Z with dimensions (10,10,10), (10,5,2), (5,3,2), and (90,5,2), respectively. Their volumes will be $v_ W=1\\, 000, v_ X=100$, v_ Y=30 and v_ Z=900, making W the largest box and, since $d_ W=v_ W-\\mathbf{V}=1\\, 000-980=20, that means W$ is big enough for all our items. Input The input specifies a set of boxes. It begins with a line containing two integers: n ($1 \\le n \\le 100$), specifying the number of boxes, and \\mathbf{V}, as defined above. The remaining input is composed of n lines, each specifying one box. Each line contains the dimensions l, w, and h for the box. You may assume that $1 <=slant l, w, h, \\mathbf{V} < 2^{32}$. You may also assume that, for any given box i, its volume v_ i will always be less than 2^{32} Output The output is a single integer: the value of d_ i for the largest box by volume.",
+  "ProblemDescriptionHtml": "<p>It’s that time of the year when students head back toschool, which will usually involve moving lots of stuff, andpacking lots of that stuff into boxes. However, before we gothrough that effort, it would be nice to know whether the boxeswe have are the right size!</p><p>A box has three dimensions, <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, and <span class=\"tex2jax_process\">$h$</span>, and a box’s volume <span class=\"tex2jax_process\">$v$</span> is simply <span class=\"tex2jax_process\">$l\\cdot w \\cdot h$</span>. We have many smallitems to pack, and we don’t care about their exact geometry: weknow that, as long as a box has a volume of, at least,<span class=\"tex2jax_process\">$\\mathbf{V}$</span>, we will beable to pack all those items into that single box. So, given abox <span class=\"tex2jax_process\">$i$</span>, and its volume<span class=\"tex2jax_process\">$v_ i$</span>, then thedifference <span class=\"tex2jax_process\">$d_ i=v_i-\\mathbf{V}$</span> can tell us whether the box is big enoughor not to pack all the items. If <span class=\"tex2jax_process\">$d_ i$</span> is greater than or equal tozero, the box is big enough; otherwise, the box is toosmall.</p><p>So, we want to answer a simple question: given multipleboxes, is the <em>largest</em> box (by volume) large enough tostore all our items? For example, suppose <span class=\"tex2jax_process\">$\\mathbf{V}=10$</span> and we have threeboxes, <span class=\"tex2jax_process\">$A$</span>, <span class=\"tex2jax_process\">$B$</span>, and <span class=\"tex2jax_process\">$C$</span>, with dimensions <span class=\"tex2jax_process\">$(1,1,2)$</span>, <span class=\"tex2jax_process\">$(2,2,2)$</span>, and <span class=\"tex2jax_process\">$(3,2,1)$</span>, respectively. Their volumeswill be <span class=\"tex2jax_process\">$v_ A=2$</span>,<span class=\"tex2jax_process\">$v_ B=8$</span>, and <span class=\"tex2jax_process\">$v_ C=6$</span>, which means the largest boxis <span class=\"tex2jax_process\">$B$</span>. Unfortunately,<span class=\"tex2jax_process\">$d_ B=v_B-\\mathbf{V}=8-10=-2$</span>, which means our largest box isnot large enough.</p><p>On the other hand, suppose <span class=\"tex2jax_process\">$\\mathbf{V}=980$</span>, and we had fourboxes, <span class=\"tex2jax_process\">$W$</span>, <span class=\"tex2jax_process\">$X$</span>, <span class=\"tex2jax_process\">$Y$</span>, and <span class=\"tex2jax_process\">$Z$</span> with dimensions <span class=\"tex2jax_process\">$(10,10,10)$</span>, <span class=\"tex2jax_process\">$(10,5,2)$</span>, <span class=\"tex2jax_process\">$(5,3,2)$</span>, and <span class=\"tex2jax_process\">$(90,5,2)$</span>, respectively. Theirvolumes will be <span class=\"tex2jax_process\">$v_ W=1\\,000$</span>, <span class=\"tex2jax_process\">$v_ X=100$</span>,<span class=\"tex2jax_process\">$v_ Y=30$</span> and <span class=\"tex2jax_process\">$v_ Z=900$</span>, making <span class=\"tex2jax_process\">$W$</span> the largest box and, since<span class=\"tex2jax_process\">$d_ W=v_ W-\\mathbf{V}=1\\,000-980=20$</span>, that means <span class=\"tex2jax_process\">$W$</span> is big enough for all ouritems.</p><h2>Input</h2><p>The input specifies a set of boxes. It begins with a linecontaining two integers: <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 100$</span>), specifying the number of boxes, and<span class=\"tex2jax_process\">$\\mathbf{V}$</span>, as definedabove. The remaining input is composed of <span class=\"tex2jax_process\">$n$</span> lines, each specifying one box.Each line contains the dimensions <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, and <span class=\"tex2jax_process\">$h$</span> for the box. You may assume that<span class=\"tex2jax_process\">$1 \\leqslant l, w, h, \\mathbf{V}&lt; 2^{32}$</span>. You may also assume that, for any givenbox <span class=\"tex2jax_process\">$i$</span>, its volume<span class=\"tex2jax_process\">$v_ i$</span> will always be lessthan&nbsp;<span class=\"tex2jax_process\">$2^{32}$</span></p><h2>Output</h2><p>The output is a single integer: the value of <span class=\"tex2jax_process\">$d_ i$</span> for the largest box byvolume.</p>",
+  "InputSection": {
+    "html": "<p>The input specifies a set of boxes. It begins with a linecontaining two integers: <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 100$</span>), specifying the number of boxes, and<span class=\"tex2jax_process\">$\\mathbf{V}$</span>, as definedabove. The remaining input is composed of <span class=\"tex2jax_process\">$n$</span> lines, each specifying one box.Each line contains the dimensions <span class=\"tex2jax_process\">$l$</span>, <span class=\"tex2jax_process\">$w$</span>, and <span class=\"tex2jax_process\">$h$</span> for the box. You may assume that<span class=\"tex2jax_process\">$1 \\leqslant l, w, h, \\mathbf{V}&lt; 2^{32}$</span>. You may also assume that, for any givenbox <span class=\"tex2jax_process\">$i$</span>, its volume<span class=\"tex2jax_process\">$v_ i$</span> will always be lessthan&nbsp;<span class=\"tex2jax_process\">$2^{32}$</span></p>",
+    "text": "The input specifies a set of boxes. It begins with a line containing two integers: n ($1 \\le n \\le 100$), specifying the number of boxes, and \\mathbf{V}, as defined above. The remaining input is composed of n lines, each specifying one box. Each line contains the dimensions l, w, and h for the box. You may assume that $1 <=slant l, w, h, \\mathbf{V} < 2^{32}$. You may also assume that, for any given box i, its volume v_ i will always be less than 2^{32}"
+  },
+  "OutputSection": {
+    "html": "<p>The output is a single integer: the value of <span class=\"tex2jax_process\">$d_ i$</span> for the largest box byvolume.</p>",
+    "text": "The output is a single integer: the value of d_ i for the largest box by volume."
+  },
+  "SampleIO": [
+    {
+      "input": "3 10\n1 1 2\n2 2 2\n3 2 1",
+      "output": "-2"
+    },
+    {
+      "input": "3 30\n1 1 1\n5 2 3\n5 2 1",
+      "output": "0"
+    },
+    {
+      "input": "4 980\n10 10 10\n10 5 2\n5 3 2\n90 5 2",
+      "output": "20"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.0",
+    "difficultyLabel": "Easy",
+    "source": "University of Chicago - Department of Computer Science",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "41",
+    "fullSolves": "841",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "993"
+    ]
+  }
+}

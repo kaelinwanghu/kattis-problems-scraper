@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/gottacatchemall",
+  "ProblemTitle": "Gotta Catch Em All!",
+  "ProblemSlug": "gottacatchemall",
+  "ProblemDescription": "The Kanto region has N junctions and N - 1 bidirectional roads. Junctions are numbered from 1 to N, inclusive. All roads have the same length and each of them connects two different junctions. At any moment, a Pokenom can appear in any of these junctions. To become the best Pokenom trainer, like no one ever was, Bash is studying the behavior of the Pokenom in Kanto region. Bash has found that, when trying to capture a Pokenom at junction u, the Pokenom can run away to junction v, iff the optimal path between u and v has length exactly 2. More formally, a path of length K from junction s to junction t is an ordered sequence of junctions $v_{0} \\rightarrow v_{1} \\rightarrow v_{2} \\rightarrow *s \\rightarrow v_{K}, where v_{0} = s, v_{K} = t and for each valid index i, v_{i} and v_{i+1}$ are connected directly by some road. A path is called optimal iff there is no shorter path with the same starting and ending junctions. Two paths $v_{0} \\rightarrow v_{1} \\rightarrow *s \\rightarrow v_{k} and w_{0} \\rightarrow w_{1} \\rightarrow *s w_{l} are different iff either k != l$ or there exist some valid i such that v_{i} != w_{i}. A Pokenom can use an optimal path of length exactly 2. Help Bash count the number of such paths. Input The first line contains one integer N (1 <= N <= 3 * 10^{5}) — the number of junctions. Each of the rest $N - 1 lines contains two integers u and v (1 <= u, v <= N, u != v)$ — two endpoints of a single road. Output The only line contains exactly one integer — the number of optimal paths of length 2. Explanation for the first example There are two optimal paths of length 2: (2 \\rightarrow 1 \\rightarrow 3) and $(3 \\rightarrow 1 \\rightarrow 2)$. The path $(1 \\rightarrow 2 \\rightarrow 1)$ is a valid path of length 2 from 1 to 1 but it is not optimal since there is a path of length 0 from 1 to 1.",
+  "ProblemDescriptionHtml": "<p>The Kanto region has <span class=\"tex2jax_process\">$N$</span> junctions and <span class=\"tex2jax_process\">$N - 1$</span> bidirectional roads. Junctionsare numbered from <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$N$</span>, inclusive. All roadshave the same length and each of them connects two differentjunctions.</p><p>At any moment, a Pokenom can appear in any of thesejunctions.</p><p>To become the best Pokenom trainer, like no one ever was,Bash is studying the behavior of the Pokenom in Kanto region.Bash has found that, when trying to capture a Pokenom atjunction <span class=\"tex2jax_process\">$u$</span>, the Pokenomcan run away to junction <span class=\"tex2jax_process\">$v$</span>, iff the optimal path between<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> has length exactly <span class=\"tex2jax_process\">$2$</span>.</p><p>More formally, a path of length <span class=\"tex2jax_process\">$K$</span> from junction <span class=\"tex2jax_process\">$s$</span> to junction <span class=\"tex2jax_process\">$t$</span> is an ordered sequence ofjunctions <span class=\"tex2jax_process\">$v_{0} \\rightarrowv_{1} \\rightarrow v_{2} \\rightarrow \\cdots \\rightarrowv_{K}$</span>, where <span class=\"tex2jax_process\">$v_{0} = s,v_{K} = t$</span> and for each valid index <span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$v_{i}$</span> and <span class=\"tex2jax_process\">$v_{i+1}$</span> are connected directly bysome road. A path is called optimal iff there is no shorterpath with the same starting and ending junctions. Two paths<span class=\"tex2jax_process\">$v_{0} \\rightarrow v_{1}\\rightarrow \\cdots \\rightarrow v_{k}$</span> and <span class=\"tex2jax_process\">$w_{0} \\rightarrow w_{1} \\rightarrow \\cdotsw_{l}$</span> are different iff either <span class=\"tex2jax_process\">$k \\neq l$</span> or there exist some valid<span class=\"tex2jax_process\">$i$</span> such that <span class=\"tex2jax_process\">$v_{i} \\neq w_{i}$</span>.</p><p>A Pokenom can use an optimal path of length exactly<span class=\"tex2jax_process\">$2$</span>. Help Bash count thenumber of such paths.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains one integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 3 \\cdot 10^{5})$</span> —the number of junctions.</p></li><li><p>Each of the rest <span class=\"tex2jax_process\">$N -1$</span> lines contains two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> <span class=\"tex2jax_process\">$(1 \\leq u, v \\leq N, u \\neq v)$</span> —two endpoints of a single road.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>The only line contains exactly one integer — the numberof optimal paths of length <span class=\"tex2jax_process\">$2$</span>.</p></li></ul><h2>Explanation for the first example</h2><ul class=\"itemize\"><li><p>There are two optimal paths of length <span class=\"tex2jax_process\">$2$</span>: <span class=\"tex2jax_process\">$(2 \\rightarrow 1 \\rightarrow 3)$</span>and <span class=\"tex2jax_process\">$(3 \\rightarrow 1\\rightarrow 2)$</span>.</p></li><li><p>The path <span class=\"tex2jax_process\">$(1 \\rightarrow 2\\rightarrow 1)$</span> is a valid path of length<span class=\"tex2jax_process\">$2$</span> from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$1$</span> but it is not optimal sincethere is a path of length <span class=\"tex2jax_process\">$0$</span> from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$1$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains one integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1 \\leq N \\leq 3 \\cdot 10^{5})$</span> —the number of junctions.</p></li><li><p>Each of the rest <span class=\"tex2jax_process\">$N -1$</span> lines contains two integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> <span class=\"tex2jax_process\">$(1 \\leq u, v \\leq N, u \\neq v)$</span> —two endpoints of a single road.</p></li></ul>",
+    "text": "The first line contains one integer N (1 <= N <= 3 * 10^{5}) — the number of junctions. Each of the rest $N - 1 lines contains two integers u and v (1 <= u, v <= N, u != v)$ — two endpoints of a single road."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The only line contains exactly one integer — the numberof optimal paths of length <span class=\"tex2jax_process\">$2$</span>.</p></li></ul><h2>Explanation for the first example</h2><ul class=\"itemize\"><li><p>There are two optimal paths of length <span class=\"tex2jax_process\">$2$</span>: <span class=\"tex2jax_process\">$(2 \\rightarrow 1 \\rightarrow 3)$</span>and <span class=\"tex2jax_process\">$(3 \\rightarrow 1\\rightarrow 2)$</span>.</p></li><li><p>The path <span class=\"tex2jax_process\">$(1 \\rightarrow 2\\rightarrow 1)$</span> is a valid path of length<span class=\"tex2jax_process\">$2$</span> from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$1$</span> but it is not optimal sincethere is a path of length <span class=\"tex2jax_process\">$0$</span> from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$1$</span>.</p></li></ul>",
+    "text": "The only line contains exactly one integer — the number of optimal paths of length 2. Explanation for the first example There are two optimal paths of length 2: (2 \\rightarrow 1 \\rightarrow 3) and $(3 \\rightarrow 1 \\rightarrow 2)$. The path $(1 \\rightarrow 2 \\rightarrow 1)$ is a valid path of length 2 from 1 to 1 but it is not optimal since there is a path of length 0 from 1 to 1."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 2\n1 3",
+      "output": "2"
+    },
+    {
+      "input": "5\n2 1\n1 5\n3 1\n4 3",
+      "output": "8"
+    },
+    {
+      "input": "10\n1 2\n2 3\n2 4\n1 5\n3 6\n2 7\n7 8\n5 9\n5 10",
+      "output": "24"
+    },
+    {
+      "input": "8\n1 2\n2 3\n3 4\n4 5\n5 6\n6 1\n2 1",
+      "output": "12"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "source": "The 2018 ICPC Vietnam National Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.14",
+    "shortest": "727",
+    "fullSolves": "120",
+    "ratio": "43%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "282"
+    ]
+  }
+}

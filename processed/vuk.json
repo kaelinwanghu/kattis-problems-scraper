@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/vuk",
+  "ProblemTitle": "Vuk",
+  "ProblemSlug": "vuk",
+  "ProblemDescription": "Vjekoslav the Wolf is running away from a bunch of blood hungry hunters. The hunters are smart and hide behind trees. Vjekoslav knows this, but doesn’t know which trees. He would like to run to his comfortable, civilized cottage (as opposed to the hunters quite uncivilized den, yes I am rooting for the Wolf here) staying as far away as possible from any trees. The forest can be represented as an N by M grid. Let us mark empty meadow patches with ‘.’, patches with a tree in the middle with ‘+’, Vjekoslav’s current position with ‘V’ and the position of his cottage with ‘J’. Vjekoslav can run from his current patch to any other patch north, east, south or west from him, even if it contains a tree. If Vjekoslav is standing in R-th row and C-th column on the grid and there is a tree in the A-th row and B-th column then the distance between Vjekoslav and that tree is\\[ \\lvert R-A \\rvert + \\lvert C-B \\rvert \\] Help Vjekoslav find the best route to his cottage. The best route is any route that maximizes the minimal distance between Vjekoslav and all trees at any given moment. Note that Vjekoslav’s cottage doesn’t occupy the entire patch so that patch must also be included in the route. Input The first line of input contains integers N and M ($1 <= N, M <= 500$), the grid dimensions. The next N lines contain M characters, each being one of ‘.’, ‘+’, ‘V’, and ‘J’. The input will contain exactly one each of the characters ‘V’ and ‘J’, and at least one character ‘+’. Output Output a single integer, the minimal distance from a tree in the optimal route.",
+  "ProblemDescriptionHtml": "<p>Vjekoslav the Wolf is running away from a bunch of bloodhungry hunters. The hunters are smart and hide behind trees.Vjekoslav knows this, but doesn’t know which trees. He wouldlike to run to his comfortable, civilized cottage (as opposedto the hunters quite uncivilized den, yes I am rooting for theWolf here) staying as far away as possible from any trees.</p><p>The forest can be represented as an <span class=\"tex2jax_process\">$N$</span> by <span class=\"tex2jax_process\">$M$</span> grid. Let us mark empty meadowpatches with ‘<tt class=\"ttfamily\">.</tt>’, patches with a treein the middle with ‘<tt class=\"ttfamily\">+</tt>’, Vjekoslav’scurrent position with ‘<tt class=\"ttfamily\">V</tt>’ and theposition of his cottage with ‘<tt class=\"ttfamily\">J</tt>’.Vjekoslav can run from his current patch to any other patchnorth, east, south or west from him, even if it contains atree.</p><p>If Vjekoslav is standing in <span class=\"tex2jax_process\">$R$</span>-th row and <span class=\"tex2jax_process\">$C$</span>-th column on the grid and there isa tree in the <span class=\"tex2jax_process\">$A$</span>-th rowand <span class=\"tex2jax_process\">$B$</span>-th column then thedistance between Vjekoslav and that tree is</p><span class=\"tex2jax_process\">\\[ \\lvert R-A \\rvert + \\lvert C-B \\rvert\\]</span><p>Help Vjekoslav find the best route to his cottage. The bestroute is any route that maximizes the minimal distance betweenVjekoslav and all trees at any given moment.</p><p>Note that Vjekoslav’s cottage doesn’t occupy the entirepatch so that patch must also be included in the route.</p><h2>Input</h2><p>The first line of input contains integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N, M \\leq 500$</span>), the grid dimensions.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linescontain <span class=\"tex2jax_process\">$M$</span> characters,each being one of ‘<tt class=\"ttfamily\">.</tt>’, ‘<tt class=\"ttfamily\">+</tt>’, ‘<tt class=\"ttfamily\">V</tt>’, and‘<tt class=\"ttfamily\">J</tt>’.</p><p>The input will contain exactly one each of the characters‘<tt class=\"ttfamily\">V</tt>’ and ‘<tt class=\"ttfamily\">J</tt>’, and at least one character ‘<tt class=\"ttfamily\">+</tt>’.</p><h2>Output</h2><p>Output a single integer, the minimal distance from a tree inthe optimal route.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N, M \\leq 500$</span>), the grid dimensions.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linescontain <span class=\"tex2jax_process\">$M$</span> characters,each being one of ‘<tt class=\"ttfamily\">.</tt>’, ‘<tt class=\"ttfamily\">+</tt>’, ‘<tt class=\"ttfamily\">V</tt>’, and‘<tt class=\"ttfamily\">J</tt>’.</p><p>The input will contain exactly one each of the characters‘<tt class=\"ttfamily\">V</tt>’ and ‘<tt class=\"ttfamily\">J</tt>’, and at least one character ‘<tt class=\"ttfamily\">+</tt>’.</p>",
+    "text": "The first line of input contains integers N and M ($1 <= N, M <= 500), the grid dimensions. The next N$ lines contain M characters, each being one of ‘.’, ‘+’, ‘V’, and ‘J’. The input will contain exactly one each of the characters ‘V’ and ‘J’, and at least one character ‘+’."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the minimal distance from a tree inthe optimal route.</p>",
+    "text": "Output a single integer, the minimal distance from a tree in the optimal route."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n+...\n....\n....\nV..J",
+      "output": "3"
+    },
+    {
+      "input": "4 5\n.....\n.+++.\n.+.+.\nV+.J+",
+      "output": "0"
+    },
+    {
+      "input": "6 6\n.++...\nJ.+.+.\n.+.+..\n....+.\n+++.+.\n...+.V",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Filip Barl"
+    ],
+    "source": "Croatian Open Competition in Informatics 2009/2010, contest #2",
+    "fastest": "0.01",
+    "shortest": "888",
+    "fullSolves": "158",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

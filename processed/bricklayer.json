@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/bricklayer",
+  "ProblemTitle": "Bricklayer",
+  "ProblemSlug": "bricklayer",
+  "ProblemDescription": "Rubens is a young bricklayer, he has learned many new techniques with his father, who is also his boss. They own a small construction and renovation company together. Since his father is getting old and the job requires a lot of physical effort, he wants to learn all the techniques his father knows so that he can only command the works himself. Rubens’s father is a very experienced bricklayer, and thus has a very extensive knowledge in the subject, which results in the success of the company because customers are always satisfied with the service. This puts tremendous pressure on Rubens because he must always keep up with his father’s standards. Rubens is on the current job without his father, to prove he is already capable handling the work by himself. But an unexpected event happened: it rained on the construction site. His father taught him that water puddles should never be left on the construction blocks, even if it is necessary to break some of them so the water can flow out. As Rubens will have to rebuild the destroyed blocks, he wants to break as few blocks as possible. Also, if two blocks are in the same column, Rubens will only be able to destroy the bottom one after breaking the top one. The current state of the construction can be modeled as N columns of blocks, each with height h_ i. Given the current state of the job, help Rubens to calculate the least amount of blocks that must be destroyed for all the water to flow out. The water flows whenever there are no obstacles (blocks above water level) on the right or left, and it accumulates when there are obstacles on both sides. It should be considered that the rain was uniform in all columns of blocks, and that it rained until the state of the puddles did not change anymore. For instance, consider the first example. There are five columns of blocks with the following heights: 5, 2, 3, 4, 5. After raining the height of water puddles over the blocks will be: 0, 3, 2, 1, 0, and for all water to flow, just break the top three blocks of the first column. Input The first line of the input contains an integer N ($1 <= N <= 10^6$), which indicates the number of columns of blocks in the current state of the construction. The second line of the input contains N integers h_ i (1 <= h_ i <= 10^ q) representing the height of each column of blocks. Output Print a line containing only an integer, representing the minimum number of blocks that must be broken for all the water to flow out from the construction.",
+  "ProblemDescriptionHtml": "<p>Rubens is a young bricklayer, he has learned many newtechniques with his father, who is also his boss. They own asmall construction and renovation company together. Since hisfather is getting old and the job requires a lot of physicaleffort, he wants to learn all the techniques his father knowsso that he can only command the works himself.</p><p>Rubens’s father is a very experienced bricklayer, and thushas a very extensive knowledge in the subject, which results inthe success of the company because customers are alwayssatisfied with the service. This puts tremendous pressure onRubens because he must always keep up with his father’sstandards.</p><p>Rubens is on the current job without his father, to prove heis already capable handling the work by himself. But anunexpected event happened: it rained on the construction site.His father taught him that water puddles should never be lefton the construction blocks, even if it is necessary to breaksome of them so the water can flow out.</p><p>As Rubens will have to rebuild the destroyed blocks, hewants to break as few blocks as possible. Also, if two blocksare in the same column, Rubens will only be able to destroy thebottom one after breaking the top one.</p><p>The current state of the construction can be modeled as<span class=\"tex2jax_process\">$N$</span> columns of blocks,each with height <span class=\"tex2jax_process\">$h_ i$</span>.Given the current state of the job, help Rubens to calculatethe least amount of blocks that must be destroyed for all thewater to flow out.</p><p>The water flows whenever there are no obstacles (blocksabove water level) on the right or left, and it accumulateswhen there are obstacles on both sides. It should be consideredthat the rain was uniform in all columns of blocks, and that itrained until the state of the puddles did not change anymore.For instance, consider the first example. There are fivecolumns of blocks with the following heights: <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>. After raining the height of waterpuddles over the blocks will be: <span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$0$</span>, and for all water to flow, justbreak the top three blocks of the first column.</p><h2>Input</h2><p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^6$</span>), which indicates the number ofcolumns of blocks in the current state of the construction. Thesecond line of the input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$h_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq h_ i \\leq 10^ q$</span>) representingthe height of each column of blocks.</p><h2>Output</h2><p>Print a line containing only an integer, representing theminimum number of blocks that must be broken for all the waterto flow out from the construction.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 10^6$</span>), which indicates the number ofcolumns of blocks in the current state of the construction. Thesecond line of the input contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$h_ i$</span> (<span class=\"tex2jax_process\">$1 \\leq h_ i \\leq 10^ q$</span>) representingthe height of each column of blocks.</p>",
+    "text": "The first line of the input contains an integer N ($1 <= N <= 10^6$), which indicates the number of columns of blocks in the current state of the construction. The second line of the input contains N integers h_ i (1 <= h_ i <= 10^ q) representing the height of each column of blocks."
+  },
+  "OutputSection": {
+    "html": "<p>Print a line containing only an integer, representing theminimum number of blocks that must be broken for all the waterto flow out from the construction.</p>",
+    "text": "Print a line containing only an integer, representing the minimum number of blocks that must be broken for all the water to flow out from the construction."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n5 2 3 4 5",
+      "output": "3"
+    },
+    {
+      "input": "6\n2 5 10 9 8 7",
+      "output": "0"
+    },
+    {
+      "input": "10\n4 6 1 7 4 1 10 9 4 7",
+      "output": "20"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "source": "VTEX Code Cup",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.12",
+    "shortest": "672",
+    "fullSolves": "33",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "pt",
+        "name": "Português"
+      }
+    ],
+    "authors": [
+      "46"
+    ]
+  }
+}

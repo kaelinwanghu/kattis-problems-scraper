@@ -1,0 +1,88 @@
+{
+  "URL": "https://open.kattis.com/problems/astronomer",
+  "ProblemTitle": "Astronomer",
+  "ProblemSlug": "astronomer",
+  "ProblemDescription": "The astronomer has a passion for stargazing. In particular, he gets immense pleasure out of gazing at k stars simultaneously through his telescope. Building a telescope with radius r costs t* r kroner. A newly built telescope will point exactly at the origin (0,0). Moving it to point somewhere else also takes effort; shifting the telescope a distance of d units incurs a cost of s* d kroner. The astronomer can observe all stars at distance at most r from where the telescope points. How much does it cost to build and move a telescope that allows k stars to be observed at once? All coordinates and distances are given in the Euclidean plane. Example Here is an example with n=3 stars at positions (0,0), (2,0), and (3,1). The shaded area shows a telescope of radius 1 pointing at (1,0) covering two stars; this costs s + t kroner and is an optimal solution to sample input 3. The image also shows optimal solutions to sample inputs 1, 2, and 4. Input The first line consists of four integers: the number k of stars the astronomer wants to observe, the number n of stars in tonight’s sky, the shifting cost s, and the telescope building cost t. Then follow n lines, where the ith line contains the integer coordinates x_ i and y_ i of the ith star. Output A single real number: the minimum number of kroner that the astronomer needs to spend. Constraints and Scoring You can assume $1<= k<= n<= 700$. $x_ i, y_ i\\in \\{ -10^9,\\ldots , 10^9\\} for all i\\in \\{ 1,\\ldots ,n\\} $. $s,t\\in \\{ 0,\\ldots , 10^9\\} $. Your output is accepted if it is within a relative or absolute tolerance of \\epsilon = 10^{-6} of the correct answer. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 8 t<= s 2 9 n\\le 50 and s=0 3 18 s=0 4 13 n<= 50 5 14 n<= 350 6 15 $\\epsilon = 1/10$ 7 23 No further constraints",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/astronomer/file/statement/en/img-0001.JPG\" alt=\"/problems/astronomer/file/statement/en/img-0001.JPG\" class=\"illustration\"><div class=\"description\"></div></div><p>The astronomer has a passion for stargazing. In particular,he gets immense pleasure out of gazing at <span class=\"tex2jax_process\">$k$</span>&nbsp;stars simultaneously throughhis telescope. Building a telescope withradius&nbsp;<span class=\"tex2jax_process\">$r$</span> costs<span class=\"tex2jax_process\">$t\\cdot r$</span>&nbsp;kroner. Anewly built telescope will point exactly at the origin<span class=\"tex2jax_process\">$(0,0)$</span>. Moving it topoint somewhere else also takes effort; shifting the telescopea distance of <span class=\"tex2jax_process\">$d$</span>&nbsp;units incurs a cost of<span class=\"tex2jax_process\">$s\\cdot d$</span>&nbsp;kroner.The astronomer can observe all stars at distance at most<span class=\"tex2jax_process\">$r$</span> from where thetelescope points.</p><p>How much does it cost to build and move a telescope thatallows <span class=\"tex2jax_process\">$k$</span>&nbsp;stars tobe observed at once?</p><p>All coordinates and distances are given in the Euclideanplane.</p><h2>Example</h2><p>Here is an example with <span class=\"tex2jax_process\">$n=3$</span> stars at positions <span class=\"tex2jax_process\">$(0,0)$</span>, <span class=\"tex2jax_process\">$(2,0)$</span>, and <span class=\"tex2jax_process\">$(3,1)$</span>. The shaded area shows atelescope of radius&nbsp;<span class=\"tex2jax_process\">$1$</span> pointing at <span class=\"tex2jax_process\">$(1,0)$</span> covering two stars; this costs<span class=\"tex2jax_process\">$s + t$</span>&nbsp;kroner and isan optimal solution to sample input&nbsp;<span class=\"tex2jax_process\">$3$</span>. The image also shows optimalsolutions to sample inputs&nbsp;<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, and <span class=\"tex2jax_process\">$4$</span>.</p><p><img src=\"/problems/astronomer/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.3\\textwidth ]{img/samples.pdf}\" style=\"width:30.00%\"></p><h2>Input</h2><p>The first line consists of four integers: thenumber&nbsp;<span class=\"tex2jax_process\">$k$</span> of starsthe astronomer wants to observe, the number&nbsp;<span class=\"tex2jax_process\">$n$</span> of stars in tonight’s sky, theshifting cost&nbsp;<span class=\"tex2jax_process\">$s$</span>,and the telescope building cost&nbsp;<span class=\"tex2jax_process\">$t$</span>. Then follow <span class=\"tex2jax_process\">$n$</span> lines, where the <span class=\"tex2jax_process\">$i$</span>th line contains the integercoordinates <span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> of the <span class=\"tex2jax_process\">$i$</span>th star.</p><h2>Output</h2><p>A single real number: the minimum number of kroner that theastronomer needs to spend.</p><h2>Constraints and Scoring</h2><p>You can assume</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$1\\leq k\\leq n\\leq700$</span>.</p></li><li><p><span class=\"tex2jax_process\">$x_ i, y_ i\\in \\{-10^9,\\ldots , 10^9\\} $</span> for all <span class=\"tex2jax_process\">$i\\in \\{ 1,\\ldots ,n\\} $</span>.</p></li><li><p><span class=\"tex2jax_process\">$s,t\\in \\{ 0,\\ldots ,10^9\\} $</span>.</p></li><li><p>Your output is accepted if it is within a relative orabsolute tolerance of <span class=\"tex2jax_process\">$\\epsilon = 10^{-6}$</span> of thecorrect answer.</p></li></ol><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$8$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$t\\leq s$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$9$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\le 50$</span> and<span class=\"tex2jax_process\">$s=0$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$18$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$s=0$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$13$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 50$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$14$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 350$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$15$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$\\epsilon =1/10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$23$</span></p></td><td style=\"text-align:left\"><p><em>No further constraints</em></p></td></tr></tbody></table>",
+  "InputSection": {
+    "html": "<p>The first line consists of four integers: thenumber&nbsp;<span class=\"tex2jax_process\">$k$</span> of starsthe astronomer wants to observe, the number&nbsp;<span class=\"tex2jax_process\">$n$</span> of stars in tonight’s sky, theshifting cost&nbsp;<span class=\"tex2jax_process\">$s$</span>,and the telescope building cost&nbsp;<span class=\"tex2jax_process\">$t$</span>. Then follow <span class=\"tex2jax_process\">$n$</span> lines, where the <span class=\"tex2jax_process\">$i$</span>th line contains the integercoordinates <span class=\"tex2jax_process\">$x_ i$</span> and<span class=\"tex2jax_process\">$y_ i$</span> of the <span class=\"tex2jax_process\">$i$</span>th star.</p>",
+    "text": "The first line consists of four integers: the number k of stars the astronomer wants to observe, the number n of stars in tonight’s sky, the shifting cost s, and the telescope building cost t. Then follow n lines, where the ith line contains the integer coordinates x_ i and y_ i of the ith star."
+  },
+  "OutputSection": {
+    "html": "<p>A single real number: the minimum number of kroner that theastronomer needs to spend.</p><h2>Constraints and Scoring</h2><p>You can assume</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$1\\leq k\\leq n\\leq700$</span>.</p></li><li><p><span class=\"tex2jax_process\">$x_ i, y_ i\\in \\{-10^9,\\ldots , 10^9\\} $</span> for all <span class=\"tex2jax_process\">$i\\in \\{ 1,\\ldots ,n\\} $</span>.</p></li><li><p><span class=\"tex2jax_process\">$s,t\\in \\{ 0,\\ldots ,10^9\\} $</span>.</p></li><li><p>Your output is accepted if it is within a relative orabsolute tolerance of <span class=\"tex2jax_process\">$\\epsilon = 10^{-6}$</span> of thecorrect answer.</p></li></ol><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$8$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$t\\leq s$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$9$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\le 50$</span> and<span class=\"tex2jax_process\">$s=0$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$18$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$s=0$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$13$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 50$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$14$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 350$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$15$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$\\epsilon =1/10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$23$</span></p></td><td style=\"text-align:left\"><p><em>No further constraints</em></p></td></tr></tbody></table>",
+    "text": "A single real number: the minimum number of kroner that the astronomer needs to spend. Constraints and Scoring You can assume $1<= k<= n<= 700$. $x_ i, y_ i\\in \\{ -10^9,\\ldots , 10^9\\} for all i\\in \\{ 1,\\ldots ,n\\} $. $s,t\\in \\{ 0,\\ldots , 10^9\\} $. Your output is accepted if it is within a relative or absolute tolerance of \\epsilon = 10^{-6} of the correct answer. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 8 t<= s 2 9 n\\le 50 and s=0 3 18 s=0 4 13 n<= 50 5 14 n<= 350 6 15 $\\epsilon = 1/10$ 7 23 No further constraints"
+  },
+  "SampleIO": [
+    {
+      "input": "2 3 1000 500\n0 0\n2 0\n3 1",
+      "output": "1000.0"
+    },
+    {
+      "input": "2 3 500 3000\n0 0\n2 0\n3 1",
+      "output": "3387.277541898787"
+    },
+    {
+      "input": "2 3 250 750\n0 0\n2 0\n3 1",
+      "output": "1000.0"
+    },
+    {
+      "input": "2 3 0 500\n0 0\n2 0\n3 1",
+      "output": "353.5533905932738"
+    },
+    {
+      "input": "3 4 0 10\n0 0\n10 0\n5 10\n5 5",
+      "output": "50.0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.6 - 9.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "David Rasmussen Lolck",
+      "Elias Rasmussen Lolck",
+      "Thor Eriksen"
+    ],
+    "source": "BOI 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.72",
+    "shortest": "2266",
+    "fullSolves": "11",
+    "ratio": "7%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "de",
+        "name": "Deutsch"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "fi",
+        "name": "Suomalainen"
+      },
+      {
+        "code": "lt",
+        "name": "Lietuvių kalba"
+      },
+      {
+        "code": "lv",
+        "name": "Latviešu valoda"
+      },
+      {
+        "code": "pl",
+        "name": "Polszczyzna"
+      },
+      {
+        "code": "uk",
+        "name": "Українська"
+      }
+    ]
+  }
+}

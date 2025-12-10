@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/mountaincraft",
+  "ProblemTitle": "MountainCraft",
+  "ProblemSlug": "mountaincraft",
+  "ProblemDescription": "It’s a glorious day in the video game meta-world of MountainCraft! True to its name, MountainCraft boasts an expansive open world full of mountains to explore. Your avatar in the game wakes up on a remote island, and stares at the mountains on the horizon. The view of the horizon can be modeled as a Cartesian plane, with the x-axis (y = 0) separating land from sea. Each mountain peak is represented by a point (x, y), and the mountain’s sides have slope +1 and -1, forming a triangle with that peak at the top. Your avatar can only see the parts of the mountains which are in a viewport. The visible edges of the mountains, where they do not overlap other mountains, are rendered in bold. If mountains overlap, the overlapping parts are not rendered in bold. Edges do not have to intersect for mountains to overlap. Figure 1: The first sample input after all mountains appear. Unfortunately, due to graphical glitches, mountains can appear and disappear. After each change, you want to know the total length of all the bold lines currently visible in the viewport. Input The first line of input contains two integers q ($1 <= q <= 2 * 10^{5}) and w (1 <= w <= 10^9), where q$ is the number of queries and w is the width of the viewport. The viewport stretches from 0 to w. Each of the next q lines contains two integers x ($0 <= x <= w) and y (0 < y <= 10^{9}$), the peak of some mountain. If (x, y) is the peak of a mountain that is visible, that mountain will disappear. Otherwise, that mountain will become visible. Output Output q lines. For each query in order, output a single line with a single number, which is the total length of the bold lines rendered. Your answer will be accepted if the absolute or relative error is within 10^{-6} of the judge’s answer. Sample Explanation In the first sample, the first two mountains intersect at the point (4.5, 0.5) The parts of the mountains below that point are not rendered in bold. In the second sample, the left mountain appears, then disappears, then appears again. The right mountain appears and then disappears.",
+  "ProblemDescriptionHtml": "<p>It’s a glorious day in the video game meta-world ofMountainCraft! True to its name, MountainCraft boasts anexpansive open world full of mountains to explore. Your avatarin the game wakes up on a remote island, and stares at themountains on the horizon.</p><p>The view of the horizon can be modeled as a Cartesian plane,with the <span class=\"tex2jax_process\">$x$</span>-axis(<span class=\"tex2jax_process\">$y = 0$</span>) separating landfrom sea. Each mountain peak is represented by a point<span class=\"tex2jax_process\">$(x, y)$</span>, and themountain’s sides have slope <span class=\"tex2jax_process\">$+1$</span> and <span class=\"tex2jax_process\">$-1$</span>, forming a triangle with thatpeak at the top.</p><p>Your avatar can only see the parts of the mountains whichare in a viewport. The visible edges of the mountains, wherethey do not overlap other mountains, are rendered in bold. Ifmountains overlap, the overlapping parts are not rendered inbold. Edges do not have to intersect for mountains tooverlap.</p><div id=\"mountaincraft:sample1\" class=\"figure\"><center><img src=\"/problems/mountaincraft/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.95\\textwidth ]{01}\" style=\"width:95.00%\"><div class=\"caption\"><b>Figure 1</b>: The first sample input after allmountains appear.</div></center></div><p>Unfortunately, due to graphical glitches, mountains canappear and disappear. After each change, you want to know thetotal length of all the bold lines currently visible in theviewport.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^{5}$</span>) and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq w \\leq 10^9$</span>), where <span class=\"tex2jax_process\">$q$</span> is the number of queries and<span class=\"tex2jax_process\">$w$</span> is the width of theviewport. The viewport stretches from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$w$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$q$</span>lines contains two integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\leq x \\leq w$</span>) and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0&lt; y \\leq 10^{9}$</span>), the peak of some mountain. If<span class=\"tex2jax_process\">$(x, y)$</span> is the peak of amountain that is visible, that mountain will disappear.Otherwise, that mountain will become visible.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$q$</span> lines. Foreach query in order, output a single line with a single number,which is the total length of the bold lines rendered. Youranswer will be accepted if the absolute or relative error iswithin <span class=\"tex2jax_process\">$10^{-6}$</span> of thejudge’s answer.</p><h2>Sample Explanation</h2><p>In the first sample, the first two mountains intersect atthe point <span class=\"tex2jax_process\">$(4.5, 0.5)$</span> Theparts of the mountains below that point are not rendered inbold.</p><p>In the second sample, the left mountain appears, thendisappears, then appears again. The right mountain appears andthen disappears.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq q \\leq 2 \\cdot 10^{5}$</span>) and <span class=\"tex2jax_process\">$w$</span> (<span class=\"tex2jax_process\">$1\\leq w \\leq 10^9$</span>), where <span class=\"tex2jax_process\">$q$</span> is the number of queries and<span class=\"tex2jax_process\">$w$</span> is the width of theviewport. The viewport stretches from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$w$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$q$</span>lines contains two integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\leq x \\leq w$</span>) and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0&lt; y \\leq 10^{9}$</span>), the peak of some mountain. If<span class=\"tex2jax_process\">$(x, y)$</span> is the peak of amountain that is visible, that mountain will disappear.Otherwise, that mountain will become visible.</p>",
+    "text": "The first line of input contains two integers q ($1 <= q <= 2 * 10^{5}) and w (1 <= w <= 10^9), where q$ is the number of queries and w is the width of the viewport. The viewport stretches from 0 to w. Each of the next q lines contains two integers x ($0 <= x <= w) and y (0 < y <= 10^{9}$), the peak of some mountain. If (x, y) is the peak of a mountain that is visible, that mountain will disappear. Otherwise, that mountain will become visible."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$q$</span> lines. Foreach query in order, output a single line with a single number,which is the total length of the bold lines rendered. Youranswer will be accepted if the absolute or relative error iswithin <span class=\"tex2jax_process\">$10^{-6}$</span> of thejudge’s answer.</p><h2>Sample Explanation</h2><p>In the first sample, the first two mountains intersect atthe point <span class=\"tex2jax_process\">$(4.5, 0.5)$</span> Theparts of the mountains below that point are not rendered inbold.</p><p>In the second sample, the left mountain appears, thendisappears, then appears again. The right mountain appears andthen disappears.</p>",
+    "text": "Output q lines. For each query in order, output a single line with a single number, which is the total length of the bold lines rendered. Your answer will be accepted if the absolute or relative error is within 10^{-6} of the judge’s answer. Sample Explanation In the first sample, the first two mountains intersect at the point (4.5, 0.5) The parts of the mountains below that point are not rendered in bold. In the second sample, the left mountain appears, then disappears, then appears again. The right mountain appears and then disappears."
+  },
+  "SampleIO": [
+    {
+      "input": "3 10\n3 2\n7 3\n9 6",
+      "output": "5.656854\n12.727922\n12.727922"
+    },
+    {
+      "input": "5 100\n31 41\n59 26\n31 41\n59 26\n31 41",
+      "output": "101.823376\n120.208153\n73.539105\n0.000000\n101.823376"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "8 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2024 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.33",
+    "shortest": "1258",
+    "fullSolves": "95",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

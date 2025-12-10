@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/binaryvoting",
+  "ProblemTitle": "Binary Voting",
+  "ProblemSlug": "binaryvoting",
+  "ProblemDescription": "Binary Town is holding its biennial elections. All k positions on its council are open, and as usual Notnomde and Yraglac are the only ones running for each position. Having long since abandoned quaint majority voting, Binary Town uses binary voting instead. In binary voting, all v voters can cast any number of ballots, or not vote at all. The k^\\mathrm {th} least significant bits of the total number of ballots are then used to determine which candidate wins each position. That is, Notnomde wins position j if the j^\\mathrm {th} least significant bit of the total number of ballots is 0, otherwise Yraglac wins. You know your neighbours well, and know exactly how many ballots b_ i each one will cast if they choose to vote. For some reason, not everyone is happy with the electoral system so not everyone votes. Thankfully, you also know the probability p_ i of each citizen voting. Since you like Yraglac more than Notnomde, you want to cast the number of ballots which maximizes the expected number of positions held by Yraglac. Suppose there are $k = 2 positions and v = 2 voters, and you know with 50\\% $ probability that the voter other than yourself will cast one ballot. If you cast one ballot, the total number of ballots could be 01_2 or 10_2 with equal probability, so the expected number of positions for Yraglac is 1. If you cast two ballots, the total number of ballots could be 10_2 or 11_2 with equal probability, making Yraglac’s expected number of positions 1.5. In this case, you then decide to cast two ballots since that maximizes Yraglac’s expected number of positions. Input The first line contains two space-separated integers 1 <= k <= 16, the number of positions, and $2 <= v <= 100$, the number of voters (including yourself). It is followed by v - 1 lines, each containing two space-separated numbers: a decimal 0 <= p_ i <= 1, the probability of voter i casting ballots, and an integer 0 <= b_ i <= 2^ k - 1, the number of ballots voter i would cast should they vote. Output Output on a single line the number of ballots 0 <= b_ v <= 2^ k - 1 you should cast to maximize the expected number of positions held by Yraglac. The answer is guaranteed to be unique.",
+  "ProblemDescriptionHtml": "<p>Binary Town is holding its biennial elections. All<span class=\"tex2jax_process\">$k$</span> positions on itscouncil are open, and as usual Notnomde and Yraglac are theonly ones running for each position.</p><p>Having long since abandoned quaint majority voting, BinaryTown uses binary voting instead. In binary voting, all<span class=\"tex2jax_process\">$v$</span> voters can cast anynumber of ballots, or not vote at all. The <span class=\"tex2jax_process\">$k^\\mathrm {th}$</span> least significantbits of the total number of ballots are then used to determinewhich candidate wins each position. That is, Notnomde winsposition <span class=\"tex2jax_process\">$j$</span> if the<span class=\"tex2jax_process\">$j^\\mathrm {th}$</span> leastsignificant bit of the total number of ballots is <span class=\"tex2jax_process\">$0$</span>, otherwise Yraglac wins.</p><p>You know your neighbours well, and know exactly how manyballots <span class=\"tex2jax_process\">$b_ i$</span> each onewill cast if they choose to vote. For some reason, not everyoneis happy with the electoral system so not everyone votes.Thankfully, you also know the probability <span class=\"tex2jax_process\">$p_ i$</span> of each citizen voting.</p><p>Since you like Yraglac more than Notnomde, you want to castthe number of ballots which maximizes the expected number ofpositions held by Yraglac.</p><p>Suppose there are <span class=\"tex2jax_process\">$k =2$</span> positions and <span class=\"tex2jax_process\">$v =2$</span> voters, and you know with <span class=\"tex2jax_process\">$50\\% $</span> probability that the voterother than yourself will cast one ballot. If you cast oneballot, the total number of ballots could be <span class=\"tex2jax_process\">$01_2$</span> or <span class=\"tex2jax_process\">$10_2$</span> with equal probability, so theexpected number of positions for Yraglac is <span class=\"tex2jax_process\">$1$</span>. If you cast two ballots, thetotal number of ballots could be <span class=\"tex2jax_process\">$10_2$</span> or <span class=\"tex2jax_process\">$11_2$</span> with equal probability, makingYraglac’s expected number of positions <span class=\"tex2jax_process\">$1.5$</span>. In this case, you then decideto cast two ballots since that maximizes Yraglac’s expectednumber of positions.</p><h2>Input</h2><p>The first line contains two space-separated integers<span class=\"tex2jax_process\">$1 \\leq k \\leq 16$</span>, thenumber of positions, and <span class=\"tex2jax_process\">$2 \\leqv \\leq 100$</span>, the number of voters (including yourself).It is followed by <span class=\"tex2jax_process\">$v - 1$</span>lines, each containing two space-separated numbers: a decimal<span class=\"tex2jax_process\">$0 \\leq p_ i \\leq 1$</span>, theprobability of voter <span class=\"tex2jax_process\">$i$</span>casting ballots, and an integer <span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 2^ k - 1$</span>, thenumber of ballots voter <span class=\"tex2jax_process\">$i$</span> would cast should they vote.</p><h2>Output</h2><p>Output on a single line the number of ballots <span class=\"tex2jax_process\">$0 \\leq b_ v \\leq 2^ k - 1$</span> you shouldcast to maximize the expected number of positions held byYraglac. The answer is guaranteed to be unique.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two space-separated integers<span class=\"tex2jax_process\">$1 \\leq k \\leq 16$</span>, thenumber of positions, and <span class=\"tex2jax_process\">$2 \\leqv \\leq 100$</span>, the number of voters (including yourself).It is followed by <span class=\"tex2jax_process\">$v - 1$</span>lines, each containing two space-separated numbers: a decimal<span class=\"tex2jax_process\">$0 \\leq p_ i \\leq 1$</span>, theprobability of voter <span class=\"tex2jax_process\">$i$</span>casting ballots, and an integer <span class=\"tex2jax_process\">$0 \\leq b_ i \\leq 2^ k - 1$</span>, thenumber of ballots voter <span class=\"tex2jax_process\">$i$</span> would cast should they vote.</p>",
+    "text": "The first line contains two space-separated integers 1 <= k <= 16, the number of positions, and $2 <= v <= 100$, the number of voters (including yourself). It is followed by v - 1 lines, each containing two space-separated numbers: a decimal 0 <= p_ i <= 1, the probability of voter i casting ballots, and an integer 0 <= b_ i <= 2^ k - 1, the number of ballots voter i would cast should they vote."
+  },
+  "OutputSection": {
+    "html": "<p>Output on a single line the number of ballots <span class=\"tex2jax_process\">$0 \\leq b_ v \\leq 2^ k - 1$</span> you shouldcast to maximize the expected number of positions held byYraglac. The answer is guaranteed to be unique.</p>",
+    "text": "Output on a single line the number of ballots 0 <= b_ v <= 2^ k - 1 you should cast to maximize the expected number of positions held by Yraglac. The answer is guaranteed to be unique."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\n0.5 1",
+      "output": "2"
+    },
+    {
+      "input": "4 3\n1 11\n0.4 1",
+      "output": "3"
+    },
+    {
+      "input": "8 10\n0.2774 31\n0.1377 156\n0.2958 162\n0.8703 149\n0.5157 16\n0.8503 145\n0.5338 44\n0.6871 9\n0.5280 161",
+      "output": "124"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Dante Bencivenga"
+    ],
+    "source": "Calgary Collegiate Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "345",
+    "fullSolves": "54",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

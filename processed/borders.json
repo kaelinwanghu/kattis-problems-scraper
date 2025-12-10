@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/borders",
+  "ProblemTitle": "Borders",
+  "ProblemSlug": "borders",
+  "ProblemDescription": "Consider a black and white image, where every pixel has a value of either 0 or 1. Define a region of the image as a collection of pixels that all have the same value, and are interconnected. Specifically, for any two pixels in a region, there is a path between them only going up, down, left or right, and only going through other pixels with the same value. You wish to see a border completely around every region in the image. You can choose certain regions to draw a border around; when you do, you draw a border around the entire region, including any internal “holes” (regions entirely contained within the region). If two regions are adjacent, then you can supply the border between then by drawing the border around one, or the other, or both. What is the minimum number of regions you need to draw a border around in order to ensure that every region has a border? Consider these examples: In the first case, the minimum is three. Because they’re on the edges, there is no choice but to draw a border around all three. In the second case, the minimum is one. Drawing a border around the 0 region puts a border around the 1 region. In the third case, the answer is eight. Drawing a border around all of the regions on the edges puts a border around the center region. Input The first line of input contains two integers n and m ($1 \\le n,m \\le 100), where n$ is the number of rows in the image, and m is the number of columns. Each of the next n lines contains a single string of length m, consisting only of the characters ‘0’ and ‘1’. This is the image. Output Output a single integer, which is the minimum number of regions you must draw a border around to ensure that every region has a border.",
+  "ProblemDescriptionHtml": "<p>Consider a black and white image, where every pixel has avalue of either 0 or 1. Define a region of the image as acollection of pixels that all have the same value, and areinterconnected. Specifically, for any two pixels in a region,there is a path between them only going up, down, left orright, and only going through other pixels with the samevalue.</p><p>You wish to see a border completely around every region inthe image. You can choose certain regions to draw a borderaround; when you do, you draw a border around the entireregion, including any internal “holes” (regions entirelycontained within the region). If two regions are adjacent, thenyou can supply the border between then by drawing the borderaround one, or the other, or both. What is the minimum numberof regions you need to draw a border around in order to ensurethat every region has a border?</p><p>Consider these examples:</p><div class=\"figure\"><center><img src=\"/problems/borders/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{borders.png}\" style=\"width:100.00%\"></center></div><ul class=\"itemize\"><li><p>In the first case, the minimum is three. Because they’reon the edges, there is no choice but to draw a borderaround all three.</p></li><li><p>In the second case, the minimum is one. Drawing a borderaround the 0 region puts a border around the 1 region.</p></li><li><p>In the third case, the answer is eight. Drawing a borderaround all of the regions on the edges puts a border aroundthe center region.</p></li></ul><p><br></p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n,m \\le 100$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows in theimage, and <span class=\"tex2jax_process\">$m$</span> is thenumber of columns.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single string of length <span class=\"tex2jax_process\">$m$</span>, consisting only of the characters‘<tt class=\"tt\">0</tt>’ and ‘<tt class=\"tt\">1</tt>’. This isthe image.</p><h2>Output</h2><p>Output a single integer, which is the minimum number ofregions you must draw a border around to ensure that everyregion has a border.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n,m \\le 100$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of rows in theimage, and <span class=\"tex2jax_process\">$m$</span> is thenumber of columns.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains a single string of length <span class=\"tex2jax_process\">$m$</span>, consisting only of the characters‘<tt class=\"tt\">0</tt>’ and ‘<tt class=\"tt\">1</tt>’. This isthe image.</p>",
+    "text": "The first line of input contains two integers n and m ($1 \\le n,m \\le 100), where n$ is the number of rows in the image, and m is the number of columns. Each of the next n lines contains a single string of length m, consisting only of the characters ‘0’ and ‘1’. This is the image."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum number ofregions you must draw a border around to ensure that everyregion has a border.</p>",
+    "text": "Output a single integer, which is the minimum number of regions you must draw a border around to ensure that every region has a border."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n000\n111\n000",
+      "output": "3"
+    },
+    {
+      "input": "3 3\n000\n010\n000",
+      "output": "1"
+    },
+    {
+      "input": "3 3\n010\n101\n010",
+      "output": "8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "David Van Brackle"
+    ],
+    "source": "2021 ICPC North America Division Championships",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1496",
+    "fullSolves": "164",
+    "ratio": "68%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

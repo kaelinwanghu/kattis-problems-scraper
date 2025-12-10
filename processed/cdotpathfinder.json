@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cdotpathfinder",
+  "ProblemTitle": "CDOT Pathfinder",
+  "ProblemSlug": "cdotpathfinder",
+  "ProblemDescription": "The Colorado Department of Transportation wants to create a program to find the fastest route to a destination, using roadways. They’ve hired you to create a program that decides the quickest path to take. CDOT already has a program that can get a list of routes in-between each city, the distance of each route, as well as calculate each route’s average travel speed. Using this cartographic data from each possible route, your program must find the route at each leg that minimizes the trip time. Structure of the input file. Input The first line of input will be the total number of legs required to reach the destination. There will always be at least one, but no more than 25 legs. The lines that follow are grouped into pairs. Each pair corresponds to a city. The first line of the pair contains one number: the number of possible routes from the current city to the next one. The second line in the pair contains two numbers for every route. The first number for a route is the average speed given in miles per hour, and the second number is the distance of the route, given in miles. There will always be at least one route from one city to the next, but no more than 25. All numbers given are guaranteed to be positive integers. Speed will never exceed 100mph, and distance will never exceed 500 miles. No two routes on the same leg will ever take the same amount of time. Note the Sample Input 1 below matches the figure provided. Output Your program’s output should be a list of numbers representing which route should be taken at each leg to get the fastest possible trip (according to duration). Output your list as one number per line, with the top number representing the route to take at the first leg, the next number representing the route to take at the second leg, and so on. Routes should be indexed from one onwards, with one being the leftmost pair of values in the input of possible routes.",
+  "ProblemDescriptionHtml": "<p>The Colorado Department of Transportation wants to create aprogram to find the fastest route to a destination, usingroadways. They’ve hired you to create a program that decidesthe quickest path to take. CDOT already has a program that canget a list of routes in-between each city, the distance of eachroute, as well as calculate each route’s average travel speed.Using this cartographic data from each possible route, yourprogram must find the route at each leg that minimizes the triptime.</p><div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/cdotpathfinder/file/statement/en/img-0001.png\" alt=\"/problems/cdotpathfinder/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Structure of the input file.</div></div><h2>Input</h2><p>The first line of input will be the total number of legsrequired to reach the destination. There will always be atleast one, but no more than <span class=\"tex2jax_process\">$25$</span> legs. The lines that follow aregrouped into pairs. Each pair corresponds to a city. The firstline of the pair contains one number: the number of possibleroutes from the current city to the next one. The second linein the pair contains two numbers for every route. The firstnumber for a route is the average speed given in miles perhour, and the second number is the distance of the route, givenin miles. There will always be at least one route from one cityto the next, but no more than <span class=\"tex2jax_process\">$25$</span>. All numbers given are guaranteedto be positive integers. Speed will never exceed <span class=\"tex2jax_process\">$100$</span>mph, and distance will neverexceed <span class=\"tex2jax_process\">$500$</span> miles. No tworoutes on the same leg will ever take the same amount oftime.<br></p><p>Note the Sample Input <span class=\"tex2jax_process\">$1$</span> below matches the figureprovided.</p><h2>Output</h2><p>Your program’s output should be a list of numbersrepresenting which route should be taken at each leg to get thefastest possible trip (according to duration). Output your listas one number per line, with the top number representing theroute to take at the first leg, the next number representingthe route to take at the second leg, and so on. Routes shouldbe indexed from one onwards, with one being the leftmost pairof values in the input of possible routes.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input will be the total number of legsrequired to reach the destination. There will always be atleast one, but no more than <span class=\"tex2jax_process\">$25$</span> legs. The lines that follow aregrouped into pairs. Each pair corresponds to a city. The firstline of the pair contains one number: the number of possibleroutes from the current city to the next one. The second linein the pair contains two numbers for every route. The firstnumber for a route is the average speed given in miles perhour, and the second number is the distance of the route, givenin miles. There will always be at least one route from one cityto the next, but no more than <span class=\"tex2jax_process\">$25$</span>. All numbers given are guaranteedto be positive integers. Speed will never exceed <span class=\"tex2jax_process\">$100$</span>mph, and distance will neverexceed <span class=\"tex2jax_process\">$500$</span> miles. No tworoutes on the same leg will ever take the same amount oftime.<br></p><p>Note the Sample Input <span class=\"tex2jax_process\">$1$</span> below matches the figureprovided.</p>",
+    "text": "The first line of input will be the total number of legs required to reach the destination. There will always be at least one, but no more than 25 legs. The lines that follow are grouped into pairs. Each pair corresponds to a city. The first line of the pair contains one number: the number of possible routes from the current city to the next one. The second line in the pair contains two numbers for every route. The first number for a route is the average speed given in miles per hour, and the second number is the distance of the route, given in miles. There will always be at least one route from one city to the next, but no more than 25. All numbers given are guaranteed to be positive integers. Speed will never exceed 100mph, and distance will never exceed 500 miles. No two routes on the same leg will ever take the same amount of time. Note the Sample Input 1 below matches the figure provided."
+  },
+  "OutputSection": {
+    "html": "<p>Your program’s output should be a list of numbersrepresenting which route should be taken at each leg to get thefastest possible trip (according to duration). Output your listas one number per line, with the top number representing theroute to take at the first leg, the next number representingthe route to take at the second leg, and so on. Routes shouldbe indexed from one onwards, with one being the leftmost pairof values in the input of possible routes.</p>",
+    "text": "Your program’s output should be a list of numbers representing which route should be taken at each leg to get the fastest possible trip (according to duration). Output your list as one number per line, with the top number representing the route to take at the first leg, the next number representing the route to take at the second leg, and so on. Routes should be indexed from one onwards, with one being the leftmost pair of values in the input of possible routes."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n2\n20 15 30 25\n3\n60 40 50 50 26 30\n4\n25 14 35 10 30 8 60 35\n1\n35 10",
+      "output": "1\n1\n3\n1"
+    },
+    {
+      "input": "3\n3\n70 150 55 110 30 84\n6\n30 20 60 35 20 80 50 41 30 15 85 90\n2\n55 47 47 55",
+      "output": "2\n5\n1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jonathon Robel"
+    ],
+    "source": "CS@Mines High School Programming Competition 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "74",
+    "fullSolves": "40",
+    "ratio": "89%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

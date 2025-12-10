@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/spectrum",
+  "ProblemTitle": "X-ray spectrum",
+  "ProblemSlug": "spectrum",
+  "ProblemDescription": "When simulating x-ray imaging different energy photons interact differently and therefore needs to be simulated separetly. Often one has an x-ray spectrum with thousands of bins, so that it is impractical to do a simulation for each bin. We want to do simulations only for a few energies, but want to choose these energies in an optimal way. Energies for the simulation should be chosen to minimize the sum over all photons of the square of the distance between the energy of that photon and its closest simulation energy. Input The input will start with two integers 1<= n<= 200 and 1<= m <= n denoting the number of energies in the input spectrum and the number of simulation energies, respectively. This is followed by a line of n integers 0<= k_ i<= 10^6, where k_ i (1<= i <= n) is the number of photons with energy i in the x-ray spectrum. Simulation energies E_ j (1<= j <= m) should be selected so as to minimize\\[ \\sum _{i=1}^ n k_ i\\min _ j\\left((i-E_ j)^2\\right). \\] Output Output one number, the minimum value of the sum above, with a relative or absolute error less than 10^{-4}. Example In sample input 1 we are have n=3, m=2, k_1=3, k_2=1, and k_3=1. Optimal simulation energies will be E_1=1 and E_2=2.5, since this will remove the contribution from bin 1 and minimize the contribution from bins 2 and 3. The sum will be $k_1(1-E_1)^2+k_2(2-E_2)^2+k_3(3-E_2)^2=3* 0^2+1* 0.5^2+1* 0.5^2=0.5$.",
+  "ProblemDescriptionHtml": "<p>When simulating x-ray imaging different energy photonsinteract differently and therefore needs to be simulatedseparetly. Often one has an x-ray spectrum with thousands ofbins, so that it is impractical to do a simulation for eachbin. We want to do simulations only for a few energies, butwant to choose these energies in an optimal way. Energies forthe simulation should be chosen to minimize the sum over allphotons of the square of the distance between the energy ofthat photon and its closest simulation energy.</p><h2>Input</h2><p>The input will start with two integers <span class=\"tex2jax_process\">$1\\leq n\\leq 200$</span> and <span class=\"tex2jax_process\">$1\\leq m \\leq n$</span> denoting the numberof energies in the input spectrum and the number of simulationenergies, respectively. This is followed by a line of<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0\\leq k_ i\\leq 10^6$</span>, where<span class=\"tex2jax_process\">$k_ i$</span> (<span class=\"tex2jax_process\">$1\\leq i \\leq n$</span>) is the number ofphotons with energy <span class=\"tex2jax_process\">$i$</span> inthe x-ray spectrum. Simulation energies <span class=\"tex2jax_process\">$E_ j$</span> (<span class=\"tex2jax_process\">$1\\leq j \\leq m$</span>) should be selectedso as to minimize</p><span class=\"tex2jax_process\">\\[ \\sum_{i=1}^ n k_ i\\min _ j\\left((i-E_ j)^2\\right). \\]</span><h2>Output</h2><p>Output one number, the minimum value of the sum above, witha relative or absolute error less than <span class=\"tex2jax_process\">$10^{-4}$</span>.</p><h2>Example</h2><p>In sample input 1 we are have <span class=\"tex2jax_process\">$n=3$</span>, <span class=\"tex2jax_process\">$m=2$</span>, <span class=\"tex2jax_process\">$k_1=3$</span>, <span class=\"tex2jax_process\">$k_2=1$</span>, and <span class=\"tex2jax_process\">$k_3=1$</span>. Optimal simulation energieswill be <span class=\"tex2jax_process\">$E_1=1$</span> and<span class=\"tex2jax_process\">$E_2=2.5$</span>, since this willremove the contribution from bin 1 and minimize thecontribution from bins 2 and 3. The sum will be <span class=\"tex2jax_process\">$k_1(1-E_1)^2+k_2(2-E_2)^2+k_3(3-E_2)^2=3\\cdot0^2+1\\cdot 0.5^2+1\\cdot 0.5^2=0.5$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input will start with two integers <span class=\"tex2jax_process\">$1\\leq n\\leq 200$</span> and <span class=\"tex2jax_process\">$1\\leq m \\leq n$</span> denoting the numberof energies in the input spectrum and the number of simulationenergies, respectively. This is followed by a line of<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$0\\leq k_ i\\leq 10^6$</span>, where<span class=\"tex2jax_process\">$k_ i$</span> (<span class=\"tex2jax_process\">$1\\leq i \\leq n$</span>) is the number ofphotons with energy <span class=\"tex2jax_process\">$i$</span> inthe x-ray spectrum. Simulation energies <span class=\"tex2jax_process\">$E_ j$</span> (<span class=\"tex2jax_process\">$1\\leq j \\leq m$</span>) should be selectedso as to minimize</p><span class=\"tex2jax_process\">\\[ \\sum_{i=1}^ n k_ i\\min _ j\\left((i-E_ j)^2\\right). \\]</span>",
+    "text": "The input will start with two integers 1<= n<= 200 and 1<= m <= n denoting the number of energies in the input spectrum and the number of simulation energies, respectively. This is followed by a line of n integers 0<= k_ i<= 10^6, where k_ i (1<= i <= n) is the number of photons with energy i in the x-ray spectrum. Simulation energies E_ j (1<= j <= m) should be selected so as to minimize \\[ \\sum _{i=1}^ n k_ i\\min _ j\\left((i-E_ j)^2\\right). \\]"
+  },
+  "OutputSection": {
+    "html": "<p>Output one number, the minimum value of the sum above, witha relative or absolute error less than <span class=\"tex2jax_process\">$10^{-4}$</span>.</p><h2>Example</h2><p>In sample input 1 we are have <span class=\"tex2jax_process\">$n=3$</span>, <span class=\"tex2jax_process\">$m=2$</span>, <span class=\"tex2jax_process\">$k_1=3$</span>, <span class=\"tex2jax_process\">$k_2=1$</span>, and <span class=\"tex2jax_process\">$k_3=1$</span>. Optimal simulation energieswill be <span class=\"tex2jax_process\">$E_1=1$</span> and<span class=\"tex2jax_process\">$E_2=2.5$</span>, since this willremove the contribution from bin 1 and minimize thecontribution from bins 2 and 3. The sum will be <span class=\"tex2jax_process\">$k_1(1-E_1)^2+k_2(2-E_2)^2+k_3(3-E_2)^2=3\\cdot0^2+1\\cdot 0.5^2+1\\cdot 0.5^2=0.5$</span>.</p>",
+    "text": "Output one number, the minimum value of the sum above, with a relative or absolute error less than 10^{-4}. Example In sample input 1 we are have n=3, m=2, k_1=3, k_2=1, and k_3=1. Optimal simulation energies will be E_1=1 and E_2=2.5, since this will remove the contribution from bin 1 and minimize the contribution from bins 2 and 3. The sum will be $k_1(1-E_1)^2+k_2(2-E_2)^2+k_3(3-E_2)^2=3* 0^2+1* 0.5^2+1* 0.5^2=0.5$."
+  },
+  "SampleIO": [
+    {
+      "input": "3 2\n3 1 1",
+      "output": "0.5"
+    },
+    {
+      "input": "5 2\n8 0 5 13 2",
+      "output": "6.55"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ulf Lundström"
+    ],
+    "source": "KTH Training",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "531",
+    "fullSolves": "62",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

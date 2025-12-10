@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/baseball",
+  "ProblemTitle": "Baseball Packs",
+  "ProblemSlug": "baseball",
+  "ProblemDescription": "In Major League Baseball’s American League there are 10 positions a player can occupy as follows: First Base (1B), Second Base (2B), Shortstop (SS), Third Base (3B), Catcher (C), Pitcher (P), Left Field (LF), Center Field (CF), Right Field (RF) and Designated Hitter (DH). Suppose Baseball cards come in packages of 10 cards per pack and that each card lists a single player (their name) with the positions that player is qualified to play. For example a baseball card may list: Ruth: 1B, P, LF, CF, RF, X Indicating that Ruth is a baseball player who plays any of first base, pitcher, left field, center field or right field. The card doesn’t list DH however it is always assumed that a player can be played as a designated hitter as well even though it is never listed as a qualified position. The list of qualified positions is terminated with an X (X is not a position). Your task is to write a program that determines given a list of 10 baseball cards in a pack, whether a full baseball team can be fielded or not from those cards. I.e., can all of the 10 positions be filled with unique players who are qualified to play their assigned position. Aside from DH for which any player is able to play, a player may be assigned any single position listed on their baseball card. Input Input is a pack containing 10 baseball cards, one card per line. A Baseball card is formatted with \"Name: p1, p2, ..., px, X\" where each of the pi’s is a position for which the player is qualified to play and is always terminated with ’X’ Note: DH is never listed as a qualified position but is always assumed to be a position that a player is qualified to play, and Names are a single sequence of upper and lower case letters terminated by a colon ‘:’. Output The output is a single word either True or False. True if those 10 cards may be distributed such that a unique player occupies each of the 10 positions in baseball and is qualified to occupy that position and False otherwise. Note: Player names will be unique (containing only letters Aa-Zz) and a single player will not show up multiple times in the same pack of cards.",
+  "ProblemDescriptionHtml": "<p>In Major League Baseball’s American League there are<span class=\"tex2jax_process\">$10$</span> positions a playercan occupy as follows: First Base (1B), Second Base (2B),Shortstop (SS), Third Base (3B), Catcher (C), Pitcher (P), LeftField (LF), Center Field (CF), Right Field (RF) and DesignatedHitter (DH). Suppose Baseball cards come in packages of<span class=\"tex2jax_process\">$10$</span> cards per pack andthat each card lists a single player (their name) with thepositions that player is qualified to play. For example abaseball card may list:</p><ul class=\"itemize\"><li><p>Ruth: 1B, P, LF, CF, RF, X</p></li></ul><p>Indicating that Ruth is a baseball player who plays any offirst base, pitcher, left field, center field or right field.The card doesn’t list DH however it is always assumed that aplayer can be played as a designated hitter as well even thoughit is never listed as a qualified position. The list ofqualified positions is terminated with an X (X is not aposition).</p><p>Your task is to write a program that determines given a listof <span class=\"tex2jax_process\">$10$</span> baseball cards ina pack, whether a full baseball team can be fielded or not fromthose cards. I.e., can all of the <span class=\"tex2jax_process\">$10$</span> positions be filled with uniqueplayers who are qualified to play their assigned position.Aside from DH for which any player is able to play, a playermay be assigned any single position listed on their baseballcard.</p><h2>Input</h2><p>Input is a pack containing <span class=\"tex2jax_process\">$10$</span> baseball cards, one card perline. A Baseball card is formatted with \"Name: p1, p2, ..., px,X\" where each of the pi’s is a position for which the player isqualified to play and is always terminated with ’X’</p><p><em>Note:</em> DH is never listed as a qualified positionbut is always assumed to be a position that a player isqualified to play, and Names are a single sequence of upper andlower case letters terminated by a colon ‘:’.</p><h2>Output</h2><p>The output is a single word either True or False. True ifthose <span class=\"tex2jax_process\">$10$</span> cards may bedistributed such that a unique player occupies each of the<span class=\"tex2jax_process\">$10$</span> positions in baseballand is qualified to occupy that position and Falseotherwise.</p><p><em>Note:</em> Player names will be unique (containing onlyletters Aa-Zz) and a single player will not show up multipletimes in the same pack of cards.</p>",
+  "InputSection": {
+    "html": "<p>Input is a pack containing <span class=\"tex2jax_process\">$10$</span> baseball cards, one card perline. A Baseball card is formatted with \"Name: p1, p2, ..., px,X\" where each of the pi’s is a position for which the player isqualified to play and is always terminated with ’X’</p><p><em>Note:</em> DH is never listed as a qualified positionbut is always assumed to be a position that a player isqualified to play, and Names are a single sequence of upper andlower case letters terminated by a colon ‘:’.</p>",
+    "text": "Input is a pack containing 10 baseball cards, one card per line. A Baseball card is formatted with \"Name: p1, p2, ..., px, X\" where each of the pi’s is a position for which the player is qualified to play and is always terminated with ’X’ Note: DH is never listed as a qualified position but is always assumed to be a position that a player is qualified to play, and Names are a single sequence of upper and lower case letters terminated by a colon ‘:’."
+  },
+  "OutputSection": {
+    "html": "<p>The output is a single word either True or False. True ifthose <span class=\"tex2jax_process\">$10$</span> cards may bedistributed such that a unique player occupies each of the<span class=\"tex2jax_process\">$10$</span> positions in baseballand is qualified to occupy that position and Falseotherwise.</p><p><em>Note:</em> Player names will be unique (containing onlyletters Aa-Zz) and a single player will not show up multipletimes in the same pack of cards.</p>",
+    "text": "The output is a single word either True or False. True if those 10 cards may be distributed such that a unique player occupies each of the 10 positions in baseball and is qualified to occupy that position and False otherwise. Note: Player names will be unique (containing only letters Aa-Zz) and a single player will not show up multiple times in the same pack of cards."
+  },
+  "SampleIO": [
+    {
+      "input": "Ruth: 1B, P, LF, CF, RF, X\nMusial: 1B, LF, RF, X\nJenkins: P, X\nCobb: CF, X\nBerra: C, LF, X\nMantle: CF, 1B, X\nHornsby: 2B, SS, 3B, X\nWagner: SS, RF, 1B, X\nSchmidt: 1B, 3B, X\nBrett: 1B, 3B, X",
+      "output": "True"
+    },
+    {
+      "input": "Ruth: 1B, P, LF, CF, RF, X\nMusial: 1B, LF, RF, X\nPapi: 1B, X\nCobb: CF, X \nBerra: C, LF, X\nMantle: CF, 1B, X\nHornsby: 2B, SS, 3B, X\nWagner: SS, RF, 1B, X\nSchmidt: 1B, 3B, X\nBrett: 1B, 3B, X",
+      "output": "False"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andre Godbout"
+    ],
+    "source": "2017 Atlantic Canadian Preliminary Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "70",
+    "fullSolves": "31",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

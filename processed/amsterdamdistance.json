@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/amsterdamdistance",
+  "ProblemTitle": "Amsterdam Distance",
+  "ProblemSlug": "amsterdamdistance",
+  "ProblemDescription": "Your friend from Manhattan is visiting you in Amsterdam. Because she can only stay for a short while, she wants to see as many tourist attractions in Amsterdam in as little time as possible. To do that, she needs to be able to figure out how long it takes her to walk from one landmark to another. In her hometown, that is easy: to walk from point m = (m_ x, m_ y) to point n = (n_ x, n_ y) in Manhattan you need to walk a distance\\[ |n_ x - m_ x| + |n_ y - m_ y|, \\] since Manhattan looks like a rectangular grid of city blocks. However, Amsterdam is not well approximated by a rectangular grid. Therefore, you have taken it upon yourself to figure out the shortest distances between attractions in Amsterdam. With its canals, Amsterdam looks much more like a half-disc, with streets radiating at regular angles from the center, and with canals running the arc of the circle at equally spaced intervals. A street corner is given by the intersection of a circular canal and a street which radiates from the city center. Figure 1: The first sample input. Depending on how accurately you want to model the street plan of Amsterdam, you can split the city into more or fewer half rings, and into more or fewer segments. Also, to avoid conversion problems, you want your program to work with any unit, given as the radius of the half circle. Can you help your friend by writing a program which computes the distance between any two street corners in Amsterdam, for a particular approximation? Input The input consists of One line with two integers M,N and a real number R. $1 <= M <= 100$ is the number of segments (or ‘pie slices’) the model of the city is split into. $1 <= N <= 100$ is the number of half rings the model of the city is split into. $1 <= R <= 1000$ is the radius of the city, given with at most 15 digits after the decimal point. One line with four integers, a_ x, a_ y, b_ x, b_ y, with $0 <= a_ x, b_ x <= M, and 0 <= a_ y, b_ y <= N$, the coordinates of two corners in the model of Amsterdam. Output Output a single line containing a single real number, the least distance needed to travel from point a to point b following only the streets in the model. The result should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>Your friend from Manhattan is visiting you in Amsterdam.Because she can only stay for a short while, she wants to seeas many tourist attractions in Amsterdam in as little time aspossible. To do that, she needs to be able to figure out howlong it takes her to walk from one landmark to another. In herhometown, that is easy: to walk from point <span class=\"tex2jax_process\">$m = (m_ x, m_ y)$</span> to point<span class=\"tex2jax_process\">$n = (n_ x, n_ y)$</span> inManhattan you need to walk a distance</p><span class=\"tex2jax_process\">\\[ |n_ x - m_ x| + |n_ y - m_ y|, \\]</span><p>since Manhattan looks like a rectangular grid of cityblocks. However, Amsterdam is not well approximated by arectangular grid. Therefore, you have taken it upon yourself tofigure out the shortest distances between attractions inAmsterdam. With its canals, Amsterdam looks much more like ahalf-disc, with streets radiating at regular angles from thecenter, and with canals running the arc of the circle atequally spaced intervals. A street corner is given by theintersection of a circular canal and a street which radiatesfrom the city center.</p><div id=\"a0000000006\" class=\"figure\"><center><img src=\"/problems/amsterdamdistance/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{image.pdf}\" style=\"width:75.00%\"><div class=\"caption\"><b>Figure 1</b>: The first sample input.</div></center></div><p>Depending on how accurately you want to model the streetplan of Amsterdam, you can split the city into more or fewerhalf rings, and into more or fewer segments. Also, to avoidconversion problems, you want your program to work with anyunit, given as the radius of the half circle. Can you help yourfriend by writing a program which computes the distance betweenany two street corners in Amsterdam, for a particularapproximation?</p><h2>Input</h2><p>The input consists of</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$M,N$</span> and a real number<span class=\"tex2jax_process\">$R$</span>.</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq M \\leq100$</span> is the number of segments (or ‘pie slices’)the model of the city is split into.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq N \\leq100$</span> is the number of half rings the model ofthe city is split into.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq R \\leq1000$</span> is the radius of the city, given with atmost <span class=\"tex2jax_process\">$15$</span> digitsafter the decimal point.</p></li></ul></li><li><p>One line with four integers, <span class=\"tex2jax_process\">$a_ x, a_ y, b_ x, b_ y$</span>, with<span class=\"tex2jax_process\">$0 \\leq a_ x, b_ x \\leqM$</span>, and <span class=\"tex2jax_process\">$0 \\leq a_ y,b_ y \\leq N$</span>, the coordinates of two corners in themodel of Amsterdam.</p></li></ul><h2>Output</h2><p>Output a single line containing a single real number, theleast distance needed to travel from point <span class=\"tex2jax_process\">$a$</span> to point <span class=\"tex2jax_process\">$b$</span> following only the streets in themodel. The result should have an absolute or relative error ofat most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$M,N$</span> and a real number<span class=\"tex2jax_process\">$R$</span>.</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 \\leq M \\leq100$</span> is the number of segments (or ‘pie slices’)the model of the city is split into.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq N \\leq100$</span> is the number of half rings the model ofthe city is split into.</p></li><li><p><span class=\"tex2jax_process\">$1 \\leq R \\leq1000$</span> is the radius of the city, given with atmost <span class=\"tex2jax_process\">$15$</span> digitsafter the decimal point.</p></li></ul></li><li><p>One line with four integers, <span class=\"tex2jax_process\">$a_ x, a_ y, b_ x, b_ y$</span>, with<span class=\"tex2jax_process\">$0 \\leq a_ x, b_ x \\leqM$</span>, and <span class=\"tex2jax_process\">$0 \\leq a_ y,b_ y \\leq N$</span>, the coordinates of two corners in themodel of Amsterdam.</p></li></ul>",
+    "text": "The input consists of One line with two integers M,N and a real number R. $1 <= M <= 100$ is the number of segments (or ‘pie slices’) the model of the city is split into. $1 <= N <= 100$ is the number of half rings the model of the city is split into. $1 <= R <= 1000$ is the radius of the city, given with at most 15 digits after the decimal point. One line with four integers, a_ x, a_ y, b_ x, b_ y, with $0 <= a_ x, b_ x <= M, and 0 <= a_ y, b_ y <= N$, the coordinates of two corners in the model of Amsterdam."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing a single real number, theleast distance needed to travel from point <span class=\"tex2jax_process\">$a$</span> to point <span class=\"tex2jax_process\">$b$</span> following only the streets in themodel. The result should have an absolute or relative error ofat most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output a single line containing a single real number, the least distance needed to travel from point a to point b following only the streets in the model. The result should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "6 5 2.0\n1 3 4 2",
+      "output": "1.65663706143592"
+    },
+    {
+      "input": "9 7 3.0\n1 5 9 5",
+      "output": "4.28571428571429"
+    },
+    {
+      "input": "10 10 1.0\n2 0 6 0",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Mees de Vries"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "81",
+    "fullSolves": "1598",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "ja",
+        "name": "日本語"
+      }
+    ]
+  }
+}

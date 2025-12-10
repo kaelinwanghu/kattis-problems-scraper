@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/breakingbars",
+  "ProblemTitle": "Breaking Bars",
+  "ProblemSlug": "breakingbars",
+  "ProblemDescription": "Selma is visited by her two grandchildren Elsa and Asle who love chocolate. To be precise, they are especially fond of the brand Nut Cream Puffed Chocolate that comes in bars made up by 6 * 6 squares. The bars can be broken along the valleys between squares into smaller rectangular bars of integer dimensions. Due to the fragile nature of this type of chocolate, the bars often break into smaller rectangular bars even before you unpack them (but still only of integer dimensions). Thus Selma finds herself with a set of rectangular bars of various dimensions in her candy stash. She knows how important it is to be fair to children, so not only does she want to give Elsa and Asle the same amount of chocolate, but also identical collections of rectangular bars (where an a * b bar is considered identical to a $b * a$ bar). To do this, Selma can break her bars into smaller pieces. A break is the operation of taking an a* b bar and breaking it along a valley to produce two bars of dimensions c* b and (a-c)* b, for some integer c\\in [1,a-1], or two bars of dimensions $a* d and a* (b-d), for some integer d\\in [1,b-1]$. See Figure 1 for an example. Selma would like to give her two grandchildren identical collections of bars, each collection consisting of at least t squares of chocolate. What is the minimum number of breaks she needs to make to be able to do this? Figure 1: Explanation of Sample Input 1. First make a vertical break as shown on the 3 * 5 bar (orange), then make a horizontal break on the newly created 3 * 2 bar (blue). This way Elsa and Asle can each get one 1 * 2, one 2 * 2, and one 3 * 3 bar, in total 15 squares each. Input The first line of input contains two integers n and t ($1 \\le n \\le 50, 1 \\le t \\le 900), where n$ is the number of bars Selma has, and t is the least number of squares she wants each grandchild to receive. Then follows a line containing n bar descriptions. A bar description is on the format “axb” for two integers $1 \\le a, b \\le 6$. You may assume that the total amount of chocolate squares among the n bars is at least 2t. Output Output the minimum number of breaks needed to obtain two identical collections of bars, each having a total of at least t squares.",
+  "ProblemDescriptionHtml": "<p>Selma is visited by her two grandchildren Elsa and Asle wholove chocolate. To be precise, they are especially fond of thebrand Nut Cream Puffed Chocolate that comes in bars made up by<span class=\"tex2jax_process\">$6 \\times 6$</span> squares. Thebars can be broken along the valleys between squares intosmaller rectangular bars of integer dimensions. Due to thefragile nature of this type of chocolate, the bars often breakinto smaller rectangular bars even before you unpack them (butstill only of integer dimensions).</p><p>Thus Selma finds herself with a set of rectangular bars ofvarious dimensions in her candy stash. She knows how importantit is to be fair to children, so not only does she want to giveElsa and Asle the same amount of chocolate, but also identical<em>collections</em> of rectangular bars (where an <span class=\"tex2jax_process\">$a \\times b$</span> bar is consideredidentical to a <span class=\"tex2jax_process\">$b \\timesa$</span> bar). To do this, Selma can break her bars intosmaller pieces. A <em>break</em> is the operation of taking an<span class=\"tex2jax_process\">$a\\times b$</span> bar andbreaking it along a valley to produce two bars of dimensions<span class=\"tex2jax_process\">$c\\times b$</span> and<span class=\"tex2jax_process\">$(a-c)\\times b$</span>, for someinteger <span class=\"tex2jax_process\">$c\\in [1,a-1]$</span>, ortwo bars of dimensions <span class=\"tex2jax_process\">$a\\timesd$</span> and <span class=\"tex2jax_process\">$a\\times(b-d)$</span>, for some integer <span class=\"tex2jax_process\">$d\\in [1,b-1]$</span>. See Figure&nbsp;1 foran example.</p><p>Selma would like to give her two grandchildren identicalcollections of bars, each collection consisting of at least<span class=\"tex2jax_process\">$t$</span> squares of chocolate.What is the minimum number of breaks she needs to make to beable to do this?</p><div id=\"fig:chocolate division\" class=\"figure\"><center><img src=\"/problems/breakingbars/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{chocolate.png}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Explanation of Sample Input 1. Firstmake a vertical break as shown on the <span class=\"tex2jax_process\">$3 \\times 5$</span> bar (orange), thenmake a horizontal break on the newly created <span class=\"tex2jax_process\">$3 \\times 2$</span> bar (blue). Thisway Elsa and Asle can each get one <span class=\"tex2jax_process\">$1 \\times 2$</span>, one <span class=\"tex2jax_process\">$2 \\times 2$</span>, and one<span class=\"tex2jax_process\">$3 \\times 3$</span> bar, intotal <span class=\"tex2jax_process\">$15$</span> squareseach.</div></center></div><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 50$</span>, <span class=\"tex2jax_process\">$1 \\le t\\le 900$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of bars Selma has,and <span class=\"tex2jax_process\">$t$</span> is the leastnumber of squares she wants each grandchild to receive. Thenfollows a line containing <span class=\"tex2jax_process\">$n$</span> bar descriptions. A bardescription is on the format “<span class=\"tex2jax_process\">$a$</span><tt class=\"ttfamily\">x</tt><span class=\"tex2jax_process\">$b$</span>” fortwo integers <span class=\"tex2jax_process\">$1 \\le a, b \\le6$</span>.</p><p>You may assume that the total amount of chocolate squaresamong the <span class=\"tex2jax_process\">$n$</span> bars is atleast <span class=\"tex2jax_process\">$2t$</span>.</p><h2>Output</h2><p>Output the minimum number of breaks needed to obtain twoidentical collections of bars, each having a total of at least<span class=\"tex2jax_process\">$t$</span> squares.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 50$</span>, <span class=\"tex2jax_process\">$1 \\le t\\le 900$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of bars Selma has,and <span class=\"tex2jax_process\">$t$</span> is the leastnumber of squares she wants each grandchild to receive. Thenfollows a line containing <span class=\"tex2jax_process\">$n$</span> bar descriptions. A bardescription is on the format “<span class=\"tex2jax_process\">$a$</span><tt class=\"ttfamily\">x</tt><span class=\"tex2jax_process\">$b$</span>” fortwo integers <span class=\"tex2jax_process\">$1 \\le a, b \\le6$</span>.</p><p>You may assume that the total amount of chocolate squaresamong the <span class=\"tex2jax_process\">$n$</span> bars is atleast <span class=\"tex2jax_process\">$2t$</span>.</p>",
+    "text": "The first line of input contains two integers n and t ($1 \\le n \\le 50, 1 \\le t \\le 900), where n$ is the number of bars Selma has, and t is the least number of squares she wants each grandchild to receive. Then follows a line containing n bar descriptions. A bar description is on the format “axb” for two integers $1 \\le a, b \\le 6$. You may assume that the total amount of chocolate squares among the n bars is at least 2t."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of breaks needed to obtain twoidentical collections of bars, each having a total of at least<span class=\"tex2jax_process\">$t$</span> squares.</p>",
+    "text": "Output the minimum number of breaks needed to obtain two identical collections of bars, each having a total of at least t squares."
+  },
+  "SampleIO": [
+    {
+      "input": "4 15\n1x2 2x2 3x3 3x5",
+      "output": "2"
+    },
+    {
+      "input": "6 7\n1x2 2x3 1x4 3x2 4x1 6x6",
+      "output": "0"
+    },
+    {
+      "input": "5 3\n1x1 1x1 1x1 1x1 1x4",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mats Petter Wallander",
+      "Andreas Björklund"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "959",
+    "fullSolves": "23",
+    "ratio": "32%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

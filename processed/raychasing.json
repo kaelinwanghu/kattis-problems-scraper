@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/raychasing",
+  "ProblemTitle": "Ray Chasing",
+  "ProblemSlug": "raychasing",
+  "ProblemDescription": "Ray tracing is becoming very popular in modern video games. You decide to brush up on the topic. After reading a bit of the math behind how it works, you feel the need to get a bit of hands-on experience. So you consider the following simple problem that does not involve any reflections of the ray. Given a box with sides parallel to the x- and y-axes of the Euclidean plane, you emit a ray starting from some point in the interior of the box. Calculate which side of the box is first hit by the ray. If the ray perfectly hits a corner, you should indicate both sides of the box that meet at that corner. Figure 1: Illustration of the second test case. The ray starting at (0,0) and passing through (-3,3) will pass through the top-left corner of the box. Input The first line of input consists of four integers X_1, X_2, Y_1, Y_2. These give the coordinates of the sides of the box. The second line contains four integers $X_ s, Y_ s, X_ r, Y_ r describing two points X_1 < X_ s < X_2, Y_1 < Y_ s < Y_2 and (X_ s, Y_ s) != (X_ r, Y_ r)$ (i.e. the points are distinct). This indicates the ray starts at point (X_ s, Y_ s) and travels in the direction that passes through (X_ r, Y_ r). All integers in the input will lie between -10^4 and 10^4 (inclusive). Note, the point (X_ r, Y_ r) may lie inside the box, on the boundary of the box, or even outside the box; it merely indicates the direction the ray is travelling. Output If the ray does not hit a corner of the box, print the appropriate string left, right, bottom, or top indicating which side was hit by the ray. These correspond to the following ranges of coordinates. The left side is $\\{ (X_1, y) : Y_1 <= y <= Y_2\\} $. The right side is $\\{ (X_2, y) : Y_1 <= y <= Y_2\\} $. The bottom side is $\\{ (x, Y_1) : X_1 <= y <= X_2\\} $. The top side is $\\{ (x, Y_2) : X_1 <= y <= X_2\\} $. If the ray hits a corner of the box, output the corresponding hyphenated string indicating which corner was hit: top-left, top-right, bottom-left, or bottom-right.",
+  "ProblemDescriptionHtml": "<p>Ray tracing is becoming very popular in modern video games.You decide to brush up on the topic. After reading a bit of themath behind how it works, you feel the need to get a bit ofhands-on experience. So you consider the following simpleproblem that does not involve any reflections of the ray.</p><p>Given a box with sides parallel to the <span class=\"tex2jax_process\">$x$</span>- and <span class=\"tex2jax_process\">$y$</span>-axes of the Euclidean plane, youemit a ray starting from some point in the interior of the box.Calculate which side of the box is first hit by the ray. If theray perfectly hits a corner, you should indicate both sides ofthe box that meet at that corner.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/raychasing/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.45\\textwidth ]{figure.pdf}\" style=\"width:45.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the second test case.The ray starting at <span class=\"tex2jax_process\">$(0,0)$</span> and passing through<span class=\"tex2jax_process\">$(-3,3)$</span> will passthrough the <tt class=\"ttfamily\">top-left</tt> corner ofthe box.</div></center></div><h2>Input</h2><p>The first line of input consists of four integers<span class=\"tex2jax_process\">$X_1, X_2, Y_1, Y_2$</span>.These give the coordinates of the sides of the box. The secondline contains four integers <span class=\"tex2jax_process\">$X_s, Y_ s, X_ r, Y_ r$</span> describing two points <span class=\"tex2jax_process\">$X_1 &lt; X_ s &lt; X_2, Y_1 &lt; Y_ s &lt;Y_2$</span> and <span class=\"tex2jax_process\">$(X_ s, Y_ s) !=(X_ r, Y_ r)$</span> (i.e. the points are distinct). Thisindicates the ray starts at point <span class=\"tex2jax_process\">$(X_ s, Y_ s)$</span> and travels in thedirection that passes through <span class=\"tex2jax_process\">$(X_ r, Y_ r)$</span>. All integers in theinput will lie between <span class=\"tex2jax_process\">$-10^4$</span> and <span class=\"tex2jax_process\">$10^4$</span> (inclusive). Note, the point<span class=\"tex2jax_process\">$(X_ r, Y_ r)$</span> may lieinside the box, on the boundary of the box, or even outside thebox; it merely indicates the direction the ray istravelling.</p><h2>Output</h2><p>If the ray does not hit a corner of the box, print theappropriate string <tt class=\"ttfamily\">left</tt>, <tt class=\"ttfamily\">right</tt>, <tt class=\"ttfamily\">bottom</tt>, or<tt class=\"ttfamily\">top</tt> indicating which side was hit bythe ray. These correspond to the following ranges ofcoordinates.</p><ul class=\"itemize\"><li><p>The <tt class=\"ttfamily\">left</tt> side is <span class=\"tex2jax_process\">$\\{ (X_1, y) : Y_1 \\leq y \\leq Y_2\\}$</span>.</p></li><li><p>The <tt class=\"ttfamily\">right</tt> side is <span class=\"tex2jax_process\">$\\{ (X_2, y) : Y_1 \\leq y \\leq Y_2\\}$</span>.</p></li><li><p>The <tt class=\"ttfamily\">bottom</tt> side is<span class=\"tex2jax_process\">$\\{ (x, Y_1) : X_1 \\leq y\\leq X_2\\} $</span>.</p></li><li><p>The <tt class=\"ttfamily\">top</tt> side is <span class=\"tex2jax_process\">$\\{ (x, Y_2) : X_1 \\leq y \\leq X_2\\}$</span>.</p></li></ul><p>If the ray hits a corner of the box, output thecorresponding hyphenated string indicating which corner washit: <tt class=\"ttfamily\">top-left</tt>, <tt class=\"ttfamily\">top-right</tt>, <tt class=\"ttfamily\">bottom-left</tt>, or <tt class=\"ttfamily\">bottom-right</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of four integers<span class=\"tex2jax_process\">$X_1, X_2, Y_1, Y_2$</span>.These give the coordinates of the sides of the box. The secondline contains four integers <span class=\"tex2jax_process\">$X_s, Y_ s, X_ r, Y_ r$</span> describing two points <span class=\"tex2jax_process\">$X_1 &lt; X_ s &lt; X_2, Y_1 &lt; Y_ s &lt;Y_2$</span> and <span class=\"tex2jax_process\">$(X_ s, Y_ s) !=(X_ r, Y_ r)$</span> (i.e. the points are distinct). Thisindicates the ray starts at point <span class=\"tex2jax_process\">$(X_ s, Y_ s)$</span> and travels in thedirection that passes through <span class=\"tex2jax_process\">$(X_ r, Y_ r)$</span>. All integers in theinput will lie between <span class=\"tex2jax_process\">$-10^4$</span> and <span class=\"tex2jax_process\">$10^4$</span> (inclusive). Note, the point<span class=\"tex2jax_process\">$(X_ r, Y_ r)$</span> may lieinside the box, on the boundary of the box, or even outside thebox; it merely indicates the direction the ray istravelling.</p>",
+    "text": "The first line of input consists of four integers X_1, X_2, Y_1, Y_2. These give the coordinates of the sides of the box. The second line contains four integers $X_ s, Y_ s, X_ r, Y_ r describing two points X_1 < X_ s < X_2, Y_1 < Y_ s < Y_2 and (X_ s, Y_ s) != (X_ r, Y_ r)$ (i.e. the points are distinct). This indicates the ray starts at point (X_ s, Y_ s) and travels in the direction that passes through (X_ r, Y_ r). All integers in the input will lie between -10^4 and 10^4 (inclusive). Note, the point (X_ r, Y_ r) may lie inside the box, on the boundary of the box, or even outside the box; it merely indicates the direction the ray is travelling."
+  },
+  "OutputSection": {
+    "html": "<p>If the ray does not hit a corner of the box, print theappropriate string <tt class=\"ttfamily\">left</tt>, <tt class=\"ttfamily\">right</tt>, <tt class=\"ttfamily\">bottom</tt>, or<tt class=\"ttfamily\">top</tt> indicating which side was hit bythe ray. These correspond to the following ranges ofcoordinates.</p><ul class=\"itemize\"><li><p>The <tt class=\"ttfamily\">left</tt> side is <span class=\"tex2jax_process\">$\\{ (X_1, y) : Y_1 \\leq y \\leq Y_2\\}$</span>.</p></li><li><p>The <tt class=\"ttfamily\">right</tt> side is <span class=\"tex2jax_process\">$\\{ (X_2, y) : Y_1 \\leq y \\leq Y_2\\}$</span>.</p></li><li><p>The <tt class=\"ttfamily\">bottom</tt> side is<span class=\"tex2jax_process\">$\\{ (x, Y_1) : X_1 \\leq y\\leq X_2\\} $</span>.</p></li><li><p>The <tt class=\"ttfamily\">top</tt> side is <span class=\"tex2jax_process\">$\\{ (x, Y_2) : X_1 \\leq y \\leq X_2\\}$</span>.</p></li></ul><p>If the ray hits a corner of the box, output thecorresponding hyphenated string indicating which corner washit: <tt class=\"ttfamily\">top-left</tt>, <tt class=\"ttfamily\">top-right</tt>, <tt class=\"ttfamily\">bottom-left</tt>, or <tt class=\"ttfamily\">bottom-right</tt>.</p>",
+    "text": "If the ray does not hit a corner of the box, print the appropriate string left, right, bottom, or top indicating which side was hit by the ray. These correspond to the following ranges of coordinates. The left side is $\\{ (X_1, y) : Y_1 <= y <= Y_2\\} $. The right side is $\\{ (X_2, y) : Y_1 <= y <= Y_2\\} $. The bottom side is $\\{ (x, Y_1) : X_1 <= y <= X_2\\} $. The top side is $\\{ (x, Y_2) : X_1 <= y <= X_2\\} $. If the ray hits a corner of the box, output the corresponding hyphenated string indicating which corner was hit: top-left, top-right, bottom-left, or bottom-right."
+  },
+  "SampleIO": [
+    {
+      "input": "-2 2 -2 2\n0 0 2 2",
+      "output": "top-right"
+    },
+    {
+      "input": "-2 2 -2 2\n0 0 -3 3",
+      "output": "top-left"
+    },
+    {
+      "input": "-2 2 -2 2\n0 0 -1 -2",
+      "output": "bottom"
+    },
+    {
+      "input": "-10 12 17 24\n-9 23 -7 12",
+      "output": "bottom"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "University of Alberta Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "440",
+    "fullSolves": "170",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

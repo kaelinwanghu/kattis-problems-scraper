@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/aladin",
+  "ProblemTitle": "Aladin",
+  "ProblemSlug": "aladin",
+  "ProblemDescription": "Aladin was walking down the path one day when he found the strangest thing: N empty boxes right next to a weird alien machine. After a bit of fumbling around he got the machine to do something. The machine now accepts 4 integers L, R, A and B. After that hitting the big red glowing button labeled “NE DIRAJ”1 causes the machine to go crazy and follow the next routine: Set the number of stones in the box labeled L to A modulo B. It procedes to fly to the box labeled L+1, and set the number of stones there to $(2* A) \\mod B$. It procedes to fly to the box labeled L+2, and set the number of stones there to $(3* A) \\mod B$. Generaly, it visits each box labeled between L and R, and set the number of stones there to $( (X - L + 1)* A) \\mod B, where X$ is the box label. After it visits the box labeled R. It settles down for further instructions. During the game Aladin wonders what is the total number of stones in some range of boxes. Write a program that simulates the device and answers Aladin’s questions. Input The first line contains two integers N and Q ($1 <= N <= 1\\, 000\\, 000\\, 000) (1 <= Q <= 50\\, 000$), number of boxes and number of queries. The next Q lines contain information about the simulation. If the line starts with 1, than it follows the format “1 L R A B” ($1 <= L <= R <= N) (1 <= A, B <= 1\\, 000\\, 000$), meaning that Aladin keyed in numbers L, R, A and B in the device and allowed the device to do its job. If the line starts with 2, then it follows the format “2 L R” ($1 <= L <= R <= N$), meaning that Aladin wonders how many stones in total are ther stones are in boxes labeled L to R (inclusive). Output For each query beginning with 2 output the answer to that particular query. Queries should be processed in the order they are given in the input. First sample description The boxes start containing $\\{ 0, 0, 0, 0, 0, 0\\} $, 0 stones in total. After that the device sets the stones to $\\{ 1 \\mod 2, 2 \\mod 2, 3 \\mod 2, 4 \\mod 2, 5 \\mod 2, 0\\} $ = \\{ 1,0,1,0,1,0\\} , or 3 stones in total.",
+  "ProblemDescriptionHtml": "<p>Aladin was walking down the path one day when he found thestrangest thing: <span class=\"tex2jax_process\">$N$</span> emptyboxes right next to a weird alien machine. After a bit offumbling around he got the machine to do something. The machinenow accepts 4 integers <span class=\"tex2jax_process\">$L$</span>, <span class=\"tex2jax_process\">$R$</span>, <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span>. After that hitting the big redglowing button labeled “NE DIRAJ”<a href=\"#a0000000034\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a> causes themachine to go crazy and follow the next routine:</p><ul class=\"itemize\"><li><p>Set the number of stones in the box labeled <span class=\"tex2jax_process\">$L$</span> to <span class=\"tex2jax_process\">$A$</span> modulo <span class=\"tex2jax_process\">$B$</span>.</p></li><li><p>It procedes to fly to the box labeled <span class=\"tex2jax_process\">$L+1$</span>, and set the number ofstones there to <span class=\"tex2jax_process\">$(2\\cdot A)\\mod B$</span>.</p></li><li><p>It procedes to fly to the box labeled <span class=\"tex2jax_process\">$L+2$</span>, and set the number ofstones there to <span class=\"tex2jax_process\">$(3\\cdot A)\\mod B$</span>.</p></li><li><p>Generaly, it visits each box labeled between<span class=\"tex2jax_process\">$L$</span> and <span class=\"tex2jax_process\">$R$</span>, and set the number of stonesthere to <span class=\"tex2jax_process\">$( (X - L + 1)\\cdotA) \\mod B$</span>, where <span class=\"tex2jax_process\">$X$</span> is the box label.</p></li><li><p>After it visits the box labeled <span class=\"tex2jax_process\">$R$</span>. It settles down for furtherinstructions.</p></li></ul><p>During the game Aladin wonders what is the total number ofstones in some range of boxes.</p><p>Write a program that simulates the device and answersAladin’s questions.</p><h2>Input</h2><p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 1\\, 000\\, 000\\, 000$</span>) (<span class=\"tex2jax_process\">$1 \\leq Q \\leq 50\\, 000$</span>), number ofboxes and number of queries.</p><p>The next <span class=\"tex2jax_process\">$Q$</span> linescontain information about the simulation.</p><p>If the line starts with 1, than it follows the format “1<span class=\"tex2jax_process\">$L$</span> <span class=\"tex2jax_process\">$R$</span> <span class=\"tex2jax_process\">$A$</span> <span class=\"tex2jax_process\">$B$</span>” (<span class=\"tex2jax_process\">$1\\leq L \\leq R \\leq N$</span>) (<span class=\"tex2jax_process\">$1\\leq A, B \\leq 1\\, 000\\, 000$</span>), meaning that Aladinkeyed in numbers <span class=\"tex2jax_process\">$L$</span>,<span class=\"tex2jax_process\">$R$</span>, <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> in the device and allowed thedevice to do its job.</p><p>If the line starts with 2, then it follows the format “2 LR” (<span class=\"tex2jax_process\">$1 \\leq L \\leq R \\leqN$</span>), meaning that Aladin wonders how many stones intotal are ther stones are in boxes labeled <span class=\"tex2jax_process\">$L$</span> to <span class=\"tex2jax_process\">$R$</span> (inclusive).</p><h2>Output</h2><p>For each query beginning with 2 output the answer to thatparticular query. Queries should be processed in the order theyare given in the input.</p><h3>First sample description</h3><p>The boxes start containing <span class=\"tex2jax_process\">$\\{0, 0, 0, 0, 0, 0\\} $</span>, 0 stones in total. After that thedevice sets the stones to <span class=\"tex2jax_process\">$\\{ 1\\mod 2, 2 \\mod 2, 3 \\mod 2, 4 \\mod 2, 5 \\mod 2, 0\\} $</span> =<span class=\"tex2jax_process\">$\\{ 1,0,1,0,1,0\\} $</span>, or 3stones in total.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains two integers <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$Q$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 1\\, 000\\, 000\\, 000$</span>) (<span class=\"tex2jax_process\">$1 \\leq Q \\leq 50\\, 000$</span>), number ofboxes and number of queries.</p><p>The next <span class=\"tex2jax_process\">$Q$</span> linescontain information about the simulation.</p><p>If the line starts with 1, than it follows the format “1<span class=\"tex2jax_process\">$L$</span> <span class=\"tex2jax_process\">$R$</span> <span class=\"tex2jax_process\">$A$</span> <span class=\"tex2jax_process\">$B$</span>” (<span class=\"tex2jax_process\">$1\\leq L \\leq R \\leq N$</span>) (<span class=\"tex2jax_process\">$1\\leq A, B \\leq 1\\, 000\\, 000$</span>), meaning that Aladinkeyed in numbers <span class=\"tex2jax_process\">$L$</span>,<span class=\"tex2jax_process\">$R$</span>, <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> in the device and allowed thedevice to do its job.</p><p>If the line starts with 2, then it follows the format “2 LR” (<span class=\"tex2jax_process\">$1 \\leq L \\leq R \\leqN$</span>), meaning that Aladin wonders how many stones intotal are ther stones are in boxes labeled <span class=\"tex2jax_process\">$L$</span> to <span class=\"tex2jax_process\">$R$</span> (inclusive).</p>",
+    "text": "The first line contains two integers N and Q ($1 <= N <= 1\\, 000\\, 000\\, 000) (1 <= Q <= 50\\, 000$), number of boxes and number of queries. The next Q lines contain information about the simulation. If the line starts with 1, than it follows the format “1 L R A B” ($1 <= L <= R <= N) (1 <= A, B <= 1\\, 000\\, 000$), meaning that Aladin keyed in numbers L, R, A and B in the device and allowed the device to do its job. If the line starts with 2, then it follows the format “2 L R” ($1 <= L <= R <= N$), meaning that Aladin wonders how many stones in total are ther stones are in boxes labeled L to R (inclusive)."
+  },
+  "OutputSection": {
+    "html": "<p>For each query beginning with 2 output the answer to thatparticular query. Queries should be processed in the order theyare given in the input.</p><h3>First sample description</h3><p>The boxes start containing <span class=\"tex2jax_process\">$\\{0, 0, 0, 0, 0, 0\\} $</span>, 0 stones in total. After that thedevice sets the stones to <span class=\"tex2jax_process\">$\\{ 1\\mod 2, 2 \\mod 2, 3 \\mod 2, 4 \\mod 2, 5 \\mod 2, 0\\} $</span> =<span class=\"tex2jax_process\">$\\{ 1,0,1,0,1,0\\} $</span>, or 3stones in total.</p>",
+    "text": "For each query beginning with 2 output the answer to that particular query. Queries should be processed in the order they are given in the input. First sample description The boxes start containing $\\{ 0, 0, 0, 0, 0, 0\\} $, 0 stones in total. After that the device sets the stones to $\\{ 1 \\mod 2, 2 \\mod 2, 3 \\mod 2, 4 \\mod 2, 5 \\mod 2, 0\\} $ = \\{ 1,0,1,0,1,0\\} , or 3 stones in total."
+  },
+  "SampleIO": [
+    {
+      "input": "6 3\n2 1 6\n1 1 5 1 2\n2 1 6",
+      "output": "0\n3"
+    },
+    {
+      "input": "4 5\n1 1 4 3 4\n2 1 1\n2 2 2\n2 3 3\n2 4 4",
+      "output": "3\n2\n1\n0"
+    },
+    {
+      "input": "4 4\n1 1 4 7 9\n2 1 4\n1 1 4 1 1\n2 1 4",
+      "output": "16\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Goran Žužić"
+    ],
+    "source": "Croatian Open Competition in Informatics 2009/2010, contest #1",
+    "fastest": "0.06",
+    "shortest": "1394",
+    "fullSolves": "34",
+    "ratio": "20%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

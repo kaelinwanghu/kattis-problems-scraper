@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/reroutingrapids",
+  "ProblemTitle": "Rerouting Rapids",
+  "ProblemSlug": "reroutingrapids",
+  "ProblemDescription": "The famous East Manitoba river that flows through Edmonton consists of N rapids. The river is a popular rafting destination, with many visitors coming to the river each summer. When a visitor enters a rapid i, the current will take them to some unique other rapid p_ i, except when i is the end of the river. Because water can only flow downhill, visitors can never flow back into the rapid at which they started. It is often the case that multiple rapids j, j’ flow into the same rapid $p_ j = p_{j'}$. Unfortunately, there have been many collisions lately in rapids that have many other rapids feeding into them, as many visitors may enter the same rapid at similar times, each being fed into it by a different rapid. You work for the City of Edmonton and have been tasked with rerouting some rapids to decrease the rate of collisions. If it’s possible for a visitor to start at some rapid i and eventually reach another rapid j, you may shortcut rapid i to lead directly into rapid j, setting p_ i = j. You wish to reroute rapids in this manner to minimize the maximum number of rapids feeding into any given rapid. Report this minimum number. Figure 1: Illustration of the second sample case. By rerouting rapid 3 to lead directly to rapid 1, all rapids now have at most two rapids feeding into them. Input The first line of input contains one integer N, the number of rapids in the river (1 <= N <= 10^5). The second line contains N integers p_1, p_2, \\ldots , p_ n (0 <= p_ i <= N). If 1 <= p_ i <= N, then p_ i is the rapid that the ith rapid feeds into. Otherwise, if $p_ i = 0, then the i$th rapid is at the end of the river. It is guaranteed that p_ i = 0 for exactly one of the indices $1 <= i <= N, and there is no way to start at the i$th rapid and eventually return to it for any i. Output Output the minimum possible highest number of rapids feeding into any given rapid, subject to rerouting as described above.",
+  "ProblemDescriptionHtml": "<p>The famous East Manitoba river that flows through Edmontonconsists of <span class=\"tex2jax_process\">$N$</span> rapids.The river is a popular rafting destination, with many visitorscoming to the river each summer. When a visitor enters a rapid<span class=\"tex2jax_process\">$i$</span>, the current will takethem to some unique other rapid <span class=\"tex2jax_process\">$p_ i$</span>, except when <span class=\"tex2jax_process\">$i$</span> is the end of the river. Becausewater can only flow downhill, visitors can never flow back intothe rapid at which they started. It is often the case thatmultiple rapids <span class=\"tex2jax_process\">$j, j’$</span>flow into the same rapid <span class=\"tex2jax_process\">$p_ j =p_{j'}$</span>.</p><p>Unfortunately, there have been many collisions lately inrapids that have many other rapids feeding into them, as manyvisitors may enter the same rapid at similar times, each beingfed into it by a different rapid. You work for the City ofEdmonton and have been tasked with rerouting some rapids todecrease the rate of collisions. If it’s possible for a visitorto start at some rapid <span class=\"tex2jax_process\">$i$</span>and eventually reach another rapid <span class=\"tex2jax_process\">$j$</span>, you may shortcut rapid<span class=\"tex2jax_process\">$i$</span> to lead directly intorapid <span class=\"tex2jax_process\">$j$</span>, setting<span class=\"tex2jax_process\">$p_ i = j$</span>.</p><p>You wish to reroute rapids in this manner to minimize themaximum number of rapids feeding into any given rapid. Reportthis minimum number.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/reroutingrapids/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.5]{rapids.pdf}\" style=\"width:; height:\"><div class=\"caption\"><b>Figure 1</b>: Illustration of the second sample case.By rerouting rapid <span class=\"tex2jax_process\">$3$</span> to lead directly to rapid<span class=\"tex2jax_process\">$1$</span>, all rapids nowhave at most two rapids feeding into them.</div></center></div><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$N$</span>, the number of rapids in the river(<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>).The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$p_1, p_2, \\ldots , p_ n$</span>(<span class=\"tex2jax_process\">$0 \\leq p_ i \\leq N$</span>). If<span class=\"tex2jax_process\">$1 \\leq p_ i \\leq N$</span>, then<span class=\"tex2jax_process\">$p_ i$</span> is the rapid thatthe <span class=\"tex2jax_process\">$i$</span>th rapid feedsinto. Otherwise, if <span class=\"tex2jax_process\">$p_ i =0$</span>, then the <span class=\"tex2jax_process\">$i$</span>thrapid is at the end of the river. It is guaranteed that<span class=\"tex2jax_process\">$p_ i = 0$</span> for exactly oneof the indices <span class=\"tex2jax_process\">$1 \\leq i \\leqN$</span>, and there is no way to start at the <span class=\"tex2jax_process\">$i$</span>th rapid and eventually return toit for any <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>Output the minimum possible highest number of rapids feedinginto any given rapid, subject to rerouting as describedabove.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$N$</span>, the number of rapids in the river(<span class=\"tex2jax_process\">$1 \\leq N \\leq 10^5$</span>).The second line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$p_1, p_2, \\ldots , p_ n$</span>(<span class=\"tex2jax_process\">$0 \\leq p_ i \\leq N$</span>). If<span class=\"tex2jax_process\">$1 \\leq p_ i \\leq N$</span>, then<span class=\"tex2jax_process\">$p_ i$</span> is the rapid thatthe <span class=\"tex2jax_process\">$i$</span>th rapid feedsinto. Otherwise, if <span class=\"tex2jax_process\">$p_ i =0$</span>, then the <span class=\"tex2jax_process\">$i$</span>thrapid is at the end of the river. It is guaranteed that<span class=\"tex2jax_process\">$p_ i = 0$</span> for exactly oneof the indices <span class=\"tex2jax_process\">$1 \\leq i \\leqN$</span>, and there is no way to start at the <span class=\"tex2jax_process\">$i$</span>th rapid and eventually return toit for any <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The first line of input contains one integer N, the number of rapids in the river (1 <= N <= 10^5). The second line contains N integers p_1, p_2, \\ldots , p_ n (0 <= p_ i <= N). If 1 <= p_ i <= N, then p_ i is the rapid that the ith rapid feeds into. Otherwise, if $p_ i = 0, then the i$th rapid is at the end of the river. It is guaranteed that p_ i = 0 for exactly one of the indices $1 <= i <= N, and there is no way to start at the i$th rapid and eventually return to it for any i."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum possible highest number of rapids feedinginto any given rapid, subject to rerouting as describedabove.</p>",
+    "text": "Output the minimum possible highest number of rapids feeding into any given rapid, subject to rerouting as described above."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n2 0 2 2 2",
+      "output": "4"
+    },
+    {
+      "input": "5\n0 1 2 2 2",
+      "output": "2"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ian DeHaan",
+      "Noah Weninger"
+    ],
+    "source": "University of Alberta Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "510",
+    "fullSolves": "54",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

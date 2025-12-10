@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/kinkingcables",
+  "ProblemTitle": "Kinking Cables",
+  "ProblemSlug": "kinkingcables",
+  "ProblemDescription": "CC BY-SA 2.0 by Martin Abegglen on https://flic.kr/p/7AUF3h You need to lay a cable to connect two computers with each other. This cable however has a very specific length and you need to use exactly the full length of the cable. Moreover, the cable cannot intersect itself and one part of the cable cannot be too close to another part. Can you connect the two computers with each other using the full length of the cable? The two computers are standing in an n * m rectangular two-dimensional room. Computer 1 is always positioned at (0,0) (the upper left corner) and Computer 2 at (n,m) (the lower right corner). The cable is specified by a sequence of marked points p_1, p_2, \\dots , p_ s. The path of the cable is then obtained by connecting the consecutive points of this sequence with (straight) line segments. The cable path should satisfy the following constraints: None of the line segments within the cable path should intersect. The marked points of the path should not be too close to each other: given a point p_{i} there should be no other marked points strictly within a radius of 1 of p_{i}, except possibly p_{i-1} and p_{i+1} (the two consecutive points). The path should always start at (0,0) and end at (n,m). All points should lie somewhere in the n * m room. Input The input consists of: One line with two integers n and m (2<= n,m <= 100), the width and height of the room. One line with a real number \\ell ($\\sqrt{n^2 + m^2} \\le \\ell \\le n* m$), the length that the cable should have. Output Output the number of points k ($2 \\le k \\le 500$) that the cable path contains, followed by the k points of the path, in their respective order. Each point consists of two real numbers x and y (0 \\le x, y \\le 100), the x- and y-coordinates of this point in the path. The total length of the path should be exactly \\ell , up to a relative or absolute error of 10^{-6}. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/kinkingcables/file/statement/en/img-0001.jpg\" alt=\"/problems/kinkingcables/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC BY-SA 2.0 by Martin Abegglen on <a href=\"https://flic.kr/p/7AUF3h\">https://flic.kr/p/7AUF3h</a></div></div><p>You need to lay a cable to connect two computers with eachother. This cable however has a very specific length and youneed to use exactly the full length of the cable. Moreover, thecable cannot intersect itself and one part of the cable cannotbe too close to another part. Can you connect the two computerswith each other using the full length of the cable?</p><p>The two computers are standing in an <span class=\"tex2jax_process\">$n \\times m$</span> rectangulartwo-dimensional room. Computer 1 is always positioned at<span class=\"tex2jax_process\">$(0,0)$</span> (the upper leftcorner) and Computer 2 at <span class=\"tex2jax_process\">$(n,m)$</span> (the lower right corner). Thecable is specified by a sequence of marked points <span class=\"tex2jax_process\">$p_1, p_2, \\dots , p_ s$</span>. The path ofthe cable is then obtained by connecting the consecutive pointsof this sequence with (straight) line segments. The cable pathshould satisfy the following constraints:</p><ul class=\"itemize\"><li><p>None of the line segments within the cable path shouldintersect.</p></li><li><p>The marked points of the path should not be too close toeach other: given a point <span class=\"tex2jax_process\">$p_{i}$</span> there should be no othermarked points strictly within a radius of 1 of <span class=\"tex2jax_process\">$p_{i}$</span>, except possibly<span class=\"tex2jax_process\">$p_{i-1}$</span> and<span class=\"tex2jax_process\">$p_{i+1}$</span> (the twoconsecutive points).</p></li><li><p>The path should always start at <span class=\"tex2jax_process\">$(0,0)$</span> and end at <span class=\"tex2jax_process\">$(n,m)$</span>.</p></li><li><p>All points should lie somewhere in the <span class=\"tex2jax_process\">$n \\times m$</span> room.</p></li></ul><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\leq n,m \\leq 100$</span>), the widthand height of the room.</p></li><li><p>One line with a real number <span class=\"tex2jax_process\">$\\ell $</span> (<span class=\"tex2jax_process\">$\\sqrt{n^2 + m^2} \\le \\ell \\le n\\cdotm$</span>), the length that the cable should have.</p></li></ul><h2>Output</h2><p>Output the number of points <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\le k \\le 500$</span>) that the cable path contains, followedby the <span class=\"tex2jax_process\">$k$</span> points of thepath, in their respective order. Each point consists of tworeal numbers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> <span class=\"tex2jax_process\">$(0 \\le x, y \\le 100)$</span>, the<span class=\"tex2jax_process\">$x$</span>- and <span class=\"tex2jax_process\">$y$</span>-coordinates of this point in thepath.</p><p>The total length of the path should be exactly <span class=\"tex2jax_process\">$\\ell $</span>, up to a relative or absoluteerror of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2\\leq n,m \\leq 100$</span>), the widthand height of the room.</p></li><li><p>One line with a real number <span class=\"tex2jax_process\">$\\ell $</span> (<span class=\"tex2jax_process\">$\\sqrt{n^2 + m^2} \\le \\ell \\le n\\cdotm$</span>), the length that the cable should have.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and m (2<= n,m <= 100), the width and height of the room. One line with a real number \\ell ($\\sqrt{n^2 + m^2} \\le \\ell \\le n* m$), the length that the cable should have."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of points <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$2\\le k \\le 500$</span>) that the cable path contains, followedby the <span class=\"tex2jax_process\">$k$</span> points of thepath, in their respective order. Each point consists of tworeal numbers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> <span class=\"tex2jax_process\">$(0 \\le x, y \\le 100)$</span>, the<span class=\"tex2jax_process\">$x$</span>- and <span class=\"tex2jax_process\">$y$</span>-coordinates of this point in thepath.</p><p>The total length of the path should be exactly <span class=\"tex2jax_process\">$\\ell $</span>, up to a relative or absoluteerror of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p><p>If there are multiple valid solutions, you may output anyone of them.</p>",
+    "text": "Output the number of points k ($2 \\le k \\le 500$) that the cable path contains, followed by the k points of the path, in their respective order. Each point consists of two real numbers x and y (0 \\le x, y \\le 100), the x- and y-coordinates of this point in the path. The total length of the path should be exactly \\ell , up to a relative or absolute error of 10^{-6}. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "3 4\n5.0",
+      "output": "2\n0 0\n3 4"
+    },
+    {
+      "input": "3 4\n7.0",
+      "output": "3\n0 0\n3 0\n3 4"
+    },
+    {
+      "input": "5 5\n11.5",
+      "output": "7\n0 0\n2 0\n2 1.75\n4 1.75\n4 1\n5 1\n5 5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Boas Kluiving"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "560",
+    "fullSolves": "61",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

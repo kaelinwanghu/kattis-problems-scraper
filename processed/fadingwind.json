@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/fadingwind",
+  "ProblemTitle": "Fading Wind",
+  "ProblemSlug": "fadingwind",
+  "ProblemDescription": "You’re competing in an outdoor paper airplane flying contest, and you want to predict how far your paper airplane will fly. Your design has a fixed factor k, such that if the airplane’s velocity is at least k, it will rise. If its velocity is less than k it will descend. Here is how your paper airplane will fly: You start by throwing your paper airplane with a horizontal velocity of v at a height of h. There is an external wind blowing with a strength of s. While h > 0, repeat the following sequence: Increase v by s. Then, decrease v by $\\max (1, \\left\\lfloor \\frac{v}{10} \\right\\rfloor )$. Note that $\\left\\lfloor \\frac{v}{10} \\right\\rfloor $ is the value of \\frac{v}{10}, rounded down to the nearest integer if it is not an integer. If v \\ge k, increase h by one. If $0 < v < k, decrease h by one. If h$ is zero after the decrease, set v to zero. If v \\le 0, set h to zero and v to zero. Your airplane now travels horizontally by v units. If s > 0, decrease it by 1. Compute how far the paper airplane travels horizontally. Input The single line of input contains four integers h, k, v, and s $(1 \\le h, k, v, s \\le 10^3), where h$ is your starting height, k is your fixed factor, v is your starting velocity, and s is the strength of the wind. Output Output a single integer, which is the distance your airplane travels horizontally. It can be shown that this distance is always an integer.",
+  "ProblemDescriptionHtml": "<p>You’re competing in an outdoor paper airplane flyingcontest, and you want to predict how far your paper airplanewill fly. Your design has a fixed factor <span class=\"tex2jax_process\">$k$</span>, such that if the airplane’svelocity is at least <span class=\"tex2jax_process\">$k$</span>,it will rise. If its velocity is less than <span class=\"tex2jax_process\">$k$</span> it will descend.</p><p>Here is how your paper airplane will fly:</p><ul class=\"itemize\"><li><p>You start by throwing your paper airplane with ahorizontal velocity of <span class=\"tex2jax_process\">$v$</span> at a height of <span class=\"tex2jax_process\">$h$</span>. There is an external windblowing with a strength of <span class=\"tex2jax_process\">$s$</span>.</p></li><li><p>While <span class=\"tex2jax_process\">$h &gt; 0$</span>,repeat the following sequence:</p><ul class=\"itemize\"><li><p>Increase <span class=\"tex2jax_process\">$v$</span> by<span class=\"tex2jax_process\">$s$</span>. Then,decrease <span class=\"tex2jax_process\">$v$</span> by<span class=\"tex2jax_process\">$\\max (1, \\left\\lfloor\\frac{v}{10} \\right\\rfloor )$</span>. Note that<span class=\"tex2jax_process\">$\\left\\lfloor\\frac{v}{10} \\right\\rfloor $</span> is the value of<span class=\"tex2jax_process\">$\\frac{v}{10}$</span>,rounded down to the nearest integer if it is not aninteger.</p></li><li><p>If <span class=\"tex2jax_process\">$v \\ge k$</span>,increase <span class=\"tex2jax_process\">$h$</span> byone.</p></li><li><p>If <span class=\"tex2jax_process\">$0 &lt; v &lt;k$</span>, decrease <span class=\"tex2jax_process\">$h$</span> by one. If <span class=\"tex2jax_process\">$h$</span> is zero after thedecrease, set <span class=\"tex2jax_process\">$v$</span>to zero.</p></li><li><p>If <span class=\"tex2jax_process\">$v \\le 0$</span>,set <span class=\"tex2jax_process\">$h$</span> to zeroand <span class=\"tex2jax_process\">$v$</span> tozero.</p></li><li><p>Your airplane now travels horizontally by<span class=\"tex2jax_process\">$v$</span> units.</p></li><li><p>If <span class=\"tex2jax_process\">$s &gt; 0$</span>,decrease it by <span class=\"tex2jax_process\">$1$</span>.</p></li></ul></li></ul><p>Compute how far the paper airplane travels horizontally.</p><h2>Input</h2><p>The single line of input contains four integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$k$</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$s$</span> <span class=\"tex2jax_process\">$(1\\le h, k, v, s \\le 10^3)$</span>, where <span class=\"tex2jax_process\">$h$</span> is your starting height,<span class=\"tex2jax_process\">$k$</span> is your fixed factor,<span class=\"tex2jax_process\">$v$</span> is your startingvelocity, and <span class=\"tex2jax_process\">$s$</span> is thestrength of the wind.</p><h2>Output</h2><p>Output a single integer, which is the distance your airplanetravels horizontally. It can be shown that this distance isalways an integer.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input contains four integers <span class=\"tex2jax_process\">$h$</span>, <span class=\"tex2jax_process\">$k$</span>, <span class=\"tex2jax_process\">$v$</span>, and <span class=\"tex2jax_process\">$s$</span> <span class=\"tex2jax_process\">$(1\\le h, k, v, s \\le 10^3)$</span>, where <span class=\"tex2jax_process\">$h$</span> is your starting height,<span class=\"tex2jax_process\">$k$</span> is your fixed factor,<span class=\"tex2jax_process\">$v$</span> is your startingvelocity, and <span class=\"tex2jax_process\">$s$</span> is thestrength of the wind.</p>",
+    "text": "The single line of input contains four integers h, k, v, and s $(1 \\le h, k, v, s \\le 10^3), where h$ is your starting height, k is your fixed factor, v is your starting velocity, and s is the strength of the wind."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the distance your airplanetravels horizontally. It can be shown that this distance isalways an integer.</p>",
+    "text": "Output a single integer, which is the distance your airplane travels horizontally. It can be shown that this distance is always an integer."
+  },
+  "SampleIO": [
+    {
+      "input": "1 1 1 1",
+      "output": "1"
+    },
+    {
+      "input": "2 2 2 2",
+      "output": "9"
+    },
+    {
+      "input": "1 2 3 4",
+      "output": "68"
+    },
+    {
+      "input": "314 159 265 358",
+      "output": "581062"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Nick Wu"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "99",
+    "fullSolves": "1141",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

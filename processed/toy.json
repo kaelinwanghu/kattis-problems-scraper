@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/toy",
+  "ProblemTitle": "Construction Toy",
+  "ProblemSlug": "toy",
+  "ProblemDescription": "Alaa fondly remembers playing with a construction toy when she was a child. It consisted of segments that could be fastened at each end. A game she liked to play was to start with one segment as a base, placed flat against a straight wall. Then she repeatedly added on triangles, with one edge of the next triangle being a single segment already in place on her structure, and the other two sides of the triangle being newly added segments. She only added real triangles: never with the sum of the lengths of two sides equaling the third. Of course no segment could go through the wall, but she did allow newly added segments to cross over already placed ones. Her aim was to see how far out from the wall she could make her structure go. She would experiment, building different ways with different combinations of some or all of her pieces. It was an easy, boring task if all the segments that she used were the same length! It got more interesting if she went to the opposite extreme and started from a group of segments that were all of distinct lengths. For instance, the figures below illustrate some of the structures she could have built with segments of length 42, 40, 32, 30, 25, 18 and 15, including one that reaches a maximum distance of 66.9495 from the wall. (1.a) (1.b) (1.c) Figure 1: Candidate constructions for example lengths, with the wall at left in each Now, looking back as a Computer Science student, Alaa wondered how well she did, so she has decided to write a program to compute the maximum distance given a set of segment lengths. Input The input is a single line of positive integers. The first integer n designates the number of segments, with $3 <= n <= 9. The following n integers, \\ell _1 > \\ell _2 > *s > \\ell _ n$ designate the lengths of the segments, such that 1 <= \\ell _ j <= 99 for all j. The lengths will permit at least one triangle to be constructed. Output Output is the maximum distance that one of Alaa’s structures can reach away from the wall, stated with a relative or absolute error of at most 10^{-2}. The input data is chosen so that any structure acheiving the maximum distance has all vertices except the base vertices at least 0.0001 from the wall.",
+  "ProblemDescriptionHtml": "<p>Alaa fondly remembers playing with a construction toy whenshe was a child. It consisted of segments that could befastened at each end. A game she liked to play was to startwith one segment as a base, placed flat against a straightwall. Then she repeatedly added on triangles, with one edge ofthe next triangle being a single segment already in place onher structure, and the other two sides of the triangle beingnewly added segments. She only added real triangles: never withthe sum of the lengths of two sides equaling the third. Ofcourse no segment could go through the wall, but she did allownewly added segments to cross over already placed ones. Her aimwas to see how far out from the wall she could make herstructure go. She would experiment, building different wayswith different combinations of some or all of her pieces. Itwas an easy, boring task if all the segments that she used werethe same length! It got more interesting if she went to theopposite extreme and started from a group of segments that wereall of distinct lengths.</p><p>For instance, the figures below illustrate some of thestructures she could have built with segments of length<span class=\"tex2jax_process\">$42$</span>, <span class=\"tex2jax_process\">$40$</span>, <span class=\"tex2jax_process\">$32$</span>, <span class=\"tex2jax_process\">$30$</span>, <span class=\"tex2jax_process\">$25$</span>, <span class=\"tex2jax_process\">$18$</span> and <span class=\"tex2jax_process\">$15$</span>, including one that reaches amaximum distance of <span class=\"tex2jax_process\">$66.9495$</span> from the wall.</p><div id=\"first\" class=\"figure\"><center><table class=\"subfigure\" id=\"a0000000006\" style=\"display:inline-table\"><tbody><tr><td><img src=\"/problems/toy/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.5]{figures/bad_42_40_32_30_25_18_15.png}\" style=\"width:; height:\"></td></tr><tr><td style=\"text-align:center\">(1.a)</td></tr></tbody></table>  <table class=\"subfigure\" id=\"a0000000007\" style=\"display:inline-table\"><tbody><tr><td><img src=\"/problems/toy/file/statement/en/img-0002.png\" alt=\"\\includegraphics[scale=0.5]{figures/better_42_40_32_30_25_18_15.png}\" style=\"width:; height:\"></td></tr><tr><td style=\"text-align:center\">(1.b)</td></tr></tbody></table>  <table class=\"subfigure\" id=\"a0000000008\" style=\"display:inline-table\"><tbody><tr><td><img src=\"/problems/toy/file/statement/en/img-0003.png\" alt=\"\\includegraphics[scale=0.5]{figures/best_42_40_32_30_25_18_15.png}\" style=\"width:; height:\"></td></tr><tr><td style=\"text-align:center\">(1.c)</td></tr></tbody></table><div class=\"caption\"><b>Figure 1</b>: Candidate constructions for examplelengths, with the wall at left in each</div></center></div><p>Now, looking back as a Computer Science student, Alaawondered how well she did, so she has decided to write aprogram to compute the maximum distance given a set of segmentlengths.</p><h2>Input</h2><p>The input is a single line of positive integers. The firstinteger <span class=\"tex2jax_process\">$n$</span> designates thenumber of segments, with <span class=\"tex2jax_process\">$3 \\leqn \\leq 9$</span>. The following <span class=\"tex2jax_process\">$n$</span> integers, <span class=\"tex2jax_process\">$\\ell _1 &gt; \\ell _2 &gt; \\cdots &gt; \\ell _n$</span> designate the lengths of the segments, such that<span class=\"tex2jax_process\">$1 \\leq \\ell _ j \\leq 99$</span>for all <span class=\"tex2jax_process\">$j$</span>. The lengthswill permit at least one triangle to be constructed.</p><h2>Output</h2><p>Output is the maximum distance that one of Alaa’s structurescan reach away from the wall, stated with a relative orabsolute error of at most <span class=\"tex2jax_process\">$10^{-2}$</span>. The input data is chosen sothat any structure acheiving the maximum distance has allvertices except the base vertices at least <span class=\"tex2jax_process\">$0.0001$</span> from the wall.</p>",
+  "InputSection": {
+    "html": "<p>The input is a single line of positive integers. The firstinteger <span class=\"tex2jax_process\">$n$</span> designates thenumber of segments, with <span class=\"tex2jax_process\">$3 \\leqn \\leq 9$</span>. The following <span class=\"tex2jax_process\">$n$</span> integers, <span class=\"tex2jax_process\">$\\ell _1 &gt; \\ell _2 &gt; \\cdots &gt; \\ell _n$</span> designate the lengths of the segments, such that<span class=\"tex2jax_process\">$1 \\leq \\ell _ j \\leq 99$</span>for all <span class=\"tex2jax_process\">$j$</span>. The lengthswill permit at least one triangle to be constructed.</p>",
+    "text": "The input is a single line of positive integers. The first integer n designates the number of segments, with $3 <= n <= 9. The following n integers, \\ell _1 > \\ell _2 > *s > \\ell _ n$ designate the lengths of the segments, such that 1 <= \\ell _ j <= 99 for all j. The lengths will permit at least one triangle to be constructed."
+  },
+  "OutputSection": {
+    "html": "<p>Output is the maximum distance that one of Alaa’s structurescan reach away from the wall, stated with a relative orabsolute error of at most <span class=\"tex2jax_process\">$10^{-2}$</span>. The input data is chosen sothat any structure acheiving the maximum distance has allvertices except the base vertices at least <span class=\"tex2jax_process\">$0.0001$</span> from the wall.</p>",
+    "text": "Output is the maximum distance that one of Alaa’s structures can reach away from the wall, stated with a relative or absolute error of at most 10^{-2}. The input data is chosen so that any structure acheiving the maximum distance has all vertices except the base vertices at least 0.0001 from the wall."
+  },
+  "SampleIO": [
+    {
+      "input": "3 50 40 30",
+      "output": "40"
+    },
+    {
+      "input": "4 50 40 30 29",
+      "output": "40"
+    },
+    {
+      "input": "7 42 40 32 30 25 18 15",
+      "output": "66.9495287"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andrew Harrington"
+    ],
+    "source": "2016 ICPC Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.13",
+    "shortest": "807",
+    "fullSolves": "73",
+    "ratio": "49%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

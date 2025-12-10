@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/checkers",
+  "ProblemTitle": "Checkers",
+  "ProblemSlug": "checkers",
+  "ProblemDescription": "Checkers is played on a square n * n grid (typically n equals 8, 10, or 12, but for this problem, n will range from 2 up to 26). The board has squares colored red and black, and all pieces move only on the black squares. Red and Black squares alternate, so that no two squares that share a side are ever of the same color. The two players are called Black and White, and their pieces are so colored. There are two kinds of pieces, Checkers and Kings, but for this problem, we will only be concerned with Kings. Kings may jump a piece of the other color in one diagonal hop, capturing the piece (removing it from the board). If such a capture is possible, the jumping piece may continue jumping and capturing pieces of the other color until no more jumps are possible. A King may jump in any of the four diagonal directions. In order to perform a jump, the piece jumped must be immediately adjacent (diagonally) to the piece jumping, and the square on the other side of the jumped piece must be vacant. In this problem, it is Black’s turn to move. Given a position of checkers, you must determine if it is possible for a Black King to jump all of White’s Kings in a single move, and if so, how many Black Kings are able to do so. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains an integer n ($2 \\le n \\le 26$), the size of the board. The following n lines describe the board. Each line will contain exactly n characters, and each character will be one of ’.’, ’_’, ’B’, or ’W’, indicating the contents of that square, as follows: . Indicates a Red square. No Kings may be placed on a Red square. _ indicates a Black square that is unoccupied. B indicates a Black square with a Black King. W indicates a Black square with a White King. You may assume that the given board is well-formed; that is, Black and Red squares will alternate through every row and every column, and no Kings will be on any Red square. Output Output a single integer indicating the number of Black Kings that can capture all of the White Kings in a single move.",
+  "ProblemDescriptionHtml": "<p>Checkers is played on a square <span class=\"tex2jax_process\">$n \\times n$</span> grid (typically<span class=\"tex2jax_process\">$n$</span> equals <span class=\"tex2jax_process\">$8$</span>, <span class=\"tex2jax_process\">$10$</span>, or <span class=\"tex2jax_process\">$12$</span>, but for this problem,<span class=\"tex2jax_process\">$n$</span> will range from<span class=\"tex2jax_process\">$2$</span> up to <span class=\"tex2jax_process\">$26$</span>). The board has squares coloredred and black, and all pieces move only on the black squares.Red and Black squares alternate, so that no two squares thatshare a side are ever of the same color. The two players arecalled Black and White, and their pieces are so colored. Thereare two kinds of pieces, Checkers and Kings, but for thisproblem, we will only be concerned with Kings. Kings may jump apiece of the other color in one diagonal hop, capturing thepiece (removing it from the board). If such a capture ispossible, the jumping piece may continue jumping and capturingpieces of the other color until no more jumps are possible. AKing may jump in any of the four diagonal directions.</p><p>In order to perform a jump, the piece jumped must beimmediately adjacent (diagonally) to the piece jumping, and thesquare on the other side of the jumped piece must bevacant.</p><div class=\"figure\"><center><img src=\"/problems/checkers/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{checkersser2015.png}\" style=\"width:50.00%\"></center></div><p>In this problem, it is Black’s turn to move. Given aposition of checkers, you must determine if it is possible fora Black King to jump all of White’s Kings in a single move, andif so, how many Black Kings are able to do so.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 26$</span>), the size of the board. The following<span class=\"tex2jax_process\">$n$</span> lines describe theboard. Each line will contain exactly <span class=\"tex2jax_process\">$n$</span> characters, and each characterwill be one of <tt class=\"ttfamily\">’.’</tt>, <tt class=\"ttfamily\">’_’</tt>, <tt class=\"ttfamily\">’B’</tt>, or<tt class=\"ttfamily\">’W’</tt>, indicating the contents of thatsquare, as follows:</p><dl class=\"description\"><dt><tt class=\"ttfamily\">.</tt></dt><dd><p>Indicates a Red square. No Kings may be placed on a Redsquare.</p></dd><dt><tt class=\"ttfamily\">_</tt></dt><dd><p>indicates a Black square that is unoccupied.</p></dd><dt><tt class=\"ttfamily\">B</tt></dt><dd><p>indicates a Black square with a Black King.</p></dd><dt><tt class=\"ttfamily\">W</tt></dt><dd><p>indicates a Black square with a White King.</p></dd></dl><p>You may assume that the given board is well-formed; that is,Black and Red squares will alternate through every row andevery column, and no Kings will be on any Red square.</p><h2>Output</h2><p>Output a single integer indicating the number of Black Kingsthat can capture all of the White Kings in a single move.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 26$</span>), the size of the board. The following<span class=\"tex2jax_process\">$n$</span> lines describe theboard. Each line will contain exactly <span class=\"tex2jax_process\">$n$</span> characters, and each characterwill be one of <tt class=\"ttfamily\">’.’</tt>, <tt class=\"ttfamily\">’_’</tt>, <tt class=\"ttfamily\">’B’</tt>, or<tt class=\"ttfamily\">’W’</tt>, indicating the contents of thatsquare, as follows:</p><dl class=\"description\"><dt><tt class=\"ttfamily\">.</tt></dt><dd><p>Indicates a Red square. No Kings may be placed on a Redsquare.</p></dd><dt><tt class=\"ttfamily\">_</tt></dt><dd><p>indicates a Black square that is unoccupied.</p></dd><dt><tt class=\"ttfamily\">B</tt></dt><dd><p>indicates a Black square with a Black King.</p></dd><dt><tt class=\"ttfamily\">W</tt></dt><dd><p>indicates a Black square with a White King.</p></dd></dl><p>You may assume that the given board is well-formed; that is,Black and Red squares will alternate through every row andevery column, and no Kings will be on any Red square.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input contains an integer n ($2 \\le n \\le 26$), the size of the board. The following n lines describe the board. Each line will contain exactly n characters, and each character will be one of ’.’, ’_’, ’B’, or ’W’, indicating the contents of that square, as follows: . Indicates a Red square. No Kings may be placed on a Red square. _ indicates a Black square that is unoccupied. B indicates a Black square with a Black King. W indicates a Black square with a White King. You may assume that the given board is well-formed; that is, Black and Red squares will alternate through every row and every column, and no Kings will be on any Red square."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer indicating the number of Black Kingsthat can capture all of the White Kings in a single move.</p>",
+    "text": "Output a single integer indicating the number of Black Kings that can capture all of the White Kings in a single move."
+  },
+  "SampleIO": [
+    {
+      "input": "8\n._._._._\n_._._._.\n.W._.B._\n_.W.W._.\n.W.B._._\n_._._._.\n.W._.W._\n_._._._.",
+      "output": "0"
+    },
+    {
+      "input": "10\n._._._._._\n_.W.W._._.\n._._._._._\n_.W.W._._.\n._._._._._\n_.W.W.W.W.\n._._._._._\n_.W.W.W.W.\n.B.B.B._._\n_._._._._.",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.9",
+    "difficultyLabel": "Hard",
+    "source": "2015 Southeast USA Regionals Division 1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "830",
+    "fullSolves": "44",
+    "ratio": "46%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "95"
+    ]
+  }
+}

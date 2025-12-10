@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/deckrandomisation",
+  "ProblemTitle": "Deck Randomisation",
+  "ProblemSlug": "deckrandomisation",
+  "ProblemDescription": "CC-BY-SA 4.0 By Alexey Musulev on wikimedia.org Alice and Bob love playing Don’tminion, which typically involves a lot of shuffling of decks of different sizes. Because they play so often, they are not only very quick at shuffling, but also very consistent. Each time Alice shuffles her deck, her cards get permuted in the same way, just like Bob always permutes his cards the same way when he shuffles them. This isn’t good for playing games, but raises an interesting question. They know that if they take turns shuffling, then at some point the deck will end up ordered in the same way as when they started. Alice shuffles once first, then Bob shuffles once, then Alice shuffles again, et cetera. They start with a sorted deck. What they do not know, however, is how many shuffles it will take before the deck is sorted again. Can you help them compute how many shuffles it will take? As Alice and Bob can only do 10^{12} shuffles in the limited time they have, any number strictly larger than this should be returned as huge instead. Input The first line contains a single integer 1<= n<= 10^5, the number of cards in the deck. The second line contains n distinct integers $1<= a_1, a_2, \\dotsc , a_ n <= n, where a_ i$ is the new position of the card previously at position i when Alice shuffles the deck. The third line contains n distinct integers $1<= b_1,b_2,\\dotsc , b_ n<= n, where b_ i$ is the new position of the card previously at position i when Bob shuffles the deck. Output Output a single positive integer m > 0, the minimal number of shuffles required to sort the deck, or huge when this number is strictly larger than 10^{12}.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/deckrandomisation/file/statement/en/img-0001.jpg\" alt=\"/problems/deckrandomisation/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">CC-BY-SA 4.0 By Alexey Musulev on wikimedia.org</div></div><p>Alice and Bob love playing Don’tminion, which typicallyinvolves a lot of shuffling of decks of different sizes.Because they play so often, they are not only very quick atshuffling, but also very consistent. Each time Alice shufflesher deck, her cards get permuted in the same way, just like Bobalways permutes his cards the same way when he shuffles them.This isn’t good for playing games, but raises an interestingquestion.</p><p>They know that if they take turns shuffling, then at somepoint the deck will end up ordered in the same way as when theystarted. Alice shuffles once first, then Bob shuffles once,then Alice shuffles again, et cetera. They start with a sorteddeck. What they do not know, however, is how many shuffles itwill take before the deck is sorted again.</p><p>Can you help them compute how many shuffles it will take? AsAlice and Bob can only do <span class=\"tex2jax_process\">$10^{12}$</span> shuffles in the limited timethey have, any number strictly larger than this should bereturned as <tt class=\"ttfamily\">huge</tt> instead.</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains a single integer <span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, the number ofcards in the deck.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$1\\leq a_1, a_2, \\dotsc , a_ n \\leqn$</span>, where <span class=\"tex2jax_process\">$a_i$</span> is the new position of the card previously atposition <span class=\"tex2jax_process\">$i$</span> whenAlice shuffles the deck.</p></li><li><p>The third line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$1\\leq b_1,b_2,\\dotsc , b_ n\\leqn$</span>, where <span class=\"tex2jax_process\">$b_i$</span> is the new position of the card previously atposition <span class=\"tex2jax_process\">$i$</span> when Bobshuffles the deck.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Output a single positive integer <span class=\"tex2jax_process\">$m &gt; 0$</span>, the minimal number ofshuffles required to sort the deck, or <tt class=\"ttfamily\">huge</tt> when this number is strictly largerthan <span class=\"tex2jax_process\">$10^{12}$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains a single integer <span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>, the number ofcards in the deck.</p></li><li><p>The second line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$1\\leq a_1, a_2, \\dotsc , a_ n \\leqn$</span>, where <span class=\"tex2jax_process\">$a_i$</span> is the new position of the card previously atposition <span class=\"tex2jax_process\">$i$</span> whenAlice shuffles the deck.</p></li><li><p>The third line contains <span class=\"tex2jax_process\">$n$</span> distinct integers <span class=\"tex2jax_process\">$1\\leq b_1,b_2,\\dotsc , b_ n\\leqn$</span>, where <span class=\"tex2jax_process\">$b_i$</span> is the new position of the card previously atposition <span class=\"tex2jax_process\">$i$</span> when Bobshuffles the deck.</p></li></ul>",
+    "text": "The first line contains a single integer 1<= n<= 10^5, the number of cards in the deck. The second line contains n distinct integers $1<= a_1, a_2, \\dotsc , a_ n <= n, where a_ i$ is the new position of the card previously at position i when Alice shuffles the deck. The third line contains n distinct integers $1<= b_1,b_2,\\dotsc , b_ n<= n, where b_ i$ is the new position of the card previously at position i when Bob shuffles the deck."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Output a single positive integer <span class=\"tex2jax_process\">$m &gt; 0$</span>, the minimal number ofshuffles required to sort the deck, or <tt class=\"ttfamily\">huge</tt> when this number is strictly largerthan <span class=\"tex2jax_process\">$10^{12}$</span>.</p></li></ul>",
+    "text": "Output a single positive integer m > 0, the minimal number of shuffles required to sort the deck, or huge when this number is strictly larger than 10^{12}."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 3 1\n3 1 2",
+      "output": "2"
+    },
+    {
+      "input": "6\n5 1 6 3 2 4\n4 6 5 1 3 2",
+      "output": "5"
+    },
+    {
+      "input": "8\n1 4 2 6 7 8 5 3\n3 6 8 4 7 1 5 2",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1080",
+    "fullSolves": "24",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

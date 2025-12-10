@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/disposableswitches",
+  "ProblemTitle": "Disposable Switches",
+  "ProblemSlug": "disposableswitches",
+  "ProblemDescription": "Picture by Ted Sakshaug on Flickr, cc by Having recently been hired by Netwerc Industries as a network engineer, your first task is to assess their large and dated office network. After mapping out the entire network, which consists of network switches and cables between them, you get a hunch that, not only are some of the switches redundant, some of them are not used at all! Before presenting this to your boss, you decide to make a program to test your claims. The data you have gathered consists of the map of the network, as well as the length of each cable. While you do not know the exact time it takes to send a network packet across each cable, you know that it can be calculated as \\ell / v + c, where \\ell is the length of the cable, v is the propagation speed of the cable, and c is the overhead of transmitting the packet on and off the cable. You have not been able to measure v and c. The only thing you know about them is that they are real numbers satisfying v > 0 and c \\ge 0, and that they are the same for all cables. You also know that when a network packet is being transmitted from one switch to another, the network routing algorithms will ensure that the packet takes an optimal path—a path that minimises the total transit time. Given the map of the network and the length of each cable, determine which switches could never possibly be part of an optimal path when transmitting a network packet from switch 1 to switch n, no matter what the values of v and c are. Input The input consists of: One line with two integers n, m (2 <= n <= 2\\, 000, 1 <= m <= 10^4), the number of switches and the number of cables in the network. The switches are numbered from 1 to n. m lines, each with three integers a, b and \\ell (1 <= a, b <= n, 1<= \\ell <= 10^9), representing a network cable of length \\ell connecting switches a and b. There is at most one cable connecting a given pair of switches, and no cable connects a switch to itself. It is guaranteed that there exists a path between every pair of switches. Output First output a line with an integer k, the number of switches that could never possibly be part of an optimal path when a packet is transmitted from switch 1 to switch n. Then output a line with k integers, the indices of the k unused switches, in increasing order.",
+  "ProblemDescriptionHtml": "<div style=\"width:42.00%\" class=\"illustration\"><img src=\"/problems/disposableswitches/file/statement/en/img-0001.jpg\" alt=\"/problems/disposableswitches/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://flic.kr/p/7AMDgK\">Picture</a> by TedSakshaug on Flickr, cc by</div></div>Having recently been hired by Netwerc Industries as anetwork engineer, your first task is to assess their large anddated office network. After mapping out the entire network,which consists of network switches and cables between them, youget a hunch that, not only are some of the switches redundant,some of them are not used at all! Before presenting this toyour boss, you decide to make a program to test your claims.<p>The data you have gathered consists of the map of thenetwork, as well as the length of each cable. While you do notknow the exact time it takes to send a network packet acrosseach cable, you know that it can be calculated as <span class=\"tex2jax_process\">$\\ell / v + c$</span>, where</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$\\ell $</span> is thelength of the cable,</p></li><li><p><span class=\"tex2jax_process\">$v$</span> is thepropagation speed of the cable, and</p></li><li><p><span class=\"tex2jax_process\">$c$</span> is the overheadof transmitting the packet on and off the cable.</p></li></ul><p>You have not been able to measure <span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$c$</span>. The only thing you know aboutthem is that they are real numbers satisfying <span class=\"tex2jax_process\">$v &gt; 0$</span> and <span class=\"tex2jax_process\">$c \\ge 0$</span>, and that they are the samefor all cables. You also know that when a network packet isbeing transmitted from one switch to another, the networkrouting algorithms will ensure that the packet takes an<em>optimal path</em>—a path that minimises the total transittime.</p><p>Given the map of the network and the length of each cable,determine which switches could never possibly be part of anoptimal path when transmitting a network packet from switch<span class=\"tex2jax_process\">$1$</span> to switch <span class=\"tex2jax_process\">$n$</span>, no matter what the values of<span class=\"tex2jax_process\">$v$</span> and <span class=\"tex2jax_process\">$c$</span> are.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 2\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^4$</span>),the number of switches and the number of cables in thenetwork. The switches are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> and <span class=\"tex2jax_process\">$\\ell $</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$1\\leq \\ell \\leq 10^9$</span>),representing a network cable of length <span class=\"tex2jax_process\">$\\ell $</span> connecting switches<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>There is at most one cable connecting a given pair ofswitches, and no cable connects a switch to itself. It isguaranteed that there exists a path between every pair ofswitches.</p><h2>Output</h2><p>First output a line with an integer <span class=\"tex2jax_process\">$k$</span>, the number of switches that couldnever possibly be part of an optimal path when a packet istransmitted from switch <span class=\"tex2jax_process\">$1$</span> to switch <span class=\"tex2jax_process\">$n$</span>. Then output a line with<span class=\"tex2jax_process\">$k$</span> integers, the indicesof the <span class=\"tex2jax_process\">$k$</span> unusedswitches, in increasing order.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 2\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\leq m \\leq 10^4$</span>),the number of switches and the number of cables in thenetwork. The switches are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith three integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> and <span class=\"tex2jax_process\">$\\ell $</span> (<span class=\"tex2jax_process\">$1 \\leq a, b \\leq n$</span>, <span class=\"tex2jax_process\">$1\\leq \\ell \\leq 10^9$</span>),representing a network cable of length <span class=\"tex2jax_process\">$\\ell $</span> connecting switches<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>.</p></li></ul><p>There is at most one cable connecting a given pair ofswitches, and no cable connects a switch to itself. It isguaranteed that there exists a path between every pair ofswitches.</p>",
+    "text": "The input consists of: One line with two integers n, m (2 <= n <= 2\\, 000, 1 <= m <= 10^4), the number of switches and the number of cables in the network. The switches are numbered from 1 to n. m lines, each with three integers a, b and \\ell (1 <= a, b <= n, 1<= \\ell <= 10^9), representing a network cable of length \\ell connecting switches a and b. There is at most one cable connecting a given pair of switches, and no cable connects a switch to itself. It is guaranteed that there exists a path between every pair of switches."
+  },
+  "OutputSection": {
+    "html": "<p>First output a line with an integer <span class=\"tex2jax_process\">$k$</span>, the number of switches that couldnever possibly be part of an optimal path when a packet istransmitted from switch <span class=\"tex2jax_process\">$1$</span> to switch <span class=\"tex2jax_process\">$n$</span>. Then output a line with<span class=\"tex2jax_process\">$k$</span> integers, the indicesof the <span class=\"tex2jax_process\">$k$</span> unusedswitches, in increasing order.</p>",
+    "text": "First output a line with an integer k, the number of switches that could never possibly be part of an optimal path when a packet is transmitted from switch 1 to switch n. Then output a line with k integers, the indices of the k unused switches, in increasing order."
+  },
+  "SampleIO": [
+    {
+      "input": "7 8\n1 2 2\n1 3 1\n1 4 3\n2 6 1\n2 7 2\n3 5 1\n4 7 2\n5 7 1",
+      "output": "2\n4 6"
+    },
+    {
+      "input": "5 6\n1 2 2\n2 3 2\n3 5 2\n1 4 3\n4 5 3\n1 5 6",
+      "output": "0"
+    },
+    {
+      "input": "5 6\n1 2 2\n2 3 1\n3 5 2\n1 4 3\n4 5 3\n1 5 6",
+      "output": "1\n4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Nils Gustafsson"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.19",
+    "shortest": "1235",
+    "fullSolves": "44",
+    "ratio": "63%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

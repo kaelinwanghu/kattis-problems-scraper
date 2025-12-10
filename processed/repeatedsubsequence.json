@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/repeatedsubsequence",
+  "ProblemTitle": "Repeated Subsequence",
+  "ProblemSlug": "repeatedsubsequence",
+  "ProblemDescription": "You are given a string s. Find the longest string t such that t appears as a subsequence of s at least twice. A string t is a subsequence of s if you can highlight some characters of s such that, when read in order from left to right, they form the string t. For example, aca is a substring of abeacbad, because we can highlight indices 4, 5, and 7, as shown below. We say a string t appears as a subsequence at least twice if there are two different sets of indices of s that can be highlighted to form t. Two sets are considered different if there is at least one position that is included in one set but not the other. For example, aca appears as a subsequence of abeacbad at least twice because we can highlight either of the below sets of indices (note that it is not the longest such subsequence): Input The first line of the input contains a single integer t (1 \\le t \\le 10^4) —the number of test cases. The description of the test cases follows. The first line of each test case contains a single integer n (1 \\le n \\le 2* 10^5) —the size of the string s. The second line of each test case contains n lowercase letters —the string s. It is guaranteed that the sum of n over all test cases does not exceed 2* 10^5. Output For each test case, if no subsequence of s appears multiple times, print -1. Otherwise, output the longest string t that appears as a subsequence of s multiple times. If there are multiple solutions, print any.",
+  "ProblemDescriptionHtml": "<p>You are given a string <span class=\"tex2jax_process\">$s$</span>. Find the <b class=\"bfseries\">longest</b> string <span class=\"tex2jax_process\">$t$</span> such that <span class=\"tex2jax_process\">$t$</span> appears as a subsequence of<span class=\"tex2jax_process\">$s$</span> at least twice.</p><p>A string <span class=\"tex2jax_process\">$t$</span> is asubsequence of <span class=\"tex2jax_process\">$s$</span> if youcan highlight some characters of <span class=\"tex2jax_process\">$s$</span> such that, when read in order fromleft to right, they form the string <span class=\"tex2jax_process\">$t$</span>. For example, <span class=\"tex2jax_process\">$aca$</span> is a substring of <span class=\"tex2jax_process\">$abeacbad$</span>, because we can highlightindices <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, and <span class=\"tex2jax_process\">$7$</span>, as shown below.</p><center><img src=\"/problems/repeatedsubsequence/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.75]{onesubseq.png}\" style=\"width:; height:\"></center><p>We say a string <span class=\"tex2jax_process\">$t$</span>appears as a subsequence at least twice if there are twodifferent sets of indices of <span class=\"tex2jax_process\">$s$</span> that can be highlighted to form<span class=\"tex2jax_process\">$t$</span>. Two sets areconsidered different if there is <b class=\"bfseries\">atleast</b> one position that is included in one set but not theother. For example, <span class=\"tex2jax_process\">$aca$</span>appears as a subsequence of <span class=\"tex2jax_process\">$abeacbad$</span> at least twice because wecan highlight either of the below sets of indices (note that itis not the longest such subsequence):</p><center><img src=\"/problems/repeatedsubsequence/file/statement/en/img-0002.png\" alt=\"\\includegraphics[scale=0.75]{twosubseq.png}\" style=\"width:; height:\"></center><h2>Input</h2><p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le 10^4$</span>)&nbsp;—the numberof test cases. The description of the test cases follows.</p><p>The first line of each test case contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 2\\cdot 10^5$</span>)&nbsp;—thesize of the string <span class=\"tex2jax_process\">$s$</span>.</p><p>The second line of each test case contains <span class=\"tex2jax_process\">$n$</span> lowercase letters&nbsp;—the string<span class=\"tex2jax_process\">$s$</span>.</p><p>It is guaranteed that the sum of <span class=\"tex2jax_process\">$n$</span> over all test cases does notexceed <span class=\"tex2jax_process\">$2\\cdot 10^5$</span>.</p><h2>Output</h2><p>For each test case, if no subsequence of <span class=\"tex2jax_process\">$s$</span> appears multiple times, print<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output the longest string <span class=\"tex2jax_process\">$t$</span> that appears as a subsequence of<span class=\"tex2jax_process\">$s$</span> multiple times.</p><p>If there are multiple solutions, print any.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains a single integer<span class=\"tex2jax_process\">$t$</span> (<span class=\"tex2jax_process\">$1 \\le t \\le 10^4$</span>)&nbsp;—the numberof test cases. The description of the test cases follows.</p><p>The first line of each test case contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 2\\cdot 10^5$</span>)&nbsp;—thesize of the string <span class=\"tex2jax_process\">$s$</span>.</p><p>The second line of each test case contains <span class=\"tex2jax_process\">$n$</span> lowercase letters&nbsp;—the string<span class=\"tex2jax_process\">$s$</span>.</p><p>It is guaranteed that the sum of <span class=\"tex2jax_process\">$n$</span> over all test cases does notexceed <span class=\"tex2jax_process\">$2\\cdot 10^5$</span>.</p>",
+    "text": "The first line of the input contains a single integer t (1 \\le t \\le 10^4) —the number of test cases. The description of the test cases follows. The first line of each test case contains a single integer n (1 \\le n \\le 2* 10^5) —the size of the string s. The second line of each test case contains n lowercase letters —the string s. It is guaranteed that the sum of n over all test cases does not exceed 2* 10^5."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, if no subsequence of <span class=\"tex2jax_process\">$s$</span> appears multiple times, print<span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output the longest string <span class=\"tex2jax_process\">$t$</span> that appears as a subsequence of<span class=\"tex2jax_process\">$s$</span> multiple times.</p><p>If there are multiple solutions, print any.</p>",
+    "text": "For each test case, if no subsequence of s appears multiple times, print -1. Otherwise, output the longest string t that appears as a subsequence of s multiple times. If there are multiple solutions, print any."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n1\nh\n3\naab\n3\nxyz\n7\nababbab\n9\nabceyzvpa\n8\nrepeated\n11\nsubsequence",
+      "output": "-1\nab\n-1\nababab\na\nreated\nsubseque"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Joseph Durie"
+    ],
+    "source": "Rutgers Spring Contest",
+    "licenseUrl": "https://creativecommons.org/about/pdm",
+    "fastest": "0.00",
+    "shortest": "112",
+    "fullSolves": "35",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

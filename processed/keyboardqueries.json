@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/keyboardqueries",
+  "ProblemTitle": "Keyboard Queries",
+  "ProblemSlug": "keyboardqueries",
+  "ProblemDescription": "Katrín and her friends are university students, and they go to a seminar every week. At the start of each seminar, the professor divides the students into groups randomly. Katrín and her friends dislike random groups, they want to form a group together so they can chat with each other and not get to know the other students. The professor has a secret string S consisting of n characters on their computer. This string acts as a seed for the random group generation. When generating groups, a program manager is ran with a substring of S as input. But sometimes, the professor mistypes and writes manacher instead. This will indicate that the substring is a palindrome. Maybe Katrín can use this information to predict what the group division will look like? There is a secret string S with n characters in an unknown alphabet. You are given q queries of two types. 1 l r: This means that the substring of S at indices l through r is a palindrome. 2 a b x y: This means that you should determine whether the substring at indices a though b is equal to the substring at indices x through y, given the information in the previous queries. Input The first line of input contains two integers n and q ($1 <= n <= 10^5, 1 <= q <= 2 * 10^5$), the number of characters in the unknown string and the number of queries. The following q lines each start with a 1 or a 2 indicating the type of query. For queries of type 1, two integers l and r follow (1 <= l <= r <= n), meaning that the corresponding substring of S is a palindrome. For queries of type 2, four integers a,b,x,y follow (1 <= a <= b <= n, 1 <= x <= y <= n), meaning that you should determine whether those two substrings are equal or not. Output For each query of the second kind print “Equal” if the substrings must be equal, “Not equal” if the substrings can’t be equal, and “Unknown” if either possibility could be true given the information thus far.",
+  "ProblemDescriptionHtml": "<p>Katrín and her friends are university students, and they goto a seminar every week. At the start of each seminar, theprofessor divides the students into groups randomly. Katrín andher friends dislike random groups, they want to form a grouptogether so they can chat with each other and not get to knowthe other students. The professor has a secret string<span class=\"tex2jax_process\">$S$</span> consisting of<span class=\"tex2jax_process\">$n$</span> characters on theircomputer. This string acts as a seed for the random groupgeneration. When generating groups, a program <tt>manager</tt>is ran with a substring of <span class=\"tex2jax_process\">$S$</span> as input. But sometimes, theprofessor mistypes and writes <tt>manacher</tt> instead. Thiswill indicate that the substring is a palindrome. Maybe Katríncan use this information to predict what the group divisionwill look like?</p><p>There is a secret string <span class=\"tex2jax_process\">$S$</span> with <span class=\"tex2jax_process\">$n$</span> characters in an unknown alphabet.You are given <span class=\"tex2jax_process\">$q$</span> queriesof two types.</p><ul class=\"itemize\"><li><p><tt>1 l r</tt>: This means that the substring of<span class=\"tex2jax_process\">$S$</span> at indices<span class=\"tex2jax_process\">$l$</span> through<span class=\"tex2jax_process\">$r$</span> is apalindrome.</p></li><li><p><tt>2 a b x y</tt>: This means that you should determinewhether the substring at indices <span class=\"tex2jax_process\">$a$</span> though <span class=\"tex2jax_process\">$b$</span> is equal to the substring atindices <span class=\"tex2jax_process\">$x$</span> through<span class=\"tex2jax_process\">$y$</span>, given theinformation in the previous queries.</p></li></ul><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leqq \\leq 2 \\cdot 10^5$</span>), the number of characters in theunknown string and the number of queries.</p><p>The following <span class=\"tex2jax_process\">$q$</span> lineseach start with a <span class=\"tex2jax_process\">$1$</span> or a<span class=\"tex2jax_process\">$2$</span> indicating the type ofquery. For queries of type <span class=\"tex2jax_process\">$1$</span>, two integers <span class=\"tex2jax_process\">$l$</span> and <span class=\"tex2jax_process\">$r$</span> follow (<span class=\"tex2jax_process\">$1 \\leq l \\leq r \\leq n$</span>), meaningthat the corresponding substring of <span class=\"tex2jax_process\">$S$</span> is a palindrome. For queries oftype <span class=\"tex2jax_process\">$2$</span>, four integers<span class=\"tex2jax_process\">$a,b,x,y$</span> follow(<span class=\"tex2jax_process\">$1 \\leq a \\leq b \\leq n$</span>,<span class=\"tex2jax_process\">$1 \\leq x \\leq y \\leq n$</span>),meaning that you should determine whether those two substringsare equal or not.</p><h2>Output</h2><p>For each query of the second kind print “Equal” if thesubstrings must be equal, “Not equal” if the substrings can’tbe equal, and “Unknown” if either possibility could be truegiven the information thus far.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leqq \\leq 2 \\cdot 10^5$</span>), the number of characters in theunknown string and the number of queries.</p><p>The following <span class=\"tex2jax_process\">$q$</span> lineseach start with a <span class=\"tex2jax_process\">$1$</span> or a<span class=\"tex2jax_process\">$2$</span> indicating the type ofquery. For queries of type <span class=\"tex2jax_process\">$1$</span>, two integers <span class=\"tex2jax_process\">$l$</span> and <span class=\"tex2jax_process\">$r$</span> follow (<span class=\"tex2jax_process\">$1 \\leq l \\leq r \\leq n$</span>), meaningthat the corresponding substring of <span class=\"tex2jax_process\">$S$</span> is a palindrome. For queries oftype <span class=\"tex2jax_process\">$2$</span>, four integers<span class=\"tex2jax_process\">$a,b,x,y$</span> follow(<span class=\"tex2jax_process\">$1 \\leq a \\leq b \\leq n$</span>,<span class=\"tex2jax_process\">$1 \\leq x \\leq y \\leq n$</span>),meaning that you should determine whether those two substringsare equal or not.</p>",
+    "text": "The first line of input contains two integers n and q ($1 <= n <= 10^5, 1 <= q <= 2 * 10^5$), the number of characters in the unknown string and the number of queries. The following q lines each start with a 1 or a 2 indicating the type of query. For queries of type 1, two integers l and r follow (1 <= l <= r <= n), meaning that the corresponding substring of S is a palindrome. For queries of type 2, four integers a,b,x,y follow (1 <= a <= b <= n, 1 <= x <= y <= n), meaning that you should determine whether those two substrings are equal or not."
+  },
+  "OutputSection": {
+    "html": "<p>For each query of the second kind print “Equal” if thesubstrings must be equal, “Not equal” if the substrings can’tbe equal, and “Unknown” if either possibility could be truegiven the information thus far.</p>",
+    "text": "For each query of the second kind print “Equal” if the substrings must be equal, “Not equal” if the substrings can’t be equal, and “Unknown” if either possibility could be true given the information thus far."
+  },
+  "SampleIO": [
+    {
+      "input": "6 8\n1 1 6\n2 1 1 6 6\n2 1 2 5 6\n2 1 3 5 6\n1 1 3\n2 1 3 4 6\n2 4 4 6 6\n2 2 3 4 5",
+      "output": "Equal\nUnknown\nNot equal\nEqual\nEqual\nUnknown"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Atli Fannar Franklín"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.15",
+    "shortest": "1824",
+    "fullSolves": "51",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

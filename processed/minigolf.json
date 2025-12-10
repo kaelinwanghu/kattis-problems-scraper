@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/minigolf",
+  "ProblemTitle": "Miniature Golf",
+  "ProblemSlug": "minigolf",
+  "ProblemDescription": "A group of friends has just played a round of miniature golf. Miniature golf courses consist of a number of holes. Each player takes a turn to play each hole by hitting a ball repeatedly until it drops into the hole. A player’s score on that hole is the number of times they hit the ball. To prevent incompetent players slowing down the game too much, there is also an upper limit $\\ell $ (a positive integer) on the score: if a player has hit the ball \\ell times without the ball dropping into the hole, the score for that hole is recorded as $\\ell $ and that player’s turn is over. The total score of each player is simply the sum of their scores on all the holes. Naturally, a lower score is considered better. There is only one problem: none of the players can remember the value of the integer $\\ell $. They decide that they will not apply any upper limit while playing, allowing each player to keep playing until the ball drops into the hole. After the game they intend to look up the value of \\ell and adjust the scores, replacing any score on a hole that is larger than \\ell with \\ell . The game has just finished, but the players have not yet looked up \\ell . They wonder what their best possible ranks are. For this problem, the rank of a player is the number of players who achieved an equal or lower total score after the scores are adjusted with \\ell . For example, if the adjusted scores of the players are 3, 5, 5, 4, and 3, then their ranks are 2, 5, 5, 3 and 2 respectively. Given the scores of the players on each hole, determine the smallest possible rank for each player. Input The first line of input contains two integers p and h, where p ($2 \\le p \\le 500$) is the number of players and h (1 \\le h \\le 50) is the number of holes. The next p lines each contain h positive integers. The $j^{\\text {th}} number on the i^{\\text {th}}$ of these lines is the score for player i on hole j, and does not exceed 10^9. Output Output a line with the minimum possible rank for each player, in the same order as players are listed in the input.",
+  "ProblemDescriptionHtml": "<p>A group of friends has just played a round of miniaturegolf. Miniature golf courses consist of a number of holes. Eachplayer takes a turn to play each hole by hitting a ballrepeatedly until it drops into the hole. A player’s score onthat hole is the number of times they hit the ball. To preventincompetent players slowing down the game too much, there isalso an upper limit <span class=\"tex2jax_process\">$\\ell$</span> (a positive integer) on the score: if a player has hitthe ball <span class=\"tex2jax_process\">$\\ell $</span> timeswithout the ball dropping into the hole, the score for thathole is recorded as <span class=\"tex2jax_process\">$\\ell$</span> and that player’s turn is over. The total score ofeach player is simply the sum of their scores on all the holes.Naturally, a lower score is considered better.</p><p>There is only one problem: none of the players can rememberthe value of the integer <span class=\"tex2jax_process\">$\\ell$</span>. They decide that they will not apply any upper limitwhile playing, allowing each player to keep playing until theball drops into the hole. After the game they intend to look upthe value of <span class=\"tex2jax_process\">$\\ell $</span> andadjust the scores, replacing any score on a hole that is largerthan <span class=\"tex2jax_process\">$\\ell $</span> with<span class=\"tex2jax_process\">$\\ell $</span>.</p><p>The game has just finished, but the players have not yetlooked up <span class=\"tex2jax_process\">$\\ell $</span>. Theywonder what their best possible ranks are. For this problem,the <em>rank</em> of a player is the number of players whoachieved an equal or lower total score after the scores areadjusted with <span class=\"tex2jax_process\">$\\ell $</span>. Forexample, if the adjusted scores of the players are <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$4$</span>, and <span class=\"tex2jax_process\">$3$</span>, then their ranks are <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$2$</span> respectively.</p><p>Given the scores of the players on each hole, determine thesmallest possible rank for each player.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$h$</span>, where <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$2\\le p \\le 500$</span>) is the number of players and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1 \\le h \\le 50$</span>) is the number ofholes. The next <span class=\"tex2jax_process\">$p$</span> lineseach contain <span class=\"tex2jax_process\">$h$</span> positiveintegers. The <span class=\"tex2jax_process\">$j^{\\text{th}}$</span> number on the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> of these lines is thescore for player <span class=\"tex2jax_process\">$i$</span> onhole <span class=\"tex2jax_process\">$j$</span>, and does notexceed <span class=\"tex2jax_process\">$10^9$</span>.</p><h2>Output</h2><p>Output a line with the minimum possible rank for eachplayer, in the same order as players are listed in theinput.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$h$</span>, where <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$2\\le p \\le 500$</span>) is the number of players and<span class=\"tex2jax_process\">$h$</span> (<span class=\"tex2jax_process\">$1 \\le h \\le 50$</span>) is the number ofholes. The next <span class=\"tex2jax_process\">$p$</span> lineseach contain <span class=\"tex2jax_process\">$h$</span> positiveintegers. The <span class=\"tex2jax_process\">$j^{\\text{th}}$</span> number on the <span class=\"tex2jax_process\">$i^{\\text {th}}$</span> of these lines is thescore for player <span class=\"tex2jax_process\">$i$</span> onhole <span class=\"tex2jax_process\">$j$</span>, and does notexceed <span class=\"tex2jax_process\">$10^9$</span>.</p>",
+    "text": "The first line of input contains two integers p and h, where p ($2 \\le p \\le 500$) is the number of players and h (1 \\le h \\le 50) is the number of holes. The next p lines each contain h positive integers. The $j^{\\text {th}} number on the i^{\\text {th}}$ of these lines is the score for player i on hole j, and does not exceed 10^9."
+  },
+  "OutputSection": {
+    "html": "<p>Output a line with the minimum possible rank for eachplayer, in the same order as players are listed in theinput.</p>",
+    "text": "Output a line with the minimum possible rank for each player, in the same order as players are listed in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n2 2 2\n4 2 1\n4 4 1",
+      "output": "1\n2\n2"
+    },
+    {
+      "input": "6 4\n3 1 2 2\n4 3 2 2\n6 6 3 2\n7 3 4 3\n3 4 2 4\n2 3 3 5",
+      "output": "1\n2\n5\n5\n4\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "source": "ACM-ICPC World Finals 2019",
+    "fastest": "0.74",
+    "shortest": "983",
+    "fullSolves": "113",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "174"
+    ]
+  }
+}

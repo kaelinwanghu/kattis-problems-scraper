@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/icecream",
+  "ProblemTitle": "Ice Cream",
+  "ProblemSlug": "icecream",
+  "ProblemDescription": "Ice cream is a difficult topic. You are at the ice cream store and have some trouble deciding how you want your ice cream. How many scoops? What flavours? In what order? The only way to ensure that you are making the right decisions is to approach the problem systematically. Therefore, you examine each of the k flavours and estimate that the tastiness of a scoop of the ith flavour is t_ i. However, you are aware that some flavours complement each other, resulting in a tastiness greater than the sum of the individual flavours, whereas others just do not go very well together. Therefore, you have estimated the additional tastiness experienced whenever a scoop of one flavour is directly on top of a scoop of another, and what happens when you put two scoops of the same flavour on top of each other. The additional tastiness experienced whenever flavour i is on top of flavour j is u_{i,j}. Of course, you would like to maximize the total tastiness of your ice cream, but there are two problems. Firstly, your stomach is, regrettably, finite. Therefore, you do not want to order more that n scoops. You may order fewer scoops, if this is better. Secondly, ice cream isn’t free. Each scoop costs a gold coins, and the cone costs b gold coins (regardless of the number of scoops of ice cream you buy). You would like to find the maximum possible tastiness per gold coin ratio. The store has an infinite amount of each flavour. Input The first line of input consists of the integers n (1 <= n <= 2 * 10^9), k (1 <= k <= 100), a and b ($1 <= a,b <= 200$). The following line consists of k integers t_ i (-200 <= t_ i <= 200), the tastiness of each of the flavours. The following k lines each contain k integers. The jth number on the ith line is the additional tastiness u_{i,j} (-200 <= u_{i,j} <= 200). Output If it is impossible to get an ice cream with positive tastiness, display 0. Otherwise, display the largest possible value of the quotient of the tastiness and the cost of an ice cream. Your answer will accepted if it is within a relative or absolute error of at most 10^{-6} of the correct answer.",
+  "ProblemDescriptionHtml": "<p>Ice cream is a difficult topic. You are at the ice creamstore and have some trouble deciding how you want your icecream. How many scoops? What flavours? In what order? The onlyway to ensure that you are making the right decisions is toapproach the problem systematically.</p><p>Therefore, you examine each of the <span class=\"tex2jax_process\">$k$</span> flavours and estimate that thetastiness of a scoop of the <span class=\"tex2jax_process\">$i$</span>th flavour is <span class=\"tex2jax_process\">$t_ i$</span>. However, you are aware thatsome flavours complement each other, resulting in a tastinessgreater than the sum of the individual flavours, whereas othersjust do not go very well together. Therefore, you haveestimated the additional tastiness experienced whenever a scoopof one flavour is directly on top of a scoop of another, andwhat happens when you put two scoops of the same flavour on topof each other. The additional tastiness experienced wheneverflavour <span class=\"tex2jax_process\">$i$</span> is on top offlavour <span class=\"tex2jax_process\">$j$</span> is<span class=\"tex2jax_process\">$u_{i,j}$</span>. Of course, youwould like to maximize the total tastiness of your ice cream,but there are two problems.</p><p>Firstly, your stomach is, regrettably, finite. Therefore,you do not want to order more that <span class=\"tex2jax_process\">$n$</span> scoops. You may order fewerscoops, if this is better.</p><p>Secondly, ice cream isn’t free. Each scoop costs<span class=\"tex2jax_process\">$a$</span> gold coins, and thecone costs <span class=\"tex2jax_process\">$b$</span> gold coins(regardless of the number of scoops of ice cream you buy).</p><p>You would like to find the maximum possible tastiness pergold coin ratio. The store has an infinite amount of eachflavour.</p><h2>Input</h2><p>The first line of input consists of the integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^9$</span>),<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq 100$</span>), <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a,b \\leq 200$</span>).</p><p>The following line consists of <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$t_ i$</span> (<span class=\"tex2jax_process\">$-200 \\leq t_ i \\leq 200$</span>), thetastiness of each of the flavours.</p><p>The following <span class=\"tex2jax_process\">$k$</span> lineseach contain <span class=\"tex2jax_process\">$k$</span> integers.The <span class=\"tex2jax_process\">$j$</span>th number on the<span class=\"tex2jax_process\">$i$</span>th line is theadditional tastiness <span class=\"tex2jax_process\">$u_{i,j}$</span> (<span class=\"tex2jax_process\">$-200 \\leq u_{i,j} \\leq 200$</span>).</p><h2>Output</h2><p>If it is impossible to get an ice cream with positivetastiness, display <span class=\"tex2jax_process\">$0$</span>.</p><p>Otherwise, display the largest possible value of thequotient of the tastiness and the cost of an ice cream.</p><p>Your answer will accepted if it is within a relative orabsolute error of at most <span class=\"tex2jax_process\">$10^{-6}$</span> of the correct answer.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of the integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot 10^9$</span>),<span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$1 \\leq k \\leq 100$</span>), <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a,b \\leq 200$</span>).</p><p>The following line consists of <span class=\"tex2jax_process\">$k$</span> integers <span class=\"tex2jax_process\">$t_ i$</span> (<span class=\"tex2jax_process\">$-200 \\leq t_ i \\leq 200$</span>), thetastiness of each of the flavours.</p><p>The following <span class=\"tex2jax_process\">$k$</span> lineseach contain <span class=\"tex2jax_process\">$k$</span> integers.The <span class=\"tex2jax_process\">$j$</span>th number on the<span class=\"tex2jax_process\">$i$</span>th line is theadditional tastiness <span class=\"tex2jax_process\">$u_{i,j}$</span> (<span class=\"tex2jax_process\">$-200 \\leq u_{i,j} \\leq 200$</span>).</p>",
+    "text": "The first line of input consists of the integers n (1 <= n <= 2 * 10^9), k (1 <= k <= 100), a and b ($1 <= a,b <= 200). The following line consists of k integers t_ i (-200 <= t_ i <= 200$), the tastiness of each of the flavours. The following k lines each contain k integers. The jth number on the ith line is the additional tastiness u_{i,j} (-200 <= u_{i,j} <= 200)."
+  },
+  "OutputSection": {
+    "html": "<p>If it is impossible to get an ice cream with positivetastiness, display <span class=\"tex2jax_process\">$0$</span>.</p><p>Otherwise, display the largest possible value of thequotient of the tastiness and the cost of an ice cream.</p><p>Your answer will accepted if it is within a relative orabsolute error of at most <span class=\"tex2jax_process\">$10^{-6}$</span> of the correct answer.</p>",
+    "text": "If it is impossible to get an ice cream with positive tastiness, display 0. Otherwise, display the largest possible value of the quotient of the tastiness and the cost of an ice cream. Your answer will accepted if it is within a relative or absolute error of at most 10^{-6} of the correct answer."
+  },
+  "SampleIO": [
+    {
+      "input": "20 3 5 5\n0 0 0\n0 -10 0\n30 0 0\n0 0 0",
+      "output": "2"
+    },
+    {
+      "input": "10 1 8 20\n5\n0",
+      "output": "0.500000000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mårten Wiman"
+    ],
+    "source": "LiU Coding Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "938",
+    "fullSolves": "5",
+    "ratio": "21%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

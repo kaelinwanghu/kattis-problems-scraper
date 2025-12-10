@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/nekameleoni",
+  "ProblemTitle": "Nekameleoni",
+  "ProblemSlug": "nekameleoni",
+  "ProblemDescription": "“Hey! I have an awesome task with chameleons, 5-th task for Saturday’s competition.” “Go ahead…” (…) “That’s too difficult, I have an easier one, they won’t even solve that one.” “You are given an array of N integers from the interval [1, K]. You need to process M queries. The first type of query requires you to change a number in the array to a different value, and the second type of query requires you to determine the length of the shortest contiguous subarray of the current array that contains all numbers from 1 to K.” “Hm, I can do it in \\mathrm{O}(N^6). What’s the limit for N?” Input The first line of input contains the integers N, K and M ($1 <= N, M <= 100\\, 000, 1 <= K <= 50$). The second line of input contains N integers separated by space, the integers from the array. After that, M queries follow, each in one of the following two forms: “1 p v”—change the value of the p-th number into v ($1 <= p <= N, 1 <= v <= K$) “2”—what is the length of the shortest contiguous subarray of the array containing all the integers from 1 to K. Output The output must consist of the answers to the queries of the second type, each in its own line. If the required subarray doesn’t exist, output -1.",
+  "ProblemDescriptionHtml": "<p>“Hey! I have an awesome task with chameleons, <span class=\"tex2jax_process\">$5$</span>-th task for Saturday’scompetition.”</p><p>“Go ahead…”</p><p>(…)</p><p>“That’s too difficult, I have an easier one, they won’t evensolve that one.”</p><p>“You are given an array of <span class=\"tex2jax_process\">$N$</span> integers from the interval<span class=\"tex2jax_process\">$[1, K]$</span>. You need toprocess <span class=\"tex2jax_process\">$M$</span> queries. Thefirst type of query requires you to change a number in thearray to a different value, and the second type of queryrequires you to determine the length of the shortest contiguoussubarray of the current array that contains all numbers from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$K$</span>.”</p><p>“Hm, I can do it in <span class=\"tex2jax_process\">$\\mathrm{O}(N^6)$</span>. What’s the limitfor <span class=\"tex2jax_process\">$N$</span>?”</p><h2>Input</h2><p>The first line of input contains the integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$K$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N, M \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq K \\leq 50$</span>). The second lineof input contains <span class=\"tex2jax_process\">$N$</span>integers separated by space, the integers from the array. Afterthat, <span class=\"tex2jax_process\">$M$</span> queries follow,each in one of the following two forms:</p><ul class=\"itemize\"><li><p>“1 p v”—change the value of the <span class=\"tex2jax_process\">$p$</span>-th number into <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq p \\leq N, 1 \\leq v \\leqK$</span>)</p></li><li><p>“2”—what is the length of the shortest contiguoussubarray of the array containing all the integers from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$K$</span>.</p></li></ul><h2>Output</h2><p>The output must consist of the answers to the queries of thesecond type, each in its own line. If the required subarraydoesn’t exist, output <tt class=\"ttfamily\">-1</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$K$</span> and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq N, M \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$1 \\leq K \\leq 50$</span>). The second lineof input contains <span class=\"tex2jax_process\">$N$</span>integers separated by space, the integers from the array. Afterthat, <span class=\"tex2jax_process\">$M$</span> queries follow,each in one of the following two forms:</p><ul class=\"itemize\"><li><p>“1 p v”—change the value of the <span class=\"tex2jax_process\">$p$</span>-th number into <span class=\"tex2jax_process\">$v$</span> (<span class=\"tex2jax_process\">$1 \\leq p \\leq N, 1 \\leq v \\leqK$</span>)</p></li><li><p>“2”—what is the length of the shortest contiguoussubarray of the array containing all the integers from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$K$</span>.</p></li></ul>",
+    "text": "The first line of input contains the integers N, K and M ($1 <= N, M <= 100\\, 000, 1 <= K <= 50$). The second line of input contains N integers separated by space, the integers from the array. After that, M queries follow, each in one of the following two forms: “1 p v”—change the value of the p-th number into v ($1 <= p <= N, 1 <= v <= K$) “2”—what is the length of the shortest contiguous subarray of the array containing all the integers from 1 to K."
+  },
+  "OutputSection": {
+    "html": "<p>The output must consist of the answers to the queries of thesecond type, each in its own line. If the required subarraydoesn’t exist, output <tt class=\"ttfamily\">-1</tt>.</p>",
+    "text": "The output must consist of the answers to the queries of the second type, each in its own line. If the required subarray doesn’t exist, output -1."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3 5\n2 3 1 2\n2\n1 3 3\n2\n1 1 1\n2",
+      "output": "3\n-1\n4"
+    },
+    {
+      "input": "6 3 6\n1 2 3 2 1 1\n2\n1 2 1\n2\n1 4 1\n1 6 2\n2",
+      "output": "3\n3\n4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mislav Balunović"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #3",
+    "fastest": "0.33",
+    "shortest": "1119",
+    "fullSolves": "38",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

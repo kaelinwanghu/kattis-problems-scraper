@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/downsizing",
+  "ProblemTitle": "Downsizing",
+  "ProblemSlug": "downsizing",
+  "ProblemDescription": "Renowned nuclear physicist Adam Szmasczer has found a solution to global overpopulation and scarce resources: shrink everything! More precisely, he has found a way to teleport regions of space (both bounded and unbounded) to a bounded set of points inside a finite spherical cell. He explains his process as follows (from here on, we will work only in two dimensions for simplicity). Assume a circular cell of radius r is centered at a point O. Let P be any point not in the interior of the cell, and suppose the line \\overline{OP} intersects the cell’s boundary at the point B. Then point P is teleported to a point P' lying on this line, where $\\text{length}(\\overline{OP})* \\text{length}(\\overline{OP'}) = r^2$. (Points along the cell boundary are teleported to themselves.) Figure 1 shows how a pentagonal “house” is teleported to the shaded area within the circle; sample points O, P, P', and B are identified in the figure to illustrate the teleportation rule. Figure 1: Sample input 1, illustrating the downsizing process Given a convex polygonal shape not containing any interior point of the cell, Adam would like to know the area of the corresponding teleported shape. Can you help? Input The first line of input contains three integers x_0, y_0, and r, -10^4 <= x_0,y_0,r <= 10^4, specifying the center of the circular cell and its radius. (The entire circular cell lies within the specified bounds.) The second line of input contains a positive integer n, $3 <= n <= 100, followed by n pairs of integers x_1, y_1, x_2, y_2, …, x_n, y_n, -10^4 <= x_i, y_i <= 10^4$, giving the vertices of a convex polygon with n vertices in counterclockwise order. Output Output the area of the region of the cell corresponding to the polygonal region in the input. Your answer should be correct to a relative or absolute error of 10^{-6}.",
+  "ProblemDescriptionHtml": "<p>Renowned nuclear physicist Adam Szmasczer has found asolution to global overpopulation and scarce resources: shrinkeverything! More precisely, he has found a way to teleportregions of space (both bounded and unbounded) to a bounded setof points inside a finite spherical cell. He explains hisprocess as follows (from here on, we will work only in twodimensions for simplicity).</p><p>Assume a circular cell of radius <span class=\"tex2jax_process\">$r$</span> is centered at a point<span class=\"tex2jax_process\">$O$</span>. Let <span class=\"tex2jax_process\">$P$</span> be any point not in the interiorof the cell, and suppose the line <span class=\"tex2jax_process\">$\\overline{OP}$</span> intersects the cell’sboundary at the point <span class=\"tex2jax_process\">$B$</span>.Then point <span class=\"tex2jax_process\">$P$</span> isteleported to a point <span class=\"tex2jax_process\">$P'$</span>lying on this line, where <span class=\"tex2jax_process\">$\\text{length}(\\overline{OP})\\cdot\\text{length}(\\overline{OP'}) = r^2$</span>. (Points along thecell boundary are teleported to themselves.) Figure 1 shows howa pentagonal “house” is teleported to the shaded area withinthe circle; sample points <span class=\"tex2jax_process\">$O$</span>, <span class=\"tex2jax_process\">$P$</span>, <span class=\"tex2jax_process\">$P'$</span>, and <span class=\"tex2jax_process\">$B$</span> are identified in the figure toillustrate the teleportation rule.</p><div id=\"fig:downsize\" class=\"figure\"><center><img src=\"/problems/downsizing/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.6\\textwidth ]{dsfigure.png}\" style=\"width:60.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample input 1, illustrating thedownsizing process</div></center></div><p>Given a convex polygonal shape not containing any interiorpoint of the cell, Adam would like to know the area of thecorresponding teleported shape. Can you help?</p><h2>Input</h2><p>The first line of input contains three integers <span class=\"tex2jax_process\">$x_0$</span>, <span class=\"tex2jax_process\">$y_0$</span>, and <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$-10^4 \\leq x_0,y_0,r \\leq 10^4$</span>,specifying the center of the circular cell and its radius. (Theentire circular cell lies within the specified bounds.) Thesecond line of input contains a positive integer <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$3\\leq n \\leq 100$</span>, followed by <span class=\"tex2jax_process\">$n$</span> pairs of integers <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, <span class=\"tex2jax_process\">$y_2$</span>, …, <span class=\"tex2jax_process\">$x_n$</span>, <span class=\"tex2jax_process\">$y_n$</span>, <span class=\"tex2jax_process\">$-10^4 \\leq x_i, y_i \\leq 10^4$</span>,giving the vertices of a convex polygon with <span class=\"tex2jax_process\">$n$</span> vertices in counterclockwiseorder.</p><h2>Output</h2><p>Output the area of the region of the cell corresponding tothe polygonal region in the input. Your answer should becorrect to a relative or absolute error of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three integers <span class=\"tex2jax_process\">$x_0$</span>, <span class=\"tex2jax_process\">$y_0$</span>, and <span class=\"tex2jax_process\">$r$</span>, <span class=\"tex2jax_process\">$-10^4 \\leq x_0,y_0,r \\leq 10^4$</span>,specifying the center of the circular cell and its radius. (Theentire circular cell lies within the specified bounds.) Thesecond line of input contains a positive integer <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$3\\leq n \\leq 100$</span>, followed by <span class=\"tex2jax_process\">$n$</span> pairs of integers <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, <span class=\"tex2jax_process\">$y_2$</span>, …, <span class=\"tex2jax_process\">$x_n$</span>, <span class=\"tex2jax_process\">$y_n$</span>, <span class=\"tex2jax_process\">$-10^4 \\leq x_i, y_i \\leq 10^4$</span>,giving the vertices of a convex polygon with <span class=\"tex2jax_process\">$n$</span> vertices in counterclockwiseorder.</p>",
+    "text": "The first line of input contains three integers x_0, y_0, and r, -10^4 <= x_0,y_0,r <= 10^4, specifying the center of the circular cell and its radius. (The entire circular cell lies within the specified bounds.) The second line of input contains a positive integer n, $3 <= n <= 100, followed by n pairs of integers x_1, y_1, x_2, y_2, …, x_n, y_n, -10^4 <= x_i, y_i <= 10^4$, giving the vertices of a convex polygon with n vertices in counterclockwise order."
+  },
+  "OutputSection": {
+    "html": "<p>Output the area of the region of the cell corresponding tothe polygonal region in the input. Your answer should becorrect to a relative or absolute error of <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output the area of the region of the cell corresponding to the polygonal region in the input. Your answer should be correct to a relative or absolute error of 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 5\n5 11 9 9 6 9 1 13 1 13 6",
+      "output": "4.112904"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2021 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "734",
+    "fullSolves": "45",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

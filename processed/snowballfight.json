@@ -1,0 +1,74 @@
+{
+  "URL": "https://open.kattis.com/problems/snowballfight",
+  "ProblemTitle": "Snowball Fight",
+  "ProblemSlug": "snowballfight",
+  "ProblemDescription": "Back in my day, we were allowed to have snowball fights during recess. Me and my two friends would split up, build a fort, and stock it with snowballs. When the fighting started, we threw snowballs at each other’s forts until there was one left standing. Those were the days. There are three forts labelled A, B, and C that appear in a circle: with B to the left of A, C to the left of B, and A to the left of C. The strengths of the forts are represented as nonnegative integers. If the strength of a fort is 0, then it is just rubble and the person in that fort no longer throws snowballs. The fight proceeds in rounds. Each round, each person in a non-rubble fort picks a target. Their target is the fort with highest strength, apart from their own. If both possible targets have the same strength, the person chooses the fort on their left as the target. The people then simultaneously throw a single snowball at their chosen target. Each snowball reduces the strength of the target fort by 1. This repeats until there is at most one fort that is not reduced to rubble. Given the initial strengths of the three forts, you are to determine if there is a fort that is not reduced to rubble and, if so, the remaining strength of that fort. Input Input contains a single line containing three integers N_ A (1 <= N_ A <= 10^{18}), which is the initial strength of fort A, N_ B (1 <= N_ B <= 10^{18}), which is the initial strength of fort B, and N_ C (1 <= N_ C <= 10^{18}), which is the initial strength of fort C. Output If all forts are reduced to rubble, display Rubble!. Otherwise, display A, B, or C indicating which fort was left standing followed by the remaining strength of that fort.",
+  "ProblemDescriptionHtml": "<p><i class=\"itshape\">Back in my day, we were allowed to havesnowball fights during recess. Me and my two friends wouldsplit up, build a fort, and stock it with snowballs. When thefighting started, we threw snowballs at each other’s fortsuntil there was one left standing. Those were the days.</i></p><p>There are three forts labelled <tt class=\"ttfamily\">A</tt>,<tt class=\"ttfamily\">B</tt>, and <tt class=\"ttfamily\">C</tt>that appear in a circle: with <tt class=\"ttfamily\">B</tt> tothe left of <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">C</tt> to the left of <tt class=\"ttfamily\">B</tt>,and <tt class=\"ttfamily\">A</tt> to the left of <tt class=\"ttfamily\">C</tt>.</p><p>The strengths of the forts are represented as nonnegativeintegers. If the strength of a fort is <span class=\"tex2jax_process\">$0$</span>, then it is just rubble and theperson in that fort no longer throws snowballs.</p><p>The fight proceeds in rounds. Each round, each person in anon-rubble fort picks a target. Their target is the fort withhighest strength, apart from their own. If both possibletargets have the same strength, the person chooses the fort ontheir left as the target. The people then simultaneously throwa single snowball at their chosen target. Each snowball reducesthe strength of the target fort by <span class=\"tex2jax_process\">$1$</span>. This repeats until there is atmost one fort that is not reduced to rubble.</p><p>Given the initial strengths of the three forts, you are todetermine if there is a fort that is not reduced to rubble and,if so, the remaining strength of that fort.</p><h2>Input</h2><p>Input contains a single line containing three integers<span class=\"tex2jax_process\">$N_ A$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ A \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">A</tt>,<span class=\"tex2jax_process\">$N_ B$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ B \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">B</tt>, and<span class=\"tex2jax_process\">$N_ C$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ C \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">C</tt>.</p><h2>Output</h2><p>If all forts are reduced to rubble, display <tt class=\"ttfamily\">Rubble!</tt>. Otherwise, display <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>, or <tt class=\"ttfamily\">C</tt> indicating which fort was left standingfollowed by the remaining strength of that fort.</p>",
+  "InputSection": {
+    "html": "<p>Input contains a single line containing three integers<span class=\"tex2jax_process\">$N_ A$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ A \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">A</tt>,<span class=\"tex2jax_process\">$N_ B$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ B \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">B</tt>, and<span class=\"tex2jax_process\">$N_ C$</span> (<span class=\"tex2jax_process\">$1 \\leq N_ C \\leq 10^{18}$</span>), which isthe initial strength of fort <tt class=\"ttfamily\">C</tt>.</p>",
+    "text": "Input contains a single line containing three integers N_ A (1 <= N_ A <= 10^{18}), which is the initial strength of fort A, N_ B (1 <= N_ B <= 10^{18}), which is the initial strength of fort B, and N_ C (1 <= N_ C <= 10^{18}), which is the initial strength of fort C."
+  },
+  "OutputSection": {
+    "html": "<p>If all forts are reduced to rubble, display <tt class=\"ttfamily\">Rubble!</tt>. Otherwise, display <tt class=\"ttfamily\">A</tt>, <tt class=\"ttfamily\">B</tt>, or <tt class=\"ttfamily\">C</tt> indicating which fort was left standingfollowed by the remaining strength of that fort.</p>",
+    "text": "If all forts are reduced to rubble, display Rubble!. Otherwise, display A, B, or C indicating which fort was left standing followed by the remaining strength of that fort."
+  },
+  "SampleIO": [
+    {
+      "input": "10 3 1",
+      "output": "A 3"
+    },
+    {
+      "input": "3 2 1",
+      "output": "Rubble!"
+    },
+    {
+      "input": "2 3 2",
+      "output": "C 1"
+    },
+    {
+      "input": "100 101 100",
+      "output": "A 1"
+    },
+    {
+      "input": "100 99 100",
+      "output": "Rubble!"
+    },
+    {
+      "input": "1000 5000 1000",
+      "output": "B 1001"
+    },
+    {
+      "input": "2000 1000 1000",
+      "output": "C 1"
+    },
+    {
+      "input": "1000000000000000 2000000000000000 4000000000000000",
+      "output": "B 1"
+    },
+    {
+      "input": "1000000000000000 2000000000000000 4000000000000001",
+      "output": "Rubble!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "551",
+    "fullSolves": "69",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

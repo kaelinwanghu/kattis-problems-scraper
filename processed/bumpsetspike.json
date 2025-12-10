@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/bumpsetspike",
+  "ProblemTitle": "Bump, Set, Spike!",
+  "ProblemSlug": "bumpsetspike",
+  "ProblemDescription": "Volleyball season is starting at your local recreational center! This means all kinds of volleyball leagues are about to be in full swing: leagues for youths, seniors, amateurs, and so on. The most prestigious and highly contested league at the rec center is the Premier Adult Coed Volleyball League. In recent years, the prestige of the league has become problematic, as all the top referees have opted to shirk their duties and compete as players, leaving only sub-par referees to oversee league matches. To combat this, league organizers have proposed the possibility of a computer program that can play the role of referee. The games are played by typical volleyball rules: there are two teams consisting of six players each, and the program is to determine that the rallies between the two teams are valid. More specifically, for each rally, a sequential record of who touches the ball is streamed to the program, and from that it should be determined in real-time if there are any violations of the following rules: A player cannot touch the ball twice in a row. A team cannot touch the ball more than three times in a row. If a team touches the ball twice or more before it is hit to the other team, both a man and a woman must have touched the ball at least once. A ball is considered to be “hit to the other team” once the other team makes contact with the ball, OR at the end of a rally. For example, if a rally ends with three consecutive hits from women on team A, that is a violation. Other violations, such as net touches, carries, or the ball landing out of bounds will still be called by human referees, so the program need not worry about those. The league organizers have come to you for help in creating this program. The ball is in your court! Input The first line contains a single integer N $(2 <= N <= 10^5)$, the number of touches in the rally. Then follows N lines, with the ith line describing the ith touch in the rally. Each of the N lines will contain a string consisting of three characters. The first character will be either A or B, denoting the team that touched the ball. The second character will be one of 1, 2, 3, 4, 5, or 6, denoting the specific player on the team that touched the ball. The final character will be either W or M, denoting whether the player that touched the ball was a man or a woman. Throughout a rally, the gender of players is guaranteed to remain consistent. Output If there was a violation in the rally, print either A or B: whichever team was first to commit a violation. If there was no violation, print No violation.",
+  "ProblemDescriptionHtml": "<p>Volleyball season is starting at your local recreationalcenter! This means all kinds of volleyball leagues are about tobe in full swing: leagues for youths, seniors, amateurs, and soon. The most prestigious and highly contested league at the reccenter is the Premier Adult Coed Volleyball League. In recentyears, the prestige of the league has become problematic, asall the top referees have opted to shirk their duties andcompete as players, leaving only sub-par referees to overseeleague matches.</p><p>To combat this, league organizers have proposed thepossibility of a computer program that can play the role ofreferee. The games are played by typical volleyball rules:there are two teams consisting of six players each, and theprogram is to determine that the rallies between the two teamsare valid. More specifically, for each rally, a sequentialrecord of who touches the ball is streamed to the program, andfrom that it should be determined in real-time if there are anyviolations of the following rules:</p><ol class=\"enumerate\"><li><p>A player cannot touch the ball twice in a row.</p></li><li><p>A team cannot touch the ball more than three times in arow.</p></li><li><p>If a team touches the ball twice or more before it ishit to the other team, both a man and a woman must havetouched the ball at least once. A ball is considered to be“hit to the other team” once the other team makes contactwith the ball, OR at the end of a rally. For example, if arally ends with three consecutive hits from women on team<tt class=\"ttfamily\">A</tt>, that is a violation.</p></li></ol><p>Other violations, such as net touches, carries, or the balllanding out of bounds will still be called by human referees,so the program need not worry about those.</p><p>The league organizers have come to you for help in creatingthis program. The ball is in your court!</p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(2\\leq N \\leq 10^5)$</span>, the number of touches in the rally.Then follows <span class=\"tex2jax_process\">$N$</span> lines,with the <span class=\"tex2jax_process\">$i$</span>th linedescribing the <span class=\"tex2jax_process\">$i$</span>th touchin the rally. Each of the <span class=\"tex2jax_process\">$N$</span> lines will contain a stringconsisting of three characters. The first character will beeither <tt class=\"ttfamily\">A</tt> or <tt class=\"ttfamily\">B</tt>, denoting the team that touched the ball. Thesecond character will be one of <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, or <span class=\"tex2jax_process\">$6$</span>, denoting the specific player onthe team that touched the ball. The final character will beeither <tt class=\"ttfamily\">W</tt> or <tt class=\"ttfamily\">M</tt>, denoting whether the player that touched theball was a man or a woman. Throughout a rally, the gender ofplayers is guaranteed to remain consistent.</p><h2>Output</h2><p>If there was a violation in the rally, print either<tt class=\"ttfamily\">A</tt> or <tt class=\"ttfamily\">B</tt>:whichever team was first to commit a violation. If there was noviolation, print <tt class=\"ttfamily\">No violation</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(2\\leq N \\leq 10^5)$</span>, the number of touches in the rally.Then follows <span class=\"tex2jax_process\">$N$</span> lines,with the <span class=\"tex2jax_process\">$i$</span>th linedescribing the <span class=\"tex2jax_process\">$i$</span>th touchin the rally. Each of the <span class=\"tex2jax_process\">$N$</span> lines will contain a stringconsisting of three characters. The first character will beeither <tt class=\"ttfamily\">A</tt> or <tt class=\"ttfamily\">B</tt>, denoting the team that touched the ball. Thesecond character will be one of <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, <span class=\"tex2jax_process\">$4$</span>, <span class=\"tex2jax_process\">$5$</span>, or <span class=\"tex2jax_process\">$6$</span>, denoting the specific player onthe team that touched the ball. The final character will beeither <tt class=\"ttfamily\">W</tt> or <tt class=\"ttfamily\">M</tt>, denoting whether the player that touched theball was a man or a woman. Throughout a rally, the gender ofplayers is guaranteed to remain consistent.</p>",
+    "text": "The first line contains a single integer N $(2 <= N <= 10^5)$, the number of touches in the rally. Then follows N lines, with the ith line describing the ith touch in the rally. Each of the N lines will contain a string consisting of three characters. The first character will be either A or B, denoting the team that touched the ball. The second character will be one of 1, 2, 3, 4, 5, or 6, denoting the specific player on the team that touched the ball. The final character will be either W or M, denoting whether the player that touched the ball was a man or a woman. Throughout a rally, the gender of players is guaranteed to remain consistent."
+  },
+  "OutputSection": {
+    "html": "<p>If there was a violation in the rally, print either<tt class=\"ttfamily\">A</tt> or <tt class=\"ttfamily\">B</tt>:whichever team was first to commit a violation. If there was noviolation, print <tt class=\"ttfamily\">No violation</tt>.</p>",
+    "text": "If there was a violation in the rally, print either A or B: whichever team was first to commit a violation. If there was no violation, print No violation."
+  },
+  "SampleIO": [
+    {
+      "input": "3\nA1M\nA1M\nB5W",
+      "output": "A"
+    },
+    {
+      "input": "3\nA1M\nA2M\nB2M",
+      "output": "A"
+    },
+    {
+      "input": "5\nA4W\nA5W\nA1M\nB3M\nA2M",
+      "output": "No violation"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Kevin Chen"
+    ],
+    "source": "Fall 2019 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "663",
+    "fullSolves": "39",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

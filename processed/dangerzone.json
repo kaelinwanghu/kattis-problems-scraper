@@ -1,0 +1,48 @@
+{
+  "URL": "https://open.kattis.com/problems/dangerzone",
+  "ProblemTitle": "Danger Zone",
+  "ProblemSlug": "dangerzone",
+  "ProblemDescription": "The round tables outside the university shop. Will today be the day? Weeks have gone by and you barely remember the last time you were lucky enough to get some candy at the university. All because of those vicious round tables that surround the entrance to the shop, waiting for the next absentminded student to wander into their midst, and hurt themselves by walking into or tripping over one of the tables. “I’m just going to the shop to grab some treats” are the words of dozens of students never to be seen again. You silently observe the tables from a distance and look at the shop entrance behind them with longing eyes. Maybe it’s the current arrangement of the round tables, but you feel like — with a good plan — today might be the day you finally manage to navigate around the round tables to the entrance of the shop, and get your oh-so-wanted candy. Figure 1: Illustration of Sample Input 2, with the entrance to the shop in red. The round tables are represented as a set of non-intersecting circles, each of diameter 80 centimetres. The front of the shop is represented as the infinite x-axis facing the positive y direction. The entrance to the shop is represented as a line segment on the x-axis, with midpoint (0,0) and length 80 centimetres. You are represented as a circle of diameter 50 centimetres. Although you can touch the front of the shop and the edges of the tables, you cannot walk through walls and you will certainly not climb over or under the tables. You’re not willing to take any such chances! Given the locations of the tables in centimetres relative to the midpoint of the shop entrance, can you navigate past the tables and reach the entrance? You are currently far enough from the entrance that your precise location is irrelevant. Input The input consists of: One line with one integer n (0 \\le n \\le 5\\, 000), the number of round tables. n lines, the ith of which contains two integers $x_ i and y_ i$ (|x_ i| \\le 10^9, $40 \\le y_ i \\le 10^9$), the location of the center of the ith round table in centimetres relative to the midpoint of the shop entrance. No two tables intersect, and each table is at least 2 metres away from the shop entrance. Output Output “possible” if it is possible to reach the entrance. Otherwise output “impossible”.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/dangerzone/file/statement/en/img-0001.jpg\" alt=\"/problems/dangerzone/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">The round tables outside the university shop.</div></div>Will today be the day? Weeks have gone by and you barelyremember the last time you were lucky enough to get some candyat the university. All because of those vicious round tablesthat surround the entrance to the shop, waiting for the nextabsentminded student to wander into their midst, and hurtthemselves by walking into or tripping over one of the tables.“<i class=\"itshape\">I’m just going to the shop to grab sometreats</i>” are the words of dozens of students never to beseen again.<p>You silently observe the tables from a distance and look atthe shop entrance behind them with longing eyes. Maybe it’s thecurrent arrangement of the round tables, but you feel like —with a good plan — today might be the day you finally manage tonavigate around the round tables to the entrance of the shop,and get your oh-so-wanted candy.</p><div id=\"fig:sample2\" class=\"figure\"><center><img src=\"/problems/dangerzone/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.70\\textwidth ]{figure}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 2, with theentrance to the shop in red.</div></center></div><p>The round tables are represented as a set ofnon-intersecting circles, each of diameter <span class=\"tex2jax_process\">$80$</span> centimetres. The front of theshop is represented as the infinite <span class=\"tex2jax_process\">$x$</span>-axis facing the positive<span class=\"tex2jax_process\">$y$</span> direction. Theentrance to the shop is represented as a line segment on the<span class=\"tex2jax_process\">$x$</span>-axis, with midpoint<span class=\"tex2jax_process\">$(0,0)$</span> and length<span class=\"tex2jax_process\">$80$</span> centimetres. You arerepresented as a circle of diameter <span class=\"tex2jax_process\">$50$</span> centimetres. Although you cantouch the front of the shop and the edges of the tables, youcannot walk through walls and you will certainly not climb overor under the tables. You’re not willing to take any suchchances!</p><p>Given the locations of the tables in centimetres relative tothe midpoint of the shop entrance, can you navigate past thetables and reach the entrance? You are currently far enoughfrom the entrance that your precise location is irrelevant.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0 \\le n \\le 5\\, 000$</span>), the numberof round tables.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$|x_ i| \\le 10^9$</span>,<span class=\"tex2jax_process\">$40 \\le y_ i \\le10^9$</span>), the location of the center of the<span class=\"tex2jax_process\">$i$</span>th round table incentimetres relative to the midpoint of the shopentrance.</p></li></ul><p>No two tables intersect, and each table is at least<span class=\"tex2jax_process\">$2$</span> metres away from theshop entrance.</p><h2>Output</h2><p>Output “<tt class=\"ttfamily\">possible</tt>” if it ispossible to reach the entrance. Otherwise output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with one integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$0 \\le n \\le 5\\, 000$</span>), the numberof round tables.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$y_ i$</span>(<span class=\"tex2jax_process\">$|x_ i| \\le 10^9$</span>,<span class=\"tex2jax_process\">$40 \\le y_ i \\le10^9$</span>), the location of the center of the<span class=\"tex2jax_process\">$i$</span>th round table incentimetres relative to the midpoint of the shopentrance.</p></li></ul><p>No two tables intersect, and each table is at least<span class=\"tex2jax_process\">$2$</span> metres away from theshop entrance.</p>",
+    "text": "The input consists of: One line with one integer n (0 \\le n \\le 5\\, 000), the number of round tables. n lines, the ith of which contains two integers $x_ i and y_ i$ (|x_ i| \\le 10^9, $40 \\le y_ i \\le 10^9$), the location of the center of the ith round table in centimetres relative to the midpoint of the shop entrance. No two tables intersect, and each table is at least 2 metres away from the shop entrance."
+  },
+  "OutputSection": {
+    "html": "<p>Output “<tt class=\"ttfamily\">possible</tt>” if it ispossible to reach the entrance. Otherwise output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "Output “possible” if it is possible to reach the entrance. Otherwise output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n-300 40\n-300 300\n0 300\n300 300\n300 40",
+      "output": "possible"
+    },
+    {
+      "input": "10\n273 245\n171 255\n-154 273\n-237 205\n-280 137\n280 76\n231 168\n-32 280\n66 275\n-278 46",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnar Bjarni Arnarson",
+      "Bjarki Ágúst Guðmundsson",
+      "Unnar Freyr Erlendsson"
+    ],
+    "source": "Reykjavík University Spring Contest 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "693",
+    "fullSolves": "5",
+    "ratio": "45%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

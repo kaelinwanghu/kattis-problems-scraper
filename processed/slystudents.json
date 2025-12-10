@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/slystudents",
+  "ProblemTitle": "Sly Students",
+  "ProblemSlug": "slystudents",
+  "ProblemDescription": "Image by AVAVA (Shutterstock); Used under license Students in a boring class want to be able to write notes to each other while removing the threat of the teacher knowing what they are saying if the teacher happens to get hold of a note. Therefore, the students have created a simple way to encode their messages. The encoding involves finding the largest common factor (divisor) of the ASCII values of the characters in each word, something the students call a key, and dividing each ASCII value in the word by this key. The students then represent each resulting quotient in \\textrm{base }3 (without leading zeros) to form the final encoded message. For example, the first word of the message “Fix it” contains the ASCII values 70, 105, 120, for ‘F’ ,‘i’, ‘x’, respectively. The largest common factor is 5, and therefore the values get reduced to 14, 21, 24, and represented in \\textrm{base }3 as 112, 210, 220. The same procedure is then applied to the word “it” to yield the \\textrm{base-}3 values 10220, 11022. Create a program that will encode a message, given as a single string, using the students’ encoding method. Figure 1: The printable characters in the ASCII table (plus SPACE) Input The input contains a message in the form of a single string composed of one or more space-separated words, where each word consists of one or more characters with ASCII values in the interval [33, 126]. The total number of characters in the message (including spaces) is between 1 and 10\\, 000, inclusive. Output For each word in the message (in order), output two lines, the first of which contains the key for that word, and the second of which contains the encoded word. Separate the encodings of adjacent letters in a word by a single space.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/slystudents/file/statement/en/img-0001.jpg\" alt=\"/problems/slystudents/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.shutterstock.com/image-photo/students-passing-notes-classroom-48409465\">AVAVA (Shutterstock)</a>; Used under license</div></div><p>Students in a boring class want to be able to write notes toeach other while removing the threat of the teacher knowingwhat they are saying if the teacher happens to get hold of anote. Therefore, the students have created a simple way toencode their messages. The encoding involves finding thelargest common factor (divisor) of the ASCII values of thecharacters in each word, something the students call a<em>key</em>, and dividing each ASCII value in the word by thiskey. The students then represent each resulting quotient in<span class=\"tex2jax_process\">$\\textrm{base }3$</span> (withoutleading zeros) to form the final encoded message.</p><p>For example, the first word of the message “Fix it” containsthe ASCII values <span class=\"tex2jax_process\">$70$</span>,<span class=\"tex2jax_process\">$105$</span>, <span class=\"tex2jax_process\">$120$</span>, for ‘F’ ,‘i’, ‘x’,respectively. The largest common factor is <span class=\"tex2jax_process\">$5$</span>, and therefore the values getreduced to <span class=\"tex2jax_process\">$14$</span>,<span class=\"tex2jax_process\">$21$</span>, <span class=\"tex2jax_process\">$24$</span>, and represented in <span class=\"tex2jax_process\">$\\textrm{base }3$</span> as <span class=\"tex2jax_process\">$112$</span>, <span class=\"tex2jax_process\">$210$</span>, <span class=\"tex2jax_process\">$220$</span>. The same procedure is thenapplied to the word “it” to yield the <span class=\"tex2jax_process\">$\\textrm{base-}3$</span> values <span class=\"tex2jax_process\">$10220$</span>, <span class=\"tex2jax_process\">$11022$</span>.</p><p>Create a program that will encode a message, given as asingle string, using the students’ encoding method.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/slystudents/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.75\\textwidth ]{ascii}\" style=\"width:75.00%\"><div class=\"caption\"><b>Figure 1</b>: The printable characters in the ASCIItable (plus SPACE)</div></center></div><h2>Input</h2><p>The input contains a message in the form of a single stringcomposed of one or more space-separated words, where each wordconsists of one or more characters with ASCII values in theinterval <span class=\"tex2jax_process\">$[33, 126]$</span>. Thetotal number of characters in the message (including spaces) isbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10\\, 000$</span>, inclusive.</p><h2>Output</h2><p>For each word in the message (in order), output two lines,the first of which contains the key for that word, and thesecond of which contains the encoded word. Separate theencodings of adjacent letters in a word by a single space.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a message in the form of a single stringcomposed of one or more space-separated words, where each wordconsists of one or more characters with ASCII values in theinterval <span class=\"tex2jax_process\">$[33, 126]$</span>. Thetotal number of characters in the message (including spaces) isbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$10\\, 000$</span>, inclusive.</p>",
+    "text": "The input contains a message in the form of a single string composed of one or more space-separated words, where each word consists of one or more characters with ASCII values in the interval [33, 126]. The total number of characters in the message (including spaces) is between 1 and 10\\, 000, inclusive."
+  },
+  "OutputSection": {
+    "html": "<p>For each word in the message (in order), output two lines,the first of which contains the key for that word, and thesecond of which contains the encoded word. Separate theencodings of adjacent letters in a word by a single space.</p>",
+    "text": "For each word in the message (in order), output two lines, the first of which contains the key for that word, and the second of which contains the encoded word. Separate the encodings of adjacent letters in a word by a single space."
+  },
+  "SampleIO": [
+    {
+      "input": "Fix it",
+      "output": "5\n112 210 220\n1\n10220 11022"
+    },
+    {
+      "input": "The color of the six inns is blue",
+      "output": "1\n10010 10212 10202\n3\n1020 1101 1100 1101 1102\n3\n1101 1021\n1\n11022 10212 10202\n5\n212 210 220\n5\n210 211 211 212\n5\n210 212\n1\n10122 11000 11100 10202"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Milton King"
+    ],
+    "source": "2021 Atlantic Canadian Programming Competition",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "76",
+    "fullSolves": "149",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

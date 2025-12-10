@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/carracing",
+  "ProblemTitle": "Car Racing",
+  "ProblemSlug": "carracing",
+  "ProblemDescription": "You have a favorite car racing video game, which you have played many times. For simplicity, we will assume that the race is always on the same track, and that you always compete with 15 other players. At the beginning of the game, you have to choose a car for the race. There are 5 such cars, and they differ in the maximum speed they can go and how well they grip the road when turning. You start to wonder: is there a car that I am better handling, that increases my chance of winning the game? So you decide to analyze the results of your last games in order to answer this question. Using this data, you want to calculate which car gives you the best average finishing position among the participants. For the example below, here is how the calculations would be made: car 1: average = $(6 + 8)/2 = 7$ car 2: average = $(10)/1 = 10$ car 3: average = (1+7+6)/3 = 4.66 \\rightarrow 4 when truncated car 4: average = $(4+3)/2 = 3.5 \\rightarrow 3$ when truncated car 5: average = $(3+11)/2 = 7$ So the best is car 4, with an average of 3. Note: we guarantee that each car has been used at least once, and that there will be no tie in the highest average position (after truncating). Input The input starts with a positive integer n that indicates the number of games you have already played. Then you have n lines, one per game, each containing 2 positive numbers. First is a number between 1 and 5 representing which car you used for that game. Second is a number between 1 and 16, representing your position (among the 16 participants) at the end of the game. Output The output is two lines, each containing an integer. The first line contains the number of the best car (from 1–5), and the second line contains this car’s average position (as an integer: truncate the decimal places).",
+  "ProblemDescriptionHtml": "<p>You have a favorite car racing video game, which you haveplayed many times. For simplicity, we will assume that the raceis always on the same track, and that you always compete with<span class=\"tex2jax_process\">$15$</span> other players. At thebeginning of the game, you have to choose a car for the race.There are <span class=\"tex2jax_process\">$5$</span> such cars,and they differ in the maximum speed they can go and how wellthey grip the road when turning. You start to wonder: is therea car that I am better handling, that increases my chance ofwinning the game? So you decide to analyze the results of yourlast games in order to answer this question.</p><p>Using this data, you want to calculate which car gives youthe best average finishing position among the participants.</p><p>For the example below, here is how the calculations would bemade:</p><ul class=\"itemize\"><li><p>car 1: average = <span class=\"tex2jax_process\">$(6 +8)/2 = 7$</span></p></li><li><p>car 2: average = <span class=\"tex2jax_process\">$(10)/1 =10$</span></p></li><li><p>car 3: average = <span class=\"tex2jax_process\">$(1+7+6)/3 = 4.66 \\rightarrow 4$</span>when truncated</p></li><li><p>car 4: average = <span class=\"tex2jax_process\">$(4+3)/2= 3.5 \\rightarrow 3$</span> when truncated</p></li><li><p>car 5: average = <span class=\"tex2jax_process\">$(3+11)/2= 7$</span></p></li></ul><p>So the best is car <span class=\"tex2jax_process\">$4$</span>,with an average of <span class=\"tex2jax_process\">$3$</span>.</p><p>Note: we guarantee that each car has been used at leastonce, and that there will be no tie in the highest averageposition (after truncating).</p><h2>Input</h2><p>The input starts with a positive integer <span class=\"tex2jax_process\">$n$</span> that indicates the number of gamesyou have already played. Then you have <span class=\"tex2jax_process\">$n$</span> lines, one per game, eachcontaining <span class=\"tex2jax_process\">$2$</span> positivenumbers. First is a number between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$5$</span> representing which car you usedfor that game. Second is a number between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$16$</span>, representing your position(among the <span class=\"tex2jax_process\">$16$</span>participants) at the end of the game.</p><h2>Output</h2><p>The output is two lines, each containing an integer. Thefirst line contains the number of the best car (from<span class=\"tex2jax_process\">$1–5$</span>), and the secondline contains this car’s average position (as an integer:truncate the decimal places).</p>",
+  "InputSection": {
+    "html": "<p>The input starts with a positive integer <span class=\"tex2jax_process\">$n$</span> that indicates the number of gamesyou have already played. Then you have <span class=\"tex2jax_process\">$n$</span> lines, one per game, eachcontaining <span class=\"tex2jax_process\">$2$</span> positivenumbers. First is a number between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$5$</span> representing which car you usedfor that game. Second is a number between <span class=\"tex2jax_process\">$1$</span> and <span class=\"tex2jax_process\">$16$</span>, representing your position(among the <span class=\"tex2jax_process\">$16$</span>participants) at the end of the game.</p>",
+    "text": "The input starts with a positive integer n that indicates the number of games you have already played. Then you have n lines, one per game, each containing 2 positive numbers. First is a number between 1 and 5 representing which car you used for that game. Second is a number between 1 and 16, representing your position (among the 16 participants) at the end of the game."
+  },
+  "OutputSection": {
+    "html": "<p>The output is two lines, each containing an integer. Thefirst line contains the number of the best car (from<span class=\"tex2jax_process\">$1–5$</span>), and the secondline contains this car’s average position (as an integer:truncate the decimal places).</p>",
+    "text": "The output is two lines, each containing an integer. The first line contains the number of the best car (from 1–5), and the second line contains this car’s average position (as an integer: truncate the decimal places)."
+  },
+  "SampleIO": [
+    {
+      "input": "10\n1 6\n3 1\n3 7\n5 3\n2 10\n1 8\n4 4\n4 3\n3 6\n5 11",
+      "output": "4\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Josee Tasse"
+    ],
+    "source": "NB High School Programming Competition 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "81",
+    "fullSolves": "104",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

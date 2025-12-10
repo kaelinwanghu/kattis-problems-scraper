@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/eatingeverything",
+  "ProblemTitle": "Eating Everything Efficiently",
+  "ProblemSlug": "eatingeverything",
+  "ProblemDescription": "Photo from Ken Lund. Margriet A. is in pizza heaven! She has bought a one-day access pass to Pizza World. Pizza World is a food festival, where all stands have their own special type of pizza. Margriet would really like to try many different types of pizza, but she thinks that she can only eat two pizzas in total. Therefore, she has come up with a cunning plan: at each stall she visits she decides whether she wants to buy this pizza or not. At the first stall where she decides to make a purchase, she buys and eats exactly one pizza. At the second one, she buys and eats half a pizza, and at the third she eats one quarter of a pizza, etc. …Therefore, at the k^\\textrm {th} stall where she decides to buy some pizza, she eats \\frac1{2^{k-1}}^\\textrm {th} part of a pizza. This way she makes sure that she never gets full! In order to ensure that the flow of people in the park is adequate, the pizza stalls are connected by one-way paths, and to make sure that everyone eventually leaves the festival, it is impossible to visit a pizza stall more than once. However, every stall is reachable from the stall at the entrance, which is the stall with number 0. Of course, Margriet has her own taste: she likes some pizzas more than others. Eating pizza from a stall gives her a certain amount of satisfaction which is equal to Margriet’s personal stall satisfaction number multiplied by the fraction of a whole pizza she eats there. Her total satisfaction is the sum of satisfactions of every stall she visits. Can you help Margriet plot a route between the pizza stalls that satisfies her the most? Input The first line has two integers, 1<= n <= 5 * 10^5 and $0<= m <= 5 * 10^5$, the number of pizza stalls and the number of one way connections. The second line has n integers c_0, \\dots , c_{n-1}, where each $0<= c_ i <= 10^9$, the amount of satisfaction Margriet gets from eating one pizza at stall i. The next m lines each contain 2 integers, $0<= s<n and 0<= t<n$, indicating a one way path from stall s to stall t. No connection appears twice in the input. Output Print the maximal amount of satisfaction Margriet can reach at the pizza festival. Your answer is considered correct if it has absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/eatingeverything/file/statement/en/img-0001.jpg\" alt=\"/problems/eatingeverything/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo from <a href=\"https://www.flickr.com/photos/kenlund/10753739725/\">KenLund</a>.</div></div><p>Margriet A. is in pizza heaven! She has bought a one-dayaccess pass to Pizza World. Pizza World is a food festival,where all stands have their own special type of pizza. Margrietwould really like to try many different types of pizza, but shethinks that she can only eat two pizzas in total. Therefore,she has come up with a cunning plan: at each stall she visitsshe decides whether she wants to buy this pizza or not. At thefirst stall where she decides to make a purchase, she buys andeats exactly one pizza. At the second one, she buys and eatshalf a pizza, and at the third she eats one quarter of a pizza,etc. …Therefore, at the <span class=\"tex2jax_process\">$k^\\textrm {th}$</span> stall where shedecides to buy some pizza, she eats <span class=\"tex2jax_process\">$\\frac1{2^{k-1}}^\\textrm {th}$</span> part ofa pizza. This way she makes sure that she never gets full!</p><p>In order to ensure that the flow of people in the park isadequate, the pizza stalls are connected by one-way paths, andto make sure that everyone eventually leaves the festival, itis impossible to visit a pizza stall more than once. However,every stall is reachable from the stall at the entrance, whichis the stall with number <span class=\"tex2jax_process\">$0$</span>.</p><p>Of course, Margriet has her own taste: she likes some pizzasmore than others. Eating pizza from a stall gives her a certainamount of satisfaction which is equal to Margriet’s personalstall satisfaction number multiplied by the fraction of a wholepizza she eats there. Her total satisfaction is the sum ofsatisfactions of every stall she visits. Can you help Margrietplot a route between the pizza stalls that satisfies her themost?</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line has two integers, <span class=\"tex2jax_process\">$1\\leq n \\leq 5 \\cdot 10^5$</span> and<span class=\"tex2jax_process\">$0\\leq m \\leq 5 \\cdot10^5$</span>, the number of pizza stalls and the number ofone way connections.</p></li><li><p>The second line has <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$c_0, \\dots , c_{n-1}$</span>, where each<span class=\"tex2jax_process\">$0\\leq c_ i \\leq10^9$</span>, the amount of satisfaction Margriet gets fromeating one pizza at stall <span class=\"tex2jax_process\">$i$</span>.</p></li><li><p>The next <span class=\"tex2jax_process\">$m$</span> lineseach contain <span class=\"tex2jax_process\">$2$</span>integers, <span class=\"tex2jax_process\">$0\\leqs&lt;n$</span> and <span class=\"tex2jax_process\">$0\\leqt&lt;n$</span>, indicating a one way path from stall<span class=\"tex2jax_process\">$s$</span> to stall<span class=\"tex2jax_process\">$t$</span>. No connectionappears twice in the input.</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p>Print the maximal amount of satisfaction Margriet canreach at the pizza festival. Your answer is consideredcorrect if it has absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line has two integers, <span class=\"tex2jax_process\">$1\\leq n \\leq 5 \\cdot 10^5$</span> and<span class=\"tex2jax_process\">$0\\leq m \\leq 5 \\cdot10^5$</span>, the number of pizza stalls and the number ofone way connections.</p></li><li><p>The second line has <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$c_0, \\dots , c_{n-1}$</span>, where each<span class=\"tex2jax_process\">$0\\leq c_ i \\leq10^9$</span>, the amount of satisfaction Margriet gets fromeating one pizza at stall <span class=\"tex2jax_process\">$i$</span>.</p></li><li><p>The next <span class=\"tex2jax_process\">$m$</span> lineseach contain <span class=\"tex2jax_process\">$2$</span>integers, <span class=\"tex2jax_process\">$0\\leqs&lt;n$</span> and <span class=\"tex2jax_process\">$0\\leqt&lt;n$</span>, indicating a one way path from stall<span class=\"tex2jax_process\">$s$</span> to stall<span class=\"tex2jax_process\">$t$</span>. No connectionappears twice in the input.</p></li></ul>",
+    "text": "The first line has two integers, 1<= n <= 5 * 10^5 and $0<= m <= 5 * 10^5$, the number of pizza stalls and the number of one way connections. The second line has n integers c_0, \\dots , c_{n-1}, where each $0<= c_ i <= 10^9$, the amount of satisfaction Margriet gets from eating one pizza at stall i. The next m lines each contain 2 integers, $0<= s<n and 0<= t<n$, indicating a one way path from stall s to stall t. No connection appears twice in the input."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>Print the maximal amount of satisfaction Margriet canreach at the pizza festival. Your answer is consideredcorrect if it has absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-6}$</span>.</p></li></ul>",
+    "text": "Print the maximal amount of satisfaction Margriet can reach at the pizza festival. Your answer is considered correct if it has absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\n1 4 6 2 100\n0 1\n1 2\n0 3\n2 4\n3 4",
+      "output": "100"
+    },
+    {
+      "input": "3 2\n1 0 1\n0 1\n1 2",
+      "output": "1.5"
+    },
+    {
+      "input": "3 2\n3 2 1\n0 1\n1 2",
+      "output": "4.25"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Harry Smit"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "260",
+    "fullSolves": "150",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

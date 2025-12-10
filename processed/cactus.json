@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cactus",
+  "ProblemTitle": "Cactus",
+  "ProblemSlug": "cactus",
+  "ProblemDescription": "A directed graph is a set V of vertices and a set E\\subseteq V* V of edges. An edge (u,v) is said to be directed from u to v (the edge (v,u) has the opposite direction). A directed cycle in a directed graph is a sequence of edges $\\left<(u_1, v_1),\\ldots ,(u_ k, v_ k)\\right> such that u_{i+1} = v_ i for i = 1,\\ldots ,k-1, and u_1=v_ k$. The directed cycle is simple if $u_ i != u_ j whenever i!= j$ (i.e., if it does not pass through a vertex twice). In a strongly connected directed graph, there is for every pair u,v of vertices some directed cycle (not necessarily simple) that visits both u and v. A directed graph is a cactus if and only if it is strongly connected and each edge is part of exactly one directed simple cycle. In Figure 1, the first graph is a cactus, but the second one is not since for instance the edge (0,1) is in two simple cycles. Figure 1: Sample Inputs 1 and 2 The reason for the name is that a “cactus” consists of several simple cycles connected to each other in a tree-like fashion, making it look somewhat like a cactus. Write a program that given a directed graph determines if it is a cactus or not. The graph can have several thousand vertices. Input The first line of input contains two integers n and m, where 1 \\le n \\le 200\\, 000 is the number of vertices and $0 \\le m \\le 200\\, 000$ is the number of edges in the graph. The vertices are numbered 0 through n-1. The following m lines describe the edges as pairs of numbers u v denoting an edge directed from u to v. There will never be more than one edge from u to v for any pair of vertices u and v. There are no loops, i.e., no edges from a vertex to itself. Output If the graph is a cactus, output “YES”, otherwise output “NO”.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/cactus/file/statement/en/img-0001.jpg\" alt=\"/problems/cactus/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>A directed graph is a set <span class=\"tex2jax_process\">$V$</span> of <em>vertices</em> and a set<span class=\"tex2jax_process\">$E\\subseteq V\\times V$</span> of<em>edges</em>. An edge <span class=\"tex2jax_process\">$(u,v)$</span> is said to be directed from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span> (the edge <span class=\"tex2jax_process\">$(v,u)$</span> has the opposite direction). Adirected cycle in a directed graph is a sequence of edges<span class=\"tex2jax_process\">$\\left&lt;(u_1, v_1),\\ldots ,(u_k, v_ k)\\right&gt;$</span> such that <span class=\"tex2jax_process\">$u_{i+1} = v_ i$</span> for <span class=\"tex2jax_process\">$i = 1,\\ldots ,k-1$</span>, and <span class=\"tex2jax_process\">$u_1=v_ k$</span>. The directed cycle is<em>simple</em> if <span class=\"tex2jax_process\">$u_ i \\neq u_j$</span> whenever <span class=\"tex2jax_process\">$i\\neqj$</span> (i.e., if it does not pass through a vertex twice).<p>In a <em>strongly connected</em> directed graph, there isfor every pair <span class=\"tex2jax_process\">$u,v$</span> ofvertices some directed cycle (not necessarily simple) thatvisits both <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span>.</p><p>A directed graph is a <em>cactus</em> if and only if it isstrongly connected and each edge is part of exactly onedirected simple cycle. In Figure&nbsp;1, the first graph is acactus, but the second one is not since for instance the edge<span class=\"tex2jax_process\">$(0,1)$</span> is in two simplecycles.</p><div id=\"fig:cactus\" class=\"figure\"><center><img src=\"/problems/cactus/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{samples}\" style=\"width:50.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample Inputs 1 and 2</div></center></div><p>The reason for the name is that a “cactus” consists ofseveral simple cycles connected to each other in a tree-likefashion, making it look somewhat like a cactus.</p><p>Write a program that given a directed graph determines if itis a cactus or not. The graph can have several thousandvertices.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$1 \\le n \\le 200\\, 000$</span> is the numberof vertices and <span class=\"tex2jax_process\">$0 \\le m \\le200\\, 000$</span> is the number of edges in the graph. Thevertices are numbered <span class=\"tex2jax_process\">$0$</span>through <span class=\"tex2jax_process\">$n-1$</span>. Thefollowing <span class=\"tex2jax_process\">$m$</span> linesdescribe the edges as pairs of numbers <span class=\"tex2jax_process\">$u$</span>&nbsp;<span class=\"tex2jax_process\">$v$</span> denoting an edge directed from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. There will never be more than oneedge from <span class=\"tex2jax_process\">$u$</span> to<span class=\"tex2jax_process\">$v$</span> for any pair ofvertices <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span>. There are no loops,i.e., no edges from a vertex to itself.</p><h2>Output</h2><p>If the graph is a cactus, output “<tt class=\"ttfamily\">YES</tt>”, otherwise output “<tt class=\"ttfamily\">NO</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$1 \\le n \\le 200\\, 000$</span> is the numberof vertices and <span class=\"tex2jax_process\">$0 \\le m \\le200\\, 000$</span> is the number of edges in the graph. Thevertices are numbered <span class=\"tex2jax_process\">$0$</span>through <span class=\"tex2jax_process\">$n-1$</span>. Thefollowing <span class=\"tex2jax_process\">$m$</span> linesdescribe the edges as pairs of numbers <span class=\"tex2jax_process\">$u$</span>&nbsp;<span class=\"tex2jax_process\">$v$</span> denoting an edge directed from<span class=\"tex2jax_process\">$u$</span> to <span class=\"tex2jax_process\">$v$</span>. There will never be more than oneedge from <span class=\"tex2jax_process\">$u$</span> to<span class=\"tex2jax_process\">$v$</span> for any pair ofvertices <span class=\"tex2jax_process\">$u$</span> and<span class=\"tex2jax_process\">$v$</span>. There are no loops,i.e., no edges from a vertex to itself.</p>",
+    "text": "The first line of input contains two integers n and m, where 1 \\le n \\le 200\\, 000 is the number of vertices and $0 \\le m \\le 200\\, 000$ is the number of edges in the graph. The vertices are numbered 0 through n-1. The following m lines describe the edges as pairs of numbers u v denoting an edge directed from u to v. There will never be more than one edge from u to v for any pair of vertices u and v. There are no loops, i.e., no edges from a vertex to itself."
+  },
+  "OutputSection": {
+    "html": "<p>If the graph is a cactus, output “<tt class=\"ttfamily\">YES</tt>”, otherwise output “<tt class=\"ttfamily\">NO</tt>”.</p>",
+    "text": "If the graph is a cactus, output “YES”, otherwise output “NO”."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5\n0 1\n1 2\n2 0\n2 3\n3 2",
+      "output": "YES"
+    },
+    {
+      "input": "4 5\n0 1\n1 2\n2 3\n3 0\n1 3",
+      "output": "NO"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mikael Goldmann"
+    ],
+    "source": "Nada Open 2002",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "916",
+    "fullSolves": "37",
+    "ratio": "51%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

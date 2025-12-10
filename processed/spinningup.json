@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/spinningup",
+  "ProblemTitle": "Spinning Up Palindromes",
+  "ProblemSlug": "spinningup",
+  "ProblemDescription": "“Sabotage!” exclaimed J.R. Diddly, president and founder of Diddly Widgets Inc. “Vandalism, perhaps. Nothing’s actually been damaged.” responded Robert Lackey, the chief accountant. Both were staring up at the large counter suspended above the factory floor, a counter that had faithfully recorded the number of widgets that had come off the assembly line since the factory was opened. But someone had changed the number being displayed so that it formed... “It’s a palindrome.” said Lackey. “It reads the same forwards as backwards.” “What I don’t understand,” said Diddly, “is why our security guards didn’t catch the vandals during their regular sweeps. It must have taken them hours to click forward to this new number, one step at a time.” “No.” replied Lackey. “Although we only advance the rightmost digit each time a new widget is built, it’s possible to spin any of the digits. With a little planning, this might have taken only a few seconds.” Description Consider a digital counter consisting of k wheels, each showing a digit from 0 to 9. Each wheel is mounted so that it can advance to the next digit in a single step, e.g., from 3 to 4, or from 8 to 9. It is also possible to advance from digit 9 to digit 0. However, when this happens, the wheel on its immediate left will also advance to the next digit automatically. This can have a cascade effect on multiple wheels to the left, but they all happen in a single step. Given the current setting of the counter, find the smallest number of steps until one can reach a palindrome. The palindrome must respect leading zeros, e.g., 0011 is not a palindrome. For example, for input 610, it takes four steps. This can be done by incrementing the 6 wheel four times, resulting in 010. Input Input will consist of single line containing an integer of 1 to 40 digits. The number of digits in the input is the number of wheels on the counter. Numbers may contain leading zeros. Output Print a single line of output containing one integer, the minimum number of wheel advances required to produce a palindrome.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/spinningup/file/statement/en/img-0001.png\" alt=\"/problems/spinningup/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>“Sabotage!” exclaimed J.R. Diddly, president and founderof Diddly Widgets Inc.<p>“Vandalism, perhaps. Nothing’s actually been damaged.”responded Robert Lackey, the chief accountant.</p><p>Both were staring up at the large counter suspended abovethe factory floor, a counter that had faithfully recorded thenumber of widgets that had come off the assembly line since thefactory was opened. But someone had changed the number beingdisplayed so that it formed...</p><p>“It’s a palindrome.” said Lackey. “It reads the sameforwards as backwards.”</p><p>“What I don’t understand,” said Diddly, “is why our securityguards didn’t catch the vandals during their regular sweeps. Itmust have taken them hours to click forward to this new number,one step at a time.”</p><p>“No.” replied Lackey. “Although we only advance therightmost digit each time a new widget is built, it’s possibleto spin any of the digits. With a little planning, this mighthave taken only a few seconds.”</p><h2>Description</h2><p>Consider a digital counter consisting of <span class=\"tex2jax_process\">$k$</span> wheels, each showing a digit from<tt class=\"tt\">0</tt> to <tt class=\"tt\">9</tt>. Each wheel ismounted so that it can advance to the next digit in a singlestep, <em>e.g.</em>, from <tt class=\"tt\">3</tt> to <tt class=\"tt\">4</tt>, or from <tt class=\"tt\">8</tt> to <tt class=\"tt\">9</tt>.</p><p>It is also possible to advance from digit <tt class=\"tt\">9</tt> to digit <tt class=\"tt\">0</tt>. However, when thishappens, the wheel on its immediate left will also advance tothe next digit automatically. This can have a cascade effect onmultiple wheels to the left, but they all happen in a singlestep.</p><p>Given the current setting of the counter, find the smallestnumber of steps until one can reach a palindrome. Thepalindrome must respect leading zeros, <em>e.g.</em>,<tt class=\"tt\">0011</tt> is not a palindrome.</p><p>For example, for input <tt class=\"tt\">610</tt>, it takesfour steps. This can be done by incrementing the <tt class=\"tt\">6</tt> wheel four times, resulting in <tt class=\"tt\">010</tt>.</p><h2>Input</h2><p>Input will consist of single line containing an integer of<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$40$</span> digits. The number of digits inthe input is the number of wheels on the counter. Numbers maycontain leading zeros.</p><h2>Output</h2><p>Print a single line of output containing one integer, theminimum number of wheel advances required to produce apalindrome.</p>",
+  "InputSection": {
+    "html": "<p>Input will consist of single line containing an integer of<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$40$</span> digits. The number of digits inthe input is the number of wheels on the counter. Numbers maycontain leading zeros.</p>",
+    "text": "Input will consist of single line containing an integer of 1 to 40 digits. The number of digits in the input is the number of wheels on the counter. Numbers may contain leading zeros."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single line of output containing one integer, theminimum number of wheel advances required to produce apalindrome.</p>",
+    "text": "Print a single line of output containing one integer, the minimum number of wheel advances required to produce a palindrome."
+  },
+  "SampleIO": [
+    {
+      "input": "0",
+      "output": "0"
+    },
+    {
+      "input": "009990001",
+      "output": "3"
+    },
+    {
+      "input": "29998",
+      "output": "5"
+    },
+    {
+      "input": "610",
+      "output": "4"
+    },
+    {
+      "input": "981",
+      "output": "2"
+    },
+    {
+      "input": "9084194700940903797191718247801197019268",
+      "output": "54"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Steven Zeil"
+    ],
+    "source": "2017 ICPC Mid-Atlantic Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "914",
+    "fullSolves": "58",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

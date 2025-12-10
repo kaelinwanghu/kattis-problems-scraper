@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/whowatchesthewatchmen",
+  "ProblemTitle": "Who Watches the Watchmen?",
+  "ProblemSlug": "whowatchesthewatchmen",
+  "ProblemDescription": "There are some sentry drones guarding a top-secret facility. Each sentry is stationary at some point in 3D space, and faces in some viewing direction. With recent advances in artificial intelligence, the owners of the facility have come to the realization that the greatest threats to the facility are not intruders, but the sentries themselves! For security, they want to adjust the sentries such that every sentry is watching another sentry and every sentry is seen by exactly one other sentry. It costs 1 unit of energy to change the viewing direction of a sentry and 1\\, 000 units of energy to move a sentry to a new location. Note that these operations are independent. It costs $1\\, 001$ units of energy in total to change both a sentry’s position and viewing direction. No two sentries can ever be at the same position at the end of a move. After being moved, a sentry’s position might not be on an integral lattice point. A sentry at location (x,y,z) facing direction (vx,vy,vz) can see any point $(x + t * vx, y + t * vy, z + t * vz) for t \\ge 0$ so long as there is no other sentry directly between it and the point. What is the minimum amount of energy needed to reposition the sentries so that each sentry can be seen by exactly one other sentry? Input The first line of input contains a single integer n (1 \\le n \\le 500), which is the number of sentries. Each of the next n lines contains six integers x, y, z, vx, vy and vz, indicating that there is a sentry at (x,y,z) facing in direction (vx,vy,vz). All values will be in the range from -10^6 to 10^6, inclusive. At least one of vx, vy or vz will be non-zero. No two sentries will be at the same position. Output Output a single integer, which is the minimum amount of energy needed to reposition the sentries so that each sentry can be seen by exactly one other sentry, or -1 if it isn’t possible.",
+  "ProblemDescriptionHtml": "<p>There are some sentry drones guarding a top-secret facility.Each sentry is stationary at some point in 3D space, and facesin some viewing direction.</p><p>With recent advances in artificial intelligence, the ownersof the facility have come to the realization that the greatestthreats to the facility are not intruders, but the sentriesthemselves! For security, they want to adjust the sentries suchthat every sentry is watching another sentry and every sentryis seen by exactly one other sentry.</p><p>It costs <span class=\"tex2jax_process\">$1$</span> unit ofenergy to change the viewing direction of a sentry and<span class=\"tex2jax_process\">$1\\, 000$</span> units of energyto move a sentry to a new location. Note that these operationsare independent. It costs <span class=\"tex2jax_process\">$1\\,001$</span> units of energy in total to change both a sentry’sposition and viewing direction. No two sentries can ever be atthe same position at the end of a move. After being moved, asentry’s position might not be on an integral latticepoint.</p><p>A sentry at location <span class=\"tex2jax_process\">$(x,y,z)$</span> facing direction<span class=\"tex2jax_process\">$(vx,vy,vz)$</span> can see anypoint <span class=\"tex2jax_process\">$(x + t \\cdot vx, y + t\\cdot vy, z + t \\cdot vz)$</span> for <span class=\"tex2jax_process\">$t \\ge 0$</span> so long as there is no othersentry directly between it and the point. What is the minimumamount of energy needed to reposition the sentries so that eachsentry can be seen by exactly one other sentry?</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 500$</span>), which is thenumber of sentries.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains six integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$z$</span>, <span class=\"tex2jax_process\">$vx$</span>, <span class=\"tex2jax_process\">$vy$</span> and <span class=\"tex2jax_process\">$vz$</span>, indicating that there is asentry at <span class=\"tex2jax_process\">$(x,y,z)$</span> facingin direction <span class=\"tex2jax_process\">$(vx,vy,vz)$</span>.All values will be in the range from <span class=\"tex2jax_process\">$-10^6$</span> to <span class=\"tex2jax_process\">$10^6$</span>, inclusive. At least one of<span class=\"tex2jax_process\">$vx$</span>, <span class=\"tex2jax_process\">$vy$</span> or <span class=\"tex2jax_process\">$vz$</span> will be non-zero. No two sentrieswill be at the same position.</p><h2>Output</h2><p>Output a single integer, which is the minimum amount ofenergy needed to reposition the sentries so that each sentrycan be seen by exactly one other sentry, or <span class=\"tex2jax_process\">$-1$</span> if it isn’t possible.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 500$</span>), which is thenumber of sentries.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains six integers <span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$z$</span>, <span class=\"tex2jax_process\">$vx$</span>, <span class=\"tex2jax_process\">$vy$</span> and <span class=\"tex2jax_process\">$vz$</span>, indicating that there is asentry at <span class=\"tex2jax_process\">$(x,y,z)$</span> facingin direction <span class=\"tex2jax_process\">$(vx,vy,vz)$</span>.All values will be in the range from <span class=\"tex2jax_process\">$-10^6$</span> to <span class=\"tex2jax_process\">$10^6$</span>, inclusive. At least one of<span class=\"tex2jax_process\">$vx$</span>, <span class=\"tex2jax_process\">$vy$</span> or <span class=\"tex2jax_process\">$vz$</span> will be non-zero. No two sentrieswill be at the same position.</p>",
+    "text": "The first line of input contains a single integer n (1 \\le n \\le 500), which is the number of sentries. Each of the next n lines contains six integers x, y, z, vx, vy and vz, indicating that there is a sentry at (x,y,z) facing in direction (vx,vy,vz). All values will be in the range from -10^6 to 10^6, inclusive. At least one of vx, vy or vz will be non-zero. No two sentries will be at the same position."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum amount ofenergy needed to reposition the sentries so that each sentrycan be seen by exactly one other sentry, or <span class=\"tex2jax_process\">$-1$</span> if it isn’t possible.</p>",
+    "text": "Output a single integer, which is the minimum amount of energy needed to reposition the sentries so that each sentry can be seen by exactly one other sentry, or -1 if it isn’t possible."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n66 45 10 73 39 36\n95 14 26 47 84 59\n14 66 89 89 36 78\n16 27 94 79 24 24",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "8 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Arnav Sastry"
+    ],
+    "source": "2023 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.08",
+    "shortest": "4489",
+    "fullSolves": "16",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

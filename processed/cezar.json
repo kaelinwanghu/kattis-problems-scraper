@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/cezar",
+  "ProblemTitle": "Cezar",
+  "ProblemSlug": "cezar",
+  "ProblemDescription": "Mirko has an array of N different words that he wants to encrypt using a substitution cypher. We encrypt the text using a substitution cypher by first choosing a key – a permutation of the English alphabet. Then we replace all occurrences of letter ‘a’ with the first letter of the key, all occurrences of letter ‘b’ with the second letter of the key, and so on until letter ‘z’. Besides the words, Mirko has an array A consisting of numbers from 1 to N given in a certain order (in other words, array A is a permutation of numbers from 1 to N). Mirko wants to pick a key such that the array of words after encrypting and lexicographic sorting corresponds to array A. More precisely, he wants the word initially located at $A_ i to be at location i$ after encryption and sorting. Let’s recall that the lexicographic word order is the order in which the words appear in the dictionary. If we are comparing two words, going from left to right, we search for the first position in both words where the letters differ and, based on that, we determine which word is lexicographically smaller. If word X is the beginning of the word Y, then word X is lexicographically smaller than word Y. Mirko is currently not in the mood for encrypting, so he kindly asks you to do it for him. Input The first line of input contains the integer N ($2 <= N <= 100). Each of the following N$ lines contains a single word that consists of at most 100 lowercase letters of the English alphabet. The words will be mutually distinct. The last line contains N integers – the elements of array A. Output In the case when a solution doesn’t exist, output “NE”. Otherwise, output “DA” in the first line, and in the second line output a word consisting of 26 different letters of the English alphabet – the key for the substitution cipher. If multiple solutions exist, output any.",
+  "ProblemDescriptionHtml": "<p>Mirko has an array of <span class=\"tex2jax_process\">$N$</span> <em>different</em> words that hewants to encrypt using a substitution cypher.</p><p>We encrypt the text using a substitution cypher by firstchoosing a key – a permutation of the English alphabet. Then wereplace all occurrences of letter ‘<tt class=\"ttfamily\">a</tt>’with the first letter of the key, all occurrences of letter‘<tt class=\"ttfamily\">b</tt>’ with the second letter of thekey, and so on until letter ‘<tt class=\"ttfamily\">z</tt>’.</p><p>Besides the words, Mirko has an array <span class=\"tex2jax_process\">$A$</span> consisting of numbers from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span> given in a certain order (in otherwords, array <span class=\"tex2jax_process\">$A$</span> is apermutation of numbers from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span>). Mirko wants to pick a key suchthat the array of words after encrypting and lexicographicsorting corresponds to array <span class=\"tex2jax_process\">$A$</span>. More precisely, he wants the wordinitially located at <span class=\"tex2jax_process\">$A_i$</span> to be at location <span class=\"tex2jax_process\">$i$</span> after encryption and sorting.</p><p>Let’s recall that the lexicographic word order is the orderin which the words appear in the dictionary. If we arecomparing two words, going from left to right, we search forthe first position in both words where the letters differ and,based on that, we determine which word is lexicographicallysmaller. If word <span class=\"tex2jax_process\">$X$</span> isthe beginning of the word <span class=\"tex2jax_process\">$Y$</span>, then word <span class=\"tex2jax_process\">$X$</span> is lexicographically smaller thanword <span class=\"tex2jax_process\">$Y$</span>.</p><p>Mirko is currently not in the mood for encrypting, so hekindly asks you to do it for him.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 100$</span>). Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a single word thatconsists of at most <span class=\"tex2jax_process\">$100$</span>lowercase letters of the English alphabet. The words will bemutually distinct. The last line contains <span class=\"tex2jax_process\">$N$</span> integers – the elements of array<span class=\"tex2jax_process\">$A$</span>.</p><h2>Output</h2><p>In the case when a solution doesn’t exist, output“<tt class=\"ttfamily\">NE</tt>”. Otherwise, output “<tt class=\"ttfamily\">DA</tt>” in the first line, and in the second lineoutput a word consisting of <span class=\"tex2jax_process\">$26$</span> different letters of the Englishalphabet – the key for the substitution cipher. If multiplesolutions exist, output any.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 100$</span>). Each of the following <span class=\"tex2jax_process\">$N$</span> lines contains a single word thatconsists of at most <span class=\"tex2jax_process\">$100$</span>lowercase letters of the English alphabet. The words will bemutually distinct. The last line contains <span class=\"tex2jax_process\">$N$</span> integers – the elements of array<span class=\"tex2jax_process\">$A$</span>.</p>",
+    "text": "The first line of input contains the integer N ($2 <= N <= 100). Each of the following N$ lines contains a single word that consists of at most 100 lowercase letters of the English alphabet. The words will be mutually distinct. The last line contains N integers – the elements of array A."
+  },
+  "OutputSection": {
+    "html": "<p>In the case when a solution doesn’t exist, output“<tt class=\"ttfamily\">NE</tt>”. Otherwise, output “<tt class=\"ttfamily\">DA</tt>” in the first line, and in the second lineoutput a word consisting of <span class=\"tex2jax_process\">$26$</span> different letters of the Englishalphabet – the key for the substitution cipher. If multiplesolutions exist, output any.</p>",
+    "text": "In the case when a solution doesn’t exist, output “NE”. Otherwise, output “DA” in the first line, and in the second line output a word consisting of 26 different letters of the English alphabet – the key for the substitution cipher. If multiple solutions exist, output any."
+  },
+  "SampleIO": [
+    {
+      "input": "2\nab\nbc\n2 1",
+      "output": "DA\nbacdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "3\nabc\nbcd\nadd\n1 2 3",
+      "output": "NE"
+    },
+    {
+      "input": "3\nbbb\nccc\nddd\n2 3 1",
+      "output": "DA\nadbcefghijklmnopqrstuvwxyz"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Stjepan Požgaj"
+    ],
+    "source": "Croatian Open Competition in Informatics 2016/2017, contest #1",
+    "fastest": "0.00",
+    "shortest": "460",
+    "fullSolves": "78",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/genies",
+  "ProblemTitle": "Genies",
+  "ProblemSlug": "genies",
+  "ProblemDescription": "Aladdin has just found a magical lamp, and after rubbing it a few times, a genie appears before him. Aladdin told the genie, “I have heard about genies. I can make 3 wishes but cannot wish for more wishes. Is that correct?” The genie responds with, “but there is a loophole for stronger genies like me.” It turns out that there is a hierarchy of genies. A genie of rank K is allowed to grant K wishes, and all K wishes must be used. Each genie can grant at most one wish to conjure another genie who can then grant more wishes. However, a genie of rank K can only conjure another genie of a lesser rank $K' <= K-C. For example, if C = 2$, then you can ask a genie of rank 5 to conjure another genie of rank 1, 2, or 3. So Aladdin can make a wish of the form “I wish to conjure another genie of rank K'” for some K' <= K-C. Of course, there are no genies of rank lower than 1. A “real wish” is any wish that does not conjure a new genie. For example, Aladdin may tell the genie “I wish for all my computer programs to be bug-free.” Can Aladdin make exactly W real wishes? Input The first line contains three positive integers W ($1 <= W <= 500), K (1 <= K <= 200), and C (1 <= C <= 200). Here, W$ is the number of real wishes Aladdin wants to make, K is the rank of the initial genie, and C dictates the rank of the genies Aladdin can wish for. Output If Aladdin can make exactly W real wishes, output yes. Otherwise, output no.",
+  "ProblemDescriptionHtml": "<p>Aladdin has just found a magical lamp, and after rubbing ita few times, a genie appears before him. Aladdin told thegenie, “I have heard about genies. I can make 3 wishes butcannot wish for more wishes. Is that correct?” The genieresponds with, “but there is a loophole for stronger genieslike me.” It turns out that there is a hierarchy of genies. Agenie of rank <span class=\"tex2jax_process\">$K$</span> isallowed to grant <span class=\"tex2jax_process\">$K$</span>wishes, and all <span class=\"tex2jax_process\">$K$</span> wishesmust be used. Each genie can grant at most one wish to conjureanother genie who can then grant more wishes.</p><p>However, a genie of rank <span class=\"tex2jax_process\">$K$</span> can only conjure another genie ofa lesser rank <span class=\"tex2jax_process\">$K' \\leqK-C$</span>. For example, if <span class=\"tex2jax_process\">$C =2$</span>, then you can ask a genie of rank 5 to conjureanother genie of rank 1, 2, or 3. So Aladdin can make a wish ofthe form “I wish to conjure another genie of rank <span class=\"tex2jax_process\">$K'$</span>” for some <span class=\"tex2jax_process\">$K' \\leq K-C$</span>. Of course, there are nogenies of rank lower than 1.</p><p>A “real wish” is any wish that does not conjure a new genie.For example, Aladdin may tell the genie “I wish for all mycomputer programs to be bug-free.”</p><p>Can Aladdin make exactly <span class=\"tex2jax_process\">$W$</span> real wishes?</p><h2>Input</h2><p>The first line contains three positive integers <span class=\"tex2jax_process\">$W$</span> (<span class=\"tex2jax_process\">$1\\leq W \\leq 500$</span>), <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq 200$</span>), and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq C \\leq 200$</span>). Here, <span class=\"tex2jax_process\">$W$</span> is the number of real wishesAladdin wants to make, <span class=\"tex2jax_process\">$K$</span>is the rank of the initial genie, and <span class=\"tex2jax_process\">$C$</span> dictates the rank of the geniesAladdin can wish for.</p><h2>Output</h2><p>If Aladdin can make exactly <span class=\"tex2jax_process\">$W$</span> real wishes, output <tt class=\"ttfamily\">yes</tt>. Otherwise, output <tt class=\"ttfamily\">no</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains three positive integers <span class=\"tex2jax_process\">$W$</span> (<span class=\"tex2jax_process\">$1\\leq W \\leq 500$</span>), <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$1\\leq K \\leq 200$</span>), and <span class=\"tex2jax_process\">$C$</span> (<span class=\"tex2jax_process\">$1\\leq C \\leq 200$</span>). Here, <span class=\"tex2jax_process\">$W$</span> is the number of real wishesAladdin wants to make, <span class=\"tex2jax_process\">$K$</span>is the rank of the initial genie, and <span class=\"tex2jax_process\">$C$</span> dictates the rank of the geniesAladdin can wish for.</p>",
+    "text": "The first line contains three positive integers W ($1 <= W <= 500), K (1 <= K <= 200), and C (1 <= C <= 200). Here, W$ is the number of real wishes Aladdin wants to make, K is the rank of the initial genie, and C dictates the rank of the genies Aladdin can wish for."
+  },
+  "OutputSection": {
+    "html": "<p>If Aladdin can make exactly <span class=\"tex2jax_process\">$W$</span> real wishes, output <tt class=\"ttfamily\">yes</tt>. Otherwise, output <tt class=\"ttfamily\">no</tt>.</p>",
+    "text": "If Aladdin can make exactly W real wishes, output yes. Otherwise, output no."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 2",
+      "output": "yes"
+    },
+    {
+      "input": "16 12 2",
+      "output": "yes"
+    },
+    {
+      "input": "98 40 10",
+      "output": "no"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "66",
+    "fullSolves": "81",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

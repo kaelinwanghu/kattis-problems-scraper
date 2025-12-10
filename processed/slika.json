@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/slika",
+  "ProblemTitle": "Slika",
+  "ProblemSlug": "slika",
+  "ProblemDescription": "Mirko has just installed a brand new drawing program. The program supports K different colours, denoted by integers from 1 to K. All drawing is performed on a canvas with dimensions $N* N$. In the beginning, all cells are white (denoted by 1). The upper left cell of the canvas has coordinates (0, 0). The first coordinate, x, increases iterating over rows, and the second, y, increases iterating over columns. Mirko’s favourite pastime is drawing rectangular checkerboard patterns using the command PAINT c x1 y1 x2 y2, where c denotes the chosen colour, and (x1, y1) and (x2, y2) are coordinates of the upper left and lower right cells, respectively, of the rectangle being painted. The upper left cell of the rectangle will be painted in the chosen colour, while the rest are determined by the checkerboard pattern. Cells that are not painted over by the chosen colour will retain their previous colour. For example, a white canvas painted over by a red checkerboard pattern will look like this: Mirko has recently discovered two additional commands. He can save his painting at any time using the creatively named command SAVE, and load it again later using the command LOAD x, where x is a positive integer representing the ordinal number of the save. Unfortunately, the program has crashed and Mirko’s painting is lost forever. Luckily, Mirko has saved a log of all used commands. Can you help Mirko by reconstructing the lost painting? Input The first line of input contains three positive integers, N (1 <= N <= 1\\, 000), K ($2 <= K <= 100\\, 000), and M (1 <= M <= 100\\, 000, M$ is the number of commands). Each of the following M lines contains one of the three described commands. The input will not contain any illegal commands. Output Output N lines, each containing N integers representing the colours of cells in the corresponding row of the painting.",
+  "ProblemDescriptionHtml": "<p>Mirko has just installed a brand new drawing program. Theprogram supports <span class=\"tex2jax_process\">$K$</span>different colours, denoted by integers from 1 to <span class=\"tex2jax_process\">$K$</span>. All drawing is performed on acanvas with dimensions <span class=\"tex2jax_process\">$N\\timesN$</span>. In the beginning, all cells are white (denoted by1).</p><p>The upper left cell of the canvas has coordinates<span class=\"tex2jax_process\">$(0, 0)$</span>. The firstcoordinate, <span class=\"tex2jax_process\">$x$</span>, increasesiterating over rows, and the second, <span class=\"tex2jax_process\">$y$</span>, increases iterating overcolumns.</p><p>Mirko’s favourite pastime is drawing rectangularcheckerboard patterns using the command <tt class=\"ttfamily\">PAINT c x1 y1 x2 y2</tt>, where <span class=\"tex2jax_process\">$c$</span> denotes the chosen colour, and<span class=\"tex2jax_process\">$(x1, y1)$</span> and<span class=\"tex2jax_process\">$(x2, y2)$</span> are coordinatesof the upper left and lower right cells, respectively, of therectangle being painted.</p><p>The upper left cell of the rectangle will be painted in thechosen colour, while the rest are determined by thecheckerboard pattern. Cells that are not painted over by thechosen colour will retain their previous colour. For example, awhite canvas painted over by a red checkerboard pattern willlook like this:</p><center><img src=\"/problems/slika/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics{board}\" style=\"width:; height:\"></center><p>Mirko has recently discovered two additional commands. Hecan save his painting at any time using the creatively namedcommand <tt class=\"ttfamily\">SAVE</tt>, and load it again laterusing the command <tt class=\"ttfamily\">LOAD x</tt>, where<span class=\"tex2jax_process\">$x$</span> is a positive integerrepresenting the ordinal number of the save.</p><p>Unfortunately, the program has crashed and Mirko’s paintingis lost forever. Luckily, Mirko has saved a log of all usedcommands. Can you help Mirko by reconstructing the lostpainting?</p><h2>Input</h2><p>The first line of input contains three positive integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>), <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$2\\leq K \\leq 100\\, 000$</span>), and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$M$</span> is the number of commands).</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains one of the threedescribed commands. The input will not contain any illegalcommands.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$N$</span> lines, eachcontaining N integers representing the colours of cells in thecorresponding row of the painting.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three positive integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 1\\, 000$</span>), <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$2\\leq K \\leq 100\\, 000$</span>), and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 100\\, 000$</span>, <span class=\"tex2jax_process\">$M$</span> is the number of commands).</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains one of the threedescribed commands. The input will not contain any illegalcommands.</p>",
+    "text": "The first line of input contains three positive integers, N (1 <= N <= 1\\, 000), K ($2 <= K <= 100\\, 000), and M (1 <= M <= 100\\, 000, M is the number of commands). Each of the following M$ lines contains one of the three described commands. The input will not contain any illegal commands."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$N$</span> lines, eachcontaining N integers representing the colours of cells in thecorresponding row of the painting.</p>",
+    "text": "Output N lines, each containing N integers representing the colours of cells in the corresponding row of the painting."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3 2\nPAINT 2 0 0 3 3\nPAINT 3 0 3 3 3",
+      "output": "2 1 2 3\n1 2 1 2\n2 1 2 3\n1 2 1 2"
+    },
+    {
+      "input": "3 3 4\nPAINT 3 0 0 1 1\nSAVE\nPAINT 2 1 1 2 2\nLOAD 1",
+      "output": "3 1 1\n1 3 1\n1 1 1"
+    },
+    {
+      "input": "3 4 7\nPAINT 2 0 0 1 1\nSAVE\nPAINT 3 1 1 2 2\nSAVE\nPAINT 4 0 2 0 2\nLOAD 2\nPAINT 4 2 0 2 0",
+      "output": "2 1 1\n1 3 1\n4 1 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Goran Gasic"
+    ],
+    "source": "Croatian Open Competition in Informatics 2010/2011, contest #5",
+    "fastest": "0.19",
+    "shortest": "1441",
+    "fullSolves": "27",
+    "ratio": "54%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

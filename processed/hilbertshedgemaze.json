@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/hilbertshedgemaze",
+  "ProblemTitle": "Hilbert's Hedge Maze",
+  "ProblemSlug": "hilbertshedgemaze",
+  "ProblemDescription": "The shortest path from the first case in the sample input. David has elaborate hedge mazes in his garden. For each of his mazes of different sizes, he wonders how long it would take to walk between any pair of locations in and around that maze. A hedge maze of order n>= 1 is constructed according to very specific instructions: Start with S=A. Repeat n times: Create a new string T by replacing each A in S with LBFRAFARFBL and each B with RAFLBFBLFAR. Set S=T. Remove all A’s and all B’s from S. The resulting string gives the instructions for constructing the hedge maze. In the unbounded plane start at coordinates (0,0), facing towards (1,0) and for every F move forward one unit, for every R turn right 90 degrees, and for every L turn left 90 degrees. After constructing the maze, identify position (x,y) with the unit square cell bounded by coordinates (x,y),(x+1,y),(x,y+1),(x+1,y+1). We can move directly between two positions (x_1,y_1), (x_2,y_2) if and only if either |x_1-x_2|=1 or |y_1-y_2|=1, but not both, and there is no hedge between these cells. The distance between these two positions is 1. Given a number n and a pair of positions, find the shortest distance between these positions. Input Input starts with a positive integer k (1<= k<= 100), denoting the number of test cases. Each of the next k lines consists of 5 integers n, x_1, y_1, x_2, y_2, satisfying 1<= n<= 50, and $-2^{52}<= x_1,y_1,x_2,y_2<= 2^{52}$. There is no interaction between the test cases. Each specifies a single hedge maze situated alone in the unbounded plane. Output Output k lines with one integer on each line, corresponding to the shortest distance between the two positions in each of the k test cases.",
+  "ProblemDescriptionHtml": "<div style=\"width:469.755pt\" class=\"minipage\"><div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/hilbertshedgemaze/file/statement/en/img-0001.png\" alt=\"/problems/hilbertshedgemaze/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"><small class=\"footnotesize\">The shortest path from thefirst case in the sample input.</small></div></div><p>David has elaborate hedge mazes in his garden. For each ofhis mazes of different sizes, he wonders how long it wouldtake to walk between any pair of locations in and around thatmaze. A hedge maze of order <span class=\"tex2jax_process\">$n\\geq 1$</span> is constructed accordingto very specific instructions:</p><ol class=\"enumerate\"><li><p>Start with <span class=\"tex2jax_process\">$S=A$</span>.</p></li><li><p>Repeat <span class=\"tex2jax_process\">$n$</span>times:</p><ol class=\"enumerate\"><li><p>Create a new string <span class=\"tex2jax_process\">$T$</span> by replacing each<span class=\"tex2jax_process\">$A$</span> in<span class=\"tex2jax_process\">$S$</span> with<span class=\"tex2jax_process\">$LBFRAFARFBL$</span>and each <span class=\"tex2jax_process\">$B$</span>with <span class=\"tex2jax_process\">$RAFLBFBLFAR$</span>.</p></li><li><p>Set <span class=\"tex2jax_process\">$S=T$</span>.</p></li></ol></li><li><p>Remove all <span class=\"tex2jax_process\">$A$</span>’sand all <span class=\"tex2jax_process\">$B$</span>’s from<span class=\"tex2jax_process\">$S$</span>.</p></li></ol></div><p>The resulting string gives the instructions for constructingthe hedge maze. In the unbounded plane start at coordinates<span class=\"tex2jax_process\">$(0,0)$</span>, facing towards<span class=\"tex2jax_process\">$(1,0)$</span> and for every<span class=\"tex2jax_process\">$F$</span> move forward one unit,for every <span class=\"tex2jax_process\">$R$</span> turn right<span class=\"tex2jax_process\">$90$</span> degrees, and forevery <span class=\"tex2jax_process\">$L$</span> turn left<span class=\"tex2jax_process\">$90$</span> degrees.</p><p>After constructing the maze, identify position <span class=\"tex2jax_process\">$(x,y)$</span> with the unit square cellbounded by coordinates <span class=\"tex2jax_process\">$(x,y),(x+1,y),(x,y+1),(x+1,y+1)$</span>. Wecan move directly between two positions <span class=\"tex2jax_process\">$(x_1,y_1)$</span>, <span class=\"tex2jax_process\">$(x_2,y_2)$</span> if and only if either<span class=\"tex2jax_process\">$|x_1-x_2|=1$</span> or<span class=\"tex2jax_process\">$|y_1-y_2|=1$</span>, but notboth, and there is no hedge between these cells. The distancebetween these two positions is <span class=\"tex2jax_process\">$1$</span>.</p><p>Given a number <span class=\"tex2jax_process\">$n$</span> anda pair of positions, find the shortest distance between thesepositions.</p><h2>Input</h2><p>Input starts with a positive integer <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$(1\\leq k\\leq 100)$</span>, denoting thenumber of test cases. Each of the next <span class=\"tex2jax_process\">$k$</span> lines consists of <span class=\"tex2jax_process\">$5$</span> integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, <span class=\"tex2jax_process\">$y_2$</span>, satisfying <span class=\"tex2jax_process\">$1\\leq n\\leq 50$</span>, and <span class=\"tex2jax_process\">$-2^{52}\\leq x_1,y_1,x_2,y_2\\leq2^{52}$</span>. There is no interaction between the test cases.Each specifies a single hedge maze situated alone in theunbounded plane.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$k$</span> lines withone integer on each line, corresponding to the shortestdistance between the two positions in each of the <span class=\"tex2jax_process\">$k$</span> test cases.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a positive integer <span class=\"tex2jax_process\">$k$</span> <span class=\"tex2jax_process\">$(1\\leq k\\leq 100)$</span>, denoting thenumber of test cases. Each of the next <span class=\"tex2jax_process\">$k$</span> lines consists of <span class=\"tex2jax_process\">$5$</span> integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$x_1$</span>, <span class=\"tex2jax_process\">$y_1$</span>, <span class=\"tex2jax_process\">$x_2$</span>, <span class=\"tex2jax_process\">$y_2$</span>, satisfying <span class=\"tex2jax_process\">$1\\leq n\\leq 50$</span>, and <span class=\"tex2jax_process\">$-2^{52}\\leq x_1,y_1,x_2,y_2\\leq2^{52}$</span>. There is no interaction between the test cases.Each specifies a single hedge maze situated alone in theunbounded plane.</p>",
+    "text": "Input starts with a positive integer k (1<= k<= 100), denoting the number of test cases. Each of the next k lines consists of 5 integers n, x_1, y_1, x_2, y_2, satisfying 1<= n<= 50, and $-2^{52}<= x_1,y_1,x_2,y_2<= 2^{52}$. There is no interaction between the test cases. Each specifies a single hedge maze situated alone in the unbounded plane."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$k$</span> lines withone integer on each line, corresponding to the shortestdistance between the two positions in each of the <span class=\"tex2jax_process\">$k$</span> test cases.</p>",
+    "text": "Output k lines with one integer on each line, corresponding to the shortest distance between the two positions in each of the k test cases."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n3 5 3 4 0\n2 4 3 0 2",
+      "output": "16\n11"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Finn Lidbetter"
+    ],
+    "source": "2022 ICPC North America Regional Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "3029",
+    "fullSolves": "22",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

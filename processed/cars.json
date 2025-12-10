@@ -1,0 +1,55 @@
+{
+  "URL": "https://open.kattis.com/problems/cars",
+  "ProblemTitle": "Cars",
+  "ProblemSlug": "cars",
+  "ProblemDescription": "Picture by Sammmerbatter via Wikimedia Commons, cc by-sa You work as an engineer at the leading self-driving car company Wayber. Wayber just got approval from the government of Sweden for their cars to drive in the streets of Stockholm. Unfortunately, all your tests so far have been with one car at a time on a closed dirt track. You are not really prepared for what will happen when two of the cars encounter each other in the city, and want to write some code to handle this. The cars are already good at staying inside the lines and turning. However, they are not very good at detecting other moving vehicles. Fortunately, the government of Sweden is so enthusiastic about self-driving cars that they have banned all other forms of transportation in Stockholm, including human-driven cars, biking, and walking. If you can just detect whether two cars will collide you will be able to build a safe system. You know that all cities consist of only north-south and east-west oriented streets in a perfect grid, and all cars are perfect rectangular prisms. When detecting collisions you only need to worry about cars traveling at a constant speed without turning. Figure 1: Illustration of Sample Input 1. Input The first line of input contains an integer 1 \\le t \\le 10^4, the duration in seconds of the trajectory of the two cars. Then follow the description of the trajectory of two cars. A trajectory consists of a line containing a character d and five integers x, y, s, w and l. The starting position of the car is (x,y) (0 \\le x, y \\le 10^4) and its direction is d which is either N (positive y direction), S (negative y direction), W (negative x direction) or E (positive x direction). The car is travelling at a speed of $1 \\le s \\le 10^4 units per second, is 1 \\le w \\le 10^4$ units wide, and 1 \\le l \\le 10^4 units long. Cars start out centred on their starting coordinates and do not initially overlap in a nonzero area. Output For each line of input, output a line “crash” if the two cars will crash or “safe” if they will not crash. If two cars overlap in an area of size zero (only on an edge or corner) they do not crash.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/cars/file/statement/en/img-0001.jpg\" alt=\"/problems/cars/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://commons.wikimedia.org/wiki/File:Self_driving_vehicle.jpg\">Picture</a> by Sammmerbatter via Wikimedia Commons, ccby-sa</div></div>You work as an engineer at the leading self-driving carcompany Wayber. Wayber just got approval from the government ofSweden for their cars to drive in the streets of Stockholm.Unfortunately, all your tests so far have been with one car ata time on a closed dirt track. You are not really prepared forwhat will happen when two of the cars encounter each other inthe city, and want to write some code to handle this.<p>The cars are already good at staying inside the lines andturning. However, they are not very good at detecting othermoving vehicles. Fortunately, the government of Sweden is soenthusiastic about self-driving cars that they have banned allother forms of transportation in Stockholm, includinghuman-driven cars, biking, and walking. If you can just detectwhether two cars will collide you will be able to build a safesystem.</p><p>You know that all cities consist of only north-south andeast-west oriented streets in a perfect grid, and all cars areperfect rectangular prisms. When detecting collisions you onlyneed to worry about cars traveling at a constant speed withoutturning.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/cars/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.35\\textwidth ]{sample1}\" style=\"width:35.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1.</div></center></div><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$1 \\le t \\le 10^4$</span>, the duration inseconds of the trajectory of the two cars. Then follow thedescription of the trajectory of two cars.</p><p>A trajectory consists of a line containing a character<span class=\"tex2jax_process\">$d$</span> and five integers<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$l$</span>. The starting position of the caris <span class=\"tex2jax_process\">$(x,y)$</span> (<span class=\"tex2jax_process\">$0 \\le x, y \\le 10^4$</span>) and itsdirection is <span class=\"tex2jax_process\">$d$</span> which iseither <tt class=\"ttfamily\">N</tt> (positive <span class=\"tex2jax_process\">$y$</span> direction), <tt class=\"ttfamily\">S</tt> (negative <span class=\"tex2jax_process\">$y$</span> direction), <tt class=\"ttfamily\">W</tt> (negative <span class=\"tex2jax_process\">$x$</span> direction) or <tt class=\"ttfamily\">E</tt> (positive <span class=\"tex2jax_process\">$x$</span> direction). The car is travellingat a speed of <span class=\"tex2jax_process\">$1 \\le s \\le10^4$</span> units per second, is <span class=\"tex2jax_process\">$1 \\le w \\le 10^4$</span> units wide, and<span class=\"tex2jax_process\">$1 \\le l \\le 10^4$</span> unitslong.</p><p>Cars start out centred on their starting coordinates and donot initially overlap in a nonzero area.</p><h2>Output</h2><p>For each line of input, output a line “<tt class=\"ttfamily\">crash</tt>” if the two cars will crash or“<tt class=\"ttfamily\">safe</tt>” if they will not crash. If twocars overlap in an area of size zero (only on an edge orcorner) they do not crash.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$1 \\le t \\le 10^4$</span>, the duration inseconds of the trajectory of the two cars. Then follow thedescription of the trajectory of two cars.</p><p>A trajectory consists of a line containing a character<span class=\"tex2jax_process\">$d$</span> and five integers<span class=\"tex2jax_process\">$x$</span>, <span class=\"tex2jax_process\">$y$</span>, <span class=\"tex2jax_process\">$s$</span>, <span class=\"tex2jax_process\">$w$</span> and <span class=\"tex2jax_process\">$l$</span>. The starting position of the caris <span class=\"tex2jax_process\">$(x,y)$</span> (<span class=\"tex2jax_process\">$0 \\le x, y \\le 10^4$</span>) and itsdirection is <span class=\"tex2jax_process\">$d$</span> which iseither <tt class=\"ttfamily\">N</tt> (positive <span class=\"tex2jax_process\">$y$</span> direction), <tt class=\"ttfamily\">S</tt> (negative <span class=\"tex2jax_process\">$y$</span> direction), <tt class=\"ttfamily\">W</tt> (negative <span class=\"tex2jax_process\">$x$</span> direction) or <tt class=\"ttfamily\">E</tt> (positive <span class=\"tex2jax_process\">$x$</span> direction). The car is travellingat a speed of <span class=\"tex2jax_process\">$1 \\le s \\le10^4$</span> units per second, is <span class=\"tex2jax_process\">$1 \\le w \\le 10^4$</span> units wide, and<span class=\"tex2jax_process\">$1 \\le l \\le 10^4$</span> unitslong.</p><p>Cars start out centred on their starting coordinates and donot initially overlap in a nonzero area.</p>",
+    "text": "The first line of input contains an integer 1 \\le t \\le 10^4, the duration in seconds of the trajectory of the two cars. Then follow the description of the trajectory of two cars. A trajectory consists of a line containing a character d and five integers x, y, s, w and l. The starting position of the car is (x,y) (0 \\le x, y \\le 10^4) and its direction is d which is either N (positive y direction), S (negative y direction), W (negative x direction) or E (positive x direction). The car is travelling at a speed of $1 \\le s \\le 10^4 units per second, is 1 \\le w \\le 10^4$ units wide, and 1 \\le l \\le 10^4 units long. Cars start out centred on their starting coordinates and do not initially overlap in a nonzero area."
+  },
+  "OutputSection": {
+    "html": "<p>For each line of input, output a line “<tt class=\"ttfamily\">crash</tt>” if the two cars will crash or“<tt class=\"ttfamily\">safe</tt>” if they will not crash. If twocars overlap in an area of size zero (only on an edge orcorner) they do not crash.</p>",
+    "text": "For each line of input, output a line “crash” if the two cars will crash or “safe” if they will not crash. If two cars overlap in an area of size zero (only on an edge or corner) they do not crash."
+  },
+  "SampleIO": [
+    {
+      "input": "5\nE 0 0 2 1 2\nS 3 2 1 1 3",
+      "output": "crash"
+    },
+    {
+      "input": "1\nE 0 0 1 1 1\nN 0 2 1 1 1",
+      "output": "safe"
+    },
+    {
+      "input": "2\nN 0 0 7 3 1\nS 3 20 12 4 1",
+      "output": "crash"
+    },
+    {
+      "input": "1\nN 0 0 7 3 1\nS 3 20 12 4 1",
+      "output": "safe"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Joseph Swernofsky",
+      "Per Austrin"
+    ],
+    "source": "KTH Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "826",
+    "fullSolves": "48",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

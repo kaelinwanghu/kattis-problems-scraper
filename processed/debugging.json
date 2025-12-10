@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/debugging",
+  "ProblemTitle": "Debugging",
+  "ProblemSlug": "debugging",
+  "ProblemDescription": "Picture in public domain via Wikimedia Commons Your fancy debugger will not help you in this matter. There are many ways in which code can produce different behavior between debug and release builds, and when this happens, one may have to resort to more primitive forms of debugging. So you and your printf are now on your own in the search for a line of code that causes the release build to crash. Still you are lucky: adding printf statements to this program affects neither the bug (it still crashes at the same original code line) nor the execution time (at least not notably). So even the naive approach of putting a printf statement before each line, running the program until it crashes, and checking the last printed line, would work. However, it takes some time to add each printf statement to the code, and the program may have a lot of lines. So perhaps a better plan would involve putting a printf statement in the middle of the program, letting it run, seeing whether it crashes before the added line, and then continuing the search in either the first or second half of the code. But then again, running the program may take a lot of time, so the most time-efficient strategy might be something in between. Write a program that computes the minimum worst-case time to find the crashing line (no matter where it is), assuming you choose an optimal strategy for placing your printf statements. We’re releasing the new version in five hours, so this issue is escalated and needs to be fixed ASAP. Input The input consists of one line with three integers: n (1 \\le n \\le 10^6), the number of code lines; r (1 \\le r \\le 10^9), the amount of time it takes to compile and run the program until it crashes; p (1 \\le p \\le 10^9), the time it takes to add a single printf line. You have already run the program once and therefore already know that it does crash somewhere. Output Output the worst-case time to find the crashing line when using an optimal strategy.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/debugging/file/statement/en/img-0001.jpg\" alt=\"/problems/debugging/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture in public domain via <a href=\"https://en.wikipedia.org/wiki/File:H96566k.jpg\">WikimediaCommons</a></div></div>Your fancy debugger will not help you in this matter.There are many ways in which code can produce differentbehavior between debug and release builds, and when thishappens, one may have to resort to more primitive forms ofdebugging.<p>So you and your printf are now on your own in the search fora line of code that causes the release build to crash. Stillyou are lucky: adding printf statements to this program affectsneither the bug (it still crashes at the same original codeline) nor the execution time (at least not notably). So eventhe naive approach of putting a printf statement before eachline, running the program until it crashes, and checking thelast printed line, would work.</p><p>However, it takes some time to add each printf statement tothe code, and the program may have a lot of lines. So perhaps abetter plan would involve putting a printf statement in themiddle of the program, letting it run, seeing whether itcrashes before the added line, and then continuing the searchin either the first or second half of the code.</p><p>But then again, running the program may take a lot of time,so the most time-efficient strategy might be something inbetween. Write a program that computes the minimum worst-casetime to find the crashing line (no matter where it is),assuming you choose an optimal strategy for placing your printfstatements.</p><p>We’re releasing the new version in five hours, so this issueis escalated and needs to be fixed ASAP.</p><h2>Input</h2><p>The input consists of one line with three integers:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^6$</span>), the number ofcode lines;</p></li><li><p><span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1 \\le r \\le 10^9$</span>), the amount oftime it takes to compile and run the program until itcrashes;</p></li><li><p><span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\le p \\le 10^9$</span>), the time ittakes to add a single printf line.</p></li></ul><p>You have already run the program once and therefore alreadyknow that it does crash somewhere.</p><h2>Output</h2><p>Output the worst-case time to find the crashing line whenusing an optimal strategy.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one line with three integers:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 10^6$</span>), the number ofcode lines;</p></li><li><p><span class=\"tex2jax_process\">$r$</span> (<span class=\"tex2jax_process\">$1 \\le r \\le 10^9$</span>), the amount oftime it takes to compile and run the program until itcrashes;</p></li><li><p><span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$1 \\le p \\le 10^9$</span>), the time ittakes to add a single printf line.</p></li></ul><p>You have already run the program once and therefore alreadyknow that it does crash somewhere.</p>",
+    "text": "The input consists of one line with three integers: n (1 \\le n \\le 10^6), the number of code lines; r (1 \\le r \\le 10^9), the amount of time it takes to compile and run the program until it crashes; p (1 \\le p \\le 10^9), the time it takes to add a single printf line. You have already run the program once and therefore already know that it does crash somewhere."
+  },
+  "OutputSection": {
+    "html": "<p>Output the worst-case time to find the crashing line whenusing an optimal strategy.</p>",
+    "text": "Output the worst-case time to find the crashing line when using an optimal strategy."
+  },
+  "SampleIO": [
+    {
+      "input": "1 100 20",
+      "output": "0"
+    },
+    {
+      "input": "10 10 1",
+      "output": "19"
+    },
+    {
+      "input": "16 1 10",
+      "output": "44"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Egor Dranischnikow"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2015",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "164",
+    "fullSolves": "410",
+    "ratio": "73%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

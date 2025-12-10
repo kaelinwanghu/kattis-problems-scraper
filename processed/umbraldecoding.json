@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/umbraldecoding",
+  "ProblemTitle": "Umbral Decoding",
+  "ProblemSlug": "umbraldecoding",
+  "ProblemDescription": "You are planning a clever attack against a new encryption algorithm. To succeed, you need to find the key, which is a pair of integers (p, q). We can think of the key as a point on a two-dimensional integer lattice whose location is unknown. However, you know that (p, q) lies in the square spanned by the lattice points (0, 0) and (n, n) for a given n, i.e. 0<= p,q<= n. Your attack has three stages: Identify safe points and their bounds. Eliminate as key candidates those points that lie in the “umbra” of any safe point. Test the remaining points to see which one is the key. Stage 1 has already been performed and you are given several safe points of the form $(x, y, b)$ as input. In Stage 2 you eliminate a point (p, q) if it lies in the umbra of any safe point. Point $(p, q) is in the umbra of safe point (x, y, b)$ if and only if\\[ |x-p|^3 + |y-q|^3 <= b. \\] Your task in this problem is to count how many points will be left for testing in Stage 3 so that we have an estimate of the amount of work left to complete the attack. Figure 1: Sample input safe points and umbra (red) and remaining points (blue). Input Input begins with two integers n, k on a single line, separated by a space, with $2 <= n <= 100\\, 000\\, 000, and 0 <= k <= 100. Following that are k$ lines each containing three integers x, y, b separated by spaces, representing the safe points. The values of x and y are both in the range [0,n]. The bound b lies in the range [0, n]. Output Output the number of points (p, q), with 0 <= p,q <= n, that do not lie in the umbra of any safe point.",
+  "ProblemDescriptionHtml": "<p>You are planning a clever attack against a new encryptionalgorithm. To succeed, you need to find the key, which is apair of integers <span class=\"tex2jax_process\">$(p, q)$</span>.We can think of the key as a point on a two-dimensional integerlattice whose location is unknown. However, you know that<span class=\"tex2jax_process\">$(p, q)$</span> lies in thesquare spanned by the lattice points <span class=\"tex2jax_process\">$(0, 0)$</span> and <span class=\"tex2jax_process\">$(n, n)$</span> for a given <span class=\"tex2jax_process\">$n$</span>, i.e. <span class=\"tex2jax_process\">$0\\leq p,q\\leq n$</span>.</p><p>Your attack has three stages:</p><ol class=\"enumerate\"><li><p>Identify safe points and their bounds.</p></li><li><p>Eliminate as key candidates those points that lie in the“umbra” of any safe point.</p></li><li><p>Test the remaining points to see which one is thekey.</p></li></ol><p>Stage 1 has already been performed and you are given severalsafe points of the form <span class=\"tex2jax_process\">$(x, y,b)$</span> as input.</p><p>In Stage 2 you eliminate a point <span class=\"tex2jax_process\">$(p, q)$</span> if it lies in the umbra ofany safe point. Point <span class=\"tex2jax_process\">$(p,q)$</span> is in the umbra of safe point <span class=\"tex2jax_process\">$(x, y, b)$</span> if and onlyif</p><span class=\"tex2jax_process\">\\[ |x-p|^3 + |y-q|^3 \\leqb. \\]</span><p>Your task in this problem is to count how many points willbe left for testing in Stage 3 so that we have an estimate ofthe amount of work left to complete the attack.</p><div id=\"fig:umbral\" class=\"figure\"><center><img src=\"/problems/umbraldecoding/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{sample1b.png}\" style=\"width:30.00%\"> <img src=\"/problems/umbraldecoding/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{sample1a.png}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: Sample input safe points and umbra (red)and remaining points (blue).</div></center></div><h2>Input</h2><p>Input begins with two integers <span class=\"tex2jax_process\">$n, k$</span> on a single line, separated bya space, with <span class=\"tex2jax_process\">$2 \\leq n \\leq100\\, 000\\, 000$</span>, and <span class=\"tex2jax_process\">$0\\leq k \\leq 100$</span>. Following that are <span class=\"tex2jax_process\">$k$</span> lines each containing threeintegers <span class=\"tex2jax_process\">$x, y, b$</span>separated by spaces, representing the safe points. The valuesof <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are both in the range <span class=\"tex2jax_process\">$[0,n]$</span>. The bound <span class=\"tex2jax_process\">$b$</span> lies in the range <span class=\"tex2jax_process\">$[0, n]$</span>.</p><h2>Output</h2><p>Output the number of points <span class=\"tex2jax_process\">$(p, q)$</span>, with <span class=\"tex2jax_process\">$0 \\leq p,q \\leq n$</span>, that do not liein the umbra of any safe point.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with two integers <span class=\"tex2jax_process\">$n, k$</span> on a single line, separated bya space, with <span class=\"tex2jax_process\">$2 \\leq n \\leq100\\, 000\\, 000$</span>, and <span class=\"tex2jax_process\">$0\\leq k \\leq 100$</span>. Following that are <span class=\"tex2jax_process\">$k$</span> lines each containing threeintegers <span class=\"tex2jax_process\">$x, y, b$</span>separated by spaces, representing the safe points. The valuesof <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are both in the range <span class=\"tex2jax_process\">$[0,n]$</span>. The bound <span class=\"tex2jax_process\">$b$</span> lies in the range <span class=\"tex2jax_process\">$[0, n]$</span>.</p>",
+    "text": "Input begins with two integers n, k on a single line, separated by a space, with $2 <= n <= 100\\, 000\\, 000, and 0 <= k <= 100. Following that are k$ lines each containing three integers x, y, b separated by spaces, representing the safe points. The values of x and y are both in the range [0,n]. The bound b lies in the range [0, n]."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of points <span class=\"tex2jax_process\">$(p, q)$</span>, with <span class=\"tex2jax_process\">$0 \\leq p,q \\leq n$</span>, that do not liein the umbra of any safe point.</p>",
+    "text": "Output the number of points (p, q), with 0 <= p,q <= n, that do not lie in the umbra of any safe point."
+  },
+  "SampleIO": [
+    {
+      "input": "4 1\n2 2 2",
+      "output": "16"
+    },
+    {
+      "input": "30 2\n20 20 30\n25 22 30",
+      "output": "891"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robert Hochberg"
+    ],
+    "source": "2017 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "644",
+    "fullSolves": "140",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

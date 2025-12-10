@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/cloudconundrum",
+  "ProblemTitle": "Cloud Conundrum",
+  "ProblemSlug": "cloudconundrum",
+  "ProblemDescription": "Pixabay, cc0 There’s money to be made in the clouds, or at least amongst the server rooms. No surprise then that Ericsson is invested in cloud computing as well. The question is, how much money is there to be made? Grossly simplified one might say “more work, more money\". Now that we’ve started simplifying we might as well continue to simplify and say that each server in the cloud can work with precisely one assignement at a time. Of course, the whole point of a cloud is for clients to place workorders that they want computed by the cloud. A workorder consists of a starting time s_ i after a original time t_0=0 representing when the assignment will be uploaded and a integer l_ i representing the length of the assignement. A number of clients have now placed workorders but no one thought to double check if it’s possible to compute every workorder (clouds are huge, it shouldn’t be a problem). The clients of course don’t want to change details of their jobs which means that if there isn’t a server available to start working immediately according to schedule the customer will retract that workorder and find someone else to complete it. At the same time it’s inefficient to have more servers working than neccessary. Therefore it was decided that as long as it’s possible to complete a certain number of workorders the number of used servers should be minimized and that this would make the most money. Now, your help is needed to calculate the minimum number of servers needed to serve k assignments given that the servers can start with the next workorder immediately after the previous one is finished. Meaning that if an assignment is completed at a time t_{end} the next job can start at $t_{next} >= t_{end}$. Input First, one row containing the two integers n and k, the total number of workorders and the minimum number of workorders that need to be completed. The following n rows contain two integers $s_ i and l_ i$ representing the starting time and length for workorder i $0 <= k <= n <= 50000$ 0 <= s_ i <= 10^9 $1 <= l_ i <= 10^9$ Output Output one integer, the minimum number of servers needed to complete the minimum number of workorders.",
+  "ProblemDescriptionHtml": "<div style=\"width:55.00%\" class=\"illustration\"><img src=\"/problems/cloudconundrum/file/statement/en/img-0001.jpg\" alt=\"/problems/cloudconundrum/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Pixabay, cc0</div></div>There’s money to be made in the clouds, or at leastamongst the server rooms. No surprise then that Ericsson isinvested in cloud computing as well. The question is, how muchmoney is there to be made?<p>Grossly simplified one might say “more work, more money\".Now that we’ve started simplifying we might as well continue tosimplify and say that each server in the cloud can work withprecisely one assignement at a time. Of course, the whole pointof a cloud is for clients to place workorders that they wantcomputed by the cloud.</p><p>A workorder consists of a starting time <span class=\"tex2jax_process\">$s_ i$</span><br>after a original time <span class=\"tex2jax_process\">$t_0=0$</span> representing when<br>the assignment will be uploaded and a integer <span class=\"tex2jax_process\">$l_ i$</span><br>representing the length of the assignement. A number of clientshave now placed workorders but no one thought to double checkif it’s possible to compute every workorder (clouds are huge,it shouldn’t be a problem). The clients of course don’t want tochange details of their jobs which means that if there isn’t aserver available to start working immediately according toschedule the customer will retract that workorder and findsomeone else to complete it. At the same time it’s inefficientto have more servers working than neccessary. Therefore it wasdecided that as long as it’s possible to complete a certainnumber of workorders the number of used servers should beminimized and that this would make the most money.</p><p>Now, your help is needed to calculate the minimum number ofservers needed to serve <span class=\"tex2jax_process\">$k$</span> assignments given that the serverscan start with the next workorder immediately after theprevious one is finished. Meaning that if an assignment iscompleted at a time <span class=\"tex2jax_process\">$t_{end}$</span> the next job can start at<span class=\"tex2jax_process\">$t_{next} \\geqt_{end}$</span>.</p><h2>Input</h2><p>First, one row containing the two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span>, the total number of workordersand the minimum number of workorders that need to be completed.The following <span class=\"tex2jax_process\">$n$</span> rowscontain two integers <span class=\"tex2jax_process\">$s_i$</span> and <span class=\"tex2jax_process\">$l_ i$</span>representing the starting time and length for workorder<span class=\"tex2jax_process\">$i$</span></p><p><span class=\"tex2jax_process\">$0 \\leq k \\leq n \\leq50000$</span><br><span class=\"tex2jax_process\">$0 \\leq s_ i \\leq 10^9$</span><span class=\"tex2jax_process\">$1 \\leq l_ i \\leq10^9$</span></p><h2>Output</h2><p>Output one integer, the minimum number of servers needed tocomplete the minimum number of workorders.</p>",
+  "InputSection": {
+    "html": "<p>First, one row containing the two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$k$</span>, the total number of workordersand the minimum number of workorders that need to be completed.The following <span class=\"tex2jax_process\">$n$</span> rowscontain two integers <span class=\"tex2jax_process\">$s_i$</span> and <span class=\"tex2jax_process\">$l_ i$</span>representing the starting time and length for workorder<span class=\"tex2jax_process\">$i$</span></p><p><span class=\"tex2jax_process\">$0 \\leq k \\leq n \\leq50000$</span><br><span class=\"tex2jax_process\">$0 \\leq s_ i \\leq 10^9$</span><span class=\"tex2jax_process\">$1 \\leq l_ i \\leq10^9$</span></p>",
+    "text": "First, one row containing the two integers n and k, the total number of workorders and the minimum number of workorders that need to be completed. The following n rows contain two integers $s_ i and l_ i$ representing the starting time and length for workorder i $0 <= k <= n <= 50000$ 0 <= s_ i <= 10^9 $1 <= l_ i <= 10^9$"
+  },
+  "OutputSection": {
+    "html": "<p>Output one integer, the minimum number of servers needed tocomplete the minimum number of workorders.</p>",
+    "text": "Output one integer, the minimum number of servers needed to complete the minimum number of workorders."
+  },
+  "SampleIO": [
+    {
+      "input": "7 5\n10 5\n2 8\n6 13\n8 2\n5 5\n1 6\n2 10",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "9.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Victor Sellstedt"
+    ],
+    "source": "Ericsson Programming Challenge 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.19",
+    "shortest": "930",
+    "fullSolves": "3",
+    "ratio": "12%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "sv",
+        "name": "Svenska"
+      }
+    ]
+  }
+}

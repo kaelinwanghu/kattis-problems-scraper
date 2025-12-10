@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/keywords",
+  "ProblemTitle": "Keywords",
+  "ProblemSlug": "keywords",
+  "ProblemDescription": "Image by Boris15 (Shutterstock), Used under license Catherine is a brilliant software engineer, but she has been having difficulty landing a job, despite having submitted a superb resume to dozens of tech companies. After doing some research, she discovered that most tech companies in her area use an algorithm to prescreen resumes by scanning for certain keywords before the resume is even seen by a human. Any resume that does not contain sufficiently many technology-related keywords is automatically rejected! Catherine has devised a plan to outwit the prescreening algorithm: she intends to cram as many keywords as possible into her resume to maximize her chances of passing the prescreening process. As a first step, she has downloaded a list of the most common tech buzzwords from an online data bank that includes entries such as “machine learning”, “Big data”, “AI”, “C++”, “Neural-network”, “unix”, “cryptography”, etc. (Note that keyword sometimes really means keyphrase.) In the early stages of drafting her new resume, Catherine notices that many keywords from the data bank are very similar to each other (e.g., “Machine-learning” vs. “machine learning”, or “MySQL” vs. “MySql”). Since she suspects that including nearly identical keywords won’t help her fool the prescreening algorithm, she wants to filter out such similar keywords in order to save room on her resume. Catherine considers two keywords k_1 and k_2 to be similar if, after replacing hyphens with spaces and ignoring capitalization, k_1 is the same as k_2. Can you help Catherine craft the perfect resume to land her a job? Input The first line contains an integer, n $(1 <= n <= 40\\, 000)$, the number of keywords in the data bank. This is followed by n lines, each of which contains a keyword string k that is between 1 and 25 characters in length (inclusive). All characters in a keyword are guaranteed to fall in the [32, 126] ASCII range, and no keyword begins or ends with a space or a hyphen. Output Output a single line containing the number of (pairwise) non-similar keywords in the data bank.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/keywords/file/statement/en/img-0001.jpg\" alt=\"/problems/keywords/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Image by <a href=\"https://www.shutterstock.com/image-vector/cloud-computing-word-concept-vector-illustration-1243584733\">Boris15 (Shutterstock)</a>, Used under license</div></div><p>Catherine is a brilliant software engineer, but she has beenhaving difficulty landing a job, despite having submitted asuperb resume to dozens of tech companies. After doing someresearch, she discovered that most tech companies in her areause an algorithm to prescreen resumes by scanning for certainkeywords before the resume is even seen by a human. Any resumethat does not contain sufficiently many technology-relatedkeywords is automatically rejected!</p><p>Catherine has devised a plan to outwit the prescreeningalgorithm: she intends to cram as many keywords as possibleinto her resume to maximize her chances of passing theprescreening process. As a first step, she has downloaded alist of the most common tech buzzwords from an online data bankthat includes entries such as “machine learning”, “Big data”,“AI”, “C++”, “Neural-network”, “unix”, “cryptography”, etc.(Note that <em>keyword</em> sometimes really means<em>keyphrase</em>.)</p><p>In the early stages of drafting her new resume, Catherinenotices that many keywords from the data bank are very similarto each other (e.g., “Machine-learning” vs. “machine learning”,or “MySQL” vs. “MySql”). Since she suspects that includingnearly identical keywords won’t help her fool the prescreeningalgorithm, she wants to filter out such similar keywords inorder to save room on her resume. Catherine considers twokeywords <span class=\"tex2jax_process\">$k_1$</span> and<span class=\"tex2jax_process\">$k_2$</span> to be similar if,after replacing hyphens with spaces and ignoringcapitalization, <span class=\"tex2jax_process\">$k_1$</span> isthe same as <span class=\"tex2jax_process\">$k_2$</span>.</p><p>Can you help Catherine craft the perfect resume to land hera job?</p><h2>Input</h2><p>The first line contains an integer, <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\leq n \\leq 40\\, 000)$</span>, the number of keywords in thedata bank. This is followed by <span class=\"tex2jax_process\">$n$</span> lines, each of which contains akeyword string <span class=\"tex2jax_process\">$k$</span> that isbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$25$</span> characters in length(inclusive). All characters in a keyword are guaranteed to fallin the <span class=\"tex2jax_process\">$[32, 126]$</span> ASCIIrange, and no keyword begins or ends with a space or ahyphen.</p><h2>Output</h2><p>Output a single line containing the number of (pairwise)non-similar keywords in the data bank.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer, <span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$(1\\leq n \\leq 40\\, 000)$</span>, the number of keywords in thedata bank. This is followed by <span class=\"tex2jax_process\">$n$</span> lines, each of which contains akeyword string <span class=\"tex2jax_process\">$k$</span> that isbetween <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$25$</span> characters in length(inclusive). All characters in a keyword are guaranteed to fallin the <span class=\"tex2jax_process\">$[32, 126]$</span> ASCIIrange, and no keyword begins or ends with a space or ahyphen.</p>",
+    "text": "The first line contains an integer, n $(1 <= n <= 40\\, 000)$, the number of keywords in the data bank. This is followed by n lines, each of which contains a keyword string k that is between 1 and 25 characters in length (inclusive). All characters in a keyword are guaranteed to fall in the [32, 126] ASCII range, and no keyword begins or ends with a space or a hyphen."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line containing the number of (pairwise)non-similar keywords in the data bank.</p>",
+    "text": "Output a single line containing the number of (pairwise) non-similar keywords in the data bank."
+  },
+  "SampleIO": [
+    {
+      "input": "4\nc++\nC++\nc\nc#",
+      "output": "3"
+    },
+    {
+      "input": "5\ncryptography\nblockchain\nArtificial intelligence\nMachine-Learning\nLinux",
+      "output": "5"
+    },
+    {
+      "input": "2\nMySQL\nMySql",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "William Fiset"
+    ],
+    "source": "Mount Allison Programming Showdown (MAPS 2020)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "27",
+    "fullSolves": "1566",
+    "ratio": "91%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

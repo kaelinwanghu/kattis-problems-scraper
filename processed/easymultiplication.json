@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/easymultiplication",
+  "ProblemTitle": "Easy Multiplication",
+  "ProblemSlug": "easymultiplication",
+  "ProblemDescription": "Stock photo by Tatiana Maramygina used under license. Members of the Modern Arithmetic Puzzle Society (MAPS) love to multiply numbers together using long multiplication. One of the members of MAPS, Molly, observed that multiplying two integers in this way is much easier when their base-b representations have few nonzero digits. Molly came up with an approach to try to take advantage of this observation when multiplying arbitrary pairs of positive integers. She explains her method as follows: For any positive integer, p, define c_ b(p) to be the number of nonzero digits in the base-b representation of p. To multiply positive integers m and n, perform the following steps: Find the smallest positive integer, k, that minimizes c_ b(km). Find the smallest positive integer, \\ell , that minimizes $c_ b(\\ell n)$. Using long multiplication, multiply km by \\ell n to get r. Divide r by k to get s. Divide s by \\ell to get the final answer. Molly thinks that there is some promise in her new approach, but she is having trouble with the first two steps in her method. Can you help her? As a starting point, she wants to see how this will work for the simplest case: base 2. Input The first line of input contains an integer, N, the number of test cases (1 <= N <= 20). Each of the next N lines contains a single integer, m, where 1 <= m <= 100\\, 000. Output For each test case, m, output a line containing the indices of the 1-bits in the product km, in ascending order and separated by spaces, where k is the smallest positive integer that minimizes c_2(km). Bits are indexed starting from 0, with index 0 corresponding to the least significant bit. For example, the 1-bits in the number 13 have indices 0, 2, and 3.",
+  "ProblemDescriptionHtml": "<div style=\"width:34.00%\" class=\"illustration\"><img src=\"/problems/easymultiplication/file/statement/en/img-0001.jpg\" alt=\"/problems/easymultiplication/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Stock photo by <a href=\"https://www.twenty20.com/photos/5363329d-0d3d-42d8-85a9-93f3226765f4\">Tatiana Maramygina</a> used under license.</div></div><p>Members of the Modern Arithmetic Puzzle Society (MAPS) loveto multiply numbers together using long multiplication. One ofthe members of MAPS, Molly, observed that multiplying twointegers in this way is much easier when theirbase-<span class=\"tex2jax_process\">$b$</span> representationshave few nonzero digits. Molly came up with an approach to tryto take advantage of this observation when multiplyingarbitrary pairs of positive integers. She explains her methodas follows:</p><ul class=\"itemize\"><li><p>For any positive integer, <span class=\"tex2jax_process\">$p$</span>, define <span class=\"tex2jax_process\">$c_ b(p)$</span> to be the number ofnonzero digits in the base-<span class=\"tex2jax_process\">$b$</span> representation of <span class=\"tex2jax_process\">$p$</span>.</p></li><li><p>To multiply positive integers <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$n$</span>, perform the followingsteps:</p><ol class=\"enumerate\"><li><p>Find the smallest positive integer, <span class=\"tex2jax_process\">$k$</span>, that minimizes<span class=\"tex2jax_process\">$c_ b(km)$</span>.</p></li><li><p>Find the smallest positive integer, <span class=\"tex2jax_process\">$\\ell $</span>, that minimizes<span class=\"tex2jax_process\">$c_ b(\\elln)$</span>.</p></li><li><p>Using long multiplication, multiply <span class=\"tex2jax_process\">$km$</span> by <span class=\"tex2jax_process\">$\\ell n$</span> to get <span class=\"tex2jax_process\">$r$</span>.</p></li><li><p>Divide <span class=\"tex2jax_process\">$r$</span> by<span class=\"tex2jax_process\">$k$</span> to get<span class=\"tex2jax_process\">$s$</span>.</p></li><li><p>Divide <span class=\"tex2jax_process\">$s$</span> by<span class=\"tex2jax_process\">$\\ell $</span> to get thefinal answer.</p></li></ol></li></ul><p>Molly thinks that there is some promise in her new approach,but she is having trouble with the first two steps in hermethod. Can you help her? As a starting point, she wants to seehow this will work for the simplest case:base&nbsp;<span class=\"tex2jax_process\">$2$</span>.</p><h2>Input</h2><p>The first line of input contains an integer, <span class=\"tex2jax_process\">$N$</span>, the number of test cases<span style=\"width:\" class=\"mbox\">(<span class=\"tex2jax_process\">$1 \\leq N \\leq 20$</span>)</span>. Each ofthe next <span class=\"tex2jax_process\">$N$</span> linescontains a single integer, <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$1 \\leq m \\leq 100\\, 000$</span>.</p><h2>Output</h2><p>For each test case, <span class=\"tex2jax_process\">$m$</span>, output a line containing theindices of the <span class=\"tex2jax_process\">$1$</span>-bits inthe product <span class=\"tex2jax_process\">$km$</span>, inascending order and separated by spaces, where <span class=\"tex2jax_process\">$k$</span> is the smallest positive integerthat minimizes <span class=\"tex2jax_process\">$c_2(km)$</span>.Bits are indexed starting from <span class=\"tex2jax_process\">$0$</span>, with index <span class=\"tex2jax_process\">$0$</span> corresponding to the leastsignificant bit. For example, the <span class=\"tex2jax_process\">$1$</span>-bits in the number <span class=\"tex2jax_process\">$13$</span> have indices <span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$2$</span>, and&nbsp;<span class=\"tex2jax_process\">$3$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer, <span class=\"tex2jax_process\">$N$</span>, the number of test cases<span style=\"width:\" class=\"mbox\">(<span class=\"tex2jax_process\">$1 \\leq N \\leq 20$</span>)</span>. Each ofthe next <span class=\"tex2jax_process\">$N$</span> linescontains a single integer, <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$1 \\leq m \\leq 100\\, 000$</span>.</p>",
+    "text": "The first line of input contains an integer, N, the number of test cases (1 <= N <= 20). Each of the next N lines contains a single integer, m, where 1 <= m <= 100\\, 000."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, <span class=\"tex2jax_process\">$m$</span>, output a line containing theindices of the <span class=\"tex2jax_process\">$1$</span>-bits inthe product <span class=\"tex2jax_process\">$km$</span>, inascending order and separated by spaces, where <span class=\"tex2jax_process\">$k$</span> is the smallest positive integerthat minimizes <span class=\"tex2jax_process\">$c_2(km)$</span>.Bits are indexed starting from <span class=\"tex2jax_process\">$0$</span>, with index <span class=\"tex2jax_process\">$0$</span> corresponding to the leastsignificant bit. For example, the <span class=\"tex2jax_process\">$1$</span>-bits in the number <span class=\"tex2jax_process\">$13$</span> have indices <span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$2$</span>, and&nbsp;<span class=\"tex2jax_process\">$3$</span>.</p>",
+    "text": "For each test case, m, output a line containing the indices of the 1-bits in the product km, in ascending order and separated by spaces, where k is the smallest positive integer that minimizes c_2(km). Bits are indexed starting from 0, with index 0 corresponding to the least significant bit. For example, the 1-bits in the number 13 have indices 0, 2, and 3."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n6\n11\n42",
+      "output": "1 2\n0 5\n1 3 5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Finn Lidbetter"
+    ],
+    "source": "Mount Allison Programming Showdown (MAPS 2020)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "1251",
+    "fullSolves": "35",
+    "ratio": "36%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

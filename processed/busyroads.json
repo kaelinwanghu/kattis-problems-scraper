@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/busyroads",
+  "ProblemTitle": "Busy Roads",
+  "ProblemSlug": "busyroads",
+  "ProblemDescription": "Robert lives in ERPLand, a country with N cities numbered 1 to N. Each day in this country has C seconds, numbered 0 to C - 1. There are M bi-directional roads connecting pairs of cities. Road i connects cities A_ i, B_ i, takes Robert T_ i seconds to travel through, and can only be entered between the L_ i-th and R_ i-th second (both inclusive) in each day (no restriction on exit time). It is possible to get from any city to any other city directly or indirectly using the roads, and there might be multiple roads connecting the same pair of cities. Robert lives in city 1, and wants to get to city N to visit his friend, Bert. He is allowed to wait in cities to take a break, sightsee, or just wait for roads to open. Help him find out the minimum amount of time in seconds he needs to get to city N if he starts at time 0 seconds on some day. Input The first line of input contains three two positive integers N, M, and C denoting the number of cities, number of roads and the number of seconds in each day respectively $(2 <= N <= 100000, N - 1 <= M <= 200000, 1 <= C <= 10^9)$. Each of the following M lines contains 5 integers $A_ i, B_ i, T_ i, L_ i, R_ i which are as described above (1 <= A_ i, B_ i <= N, A_ i != B_ i, 1 <= T_ i <= 10^9, 0 <= L_ i <= R_ i < C)$. It is guaranteed that Robert can get from city 1 to city N. Output Output a single integer, the minimum amount of time in seconds he needs to get from city 1 to city N.",
+  "ProblemDescriptionHtml": "<p>Robert lives in ERPLand, a country with <span class=\"tex2jax_process\">$N$</span> cities numbered 1 to <span class=\"tex2jax_process\">$N$</span>. Each day in this country has<span class=\"tex2jax_process\">$C$</span> seconds, numbered 0 to<span class=\"tex2jax_process\">$C - 1$</span>. There are<span class=\"tex2jax_process\">$M$</span> bi-directional roadsconnecting pairs of cities. Road <span class=\"tex2jax_process\">$i$</span> connects cities <span class=\"tex2jax_process\">$A_ i, B_ i$</span>, takes Robert<span class=\"tex2jax_process\">$T_ i$</span> seconds to travelthrough, and can only be entered between the <span class=\"tex2jax_process\">$L_ i$</span>-th and <span class=\"tex2jax_process\">$R_ i$</span>-th second (both inclusive) ineach day (no restriction on exit time). It is possible to getfrom any city to any other city directly or indirectly usingthe roads, and there might be multiple roads connecting thesame pair of cities.</p><p>Robert lives in city 1, and wants to get to city<span class=\"tex2jax_process\">$N$</span> to visit his friend,Bert. He is allowed to wait in cities to take a break,sightsee, or just wait for roads to open. Help him find out theminimum amount of time in seconds he needs to get to city<span class=\"tex2jax_process\">$N$</span> if he starts at time 0seconds on some day.</p><h2>Input</h2><p>The first line of input contains three two positive integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$C$</span> denoting the number of cities,number of roads and the number of seconds in each dayrespectively <span class=\"tex2jax_process\">$(2 \\leq N \\leq100000, N - 1 \\leq M \\leq 200000, 1 \\leq C \\leq10^9)$</span>.</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains 5 integers<span class=\"tex2jax_process\">$A_ i, B_ i, T_ i, L_ i, R_i$</span> which are as described above <span class=\"tex2jax_process\">$(1 \\leq A_ i, B_ i \\leq N, A_ i \\neq B_ i, 1\\leq T_ i \\leq 10^9, 0 \\leq L_ i \\leq R_ i &lt; C)$</span>.</p><p><b class=\"bfseries\">It is guaranteed that Robert can getfrom city 1 to city N.</b></p><h2>Output</h2><p>Output a single integer, the minimum amount of time inseconds he needs to get from city 1 to city <span class=\"tex2jax_process\">$N$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains three two positive integers<span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span>, and <span class=\"tex2jax_process\">$C$</span> denoting the number of cities,number of roads and the number of seconds in each dayrespectively <span class=\"tex2jax_process\">$(2 \\leq N \\leq100000, N - 1 \\leq M \\leq 200000, 1 \\leq C \\leq10^9)$</span>.</p><p>Each of the following <span class=\"tex2jax_process\">$M$</span> lines contains 5 integers<span class=\"tex2jax_process\">$A_ i, B_ i, T_ i, L_ i, R_i$</span> which are as described above <span class=\"tex2jax_process\">$(1 \\leq A_ i, B_ i \\leq N, A_ i \\neq B_ i, 1\\leq T_ i \\leq 10^9, 0 \\leq L_ i \\leq R_ i &lt; C)$</span>.</p><p><b class=\"bfseries\">It is guaranteed that Robert can getfrom city 1 to city N.</b></p>",
+    "text": "The first line of input contains three two positive integers N, M, and C denoting the number of cities, number of roads and the number of seconds in each day respectively $(2 <= N <= 100000, N - 1 <= M <= 200000, 1 <= C <= 10^9). Each of the following M$ lines contains 5 integers $A_ i, B_ i, T_ i, L_ i, R_ i which are as described above (1 <= A_ i, B_ i <= N, A_ i != B_ i, 1 <= T_ i <= 10^9, 0 <= L_ i <= R_ i < C)$. It is guaranteed that Robert can get from city 1 to city N."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the minimum amount of time inseconds he needs to get from city 1 to city <span class=\"tex2jax_process\">$N$</span>.</p>",
+    "text": "Output a single integer, the minimum amount of time in seconds he needs to get from city 1 to city N."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3 10\n1 2 3 0 5\n1 3 1 7 8\n3 2 4 3 3",
+      "output": "7"
+    },
+    {
+      "input": "5 5 10\n1 2 1 6 8\n1 3 4 3 5\n2 4 4 1 5\n3 4 2 2 6\n4 5 6 3 7",
+      "output": "20"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ng Yu Peng"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "610",
+    "fullSolves": "57",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/joinstrings",
+  "ProblemTitle": "Join Strings",
+  "ProblemSlug": "joinstrings",
+  "ProblemDescription": "You are given a collection of N non-empty strings, denoted by S_1, S_2, \\ldots , S_ n. Then you are given N-1 operations which you execute in the order they are given. The i^{th} operation is has the following format: ‘a b’ (1-based indexing, without the quotes), which means that you have to make the following changes: $S_ a = S_ a + S_ b, i.e. concatenate a^{th} string and b^{th}$ string and store the result in a^{th} string, S_ b = \"\", i.e. make the b^{th} string empty, after doing the previous step. You are ensured that after the i^{th} operation, there will be no future operation that will be accessing S_ b. Given these operations to join strings, print the last string that will remain at the end of this process. Input The first line contains an integer N ($1 \\le N \\le 10^5$) denoting the number of strings given. Each of the next N lines contains a string denoting the S_ i. All the characters in the string S_ i are lowercase alphabets from ‘a’ to ‘z’. The total number of characters over all the strings is at most 10^6, i.e \\sum _{i = 1}^{N}|S_ i| <= 10^6, where |S_ i| denotes the length of the i^{th} string. After these N strings, each of the next N-1 lines contain two integers a and b, such that a != b and 1 \\le a, b \\le N denoting the i^{th} operation. Output Print the last string which remains at the end of the N-1 operations. Warning The I/O files are large. Please use fast I/O methods.",
+  "ProblemDescriptionHtml": "<p>You are given a collection of <span class=\"tex2jax_process\">$N$</span> non-empty strings, denoted by<span class=\"tex2jax_process\">$S_1, S_2, \\ldots , S_ n$</span>.Then you are given <span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span> operations which you execute inthe order they are given. The <span class=\"tex2jax_process\">$i^{th}$</span> operation is has thefollowing format: ‘<span class=\"tex2jax_process\">$a$</span><span class=\"tex2jax_process\">$b$</span>’ (<span class=\"tex2jax_process\">$1$</span>-based indexing, without thequotes), which means that you have to make the followingchanges:</p><ol class=\"enumerate\"><li><p><span class=\"tex2jax_process\">$S_ a = S_ a + S_b$</span>, i.e. concatenate <span class=\"tex2jax_process\">$a^{th}$</span> string and <span class=\"tex2jax_process\">$b^{th}$</span> string and store theresult in <span class=\"tex2jax_process\">$a^{th}$</span>string,</p></li><li><p><span class=\"tex2jax_process\">$S_ b$</span> = <tt class=\"ttfamily\">\"\"</tt>, i.e. make the <span class=\"tex2jax_process\">$b^{th}$</span> string empty, after doingthe previous step.</p></li></ol><p>You are ensured that after the <span class=\"tex2jax_process\">$i^{th}$</span> operation, there will be nofuture operation that will be accessing <span class=\"tex2jax_process\">$S_ b$</span>. Given these operations to joinstrings, print the last string that will remain at the end ofthis process.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 10^5$</span>) denoting the number of strings given.Each of the next <span class=\"tex2jax_process\">$N$</span> linescontains a string denoting the <span class=\"tex2jax_process\">$S_ i$</span>. All the characters in thestring <span class=\"tex2jax_process\">$S_ i$</span> arelowercase alphabets from ‘a’ to ‘z’. The total number ofcharacters over all the strings is at most <span class=\"tex2jax_process\">$10^6$</span>, i.e <span class=\"tex2jax_process\">$\\sum _{i = 1}^{N}|S_ i| \\leq 10^6$</span>,where <span class=\"tex2jax_process\">$|S_ i|$</span> denotes thelength of the <span class=\"tex2jax_process\">$i^{th}$</span>string. After these <span class=\"tex2jax_process\">$N$</span>strings, each of the next <span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span> lines contain two integers<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, such that <span class=\"tex2jax_process\">$a \\neq b$</span> and <span class=\"tex2jax_process\">$1 \\le a, b \\le N$</span> denoting the<span class=\"tex2jax_process\">$i^{th}$</span> operation.</p><h2>Output</h2><p>Print the last string which remains at the end of the<span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span> operations.</p><h2>Warning</h2><p><b class=\"bfseries\">The I/O files are large. Please use fastI/O methods.</b></p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 10^5$</span>) denoting the number of strings given.Each of the next <span class=\"tex2jax_process\">$N$</span> linescontains a string denoting the <span class=\"tex2jax_process\">$S_ i$</span>. All the characters in thestring <span class=\"tex2jax_process\">$S_ i$</span> arelowercase alphabets from ‘a’ to ‘z’. The total number ofcharacters over all the strings is at most <span class=\"tex2jax_process\">$10^6$</span>, i.e <span class=\"tex2jax_process\">$\\sum _{i = 1}^{N}|S_ i| \\leq 10^6$</span>,where <span class=\"tex2jax_process\">$|S_ i|$</span> denotes thelength of the <span class=\"tex2jax_process\">$i^{th}$</span>string. After these <span class=\"tex2jax_process\">$N$</span>strings, each of the next <span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span> lines contain two integers<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>, such that <span class=\"tex2jax_process\">$a \\neq b$</span> and <span class=\"tex2jax_process\">$1 \\le a, b \\le N$</span> denoting the<span class=\"tex2jax_process\">$i^{th}$</span> operation.</p>",
+    "text": "The first line contains an integer N ($1 \\le N \\le 10^5$) denoting the number of strings given. Each of the next N lines contains a string denoting the S_ i. All the characters in the string S_ i are lowercase alphabets from ‘a’ to ‘z’. The total number of characters over all the strings is at most 10^6, i.e \\sum _{i = 1}^{N}|S_ i| <= 10^6, where |S_ i| denotes the length of the i^{th} string. After these N strings, each of the next N-1 lines contain two integers a and b, such that a != b and 1 \\le a, b \\le N denoting the i^{th} operation."
+  },
+  "OutputSection": {
+    "html": "<p>Print the last string which remains at the end of the<span class=\"tex2jax_process\">$N$</span>-<span class=\"tex2jax_process\">$1$</span> operations.</p><h2>Warning</h2><p><b class=\"bfseries\">The I/O files are large. Please use fastI/O methods.</b></p>",
+    "text": "Print the last string which remains at the end of the N-1 operations. Warning The I/O files are large. Please use fast I/O methods."
+  },
+  "SampleIO": [
+    {
+      "input": "4\ncute\ncat\nkattis\nis\n3 2\n4 1\n3 4",
+      "output": "kattiscatiscute"
+    },
+    {
+      "input": "3\nhowis\nthis\npracticalexam\n1 2\n1 3",
+      "output": "howisthispracticalexam"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Sidhant Bansal"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "104",
+    "fullSolves": "4974",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

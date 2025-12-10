@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/walk",
+  "ProblemTitle": "Walk",
+  "ProblemSlug": "walk",
+  "ProblemDescription": "Alice would like to visit Bob. However, they live in a hilly landscape, and Alice does not like to walk in hills. She has a map of the area, showing the height curves. You have to calculates the total altitude climbed, and the total altitude descended, for the route which minimizes these numbers. It does not matter how far she has to walk to achieve this. Since you do not know what the landscape looks like in between the height curves, you cannot know exactly how much climb and descent she will actually get in practice, but you should calculate the minimum possible under optimal conditions based on what you can deduce from the map. The map is represented as an xy grid. Alice lives in (0, 0), and Bob lives in (100\\, 000, 0). The height curves are represented as polygons, where a polygon cannot intersect itself or another polygon. Furthermore, neither Alice nor Bob lives exactly on a height curve. Figure 1: Second sample input (compressed). Input One line with $0 \\le N \\le 2\\, 500$, the number of height curves. One line for each height curve, with integers $1 \\le H_ i \\le 1\\, 000 being the height of the curve, 3 \\le P_ i \\le 2\\, 000$ the number of vertices in the polygon, and the vertices $x_1, y_1, \\ldots , x_{P i}, y_{P i} having integral values -300\\, 000 \\le x_ j, y_ j \\le 300\\, 000$. There will be no more than 100\\, 000 polygon vertices in total in all the height curves. Output One line with two numbers: the total altitude climbed and the total altitude descended.",
+  "ProblemDescriptionHtml": "<p>Alice would like to visit Bob. However, they live in a hillylandscape, and Alice does not like to walk in hills. She has amap of the area, showing the height curves. You have tocalculates the total altitude climbed, and the total altitudedescended, for the route which minimizes these numbers. It doesnot matter how far she has to walk to achieve this.</p><p>Since you do not know what the landscape looks like inbetween the height curves, you cannot know exactly how muchclimb and descent she will actually get in practice, but youshould calculate the minimum possible under optimal conditionsbased on what you can deduce from the map.</p><p>The map is represented as an <span class=\"tex2jax_process\">$xy$</span> grid. Alice lives in <span class=\"tex2jax_process\">$(0, 0)$</span>, and Bob lives in<span class=\"tex2jax_process\">$(100\\, 000, 0)$</span>. Theheight curves are represented as polygons, where a polygoncannot intersect itself or another polygon. Furthermore,neither Alice nor Bob lives exactly on a height curve.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/walk/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.8\\textwidth ]{walk}\" style=\"width:80.00%\"><div class=\"caption\"><b>Figure 1</b>: Second sample input (compressed).</div></center></div><h2>Input</h2><ul class=\"itemize\"><li><p>One line with <span class=\"tex2jax_process\">$0 \\le N \\le2\\, 500$</span>, the number of height curves.</p></li><li><p>One line for each height curve, with integers<span class=\"tex2jax_process\">$1 \\le H_ i \\le 1\\,000$</span> being the height of the curve, <span class=\"tex2jax_process\">$3 \\le P_ i \\le 2\\, 000$</span> thenumber of vertices in the polygon, and the vertices<span class=\"tex2jax_process\">$x_1, y_1, \\ldots , x_{P i},y_{P i}$</span> having integral values <span class=\"tex2jax_process\">$-300\\, 000 \\le x_ j, y_ j \\le 300\\,000$</span>.</p></li></ul><p>There will be no more than <span class=\"tex2jax_process\">$100\\, 000$</span> polygon vertices in totalin all the height curves.</p><h2>Output</h2><p>One line with two numbers: the total altitude climbed andthe total altitude descended.</p>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line with <span class=\"tex2jax_process\">$0 \\le N \\le2\\, 500$</span>, the number of height curves.</p></li><li><p>One line for each height curve, with integers<span class=\"tex2jax_process\">$1 \\le H_ i \\le 1\\,000$</span> being the height of the curve, <span class=\"tex2jax_process\">$3 \\le P_ i \\le 2\\, 000$</span> thenumber of vertices in the polygon, and the vertices<span class=\"tex2jax_process\">$x_1, y_1, \\ldots , x_{P i},y_{P i}$</span> having integral values <span class=\"tex2jax_process\">$-300\\, 000 \\le x_ j, y_ j \\le 300\\,000$</span>.</p></li></ul><p>There will be no more than <span class=\"tex2jax_process\">$100\\, 000$</span> polygon vertices in totalin all the height curves.</p>",
+    "text": "One line with $0 \\le N \\le 2\\, 500$, the number of height curves. One line for each height curve, with integers $1 \\le H_ i \\le 1\\, 000 being the height of the curve, 3 \\le P_ i \\le 2\\, 000$ the number of vertices in the polygon, and the vertices $x_1, y_1, \\ldots , x_{P i}, y_{P i} having integral values -300\\, 000 \\le x_ j, y_ j \\le 300\\, 000$. There will be no more than 100\\, 000 polygon vertices in total in all the height curves."
+  },
+  "OutputSection": {
+    "html": "<p>One line with two numbers: the total altitude climbed andthe total altitude descended.</p>",
+    "text": "One line with two numbers: the total altitude climbed and the total altitude descended."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n20 3 10 10 0 -10 -10 10\n25 3 20 20 0 -20 -20 20",
+      "output": "5 0"
+    },
+    {
+      "input": "3\n100 4 -1 1 1 1 1 -1 -1 -1\n300 8 -2 2 2 2 2 -2 5 -2 5 1 6 1 6 -3 -2 -3\n50 8 3 3 100001 3 100001 -1 7 -1 7 2 4 2 4 -1 3 -1",
+      "output": "200 250"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "source": "Northwestern European Programming Contest (NWERC) 2007",
+    "fastest": "0.01",
+    "shortest": "1211",
+    "fullSolves": "15",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "29"
+    ]
+  }
+}

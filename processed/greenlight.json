@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/greenlight",
+  "ProblemTitle": "Green Light",
+  "ProblemSlug": "greenlight",
+  "ProblemDescription": "Photo by wgelissen. Sarah is cycling to work. On her way there, she encounters the same traffic light every day. Before she reaches the lights, she alternates between using social media on her mobile device and glancing at the traffic lights, observing if they are green, yellow or red at that time. From experience, she knows that the lights have a fixed green-yellow-red cycle, and how long each stage lasts. So if the light goes from red to green at time T, she knows it will stay green until (but not including) T+T_ g, then go yellow until (but not including) $T+T_ g+T_ y$ and finally stay red until (but not including) T+T_ g+T_ y+T_ r, at which point it will turn green again. However, she does not know T, the time at which the traffic light cycle starts. Based on her observations, she can deduce what values of T are (im)possible. Assuming that all possible values of T that are consistent with her observations are equally likely, can you compute the probability that the lights will be green at a certain time? Input The first line contains three positive integers T_ g T_ y T_ r, corresponding to the duration (in seconds) for which the lights stay green, yellow, and red ($0 < T_ g,T_ y,T_ r <= 10^8$). The second line contains a single positive integer n, the number of times Sarah looked at the lights (3 <= n < 1\\, 000). Each of the next n lines contains one integer 0<= t <= 10^9 followed by a color c: the time (in seconds) of the observation and color of the lights at that moment. The times of the observations are given in strictly increasing order. Sarah did see the lights being each color (green, yellow, and red) at least once. The last line contains an integer 0 <= t_ q <= 10^9 and a color c_ q. These specify the question asked: What is the probability of the lights being color $c_ q at time t_ q$? Output 0 <= p <= 1, the probability of the lights being color c_ q at time t_ q. Your answer is considered correct if it has absolute or relative error of at most 10^{-3}.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/greenlight/file/statement/en/img-0001.jpg\" alt=\"/problems/greenlight/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Photo by <a href=\"https://pixabay.com/en/barcelona-spain-street-road-trafic-1242719/\">wgelissen</a>.</div></div><p>Sarah is cycling to work. On her way there, she encountersthe same traffic light every day. Before she reaches thelights, she alternates between using social media on her mobiledevice and glancing at the traffic lights, observing if theyare green, yellow or red at that time. From experience, sheknows that the lights have a fixed green-yellow-red cycle, andhow long each stage lasts. So if the light goes from red togreen at time <span class=\"tex2jax_process\">$T$</span>, sheknows it will stay green until (but not including) <span class=\"tex2jax_process\">$T+T_ g$</span>, then go yellow until (butnot including) <span class=\"tex2jax_process\">$T+T_ g+T_y$</span> and finally stay red until (but not including)<span class=\"tex2jax_process\">$T+T_ g+T_ y+T_ r$</span>, atwhich point it will turn green again. However, she does notknow <span class=\"tex2jax_process\">$T$</span>, the time atwhich the traffic light cycle starts. Based on herobservations, she can deduce what values of <span class=\"tex2jax_process\">$T$</span> are (im)possible. Assuming thatall possible values of <span class=\"tex2jax_process\">$T$</span>that are consistent with her observations are equally likely,can you compute the probability that the lights will be greenat a certain time?</p><h2>Input</h2><ul class=\"itemize\"><li><p>The first line contains three positive integers<span class=\"tex2jax_process\">$T_ g$</span> <span class=\"tex2jax_process\">$T_ y$</span> <span class=\"tex2jax_process\">$T_ r$</span>, corresponding to theduration (in seconds) for which the lights stay green,yellow, and red (<span class=\"tex2jax_process\">$0 &lt; T_g,T_ y,T_ r \\leq 10^8$</span>).</p></li><li><p>The second line contains a single positive integer<span class=\"tex2jax_process\">$n$</span>, the number oftimes Sarah looked at the lights (<span class=\"tex2jax_process\">$3 \\leq n &lt; 1\\, 000$</span>).</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$n$</span> lines contains one integer<span class=\"tex2jax_process\">$0\\leq t \\leq 10^9$</span>followed by a color <span class=\"tex2jax_process\">$c$</span>: the time (in seconds) of theobservation and color of the lights at that moment. Thetimes of the observations are given in strictly increasingorder. Sarah did see the lights being each color(<tt class=\"ttfamily\">green</tt>, <tt class=\"ttfamily\">yellow</tt>, and <tt class=\"ttfamily\">red</tt>)at least once.</p></li><li><p>The last line contains an integer <span class=\"tex2jax_process\">$ 0 \\leq t_ q \\leq 10^9$</span> and acolor <span class=\"tex2jax_process\">$c_ q$</span>. Thesespecify the question asked: What is the probability of thelights being color <span class=\"tex2jax_process\">$c_q$</span> at time <span class=\"tex2jax_process\">$t_q$</span>?</p></li></ul><h2>Output</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\leq p \\leq 1$</span>,the probability of the lights being color <span class=\"tex2jax_process\">$c_ q$</span> at time <span class=\"tex2jax_process\">$t_ q$</span>. Your answer is consideredcorrect if it has absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-3}$</span>.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>The first line contains three positive integers<span class=\"tex2jax_process\">$T_ g$</span> <span class=\"tex2jax_process\">$T_ y$</span> <span class=\"tex2jax_process\">$T_ r$</span>, corresponding to theduration (in seconds) for which the lights stay green,yellow, and red (<span class=\"tex2jax_process\">$0 &lt; T_g,T_ y,T_ r \\leq 10^8$</span>).</p></li><li><p>The second line contains a single positive integer<span class=\"tex2jax_process\">$n$</span>, the number oftimes Sarah looked at the lights (<span class=\"tex2jax_process\">$3 \\leq n &lt; 1\\, 000$</span>).</p></li><li><p>Each of the next <span class=\"tex2jax_process\">$n$</span> lines contains one integer<span class=\"tex2jax_process\">$0\\leq t \\leq 10^9$</span>followed by a color <span class=\"tex2jax_process\">$c$</span>: the time (in seconds) of theobservation and color of the lights at that moment. Thetimes of the observations are given in strictly increasingorder. Sarah did see the lights being each color(<tt class=\"ttfamily\">green</tt>, <tt class=\"ttfamily\">yellow</tt>, and <tt class=\"ttfamily\">red</tt>)at least once.</p></li><li><p>The last line contains an integer <span class=\"tex2jax_process\">$ 0 \\leq t_ q \\leq 10^9$</span> and acolor <span class=\"tex2jax_process\">$c_ q$</span>. Thesespecify the question asked: What is the probability of thelights being color <span class=\"tex2jax_process\">$c_q$</span> at time <span class=\"tex2jax_process\">$t_q$</span>?</p></li></ul>",
+    "text": "The first line contains three positive integers T_ g T_ y T_ r, corresponding to the duration (in seconds) for which the lights stay green, yellow, and red ($0 < T_ g,T_ y,T_ r <= 10^8$). The second line contains a single positive integer n, the number of times Sarah looked at the lights (3 <= n < 1\\, 000). Each of the next n lines contains one integer 0<= t <= 10^9 followed by a color c: the time (in seconds) of the observation and color of the lights at that moment. The times of the observations are given in strictly increasing order. Sarah did see the lights being each color (green, yellow, and red) at least once. The last line contains an integer 0 <= t_ q <= 10^9 and a color c_ q. These specify the question asked: What is the probability of the lights being color $c_ q at time t_ q$?"
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\leq p \\leq 1$</span>,the probability of the lights being color <span class=\"tex2jax_process\">$c_ q$</span> at time <span class=\"tex2jax_process\">$t_ q$</span>. Your answer is consideredcorrect if it has absolute or relative error of at most<span class=\"tex2jax_process\">$10^{-3}$</span>.</p></li></ul>",
+    "text": "0 <= p <= 1, the probability of the lights being color c_ q at time t_ q. Your answer is considered correct if it has absolute or relative error of at most 10^{-3}."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4 4\n3\n2 green\n18 yellow\n34 red\n5 green",
+      "output": "0.25"
+    },
+    {
+      "input": "4 4 4\n4\n2 green\n6 yellow\n10 red\n14 green\n4 red",
+      "output": "0"
+    },
+    {
+      "input": "6 6 6\n6\n5 green\n6 green\n9 yellow\n12 yellow\n15 red\n19 red\n7 green",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Abe Wits"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "942",
+    "fullSolves": "27",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

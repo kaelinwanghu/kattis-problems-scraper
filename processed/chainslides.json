@@ -1,0 +1,62 @@
+{
+  "URL": "https://open.kattis.com/problems/chainslides",
+  "ProblemTitle": "Chained maimai Slides",
+  "ProblemSlug": "chainslides",
+  "ProblemDescription": "maimai is an arcade rhythm game that plays on a circular touch screen surrounded by 8 evenly spaced buttons. Apart from tap notes and hold notes other rhythm games have, maimai has a type of note unique to the game, which are slides. A slide is a path on the touch screen that goes from one button to another (possibly the same) button, and the player must slide on the screen according to the slide’s path and speed to hit the note perfectly. An interesting programming choice of the game is that slide path shapes are hardcoded, and thus for a fixed time the slide needs to be cleared, it has a fixed speed. There are M types of slides, where the i-th type of slide goes from button X_i to button Y_i and has a speed of V_i. It is important to note that two different types of slides can start from the same button, end at the same button, and have the same speed, as the two slides may simply have a different path shape which is not given to you for simplicity (formally, it is possible to have $(X_i, Y_i, V_i) = (X_j, Y_j, V_j) for i \\ne j$). In levels of higher difficulties, multiple slides will be chained together such that the player must continuously slide on the screen from a slide to the next. The next slide of the chain must start from the button the previous slide ended, creating this continuous motion. Players collectively coined the term chain slides for these kinds of note patterns. Formally, a chain slide is a continuous sequence of slides $\\{ i_1, i_2, \\dots \\} such that Y_{i_j} = X_{i_{j+1}}$ for all j. As the lead level engineer of the game, Salt wants to create a level that consists of only chain slides that ends at the button the chain slide started from. These chain slides do not need to be connected to each other. To make the level consistently engaging, a type of slide must be used at most once (formally, i_j \\ne i_k for j \\ne k). Also, every button should be a starting button of at least one slide (formally, for every button $1 \\le B \\le 8, there exists j such that X_{i_j} = B$). For the players’ experience, the slide speed should not fluctuate heavily throughout the level, so Salt aims to minimize the range of the slide speed used (formally, Salt wants to minimize $\\max (V_{i_j}) - \\min (V_{i_j})$). Salt wants to use at least K slides for her level. Help her find the minimum value of the range of the slide speed, or tell her it is impossible to make such a level! Input The first line of input contains two integers M and K $(1 <= K <= M <= 10^3)$, the number of types of slides and the number of slides Salt wants to use. The next M lines of input contain three integers X_i, Y_i, and V_i $(1 \\le X_i, Y_i \\le 8, 1 \\le V_i \\le 10^9)$, the start, the end, and the speed of the slide. Output If no such level is possible, output one line containing an integer -1. Otherwise, output one line containing an integer representing the minimum range of speed.",
+  "ProblemDescriptionHtml": "<p><em>maimai</em> is an arcade rhythm game that plays on acircular touch screen surrounded by <span class=\"tex2jax_process\">$8$</span> evenly spaced buttons. Apart fromtap notes and hold notes other rhythm games have,<em>maimai</em> has a type of note unique to the game, whichare slides. A slide is a path on the touch screen that goesfrom one button to another (possibly the same) button, and theplayer must slide on the screen according to the slide’s pathand speed to hit the note perfectly.</p><p>An interesting programming choice of the game is that slidepath shapes are hardcoded, and thus for a fixed time the slideneeds to be cleared, it has a fixed speed. There are<span class=\"tex2jax_process\">$M$</span> types of slides, wherethe <span class=\"tex2jax_process\">$i$</span>-th type of slidegoes from button <span class=\"tex2jax_process\">$X_i$</span> tobutton <span class=\"tex2jax_process\">$Y_i$</span> and has aspeed of <span class=\"tex2jax_process\">$V_i$</span>. It isimportant to note that two different types of slides can startfrom the same button, end at the same button, and have the samespeed, as the two slides may simply have a different path shapewhich is not given to you for simplicity (formally, it ispossible to have <span class=\"tex2jax_process\">$(X_i, Y_i, V_i)= (X_j, Y_j, V_j)$</span> for <span class=\"tex2jax_process\">$i\\ne j$</span>).</p><p>In levels of higher difficulties, multiple slides will bechained together such that the player must continuously slideon the screen from a slide to the next. The next slide of thechain must start from the button the previous slide ended,creating this continuous motion. Players collectively coinedthe term <em>chain slides</em> for these kinds of notepatterns. Formally, a <em>chain slide</em> is a continuoussequence of slides <span class=\"tex2jax_process\">$\\{ i_1, i_2,\\dots \\} $</span> such that <span class=\"tex2jax_process\">$Y_{i_j} = X_{i_{j+1}}$</span> for all<span class=\"tex2jax_process\">$j$</span>.</p><p>As the lead level engineer of the game, Salt wants to createa level that consists of only <em>chain slides</em> that<b class=\"bfseries\">ends at the button the <em>chain slide</em>started from</b>. These <em>chain slides</em> do not need to beconnected to each other. To make the level consistentlyengaging, a type of slide must be used at most once (formally,<span class=\"tex2jax_process\">$i_j \\ne i_k$</span> for<span class=\"tex2jax_process\">$j \\ne k$</span>). Also, everybutton should be a starting button of at least one slide(formally, for every button <span class=\"tex2jax_process\">$1\\le B \\le 8$</span>, there exists <span class=\"tex2jax_process\">$j$</span> such that <span class=\"tex2jax_process\">$X_{i_j} = B$</span>).</p><center><img src=\"/problems/chainslides/file/statement/en/img-0001.png\" alt=\"\\includegraphics[scale=0.5]{illust.png}\" style=\"width:; height:\"></center><p>For the players’ experience, the slide speed should notfluctuate heavily throughout the level, so Salt aims tominimize the range of the slide speed used (formally, Saltwants to minimize <span class=\"tex2jax_process\">$\\max (V_{i_j})- \\min (V_{i_j})$</span>).</p><p>Salt wants to use at least <span class=\"tex2jax_process\">$K$</span> slides for her level. Help herfind the minimum value of the range of the slide speed, or tellher it is impossible to make such a level!</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq M \\leq 10^3)$</span>, the number of types of slidesand the number of slides Salt wants to use.</p><p>The next <span class=\"tex2jax_process\">$M$</span> lines ofinput contain three integers <span class=\"tex2jax_process\">$X_i$</span>, <span class=\"tex2jax_process\">$Y_i$</span>, and <span class=\"tex2jax_process\">$V_i$</span> <span class=\"tex2jax_process\">$(1 \\le X_i, Y_i \\le 8, 1 \\le V_i \\le10^9)$</span>, the start, the end, and the speed of theslide.</p><h2>Output</h2><p>If no such level is possible, output one line containing aninteger <span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output one line containing an integerrepresenting the minimum range of speed.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> <span class=\"tex2jax_process\">$(1\\leq K \\leq M \\leq 10^3)$</span>, the number of types of slidesand the number of slides Salt wants to use.</p><p>The next <span class=\"tex2jax_process\">$M$</span> lines ofinput contain three integers <span class=\"tex2jax_process\">$X_i$</span>, <span class=\"tex2jax_process\">$Y_i$</span>, and <span class=\"tex2jax_process\">$V_i$</span> <span class=\"tex2jax_process\">$(1 \\le X_i, Y_i \\le 8, 1 \\le V_i \\le10^9)$</span>, the start, the end, and the speed of theslide.</p>",
+    "text": "The first line of input contains two integers M and K $(1 <= K <= M <= 10^3)$, the number of types of slides and the number of slides Salt wants to use. The next M lines of input contain three integers X_i, Y_i, and V_i $(1 \\le X_i, Y_i \\le 8, 1 \\le V_i \\le 10^9)$, the start, the end, and the speed of the slide."
+  },
+  "OutputSection": {
+    "html": "<p>If no such level is possible, output one line containing aninteger <span class=\"tex2jax_process\">$-1$</span>.</p><p>Otherwise, output one line containing an integerrepresenting the minimum range of speed.</p>",
+    "text": "If no such level is possible, output one line containing an integer -1. Otherwise, output one line containing an integer representing the minimum range of speed."
+  },
+  "SampleIO": [
+    {
+      "input": "12 9\n4 4 7\n4 8 6\n8 5 5\n5 1 5\n1 6 7\n6 2 6\n2 7 10\n7 3 3\n3 4 7\n5 5 100\n6 3 1\n3 4 7",
+      "output": "7"
+    },
+    {
+      "input": "4 1\n1 3 5\n4 1 1\n1 8 4\n1 3 5",
+      "output": "-1"
+    },
+    {
+      "input": "8 8\n1 2 1\n2 3 3\n3 4 5\n4 1 7\n5 6 9\n6 7 11\n7 8 13\n8 5 15",
+      "output": "14"
+    },
+    {
+      "input": "7 7\n1 2 1\n2 3 3\n3 4 5\n4 1 7\n5 6 9\n6 7 11\n7 5 13",
+      "output": "-1"
+    },
+    {
+      "input": "23 8\n1 3 94\n3 5 94\n5 7 95\n7 1 95\n1 3 97\n4 1 98\n1 6 102\n6 3 102\n3 8 102\n8 5 102\n5 2 106\n8 3 106\n3 6 110\n6 1 110\n1 4 110\n4 7 110\n7 2 114\n4 8 114\n8 4 118\n4 8 118\n8 4 118\n4 8 118\n8 4 122",
+      "output": "-1"
+    },
+    {
+      "input": "25 8\n1 3 94\n3 5 94\n5 7 95\n7 1 95\n1 3 97\n4 1 98\n1 6 102\n6 3 102\n3 8 102\n8 5 102\n5 2 106\n8 3 106\n3 6 110\n6 1 110\n1 4 110\n4 7 110\n7 2 114\n4 8 114\n8 4 118\n4 8 118\n8 4 118\n4 8 118\n8 4 122\n8 8 1000000000\n2 1 112",
+      "output": "17"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Maximilliano Utomo Quok"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "2033",
+    "fullSolves": "7",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

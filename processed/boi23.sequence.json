@@ -1,0 +1,75 @@
+{
+  "URL": "https://open.kattis.com/problems/boi23.sequence",
+  "ProblemTitle": "Sequence",
+  "ProblemSlug": "boi23.sequence",
+  "ProblemDescription": "A sequence of positive integers (x_1,\\ldots ,x_ m) is good if x_1 = 1 and for each 1 < j <= m we have either x_ j=x_{j-1}+1 or x_ j=x_ k* x_ l for some k and l with 0< k<= l< j. For instance, the sequences (1,1) and (1,2) are both good, but the sequence (1,3) is not good. For n given integers w_1,\\ldots ,w_ n define the weight of an integer sequence (x_1,\\ldots ,x_ m) satisfying 1<= x_ j <= n for each 1<= j<= m as\\[ w_{x_1} +*s +w_{x_ m}\\, . \\] For instance, given the weights w_1=10, w_2=42,w_3= 1, the weight of the sequence (1,1) is 20 and the weight of the sequence (1,3) is 11. For 1<= v<= n, define s_ v as the smallest possible weight of a good sequence containing the value v. Your task is to determine the values s_1,\\ldots ,s_ n. Input The first line of input consists of the integer n, the number of weights. The next n lines contain the integer weights $w_1, \\ldots , w_ n$. Output Print n lines containing s_1, \\ldots , s_ n in order. Constraints and Scoring We always have $1<= n <= 30\\, 000 and 1<= w_ i <= 10^6 for each 1<= i <= n$. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 11 n<= 10 2 10 n<= 300, $w_1=*s =w_ n = 1$ 3 10 n<= 300, $w_1=*s =w_ n$ 4 9 n<= 1400, $w_1=*s =w_ n = 1$ 5 45 n<= 5000 6 15 No additional constraints",
+  "ProblemDescriptionHtml": "<p>A sequence of positive integers <span class=\"tex2jax_process\">$(x_1,\\ldots ,x_ m)$</span> is <em>good</em>if <span class=\"tex2jax_process\">$x_1 = 1$</span> and for each<span class=\"tex2jax_process\">$1 &lt; j \\leq m$</span> we haveeither <span class=\"tex2jax_process\">$x_ j=x_{j-1}+1$</span> or<span class=\"tex2jax_process\">$x_ j=x_ k\\cdot x_ l$</span> forsome <span class=\"tex2jax_process\">$k$</span> and <span class=\"tex2jax_process\">$l$</span> with <span class=\"tex2jax_process\">$0&lt; k\\leq l&lt; j$</span>. For instance,the sequences&nbsp;<span class=\"tex2jax_process\">$(1,1)$</span>and <span class=\"tex2jax_process\">$(1,2)$</span> are both good,but the sequence&nbsp;<span class=\"tex2jax_process\">$(1,3)$</span> is not good. For <span class=\"tex2jax_process\">$n$</span> given integers <span class=\"tex2jax_process\">$w_1,\\ldots ,w_ n$</span> define the<em>weight</em> of an integer sequence <span class=\"tex2jax_process\">$(x_1,\\ldots ,x_ m)$</span> satisfying<span class=\"tex2jax_process\">$1\\leq x_ j \\leq n$</span> foreach <span class=\"tex2jax_process\">$1\\leq j\\leq m$</span>as</p><span class=\"tex2jax_process\">\\[ w_{x_1} +\\cdots +w_{x_m}\\, . \\]</span><p>For instance, given the weights <span class=\"tex2jax_process\">$w_1=10, w_2=42,w_3= 1$</span>, the weight ofthe sequence&nbsp;<span class=\"tex2jax_process\">$(1,1)$</span>is <span class=\"tex2jax_process\">$20$</span> and the weight ofthe sequence&nbsp;<span class=\"tex2jax_process\">$(1,3)$</span>is <span class=\"tex2jax_process\">$11$</span>. For <span class=\"tex2jax_process\">$1\\leq v\\leq n$</span>, define <span class=\"tex2jax_process\">$s_ v$</span> as the smallest possible weightof a good sequence containing the value <span class=\"tex2jax_process\">$v$</span>.</p><p>Your task is to determine the values <span class=\"tex2jax_process\">$s_1,\\ldots ,s_ n$</span>.</p><h2>Input</h2><p>The first line of input consists of the integer <span class=\"tex2jax_process\">$n$</span>, the number of weights. The next<span class=\"tex2jax_process\">$n$</span> lines contain theinteger weights <span class=\"tex2jax_process\">$w_1, \\ldots , w_n$</span>.</p><h2>Output</h2><p>Print <span class=\"tex2jax_process\">$n$</span> linescontaining <span class=\"tex2jax_process\">$s_1$</span>,<span class=\"tex2jax_process\">$\\ldots $</span>, <span class=\"tex2jax_process\">$s_ n$</span> in order.</p><h2>Constraints and Scoring</h2><p>We always have <span class=\"tex2jax_process\">$1\\leq n \\leq30\\, 000$</span> and <span class=\"tex2jax_process\">$1\\leq w_ i\\leq 10^6$</span> for each <span class=\"tex2jax_process\">$1\\leqi \\leq n$</span>.</p><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$11$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$10$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 300$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_ n =1$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$10$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 300$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_n$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$9$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 1400$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_ n =1$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$45$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 5000$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$15$</span></p></td><td style=\"text-align:left\"><p><em>No additional constraints</em></p></td></tr></tbody></table>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of the integer <span class=\"tex2jax_process\">$n$</span>, the number of weights. The next<span class=\"tex2jax_process\">$n$</span> lines contain theinteger weights <span class=\"tex2jax_process\">$w_1, \\ldots , w_n$</span>.</p>",
+    "text": "The first line of input consists of the integer n, the number of weights. The next n lines contain the integer weights $w_1, \\ldots , w_ n$."
+  },
+  "OutputSection": {
+    "html": "<p>Print <span class=\"tex2jax_process\">$n$</span> linescontaining <span class=\"tex2jax_process\">$s_1$</span>,<span class=\"tex2jax_process\">$\\ldots $</span>, <span class=\"tex2jax_process\">$s_ n$</span> in order.</p><h2>Constraints and Scoring</h2><p>We always have <span class=\"tex2jax_process\">$1\\leq n \\leq30\\, 000$</span> and <span class=\"tex2jax_process\">$1\\leq w_ i\\leq 10^6$</span> for each <span class=\"tex2jax_process\">$1\\leqi \\leq n$</span>.</p><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$11$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$10$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 300$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_ n =1$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$10$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 300$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_n$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$9$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 1400$</span>,<span class=\"tex2jax_process\">$w_1=\\cdots =w_ n =1$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$45$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 5000$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$15$</span></p></td><td style=\"text-align:left\"><p><em>No additional constraints</em></p></td></tr></tbody></table>",
+    "text": "Print n lines containing s_1, \\ldots , s_ n in order. Constraints and Scoring We always have $1<= n <= 30\\, 000 and 1<= w_ i <= 10^6 for each 1<= i <= n$. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 11 n<= 10 2 10 n<= 300, $w_1=*s =w_ n = 1$ 3 10 n<= 300, $w_1=*s =w_ n$ 4 9 n<= 1400, $w_1=*s =w_ n = 1$ 5 45 n<= 5000 6 15 No additional constraints"
+  },
+  "SampleIO": [
+    {
+      "input": "3\n10\n42\n1",
+      "output": "10\n52\n53"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1 - 7.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Łukasz Kalinowski",
+      "Marcin Kubica"
+    ],
+    "source": "BOI 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.15",
+    "shortest": "915",
+    "fullSolves": "55",
+    "ratio": "28%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "de",
+        "name": "Deutsch"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "et",
+        "name": "Eesti"
+      },
+      {
+        "code": "fi",
+        "name": "Suomalainen"
+      },
+      {
+        "code": "lt",
+        "name": "Lietuvių kalba"
+      },
+      {
+        "code": "lv",
+        "name": "Latviešu valoda"
+      },
+      {
+        "code": "pl",
+        "name": "Polszczyzna"
+      },
+      {
+        "code": "uk",
+        "name": "Українська"
+      }
+    ]
+  }
+}

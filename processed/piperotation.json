@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/piperotation",
+  "ProblemTitle": "Pipe Rotation",
+  "ProblemSlug": "piperotation",
+  "ProblemDescription": "The four ninja turtles: Leonardo, Donatello, Michelangelo, and Raphael are seeking a new home in Manhattan, New York City. The turtles don’t like sudden dead-ends in their home. Fortunately, the government recently installed a new sewage system where pipes can be rotated! The turtles needs your help finding a suitable home, so they’re willing to provide you a grid of the current layout of the sewage system. The grid consists of N rows and M columns. The cell G_{i,j} will consist of one of four pipes, encoded as a letter between “A\" and “D\". These pipes can be rotated by any multiple of 90 degrees: (A) Nothing (B) Straight pipe (pipes leaving through two opposite edges) (C) Elbow-shaped pipe (pipes leaving through two adjacent edges) (D) Four-way pipe (pipes leaving through all four edges) Determine whether it’s possible to rotate the cells such that the pipes all line up with one another. In particular, for each edge shared by a pair of adjacent cells, there must either be a pipe on both sides of that edge, or on neither side. And for each of the $2 * (N + M)$ outer edges of the grid, there must be no pipe leaving through that edge. Below are examples: Fig 1. Invalid example, two sudden dead-ends. Fig 2. Valid example, no sudden dead-ends. Input The first line of input consists of two space-separated integers, N and M (1 <= N, M <= 100). N lines follow, the ith of which consists of M characters $G_{i,1}, G_{i,2}, G_{i,j}, \\dots , G_{i,M} and G_{i,j} \\in \\{ A,B,C,D\\} (for i = 1..N$). Output Print, on a single line, a single string, either “Possible\" if it’s possible to produce a valid configuration of pipes, or “Impossible\" otherwise.",
+  "ProblemDescriptionHtml": "<p>The four ninja turtles: Leonardo, Donatello, Michelangelo,and Raphael are seeking a new home in Manhattan, New York City.The turtles don’t like sudden dead-ends in their home.Fortunately, the government recently installed a new sewagesystem where pipes can be rotated! The turtles needs your helpfinding a suitable home, so they’re willing to provide you agrid of the current layout of the sewage system.<br></p><p>The grid consists of <span class=\"tex2jax_process\">$N$</span> rows and <span class=\"tex2jax_process\">$M$</span> columns. The cell <span class=\"tex2jax_process\">$G_{i,j}$</span> will consist of one of fourpipes, encoded as a letter between “<tt class=\"ttfamily\">A</tt>\" and “<tt class=\"ttfamily\">D</tt>\". Thesepipes can be rotated by any multiple of <span class=\"tex2jax_process\">$90$</span> degrees:<br></p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p><img src=\"/problems/piperotation/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{pipe_rotation_1.png}\" style=\"width:50.00%\"></p></td><td style=\"text-align:left\"><ul class=\"itemize\"><li><p>(<tt class=\"ttfamily\">A</tt>) Nothing</p></li><li><p>(<tt class=\"ttfamily\">B</tt>) Straight pipe (pipesleaving through two opposite edges)</p></li><li><p>(<tt class=\"ttfamily\">C</tt>) Elbow-shaped pipe(pipes leaving through two adjacent edges)</p></li><li><p>(<tt class=\"ttfamily\">D</tt>) Four-way pipe (pipesleaving through all four edges)</p></li></ul></td></tr></tbody></table><p>Determine whether it’s possible to rotate the cells suchthat the pipes all line up with one another. In particular, foreach edge shared by a pair of adjacent cells, there must eitherbe a pipe on both sides of that edge, or on neither side. Andfor each of the <span class=\"tex2jax_process\">$2 \\cdot (N +M)$</span> outer edges of the grid, there must be no pipeleaving through that edge. Below are examples:</p><div class=\"figure\"><center><div style=\"width:180.0pt\" class=\"minipage\"><center><img src=\"/problems/piperotation/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.28\\textwidth ]{pipe_rotation_2}\" style=\"width:28.00%\"> Fig 1. Invalid example, twosudden dead-ends.</center></div><div style=\"width:180.0pt\" class=\"minipage\"><center><img src=\"/problems/piperotation/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=0.28\\textwidth ]{pipe_rotation_3}\" style=\"width:28.00%\"> Fig 2. Valid example, no suddendead-ends.</center></div></center></div><h2>Input</h2><p>The first line of input consists of two space-separatedintegers, <span class=\"tex2jax_process\">$N$</span> and<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq N, M \\leq 100$</span>).<br><span class=\"tex2jax_process\">$N$</span> lines follow, the<span class=\"tex2jax_process\">$i$</span>th of which consists of<span class=\"tex2jax_process\">$M$</span> characters<span class=\"tex2jax_process\">$G_{i,1}, G_{i,2}, G_{i,j}, \\dots, G_{i,M}$</span> and <span class=\"tex2jax_process\">$G_{i,j}\\in \\{ A,B,C,D\\} $</span> (for <span class=\"tex2jax_process\">$i= 1..N$</span>).</p><h2>Output</h2><p>Print, on a single line, a single string, either “<tt class=\"ttfamily\">Possible</tt>\" if it’s possible to produce a validconfiguration of pipes, or “<tt class=\"ttfamily\">Impossible</tt>\" otherwise.<br></p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of two space-separatedintegers, <span class=\"tex2jax_process\">$N$</span> and<span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1 \\leq N, M \\leq 100$</span>).<br><span class=\"tex2jax_process\">$N$</span> lines follow, the<span class=\"tex2jax_process\">$i$</span>th of which consists of<span class=\"tex2jax_process\">$M$</span> characters<span class=\"tex2jax_process\">$G_{i,1}, G_{i,2}, G_{i,j}, \\dots, G_{i,M}$</span> and <span class=\"tex2jax_process\">$G_{i,j}\\in \\{ A,B,C,D\\} $</span> (for <span class=\"tex2jax_process\">$i= 1..N$</span>).</p>",
+    "text": "The first line of input consists of two space-separated integers, N and M (1 <= N, M <= 100). N lines follow, the ith of which consists of M characters $G_{i,1}, G_{i,2}, G_{i,j}, \\dots , G_{i,M} and G_{i,j} \\in \\{ A,B,C,D\\} (for i = 1..N$)."
+  },
+  "OutputSection": {
+    "html": "<p>Print, on a single line, a single string, either “<tt class=\"ttfamily\">Possible</tt>\" if it’s possible to produce a validconfiguration of pipes, or “<tt class=\"ttfamily\">Impossible</tt>\" otherwise.<br></p>",
+    "text": "Print, on a single line, a single string, either “Possible\" if it’s possible to produce a valid configuration of pipes, or “Impossible\" otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "2 2\nCC\nCC",
+      "output": "Possible"
+    },
+    {
+      "input": "2 2\nCC\nCB",
+      "output": "Impossible"
+    },
+    {
+      "input": "3 3\nCCC\nCCC\nCCC",
+      "output": "Impossible"
+    },
+    {
+      "input": "3 4\nCBCA\nBCDC\nCCCC",
+      "output": "Possible"
+    },
+    {
+      "input": "5 2\nCC\nCC\nAA\nCC\nCC",
+      "output": "Possible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.5",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jacob Plachta"
+    ],
+    "source": "UTSCode 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "576",
+    "fullSolves": "176",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

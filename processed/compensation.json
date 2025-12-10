@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/compensation",
+  "ProblemTitle": "Compensation",
+  "ProblemSlug": "compensation",
+  "ProblemDescription": "In the free-market, ruthlessly capitalist world of train fares, only one thing matters: incentives. Train companies are incentivised with bonuses for high throughput, successful journeys, and customer satisfaction. Conversely, the companies are disincentivised from failure via mandatory refunds for customers delayed by 30 minutes or more. Being a ruthless capitalist yourself, you have decided to take advantage of this generous delay compensation provision. The refund is awarded provided that no matter the combination of trains you had taken (provided they followed the same route of stations as planned), you would still be unable to reach your destination in strictly less time than 30 minutes (or 1800 seconds), of the time you would have arrived assuming your booked journey was exactly on time. Armed with your printout of the day’s delays, and the original timetable, you must ask yourself only one question: what is the earliest time you can book a train for from station 1, in order to earn this restitutive reward? Input One line containing two integers: N (1 \\le N \\le 100), the number of stations, and M (1 \\le M \\le 10^5), the number of scheduled trains. The next M lines each contain 4 integers: X, the starting station ($1 \\le X \\le N-1$), S and T ($0 \\le S \\le T < 86\\, 400$), the planned departure and arrival times in seconds, and L ($0 \\le L < 86\\, 400$), the duration by which the train’s departure and arrival times are delayed. Stations are numbered from 1 to N in the order you will visit them. Each train goes between stations X and X+1. It is possible to change between trains instantanesouly. Output One line containing one integer: the start time of the earliest train journey you could book in order to earn your compensation, or impossible if no such journey is possible.",
+  "ProblemDescriptionHtml": "<p>In the free-market, ruthlessly capitalist world of trainfares, only one thing matters: <em>incentives</em>.</p><p>Train companies are incentivised with bonuses for highthroughput, successful journeys, and customer satisfaction.Conversely, the companies are disincentivised from failure viamandatory refunds for customers delayed by <span class=\"tex2jax_process\">$30$</span> minutes or more.</p><p>Being a ruthless capitalist yourself, you have decided totake advantage of this generous delay compensationprovision.</p><p>The refund is awarded provided that no matter thecombination of trains you had taken (provided they followed thesame route of stations as planned), you would still be unableto reach your destination in strictly less time than<span class=\"tex2jax_process\">$30$</span> minutes (or<span class=\"tex2jax_process\">$1800$</span> seconds), of thetime you would have arrived assuming your booked journey wasexactly on time.</p><p>Armed with your printout of the day’s delays, and theoriginal timetable, you must ask yourself only one question:what is the earliest time you can book a train for from station<span class=\"tex2jax_process\">$1$</span>, in order to earn thisrestitutive reward?</p><h2>Input</h2><ul class=\"itemize\"><li><p>One line containing two integers: <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 100$</span>), the number ofstations, and <span class=\"tex2jax_process\">$M$</span>(<span class=\"tex2jax_process\">$1 \\le M \\le 10^5$</span>),the number of scheduled trains.</p></li><li><p>The next <span class=\"tex2jax_process\">$M$</span> lineseach contain 4 integers:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$X$</span>, thestarting station (<span class=\"tex2jax_process\">$1 \\leX \\le N-1$</span>),</p></li><li><p><span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$0 \\le S \\le T &lt; 86\\,400$</span>), the planned departure and arrival timesin seconds,</p></li><li><p>and <span class=\"tex2jax_process\">$L$</span>(<span class=\"tex2jax_process\">$0 \\le L &lt; 86\\,400$</span>), the duration by which the train’sdeparture and arrival times are delayed.</p></li></ul></li></ul><p>Stations are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span> in the order you will visit them.Each train goes between stations <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$X+1$</span>. It is possible to changebetween trains instantanesouly.</p><h2>Output</h2><ul class=\"itemize\"><li><p>One line containing one integer: the start time of theearliest train journey you could book in order to earn yourcompensation, or <tt class=\"ttfamily\">impossible</tt> if nosuch journey is possible.</p></li></ul>",
+  "InputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing two integers: <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\le N \\le 100$</span>), the number ofstations, and <span class=\"tex2jax_process\">$M$</span>(<span class=\"tex2jax_process\">$1 \\le M \\le 10^5$</span>),the number of scheduled trains.</p></li><li><p>The next <span class=\"tex2jax_process\">$M$</span> lineseach contain 4 integers:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$X$</span>, thestarting station (<span class=\"tex2jax_process\">$1 \\leX \\le N-1$</span>),</p></li><li><p><span class=\"tex2jax_process\">$S$</span> and<span class=\"tex2jax_process\">$T$</span> (<span class=\"tex2jax_process\">$0 \\le S \\le T &lt; 86\\,400$</span>), the planned departure and arrival timesin seconds,</p></li><li><p>and <span class=\"tex2jax_process\">$L$</span>(<span class=\"tex2jax_process\">$0 \\le L &lt; 86\\,400$</span>), the duration by which the train’sdeparture and arrival times are delayed.</p></li></ul></li></ul><p>Stations are numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$N$</span> in the order you will visit them.Each train goes between stations <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$X+1$</span>. It is possible to changebetween trains instantanesouly.</p>",
+    "text": "One line containing two integers: N (1 \\le N \\le 100), the number of stations, and M (1 \\le M \\le 10^5), the number of scheduled trains. The next M lines each contain 4 integers: X, the starting station ($1 \\le X \\le N-1$), S and T ($0 \\le S \\le T < 86\\, 400$), the planned departure and arrival times in seconds, and L ($0 \\le L < 86\\, 400$), the duration by which the train’s departure and arrival times are delayed. Stations are numbered from 1 to N in the order you will visit them. Each train goes between stations X and X+1. It is possible to change between trains instantanesouly."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p>One line containing one integer: the start time of theearliest train journey you could book in order to earn yourcompensation, or <tt class=\"ttfamily\">impossible</tt> if nosuch journey is possible.</p></li></ul>",
+    "text": "One line containing one integer: the start time of the earliest train journey you could book in order to earn your compensation, or impossible if no such journey is possible."
+  },
+  "SampleIO": [
+    {
+      "input": "2 3\n1 1800 9000 1800\n1 2000 9200 1600\n1 2200 9400 1400",
+      "output": "1800"
+    },
+    {
+      "input": "2 2\n1 1800 3600 1800\n1 1900 3600 1600",
+      "output": "impossible"
+    },
+    {
+      "input": "3 2\n1 10 20 1\n2 20 30 0",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Robin Lee"
+    ],
+    "source": "United Kingdom and Ireland Programming Contest (UKIEPC) 2016",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "1192",
+    "fullSolves": "28",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

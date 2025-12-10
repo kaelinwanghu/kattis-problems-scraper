@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/chesscompetition",
+  "ProblemTitle": "Chess Competition",
+  "ProblemSlug": "chesscompetition",
+  "ProblemDescription": "In a chess competition, every player plays one game against every other player. The winner receives one point, the loser none. In case of a draw, both players receive half a point. When all games have been played, whoever scored the most points wins the competition. If multiple competitors are tied for the highest score, they will play a series of tie-break games to determine the winner. For this problem we consider a competition where the games are played in arbitrary order. Based on the outcome of the games that have been played so far (which could be all, or none, or anything in between) the organizers want to determine which players can still win the competition. Input On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with an integer n (2 <= n <= 30): the number of players. n lines with n characters each, describing the intermediate results. The j-th character on the i-th line gives the result of the i-th player against the j-th player: ’1’ for a win, ’0’ for a loss, ’d’ for a draw, ’.’ if this game has not been played yet, ’x’ when $i = j$ (since competitors do not play against themselves). The intermediate results are guaranteed to be internally consistent. More formally, if the j-th character on the i-th line is a digit (’0’ or ’1’) then the i-th character on the j-th line will be the other digit. In all other cases, the j-th character on the i-th line equals the i-th character on the j-th line. Output Per test case: one line with the 1-based indices of all the players that can possibly win the competition, in increasing order, separated by spaces.",
+  "ProblemDescriptionHtml": "<p>In a chess competition, every player plays one game againstevery other player. The winner receives one point, the losernone. In case of a draw, both players receive half a point.When all games have been played, whoever scored the most pointswins the competition. If multiple competitors are tied for thehighest score, they will play a series of tie-break games todetermine the winner.</p><p>For this problem we consider a competition where the gamesare played in arbitrary order. Based on the outcome of thegames that have been played so far (which could be all, ornone, or anything in between) the organizers want to determinewhich players can still win the competition.</p><h2>Input</h2><p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 30$</span>): the number ofplayers.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines with<span class=\"tex2jax_process\">$n$</span> characters each,describing the intermediate results. The <span class=\"tex2jax_process\">$j$</span>-th character on the<span class=\"tex2jax_process\">$i$</span>-th line gives theresult of the <span class=\"tex2jax_process\">$i$</span>-thplayer against the <span class=\"tex2jax_process\">$j$</span>-th player:</p><ul class=\"itemize\"><li><p>’<tt>1</tt>’ for a win,</p></li><li><p>’<tt>0</tt>’ for a loss,</p></li><li><p>’<tt>d</tt>’ for a draw,</p></li><li><p>’<tt>.</tt>’ if this game has not been playedyet,</p></li><li><p>’<tt>x</tt>’ when <span class=\"tex2jax_process\">$i =j$</span> (since competitors do not play againstthemselves).</p></li></ul></li></ul><p>The intermediate results are guaranteed to be internallyconsistent. More formally, if the <span class=\"tex2jax_process\">$j$</span>-th character on the <span class=\"tex2jax_process\">$i$</span>-th line is a digit (’<tt>0</tt>’or ’<tt>1</tt>’) then the <span class=\"tex2jax_process\">$i$</span>-th character on the <span class=\"tex2jax_process\">$j$</span>-th line will be the other digit.In all other cases, the <span class=\"tex2jax_process\">$j$</span>-th character on the <span class=\"tex2jax_process\">$i$</span>-th line equals the <span class=\"tex2jax_process\">$i$</span>-th character on the <span class=\"tex2jax_process\">$j$</span>-th line.</p><h2>Output</h2><p>Per test case:</p><ul class=\"itemize\"><li><p>one line with the <span class=\"tex2jax_process\">$1$</span>-based indices of all theplayers that can possibly win the competition, inincreasing order, separated by spaces.</p></li></ul>",
+  "InputSection": {
+    "html": "<p>On the first line one positive number: the number of testcases, at most 100. After that per test case:</p><ul class=\"itemize\"><li><p>one line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2 \\leq n \\leq 30$</span>): the number ofplayers.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines with<span class=\"tex2jax_process\">$n$</span> characters each,describing the intermediate results. The <span class=\"tex2jax_process\">$j$</span>-th character on the<span class=\"tex2jax_process\">$i$</span>-th line gives theresult of the <span class=\"tex2jax_process\">$i$</span>-thplayer against the <span class=\"tex2jax_process\">$j$</span>-th player:</p><ul class=\"itemize\"><li><p>’<tt>1</tt>’ for a win,</p></li><li><p>’<tt>0</tt>’ for a loss,</p></li><li><p>’<tt>d</tt>’ for a draw,</p></li><li><p>’<tt>.</tt>’ if this game has not been playedyet,</p></li><li><p>’<tt>x</tt>’ when <span class=\"tex2jax_process\">$i =j$</span> (since competitors do not play againstthemselves).</p></li></ul></li></ul><p>The intermediate results are guaranteed to be internallyconsistent. More formally, if the <span class=\"tex2jax_process\">$j$</span>-th character on the <span class=\"tex2jax_process\">$i$</span>-th line is a digit (’<tt>0</tt>’or ’<tt>1</tt>’) then the <span class=\"tex2jax_process\">$i$</span>-th character on the <span class=\"tex2jax_process\">$j$</span>-th line will be the other digit.In all other cases, the <span class=\"tex2jax_process\">$j$</span>-th character on the <span class=\"tex2jax_process\">$i$</span>-th line equals the <span class=\"tex2jax_process\">$i$</span>-th character on the <span class=\"tex2jax_process\">$j$</span>-th line.</p>",
+    "text": "On the first line one positive number: the number of test cases, at most 100. After that per test case: one line with an integer n (2 <= n <= 30): the number of players. n lines with n characters each, describing the intermediate results. The j-th character on the i-th line gives the result of the i-th player against the j-th player: ’1’ for a win, ’0’ for a loss, ’d’ for a draw, ’.’ if this game has not been played yet, ’x’ when $i = j$ (since competitors do not play against themselves). The intermediate results are guaranteed to be internally consistent. More formally, if the j-th character on the i-th line is a digit (’0’ or ’1’) then the i-th character on the j-th line will be the other digit. In all other cases, the j-th character on the i-th line equals the i-th character on the j-th line."
+  },
+  "OutputSection": {
+    "html": "<p>Per test case:</p><ul class=\"itemize\"><li><p>one line with the <span class=\"tex2jax_process\">$1$</span>-based indices of all theplayers that can possibly win the competition, inincreasing order, separated by spaces.</p></li></ul>",
+    "text": "Per test case: one line with the 1-based indices of all the players that can possibly win the competition, in increasing order, separated by spaces."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n5\nx.11d\n.x1d1\n00x.0\n0d.x.\nd01.x\n7\nx00111.\n1x01d.d\n11x1.00\n000x000\n0d.1xd1\n0.11dxd\n.d110dx\n7\nx00011.\n1x00d.d\n11x0.0.\n111x111\n0d.0xd.\n0.10dx.\n.d.0..x",
+      "output": "1 2\n1 2 3 5 6 7\n4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2012",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "1475",
+    "fullSolves": "145",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "196"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/snoozedalarm",
+  "ProblemTitle": "Snoozed Alarm",
+  "ProblemSlug": "snoozedalarm",
+  "ProblemDescription": "Black Analog Alarm Clock at 7:01. Photo by Aphiwat Chuangchoem Gene Block loves sleeping. Every morning, he is awakened by an alarm at a set time, and hits the snooze button repeatedly until he is ready to wake up. In fact, to analyze his sleeping habits, Gene has compiled all the times at which his alarm went off in the past several days, including the initial alarm and the possible subsequent alarms resulting from hitting the snooze button. However, all Gene has is this list of times (which may be in any order), and does not remember how many days this data corresponds to or what the fixed snooze period k >= 1 is. Please help Gene Block figure out what the minimum and maximum possible number of days this data could represent. In particular, each day, the initial alarm can be set to a different time, but the snooze period is fixed at a time period of k. For example, if there was one day of alarm data, one where the initial alarm was t = 1, and Gene hit the snooze 4 times, where the snooze time was $k = 2$, then the times where the alarm went off would be t = 1, 3, 5, 7, 9. Your goal is to take a set of times such as 1, 3, 5, 7, 9 and output the minimum and maximum number of days these times could be partitioned into. In this case, the minimum number of days is 1, where the snooze period k is 2, and the maximum number of days is 5, where each day, Gene does not hit the snooze button at all, and the alarm is set initially to the times $t = 1, 3, 5, 7, 9. In this case, the snooze period k$ is irrelevant and could be any number. Input The first line contains $n <= 10^5$, the number of times that Gene Block has recorded. The second line contains n space-separated integers t_ i, 0 <= t_ i < 1\\, 440 (1440 is the number of minutes in a day), the times that Gene has recorded, given in any order and possibly containing duplicate times. Output The output should contain two integers, the minimum and maximum number of days the data could represent.",
+  "ProblemDescriptionHtml": "<div class=\"figure\"><center><div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/snoozedalarm/file/statement/en/img-0001.jpg\" alt=\"/problems/snoozedalarm/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Black Analog Alarm Clock at 7:01. Photo by AphiwatChuangchoem</div></div></center></div><p>Gene Block loves sleeping. Every morning, he is awakened byan alarm at a set time, and hits the snooze button repeatedlyuntil he is ready to wake up. In fact, to analyze his sleepinghabits, Gene has compiled all the times at which his alarm wentoff in the past several days, including the initial alarm andthe possible subsequent alarms resulting from hitting thesnooze button. However, all Gene has is this list of times(which may be in any order), and does not remember how manydays this data corresponds to or what the fixed snooze period<span class=\"tex2jax_process\">$k \\geq 1$</span> is. Please helpGene Block figure out what the minimum and maximum possiblenumber of days this data could represent.</p><p>In particular, each day, the initial alarm can be set to adifferent time, but the snooze period is fixed at a time periodof <span class=\"tex2jax_process\">$k$</span>. For example, ifthere was one day of alarm data, one where the initial alarmwas <span class=\"tex2jax_process\">$t = 1$</span>, and Gene hitthe snooze <span class=\"tex2jax_process\">$4$</span> times,where the snooze time was <span class=\"tex2jax_process\">$k =2$</span>, then the times where the alarm went off would be<span class=\"tex2jax_process\">$t = 1, 3, 5, 7, 9$</span>.</p><p>Your goal is to take a set of times such as <span class=\"tex2jax_process\">$1, 3, 5, 7, 9$</span> and output the minimumand maximum number of days these times could be partitionedinto. In this case, the minimum number of days is <span class=\"tex2jax_process\">$1$</span>, where the snooze period<span class=\"tex2jax_process\">$k$</span> is <span class=\"tex2jax_process\">$2$</span>, and the maximum number of days is<span class=\"tex2jax_process\">$5$</span>, where each day, Genedoes not hit the snooze button at all, and the alarm is setinitially to the times <span class=\"tex2jax_process\">$t = 1, 3,5, 7, 9$</span>. In this case, the snooze period <span class=\"tex2jax_process\">$k$</span> is irrelevant and could be anynumber.</p><h2>Input</h2><p>The first line contains <span class=\"tex2jax_process\">$n\\leq 10^5$</span>, the number of times that Gene Block hasrecorded. The second line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$t_ i$</span>, <span class=\"tex2jax_process\">$0 \\leq t_ i &lt; 1\\, 440$</span> (1440 isthe number of minutes in a day), the times that Gene hasrecorded, given in any order and possibly containing duplicatetimes.</p><h2>Output</h2><p>The output should contain two integers, the minimum andmaximum number of days the data could represent.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains <span class=\"tex2jax_process\">$n\\leq 10^5$</span>, the number of times that Gene Block hasrecorded. The second line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$t_ i$</span>, <span class=\"tex2jax_process\">$0 \\leq t_ i &lt; 1\\, 440$</span> (1440 isthe number of minutes in a day), the times that Gene hasrecorded, given in any order and possibly containing duplicatetimes.</p>",
+    "text": "The first line contains $n <= 10^5$, the number of times that Gene Block has recorded. The second line contains n space-separated integers t_ i, 0 <= t_ i < 1\\, 440 (1440 is the number of minutes in a day), the times that Gene has recorded, given in any order and possibly containing duplicate times."
+  },
+  "OutputSection": {
+    "html": "<p>The output should contain two integers, the minimum andmaximum number of days the data could represent.</p>",
+    "text": "The output should contain two integers, the minimum and maximum number of days the data could represent."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 2 3 4 5",
+      "output": "1 5"
+    },
+    {
+      "input": "3\n1439 0 1",
+      "output": "2 3"
+    },
+    {
+      "input": "5\n1 3 5 7 9",
+      "output": "1 5"
+    },
+    {
+      "input": "8\n1 4 7 10 13 9 5 1",
+      "output": "4 8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lucas Xia"
+    ],
+    "source": "CodeSprintLA 2020 (UCLA ACM-ICPC)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "143",
+    "fullSolves": "17",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

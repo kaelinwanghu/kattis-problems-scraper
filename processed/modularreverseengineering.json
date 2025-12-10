@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/modularreverseengineering",
+  "ProblemTitle": "Modular Reverse Engineering",
+  "ProblemSlug": "modularreverseengineering",
+  "ProblemDescription": "Sometimes, competitive programming questions whose outputs are rational numbers \\frac{p}{q} ask you to output the quantity pq^{-1} \\bmod m instead, for some prime modulus m. However, this quantity is difficult to debug when your program is giving you the wrong answer because calculating q^{-1} is difficult to do by hand and the magnitude of the quantity can be very large for small rationals. For example, $1 * 2^{-1} \\bmod 97 = 49$. To debug your solution quickly, you want to create a program that given $pq^{-1} \\bmod m recovers the values of p and q$. The possible values for p and q are not unique, but to help you narrow it down, you know that \\frac{p}{q} (interpreted as an ordinary rational number) is in the range [x, x + 1) for some integer x. Given the three values v, x, and m, find the minimum possible p and corresponding q such that (0 <= p, q < m) pq^{-1} \\equiv v \\bmod m and $x <= \\frac{p}{q} < x + 1$. Input The input is a single line with three space-separated integers v, x, and m, where 3 <= m <= 10^6, 1 <= v < m, 0 <= x < m, and m is prime. Output Print the minimal integer p and the corresponding q such that 0 <= p,q < m, pq^{-1} \\equiv v \\bmod m, and $x <= \\frac{p}{q} < x + 1. If there are multiple such p and q$, print the pair with the minimum value of p. If no such p and q exist, then print a single -1 instead.",
+  "ProblemDescriptionHtml": "<p>Sometimes, competitive programming questions whose outputsare rational numbers <span class=\"tex2jax_process\">$\\frac{p}{q}$</span> ask you to output thequantity <span class=\"tex2jax_process\">$pq^{-1} \\bmod m$</span>instead, for some prime modulus <span class=\"tex2jax_process\">$m$</span>. However, this quantity isdifficult to debug when your program is giving you the wronganswer because calculating <span class=\"tex2jax_process\">$q^{-1}$</span> is difficult to do by handand the magnitude of the quantity can be very large for smallrationals. For example, <span class=\"tex2jax_process\">$1 \\cdot2^{-1} \\bmod 97 = 49$</span>.</p><p>To debug your solution quickly, you want to create a programthat given <span class=\"tex2jax_process\">$pq^{-1} \\bmodm$</span> recovers the values of <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span>. The possible values for<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> are not unique, but to help younarrow it down, you know that <span class=\"tex2jax_process\">$\\frac{p}{q}$</span> (interpreted as anordinary rational number) is in the range <span class=\"tex2jax_process\">$[x, x + 1)$</span> for some integer<span class=\"tex2jax_process\">$x$</span>.</p><p>Given the three values <span class=\"tex2jax_process\">$v$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$m$</span>, find the minimum possible<span class=\"tex2jax_process\">$p$</span> and corresponding<span class=\"tex2jax_process\">$q$</span> such that(<span class=\"tex2jax_process\">$0 \\leq p, q &lt; m$</span>)<span class=\"tex2jax_process\">$pq^{-1} \\equiv v \\bmod m$</span>and <span class=\"tex2jax_process\">$x \\leq \\frac{p}{q} &lt; x +1$</span>.</p><h2>Input</h2><p>The input is a single line with three space-separatedintegers <span class=\"tex2jax_process\">$v$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$3 \\leq m \\leq 10^6$</span>, <span class=\"tex2jax_process\">$1 \\leq v &lt; m$</span>, <span class=\"tex2jax_process\">$0 \\leq x &lt; m$</span>, and <span class=\"tex2jax_process\">$m$</span> is prime.</p><h2>Output</h2><p>Print the minimal integer <span class=\"tex2jax_process\">$p$</span> and the corresponding <span class=\"tex2jax_process\">$q$</span> such that <span class=\"tex2jax_process\">$0 \\leq p,q &lt; m$</span>, <span class=\"tex2jax_process\">$pq^{-1} \\equiv v \\bmod m$</span>, and<span class=\"tex2jax_process\">$x \\leq \\frac{p}{q} &lt; x +1$</span>. If there are multiple such <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span>, print the pair with the minimumvalue of <span class=\"tex2jax_process\">$p$</span>. If no such<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> exist, then print a single<span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+  "InputSection": {
+    "html": "<p>The input is a single line with three space-separatedintegers <span class=\"tex2jax_process\">$v$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$3 \\leq m \\leq 10^6$</span>, <span class=\"tex2jax_process\">$1 \\leq v &lt; m$</span>, <span class=\"tex2jax_process\">$0 \\leq x &lt; m$</span>, and <span class=\"tex2jax_process\">$m$</span> is prime.</p>",
+    "text": "The input is a single line with three space-separated integers v, x, and m, where 3 <= m <= 10^6, 1 <= v < m, 0 <= x < m, and m is prime."
+  },
+  "OutputSection": {
+    "html": "<p>Print the minimal integer <span class=\"tex2jax_process\">$p$</span> and the corresponding <span class=\"tex2jax_process\">$q$</span> such that <span class=\"tex2jax_process\">$0 \\leq p,q &lt; m$</span>, <span class=\"tex2jax_process\">$pq^{-1} \\equiv v \\bmod m$</span>, and<span class=\"tex2jax_process\">$x \\leq \\frac{p}{q} &lt; x +1$</span>. If there are multiple such <span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span>, print the pair with the minimumvalue of <span class=\"tex2jax_process\">$p$</span>. If no such<span class=\"tex2jax_process\">$p$</span> and <span class=\"tex2jax_process\">$q$</span> exist, then print a single<span class=\"tex2jax_process\">$-1$</span> instead.</p>",
+    "text": "Print the minimal integer p and the corresponding q such that 0 <= p,q < m, pq^{-1} \\equiv v \\bmod m, and $x <= \\frac{p}{q} < x + 1. If there are multiple such p and q$, print the pair with the minimum value of p. If no such p and q exist, then print a single -1 instead."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1 17",
+      "output": "10 9"
+    },
+    {
+      "input": "3 2 17",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Aditya Arjun"
+    ],
+    "source": "Spring 2020 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "89",
+    "fullSolves": "54",
+    "ratio": "92%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

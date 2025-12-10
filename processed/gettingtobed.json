@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/gettingtobed",
+  "ProblemTitle": "Getting to Bed",
+  "ProblemSlug": "gettingtobed",
+  "ProblemDescription": "Photo by CreativaStudio on Unsplash Paul has just moved in, and there are boxes everywhere, however, it’s midnight and he wants to get to bed. He gave the moving company the dimensions of the room, and they provided a list with the coordinate positions of the heavy boxes. These boxes can’t be moved easily, and they fit perfectly in the room’s coordinate squares such that it’s impossible to move diagonally through boxes whose corners touch. Thus, you can move only horizontally or vertically. Given this information, is it possible to get to your bed without having to move the “heavy boxes?” The room is given via a coordinate system, as seen below: The red boxes are the boxes that are too heavy to move, while the green box represents where the bed is located. The door will always be at the starting position (0,0). Here’s an example where the moving company left a path to the bed: The green arrows represents one of the paths Paul can take. Input The input begins with a single line containing three integers, n (1 \\le n \\le 100) which represents the length of the room in terms of boxes, m (1 \\le m \\le 100) which represents the width of the room in terms of boxes, and k ($0 \\le k \\le m * n$) which represents how many unmovable boxes there are. After that, there are k number of lines which represent the coordinates of the heavy boxes, each containing a pair of integers x and y (0 \\le x < n, 0 \\le y < m) denoting the coordinates of a heavy box. Lastly, there is one last line containing another integer pair (f, g) (0 \\le f < n and 0 \\le g < m) showing the coordinates where the bed is located. Paul will always start at the position (0, 0), and there will be no heavy boxes located at that spot. Output Output SLEEPING if Paul can reach his bed, otherwise output IMPOSSIBLE.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/gettingtobed/file/statement/en/img-0001.jpg\" alt=\"/problems/gettingtobed/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://images.unsplash.com/photo-1582582621959-48d27397dc69?ixlib=rb-1.2.1ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8auto=formatfit=cropw=1769q=80\">Photo by CreativaStudio on Unsplash</a></div></div><p>Paul has just moved in, and there are boxes everywhere,however, it’s midnight and he wants to get to bed. He gave themoving company the dimensions of the room, and they provided alist with the coordinate positions of the heavy boxes. Theseboxes can’t be moved easily, and they fit perfectly in theroom’s coordinate squares such that it’s impossible to movediagonally through boxes whose corners touch. Thus, you canmove only horizontally or vertically.</p><p>Given this information, is it possible to get to your bedwithout having to move the “heavy boxes?”</p><p>The room is given via a coordinate system, as seenbelow:</p><center><img src=\"/problems/gettingtobed/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=.8\\textwidth ]{FirstExample.jpg}\" style=\"width:80.00%\"></center><p>The red boxes are the boxes that are too heavy to move,while the green box represents where the bed is located. Thedoor will always be at the starting position <span class=\"tex2jax_process\">$(0,0)$</span>.</p><p>Here’s an example where the moving company left a path tothe bed:</p><center><img src=\"/problems/gettingtobed/file/statement/en/img-0003.jpg\" alt=\"\\includegraphics[width=.8\\textwidth ]{SecondExample.jpg}\" style=\"width:80.00%\"></center><p>The green arrows represents one of the paths Paul cantake.</p><h2>Input</h2><p>The input begins with a single line containing threeintegers, <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) whichrepresents the length of the room in terms of boxes,<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\le m \\le 100$</span>) which representsthe width of the room in terms of boxes, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\le k \\le m \\cdot n$</span>) which represents how manyunmovable boxes there are. After that, there are <span class=\"tex2jax_process\">$k$</span> number of lines which representthe coordinates of the heavy boxes, each containing a pair ofintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\le x &lt; n$</span>, <span class=\"tex2jax_process\">$0 \\le y &lt; m$</span>) denoting thecoordinates of a heavy box. Lastly, there is one last linecontaining another integer pair <span class=\"tex2jax_process\">$(f, g)$</span> (<span class=\"tex2jax_process\">$0 \\le f &lt; n$</span> and <span class=\"tex2jax_process\">$0 \\le g &lt; m$</span>) showing thecoordinates where the bed is located. Paul will always start atthe position <span class=\"tex2jax_process\">$(0, 0)$</span>, andthere will be no heavy boxes located at that spot.</p><h2>Output</h2><p>Output <tt class=\"ttfamily\">SLEEPING</tt> if Paul can reachhis bed, otherwise output <tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with a single line containing threeintegers, <span class=\"tex2jax_process\">$n$</span>(<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) whichrepresents the length of the room in terms of boxes,<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\le m \\le 100$</span>) which representsthe width of the room in terms of boxes, and <span class=\"tex2jax_process\">$k$</span> (<span class=\"tex2jax_process\">$0\\le k \\le m \\cdot n$</span>) which represents how manyunmovable boxes there are. After that, there are <span class=\"tex2jax_process\">$k$</span> number of lines which representthe coordinates of the heavy boxes, each containing a pair ofintegers <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$0 \\le x &lt; n$</span>, <span class=\"tex2jax_process\">$0 \\le y &lt; m$</span>) denoting thecoordinates of a heavy box. Lastly, there is one last linecontaining another integer pair <span class=\"tex2jax_process\">$(f, g)$</span> (<span class=\"tex2jax_process\">$0 \\le f &lt; n$</span> and <span class=\"tex2jax_process\">$0 \\le g &lt; m$</span>) showing thecoordinates where the bed is located. Paul will always start atthe position <span class=\"tex2jax_process\">$(0, 0)$</span>, andthere will be no heavy boxes located at that spot.</p>",
+    "text": "The input begins with a single line containing three integers, n (1 \\le n \\le 100) which represents the length of the room in terms of boxes, m (1 \\le m \\le 100) which represents the width of the room in terms of boxes, and k ($0 \\le k \\le m * n$) which represents how many unmovable boxes there are. After that, there are k number of lines which represent the coordinates of the heavy boxes, each containing a pair of integers x and y (0 \\le x < n, 0 \\le y < m) denoting the coordinates of a heavy box. Lastly, there is one last line containing another integer pair (f, g) (0 \\le f < n and 0 \\le g < m) showing the coordinates where the bed is located. Paul will always start at the position (0, 0), and there will be no heavy boxes located at that spot."
+  },
+  "OutputSection": {
+    "html": "<p>Output <tt class=\"ttfamily\">SLEEPING</tt> if Paul can reachhis bed, otherwise output <tt class=\"ttfamily\">IMPOSSIBLE</tt>.</p>",
+    "text": "Output SLEEPING if Paul can reach his bed, otherwise output IMPOSSIBLE."
+  },
+  "SampleIO": [
+    {
+      "input": "7 4 5\n5 0\n6 0\n5 1\n5 2\n6 2\n6 1",
+      "output": "IMPOSSIBLE"
+    },
+    {
+      "input": "6 4 4\n1 0\n2 1\n3 2\n4 2\n2 0",
+      "output": "SLEEPING"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Keshav Bhadauria"
+    ],
+    "source": "2021 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "182",
+    "fullSolves": "32",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

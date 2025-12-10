@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/forcingflow",
+  "ProblemTitle": "Forcing Flow",
+  "ProblemSlug": "forcingflow",
+  "ProblemDescription": "Photo of pipes by Pam Broviak, CC BY-SA 2.0 You have constructed a zombie-proof survival compound deep in the mountains, consisting of a collection of buildings. The only task remaining is to connect all the buildings with water pipes. Each pipe connects two buildings, and water will be able to flow through the pipe in either direction. You need to build enough pipes so there is a path between any two buildings (possibly via other buildings). Due to local geography, you are only able to build pipes between certain buildings, and each pipe may cost a different amount of money to construct. Also, your pipe construction budget is limited: you don’t have time to go earn more money, so you can only build a network of pipes whose total cost is within your budget. Once enough pipes are built, the entire system needs to be pressurized in order to force water through the pipes, using a pressure high enough to ensure that water flows through the whole network. Each pipe has a certain minimum required pressure to force water through it (due to things like the angle and radius of the pipe). The pressure required for the entire network is simply the maximum pressure required by any pipe in the network. The lower the required pressure, the better: lower pressure translates to a lower chance of failure, and lower ongoing maintenance costs. So your goal is to build a pipe network with the lowest possible required pressure, subject to your budget. Input The first line of input consists of three space-separated integers: $1 <= N <= 500, the number of buildings; 0 <= P <= N(N-1)/2$, the number of potential pipes; and $0 <= B <= 10^9$, your total pipe construction budget. Then follow P lines of input, one for each potential pipe. Each line contains four space-separated integers a, b, c, and p, indicating a potential pipe connecting buildings a and b, with a construction cost of c and a required pressure p. These values satisfy 0 <= a < b < N, 0 <= c <= 10^5, and 0 <= p <= 10^9. No two potential pipes connect the same two buildings. Output Output a single integer, the required pressure for a minimum-pressure pipe network that connects all the buildings and fits within your construction budget. If it is not possible to build any pipe network connecting all the buildings within your budget, output the string “Stock up on bottled water!”.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/forcingflow/file/statement/en/img-0001.jpg\" alt=\"/problems/forcingflow/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://www.flickr.com/photos/publicworksgroup/2269567444\">Photo of pipes by Pam Broviak</a>, CC BY-SA 2.0</div></div><p>You have constructed a zombie-proof survival compound deepin the mountains, consisting of a collection of buildings. Theonly task remaining is to connect all the buildings with waterpipes. Each pipe connects two buildings, and water will be ableto flow through the pipe in either direction. You need to buildenough pipes so there is a path between any two buildings(possibly via other buildings). Due to local geography, you areonly able to build pipes between certain buildings, and eachpipe may cost a different amount of money to construct. Also,your pipe construction budget is limited: you don’t have timeto go earn more money, so you can only build a network of pipeswhose total cost is within your budget.</p><p>Once enough pipes are built, the entire system needs to bepressurized in order to force water through the pipes, using apressure high enough to ensure that water flows through thewhole network. Each pipe has a certain minimum requiredpressure to force water through it (due to things like theangle and radius of the pipe). The pressure required for theentire network is simply the maximum pressure required by anypipe in the network.</p><p>The lower the required pressure, the better: lower pressuretranslates to a lower chance of failure, and lower ongoingmaintenance costs. So your goal is to build a pipe network withthe lowest possible required pressure, subject to yourbudget.</p><h2>Input</h2><p>The first line of input consists of three space-separatedintegers: <span class=\"tex2jax_process\">$1 \\leq N \\leq500$</span>, the number of buildings; <span class=\"tex2jax_process\">$0 \\leq P \\leq N(N-1)/2$</span>, the numberof potential pipes; and <span class=\"tex2jax_process\">$0 \\leq B\\leq 10^9$</span>, your total pipe construction budget.</p><p>Then follow <span class=\"tex2jax_process\">$P$</span> linesof input, one for each potential pipe. Each line contains fourspace-separated integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, and <span class=\"tex2jax_process\">$p$</span>, indicating a potential pipeconnecting buildings <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span>, with aconstruction cost of <span class=\"tex2jax_process\">$c$</span>and a required pressure <span class=\"tex2jax_process\">$p$</span>. These values satisfy <span class=\"tex2jax_process\">$0 \\leq a &lt; b &lt; N$</span>, <span class=\"tex2jax_process\">$0 \\leq c \\leq 10^5$</span>, and <span class=\"tex2jax_process\">$0 \\leq p \\leq 10^9$</span>. No two potentialpipes connect the same two buildings.</p><h2>Output</h2><p>Output a single integer, the required pressure for aminimum-pressure pipe network that connects all the buildingsand fits within your construction budget. If it is not possibleto build any pipe network connecting all the buildings withinyour budget, output the string “<tt class=\"ttfamily\">Stock upon bottled water!</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of three space-separatedintegers: <span class=\"tex2jax_process\">$1 \\leq N \\leq500$</span>, the number of buildings; <span class=\"tex2jax_process\">$0 \\leq P \\leq N(N-1)/2$</span>, the numberof potential pipes; and <span class=\"tex2jax_process\">$0 \\leq B\\leq 10^9$</span>, your total pipe construction budget.</p><p>Then follow <span class=\"tex2jax_process\">$P$</span> linesof input, one for each potential pipe. Each line contains fourspace-separated integers <span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$c$</span>, and <span class=\"tex2jax_process\">$p$</span>, indicating a potential pipeconnecting buildings <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$b$</span>, with aconstruction cost of <span class=\"tex2jax_process\">$c$</span>and a required pressure <span class=\"tex2jax_process\">$p$</span>. These values satisfy <span class=\"tex2jax_process\">$0 \\leq a &lt; b &lt; N$</span>, <span class=\"tex2jax_process\">$0 \\leq c \\leq 10^5$</span>, and <span class=\"tex2jax_process\">$0 \\leq p \\leq 10^9$</span>. No two potentialpipes connect the same two buildings.</p>",
+    "text": "The first line of input consists of three space-separated integers: $1 <= N <= 500, the number of buildings; 0 <= P <= N(N-1)/2$, the number of potential pipes; and $0 <= B <= 10^9, your total pipe construction budget. Then follow P$ lines of input, one for each potential pipe. Each line contains four space-separated integers a, b, c, and p, indicating a potential pipe connecting buildings a and b, with a construction cost of c and a required pressure p. These values satisfy 0 <= a < b < N, 0 <= c <= 10^5, and 0 <= p <= 10^9. No two potential pipes connect the same two buildings."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the required pressure for aminimum-pressure pipe network that connects all the buildingsand fits within your construction budget. If it is not possibleto build any pipe network connecting all the buildings withinyour budget, output the string “<tt class=\"ttfamily\">Stock upon bottled water!</tt>”.</p>",
+    "text": "Output a single integer, the required pressure for a minimum-pressure pipe network that connects all the buildings and fits within your construction budget. If it is not possible to build any pipe network connecting all the buildings within your budget, output the string “Stock up on bottled water!”."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4 10\n0 1 4 8\n0 2 1 10\n1 2 3 3\n2 3 2 7",
+      "output": "8"
+    },
+    {
+      "input": "4 4 8\n0 1 4 8\n0 2 1 10\n1 2 3 3\n2 3 2 7",
+      "output": "10"
+    },
+    {
+      "input": "4 4 5\n0 1 4 8\n0 2 1 10\n1 2 3 3\n2 3 2 7",
+      "output": "Stock up on bottled water!"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "Consortium for Computing Sciences in Colleges Mid-South Programming Contest 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "3043",
+    "fullSolves": "3",
+    "ratio": "43%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

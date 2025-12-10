@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/ackmecompanypicnic",
+  "ProblemTitle": "ACKME Company Picnic",
+  "ProblemSlug": "ackmecompanypicnic",
+  "ProblemDescription": "At ACKME Corporation, the annual company picnic has one very important rule: nobody should have to spend their day off with their boss. As the data science intern, your job is to help draw up the invitation list for the best possible company picnic. Luckily, ACKME has through careful evaluation assigned each employee a “fun rating”, and your task is simply to figure out the maximum total fun (summing over all invitees) for a company picnic. The n employees at ACKME are numbered $0, 1, \\ldots , (n-1), and every employee except \\textrm{Employee}~ 0$ (the CEO) has exactly one boss. You can invite anyone, or their boss, to the picnic, but not both. In the following diagrams, there is a visualization of the second and third sample inputs. The top number in each node is the employee number, and the bottom number is that employee’s fun rating. In each case, the rounded nodes denote the employees invited to the picnic. (These are possible optimal invitee lists; in general, there may be more than one optimal invitee list for any test case.) Sample Input 2 (total fun: 13\\, 831) Sample Input 3 (total fun: 83\\, 602) Input The first line of input contains a positive integer, n <= 200\\, 000, specifying the number of employees. This is followed by n lines, each of which gives the information for one of the employees, in order of increasing employee number (so the first of these n lines is for \\textrm{Employee}~ 0). Each such line contains two space-separated numbers, the first of which is the employee’s fun rating, a non-negative integer no larger than 1\\, 000\\, 000, and the second of which is the employee number of the employee’s boss, an integer in the range $0 \\ldots (n-1).$ Note that the “boss” listed for \\textrm{Employee}~ 0 (who doesn’t actually have a boss) is \\textrm{always}~ 0, but this does not affect whether \\textrm{Employee}~ 0 can be invited to the picnic. It is guaranteed that the given employee-boss relationships yield a single hierarchy containing all n employees, with \\textrm{Employee}~ 0 at the top (ignoring the self-loop at \\textrm{Employee}~ 0). Output Output a single non-negative integer, the maximum possible sum of invitee fun ratings.",
+  "ProblemDescriptionHtml": "<p>At ACKME Corporation, the annual company picnic has one veryimportant rule: nobody should have to spend their day off withtheir boss. As the data science intern, your job is to helpdraw up the invitation list for the best possible companypicnic. Luckily, ACKME has through careful evaluation assignedeach employee a “fun rating”, and your task is simply to figureout the maximum total fun (summing over all invitees) for acompany picnic.</p><p>The <span class=\"tex2jax_process\">$n$</span> employees atACKME are numbered <span class=\"tex2jax_process\">$0, 1, \\ldots, (n-1),$</span> and every employee except <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span> (the CEO) hasexactly one boss. You can invite anyone, or their boss, to thepicnic, but not both.</p><p>In the following diagrams, there is a visualization of thesecond and third sample inputs. The top number in each node isthe employee number, and the bottom number is that employee’sfun rating. In each case, the rounded nodes denote theemployees invited to the picnic. (These are possible optimalinvitee lists; in general, there may be more than one optimalinvitee list for any test case.)</p><center><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:center\"><p><img src=\"/problems/ackmecompanypicnic/file/statement/en/img-0001.jpg\" alt=\"\\includegraphics[width=0.4\\textwidth ]{sample2-tree-10-10000-6.jpg}\" style=\"width:40.00%\"></p></td><td style=\"text-align:center\"><p><img src=\"/problems/ackmecompanypicnic/file/statement/en/img-0002.jpg\" alt=\"\\includegraphics[width=0.5\\textwidth ]{sample3-tree-15-100000-123.jpg}\" style=\"width:50.00%\"></p></td></tr><tr><td style=\"text-align:center\"><p>Sample Input&nbsp;2 (total fun: <span class=\"tex2jax_process\">$13\\, 831$</span>)</p></td><td style=\"text-align:center\"><p>Sample Input&nbsp;3 (total fun: <span class=\"tex2jax_process\">$83\\, 602$</span>)</p></td></tr></tbody></table></center><h2>Input</h2><p>The first line of input contains a positive integer,<span class=\"tex2jax_process\">$n \\leq 200\\, 000,$</span>specifying the number of employees. This is followed by<span class=\"tex2jax_process\">$n$</span> lines, each of whichgives the information for one of the employees, in order ofincreasing employee number (so the first of these <span class=\"tex2jax_process\">$n$</span> lines is for <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0).$</span> Each suchline contains two space-separated numbers, the first of whichis the employee’s fun rating, a non-negative integer no largerthan <span class=\"tex2jax_process\">$1\\, 000\\, 000,$</span> andthe second of which is the employee number of the employee’sboss, an integer in the range <span class=\"tex2jax_process\">$0\\ldots (n-1).$</span> Note that the “boss” listed for<span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span>(who doesn’t actually have a boss) is <span class=\"tex2jax_process\">$\\textrm{always}~ 0,$</span> but this doesnot affect whether <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span> can be invitedto the picnic.</p><p>It is guaranteed that the given employee-boss relationshipsyield a single hierarchy containing all <span class=\"tex2jax_process\">$n$</span> employees, with <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span> at the top(ignoring the self-loop at <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0).$</span></p><h2>Output</h2><p>Output a single non-negative integer, the maximum possiblesum of invitee fun ratings.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a positive integer,<span class=\"tex2jax_process\">$n \\leq 200\\, 000,$</span>specifying the number of employees. This is followed by<span class=\"tex2jax_process\">$n$</span> lines, each of whichgives the information for one of the employees, in order ofincreasing employee number (so the first of these <span class=\"tex2jax_process\">$n$</span> lines is for <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0).$</span> Each suchline contains two space-separated numbers, the first of whichis the employee’s fun rating, a non-negative integer no largerthan <span class=\"tex2jax_process\">$1\\, 000\\, 000,$</span> andthe second of which is the employee number of the employee’sboss, an integer in the range <span class=\"tex2jax_process\">$0\\ldots (n-1).$</span> Note that the “boss” listed for<span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span>(who doesn’t actually have a boss) is <span class=\"tex2jax_process\">$\\textrm{always}~ 0,$</span> but this doesnot affect whether <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span> can be invitedto the picnic.</p><p>It is guaranteed that the given employee-boss relationshipsyield a single hierarchy containing all <span class=\"tex2jax_process\">$n$</span> employees, with <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0$</span> at the top(ignoring the self-loop at <span class=\"tex2jax_process\">$\\textrm{Employee}~ 0).$</span></p>",
+    "text": "The first line of input contains a positive integer, n <= 200\\, 000, specifying the number of employees. This is followed by n lines, each of which gives the information for one of the employees, in order of increasing employee number (so the first of these n lines is for \\textrm{Employee}~ 0). Each such line contains two space-separated numbers, the first of which is the employee’s fun rating, a non-negative integer no larger than 1\\, 000\\, 000, and the second of which is the employee number of the employee’s boss, an integer in the range $0 \\ldots (n-1).$ Note that the “boss” listed for \\textrm{Employee}~ 0 (who doesn’t actually have a boss) is \\textrm{always}~ 0, but this does not affect whether \\textrm{Employee}~ 0 can be invited to the picnic. It is guaranteed that the given employee-boss relationships yield a single hierarchy containing all n employees, with \\textrm{Employee}~ 0 at the top (ignoring the self-loop at \\textrm{Employee}~ 0)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single non-negative integer, the maximum possiblesum of invitee fun ratings.</p>",
+    "text": "Output a single non-negative integer, the maximum possible sum of invitee fun ratings."
+  },
+  "SampleIO": [
+    {
+      "input": "8\n16 0\n166 7\n15 7\n359 2\n77 7\n187 3\n211 7\n83 0",
+      "output": "829"
+    },
+    {
+      "input": "10\n1116 0\n4848 7\n359 0\n4118 9\n516 0\n4298 1\n2941 4\n996 0\n808 9\n1120 2",
+      "output": "13831"
+    },
+    {
+      "input": "15\n3815 0\n1309 13\n2778 0\n6772 4\n1469 1\n3574 1\n4899 0\n4668 12\n2585 6\n17219 6\n761 4\n1050 14\n2391 13\n12889 0\n34941 8",
+      "output": "83602"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "6 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "David Bremner"
+    ],
+    "source": "2023 Atlantic Canadian Programming Competition",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.05",
+    "shortest": "391",
+    "fullSolves": "56",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

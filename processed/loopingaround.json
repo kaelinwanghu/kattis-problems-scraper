@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/loopingaround",
+  "ProblemTitle": "Looping Around",
+  "ProblemSlug": "loopingaround",
+  "ProblemDescription": "Chubby Trung and skinny Hanh are best friend. They are smart and lovely kids, and they are both very good at math and programming. One day, chubby Trung set a puzzle to challenge skinny Hanh. Trung gives a list of n distinct points on a Cartesian coordinate plane to Hanh and asks Hanh to draw a single loop connecting all these points with some conditions: The loop consists of exactly n segments that are parallel to the axes. Each segment’s two ends must be 2 of the given points. Other than these 2 points, the segment must not go through any other points from the list. Two consecutive segments in the loop must be perpendicular (i.e. they must form a 90 degree angle), and they must have exactly one intersection (which is at their common end). The loop must go through all n points. The first and last point of the loop must be the same. The loop must not self-intersect. In the following examples, the first figure shows a valid loop. The second figure shows an invalid loop because there are segments’ ends at (2,2) which is not in the list. The third one is also invalid because it does not go through all n points. And the last figure is also invalid because there exists 2 consecutive segments that are not perpendicular. Your task is to help skinny Hanh determine whether it is possible to create such loop. Input The input starts with an positive integer t – the number of test cases. Then t test cases follow, each has the following format: The first line consists of an integer n – the number of points in the list ($1 <= n <= 2 * 10^5). The sum of n$ in all test cases does not exceed 10^6. The i-th line of the next n lines contains 2 integers x_ i, y_ i describing the i-th point ($0 <= \\lvert x_ i \\rvert ,\\lvert y_ i \\rvert <= 10^9$). It is guaranteed that no two points have the same coordinates. Output For each test case, if it is possible to draw the loop, print ‘YES’; otherwise, print ‘NO’.",
+  "ProblemDescriptionHtml": "<p>Chubby Trung and skinny Hanh are best friend. They are smartand lovely kids, and they are both very good at math andprogramming. One day, chubby Trung set a puzzle to challengeskinny Hanh. Trung gives a list of <span class=\"tex2jax_process\">$n$</span> distinct points on a Cartesiancoordinate plane to Hanh and asks Hanh to draw a single loopconnecting all these points with some conditions:</p><ul class=\"itemize\"><li><p>The loop consists of exactly <span class=\"tex2jax_process\">$n$</span> segments that are parallel tothe axes.</p></li><li><p>Each segment’s two ends must be <span class=\"tex2jax_process\">$2$</span> of the given points. Otherthan these <span class=\"tex2jax_process\">$2$</span> points,the segment must not go through any other points from thelist.</p></li><li><p>Two consecutive segments in the loop must beperpendicular (i.e. they must form a <span class=\"tex2jax_process\">$90$</span> degree angle), and they musthave exactly one intersection (which is at their commonend).</p></li><li><p>The loop must go through all <span class=\"tex2jax_process\">$n$</span> points. The first and lastpoint of the loop must be the same.</p></li><li><p>The loop must not self-intersect.</p></li></ul><p>In the following examples, the first figure shows a validloop. The second figure shows an invalid loop because there aresegments’ ends at <span class=\"tex2jax_process\">$(2,2)$</span>which is not in the list. The third one is also invalid becauseit does not go through all <span class=\"tex2jax_process\">$n$</span> points. And the last figure isalso invalid because there exists <span class=\"tex2jax_process\">$2$</span> consecutive segments that are notperpendicular.</p><center><center><img src=\"/problems/loopingaround/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=.8\\textwidth ]{images/all.png}\" style=\"width:80.00%\"></center></center><p>Your task is to help skinny Hanh determine whether it ispossible to create such loop.</p><h2>Input</h2><p>The input starts with an positive integer <span class=\"tex2jax_process\">$t$</span> – the number of test cases. Then<span class=\"tex2jax_process\">$t$</span> test cases follow,each has the following format:</p><ul class=\"itemize\"><li><p>The first line consists of an integer <span class=\"tex2jax_process\">$n$</span> – the number of points in thelist (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot10^5$</span>). The sum of <span class=\"tex2jax_process\">$n$</span> in all test cases does notexceed <span class=\"tex2jax_process\">$10^6$</span>.</p></li><li><p>The <span class=\"tex2jax_process\">$i$</span>-th line ofthe next <span class=\"tex2jax_process\">$n$</span> linescontains <span class=\"tex2jax_process\">$2$</span> integers<span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span> describing the <span class=\"tex2jax_process\">$i$</span>-th point (<span class=\"tex2jax_process\">$0 \\leq \\lvert x_ i \\rvert ,\\lvert y_ i\\rvert \\leq 10^9$</span>). It is guaranteed that no twopoints have the same coordinates.</p></li></ul><h2>Output</h2><p>For each test case, if it is possible to draw the loop,print ‘YES’; otherwise, print ‘NO’.</p>",
+  "InputSection": {
+    "html": "<p>The input starts with an positive integer <span class=\"tex2jax_process\">$t$</span> – the number of test cases. Then<span class=\"tex2jax_process\">$t$</span> test cases follow,each has the following format:</p><ul class=\"itemize\"><li><p>The first line consists of an integer <span class=\"tex2jax_process\">$n$</span> – the number of points in thelist (<span class=\"tex2jax_process\">$1 \\leq n \\leq 2 \\cdot10^5$</span>). The sum of <span class=\"tex2jax_process\">$n$</span> in all test cases does notexceed <span class=\"tex2jax_process\">$10^6$</span>.</p></li><li><p>The <span class=\"tex2jax_process\">$i$</span>-th line ofthe next <span class=\"tex2jax_process\">$n$</span> linescontains <span class=\"tex2jax_process\">$2$</span> integers<span class=\"tex2jax_process\">$x_ i$</span>, <span class=\"tex2jax_process\">$y_ i$</span> describing the <span class=\"tex2jax_process\">$i$</span>-th point (<span class=\"tex2jax_process\">$0 \\leq \\lvert x_ i \\rvert ,\\lvert y_ i\\rvert \\leq 10^9$</span>). It is guaranteed that no twopoints have the same coordinates.</p></li></ul>",
+    "text": "The input starts with an positive integer t – the number of test cases. Then t test cases follow, each has the following format: The first line consists of an integer n – the number of points in the list ($1 <= n <= 2 * 10^5). The sum of n$ in all test cases does not exceed 10^6. The i-th line of the next n lines contains 2 integers x_ i, y_ i describing the i-th point ($0 <= \\lvert x_ i \\rvert ,\\lvert y_ i \\rvert <= 10^9$). It is guaranteed that no two points have the same coordinates."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, if it is possible to draw the loop,print ‘YES’; otherwise, print ‘NO’.</p>",
+    "text": "For each test case, if it is possible to draw the loop, print ‘YES’; otherwise, print ‘NO’."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n6\n1 1\n1 3\n2 2\n2 3\n3 1\n3 2\n3\n1 1\n1 2\n2 1",
+      "output": "YES\nNO"
+    },
+    {
+      "input": "2\n5\n1 1\n1 3\n2 2\n3 1\n3 3\n5\n1 1\n1 3\n2 3\n3 1\n3 3",
+      "output": "NO\nNO"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "source": "The 2020 ICPC Vietnam National Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.47",
+    "shortest": "1858",
+    "fullSolves": "40",
+    "ratio": "58%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "69"
+    ]
+  }
+}

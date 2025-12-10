@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/methodicmultiplication",
+  "ProblemTitle": "Methodic Multiplication",
+  "ProblemSlug": "methodicmultiplication",
+  "ProblemDescription": "Giuseppe Peano, public domain After one computer crash too many, Alonso has had enough of all this shoddy software and poorly written code! He decides that in order for this situation to improve, the glass house that is modern programming needs to be torn down and rebuilt from scratch using only completely formal axiomatic reasoning. As one of the first steps, he decides to implement arithmetic with natural numbers using the Peano axioms. The Peano axioms (named after Italian mathematican Giuseppe Peano) are an axiomatic formalization of the arithmetic properties of the natural numbers. We have two symbols: the constant 0, and a unary successor function S. The natural numbers, starting at 0, are then 0, S(0), S(S(0)), S(S(S(0))), and so on. With these two symbols, the operations of addition and multiplication are defined inductively by the following axioms: for any natural numbers x and y, we have\\begin{align*} x + 0 & = x & x * 0 & = 0 \\\\ x + S(y) & = S(x + y) & x * S(y) & = x * y + x \\end{align*} The two axioms on the left define addition, and the two on the right define multiplication. For instance, given $x = S(S(0)) and y = S(0)$ we can repeatedly apply these axioms to derive\\begin{align*} x * y & = S(S(0)) * S(0) = S(S(0)) * 0 + S(S(0))\\\\ & = 0 + S(S(0)) = S(0 + S(0)) = S(S(0 + 0)) = S(S(0)) \\end{align*} Write a program which given two natural numbers x and y, defined in Peano arithmetic, computes the product $x * y$. Input The input consists of two lines. Each line contains a natural number defined in Peano arithmatic, using at most 1\\, 000 characters. Output Output the product of the two input numbers.",
+  "ProblemDescriptionHtml": "<div style=\"width:22.00%\" class=\"illustration\"><img src=\"/problems/methodicmultiplication/file/statement/en/img-0001.jpg\" alt=\"/problems/methodicmultiplication/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><a href=\"https://en.wikipedia.org/wiki/File:Giuseppe_Peano.jpg\">GiuseppePeano</a>, public domain</div></div>After one computer crash too many, Alonso has had enoughof all this shoddy software and poorly written code! He decidesthat in order for this situation to improve, the glass housethat is modern programming needs to be torn down and rebuiltfrom scratch using only completely formal axiomatic reasoning.As one of the first steps, he decides to implement arithmeticwith natural numbers using the Peano axioms.<p>The Peano axioms (named after Italian mathematican GiuseppePeano) are an axiomatic formalization of the arithmeticproperties of the natural numbers. We have two symbols: theconstant <span class=\"tex2jax_process\">$0$</span>, and a unarysuccessor function <span class=\"tex2jax_process\">$S$</span>.The natural numbers, starting at <span class=\"tex2jax_process\">$0$</span>, are then <span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$S(0)$</span>, <span class=\"tex2jax_process\">$S(S(0))$</span>, <span class=\"tex2jax_process\">$S(S(S(0)))$</span>, and so on. With thesetwo symbols, the operations of <em>addition</em> and<em>multiplication</em> are defined inductively by thefollowing axioms: for any natural numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span>, we have</p><span class=\"tex2jax_process\">\\begin{align*} x + 0 &amp; = x &amp; x \\cdot0 &amp; = 0 \\\\ x + S(y) &amp; = S(x + y) &amp; x \\cdot S(y)&amp; = x \\cdot y + x \\end{align*}</span><p>The two axioms on the left define addition, and the two onthe right define multiplication.</p><p>For instance, given <span class=\"tex2jax_process\">$x =S(S(0))$</span> and <span class=\"tex2jax_process\">$y =S(0)$</span> we can repeatedly apply these axioms toderive</p><span class=\"tex2jax_process\">\\begin{align*} x \\cdoty &amp; = S(S(0)) \\cdot S(0) = S(S(0)) \\cdot 0 + S(S(0))\\\\&amp; = 0 + S(S(0)) = S(0 + S(0)) = S(S(0 + 0)) = S(S(0))\\end{align*}</span><p>Write a program which given two natural numbers <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span>, defined in Peano arithmetic,computes the product <span class=\"tex2jax_process\">$x \\cdoty$</span>.</p><h2>Input</h2><p>The input consists of two lines. Each line contains anatural number defined in Peano arithmatic, using at most<span class=\"tex2jax_process\">$1\\, 000$</span> characters.</p><h2>Output</h2><p>Output the product of the two input numbers.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of two lines. Each line contains anatural number defined in Peano arithmatic, using at most<span class=\"tex2jax_process\">$1\\, 000$</span> characters.</p>",
+    "text": "The input consists of two lines. Each line contains a natural number defined in Peano arithmatic, using at most 1\\, 000 characters."
+  },
+  "OutputSection": {
+    "html": "<p>Output the product of the two input numbers.</p>",
+    "text": "Output the product of the two input numbers."
+  },
+  "SampleIO": [
+    {
+      "input": "S(S(0))\nS(S(S(0)))",
+      "output": "S(S(S(S(S(S(0))))))"
+    },
+    {
+      "input": "S(S(S(S(S(0)))))\n0",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.6",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2020",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "43",
+    "fullSolves": "1596",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

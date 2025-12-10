@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/dartboard",
+  "ProblemTitle": "Dartboard",
+  "ProblemSlug": "dartboard",
+  "ProblemDescription": "Jaap is playing darts at the local pub with a group of friends. His darts throwing skills are not that great, so he just tries to aim at the center of the dartboard. His mathematical skills are better though, and he wonders what is his expected score for one dart. After a while Jaap estimates that his darts hit the dartboard (or often miss it) with a probability distribution that depends only on the radius r from the center of the board, and has the Gaussian form1\\[ f(r) = \\frac{1}{2\\pi \\sigma ^2} e^{-\\frac{r^2}{2\\sigma ^2}}. \\] That is, the probability of hitting a small surface area $\\Delta x\\! * \\! \\Delta y at a distance r$ from the center is given by $f(r) \\Delta x\\! * \\! \\Delta y. Here \\sigma $ denotes the standard deviation, and Jaap found out that this depends strongly on how many beers he has had. For those not familiar with the game of darts, a dartboard is depicted below. The score for hitting each of the regions of the dartboard is as follows: the inner bull’s eye is worth 50 points; the bull annulus is 25 points; each pie has worth of the respective number 1 up to 20, but the inner triple ring has triple the worth of the pie, while the outer double ring has double the worth. Finally, if the dart lands outside the double ring, the score is zero. Note that the pies of all numbers have equal area. Figure 1: A standard dartboard (from Wikimedia, CC BY-SA 3.0 licensed by Tijmen Stam). Input The first line contains 6 floating point numbers of strictly increasing size: the radii of the bull’s eye, bull, inner and outer triple ring, and inner and outer double ring, all in centimeters. The second line contains the standard deviation \\sigma in centimeters as a floating point number. All floating point numbers are in the range [10^{-3}, 100]. Output Print the expected score of one dart for Jaap as a floating point number on a single line. The answer should be correct up to either a relative or absolute error of 10^{-4}.",
+  "ProblemDescriptionHtml": "<p>Jaap is playing darts at the local pub with a group offriends. His darts throwing skills are not that great, so hejust tries to aim at the center of the dartboard. Hismathematical skills are better though, and he wonders what ishis expected score for one dart.</p><p>After a while Jaap estimates that his darts hit thedartboard (or often miss it) with a probability distributionthat depends only on the radius <span class=\"tex2jax_process\">$r$</span> from the center of the board, andhas the Gaussian form<a href=\"#a0000000490\" class=\"footnote\"><sup class=\"footnotemark\">1</sup></a></p><span class=\"tex2jax_process\">\\[f(r) = \\frac{1}{2\\pi \\sigma ^2} e^{-\\frac{r^2}{2\\sigma ^2}}.\\]</span><p>That is, the probability of hitting a small surface area<span class=\"tex2jax_process\">$\\Delta x\\! \\cdot \\! \\Deltay$</span> at a distance <span class=\"tex2jax_process\">$r$</span> from the center is given by<span class=\"tex2jax_process\">$f(r) \\Delta x\\! \\cdot \\! \\Deltay$</span>. Here <span class=\"tex2jax_process\">$\\sigma $</span>denotes the standard deviation, and Jaap found out that thisdepends strongly on how many beers he has had.</p><p>For those not familiar with the game of darts, a dartboardis depicted below. The score for hitting each of the regions ofthe dartboard is as follows:</p><ul class=\"itemize\"><li><p>the inner <em>bull’s eye</em> is worth <span class=\"tex2jax_process\">$50$</span> points;</p></li><li><p>the <em>bull</em> annulus is <span class=\"tex2jax_process\">$25$</span> points;</p></li><li><p>each pie has worth of the respective number <span class=\"tex2jax_process\">$1$</span> up to <span class=\"tex2jax_process\">$20$</span>, but</p></li><li><p>the inner <em>triple ring</em> has triple the worth ofthe pie, while</p></li><li><p>the outer <em>double ring</em> has double the worth.</p></li></ul><p>Finally, if the dart lands outside the double ring, thescore is zero. Note that the pies of all numbers have equalarea.</p><div id=\"fig:dartboard\" class=\"figure\"><center><img src=\"/problems/dartboard/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=6cm]{dartboard}\" style=\"width:6cm\"><div class=\"caption\"><b>Figure 1</b>: A standard dartboard (from Wikimedia, CCBY-SA 3.0 licensed by Tijmen Stam).</div></center></div><h2>Input</h2><p>The first line contains 6 floating point numbers of strictlyincreasing size: the radii of the <em>bull’s&nbsp;eye</em>,<em>bull</em>, inner and outer <em>triple ring</em>, and innerand outer <em>double ring</em>, all in centimeters. The secondline contains the standard deviation <span class=\"tex2jax_process\">$\\sigma $</span> in centimeters as a floatingpoint number. All floating point numbers are in the range<span class=\"tex2jax_process\">$[10^{-3}, 100]$</span>.</p><h2>Output</h2><p>Print the expected score of one dart for Jaap as a floatingpoint number on a single line. The answer should be correct upto either a relative or absolute error of <span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains 6 floating point numbers of strictlyincreasing size: the radii of the <em>bull’s&nbsp;eye</em>,<em>bull</em>, inner and outer <em>triple ring</em>, and innerand outer <em>double ring</em>, all in centimeters. The secondline contains the standard deviation <span class=\"tex2jax_process\">$\\sigma $</span> in centimeters as a floatingpoint number. All floating point numbers are in the range<span class=\"tex2jax_process\">$[10^{-3}, 100]$</span>.</p>",
+    "text": "The first line contains 6 floating point numbers of strictly increasing size: the radii of the bull’s eye, bull, inner and outer triple ring, and inner and outer double ring, all in centimeters. The second line contains the standard deviation \\sigma in centimeters as a floating point number. All floating point numbers are in the range [10^{-3}, 100]."
+  },
+  "OutputSection": {
+    "html": "<p>Print the expected score of one dart for Jaap as a floatingpoint number on a single line. The answer should be correct upto either a relative or absolute error of <span class=\"tex2jax_process\">$10^{-4}$</span>.</p>",
+    "text": "Print the expected score of one dart for Jaap as a floating point number on a single line. The answer should be correct up to either a relative or absolute error of 10^{-4}."
+  },
+  "SampleIO": [
+    {
+      "input": "1.27 3.1 10.9 11.7 16.2 17.0\n17.0",
+      "output": "5.266210658"
+    },
+    {
+      "input": "1.27 3.1 10.9 11.7 16.2 17.0\n0.5",
+      "output": "49.00690019"
+    },
+    {
+      "input": "0.1 0.2 0.3 0.4 99.9 100\n20",
+      "output": "10.50283655"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jaap Eldering",
+      "Christian Ledig"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "57",
+    "fullSolves": "182",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/winterfestival",
+  "ProblemTitle": "Winter Festival",
+  "ProblemSlug": "winterfestival",
+  "ProblemDescription": "Peter’s favorite season is winter. Caught up in the festivities, Peter would like to decorate his city. The city has many areas for things like ice skating, skiing, and snowball fights. There are roads connecting some pairs of areas. Peter would like to put a special decoration along each of these roads. There are three types of decorations of costs 0, 1, and 2, respectively. Peter would like his decoration to meet some properties: For any pair of distinct roads adjacent to an area, let a and b be the costs of decorations along those roads. It must hold that (a+b) \\bmod 3 != 1. The sum of costs along any cycle must be an odd number. A cycle is a sequence of areas connected by roads that form a loop. Each area may appear exactly once in the loop. Peter would like to know: What is the cheapest amount he can pay to decorate his city the way he wants? Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line with two integers n and m ($1 \\le n,m \\le 10^5), where n$ is the number of areas and m is the number of roads. The areas are numbered 1..n. Each of the next m lines will each contain two integers a and b ($1 \\le a < b \\le n$), indicating that there is a road directly connecting areas a and b. No two roads will connect the same two areas. It may or may not be possible to get from every area to every other area along the roads. Output Output a single integer, which is the minimum cost of decorating the city, or -1 if it isn’t possible to decorate the city according to Peter’s properties.",
+  "ProblemDescriptionHtml": "<p>Peter’s favorite season is winter. Caught up in thefestivities, Peter would like to decorate his city.</p><p>The city has many areas for things like ice skating, skiing,and snowball fights. There are roads connecting some pairs ofareas. Peter would like to put a special decoration along eachof these roads. There are three types of decorations of costs<span class=\"tex2jax_process\">$0$</span>, <span class=\"tex2jax_process\">$1$</span>, and <span class=\"tex2jax_process\">$2$</span>, respectively.</p><p>Peter would like his decoration to meet some properties:</p><ul class=\"itemize\"><li><p>For any pair of distinct roads adjacent to an area, let<span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> be the costs of decorationsalong those roads. It must hold that <span class=\"tex2jax_process\">$(a+b) \\bmod 3 \\neq 1$</span>.</p></li><li><p>The sum of costs along any cycle must be an oddnumber.</p></li></ul><p>A cycle is a sequence of areas connected by roads that forma loop. Each area may appear exactly once in the loop.</p><p>Peter would like to know: What is the cheapest amount he canpay to decorate his city the way he wants?</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line with two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n,m \\le 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of areas and<span class=\"tex2jax_process\">$m$</span> is the number ofroads. The areas are numbered <span class=\"tex2jax_process\">$1..n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines will each contain two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), indicating that there is a roaddirectly connecting areas <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>. No two roads will connect thesame two areas. It may or may not be possible to get from everyarea to every other area along the roads.</p><h2>Output</h2><p>Output a single integer, which is the minimum cost ofdecorating the city, or <span class=\"tex2jax_process\">$-1$</span> if it isn’t possible to decoratethe city according to Peter’s properties.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs.Each test case will begin with a line with two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1\\le n,m \\le 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of areas and<span class=\"tex2jax_process\">$m$</span> is the number ofroads. The areas are numbered <span class=\"tex2jax_process\">$1..n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines will each contain two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; b \\le n$</span>), indicating that there is a roaddirectly connecting areas <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span>. No two roads will connect thesame two areas. It may or may not be possible to get from everyarea to every other area along the roads.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. Each test case will begin with a line with two integers n and m ($1 \\le n,m \\le 10^5), where n$ is the number of areas and m is the number of roads. The areas are numbered 1..n. Each of the next m lines will each contain two integers a and b ($1 \\le a < b \\le n$), indicating that there is a road directly connecting areas a and b. No two roads will connect the same two areas. It may or may not be possible to get from every area to every other area along the roads."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, which is the minimum cost ofdecorating the city, or <span class=\"tex2jax_process\">$-1$</span> if it isn’t possible to decoratethe city according to Peter’s properties.</p>",
+    "text": "Output a single integer, which is the minimum cost of decorating the city, or -1 if it isn’t possible to decorate the city according to Peter’s properties."
+  },
+  "SampleIO": [
+    {
+      "input": "5 8\n1 4\n4 5\n1 5\n1 2\n1 3\n2 3\n3 5\n2 5",
+      "output": "-1"
+    },
+    {
+      "input": "6 5\n2 4\n3 5\n1 5\n3 6\n1 6",
+      "output": "5"
+    },
+    {
+      "input": "10 10\n5 8\n2 6\n3 9\n1 4\n9 10\n4 6\n5 9\n7 8\n7 10\n2 3",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.10",
+    "shortest": "2947",
+    "fullSolves": "12",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "21"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/whichoneislarger",
+  "ProblemTitle": "Which One is Larger",
+  "ProblemSlug": "whichoneislarger",
+  "ProblemDescription": "A question that often confuses a chat bot is: 9.9 or 9.11, which one is larger? Some chat bot would incorrectly state that 9.11 is larger than 9.9. Though we are not exactly sure what reasoning is behind that wrong answer, one hypothesis is that the chat bot might have compared the decimal numbers as integer tuples and thought that (9, 11) > (9, 9). Integer tuples (x_1, y_1) and (x_2, y_2) are compared by first comparing x_1 against x_2, and if they are equal, then comparing y_1 against y_2. Your task is to determine given two decimal numbers whether their comparison would confuse a chat bot that may use integer tuple comparison. That is, you want to check if the comparison result would be the same under integer tuple comparison and regular decimal comparison. Input Input has two lines. Each line has one positive decimal number with 1 to 5 digits before the decimal point, and 1 to 5 digits after the decimal point. There are no leading or trailing zeros (a single zero before or after the decimal point is possible). The two decimal numbers are not equal. You may assume that the chat bot discards any leading zeros when converting the digits after the decimal point to an integer in a tuple, e.g. 4.01 converts to (4, 1). Note that it is possible that the two numbers are equal by integer tuple comparison, in which case it is considered to be a different result than the result of a regular decimal comparison. Output Output the decimal number that is larger if the comparison would be the same under integer tuple comparison and regular decimal comparison. Otherwise, output -1.",
+  "ProblemDescriptionHtml": "<p>A question that often confuses a chat bot is:</p><blockquote class=\"quote\"><span class=\"tex2jax_process\">$9.9$</span> or <span class=\"tex2jax_process\">$9.11$</span>, which one is larger?</blockquote><p>Some chat bot would incorrectly state that <span class=\"tex2jax_process\">$9.11$</span> is larger than <span class=\"tex2jax_process\">$9.9$</span>. Though we are not exactly surewhat reasoning is behind that wrong answer, one hypothesis isthat the chat bot might have compared the decimal numbers asinteger tuples and thought that <span class=\"tex2jax_process\">$(9, 11) &gt; (9, 9)$</span>. Integer tuples<span class=\"tex2jax_process\">$(x_1, y_1)$</span> and<span class=\"tex2jax_process\">$(x_2, y_2)$</span> are comparedby first comparing <span class=\"tex2jax_process\">$x_1$</span>against <span class=\"tex2jax_process\">$x_2$</span>, and if theyare equal, then comparing <span class=\"tex2jax_process\">$y_1$</span> against <span class=\"tex2jax_process\">$y_2$</span>.</p><p>Your task is to determine given two decimal numbers whethertheir comparison would confuse a chat bot that may use integertuple comparison. That is, you want to check if the comparisonresult would be the same under integer tuple comparison andregular decimal comparison.</p><h2>Input</h2><p>Input has two lines. Each line has one positive decimalnumber with <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$5$</span> digits before thedecimal point, and <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$5$</span> digits after thedecimal point. There are no leading or trailing zeros (a singlezero before or after the decimal point is possible). The twodecimal numbers are not equal.</p><p>You may assume that the chat bot discards any leading zeroswhen converting the digits after the decimal point to aninteger in a tuple, e.g. <span class=\"tex2jax_process\">$4.01$</span> converts to <span class=\"tex2jax_process\">$(4, 1)$</span>. Note that it is possiblethat the two numbers are equal by integer tuple comparison, inwhich case it is considered to be a different result than theresult of a regular decimal comparison.</p><h2>Output</h2><p>Output the decimal number that is larger if the comparisonwould be the same under integer tuple comparison and regulardecimal comparison. Otherwise, output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+  "InputSection": {
+    "html": "<p>Input has two lines. Each line has one positive decimalnumber with <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$5$</span> digits before thedecimal point, and <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$5$</span> digits after thedecimal point. There are no leading or trailing zeros (a singlezero before or after the decimal point is possible). The twodecimal numbers are not equal.</p><p>You may assume that the chat bot discards any leading zeroswhen converting the digits after the decimal point to aninteger in a tuple, e.g. <span class=\"tex2jax_process\">$4.01$</span> converts to <span class=\"tex2jax_process\">$(4, 1)$</span>. Note that it is possiblethat the two numbers are equal by integer tuple comparison, inwhich case it is considered to be a different result than theresult of a regular decimal comparison.</p>",
+    "text": "Input has two lines. Each line has one positive decimal number with 1 to 5 digits before the decimal point, and 1 to 5 digits after the decimal point. There are no leading or trailing zeros (a single zero before or after the decimal point is possible). The two decimal numbers are not equal. You may assume that the chat bot discards any leading zeros when converting the digits after the decimal point to an integer in a tuple, e.g. 4.01 converts to (4, 1). Note that it is possible that the two numbers are equal by integer tuple comparison, in which case it is considered to be a different result than the result of a regular decimal comparison."
+  },
+  "OutputSection": {
+    "html": "<p>Output the decimal number that is larger if the comparisonwould be the same under integer tuple comparison and regulardecimal comparison. Otherwise, output <span class=\"tex2jax_process\">$-1$</span>.</p>",
+    "text": "Output the decimal number that is larger if the comparison would be the same under integer tuple comparison and regular decimal comparison. Otherwise, output -1."
+  },
+  "SampleIO": [
+    {
+      "input": "9.9\n9.11",
+      "output": "-1"
+    },
+    {
+      "input": "12.34\n5.6789",
+      "output": "12.34"
+    },
+    {
+      "input": "0.01\n0.009",
+      "output": "-1"
+    },
+    {
+      "input": "4.1\n4.01",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "2024 ICPC South Central, South East and Mid Atlantic Regional (November 16, 2024)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "136",
+    "fullSolves": "195",
+    "ratio": "80%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

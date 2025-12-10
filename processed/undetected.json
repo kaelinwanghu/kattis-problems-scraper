@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/undetected",
+  "ProblemTitle": "UnDetected",
+  "ProblemSlug": "undetected",
+  "ProblemDescription": "The Department of Defense has been designing autonomous robots that can infiltrate war zones and other hostile places in order to carry out missions. Now they want to test their latest design, the Penetrator1700, and they’ve hired you to help design the test environment. The test environment is a rectangular field with some sensors placed within the field. Each sensor has a certain radius defining the region within which it can detect a robot. You want to design the field to have as many sensors as possible while still permitting a route across the field that avoids detection. The field is a region of the coordinate plane defined by 0<= x <= 200 and 0 <= y <= 300. The robot can be modeled by a point that must remain on the field at all times. It starts at the bottom of the field (y = 0) and must end at the top of the field ($y = 300$), and must not pass within range of any sensor. There are N sensor locations given by triples $(x, y, r) of integers, where each (x, y)$ is a point on the field, and r is its radius of detection. The implied sensor circles may overlap, but will never be tangent with each other nor with the boundary of the field. All sensors are initially inactive. You must find the largest value of k such that if sensors $1, 2, 3, \\ldots , k$ are activated there is a path for the robot across the field, but no path if the (k+1)st sensor is also activated. It is guaranteed that there is no path if all N sensors are activated. Figure 1: Sensor circles corresponding to the first three sample inputs. Input Input begins with a positive integer N <= 200. Each of the next N lines has three space-separated integers, representing x, y, r for a sensor, where r <= 300. All sensors lie at different (x,y) positions. The first three sample inputs below correspond to the figure shown. Output Output a single integer (which may be 0) giving the largest k as described above.",
+  "ProblemDescriptionHtml": "<p>The Department of Defense has been designing autonomousrobots that can infiltrate war zones and other hostile placesin order to carry out missions. Now they want to test theirlatest design, the Penetrator1700, and they’ve hired you tohelp design the test environment.</p><p>The test environment is a rectangular field with somesensors placed within the field. Each sensor has a certainradius defining the region within which it can detect a robot.You want to design the field to have as many sensors aspossible while still permitting a route across the field thatavoids detection.</p><p>The field is a region of the coordinate plane defined by<span class=\"tex2jax_process\">$0\\leq x \\leq 200$</span> and<span class=\"tex2jax_process\">$0 \\leq y \\leq 300$</span>. Therobot can be modeled by a point that must remain on the fieldat all times. It starts at the bottom of the field(<span class=\"tex2jax_process\">$y = 0$</span>) and must end atthe top of the field (<span class=\"tex2jax_process\">$y =300$</span>), and must not pass within range of any sensor.There are <span class=\"tex2jax_process\">$N$</span> sensorlocations given by triples <span class=\"tex2jax_process\">$(x,y, r)$</span> of integers, where each <span class=\"tex2jax_process\">$(x, y)$</span> is a point on the field, and<span class=\"tex2jax_process\">$r$</span> is its radius ofdetection. The implied sensor circles may overlap, but willnever be tangent with each other nor with the boundary of thefield. All sensors are initially inactive. You must find thelargest value of <span class=\"tex2jax_process\">$k$</span> suchthat if sensors <span class=\"tex2jax_process\">$1, 2, 3, \\ldots, k$</span> are activated there is a path for the robot acrossthe field, but no path if the (<span class=\"tex2jax_process\">$k$</span>+1)st sensor is also activated. Itis guaranteed that there is no path if all <span class=\"tex2jax_process\">$N$</span> sensors are activated.</p><div id=\"a0000002158\" class=\"figure\"><center><img src=\"/problems/undetected/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.25\\textwidth ]{field3}\" style=\"width:25.00%\"><div class=\"caption\"><b>Figure 1</b>: Sensor circles corresponding to thefirst three sample inputs.</div></center></div><h2>Input</h2><p>Input begins with a positive integer <span class=\"tex2jax_process\">$N \\leq 200$</span>. Each of the next<span class=\"tex2jax_process\">$N$</span> lines has threespace-separated integers, representing <span class=\"tex2jax_process\">$x, y, r$</span> for a sensor, where<span class=\"tex2jax_process\">$r \\leq 300$</span>. All sensorslie at different <span class=\"tex2jax_process\">$(x,y)$</span>positions. The first three sample inputs below correspond tothe figure shown.</p><h2>Output</h2><p>Output a single integer (which may be <span class=\"tex2jax_process\">$0$</span>) giving the largest <span class=\"tex2jax_process\">$k$</span> as described above.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with a positive integer <span class=\"tex2jax_process\">$N \\leq 200$</span>. Each of the next<span class=\"tex2jax_process\">$N$</span> lines has threespace-separated integers, representing <span class=\"tex2jax_process\">$x, y, r$</span> for a sensor, where<span class=\"tex2jax_process\">$r \\leq 300$</span>. All sensorslie at different <span class=\"tex2jax_process\">$(x,y)$</span>positions. The first three sample inputs below correspond tothe figure shown.</p>",
+    "text": "Input begins with a positive integer N <= 200. Each of the next N lines has three space-separated integers, representing x, y, r for a sensor, where r <= 300. All sensors lie at different (x,y) positions. The first three sample inputs below correspond to the figure shown."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer (which may be <span class=\"tex2jax_process\">$0$</span>) giving the largest <span class=\"tex2jax_process\">$k$</span> as described above.</p>",
+    "text": "Output a single integer (which may be 0) giving the largest k as described above."
+  },
+  "SampleIO": [
+    {
+      "input": "6\n36 228 58\n164 224 58\n88 170 42\n93 105 42\n167 85 58\n28 44 58",
+      "output": "2"
+    },
+    {
+      "input": "6\n36 228 58\n28 44 58\n164 224 58\n88 170 42\n93 105 42\n167 85 58",
+      "output": "3"
+    },
+    {
+      "input": "6\n28 44 58\n36 228 58\n88 170 42\n93 105 42\n164 224 58\n167 85 58",
+      "output": "4"
+    },
+    {
+      "input": "3\n100 150 101\n30 30 10\n170 30 100",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Robert Hochberg"
+    ],
+    "source": "2015 ICPC North American Qualifier Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "510",
+    "fullSolves": "523",
+    "ratio": "87%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/antidiagonalgame",
+  "ProblemTitle": "Anti-Diagonal Game",
+  "ProblemSlug": "antidiagonalgame",
+  "ProblemDescription": "Alice and Bob are playing a game! Alice and Bob both knows some string S of length N+1 that consists of only the characters A and B. The game is played on a (N+1) * (N+1) matrix, with rows and columns numbered from 0 to N. We denote the cell in row i and column j as (i, j). Initially, a token is placed on (0, 0). Each turn, Suppose the token is on cell (i, j). The turn player must move the token to either (i+1, j) or (i, j+1). The game ends when the token reaches the anti-diagonal of the matrix, which is the set of cells $\\{ (i, j) \\mid i + j = N\\} . In other words, there will be a total of N$ turns in the game. The winner of the game is determined by the string S: If the token ends on the anti-diagonal cell (i, N - i), and S_i = \\texttt{A}, then Alice wins. If the token ends on the anti-diagonal cell (i, N - i), and S_i = \\texttt{B}, then Bob wins. Alice moves first. Among the 2^{N+1} possible strings S, how many strings are there such that Alice wins the game, assuming both players play optimally? Since the answer can be very large, output the answer modulo $10^9 + 3233$. Input The input contains a single integer N ($1 <= N <= 100\\, 000$). Output Output a single integer denoting the number of strings S such that Alice wins the game, modulo $10^9 + 3233$, assuming both players play optimally. Explanation of Sample Input 1 The three strings S such that Alice wins the game are AAA, AAB, and BAA.",
+  "ProblemDescriptionHtml": "<p>Alice and Bob are playing a game!</p><p>Alice and Bob both knows some string <span class=\"tex2jax_process\">$S$</span> of length <span class=\"tex2jax_process\">$N+1$</span> that consists of only thecharacters <tt class=\"ttfamily\">A</tt> and <tt class=\"ttfamily\">B</tt>. The game is played on a <span class=\"tex2jax_process\">$(N+1) \\times (N+1)$</span> matrix, with rowsand columns numbered from <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N$</span>. We denote the cell in row<span class=\"tex2jax_process\">$i$</span> and column<span class=\"tex2jax_process\">$j$</span> as <span class=\"tex2jax_process\">$(i, j)$</span>.</p><p>Initially, a token is placed on <span class=\"tex2jax_process\">$(0, 0)$</span>. Each turn,</p><ul class=\"itemize\"><li><p>Suppose the token is on cell <span class=\"tex2jax_process\">$(i, j)$</span>. The turn player mustmove the token to either <span class=\"tex2jax_process\">$(i+1, j)$</span> or <span class=\"tex2jax_process\">$(i, j+1)$</span>.</p></li></ul><p>The game ends when the token reaches the<em>anti-diagonal</em> of the matrix, which is the set of cells<span class=\"tex2jax_process\">$\\{ (i, j) \\mid i + j = N\\}$</span>. In other words, there will be a total of <span class=\"tex2jax_process\">$N$</span> turns in the game. The winner ofthe game is determined by the string <span class=\"tex2jax_process\">$S$</span>:</p><ul class=\"itemize\"><li><p>If the token ends on the anti-diagonal cell <span class=\"tex2jax_process\">$(i, N - i)$</span>, and <span class=\"tex2jax_process\">$S_i = \\texttt{A}$</span>, then Alicewins.</p></li><li><p>If the token ends on the anti-diagonal cell <span class=\"tex2jax_process\">$(i, N - i)$</span>, and <span class=\"tex2jax_process\">$S_i = \\texttt{B}$</span>, then Bobwins.</p></li></ul><p>Alice moves first. Among the <span class=\"tex2jax_process\">$2^{N+1}$</span> possible strings<span class=\"tex2jax_process\">$S$</span>, how many strings arethere such that Alice wins the game, assuming both players playoptimally? Since the answer can be very large, output theanswer modulo <span class=\"tex2jax_process\">$10^9 +3233$</span>.</p><h2>Input</h2><p>The input contains a single integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>).</p><h2>Output</h2><p>Output a single integer denoting the number of strings<span class=\"tex2jax_process\">$S$</span> such that Alice winsthe game, modulo <span class=\"tex2jax_process\">$10^9 +3233$</span>, assuming both players play optimally.</p><h2>Explanation of Sample Input 1</h2><p>The three strings <span class=\"tex2jax_process\">$S$</span>such that Alice wins the game are <tt class=\"ttfamily\">AAA</tt>, <tt class=\"ttfamily\">AAB</tt>, and<tt class=\"ttfamily\">BAA</tt>.</p>",
+  "InputSection": {
+    "html": "<p>The input contains a single integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 100\\, 000$</span>).</p>",
+    "text": "The input contains a single integer N ($1 <= N <= 100\\, 000$)."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer denoting the number of strings<span class=\"tex2jax_process\">$S$</span> such that Alice winsthe game, modulo <span class=\"tex2jax_process\">$10^9 +3233$</span>, assuming both players play optimally.</p><h2>Explanation of Sample Input 1</h2><p>The three strings <span class=\"tex2jax_process\">$S$</span>such that Alice wins the game are <tt class=\"ttfamily\">AAA</tt>, <tt class=\"ttfamily\">AAB</tt>, and<tt class=\"ttfamily\">BAA</tt>.</p>",
+    "text": "Output a single integer denoting the number of strings S such that Alice wins the game, modulo $10^9 + 3233, assuming both players play optimally. Explanation of Sample Input 1 The three strings S$ such that Alice wins the game are AAA, AAB, and BAA."
+  },
+  "SampleIO": [
+    {
+      "input": "2",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Rama Aryasuta Pangestu"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "33",
+    "fullSolves": "29",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

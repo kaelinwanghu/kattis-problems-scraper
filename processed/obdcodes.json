@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/obdcodes",
+  "ProblemTitle": "OBD Codes",
+  "ProblemSlug": "obdcodes",
+  "ProblemDescription": "Like all modern automobiles, self-driving wagons produced by Calgary-based Yraglac Inc. feature an on-board computer which emits OBD codes. When a wagon emits an OBD code, it indicates that a certain condition has been detected. For example, a wagon might emit code P2181 when the engine is overheating. Yraglac Inc. installs a cellular radio in all of its self-driving wagons that transmits OBD codes in real-time to its central server. This allows the company to monitor wagon health in real-time and send alerts to its customers when a problem is detected. Detecting problems using the OBD data turns out not to be a trivial task, however. Engineers at Yraglac Inc. must often look for a specific sequence of OBD codes, with specific timing, in order to determine whether a problem is occurring. For example, they might look for the code P2181, followed by P0300 30-90 seconds after P2181, followed by P0401 600-9000 seconds after P0300. The engineers want to know if any subsequence of the OBD codes emitted by a self-driving wagon satisfy the requirements, so other OBD codes can occur in between. Your task is to write a program for Yraglac Inc. that examines the OBD codes produced by one of its self-driving wagons and determines if a certain pattern exists in it. Input The input begins with integers P ($2 <= P <= 5) and N (P <= N <= 2 * 10^5). P$ is the length of the pattern to search for, and N is the number of OBD codes emitted by the self-driving wagon. The next P lines describe the OBD code sequence to search for. The ith line begins with an OBD code c_i (5 characters, starting with P and ending with 4 digits). Except for the last code in the sequence, the code is followed by p_i and q_i (1 <= p_i <= q_i <= 10^9), the minimum and maximum time interval in seconds (inclusive) required after that OBD code. All OBD codes in the sequence will be distinct. The next N lines describe the OBD codes emitted by the self-driving wagon. The ith line consists of an OBD code v_i (in the same format as above) followed by t_i (1 <= t_i <= 10^9), the timestamp in seconds when the code was emitted. All timestamps will be distinct and will be provided in ascending order. Output Output “Yes” if the pattern is found in the OBD codes emitted by the self-driving wagon, or “No” otherwise.",
+  "ProblemDescriptionHtml": "<p>Like all modern automobiles, self-driving wagons produced byCalgary-based Yraglac Inc. feature an on-board computer whichemits OBD codes. When a wagon emits an OBD code, it indicatesthat a certain condition has been detected. For example, awagon might emit code P2181 when the engine is overheating.</p><p>Yraglac Inc. installs a cellular radio in all of itsself-driving wagons that transmits OBD codes in real-time toits central server. This allows the company to monitor wagonhealth in real-time and send alerts to its customers when aproblem is detected.</p><p>Detecting problems using the OBD data turns out not to be atrivial task, however. Engineers at Yraglac Inc. must oftenlook for a specific sequence of OBD codes, with specifictiming, in order to determine whether a problem is occurring.For example, they might look for the code P2181, followed byP0300 30-90 seconds after P2181, followed by P0401 600-9000seconds after P0300. The engineers want to know if anysubsequence of the OBD codes emitted by a self-driving wagonsatisfy the requirements, so other OBD codes can occur inbetween.</p><p>Your task is to write a program for Yraglac Inc. thatexamines the OBD codes produced by one of its self-drivingwagons and determines if a certain pattern exists in it.</p><h2>Input</h2><p>The input begins with integers <span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$2\\leq P \\leq 5$</span>) and <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$P\\leq N \\leq 2 \\cdot 10^5$</span>). <span class=\"tex2jax_process\">$P$</span> is the length of the pattern tosearch for, and <span class=\"tex2jax_process\">$N$</span> is thenumber of OBD codes emitted by the self-driving wagon.</p><p>The next <span class=\"tex2jax_process\">$P$</span> linesdescribe the OBD code sequence to search for. The <span class=\"tex2jax_process\">$i$</span>th line begins with an OBD code<span class=\"tex2jax_process\">$c_i$</span> (5 characters,starting with P and ending with 4 digits). Except for the lastcode in the sequence, the code is followed by <span class=\"tex2jax_process\">$p_i$</span> and <span class=\"tex2jax_process\">$q_i$</span> (<span class=\"tex2jax_process\">$1 \\leq p_i \\leq q_i \\leq 10^9$</span>), theminimum and maximum time interval in seconds (inclusive)required after that OBD code. All OBD codes in the sequencewill be distinct.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linesdescribe the OBD codes emitted by the self-driving wagon. The<span class=\"tex2jax_process\">$i$</span>th line consists of anOBD code <span class=\"tex2jax_process\">$v_i$</span> (in thesame format as above) followed by <span class=\"tex2jax_process\">$t_i$</span> (<span class=\"tex2jax_process\">$1 \\leq t_i \\leq 10^9$</span>), the timestampin seconds when the code was emitted. All timestamps will bedistinct and will be provided in ascending order.</p><h2>Output</h2><p>Output “<tt class=\"ttfamily\">Yes</tt>” if the pattern isfound in the OBD codes emitted by the self-driving wagon, or“<tt class=\"ttfamily\">No</tt>” otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The input begins with integers <span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$2\\leq P \\leq 5$</span>) and <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$P\\leq N \\leq 2 \\cdot 10^5$</span>). <span class=\"tex2jax_process\">$P$</span> is the length of the pattern tosearch for, and <span class=\"tex2jax_process\">$N$</span> is thenumber of OBD codes emitted by the self-driving wagon.</p><p>The next <span class=\"tex2jax_process\">$P$</span> linesdescribe the OBD code sequence to search for. The <span class=\"tex2jax_process\">$i$</span>th line begins with an OBD code<span class=\"tex2jax_process\">$c_i$</span> (5 characters,starting with P and ending with 4 digits). Except for the lastcode in the sequence, the code is followed by <span class=\"tex2jax_process\">$p_i$</span> and <span class=\"tex2jax_process\">$q_i$</span> (<span class=\"tex2jax_process\">$1 \\leq p_i \\leq q_i \\leq 10^9$</span>), theminimum and maximum time interval in seconds (inclusive)required after that OBD code. All OBD codes in the sequencewill be distinct.</p><p>The next <span class=\"tex2jax_process\">$N$</span> linesdescribe the OBD codes emitted by the self-driving wagon. The<span class=\"tex2jax_process\">$i$</span>th line consists of anOBD code <span class=\"tex2jax_process\">$v_i$</span> (in thesame format as above) followed by <span class=\"tex2jax_process\">$t_i$</span> (<span class=\"tex2jax_process\">$1 \\leq t_i \\leq 10^9$</span>), the timestampin seconds when the code was emitted. All timestamps will bedistinct and will be provided in ascending order.</p>",
+    "text": "The input begins with integers P ($2 <= P <= 5) and N (P <= N <= 2 * 10^5). P$ is the length of the pattern to search for, and N is the number of OBD codes emitted by the self-driving wagon. The next P lines describe the OBD code sequence to search for. The ith line begins with an OBD code c_i (5 characters, starting with P and ending with 4 digits). Except for the last code in the sequence, the code is followed by p_i and q_i (1 <= p_i <= q_i <= 10^9), the minimum and maximum time interval in seconds (inclusive) required after that OBD code. All OBD codes in the sequence will be distinct. The next N lines describe the OBD codes emitted by the self-driving wagon. The ith line consists of an OBD code v_i (in the same format as above) followed by t_i (1 <= t_i <= 10^9), the timestamp in seconds when the code was emitted. All timestamps will be distinct and will be provided in ascending order."
+  },
+  "OutputSection": {
+    "html": "<p>Output “<tt class=\"ttfamily\">Yes</tt>” if the pattern isfound in the OBD codes emitted by the self-driving wagon, or“<tt class=\"ttfamily\">No</tt>” otherwise.</p>",
+    "text": "Output “Yes” if the pattern is found in the OBD codes emitted by the self-driving wagon, or “No” otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5\nP2181 30 90\nP0300 600 9000\nP0401\nP1485 1\nP2181 5\nP0300 46\nP9876 1234\nP0401 3849",
+      "output": "Yes"
+    },
+    {
+      "input": "2 2\nP4928 2 2\nP5948\nP4928 1\nP5948 3",
+      "output": "Yes"
+    },
+    {
+      "input": "2 2\nP4928 2 2\nP5948\nP4928 1\nP5948 2",
+      "output": "No"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Wenli Looi"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "681",
+    "fullSolves": "49",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

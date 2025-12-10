@@ -1,0 +1,37 @@
+{
+  "URL": "https://open.kattis.com/problems/snowwayout",
+  "ProblemTitle": "Snow Way Out",
+  "ProblemSlug": "snowwayout",
+  "ProblemDescription": "You were having such a nice day on the slopes, until the avalanche hit! You’re okay, but your backpack with all your equipment fell out. Fortunately, you have your tracking device with you which you can use to find it, but less fortunately, it was damaged and is low on power. After inspecting the damage, you ascertain that it’s only capable of telling you whether your equipment is closer, farther, or the same distance away as the last location where you clicked the device. Moreover, it only has seven clicks remaining, and the first one is just to initialize it, so you can only get six pieces of information about the equipment’s location. You’re currently trapped in a 10 * 10 grid, and need to find the integer coordinates where the equipment is buried. Interaction Your program should first print a line of the form “x_0\\ y_0\\ .”, where 0 <= x_0, y_0 < 10 are integers representing the (x, y)-coordinates where you first click the device. At most six interactive rounds follow, in which your program prints a line of the form “$x_i\\ y_i\\ ?”, where 0 <= x_i, y_i < 10$ are the integer coordinates where you next click the device. After each guess, your program will receive the input Closer, Farther, or Same, depending on whether the equipment is closer, farther, or the same distance from your location compared to the location of the previous click. Your device compares the Euclidean (straight-line) distance — formally, if the equipment’s location is at integer coordinates (x_e, y_e), then it compares $\\sqrt{\\left(x_i-x_e\\right)^2 + \\left(y_i-y_e\\right)^2} to \\sqrt{\\left(x_{i-1}-x_e\\right)^2 + \\left(y_{i-1}-y_e\\right)^2}$. Your program should finish by printing a line of the form “x_e'\\ y_e'\\ !”, where $0 <= x_e', y_e' < 10$ are integers. If these coordinates match the equipment’s location ($x_e' = x_e and y_e' = y_e$), then you pass the test case. If your program’s final output does not match the equipment’s location, or if any output does not match the given specification, it will be judged as Wrong Answer. Make sure to flush the standard output, as your solution may exceed the time limit otherwise. 0 0 . 8 4 ? Same 1 3 ? Same 5 0 ! 6 3 . 7 9 ? Farther 8 6 ? Farther 2 0 ? Same 2 4 ? Closer 1 0 ? Farther 2 6 !",
+  "ProblemDescriptionHtml": "<p>You were having such a nice day on the slopes, until theavalanche hit! You’re okay, but your backpack with all yourequipment fell out. Fortunately, you have your tracking devicewith you which you can use to find it, but less fortunately, itwas damaged and is low on power. After inspecting the damage,you ascertain that it’s only capable of telling you whetheryour equipment is closer, farther, or the same distance away asthe last location where you clicked the device. Moreover, itonly has seven clicks remaining, and the first one is just toinitialize it, so you can only get six pieces of informationabout the equipment’s location. You’re currently trapped in a<span class=\"tex2jax_process\">$10 \\times 10$</span> grid, andneed to find the integer coordinates where the equipment isburied.</p><h2>Interaction</h2><p>Your program should first print a line of the form“<span class=\"tex2jax_process\">$x_0\\ y_0\\ .$</span>”, where<span class=\"tex2jax_process\">$0 \\leq x_0, y_0 &lt; 10$</span>are integers representing the <span class=\"tex2jax_process\">$(x, y)$</span>-coordinates where you firstclick the device.</p><p>At most six interactive rounds follow, in which your programprints a line of the form “<span class=\"tex2jax_process\">$x_i\\y_i\\ ?$</span>”, where <span class=\"tex2jax_process\">$0 \\leqx_i, y_i &lt; 10$</span> are the integer coordinates where younext click the device. After each guess, your program willreceive the input <tt class=\"ttfamily\">Closer</tt>, <tt class=\"ttfamily\">Farther</tt>, or <tt class=\"ttfamily\">Same</tt>,depending on whether the equipment is closer, farther, or thesame distance from your location compared to the location ofthe previous click. Your device compares the Euclidean(straight-line) distance — formally, if the equipment’slocation is at integer coordinates <span class=\"tex2jax_process\">$(x_e, y_e)$</span>, then it compares<span class=\"tex2jax_process\">$\\sqrt{\\left(x_i-x_e\\right)^2 +\\left(y_i-y_e\\right)^2}$</span> to <span class=\"tex2jax_process\">$\\sqrt{\\left(x_{i-1}-x_e\\right)^2 +\\left(y_{i-1}-y_e\\right)^2}$</span>.</p><p>Your program should finish by printing a line of the form“<span class=\"tex2jax_process\">$x_e'\\ y_e'\\ !$</span>”, where<span class=\"tex2jax_process\">$0 \\leq x_e', y_e' &lt;10$</span> are integers. If these coordinates match theequipment’s location (<span class=\"tex2jax_process\">$x_e' =x_e$</span> and <span class=\"tex2jax_process\">$y_e' =y_e$</span>), then you pass the test case.</p><p>If your program’s final output does not match theequipment’s location, or if any output does not match the givenspecification, it will be judged as Wrong Answer. Make sure toflush the standard output, as your solution may exceed the timelimit otherwise.</p><div class=\"sampleinteractionwrite\"><pre>0 0 .8 4 ?</pre></div><div class=\"sampleinteractionread\"><pre>Same</pre></div><div class=\"sampleinteractionwrite\"><pre>1 3 ?</pre></div><div class=\"sampleinteractionread\"><pre>Same</pre></div><div class=\"sampleinteractionwrite\"><pre>5 0 !</pre></div><div class=\"sampleinteractionwrite\"><pre>6 3 .7 9 ?</pre></div><div class=\"sampleinteractionread\"><pre>Farther</pre></div><div class=\"sampleinteractionwrite\"><pre>8 6 ?</pre></div><div class=\"sampleinteractionread\"><pre>Farther</pre></div><div class=\"sampleinteractionwrite\"><pre>2 0 ?</pre></div><div class=\"sampleinteractionread\"><pre>Same</pre></div><div class=\"sampleinteractionwrite\"><pre>2 4 ?</pre></div><div class=\"sampleinteractionread\"><pre>Closer</pre></div><div class=\"sampleinteractionwrite\"><pre>1 0 ?</pre></div><div class=\"sampleinteractionread\"><pre>Farther</pre></div><div class=\"sampleinteractionwrite\"><pre>2 6 !</pre></div>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dante Bencivenga"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "463",
+    "fullSolves": "17",
+    "ratio": "74%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

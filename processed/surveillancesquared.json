@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/surveillancesquared",
+  "ProblemTitle": "Surveillance Squared",
+  "ProblemSlug": "surveillancesquared",
+  "ProblemDescription": "Many cities are setting up surveillance networks to combat crime. Each network contains many cameras, which are located at various places and which point in various directions. Each camera has a viewing angle of 90 degrees total (45 degrees on each side of the center view). This means that some cameras may be able to see other cameras in its field of view. Cities would like to know which cameras can see other cameras for the purposes of planning and monitoring. Write a program that solves this problem. Figure 1: This graph shows the first sample input. Input Input contains up to 200 surveillance networks. Each network starts with an integer $1 \\le n \\le 100$ indicating the number of cameras in the network. The following n lines each describe one camera. Each camera description is given as four integers $x~ y~ a~ b, where each is in the range [-100,100]$. The described camera is located at (x,y) and is pointing in the direction of the vector connecting the origin with location (a,b). It is never the case that both a and b are zero. Also, no two cameras have the same location. Input ends at end of file. Output For each surveillance network, for each camera, output how many other cameras it can see, in the order the cameras are listed in the input. Assume that each camera can see infinitely far, and that there is nothing blocking the view of any camera. If a camera is just on the edge of the field of view of another camera (i.e. 45 degrees off the center view), then it should be considered as being visible by the second camera. Use a blank line between each pair of networks.",
+  "ProblemDescriptionHtml": "<p>Many cities are setting up surveillance networks to combatcrime. Each network contains many cameras, which are located atvarious places and which point in various directions. Eachcamera has a viewing angle of <span class=\"tex2jax_process\">$90$</span> degrees total (<span class=\"tex2jax_process\">$45$</span> degrees on each side of thecenter view). This means that some cameras may be able to seeother cameras in its field of view. Cities would like to knowwhich cameras can see other cameras for the purposes ofplanning and monitoring. Write a program that solves thisproblem.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/surveillancesquared/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.3\\textwidth ]{surveillance}\" style=\"width:30.00%\"><div class=\"caption\"><b>Figure 1</b>: This graph shows the first sample input.</div></center></div><h2>Input</h2><p>Input contains up to <span class=\"tex2jax_process\">$200$</span> surveillance networks. Eachnetwork starts with an integer <span class=\"tex2jax_process\">$1\\le n \\le 100$</span> indicating the number of cameras in thenetwork. The following <span class=\"tex2jax_process\">$n$</span>lines each describe one camera. Each camera description isgiven as four integers <span class=\"tex2jax_process\">$x~ y~ a~b$</span>, where each is in the range <span class=\"tex2jax_process\">$[-100,100]$</span>. The described camera islocated at <span class=\"tex2jax_process\">$(x,y)$</span> and ispointing in the direction of the vector connecting the originwith location <span class=\"tex2jax_process\">$(a,b)$</span>. Itis never the case that both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are zero. Also, no two camerashave the same location. Input ends at end of file.</p><h2>Output</h2><p>For each surveillance network, for each camera, output howmany other cameras it can see, in the order the cameras arelisted in the input. Assume that each camera can see infinitelyfar, and that there is nothing blocking the view of any camera.If a camera is just on the edge of the field of view of anothercamera (i.e. <span class=\"tex2jax_process\">$45$</span> degreesoff the center view), then it should be considered as beingvisible by the second camera. Use a blank line between eachpair of networks.</p>",
+  "InputSection": {
+    "html": "<p>Input contains up to <span class=\"tex2jax_process\">$200$</span> surveillance networks. Eachnetwork starts with an integer <span class=\"tex2jax_process\">$1\\le n \\le 100$</span> indicating the number of cameras in thenetwork. The following <span class=\"tex2jax_process\">$n$</span>lines each describe one camera. Each camera description isgiven as four integers <span class=\"tex2jax_process\">$x~ y~ a~b$</span>, where each is in the range <span class=\"tex2jax_process\">$[-100,100]$</span>. The described camera islocated at <span class=\"tex2jax_process\">$(x,y)$</span> and ispointing in the direction of the vector connecting the originwith location <span class=\"tex2jax_process\">$(a,b)$</span>. Itis never the case that both <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> are zero. Also, no two camerashave the same location. Input ends at end of file.</p>",
+    "text": "Input contains up to 200 surveillance networks. Each network starts with an integer $1 \\le n \\le 100$ indicating the number of cameras in the network. The following n lines each describe one camera. Each camera description is given as four integers $x~ y~ a~ b, where each is in the range [-100,100]$. The described camera is located at (x,y) and is pointing in the direction of the vector connecting the origin with location (a,b). It is never the case that both a and b are zero. Also, no two cameras have the same location. Input ends at end of file."
+  },
+  "OutputSection": {
+    "html": "<p>For each surveillance network, for each camera, output howmany other cameras it can see, in the order the cameras arelisted in the input. Assume that each camera can see infinitelyfar, and that there is nothing blocking the view of any camera.If a camera is just on the edge of the field of view of anothercamera (i.e. <span class=\"tex2jax_process\">$45$</span> degreesoff the center view), then it should be considered as beingvisible by the second camera. Use a blank line between eachpair of networks.</p>",
+    "text": "For each surveillance network, for each camera, output how many other cameras it can see, in the order the cameras are listed in the input. Assume that each camera can see infinitely far, and that there is nothing blocking the view of any camera. If a camera is just on the edge of the field of view of another camera (i.e. 45 degrees off the center view), then it should be considered as being visible by the second camera. Use a blank line between each pair of networks."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 3 -4 2\n-4 -1 2 3\n-4 5 2 0\n5\n-11 2 -5 -4\n-19 -9 -7 -18\n-19 24 19 7\n-13 20 -12 20\n15 -9 21 24",
+      "output": "1\n2\n1\n\n1\n0\n0\n1\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Baylor Competitive Learning course",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "270",
+    "fullSolves": "53",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

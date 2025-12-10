@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/weightytomes",
+  "ProblemTitle": "Weighty Tomes",
+  "ProblemSlug": "weightytomes",
+  "ProblemDescription": "The Computer Science Library on campus needs to be temporarily closed for renovations and you have been put in charge of the storage of all the library’s books. After getting over the shock of being selected as well as the shock that the campus actually had a CS library, you get down to work. The books have already been packed in identical boxes which all have the same weight. You want to stack these boxes on wooden pallets in case the storage room gets flooded, but you have a small problem: you don’t know how many boxes you can stack before the pallets collapse under the weight. We’ll call the maximum number of boxes that can rest on a pallet the box limit. You could methodically place one box on a pallet, then a second, a third, etc., until the pallet breaks but that seems very time consuming (and leads to a very boring contest problem). But if you have one or more pallets to experiment with you might be able to determine the box limit quicker. For example, suppose because of the size of the boxes and the height of the storage room ceiling the maximum number of boxes in any stack is 3. With just one pallet you could first try one box. If the pallet collapses, well, you need to go out and get some stronger pallets. If the pallet holds then you could try a second box. If the pallet collapses now you know the box limit is 1; otherwise, you try a third box and that will let you know whether the box limit is 2 (if the pallet collapses) or 3 (if the pallet doesn’t collapse). This approach requires at most three different experiments. However, if you had two pallets you could determine the box limit with at most only two experiments: first you try two boxes on the first pallet; if it holds, you try a third which will let you know whether the box limit is 2 or 3. If the first pallet collapses in the first experiment, you haul out the second pallet and place a single box on it. The result of that experiment tells you if the box limit is 1 or 0. You are not exactly sure about the height of the storage room (which dictates the maximum possible boxes that could be stacked) or how many pallets you have at your disposal to experiment with. What you would like to know is when given this information, what is the minimum worst-case number of experiments you need to run given an optimal strategy. Too bad you didn’t know about the CS Library earlier – maybe there was something in one of the books that would help you now. Input Input consists of a single line containing two positive integers n and m (n <= 5\\, 000, m <= 20), where n indicates the maximum number of boxes that can be stacked (regardless of whether a pallet would be collapsed by them or not) and m is the number of available pallets to experiment with. Output Output the minimum worst-case number of experiments that the optimal strategy would require followed by the number of boxes to use in the first experiment. If there is a range of boxes that can be used in the first experiment display the minimum and maximum values of this range separated by a hyphen; if there is only one such number simply output that number.",
+  "ProblemDescriptionHtml": "<p>The Computer Science Library on campus needs to betemporarily closed for renovations and you have been put incharge of the storage of all the library’s books. After gettingover the shock of being selected as well as the shock that thecampus actually had a CS library, you get down to work. Thebooks have already been packed in identical boxes which allhave the same weight. You want to stack these boxes on woodenpallets in case the storage room gets flooded, but you have asmall problem: you don’t know how many boxes you can stackbefore the pallets collapse under the weight. We’ll call themaximum number of boxes that can rest on a pallet the <em>boxlimit</em>.</p><p>You could methodically place one box on a pallet, then asecond, a third, etc., until the pallet breaks but that seemsvery time consuming (and leads to a very boring contestproblem). But if you have one or more pallets to experimentwith you might be able to determine the box limit quicker. Forexample, suppose because of the size of the boxes and theheight of the storage room ceiling the maximum number of boxesin any stack is <span class=\"tex2jax_process\">$3$</span>. Withjust one pallet you could first try one box. If the palletcollapses, well, you need to go out and get some strongerpallets. If the pallet holds then you could try a second box.If the pallet collapses now you know the box limit is<span class=\"tex2jax_process\">$1$</span>; otherwise, you try athird box and that will let you know whether the box limit is<span class=\"tex2jax_process\">$2$</span> (if the palletcollapses) or <span class=\"tex2jax_process\">$3$</span> (if thepallet doesn’t collapse). This approach requires at most threedifferent experiments. However, if you had two pallets youcould determine the box limit with at most only twoexperiments: first you try two boxes on the first pallet; if itholds, you try a third which will let you know whether the boxlimit is <span class=\"tex2jax_process\">$2$</span> or<span class=\"tex2jax_process\">$3$</span>. If the first palletcollapses in the first experiment, you haul out the secondpallet and place a single box on it. The result of thatexperiment tells you if the box limit is <span class=\"tex2jax_process\">$1$</span> or <span class=\"tex2jax_process\">$0$</span>.</p><p>You are not exactly sure about the height of the storageroom (which dictates the maximum possible boxes that could bestacked) or how many pallets you have at your disposal toexperiment with. What you would like to know is when given thisinformation, what is the minimum worst-case number ofexperiments you need to run given an optimal strategy. Too badyou didn’t know about the CS Library earlier – maybe there wassomething in one of the books that would help you now.</p><h2>Input</h2><p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n \\leq 5\\, 000, m \\leq 20$</span>), where<span class=\"tex2jax_process\">$n$</span> indicates the maximumnumber of boxes that can be stacked (regardless of whether apallet would be collapsed by them or not) and <span class=\"tex2jax_process\">$m$</span> is the number of available palletsto experiment with.</p><h2>Output</h2><p>Output the minimum worst-case number of experiments that theoptimal strategy would require followed by the number of boxesto use in the first experiment. If there is a range of boxesthat can be used in the first experiment display the minimumand maximum values of this range separated by a hyphen; ifthere is only one such number simply output that number.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$n \\leq 5\\, 000, m \\leq 20$</span>), where<span class=\"tex2jax_process\">$n$</span> indicates the maximumnumber of boxes that can be stacked (regardless of whether apallet would be collapsed by them or not) and <span class=\"tex2jax_process\">$m$</span> is the number of available palletsto experiment with.</p>",
+    "text": "Input consists of a single line containing two positive integers n and m (n <= 5\\, 000, m <= 20), where n indicates the maximum number of boxes that can be stacked (regardless of whether a pallet would be collapsed by them or not) and m is the number of available pallets to experiment with."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum worst-case number of experiments that theoptimal strategy would require followed by the number of boxesto use in the first experiment. If there is a range of boxesthat can be used in the first experiment display the minimumand maximum values of this range separated by a hyphen; ifthere is only one such number simply output that number.</p>",
+    "text": "Output the minimum worst-case number of experiments that the optimal strategy would require followed by the number of boxes to use in the first experiment. If there is a range of boxes that can be used in the first experiment display the minimum and maximum values of this range separated by a hyphen; if there is only one such number simply output that number."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1",
+      "output": "3 1"
+    },
+    {
+      "input": "3 2",
+      "output": "2 2"
+    },
+    {
+      "input": "4 2",
+      "output": "3 1-3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Bob Roos"
+    ],
+    "source": "2020 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/about/cc0",
+    "fastest": "0.00",
+    "shortest": "460",
+    "fullSolves": "103",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

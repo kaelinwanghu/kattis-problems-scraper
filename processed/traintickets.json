@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/traintickets",
+  "ProblemTitle": "Train Tickets",
+  "ProblemSlug": "traintickets",
+  "ProblemDescription": "The Stockholm public transport system offers 12 kinds of tickets for purchase. The i’th kind of ticket is valid for exactly i consecutive months. However, they also change the price of every kind of ticket every year. Katriel has access to the pricing data for the last N years, and is currently studying the complexity of purchasing your tickets in order to minimize costs. More precisely he wants to determine, given an interval of years $a, a + 1, \\dots , b$, what the cost is to purchase tickets starting from January in year a that are valid every month to December in year b. Can you write a program to determine this? Input The first line of input contains the integer 1 \\le N \\le 30\\, 000, the number of years Katriel has pricing data for. The next N lines contain the pricing data for years 1, 2, \\dots , N, in order. The pricing data for a given year is given as 12 integers: the prices of the tickets valid for $1, 2, \\dots , 12$ months, respectively. All prices are between 0 and 10\\, 000. The next line contains the integer 1 \\le Q \\le 3\\, 000, the number of intervals of years Katriel wishes to compute the price for. The next Q lines contains each of these intervals, given as two integers 1 \\le a \\le b \\le N representing the interval $a, a + 1, \\dots , b$. In a given year, a ticket valid for a longer period of time is never cheaper than a ticket valid for a shorter period of time. Output For each query a, b, output a single line containing the minimum cost to purchase tickets valid during the entire interval, given that the first ticket is bought in January in year a.",
+  "ProblemDescriptionHtml": "<p>The Stockholm public transport system offers <span class=\"tex2jax_process\">$12$</span> kinds of tickets for purchase.The <span class=\"tex2jax_process\">$i$</span>’th kind of ticketis valid for exactly <span class=\"tex2jax_process\">$i$</span>consecutive months. However, they also change the price ofevery kind of ticket every year.</p><p>Katriel has access to the pricing data for the last<span class=\"tex2jax_process\">$N$</span> years, and iscurrently studying the complexity of purchasing your tickets inorder to minimize costs. More precisely he wants to determine,given an interval of years <span class=\"tex2jax_process\">$a, a+ 1, \\dots , b$</span>, what the cost is to purchase ticketsstarting from January in year <span class=\"tex2jax_process\">$a$</span> that are valid every month toDecember in year <span class=\"tex2jax_process\">$b$</span>. Canyou write a program to determine this?</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$1 \\le N \\le 30\\, 000$</span>, the number ofyears Katriel has pricing data for. The next <span class=\"tex2jax_process\">$N$</span> lines contain the pricing data foryears <span class=\"tex2jax_process\">$1, 2, \\dots , N$</span>,in order. The pricing data for a given year is given as<span class=\"tex2jax_process\">$12$</span> integers: the pricesof the tickets valid for <span class=\"tex2jax_process\">$1, 2,\\dots , 12$</span> months, respectively. All prices are between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span>.</p><p>The next line contains the integer <span class=\"tex2jax_process\">$1 \\le Q \\le 3\\, 000$</span>, the number ofintervals of years Katriel wishes to compute the price for. Thenext <span class=\"tex2jax_process\">$Q$</span> lines containseach of these intervals, given as two integers <span class=\"tex2jax_process\">$1 \\le a \\le b \\le N$</span> representing theinterval <span class=\"tex2jax_process\">$a, a + 1, \\dots ,b$</span>.</p><p>In a given year, a ticket valid for a longer period of timeis never cheaper than a ticket valid for a shorter period oftime.</p><h2>Output</h2><p>For each query <span class=\"tex2jax_process\">$a, b$</span>,output a single line containing the minimum cost to purchasetickets valid during the entire interval, given that the firstticket is bought in January in year <span class=\"tex2jax_process\">$a$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$1 \\le N \\le 30\\, 000$</span>, the number ofyears Katriel has pricing data for. The next <span class=\"tex2jax_process\">$N$</span> lines contain the pricing data foryears <span class=\"tex2jax_process\">$1, 2, \\dots , N$</span>,in order. The pricing data for a given year is given as<span class=\"tex2jax_process\">$12$</span> integers: the pricesof the tickets valid for <span class=\"tex2jax_process\">$1, 2,\\dots , 12$</span> months, respectively. All prices are between<span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$10\\, 000$</span>.</p><p>The next line contains the integer <span class=\"tex2jax_process\">$1 \\le Q \\le 3\\, 000$</span>, the number ofintervals of years Katriel wishes to compute the price for. Thenext <span class=\"tex2jax_process\">$Q$</span> lines containseach of these intervals, given as two integers <span class=\"tex2jax_process\">$1 \\le a \\le b \\le N$</span> representing theinterval <span class=\"tex2jax_process\">$a, a + 1, \\dots ,b$</span>.</p><p>In a given year, a ticket valid for a longer period of timeis never cheaper than a ticket valid for a shorter period oftime.</p>",
+    "text": "The first line of input contains the integer 1 \\le N \\le 30\\, 000, the number of years Katriel has pricing data for. The next N lines contain the pricing data for years 1, 2, \\dots , N, in order. The pricing data for a given year is given as 12 integers: the prices of the tickets valid for $1, 2, \\dots , 12$ months, respectively. All prices are between 0 and 10\\, 000. The next line contains the integer 1 \\le Q \\le 3\\, 000, the number of intervals of years Katriel wishes to compute the price for. The next Q lines contains each of these intervals, given as two integers 1 \\le a \\le b \\le N representing the interval $a, a + 1, \\dots , b$. In a given year, a ticket valid for a longer period of time is never cheaper than a ticket valid for a shorter period of time."
+  },
+  "OutputSection": {
+    "html": "<p>For each query <span class=\"tex2jax_process\">$a, b$</span>,output a single line containing the minimum cost to purchasetickets valid during the entire interval, given that the firstticket is bought in January in year <span class=\"tex2jax_process\">$a$</span>.</p>",
+    "text": "For each query a, b, output a single line containing the minimum cost to purchase tickets valid during the entire interval, given that the first ticket is bought in January in year a."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 2 3 4 5 6 7 8 9 10 11 12\n2 3 4 5 6 7 8 9 10 11 12 13\n3 4 5 6 7 8 9 10 11 12 13 14\n6\n1 1\n2 2\n3 3\n1 2\n2 3\n1 3",
+      "output": "12\n13\n14\n25\n27\n39"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "Nova Challenge 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "1699",
+    "fullSolves": "25",
+    "ratio": "49%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

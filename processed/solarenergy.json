@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/solarenergy",
+  "ProblemTitle": "Solar Energy",
+  "ProblemSlug": "solarenergy",
+  "ProblemDescription": "You are planning to travel in interstellar space in the hope of finding habitable planets. You have already identified N stars that can recharge your spaceship via its solar panels. The only work left is to decide the orientation of the spaceship that maximizes the distance it can travel. Space is modeled as a 2D plane, with the Earth at the origin. The spaceship can be launched from the Earth in a straight line, in any direction. Star i can provide enough energy to travel T_ i distance if the spaceship is launched at an angle of a_ i with the x-axis. If the angle is not perfectly aligned, then the spaceship gets less energy. Specifically, if the launch direction makes an angle of a with the x-axis, then it gets enough energy to travel distance of\\[ \\max (0, T_ i - s_ i * \\mathrm{dist}(a_ i, a)) \\] from star i, where \\mathrm{dist}(a,b) is the minimum radians needed to go from angle a to b. The distance that the spaceship can travel is simply the sum of the distances that each star contributes. Find the maximum distance T that the starship can travel. Input The first line contains the value N, 1\\le N\\le 10^5. Following this are N lines each containing three real numbers T_ i, s_ i, and a_ i, with 0<T_ i\\le 1\\, 000, 0\\le s_ i\\le 100, and 0\\le a_ i < 2\\pi . All real numbers in the input have at most 6 digits after the decimal point. Output On a single line output the maximum distance the spacecraft can travel. Your answer is considered correct if it has an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/solarenergy/file/statement/en/img-0001.png\" alt=\"/problems/solarenergy/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>You are planning to travel in interstellar space in the hopeof finding habitable planets. You have already identified<span class=\"tex2jax_process\">$N$</span> stars that canrecharge your spaceship via its solar panels. The only workleft is to decide the orientation of the spaceship thatmaximizes the distance it can travel.</p><p>Space is modeled as a <span class=\"tex2jax_process\">$2$</span>D plane, with the Earth at theorigin. The spaceship can be launched from the Earth in astraight line, in any direction. Star <span class=\"tex2jax_process\">$i$</span> can provide enough energy totravel <span class=\"tex2jax_process\">$T_ i$</span> distance ifthe spaceship is launched at an angle of <span class=\"tex2jax_process\">$a_ i$</span> with the <span class=\"tex2jax_process\">$x$</span>-axis. If the angle is notperfectly aligned, then the spaceship gets less energy.Specifically, if the launch direction makes an angle of<span class=\"tex2jax_process\">$a$</span> with the <span class=\"tex2jax_process\">$x$</span>-axis, then it gets enough energyto travel distance of</p><span class=\"tex2jax_process\">\\[ \\max(0, T_ i - s_ i \\cdot \\mathrm{dist}(a_ i, a)) \\]</span><p>from star <span class=\"tex2jax_process\">$i$</span>, where<span class=\"tex2jax_process\">$\\mathrm{dist}(a,b)$</span> isthe minimum radians needed to go from angle <span class=\"tex2jax_process\">$a$</span> to <span class=\"tex2jax_process\">$b$</span>. The distance that the spaceshipcan travel is simply the sum of the distances that each starcontributes. Find the maximum distance <span class=\"tex2jax_process\">$T$</span> that the starship can travel.</p><h2>Input</h2><p>The first line contains the value <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$1\\le N\\le 10^5$</span>. Following this are<span class=\"tex2jax_process\">$N$</span> lines each containingthree real numbers <span class=\"tex2jax_process\">$T_ i$</span>,<span class=\"tex2jax_process\">$s_ i$</span>, and <span class=\"tex2jax_process\">$a_ i$</span>, with <span class=\"tex2jax_process\">$0&lt;T_ i\\le 1\\, 000$</span>, <span class=\"tex2jax_process\">$0\\le s_ i\\le 100$</span>, and <span class=\"tex2jax_process\">$0\\le a_ i &lt; 2\\pi $</span>. All realnumbers in the input have at most <span class=\"tex2jax_process\">$6$</span> digits after the decimalpoint.</p><h2>Output</h2><p>On a single line output the maximum distance the spacecraftcan travel. Your answer is considered correct if it has anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the value <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$1\\le N\\le 10^5$</span>. Following this are<span class=\"tex2jax_process\">$N$</span> lines each containingthree real numbers <span class=\"tex2jax_process\">$T_ i$</span>,<span class=\"tex2jax_process\">$s_ i$</span>, and <span class=\"tex2jax_process\">$a_ i$</span>, with <span class=\"tex2jax_process\">$0&lt;T_ i\\le 1\\, 000$</span>, <span class=\"tex2jax_process\">$0\\le s_ i\\le 100$</span>, and <span class=\"tex2jax_process\">$0\\le a_ i &lt; 2\\pi $</span>. All realnumbers in the input have at most <span class=\"tex2jax_process\">$6$</span> digits after the decimalpoint.</p>",
+    "text": "The first line contains the value N, 1\\le N\\le 10^5. Following this are N lines each containing three real numbers T_ i, s_ i, and a_ i, with 0<T_ i\\le 1\\, 000, 0\\le s_ i\\le 100, and 0\\le a_ i < 2\\pi . All real numbers in the input have at most 6 digits after the decimal point."
+  },
+  "OutputSection": {
+    "html": "<p>On a single line output the maximum distance the spacecraftcan travel. Your answer is considered correct if it has anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "On a single line output the maximum distance the spacecraft can travel. Your answer is considered correct if it has an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n100 1 1\n100 1 1.5",
+      "output": "199.500000"
+    },
+    {
+      "input": "4\n100 1 0.5\n200 1 1\n100 0.5 1.5\n10 2 3",
+      "output": "405.500000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "9 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jaehyun Park"
+    ],
+    "source": "ICPC North America Regional Contests 2019-11-09",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "909",
+    "fullSolves": "27",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

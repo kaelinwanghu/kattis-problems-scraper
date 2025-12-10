@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/aequalsb",
+  "ProblemTitle": "A=B",
+  "ProblemSlug": "aequalsb",
+  "ProblemDescription": "A=B’s Header Image from its Steam store page After hours of playing the hit puzzle game A=B, you’ve become an expert at transforming strings using substitution rules. In A=B, players are challenged to manipulate strings using a minimalistic programming language that consists solely of substitution instructions of the form ‘A=B’. Each instruction replaces occurrences of string ‘A’ with string ‘B’, allowing players to solve various problems—from simple character replacements to more complex transformations like multiplying binary numbers. Inspired by the game’s elegant simplicity and the power of its single operation, you had an epiphany: “I could totally make this myself!” With newfound inspiration, you decide to build your own version of the A=B interpreter. Your version will follow a strict sequence of substitution rules, carefully applying them one at a time until the string can’t change any further—or until it grows out of control! You decide to include safety limits for memory and time, so your interpreter won’t run away in an endless loop. A=B’s interpreter works as follows: first, it reads a starting string, as well as an ordered list of rules to apply. Each rule is a string of the form ‘A=B’, where A and B are strings of uppercase letters without spaces. They each have at most 255 characters. Note that B may be empty. One step of your interpreter consists of finding the first rule, A=B, such that the string A occurs in the current string. Then your interpreter should replace the earliest occurrence of A with B in the current string. If your interpreter does not find any rule that can be applied, then it should exit and output the current string. If, after 5\\, 000 steps, it is still possible to apply some rule, then your interpreter should output “Time Limit Exceeded” and exit immediately. If at any point the length of the current string exceeds 255 characters, your interpreter should immediately output “Memory Limit Exceeded” and exit immediately. Input The first line contains the starting string s ($1 <= |s| <= 255$). The second line contains an integer n ($1 <= n <= 20$), the number of substitution rules. The next n lines each contain a substitution rule of the form ‘A=B’ ($1 <= |A| <= 255, 0 <= |B| <= 255$), where A and B are strings containing only uppercase English letters. Output Print “Time Limit Exceeded” if the interpreter could perform more than 5\\, 000 transformations. Print “Memory Limit Exceeded” if the string length exceeds 255 characters at any point. Otherwise, print the value of the final string.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/aequalsb/file/statement/en/img-0001.jpg\" alt=\"/problems/aequalsb/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">A=B’s Header Image from <a href=\"https://store.steampowered.com/app/1720850/AB/\">its Steamstore page</a></div></div><p>After hours of playing the hit puzzle game A=B, you’vebecome an expert at transforming strings using substitutionrules. In A=B, players are challenged to manipulate stringsusing a minimalistic programming language that consists solelyof substitution instructions of the form ‘A=B’. Eachinstruction replaces occurrences of string ‘A’ with string ‘B’,allowing players to solve various problems—from simplecharacter replacements to more complex transformations likemultiplying binary numbers. Inspired by the game’s elegantsimplicity and the power of its single operation, you had anepiphany: “I could totally make this myself!”</p><p>With newfound inspiration, you decide to build your ownversion of the A=B interpreter. Your version will follow astrict sequence of substitution rules, carefully applying themone at a time until the string can’t change any further—oruntil it grows out of control! You decide to include safetylimits for memory and time, so your interpreter won’t run awayin an endless loop.</p><p>A=B’s interpreter works as follows: first, it reads astarting string, as well as an ordered list of rules to apply.Each rule is a string of the form ‘<span class=\"tex2jax_process\">$A$</span>=<span class=\"tex2jax_process\">$B$</span>’, where <span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> are strings of uppercase letterswithout spaces. They each have at most <span class=\"tex2jax_process\">$255$</span> characters. Note that<span class=\"tex2jax_process\">$B$</span> may be empty.</p><p>One <i class=\"itshape\">step</i> of your interpreter consistsof finding the first rule, <span class=\"tex2jax_process\">$A$</span>=<span class=\"tex2jax_process\">$B$</span>, such that the string <span class=\"tex2jax_process\">$A$</span> occurs in the current string. Thenyour interpreter should replace the earliest occurrence of<span class=\"tex2jax_process\">$A$</span> with <span class=\"tex2jax_process\">$B$</span> in the current string.</p><p>If your interpreter does not find any rule that can beapplied, then it should exit and output the current string.</p><p>If, after <span class=\"tex2jax_process\">$5\\, 000$</span>steps, it is still possible to apply some rule, then yourinterpreter should output “<tt class=\"ttfamily\">Time LimitExceeded</tt>” and exit immediately.</p><p>If at any point the length of the current string exceeds<span class=\"tex2jax_process\">$255$</span> characters, yourinterpreter should immediately output “<tt class=\"ttfamily\">Memory Limit Exceeded</tt>” and exitimmediately.</p><h2>Input</h2><p>The first line contains the starting string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq |s| \\leq 255$</span>).</p><p>The second line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span>), the number of substitution rules.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain a substitution rule of the form ‘<span class=\"tex2jax_process\">$A$</span>=<span class=\"tex2jax_process\">$B$</span>’ (<span class=\"tex2jax_process\">$1\\leq |A| \\leq 255, 0 \\leq |B| \\leq 255$</span>), where<span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> are strings containing onlyuppercase English letters.</p><h2>Output</h2><p>Print “<tt class=\"ttfamily\">Time Limit Exceeded</tt>” if theinterpreter could perform more than <span class=\"tex2jax_process\">$5\\, 000$</span> transformations.</p><p>Print “<tt class=\"ttfamily\">Memory Limit Exceeded</tt>” ifthe string length exceeds <span class=\"tex2jax_process\">$255$</span> characters at any point.</p><p>Otherwise, print the value of the final string.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the starting string <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq |s| \\leq 255$</span>).</p><p>The second line contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 20$</span>), the number of substitution rules.</p><p>The next <span class=\"tex2jax_process\">$n$</span> lines eachcontain a substitution rule of the form ‘<span class=\"tex2jax_process\">$A$</span>=<span class=\"tex2jax_process\">$B$</span>’ (<span class=\"tex2jax_process\">$1\\leq |A| \\leq 255, 0 \\leq |B| \\leq 255$</span>), where<span class=\"tex2jax_process\">$A$</span> and <span class=\"tex2jax_process\">$B$</span> are strings containing onlyuppercase English letters.</p>",
+    "text": "The first line contains the starting string s ($1 <= |s| <= 255). The second line contains an integer n (1 <= n <= 20), the number of substitution rules. The next n$ lines each contain a substitution rule of the form ‘A=B’ ($1 <= |A| <= 255, 0 <= |B| <= 255$), where A and B are strings containing only uppercase English letters."
+  },
+  "OutputSection": {
+    "html": "<p>Print “<tt class=\"ttfamily\">Time Limit Exceeded</tt>” if theinterpreter could perform more than <span class=\"tex2jax_process\">$5\\, 000$</span> transformations.</p><p>Print “<tt class=\"ttfamily\">Memory Limit Exceeded</tt>” ifthe string length exceeds <span class=\"tex2jax_process\">$255$</span> characters at any point.</p><p>Otherwise, print the value of the final string.</p>",
+    "text": "Print “Time Limit Exceeded” if the interpreter could perform more than 5\\, 000 transformations. Print “Memory Limit Exceeded” if the string length exceeds 255 characters at any point. Otherwise, print the value of the final string."
+  },
+  "SampleIO": [
+    {
+      "input": "CBACAB\n3\nBA=AB\nCA=AC\nCB=BC",
+      "output": "AABBCC"
+    },
+    {
+      "input": "A\n1\nA=AA",
+      "output": "Memory Limit Exceeded"
+    },
+    {
+      "input": "AB\n2\nAB=C\nC=AB",
+      "output": "Time Limit Exceeded"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Kelly Dance"
+    ],
+    "source": "CS@Mines High School Programming Competition 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "244",
+    "fullSolves": "27",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/crochetcompetition",
+  "ProblemTitle": "Crochet Competition",
+  "ProblemSlug": "crochetcompetition",
+  "ProblemDescription": "Crocheting. License: CC BY-SA 3.0 by floret on Wikimedia Commons. The National Crochet Pattern Competition (NCPC) is an annual team-based event for crocheters of all skill levels, from beginner to expert. Teams design, write, and crochet original patterns within a time limit, which can range from minutes to a full week depending on the complexity—sometimes spanning weekends. Contestants may take breaks to eat, sleep, or go home, but the timer continues running. NCPC has asked you to develop a system that calculates the total competition duration from the start and end times, provided with weekday, hour, and minute. The reported duration should be precise, correctly expressed in days, hours, and minutes, using as few components as necessary while minimizing the sum of the integer values. Input Input consists of two lines. The first line gives the competition’s start time. The second line gives the competition’s end time. Times are formatted as “Www HH:MM”, where Www is the three-letter weekday abbreviation: Mon, Tue, Wed, Thu, Fri, Sat, or Sun. HH the two-digit hour, from 00 to 23. MM is the two-digits minutes, from 00 to 59. If the start and end times are identical, the competition lasts exactly one week. Output Output the competition duration in days, hours, and minutes, using the singular or plural form as appropriate (e.g., 1 day, 2 days). List the components in order – days, hours, minutes – separating three components with commas and two with “and”; omit any component with a value of zero.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/crochetcompetition/file/statement/en/img-0001.jpg\" alt=\"/problems/crochetcompetition/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Crocheting. License: CC BY-SA 3.0 by floret on WikimediaCommons.</div></div><p>The National Crochet Pattern Competition (NCPC) is an annualteam-based event for crocheters of all skill levels, frombeginner to expert. Teams design, write, and crochet originalpatterns within a time limit, which can range from minutes to afull week depending on the complexity—sometimes spanningweekends. Contestants may take breaks to eat, sleep, or gohome, but the timer continues running.</p><p>NCPC has asked you to develop a system that calculates thetotal competition duration from the start and end times,provided with weekday, hour, and minute. The reported durationshould be precise, correctly expressed in days, hours, andminutes, using as few components as necessary while minimizingthe sum of the integer values.</p><h2>Input</h2><p>Input consists of two lines.</p><ul class=\"itemize\"><li><p>The first line gives the competition’s start time.</p></li><li><p>The second line gives the competition’s end time.</p></li></ul><p>Times are formatted as “<tt class=\"ttfamily\">WwwHH:MM</tt>”, where</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">Www</tt> is the three-letterweekday abbreviation: <tt class=\"ttfamily\">Mon</tt>,<tt class=\"ttfamily\">Tue</tt>, <tt class=\"ttfamily\">Wed</tt>, <tt class=\"ttfamily\">Thu</tt>,<tt class=\"ttfamily\">Fri</tt>, <tt class=\"ttfamily\">Sat</tt>, or <tt class=\"ttfamily\">Sun</tt>.</p></li><li><p><tt class=\"ttfamily\">HH</tt> the two-digit hour, from<span class=\"tex2jax_process\">$00$</span> to <span class=\"tex2jax_process\">$23$</span>.</p></li><li><p><tt class=\"ttfamily\">MM</tt> is the two-digits minutes,from <span class=\"tex2jax_process\">$00$</span> to<span class=\"tex2jax_process\">$59$</span>.</p></li></ul><p>If the start and end times are identical, the competitionlasts exactly one week.</p><h2>Output</h2><p>Output the competition duration in days, hours, and minutes,using the singular or plural form as appropriate (e.g., 1 day,2 days). List the components in order – days, hours, minutes –separating three components with commas and two with “and”;omit any component with a value of zero.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of two lines.</p><ul class=\"itemize\"><li><p>The first line gives the competition’s start time.</p></li><li><p>The second line gives the competition’s end time.</p></li></ul><p>Times are formatted as “<tt class=\"ttfamily\">WwwHH:MM</tt>”, where</p><ul class=\"itemize\"><li><p><tt class=\"ttfamily\">Www</tt> is the three-letterweekday abbreviation: <tt class=\"ttfamily\">Mon</tt>,<tt class=\"ttfamily\">Tue</tt>, <tt class=\"ttfamily\">Wed</tt>, <tt class=\"ttfamily\">Thu</tt>,<tt class=\"ttfamily\">Fri</tt>, <tt class=\"ttfamily\">Sat</tt>, or <tt class=\"ttfamily\">Sun</tt>.</p></li><li><p><tt class=\"ttfamily\">HH</tt> the two-digit hour, from<span class=\"tex2jax_process\">$00$</span> to <span class=\"tex2jax_process\">$23$</span>.</p></li><li><p><tt class=\"ttfamily\">MM</tt> is the two-digits minutes,from <span class=\"tex2jax_process\">$00$</span> to<span class=\"tex2jax_process\">$59$</span>.</p></li></ul><p>If the start and end times are identical, the competitionlasts exactly one week.</p>",
+    "text": "Input consists of two lines. The first line gives the competition’s start time. The second line gives the competition’s end time. Times are formatted as “Www HH:MM”, where Www is the three-letter weekday abbreviation: Mon, Tue, Wed, Thu, Fri, Sat, or Sun. HH the two-digit hour, from 00 to 23. MM is the two-digits minutes, from 00 to 59. If the start and end times are identical, the competition lasts exactly one week."
+  },
+  "OutputSection": {
+    "html": "<p>Output the competition duration in days, hours, and minutes,using the singular or plural form as appropriate (e.g., 1 day,2 days). List the components in order – days, hours, minutes –separating three components with commas and two with “and”;omit any component with a value of zero.</p>",
+    "text": "Output the competition duration in days, hours, and minutes, using the singular or plural form as appropriate (e.g., 1 day, 2 days). List the components in order – days, hours, minutes – separating three components with commas and two with “and”; omit any component with a value of zero."
+  },
+  "SampleIO": [
+    {
+      "input": "Mon 08:00\nMon 15:00",
+      "output": "7 hours"
+    },
+    {
+      "input": "Mon 10:00\nWed 08:59",
+      "output": "1 day, 22 hours, 59 minutes"
+    },
+    {
+      "input": "Fri 20:00\nMon 08:00",
+      "output": "2 days and 12 hours"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.8",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Rudy Matela",
+      "Thore Husfeldt"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "191",
+    "fullSolves": "285",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

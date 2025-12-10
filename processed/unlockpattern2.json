@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/unlockpattern2",
+  "ProblemTitle": "Unlock Pattern II",
+  "ProblemSlug": "unlockpattern2",
+  "ProblemDescription": "Many phones use a nine-pivot unlock pattern. The nine pivots are arranged as a $3 * 3 grid, and numbered from 1 to 9$ as shown in the figure. The unlock pattern is a single stroke that starts at any pivot and visits each pivot exactly once. The stroke goes in a straight line segment between each pair of consecutive pivots. It may pass a pivot multiple times but only the first time counts as a visit. The phone unlocks if the pivots are visited in a predefined secret order. The figure illustrates an unlock pattern of $2 \\rightarrow 5 \\rightarrow 3 \\rightarrow 6 \\rightarrow 7 \\rightarrow 4 \\rightarrow 1 \\rightarrow 8 \\rightarrow 9$. Due to physical constraints, it is not possible for the stroke to pass but not visit a pivot if it has not been visited before. For instance, a pattern that starts with $1 \\rightarrow 7 \\rightarrow \\dots $ is invalid because it must visit pivot 4 before visiting pivot 7. However, starting with $4 \\rightarrow 1 \\rightarrow 7 \\dots $ is fine because pivot 4 is already visited when the stroke passes it again. Consider the directional changes along the unlock pattern. The pattern may take a left turn (‘L’), a right turn (‘R’), go straight (‘S’), or turn around (‘A’) at each pivot except for the first and the last pivot. If we write down the directional changes into one string, we get a string of length seven. This is the turn sequence of the unlock pattern. The turn sequence of the unlock pattern shown in the figure is “LRRRSRL”. Given a turn sequence, with some of the directional changes replaced by question marks (‘?’), which mean we can take any direction at those pivots, how many different unlock patterns are consistent with this turn sequence? Input The input has a single string of length seven. The string consists of characters ‘L’, ‘R’, ‘S’, ‘A’ and ‘?’ that describe the directional changes at the pivots in the order of their visit. Output Output the number of different unlock patterns that have a turn sequence matching the input.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/unlockpattern2/file/statement/en/img-0001.png\" alt=\"/problems/unlockpattern2/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div>Many phones use a nine-pivot unlock pattern. The ninepivots are arranged as a <span class=\"tex2jax_process\">$3\\times 3$</span> grid, and numbered from <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$9$</span> as shown in the figure. The unlockpattern is a single stroke that starts at any pivot and visitseach pivot exactly once. The stroke goes in a straight linesegment between each pair of consecutive pivots. It may pass apivot multiple times but only the first time counts as a visit.The phone unlocks if the pivots are visited in a predefinedsecret order. The figure illustrates an unlock pattern of<span class=\"tex2jax_process\">$2 \\rightarrow 5 \\rightarrow 3\\rightarrow 6 \\rightarrow 7 \\rightarrow 4 \\rightarrow 1\\rightarrow 8 \\rightarrow 9$</span>. Due to physicalconstraints, it is not possible for the stroke to pass but notvisit a pivot if it has not been visited before. For instance,a pattern that starts with <span class=\"tex2jax_process\">$1\\rightarrow 7 \\rightarrow \\dots $</span> is invalid because itmust visit pivot <span class=\"tex2jax_process\">$4$</span>before visiting pivot <span class=\"tex2jax_process\">$7$</span>.However, starting with <span class=\"tex2jax_process\">$4\\rightarrow 1 \\rightarrow 7 \\dots $</span> is fine becausepivot <span class=\"tex2jax_process\">$4$</span> is alreadyvisited when the stroke passes it again.<p>Consider the directional changes along the unlock pattern.The pattern may take a left turn (‘<tt class=\"tt\">L</tt>’), aright turn (‘<tt class=\"tt\">R</tt>’), go straight (‘<tt class=\"tt\">S</tt>’), or turn around (‘<tt class=\"tt\">A</tt>’) at eachpivot except for the first and the last pivot. If we write downthe directional changes into one string, we get a string oflength seven. This is the <i class=\"it\">turn sequence</i> ofthe unlock pattern. The turn sequence of the unlock patternshown in the figure is “<tt class=\"tt\">LRRRSRL</tt>”.</p><p>Given a turn sequence, with some of the directional changesreplaced by question marks (‘<tt class=\"tt\">?</tt>’), whichmean we can take any direction at those pivots, how manydifferent unlock patterns are consistent with this turnsequence?</p><h2>Input</h2><p>The input has a single string of length seven. The stringconsists of characters ‘<tt class=\"tt\">L</tt>’, ‘<tt class=\"tt\">R</tt>’, ‘<tt class=\"tt\">S</tt>’, ‘<tt class=\"tt\">A</tt>’and ‘<tt class=\"tt\">?</tt>’ that describe the directionalchanges at the pivots in the order of their visit.</p><h2>Output</h2><p>Output the number of different unlock patterns that have aturn sequence matching the input.</p>",
+  "InputSection": {
+    "html": "<p>The input has a single string of length seven. The stringconsists of characters ‘<tt class=\"tt\">L</tt>’, ‘<tt class=\"tt\">R</tt>’, ‘<tt class=\"tt\">S</tt>’, ‘<tt class=\"tt\">A</tt>’and ‘<tt class=\"tt\">?</tt>’ that describe the directionalchanges at the pivots in the order of their visit.</p>",
+    "text": "The input has a single string of length seven. The string consists of characters ‘L’, ‘R’, ‘S’, ‘A’ and ‘?’ that describe the directional changes at the pivots in the order of their visit."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of different unlock patterns that have aturn sequence matching the input.</p>",
+    "text": "Output the number of different unlock patterns that have a turn sequence matching the input."
+  },
+  "SampleIO": [
+    {
+      "input": "LRRRSRL",
+      "output": "44"
+    },
+    {
+      "input": "??AS???",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "The 5th ProgNova Programming Contest (2020)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "949",
+    "fullSolves": "104",
+    "ratio": "62%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

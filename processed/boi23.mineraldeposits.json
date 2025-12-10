@@ -1,0 +1,70 @@
+{
+  "URL": "https://open.kattis.com/problems/boi23.mineraldeposits",
+  "ProblemTitle": "Mineral deposits",
+  "ProblemSlug": "boi23.mineraldeposits",
+  "ProblemDescription": "Eroding mud face exposing new minerals. Photo: Michael D. Turnbull, licence: CC BY-SA. You handle signal processing for an extra-terrestrial mining company, and your vessel is currently approaching an asteroid. Preliminary scans show the presence of k mineral deposits on the asteroid, but their precise locations are unknown. The surface of the asteroid can be seen as a grid of integer coordinates. Each of the mineral deposits is located at unknown integer coordinates such that the ith deposit has coordinates (x_ i, y_ i) with -b \\le x_ i \\le b and -b\\le y_ i \\le b for some integer b corresponding to the size of your initial scan. To determine the precise locations of the mineral deposits, you may send probes to the surface of the asteroid. The probes are sent out in waves of several probes at once. Say you sent a wave of d probes to the surface at coordinates (s_ j,t_ j) for 1<= j<= d. When a probe arrives at its coordinates, it determines the Manhattan distances to each of the k mineral deposits and sends the distances back to the ship. All data packets arrive at the same time, and it is not possible to determine which probes returned which distances. Thus the wave returns the k* d integer distances\\[ |x_ i-s_ j| + |y_ i - t_ j| \\qquad \\text {for all } i \\in \\{ 1,\\ldots ,k\\} \\text { and } j \\in \\{ 1,\\ldots ,d\\} \\, . \\] You need to minimise the number of waves of probes that is sent to the surface. Interaction This is an interactive problem. Interaction begins with you reading a single line containing three integers b, k, and w: the grid’s boundary b, the number k of mineral deposits, and the maximum number w of waves you may send. You then ask at most w queries, each corresponding to a wave. A query consists of ? followed by 2d integers separated by space, such as “? s_1 t_1 *s s_ d t_ d”, where the number d of probes in this wave must satisfy $1<= d<= 2000. The values (s_ i,t_ i)$ are interpreted as the coordinates of the ith probe and must satisfy $-10^8 <= s_ i <= 10^8 and -10^8 <= t_ i <= 10^8$. The response is a single line with $k * d$ integers in non-decreasing order: the Manhattan distances between all pairs of mineral deposits and probe coordinates. The total number of probes across all waves may not exceed $2* 10^4.$ Interaction ends with you printing a single line consisting of ! followed by k points $x_1, y_1, x_2, y_2, \\ldots x_ k, y_ k$, separated by space. This must be your last line of output. Your submission is considered correct if you print all locations of the mineral deposits. You may print them in any order. Constraints and Scoring We always have $1<= b <= 10^8, 1 <= k <= 20, and 2 \\le w \\le 10^4$. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 16 $k = 1, w = 10^4$ 2 19 w \\ge 500 3 11 w \\ge 210 4 13 w \\ge 130 5 14 w \\ge 3, b \\le 10^4 6 14 w \\ge 3, b \\le 10^7 7 13 No further constraints Example In this example, there are k=2 mineral deposits at positions (1,2) and (-3,-2), shown as red stars. In the first wave, you might send d=3 probes to (-4,-3), (-1, 0), and (2,-1), shown as black dots. This wave would return the 6 distances\\[ 2, 4, 4, 4, 6, 10\\, . \\] In the next wave, you might send d=2 probes to (1,2) and (0,-2). This wave would return the 4 distances\\[ 0, 3, 5, 8\\, . \\] 4 2 10 ? -4 -3 -1 0 2 -1 2 4 4 4 6 10 ? 1 2 0 -2 0 3 5 8 ! 1 2 -3 -2",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/boi23.mineraldeposits/file/statement/en/img-0001.jpg\" alt=\"/problems/boi23.mineraldeposits/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Eroding mud face exposing new minerals. Photo: Michael D.Turnbull, licence: CC BY-SA.</div></div><p>You handle signal processing for an extra-terrestrial miningcompany, and your vessel is currently approaching an asteroid.Preliminary scans show the presence of <span class=\"tex2jax_process\">$k$</span>&nbsp;mineral deposits on theasteroid, but their precise locations are unknown.</p><p>The surface of the asteroid can be seen as a grid of integercoordinates. Each of the mineral deposits is located at unknowninteger coordinates such that the <span class=\"tex2jax_process\">$i$</span>th deposit has coordinates<span class=\"tex2jax_process\">$(x_ i, y_ i)$</span> with<span class=\"tex2jax_process\">$-b \\le x_ i \\le b$</span> and<span class=\"tex2jax_process\">$-b\\le y_ i \\le b$</span> forsome integer <span class=\"tex2jax_process\">$b$</span>corresponding to the size of your initial scan.</p><p>To determine the precise locations of the mineral deposits,you may send probes to the surface of the asteroid. The probesare sent out in waves of several probes at once.</p><p>Say you sent a wave of <span class=\"tex2jax_process\">$d$</span>&nbsp;probes to the surface atcoordinates <span class=\"tex2jax_process\">$(s_ j,t_ j)$</span>for <span class=\"tex2jax_process\">$1\\leq j\\leq d$</span>. Whena probe arrives at its coordinates, it determines the Manhattandistances to each of the <span class=\"tex2jax_process\">$k$</span>&nbsp;mineral deposits and sendsthe distances back to the ship. All data packets arrive at thesame time, and it is not possible to determine which probesreturned which distances. Thus the wave returns the<span class=\"tex2jax_process\">$k\\cdot d$</span> integerdistances</p><span class=\"tex2jax_process\">\\[ |x_ i-s_ j| + |y_i - t_ j| \\qquad \\text {for all } i \\in \\{ 1,\\ldots ,k\\} \\text{ and } j \\in \\{ 1,\\ldots ,d\\} \\, . \\]</span><p>You need to minimise the number of waves of probes that issent to the surface.</p><h2>Interaction</h2><p>This is an interactive problem. Interaction begins with youreading a single line containing three integers <span class=\"tex2jax_process\">$b$</span>, <span class=\"tex2jax_process\">$k$</span>, and <span class=\"tex2jax_process\">$w$</span>: the grid’sboundary&nbsp;<span class=\"tex2jax_process\">$b$</span>, thenumber&nbsp;<span class=\"tex2jax_process\">$k$</span> of mineraldeposits, and the maximum number&nbsp;<span class=\"tex2jax_process\">$w$</span> of waves you may send.</p><p>You then ask at most <span class=\"tex2jax_process\">$w$</span> queries, each corresponding to awave. A query consists of <tt class=\"ttfamily\">?</tt> followedby <span class=\"tex2jax_process\">$2d$</span> integers separatedby space, such as “<tt class=\"ttfamily\">?</tt> <span class=\"tex2jax_process\">$s_1$</span> <span class=\"tex2jax_process\">$t_1$</span> <span class=\"tex2jax_process\">$\\cdots $</span> <span class=\"tex2jax_process\">$s_ d$</span> <span class=\"tex2jax_process\">$t_ d$</span>”, where thenumber&nbsp;<span class=\"tex2jax_process\">$d$</span> of probesin this wave must satisfy <span class=\"tex2jax_process\">$1\\leqd\\leq 2000$</span>. The values <span class=\"tex2jax_process\">$(s_ i,t_ i)$</span> are interpreted as thecoordinates of the <span class=\"tex2jax_process\">$i$</span>thprobe and must satisfy <span class=\"tex2jax_process\">$-10^8\\leq s_ i \\leq 10^8$</span> and <span class=\"tex2jax_process\">$-10^8 \\leq t_ i \\leq 10^8$</span>. Theresponse is a single line with <span class=\"tex2jax_process\">$k\\cdot d$</span> integers in non-decreasing order: the Manhattandistances between all pairs of mineral deposits and probecoordinates. The total number of probes across all waves maynot exceed <span class=\"tex2jax_process\">$2\\cdot10^4.$</span></p><p>Interaction ends with you printing a single line consistingof <tt class=\"ttfamily\">!</tt> followed by <span class=\"tex2jax_process\">$k$</span> points <span class=\"tex2jax_process\">$x_1, y_1, x_2, y_2, \\ldots x_ k, y_k$</span>, separated by space. This must be your last line ofoutput.</p><p>Your submission is considered correct if you print alllocations of the mineral deposits. You may print them in anyorder.</p><h2>Constraints and Scoring</h2><p>We always have <span class=\"tex2jax_process\">$1\\leq b \\leq10^8$</span>, <span class=\"tex2jax_process\">$1 \\leq k \\leq20$</span>, and <span class=\"tex2jax_process\">$2 \\le w \\le10^4$</span>.</p><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$16$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$k = 1, w =10^4$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$19$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$w \\ge 500$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$11$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$w \\ge 210$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$13$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$w \\ge 130$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$14$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$w \\ge 3$</span>,<span class=\"tex2jax_process\">$b \\le 10^4$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$6$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$14$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$w \\ge 3$</span>,<span class=\"tex2jax_process\">$b \\le 10^7$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$7$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$13$</span></p></td><td style=\"text-align:left\"><p><em>No further constraints</em></p></td></tr></tbody></table><h2>Example</h2><p><img src=\"/problems/boi23.mineraldeposits/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.6\\textwidth ]{img/sample1.pdf}\" style=\"width:60.00%\"></p><p>In this example, there are <span class=\"tex2jax_process\">$k=2$</span> mineral deposits at positions<span class=\"tex2jax_process\">$(1,2)$</span> and <span class=\"tex2jax_process\">$(-3,-2)$</span>, shown as red stars. In thefirst wave, you might send <span class=\"tex2jax_process\">$d=3$</span> probes to <span class=\"tex2jax_process\">$(-4,-3)$</span>, <span class=\"tex2jax_process\">$(-1, 0)$</span>, and <span class=\"tex2jax_process\">$(2,-1)$</span>, shown as black dots. Thiswave would return the <span class=\"tex2jax_process\">$6$</span>distances</p><span class=\"tex2jax_process\">\\[ 2, 4, 4, 4, 6,10\\, . \\]</span><p>In the next wave, you might send <span class=\"tex2jax_process\">$d=2$</span> probes to <span class=\"tex2jax_process\">$(1,2)$</span> and <span class=\"tex2jax_process\">$(0,-2)$</span>. This wave would return the<span class=\"tex2jax_process\">$4$</span>distances</p><span class=\"tex2jax_process\">\\[ 0, 3, 5, 8\\, .\\]</span><div class=\"sampleinteractionread\"><pre> 4 2 10</pre></div><div class=\"sampleinteractionwrite\"><pre> ? -4 -3 -1 0 2 -1</pre></div><div class=\"sampleinteractionread\"><pre> 2 4 4 4 6 10</pre></div><div class=\"sampleinteractionwrite\"><pre> ? 1 2 0 -2</pre></div><div class=\"sampleinteractionread\"><pre> 0 3 5 8</pre></div><div class=\"sampleinteractionwrite\"><pre> ! 1 2 -3 -2</pre></div>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.8 - 9.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Daniel Rutschmann",
+      "David Rasmussen Lolck"
+    ],
+    "source": "BOI 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "2774",
+    "fullSolves": "8",
+    "ratio": "5%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "de",
+        "name": "Deutsch"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "et",
+        "name": "Eesti"
+      },
+      {
+        "code": "fi",
+        "name": "Suomalainen"
+      },
+      {
+        "code": "lt",
+        "name": "Lietuvių kalba"
+      },
+      {
+        "code": "lv",
+        "name": "Latviešu valoda"
+      },
+      {
+        "code": "pl",
+        "name": "Polszczyzna"
+      },
+      {
+        "code": "uk",
+        "name": "Українська"
+      }
+    ]
+  }
+}

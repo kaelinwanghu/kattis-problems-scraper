@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/haltinghelicopter",
+  "ProblemTitle": "Halting Helicopter",
+  "ProblemSlug": "haltinghelicopter",
+  "ProblemDescription": "Whoah, that was quite the scare! Harjawaldar, a helicopter test pilot, did a miraculous save and managed to land the prototype helicopter with only minor damages. Today’s test run was for the helicopter producer Beeswax Corp, which needed help verifying that their new prototype could reach its expected altitude. The entire helicopter stopped reacting to any input after a certain height, causing the helicopter to quickly lose both height and a bit of stability. Fortunately, Harjawaldar had prepared for that outcome and managed to regain enough stability and lift to avoid the worst. Beeswax Corp was of course saddened by the results, but was happy that Harjawaldar could provide them with the data they needed. However, while it’s none of Harjawaldar’s beeswax, he experienced a similar incident in the past, so he dared to ask their CTO Ikaros a simple question: “How’d you solve the icing problem?” “Icing problem?” Ikaros replied It turns out Ikaros is somewhat surprised that cold temperatures were a problem at high altitudes, and not heat. This isn’t surprising for the rest of the team, though they’re interested in the exact altitude where Harjawaldar experienced the system malfunction. Trouble is, they forgot to install an altimeter in the helicopter! Fortunately, it is possible to dig this information out of the helicopter “crash” log, though it’s not easy. The altitude at any specific time t is defined as\\[ h(t) = \\left(\\sum _{i=1}^{N-1} c_ it^ i\\right) - c_ Nt^ N \\] Higher-order polynomials aren’t Harjawaldar’s strong suit, so he has called you for help. Can you find the time h(t) is the highest? Harjawaldar is able to compute h(t) himself, as long as he knows what t is. Input The first line contains a single integer N, the degree of the expression. On the next line, N integers $c_1, \\ldots c_ N$ follow, representing the coefficients for the terms c_ it^ i. Output Output the value $0 <= t which maximises h(t)$. Your answer must have an absolute or relative error of at most 10^{-8}. Limits $1 < N <= 10$ $0 < c_ i <= 100$",
+  "ProblemDescriptionHtml": "<p>Whoah, that was quite the scare! Harjawaldar, a helicoptertest pilot, did a miraculous save and managed to land theprototype helicopter with only minor damages.</p><p>Today’s test run was for the helicopter producer BeeswaxCorp, which needed help verifying that their new prototypecould reach its expected altitude. The entire helicopterstopped reacting to any input after a certain height, causingthe helicopter to quickly lose both height and a bit ofstability. Fortunately, Harjawaldar had prepared for thatoutcome and managed to regain enough stability and lift toavoid the worst.</p><p>Beeswax Corp was of course saddened by the results, but washappy that Harjawaldar could provide them with the data theyneeded. However, while it’s none of Harjawaldar’s beeswax, heexperienced a similar incident in the past, so he dared to asktheir CTO Ikaros a simple question:</p><blockquote class=\"quote\">“How’d you solve the icing problem?”<br>“Icing problem?” Ikaros replied</blockquote><p>It turns out Ikaros is somewhat surprised that coldtemperatures were a problem at high altitudes, and not heat.This isn’t surprising for the rest of the team, though they’reinterested in the exact altitude where Harjawaldar experiencedthe system malfunction. Trouble is, they forgot to install analtimeter in the helicopter!</p><p>Fortunately, it is possible to dig this information out ofthe helicopter “crash” log, though it’s not easy. The altitudeat any specific time <span class=\"tex2jax_process\">$t$</span>is defined as</p><span class=\"tex2jax_process\">\\[ h(t) =\\left(\\sum _{i=1}^{N-1} c_ it^ i\\right) - c_ Nt^ N \\]</span><p>Higher-order polynomials aren’t Harjawaldar’s strong suit,so he has called you for help. Can you find the time<span class=\"tex2jax_process\">$h(t)$</span> is the highest?Harjawaldar is able to compute <span class=\"tex2jax_process\">$h(t)$</span> himself, as long as he knowswhat <span class=\"tex2jax_process\">$t$</span> is.</p><h2>Input</h2><p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span>, the degree of the expression. Onthe next line, <span class=\"tex2jax_process\">$N$</span>integers <span class=\"tex2jax_process\">$c_1, \\ldots c_N$</span> follow, representing the coefficients for the terms<span class=\"tex2jax_process\">$c_ it^ i$</span>.</p><h2>Output</h2><p>Output the value <span class=\"tex2jax_process\">$0 \\leqt$</span> which maximises <span class=\"tex2jax_process\">$h(t)$</span>. Your answer must have anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-8}$</span>.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 &lt; N \\leq10$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; c_ i \\leq100$</span></p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line contains a single integer <span class=\"tex2jax_process\">$N$</span>, the degree of the expression. Onthe next line, <span class=\"tex2jax_process\">$N$</span>integers <span class=\"tex2jax_process\">$c_1, \\ldots c_N$</span> follow, representing the coefficients for the terms<span class=\"tex2jax_process\">$c_ it^ i$</span>.</p>",
+    "text": "The first line contains a single integer N, the degree of the expression. On the next line, N integers $c_1, \\ldots c_ N$ follow, representing the coefficients for the terms c_ it^ i."
+  },
+  "OutputSection": {
+    "html": "<p>Output the value <span class=\"tex2jax_process\">$0 \\leqt$</span> which maximises <span class=\"tex2jax_process\">$h(t)$</span>. Your answer must have anabsolute or relative error of at most <span class=\"tex2jax_process\">$10^{-8}$</span>.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$1 &lt; N \\leq10$</span></p></li><li><p><span class=\"tex2jax_process\">$0 &lt; c_ i \\leq100$</span></p></li></ul>",
+    "text": "Output the value $0 <= t which maximises h(t)$. Your answer must have an absolute or relative error of at most 10^{-8}. Limits $1 < N <= 10$ $0 < c_ i <= 100$"
+  },
+  "SampleIO": [
+    {
+      "input": "2\n1 1",
+      "output": "0.5"
+    },
+    {
+      "input": "3\n1 2 3",
+      "output": "0.62283903"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "440",
+    "fullSolves": "10",
+    "ratio": "59%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

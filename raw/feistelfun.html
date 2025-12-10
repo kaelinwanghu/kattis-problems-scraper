@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Feistel Fun &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Feistel Fun
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Feistel Fun</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Feistel Fun</h1>
+                                                                                    
+  <div class="problembody">
+    <p>A <em>Feistel network</em>, named after IBM researcher Horst
+    Feistel (1915–1990), is an important structure often used in
+    the design of symmetric-key ciphers known as <em>block
+    ciphers</em>. A block cipher encrypts binary data in
+    (relatively large) fixed-length chunks called <em>blocks</em>.
+    For a block cipher based on the Feistel network structure, the
+    block size must be <em>even</em>, i.e., equal to <span class=
+    "tex2jax_process">$2n$</span>, where <span class=
+    "tex2jax_process">$n$</span> is a positive integer.</p>
+    <p>As is the case for many block ciphers, a Feistel network
+    block cipher encrypts its input block (the <em>plaintext</em>)
+    to produce an output block (the <em>ciphertext</em>) by
+    repeatedly applying a simpler encryption step called a
+    <em>round</em>. (The number of round iterations is chosen by
+    the cipher designer(s) to balance various criteria such as
+    security and speed.) A single round takes in a block and
+    outputs a block, i.e., it maps <span class=
+    "tex2jax_process">$\{ 0,1\} ^{2n}$</span> to <span class=
+    "tex2jax_process">$\{ 0,1\} ^{2n}$</span>, where <span class=
+    "tex2jax_process">$\{ 0,1\} ^ b$</span> denotes the set of all
+    <span style="width:" class="mbox"><span class=
+    "tex2jax_process">$b$</span>-bit</span> vectors. Internally, a
+    round makes use of a <em>round function</em>, <span class=
+    "tex2jax_process">$f$</span>, that maps <span class=
+    "tex2jax_process">$\{ 0,1\} ^{n}$</span> to <span class=
+    "tex2jax_process">$\{ 0,1\} ^{n}$</span>, i.e., <span class=
+    "tex2jax_process">$f$</span> operates on <em>half blocks</em>.
+    Here is what happens in a single round:</p>
+    <ol class="enumerate">
+      <li>
+        <p><span class="tex2jax_process">$f$</span> is applied to
+        the right half of the input block</p>
+      </li>
+      <li>
+        <p>the resulting output of <span class=
+        "tex2jax_process">$f$</span> is combined with the left half
+        of the input block via bitwise XOR (<span class=
+        "tex2jax_process">$\oplus $</span>)</p>
+      </li>
+      <li>
+        <p>the right half of the output block is the the
+        <span class="tex2jax_process">$n$</span>-bit vector
+        produced by this XOR operation</p>
+      </li>
+      <li>
+        <p>the left half of the output block is a copy of the right
+        half of the input block</p>
+      </li>
+    </ol>
+    <p>Symbolically, if the <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$2n$</span>-bit</span>
+    round input is denoted <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$(x,y)$</span></span>,
+    where <span class="tex2jax_process">$x$</span> is the left half
+    and <span class="tex2jax_process">$y$</span> is the right half,
+    then the round output is <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$(y, x \oplus
+    f(y))$</span></span>.</p>
+    <p>The properties of a Feistel network block cipher depend
+    critically on the choice of the round function, <span class=
+    "tex2jax_process">$f$</span>, for which there are many options,
+    but we will make a simplifying assumption: the round function
+    is just multiplication of its <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$n$</span>-bit</span>
+    input with a fixed <span class="tex2jax_process">$n \times
+    n$</span> binary matrix, <span class=
+    "tex2jax_process">$M$</span>.<a href="#a0000000006" class=
+    "footnote"><sup class="footnotemark">1</sup></a> Note that all
+    values are restricted to <span class="tex2jax_process">$\{
+    0,1\} $</span>, so any intermediate integer produced during
+    vector-matrix multiplication (or matrix-matrix multiplication)
+    must be reduced <span class="tex2jax_process">$(\mathrm{mod}~
+    2)$</span>. For example,</p><span class="tex2jax_process">\[ (1
+    \, \ 0 \, \ 1 \, \ 1) \begin{pmatrix} 0 &amp; 1 &amp; 1 &amp; 0
+    \\ 1 &amp; 0 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 0 &amp; 1 \\ 1
+    &amp; 1 &amp; 1 &amp; 0 \end{pmatrix} \ = \ (1 \, \ 1\, \ 0\, \
+    1) \]</span>
+    <p>The <em>order</em> of an <span class="tex2jax_process">$n
+    \times n$</span> matrix <span class=
+    "tex2jax_process">$M$</span> is the smallest positive integer
+    <span class="tex2jax_process">$m$</span> such that <span class=
+    "tex2jax_process">$M^ m = I_ n$</span>, where <span class=
+    "tex2jax_process">$I_ n$</span> is the <span class=
+    "tex2jax_process">$n \times n$</span> identity matrix, and
+    <span class="tex2jax_process">$M^ m$</span> denotes
+    <span class="tex2jax_process">$M$</span> multiplied by itself
+    <span class="tex2jax_process">$m$</span>&nbsp;times.</p>
+    <p>All of this leads to a very interesting question. Given the
+    order <span class="tex2jax_process">$m \geq 1$</span> of the
+    matrix <span class="tex2jax_process">$M$</span> used in the
+    round function, will the cipher become the identity mapping
+    after a finite number of rounds, and, if so, what is the
+    minimum number of rounds required to make this happen? A cipher
+    is the identity mapping if every plaintext encrypts to itself.
+    For example, if <span class="tex2jax_process">$m=2$</span>,
+    Figure&nbsp;<span class="tex2jax_process">$1$</span> shows that
+    the Feistel network cipher we have described becomes the
+    identity mapping after <span class="tex2jax_process">$6$</span>
+    rounds (since the plaintext, <span class=
+    "tex2jax_process">$(x,y)$</span>, is always equal to the
+    ciphertext).</p>
+    <div id="a0000000007" class="figure">
+      <center>
+        <img src=
+        "/problems/feistelfun/file/statement/en/img-0001.png" alt=
+        "\includegraphics[width=0.6\textwidth ]{6rounds}" style=
+        "width:60.00%">
+        <div class="caption">
+          <b>Figure 1</b>: When <span class=
+          "tex2jax_process">$m=2$</span>, the cipher becomes the
+          identity mapping after <span class=
+          "tex2jax_process">$6$</span> rounds
+        </div>
+      </center>
+    </div>
+    <h2>Input</h2>
+    <p>The input consists of a single positive integer,
+    <span class="tex2jax_process">$m$</span> <span style="width:"
+    class="mbox"><span class="tex2jax_process">$(m \leq
+    40)$</span></span>, the order of the matrix <span class=
+    "tex2jax_process">$M$</span> used in the round function of the
+    Feistel network block cipher described above.<a href=
+    "#a0000000008" class="footnote"><sup class=
+    "footnotemark">2</sup></a></p>
+    <h2>Output</h2>
+    <p>Output a single positive integer, the minimum number of
+    rounds required for the cipher to become the identity mapping.
+    For the values of <span class="tex2jax_process">$m$</span>
+    under consideration, this is guaranteed to happen after a
+    finite number of rounds.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>1
+</pre>
+        </td>
+        <td>
+          <pre>3
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+</pre>
+        </td>
+        <td>
+          <pre>6
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <div class="footnotes">
+    <p><b>Footnotes</b></p>
+    <ol>
+      <li id="a0000000006">Anyone familiar with symmetric-key
+      cryptography knows that using matrix multiplication for
+      <span class="tex2jax_process">$f$</span> is a <em>really bad
+      idea</em>, but our goal here is the creation of an
+      interesting programming competition problem, not a
+      cryptographically strong cipher. Such a person will also
+      notice that we are completely ignoring <em>keys</em>.</li>
+      <li id="a0000000008">As an assurance that we are not dealing
+      with non-existent mathematical objects, note that it is not
+      hard to prove that whenever <span class="tex2jax_process">$n
+      \geq m$</span>, there exist <span class="tex2jax_process">$n
+      \times n$</span> binary matrices of order&nbsp;<span class=
+      "tex2jax_process">$m$</span>.</li>
+    </ol>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="feistelfun"
+                                                                                        data-submit-url="/problems/feistelfun/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="5247382563531271198532757861683291774347"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_hard">7.5</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Hard</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/feistelfun/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/feistelfun/file/statement/samples.zip" class="flex gap-3" download="feistelfun.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Liam%20Keliher">Liam Keliher</a></span><span class="flex gap-3"><a href="/problem-sources/Mount%20Allison%20Programming%20Showdown%20%28MAPS%202019%29">Mount Allison Programming Showdown (MAPS 2019)</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="99f310877b3e8ccba3f2fdb995f50241457a813083dcd10144a64c1c29b6cfc4" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

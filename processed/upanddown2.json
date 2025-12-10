@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/upanddown2",
+  "ProblemTitle": "Up and Down",
+  "ProblemSlug": "upanddown2",
+  "ProblemDescription": "This problem is based on a children’s game, Chutes and Ladders, where players take turns jumping a number of steps along a path. If they land on the base of a ladder, they rise to the top of the ladder in the same turn. If they land at the top of a chute, they slide down to the bottom in the same turn. The idea is to get to the final step on the path. In the children’s game the number of steps to move in a turn is determined randomly, so the game requires no decisions. In the version here, Up and Down, players get to choose the number of steps to jump forward in each turn. Both figures below show spaces numbered from 0 to 28, with several chutes and ladders. They show two different possible sequences of moves, assuming jumps of 1, 2 or 3 are allowed. Each jump is illustrated starting at a gray dot and ending at an arrowhead, jumping 1–3 places ahead, sometimes ending there, and sometimes shifting up a ladder or down a chute. Figure 1 Figure 2 The players in Figures 1 and 2 finish in 5 and 4 turns respectively. Figure 2 demonstrates the minimum number of turns for this path configuration and a maximum jump of 3. It gets harder to figure out the best path if there are more chutes and ladders and many more spaces along the path! Be careful of your algorithm, given the large limit on the number of spaces specified below. Input The input will consist of one to twenty data sets, followed by a line containing only 0. The first line of a dataset contains three space-separated integers w\\ s\\ p, where: w is the number of the winning space, $3 <= w <= 1{,}000{,}000{,}000$, s is the maximum number of spaces to jump in each turn, 2 <= s <= 6, p is the total number of chutes and ladders, 1 <= p <= 40. The next p lines each contain a pair of integers $b_i\\ e_i$, indicating a chute or ladder from space b_i to space e_i. A jump that lands on b_i actually ends at e_i. All integers are positive and less than w. No integer appears more than once among the 2p values. The numbers b_i are in increasing order. It is guaranteed that it is possible to reach space w from space 0. Numbers in the lines are separated by either a single space or a newline. Output For each dataset, output a single line containing the minimum number of turns it takes to start at space 0 and reach space w, using only jumps of size at most s.",
+  "ProblemDescriptionHtml": "<p>This problem is based on a children’s game, <i class=\"itshape\">Chutes and Ladders</i>, where players take turnsjumping a number of steps along a path. If they land on thebase of a ladder, they rise to the top of the ladder in thesame turn. If they land at the top of a chute, they slide downto the bottom in the same turn. The idea is to get to the finalstep on the path.</p><p>In the children’s game the number of steps to move in a turnis determined randomly, so the game requires no decisions. Inthe version here, <b class=\"bfseries\">Up and Down</b>, playersget to choose the number of steps to jump forward in each turn.Both figures below show spaces numbered from 0 to 28, withseveral chutes and ladders. They show two different possiblesequences of moves, assuming jumps of 1, 2 or 3 are allowed.Each jump is illustrated starting at a gray dot and ending atan arrowhead, jumping 1–3 places ahead, sometimes ending there,and sometimes shifting up a ladder or down a chute.</p><center><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:center\"><p><img src=\"/problems/upanddown2/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{oneTry.png}\" style=\"width:40.00%\"></p></td><td style=\"text-align:center\"><p><img src=\"/problems/upanddown2/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{best.png}\" style=\"width:40.00%\"></p></td></tr><tr><td style=\"text-align:center\"><p>Figure 1</p></td><td style=\"text-align:center\"><p>Figure 2</p></td></tr></tbody></table></center><p>The players in Figures 1 and 2 finish in 5 and 4 turnsrespectively. Figure 2 demonstrates the minimum number of turnsfor this path configuration and a maximum jump of 3.</p><p>It gets harder to figure out the best path if there are morechutes and ladders and many more spaces along the path! Becareful of your algorithm, given the large limit on the numberof spaces specified below.</p><h3>Input</h3><p>The input will consist of one to twenty data sets, followedby a line containing only <tt class=\"ttfamily\">0</tt>.</p><p>The first line of a dataset contains three space-separatedintegers <span class=\"tex2jax_process\">$w\\ s\\ p$</span>,where:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$w$</span> is the numberof the winning space, <span class=\"tex2jax_process\">$3 \\leqw \\leq 1{,}000{,}000{,}000$</span>,</p></li><li><p><span class=\"tex2jax_process\">$s$</span> is the maximumnumber of spaces to jump in each turn, <span class=\"tex2jax_process\">$2 \\leq s \\leq 6$</span>,</p></li><li><p><span class=\"tex2jax_process\">$p$</span> is the totalnumber of chutes and ladders, <span class=\"tex2jax_process\">$1 \\leq p \\leq 40$</span>.</p></li></ul><p>The next <span class=\"tex2jax_process\">$p$</span> lines eachcontain a pair of integers <span class=\"tex2jax_process\">$b_i\\e_i$</span>, indicating a chute or ladder from space<span class=\"tex2jax_process\">$b_i$</span> to space<span class=\"tex2jax_process\">$e_i$</span>. A jump that landson <span class=\"tex2jax_process\">$b_i$</span> actually ends at<span class=\"tex2jax_process\">$e_i$</span>.</p><ul class=\"itemize\"><li><p>All integers are positive and less than <span class=\"tex2jax_process\">$w$</span>.</p></li><li><p>No integer appears more than once among the <span class=\"tex2jax_process\">$2p$</span> values.</p></li><li><p>The numbers <span class=\"tex2jax_process\">$b_i$</span>are in increasing order.</p></li><li><p>It is guaranteed that it is possible to reach space<span class=\"tex2jax_process\">$w$</span> from space<span class=\"tex2jax_process\">$0$</span>.</p></li></ul><p>Numbers in the lines are separated by either a single spaceor a newline.</p><h3>Output</h3><p>For each dataset, output a single line containing theminimum number of turns it takes to start at space <span class=\"tex2jax_process\">$0$</span> and reach space <span class=\"tex2jax_process\">$w$</span>, using only jumps of size at most<span class=\"tex2jax_process\">$s$</span>.</p>",
+  "InputSection": {
+    "html": "",
+    "text": ""
+  },
+  "OutputSection": {
+    "html": "",
+    "text": ""
+  },
+  "SampleIO": [
+    {
+      "input": "28 3 5\n2 18 5 13 12 6\n17 25 20 15\n0",
+      "output": "4"
+    },
+    {
+      "input": "50 6 1\n9 45\n0",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Andy Harrington"
+    ],
+    "source": "2009 ACM Mid-Central USA Regional Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.04",
+    "shortest": "657",
+    "fullSolves": "2",
+    "ratio": "40%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

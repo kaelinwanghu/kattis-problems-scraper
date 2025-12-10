@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/abridgedreading",
+  "ProblemTitle": "Abridged Reading",
+  "ProblemSlug": "abridgedreading",
+  "ProblemDescription": "Miss Othmar is a grade school teacher who uses a very interesting textbook in her science class. All of the chapters in the book have material that depends on at most one previous chapter’s material, while several chapters are labeled “Culminating Concept” chapters that have no chapters depending on them –– they basically represent the culmination of the stream of material in all the previous chapters that must be read before them. Chapters that are not Culminating Concept chapters are referred to as “prerequisite chapters.” Because of various delays caused by the pandemic, Miss Othmar is far behind where she wants to be in the class. It’s too late to try to cover all of the Culminating Concept chapters in the book (and their required prerequisite chapters) so she has decided to cover just two more Culminating Concept chapters. To give the kids a break she has decided to pick the two Culminating Concept chapters which require the least amount of reading –– this would include not only those chapters but their prerequisite chapters as well. Input Input starts with a line containing two integers n m where n ($2 <= n <= 1\\, 000$) indicates the number of chapters (numbered 1 to n) and m ($0 <= m < n$) indicates the number of chapter dependencies. After this are n positive values indicating the number of pages in each chapter. These values will be on one or more lines and the number of pages in any chapter is <= 1\\, 000. After this are m lines each containing two integers a b $(1 <= a < b <= n)$ indicating that chapter a must be read before chapter b. No chapter appears as the second integer in these lines more than once. There will be at least two Culminating Concept chapters. Output Output the minimum number of pages that need to be read in order to complete two Culminating Concept chapters.",
+  "ProblemDescriptionHtml": "<p>Miss Othmar is a grade school teacher who uses a veryinteresting textbook in her science class. All of the chaptersin the book have material that depends on at most one previouschapter’s material, while several chapters are labeled“Culminating Concept” chapters that have no chapters dependingon them –– they basically represent the culmination of thestream of material in all the previous chapters that must beread before them. Chapters that are not Culminating Conceptchapters are referred to as “prerequisite chapters.”</p><p>Because of various delays caused by the pandemic, MissOthmar is far behind where she wants to be in the class. It’stoo late to try to cover all of the Culminating Conceptchapters in the book (and their required prerequisite chapters)so she has decided to cover just two more Culminating Conceptchapters. To give the kids a break she has decided to pick thetwo Culminating Concept chapters which require the least amountof reading –– this would include not only those chapters buttheir prerequisite chapters as well.</p><h2>Input</h2><p>Input starts with a line containing two integers<span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 1\\, 000$</span>) indicates the number of chapters(numbered <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\leq m &lt; n$</span>) indicates the number of chapterdependencies. After this are <span class=\"tex2jax_process\">$n$</span> positive values indicating thenumber of pages in each chapter. These values will be on one ormore lines and the number of pages in any chapter is<span class=\"tex2jax_process\">$ \\leq 1\\, 000$</span>. Afterthis are <span class=\"tex2jax_process\">$m$</span> lines eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$(1\\leq a &lt; b \\leq n)$</span> indicating that chapter<span class=\"tex2jax_process\">$a$</span> must be read beforechapter <span class=\"tex2jax_process\">$b$</span>. No chapterappears as the second integer in these lines more than once.There will be at least two Culminating Concept chapters.</p><h2>Output</h2><p>Output the minimum number of pages that need to be read inorder to complete two Culminating Concept chapters.</p>",
+  "InputSection": {
+    "html": "<p>Input starts with a line containing two integers<span class=\"tex2jax_process\">$n$</span> <span class=\"tex2jax_process\">$m$</span> where <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 1\\, 000$</span>) indicates the number of chapters(numbered <span class=\"tex2jax_process\">$1$</span> to<span class=\"tex2jax_process\">$n$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\leq m &lt; n$</span>) indicates the number of chapterdependencies. After this are <span class=\"tex2jax_process\">$n$</span> positive values indicating thenumber of pages in each chapter. These values will be on one ormore lines and the number of pages in any chapter is<span class=\"tex2jax_process\">$ \\leq 1\\, 000$</span>. Afterthis are <span class=\"tex2jax_process\">$m$</span> lines eachcontaining two integers <span class=\"tex2jax_process\">$a$</span> <span class=\"tex2jax_process\">$b$</span> <span class=\"tex2jax_process\">$(1\\leq a &lt; b \\leq n)$</span> indicating that chapter<span class=\"tex2jax_process\">$a$</span> must be read beforechapter <span class=\"tex2jax_process\">$b$</span>. No chapterappears as the second integer in these lines more than once.There will be at least two Culminating Concept chapters.</p>",
+    "text": "Input starts with a line containing two integers n m where n ($2 <= n <= 1\\, 000$) indicates the number of chapters (numbered 1 to n) and m ($0 <= m < n$) indicates the number of chapter dependencies. After this are n positive values indicating the number of pages in each chapter. These values will be on one or more lines and the number of pages in any chapter is <= 1\\, 000. After this are m lines each containing two integers a b $(1 <= a < b <= n)$ indicating that chapter a must be read before chapter b. No chapter appears as the second integer in these lines more than once. There will be at least two Culminating Concept chapters."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum number of pages that need to be read inorder to complete two Culminating Concept chapters.</p>",
+    "text": "Output the minimum number of pages that need to be read in order to complete two Culminating Concept chapters."
+  },
+  "SampleIO": [
+    {
+      "input": "7 6\n10 9 6 4 2 10 12\n1 2\n1 3\n2 4\n2 5\n3 6\n3 7",
+      "output": "25"
+    },
+    {
+      "input": "4 2\n10 7 4 6\n1 4\n2 3",
+      "output": "27"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2021 ICPC East-Central NA Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "264",
+    "fullSolves": "334",
+    "ratio": "72%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

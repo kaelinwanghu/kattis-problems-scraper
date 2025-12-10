@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/thirtynineteen",
+  "ProblemTitle": "3019",
+  "ProblemSlug": "thirtynineteen",
+  "ProblemDescription": "The year is 3019, and the world is experiencing a pandemic named COVID-19 (which, for some reason, sounds hauntingly familiar). Tragically, it is transmitted through tropospheric air and very potent, so the various communities of the world have transitioned to living underground in n underground bases, conveniently named using the integers from 1 to n. In order to share resources between each other, humanity has developed m one-way portals, which each have a start point in one base and an endpoint in a different base. Fortunately, it was recently made public that a brilliant scientist has created a cure for COVID-19! Although the cure has not started being industrially manufactured as of yet, it is a product of such importance that the plan for its distribution is already known: autonomous drones will begin at each production facility and will travel from base to base, delivering the cure. In fact, the first facility for its mass-production is already underway as well. More will inevitably come later, but it would be preferable for the first one to be located at a base which allows a single drone that starts there to reach a maximal number of bases in a single trip (by transporting the cures across bases through some series of portals, possibly passing through some bases or portals more than once). Given the layout of bases and portals, find a set of bases that can all be reached from a single base by going through some route of portals such that this set of bases has maximum size. Input The input consists of a single test case. The first line contains two integers n and m (1 \\le n, m \\le 100\\, 000) where n denotes the number of bases and m denotes the number of one-way portals. Each of the following m lines contains two integers a_ i and b_ i (1 \\le a_ i, b_ i\\le n), where $i \\in \\{ 1, 2, \\ldots , m\\} $, which denote the bases at the start point and endpoint of portal i, respectively. It is guaranteed no ordered pair of two bases is directly connected by more than one portal and that no portal has its start point and endpoint within the same base. Output Output three lines. The first line should specify the maximum number of bases that meet the conditions specified in the problem. The second line should print all of those bases in any order, including the start base. Although the drone is allowed to enter the same base multiple times during its trip, each should be printed only a single time. Leave spaces between all integer numbers on the same line. The third line should specify the base at which the production facility should be located. If there are multiple possible solutions, you may print any of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:35.00%\" class=\"illustration\"><img src=\"/problems/thirtynineteen/file/statement/en/img-0001.jpg\" alt=\"/problems/thirtynineteen/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>The year is 3019, and the world is experiencing a pandemicnamed COVID-19 (which, for some reason, sounds hauntinglyfamiliar). Tragically, it is transmitted through troposphericair and very potent, so the various communities of the worldhave transitioned to living underground in <span class=\"tex2jax_process\">$n$</span> underground bases, convenientlynamed using the integers from 1 to <span class=\"tex2jax_process\">$n$</span>. In order to share resourcesbetween each other, humanity has developed <span class=\"tex2jax_process\">$m$</span> one-way portals, which each have astart point in one base and an endpoint in a differentbase.</p><p>Fortunately, it was recently made public that a brilliantscientist has created a cure for COVID-19! Although the curehas not started being industrially manufactured as of yet, itis a product of such importance that the plan for itsdistribution is already known: autonomous drones will begin ateach production facility and will travel from base to base,delivering the cure. In fact, the first facility for itsmass-production is already underway as well. More willinevitably come later, but it would be preferable for the firstone to be located at a base which allows a single drone thatstarts there to reach a maximal number of bases <b class=\"bfseries\">in a single trip</b> (by transporting the curesacross bases through some series of portals, possibly passingthrough some bases or portals more than once). Given the layoutof bases and portals, find a set of bases that can all bereached from a single base by going through some route ofportals such that this set of bases has maximum size.</p><h2>Input</h2><p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\le n, m \\le 100\\, 000$</span>) where<span class=\"tex2jax_process\">$n$</span> denotes the number ofbases and <span class=\"tex2jax_process\">$m$</span> denotes thenumber of one-way portals. Each of the following <span class=\"tex2jax_process\">$m$</span> lines contains two integers<span class=\"tex2jax_process\">$a_ i$</span> and <span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i\\le n$</span>), where<span class=\"tex2jax_process\">$i \\in \\{ 1, 2, \\ldots , m\\}$</span>, which denote the bases at the start point andendpoint of portal <span class=\"tex2jax_process\">$i$</span>,respectively.</p><p>It is guaranteed no ordered pair of two bases is directlyconnected by more than one portal and that no portal has itsstart point and endpoint within the same base.</p><h2>Output</h2><p>Output three lines. The first line should specify themaximum number of bases that meet the conditions specified inthe problem. The second line should print all of those bases inany order, including the start base. Although the drone isallowed to enter the same base multiple times during its trip,each should be printed only a single time. Leave spaces betweenall integer numbers on the same line. The third line shouldspecify the base at which the production facility should belocated.</p><p>If there are multiple possible solutions, you may print anyof them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of a single test case. The first linecontains two integers <span class=\"tex2jax_process\">$n$</span>and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$1 \\le n, m \\le 100\\, 000$</span>) where<span class=\"tex2jax_process\">$n$</span> denotes the number ofbases and <span class=\"tex2jax_process\">$m$</span> denotes thenumber of one-way portals. Each of the following <span class=\"tex2jax_process\">$m$</span> lines contains two integers<span class=\"tex2jax_process\">$a_ i$</span> and <span class=\"tex2jax_process\">$b_ i$</span> (<span class=\"tex2jax_process\">$1 \\le a_ i, b_ i\\le n$</span>), where<span class=\"tex2jax_process\">$i \\in \\{ 1, 2, \\ldots , m\\}$</span>, which denote the bases at the start point andendpoint of portal <span class=\"tex2jax_process\">$i$</span>,respectively.</p><p>It is guaranteed no ordered pair of two bases is directlyconnected by more than one portal and that no portal has itsstart point and endpoint within the same base.</p>",
+    "text": "The input consists of a single test case. The first line contains two integers n and m (1 \\le n, m \\le 100\\, 000) where n denotes the number of bases and m denotes the number of one-way portals. Each of the following m lines contains two integers a_ i and b_ i (1 \\le a_ i, b_ i\\le n), where $i \\in \\{ 1, 2, \\ldots , m\\} $, which denote the bases at the start point and endpoint of portal i, respectively. It is guaranteed no ordered pair of two bases is directly connected by more than one portal and that no portal has its start point and endpoint within the same base."
+  },
+  "OutputSection": {
+    "html": "<p>Output three lines. The first line should specify themaximum number of bases that meet the conditions specified inthe problem. The second line should print all of those bases inany order, including the start base. Although the drone isallowed to enter the same base multiple times during its trip,each should be printed only a single time. Leave spaces betweenall integer numbers on the same line. The third line shouldspecify the base at which the production facility should belocated.</p><p>If there are multiple possible solutions, you may print anyof them.</p>",
+    "text": "Output three lines. The first line should specify the maximum number of bases that meet the conditions specified in the problem. The second line should print all of those bases in any order, including the start base. Although the drone is allowed to enter the same base multiple times during its trip, each should be printed only a single time. Leave spaces between all integer numbers on the same line. The third line should specify the base at which the production facility should be located. If there are multiple possible solutions, you may print any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3\n2 1\n2 3\n2 4",
+      "output": "2\n2 3\n2"
+    },
+    {
+      "input": "5 4\n1 2\n1 3\n1 4\n4 5",
+      "output": "3\n1 4 5\n1"
+    },
+    {
+      "input": "6 6\n1 2\n2 3\n3 4\n4 5\n5 6\n6 1",
+      "output": "6\n2 3 4 6 1 5\n4"
+    },
+    {
+      "input": "19 23\n1 10\n10 9\n9 8\n8 7\n7 3\n3 1\n10 2\n8 12\n11 6\n11 12\n6 11\n17 4\n4 5\n17 16\n13 14\n14 15\n13 19\n2 12\n16 15\n19 6\n15 13\n13 17\n17 18",
+      "output": "9\n6 11 12 13 14 15 16 17 19 \n13"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Sri Vangaru"
+    ],
+    "source": "2023 Virginia Tech High School Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "2022",
+    "fullSolves": "13",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

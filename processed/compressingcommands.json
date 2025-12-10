@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/compressingcommands",
+  "ProblemTitle": "Compressing Commands",
+  "ProblemSlug": "compressingcommands",
+  "ProblemDescription": "Only true terminal-dwellers use green on black colours. CC BY-NC 2.0 by Kjetil Korslien on Flickr Unlike your friends, you live in a terminal. You are cool. Your terminal is everything to you: you have optimized the font, colour scheme, keyboard shortcuts, and what not. Once thing still annoys you though: all these commands you’re typing involve so many file paths and are so long! Then it occurs to you: all this time you have been working from the root directory of the file system, but in fact you can change directory to anywhere you like! This should simplify your life a lot! This way, if your working directory is /a/b, you can refer to the absolute file path /a/b/x using simply x. To go up a level, you can use .., so that you can refer to /a/y/z as ../y/z, and to /some/other/directory as ../../some/other/directory. You being you, of course you overdo this and will now use relative paths everywhere! Given the n absolute file paths in the command you want to run, find the working directory that minimizes the total number of relative path components. For example, a/a/b/c, and ../../a/b both contain 4 path components. Note that you can only change the working directory to a directory and not to a file path. Filenames will never coincide with directory names in the same directory. In the first sample it is best to set the working directory to /home/jury/compressingcommands, leading to 6 components: secret, solutions, and ../../hackerman/answers. In the second sample it is best to set the working directory to /a, leading to 19 path components: b/a/a/b, a/a, ../b, a/b, b/a/a/a, ../c, and b/a/b. Input The input consists of: One line with an integer n (1<= n<= 10^5), the number of absolute file paths. n lines, each with a string s, an absolute file path. Each path contains only lowercase English letters (a-z) and slashes (‘/’), starts with ‘/’, does not end with ‘/’, and does not contain consecutive slashes (“//”). The total number of characters in the n strings is at most 10^6. Output Output the minimal number of relative path components that can be achieved by changing to a different working directory.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/compressingcommands/file/statement/en/img-0001.jpg\" alt=\"/problems/compressingcommands/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Only true terminal-dwellers use green on black colours. CCBY-NC 2.0 by Kjetil Korslien on <a href=\"https://www.flickr.com/photos/kjetikor/8483021009/\">Flickr</a></div></div><p>Unlike your friends, you live in a terminal. You are cool.Your terminal is everything to you: you have optimized thefont, colour scheme, keyboard shortcuts, and what not.</p><p>Once thing still annoys you though: all these commandsyou’re typing involve so many file paths and are so long! Thenit occurs to you: all this time you have been working from the<em>root directory</em> of the file system, but in fact you can<em>change directory</em> to anywhere you like! This shouldsimplify your life a lot!</p><p>This way, if your <em>working directory</em> is <tt class=\"ttfamily\">/a/b</tt>, you can refer to the absolute file path<tt class=\"ttfamily\">/a/b/x</tt> using simply <tt class=\"ttfamily\">x</tt>. To <em>go up</em> a level, you can use<tt class=\"ttfamily\">..</tt>, so that you can refer to<tt class=\"ttfamily\">/a/y/z</tt> as <tt class=\"ttfamily\">../y/z</tt>, and to <tt class=\"ttfamily\">/some/other/directory</tt> as <tt class=\"ttfamily\">../../some/other/directory</tt>.</p><p>You being you, of course you overdo this and will now userelative paths <em>everywhere</em>!</p><p>Given the <span class=\"tex2jax_process\">$n$</span> absolutefile paths in the command you want to run, find the workingdirectory that minimizes the total number of relative pathcomponents. For example, <tt class=\"ttfamily\">a/a/b/c</tt>, and<tt class=\"ttfamily\">../../a/b</tt> both contain <span class=\"tex2jax_process\">$4$</span> path components. Note that you canonly change the working directory to a directory and not to afile path. Filenames will never coincide with directory namesin the same directory.</p><p>In the first sample it is best to set the working directoryto <tt class=\"ttfamily\">/home/jury/compressingcommands</tt>,leading to <span class=\"tex2jax_process\">$6$</span> components:<tt class=\"ttfamily\">secret</tt>, <tt class=\"ttfamily\">solutions</tt>, and <tt class=\"ttfamily\">../../hackerman/answers</tt>.</p><p>In the second sample it is best to set the working directoryto <tt class=\"ttfamily\">/a</tt>, leading to <span class=\"tex2jax_process\">$19$</span> path components: <tt class=\"ttfamily\">b/a/a/b</tt>, <tt class=\"ttfamily\">a/a</tt>,<tt class=\"ttfamily\">../b</tt>, <tt class=\"ttfamily\">a/b</tt>,<tt class=\"ttfamily\">b/a/a/a</tt>, <tt class=\"ttfamily\">../c</tt>, and <tt class=\"ttfamily\">b/a/b</tt>.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>), the number ofabsolute file paths.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string <span class=\"tex2jax_process\">$s$</span>, anabsolute file path. Each path contains only lowercaseEnglish letters (<tt class=\"ttfamily\">a-z</tt>) and slashes(‘<tt class=\"ttfamily\">/</tt>’), starts with ‘<tt class=\"ttfamily\">/</tt>’, does not end with ‘<tt class=\"ttfamily\">/</tt>’, and does not contain consecutiveslashes (“<tt class=\"ttfamily\">//</tt>”).</p></li></ul><p>The total number of characters in the <span class=\"tex2jax_process\">$n$</span> strings is at most <span class=\"tex2jax_process\">$10^6$</span>.</p><h2>Output</h2><p>Output the minimal number of relative path components thatcan be achieved by changing to a different workingdirectory.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n\\leq 10^5$</span>), the number ofabsolute file paths.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, eachwith a string <span class=\"tex2jax_process\">$s$</span>, anabsolute file path. Each path contains only lowercaseEnglish letters (<tt class=\"ttfamily\">a-z</tt>) and slashes(‘<tt class=\"ttfamily\">/</tt>’), starts with ‘<tt class=\"ttfamily\">/</tt>’, does not end with ‘<tt class=\"ttfamily\">/</tt>’, and does not contain consecutiveslashes (“<tt class=\"ttfamily\">//</tt>”).</p></li></ul><p>The total number of characters in the <span class=\"tex2jax_process\">$n$</span> strings is at most <span class=\"tex2jax_process\">$10^6$</span>.</p>",
+    "text": "The input consists of: One line with an integer n (1<= n<= 10^5), the number of absolute file paths. n lines, each with a string s, an absolute file path. Each path contains only lowercase English letters (a-z) and slashes (‘/’), starts with ‘/’, does not end with ‘/’, and does not contain consecutive slashes (“//”). The total number of characters in the n strings is at most 10^6."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimal number of relative path components thatcan be achieved by changing to a different workingdirectory.</p>",
+    "text": "Output the minimal number of relative path components that can be achieved by changing to a different working directory."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n/home/jury/compressingcommands/secret\n/home/jury/compressingcommands/solutions\n/home/hackerman/answers",
+      "output": "6"
+    },
+    {
+      "input": "7\n/a/b/a/a/b\n/a/a/a\n/b\n/a/a/b\n/a/b/a/a/a\n/c\n/a/b/a/b",
+      "output": "19"
+    },
+    {
+      "input": "3\n/x/y/z\n/x/y/z\n/x/y/z",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.1",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "396",
+    "fullSolves": "22",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

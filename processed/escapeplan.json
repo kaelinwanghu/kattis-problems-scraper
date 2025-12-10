@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/escapeplan",
+  "ProblemTitle": "Escape Plan",
+  "ProblemSlug": "escapeplan",
+  "ProblemDescription": "You are a land surveyor, and you use the latest land-surveying technology: robotic surveyors. You have sent your robots to survey a remote field, since it is cheaper and easier to send them than to go yourself. You know that there are frequent sand storms that blow through the field, which can damage the robots. Fortunately, satellite imagery can detect these storms and give the robots a warning several seconds before a storm arrives. Since the field is so exposed and remote, the only way a robot can protect itself is to run to a hole in the ground and hide. You have identified the locations of several of these holes, but each of them is large enough to fit only one robot. Any robot that doesn’t make it into a hole before the storm arrives will be damaged. Write a program that will figure out how many robots can escape a coming storm by running to and hiding in holes. Assume that each robot that can escape travels from its current position directly to a hole. All robots travel at a speed of 10 meters per second. Input The input will have multiple scenarios, at most 10. Each scenario starts with an integer $0 < m <= 200$ indicating the number of robots in the field, followed by m lines indicating the x and y coordinates of each robot. Next comes an integer 0<n<= 200 indicating the number of holes, followed by n lines indicating the x and y coordinates of each hole. All coordinates will be floating-point numbers, given in meters. No two holes will be at the same location, and no two robots will be at the same location. The end of input is signified by m=0. Output For each scenario, print the scenario number, and print how many robots could escape in 5 seconds, in 10 seconds, and in 20 seconds. Follow the format demonstrated in the sample output below. Print a blank line after each scenario. You may assume that the answers will not change if the threshold times (5, 10, or 20 seconds) are perturbed by up to 10^{-6} seconds.",
+  "ProblemDescriptionHtml": "<p>You are a land surveyor, and you use the latestland-surveying technology: robotic surveyors. You have sentyour robots to survey a remote field, since it is cheaper andeasier to send them than to go yourself. You know that thereare frequent sand storms that blow through the field, which candamage the robots. Fortunately, satellite imagery can detectthese storms and give the robots a warning several secondsbefore a storm arrives.</p><p>Since the field is so exposed and remote, the only way arobot can protect itself is to run to a hole in the ground andhide. You have identified the locations of several of theseholes, but each of them is large enough to fit only one robot.Any robot that doesn’t make it into a hole before the stormarrives will be damaged.</p><p>Write a program that will figure out how many robots canescape a coming storm by running to and hiding in holes. Assumethat each robot that can escape travels from its currentposition directly to a hole. All robots travel at a speed of 10meters per second.</p><h2>Input</h2><p>The input will have multiple scenarios, at most <span class=\"tex2jax_process\">$10$</span>. Each scenario starts with aninteger <span class=\"tex2jax_process\">$0 &lt; m \\leq200$</span> indicating the number of robots in the field,followed by <span class=\"tex2jax_process\">$m$</span> linesindicating the <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> coordinates of eachrobot. Next comes an integer <span class=\"tex2jax_process\">$0&lt;n\\leq 200$</span> indicating the numberof holes, followed by <span class=\"tex2jax_process\">$n$</span>lines indicating the <span class=\"tex2jax_process\">$x$</span>and <span class=\"tex2jax_process\">$y$</span> coordinates ofeach hole. All coordinates will be floating-point numbers,given in meters. No two holes will be at the same location, andno two robots will be at the same location. The end of input issignified by <span class=\"tex2jax_process\">$m=0$</span>.</p><h2>Output</h2><p>For each scenario, print the scenario number, and print howmany robots could escape in 5 seconds, in 10 seconds, and in 20seconds. Follow the format demonstrated in the sample outputbelow. Print a blank line after each scenario. You may assumethat the answers will not change if the threshold times (5, 10,or 20 seconds) are perturbed by up to <span class=\"tex2jax_process\">$10^{-6}$</span> seconds.</p>",
+  "InputSection": {
+    "html": "<p>The input will have multiple scenarios, at most <span class=\"tex2jax_process\">$10$</span>. Each scenario starts with aninteger <span class=\"tex2jax_process\">$0 &lt; m \\leq200$</span> indicating the number of robots in the field,followed by <span class=\"tex2jax_process\">$m$</span> linesindicating the <span class=\"tex2jax_process\">$x$</span> and<span class=\"tex2jax_process\">$y$</span> coordinates of eachrobot. Next comes an integer <span class=\"tex2jax_process\">$0&lt;n\\leq 200$</span> indicating the numberof holes, followed by <span class=\"tex2jax_process\">$n$</span>lines indicating the <span class=\"tex2jax_process\">$x$</span>and <span class=\"tex2jax_process\">$y$</span> coordinates ofeach hole. All coordinates will be floating-point numbers,given in meters. No two holes will be at the same location, andno two robots will be at the same location. The end of input issignified by <span class=\"tex2jax_process\">$m=0$</span>.</p>",
+    "text": "The input will have multiple scenarios, at most 10. Each scenario starts with an integer $0 < m <= 200$ indicating the number of robots in the field, followed by m lines indicating the x and y coordinates of each robot. Next comes an integer 0<n<= 200 indicating the number of holes, followed by n lines indicating the x and y coordinates of each hole. All coordinates will be floating-point numbers, given in meters. No two holes will be at the same location, and no two robots will be at the same location. The end of input is signified by m=0."
+  },
+  "OutputSection": {
+    "html": "<p>For each scenario, print the scenario number, and print howmany robots could escape in 5 seconds, in 10 seconds, and in 20seconds. Follow the format demonstrated in the sample outputbelow. Print a blank line after each scenario. You may assumethat the answers will not change if the threshold times (5, 10,or 20 seconds) are perturbed by up to <span class=\"tex2jax_process\">$10^{-6}$</span> seconds.</p>",
+    "text": "For each scenario, print the scenario number, and print how many robots could escape in 5 seconds, in 10 seconds, and in 20 seconds. Follow the format demonstrated in the sample output below. Print a blank line after each scenario. You may assume that the answers will not change if the threshold times (5, 10, or 20 seconds) are perturbed by up to 10^{-6} seconds."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n0.0 0.0\n10.0 0.0\n0.0 10.0\n3\n99.0 0.0\n0.0 1000.0\n1000.0 1000.0\n3\n0.0 0.0\n100.0 0.0\n200.0 0.0\n2\n95.0 50.0\n105.0 50.0\n0",
+      "output": "Scenario 1\nIn 5 seconds 0 robot(s) can escape\nIn 10 seconds 1 robot(s) can escape\nIn 20 seconds 1 robot(s) can escape\n\nScenario 2\nIn 5 seconds 0 robot(s) can escape\nIn 10 seconds 1 robot(s) can escape\nIn 20 seconds 2 robot(s) can escape"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Greg Hamerly"
+    ],
+    "source": "Swedish ICPC Qualifier 2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.01",
+    "shortest": "719",
+    "fullSolves": "279",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

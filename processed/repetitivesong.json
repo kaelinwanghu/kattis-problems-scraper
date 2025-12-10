@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/repetitivesong",
+  "ProblemTitle": "Repetitive Song",
+  "ProblemSlug": "repetitivesong",
+  "ProblemDescription": "Your younger sibling is obsessed with a fairly repetitive song. They claim that it is not repetitive, so you decided to prove your point by finding the longest (in terms of the number of words) subsequence of the song that your sibling cannot definitively identify within the full song lyrics. More formally, a length-$\\ell subsequence of a song with n words is a tuple of \\ell integers 1 <= s_1 < s_2 < *s < s_\\ell <= n$ identifying the words in the subsequence. The subsequence is non-identifiable if there exists a different length-\\ell subsequence $1 <= t_1 < t_2 < *s < t_ L <= n (with s_ i != t_ i$ for at least one index i) where word s_1 in the song is identical to word t_1, word s_2 is identical to word t_2, etc. Given the lyrics for a song, print the length of the longest non-identifiable subsequence. Input The first line of input contains a single integer n (1 \\le n <= 10^5) specifying the number of words in the song lyrics. Each of the next n lines contains one word of the song lyrics, given in order. Each word consists of up to 20 uppercase (A–Z) and lowercase (a–z) letters. The same word may appear on multiple lines. If two words do not match exactly (including the use of upper and lower case) then they are considered to be different words. Output Output a single integer $\\ell $, the number of words in the longest non-identifiable song subsequence. If all of the song’s subsequences are identifiable, print 0. When determining if a subsequence is identifiable, treat two words in the lyrics as identical if each of their corresponding characters are identical (in other words, case does matter).",
+  "ProblemDescriptionHtml": "<p>Your younger sibling is obsessed with a fairly repetitivesong. They claim that it is not repetitive, so you decided toprove your point by finding the longest (in terms of the numberof words) subsequence of the song that your sibling cannotdefinitively identify within the full song lyrics.</p><p>More formally, a length-<span class=\"tex2jax_process\">$\\ell$</span> subsequence of a song with <span class=\"tex2jax_process\">$n$</span> words is a tuple of <span class=\"tex2jax_process\">$\\ell $</span> integers <span class=\"tex2jax_process\">$1 \\leq s_1 &lt; s_2 &lt; \\cdots &lt; s_\\ell\\leq n$</span> identifying the words in the subsequence. Thesubsequence is non-identifiable if there exists a differentlength-<span class=\"tex2jax_process\">$\\ell $</span> subsequence<span class=\"tex2jax_process\">$1 \\leq t_1 &lt; t_2 &lt; \\cdots&lt; t_ L \\leq n$</span> (with <span class=\"tex2jax_process\">$s_ i \\neq t_ i$</span> for at least oneindex <span class=\"tex2jax_process\">$i$</span>) where word<span class=\"tex2jax_process\">$s_1$</span> in the song isidentical to word <span class=\"tex2jax_process\">$t_1$</span>,word <span class=\"tex2jax_process\">$s_2$</span> is identical toword <span class=\"tex2jax_process\">$t_2$</span>, etc.</p><p>Given the lyrics for a song, print the length of the longestnon-identifiable subsequence.</p><h2>Input</h2><p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\leq 10^5$</span>) specifying thenumber of words in the song lyrics.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains one word of the song lyrics, given in order.Each word consists of up to 20 uppercase (<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) and lowercase(<tt class=\"ttfamily\">a</tt>–<tt class=\"ttfamily\">z</tt>)letters. The same word may appear on multiple lines. If twowords do not match exactly (including the use of upper andlower case) then they are considered to be different words.</p><h2>Output</h2><p>Output a single integer <span class=\"tex2jax_process\">$\\ell$</span>, the number of words in the longest non-identifiablesong subsequence. If all of the song’s subsequences areidentifiable, print <span class=\"tex2jax_process\">$0$</span>.When determining if a subsequence is identifiable, treat twowords in the lyrics as identical if each of their correspondingcharacters are identical (in other words, case <em>does</em>matter).</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains a single integer<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\leq 10^5$</span>) specifying thenumber of words in the song lyrics.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains one word of the song lyrics, given in order.Each word consists of up to 20 uppercase (<tt class=\"ttfamily\">A</tt>–<tt class=\"ttfamily\">Z</tt>) and lowercase(<tt class=\"ttfamily\">a</tt>–<tt class=\"ttfamily\">z</tt>)letters. The same word may appear on multiple lines. If twowords do not match exactly (including the use of upper andlower case) then they are considered to be different words.</p>",
+    "text": "The first line of input contains a single integer n (1 \\le n <= 10^5) specifying the number of words in the song lyrics. Each of the next n lines contains one word of the song lyrics, given in order. Each word consists of up to 20 uppercase (A–Z) and lowercase (a–z) letters. The same word may appear on multiple lines. If two words do not match exactly (including the use of upper and lower case) then they are considered to be different words."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer <span class=\"tex2jax_process\">$\\ell$</span>, the number of words in the longest non-identifiablesong subsequence. If all of the song’s subsequences areidentifiable, print <span class=\"tex2jax_process\">$0$</span>.When determining if a subsequence is identifiable, treat twowords in the lyrics as identical if each of their correspondingcharacters are identical (in other words, case <em>does</em>matter).</p>",
+    "text": "Output a single integer $\\ell $, the number of words in the longest non-identifiable song subsequence. If all of the song’s subsequences are identifiable, print 0. When determining if a subsequence is identifiable, treat two words in the lyrics as identical if each of their corresponding characters are identical (in other words, case does matter)."
+  },
+  "SampleIO": [
+    {
+      "input": "10\nbow\nbow\nchick\nchicka\nchicka\nbow\nbow\nchick\nchicka\nchicka",
+      "output": "9"
+    },
+    {
+      "input": "31\nhead\nshoulders\nknees\nand\ntoes\nknees\nand\ntoes\nhead\nshoulders\nknees\nand\ntoes\nknees\nand\ntoes\neyes\nand\nears\nand\nmouth\nand\nnose\nhead\nshoulders\nknees\nand\ntoes\nknees\nand\ntoes",
+      "output": "29"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Travis Meade"
+    ],
+    "source": "2022 ICPC North America Regional Programming Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "66",
+    "fullSolves": "212",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

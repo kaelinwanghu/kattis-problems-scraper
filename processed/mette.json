@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/mette",
+  "ProblemTitle": "Mette",
+  "ProblemSlug": "mette",
+  "ProblemDescription": "Mette seeks the middle ground. In her daily work, she is confronted with a constant stream of new values. Therefore, she must sometimes update which value is most in the middle. More precisely, Mette wants to hold onto the median m of n different values. The median is the value that divides the other values into two equal sized sets. More precisely, the median m is the value that is greater than \\frac12(n-1) values and less than \\frac12(n-1) values. The median of $(1, 10, 2) is 2$. When new pairs of values arrive, Mette must update the median. For example, if the new values are 8 and 1000, Mette must now consider (1,10,2, 8,1000), and the new median is therefore 8. If then 7 and 21 appear, the values are (1,10,2,8,1000,7,21); however, the new median is still 8:\\[ \\underbrace{1 < 2 < 7}_{3\\text { values}} < 8 < \\underbrace{ 10 < 21 < 1000}_{3\\text { values}} \\, . \\] Input The first line contains the number n of values. You can assume that n is odd and 3<= n<= 49,999. The next line contains the first three values v_1,v_2,v_3. Each of the following \\frac12(n-1)-1 lines contains two new values: first v_4 and v_5, then v_6 and v_7, and so on. The last line contains v_{n-1} and v_ n. All values v_1,\\ldots , v_ n are different, and we have $0<= v_ i<= 10^6 for all 1<= i<= n$. Output Write \\frac12(n-1) lines. The ith line should be the median of (v_1,\\ldots , v_{2i+1}) for $1<= i <= \\frac12(n-1)$.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/mette/file/statement/en/img-0001.jpg\" alt=\"/problems/mette/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div><p>Mette seeks the middle ground. In her daily work, she isconfronted with a constant stream of new values. Therefore, shemust sometimes update which value is most in the middle.</p><p>More precisely, Mette wants to hold onto the <em>median</em><span class=\"tex2jax_process\">$m$</span> of <span class=\"tex2jax_process\">$n$</span> different values. The median isthe value that divides the other values into two equal sizedsets. More precisely, the median&nbsp;<span class=\"tex2jax_process\">$m$</span> is the value that is greater than<span class=\"tex2jax_process\">$\\frac12(n-1)$</span> values andless than <span class=\"tex2jax_process\">$\\frac12(n-1)$</span>values. The median of <span class=\"tex2jax_process\">$(1, 10,2)$</span> is <span class=\"tex2jax_process\">$2$</span>.</p><p>When new pairs of values arrive, Mette must update themedian. For example, if the new values are <span class=\"tex2jax_process\">$8$</span> and <span class=\"tex2jax_process\">$1000$</span>, Mette must now consider<span class=\"tex2jax_process\">$(1,10,2, 8,1000)$</span>, andthe new median is therefore <span class=\"tex2jax_process\">$8$</span>. If then <span class=\"tex2jax_process\">$7$</span> and <span class=\"tex2jax_process\">$21$</span> appear, the values are<span class=\"tex2jax_process\">$(1,10,2,8,1000,7,21)$</span>;however, the new median is still <span class=\"tex2jax_process\">$8$</span>:</p><span class=\"tex2jax_process\">\\[ \\underbrace{1 &lt; 2 &lt; 7}_{3\\text {values}} &lt; 8 &lt; \\underbrace{ 10 &lt; 21 &lt; 1000}_{3\\text{ values}} \\, . \\]</span><h2>Input</h2><p>The first line contains the number <span class=\"tex2jax_process\">$n$</span> of values. You can assume that<span class=\"tex2jax_process\">$n$</span> is odd and<span class=\"tex2jax_process\">$3\\leq n\\leq 49,999$</span>. Thenext line contains the first three values <span class=\"tex2jax_process\">$v_1,v_2,v_3$</span>. Each of the following<span class=\"tex2jax_process\">$\\frac12(n-1)-1$</span> linescontains two new values: first <span class=\"tex2jax_process\">$v_4$</span> and <span class=\"tex2jax_process\">$v_5$</span>, then <span class=\"tex2jax_process\">$v_6$</span> and <span class=\"tex2jax_process\">$v_7$</span>, and so on. The last linecontains <span class=\"tex2jax_process\">$v_{n-1}$</span> and<span class=\"tex2jax_process\">$v_ n$</span>. All values<span class=\"tex2jax_process\">$v_1,\\ldots , v_ n$</span> aredifferent, and we have <span class=\"tex2jax_process\">$0\\leq v_i\\leq 10^6$</span> for all <span class=\"tex2jax_process\">$1\\leqi\\leq n$</span>.</p><h2>Output</h2><p>Write <span class=\"tex2jax_process\">$\\frac12(n-1)$</span>lines. The <span class=\"tex2jax_process\">$i$</span>th lineshould be the median of <span class=\"tex2jax_process\">$(v_1,\\ldots , v_{2i+1})$</span> for<span class=\"tex2jax_process\">$1\\leq i \\leq\\frac12(n-1)$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains the number <span class=\"tex2jax_process\">$n$</span> of values. You can assume that<span class=\"tex2jax_process\">$n$</span> is odd and<span class=\"tex2jax_process\">$3\\leq n\\leq 49,999$</span>. Thenext line contains the first three values <span class=\"tex2jax_process\">$v_1,v_2,v_3$</span>. Each of the following<span class=\"tex2jax_process\">$\\frac12(n-1)-1$</span> linescontains two new values: first <span class=\"tex2jax_process\">$v_4$</span> and <span class=\"tex2jax_process\">$v_5$</span>, then <span class=\"tex2jax_process\">$v_6$</span> and <span class=\"tex2jax_process\">$v_7$</span>, and so on. The last linecontains <span class=\"tex2jax_process\">$v_{n-1}$</span> and<span class=\"tex2jax_process\">$v_ n$</span>. All values<span class=\"tex2jax_process\">$v_1,\\ldots , v_ n$</span> aredifferent, and we have <span class=\"tex2jax_process\">$0\\leq v_i\\leq 10^6$</span> for all <span class=\"tex2jax_process\">$1\\leqi\\leq n$</span>.</p>",
+    "text": "The first line contains the number n of values. You can assume that n is odd and 3<= n<= 49,999. The next line contains the first three values v_1,v_2,v_3. Each of the following \\frac12(n-1)-1 lines contains two new values: first v_4 and v_5, then v_6 and v_7, and so on. The last line contains v_{n-1} and v_ n. All values v_1,\\ldots , v_ n are different, and we have $0<= v_ i<= 10^6 for all 1<= i<= n$."
+  },
+  "OutputSection": {
+    "html": "<p>Write <span class=\"tex2jax_process\">$\\frac12(n-1)$</span>lines. The <span class=\"tex2jax_process\">$i$</span>th lineshould be the median of <span class=\"tex2jax_process\">$(v_1,\\ldots , v_{2i+1})$</span> for<span class=\"tex2jax_process\">$1\\leq i \\leq\\frac12(n-1)$</span>.</p>",
+    "text": "Write \\frac12(n-1) lines. The ith line should be the median of (v_1,\\ldots , v_{2i+1}) for $1<= i <= \\frac12(n-1)$."
+  },
+  "SampleIO": [
+    {
+      "input": "7\n1 10 2\n8 1000\n7 21",
+      "output": "2\n8\n8"
+    },
+    {
+      "input": "3\n33 4 5",
+      "output": "5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Thore Husfeldt"
+    ],
+    "source": "D-Pop 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "260",
+    "fullSolves": "34",
+    "ratio": "57%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

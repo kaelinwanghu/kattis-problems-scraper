@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/cookbookcomposition",
+  "ProblemTitle": "Cookbook Composition",
+  "ProblemSlug": "cookbookcomposition",
+  "ProblemDescription": "Chef Gordon Oliver in his natural habitat, multitasking his heart out. CC BY 2.0 by Jeremy Noble on Flickr The world-famous chef Gordon Oliver is composing a new cookbook called “Becoming A Perfect Chef”. He has a list of recipes that he wants to publish in the cookbook. Each recipe is in the form of a list of steps, where every step might depend on some previous steps (meaning a step cannot be started until all its dependencies have finished), and expected time per step. Gordon knows that, as an expert chef, he can multitask and do as many tasks simultaneously as needed. Meanwhile, a beginner can do one task at a time, so they need to execute them sequentially. He would like to order the recipes for the cookbook by accessibility, where the lowest $\\frac{\\text{beginner time}}{\\text{expert time}}$ ratio recipes come first. As an example, consider the first sample case. For the oven dish, an expert chef like Gordon Oliver can prepare the tomatoes, eggplants, and sauce all at the same time (with the sauce taking the longest: 5 time), and followed by arranging (1) and baking (30) the dish, this takes 5+1+30=36 time. On the other hand, a beginner needs 2+2+5+1+30=40 time to make the oven dish. This makes the accessibility ratio of the oven dish 40/36\\approx 1.11. The accessibility ratio of the ice cream is 1 (because beginner and expert chefs both require 5+5+5+240=255 time to prepare it), so it comes before the oven dish in the cookbook. Input The input consists of: One line with an integer n (2<= n<= 500), the number of recipes. Then, for every recipe: One line with the name of the recipe and an integer s (1<= s<= 50), the number of steps in the recipe. s lines, one for every step in the recipe, with the step name, an integer t ($1<= t<= 10^6$), the step duration, an integer d (0<= d<= 49), the number of dependencies, followed by a list of step names that this step depends on. A step only appears once all the steps that it depends on have been listed. The recipe and step names consist of at most 10 English lowercase letters (a-z). The recipe names are unique and the step names are unique per recipe. Output Output the names of the recipes in the cookbook, ordered by accessibility. If there are multiple valid solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:32.00%\" class=\"illustration\"><img src=\"/problems/cookbookcomposition/file/statement/en/img-0001.jpg\" alt=\"/problems/cookbookcomposition/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Chef Gordon Oliver in his natural habitat, multitasking hisheart out.<br>CC BY 2.0 by Jeremy Noble on Flickr</div></div><p>The world-famous chef Gordon Oliver is composing a newcookbook called “Becoming A Perfect Chef”. He has a list ofrecipes that he wants to publish in the cookbook. Each recipeis in the form of a list of steps, where every step mightdepend on some previous steps (meaning a step cannot be starteduntil all its dependencies have finished), and expected timeper step.</p><p>Gordon knows that, as an expert chef, he can multitask anddo as many tasks simultaneously as needed. Meanwhile, abeginner can do one task at a time, so they need to executethem sequentially. He would like to order the recipes for thecookbook by accessibility, where the lowest <span class=\"tex2jax_process\">$\\frac{\\text{beginner time}}{\\text{experttime}}$</span> ratio recipes come first.</p><p>As an example, consider the first sample case. For the ovendish, an expert chef like Gordon Oliver can prepare thetomatoes, eggplants, and sauce all at the same time (with thesauce taking the longest: <span class=\"tex2jax_process\">$5$</span> time), and followed by arranging(<span class=\"tex2jax_process\">$1$</span>) and baking(<span class=\"tex2jax_process\">$30$</span>) the dish, thistakes <span class=\"tex2jax_process\">$5+1+30=36$</span> time. Onthe other hand, a beginner needs <span class=\"tex2jax_process\">$2+2+5+1+30=40$</span> time to make the ovendish. This makes the accessibility ratio of the oven dish<span class=\"tex2jax_process\">$40/36\\approx 1.11$</span>. Theaccessibility ratio of the ice cream is <span class=\"tex2jax_process\">$1$</span> (because beginner and expert chefsboth require <span class=\"tex2jax_process\">$5+5+5+240=255$</span> time to prepare it),so it comes before the oven dish in the cookbook.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 500$</span>), the number ofrecipes.</p></li><li><p>Then, for every recipe:</p><ul class=\"itemize\"><li><p>One line with the name of the recipe and an integer<span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq s\\leq 50$</span>), the numberof steps in the recipe.</p></li><li><p><span class=\"tex2jax_process\">$s$</span> lines, onefor every step in the recipe, with the step name, aninteger <span class=\"tex2jax_process\">$t$</span>(<span class=\"tex2jax_process\">$1\\leq t\\leq10^6$</span>), the step duration, an integer<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\leq d\\leq 49$</span>), the numberof dependencies, followed by a list of step names thatthis step depends on.</p><p>A step only appears once all the steps that itdepends on have been listed.</p></li></ul></li></ul><p>The recipe and step names consist of at most <span class=\"tex2jax_process\">$10$</span> English lowercase letters(<tt class=\"ttfamily\">a-z</tt>).</p><p>The recipe names are unique and the step names are uniqueper recipe.</p><h2>Output</h2><p>Output the names of the recipes in the cookbook, ordered byaccessibility.</p><p>If there are multiple valid solutions, you may output anyone of them.</p><p><br></p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n\\leq 500$</span>), the number ofrecipes.</p></li><li><p>Then, for every recipe:</p><ul class=\"itemize\"><li><p>One line with the name of the recipe and an integer<span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$1\\leq s\\leq 50$</span>), the numberof steps in the recipe.</p></li><li><p><span class=\"tex2jax_process\">$s$</span> lines, onefor every step in the recipe, with the step name, aninteger <span class=\"tex2jax_process\">$t$</span>(<span class=\"tex2jax_process\">$1\\leq t\\leq10^6$</span>), the step duration, an integer<span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$0\\leq d\\leq 49$</span>), the numberof dependencies, followed by a list of step names thatthis step depends on.</p><p>A step only appears once all the steps that itdepends on have been listed.</p></li></ul></li></ul><p>The recipe and step names consist of at most <span class=\"tex2jax_process\">$10$</span> English lowercase letters(<tt class=\"ttfamily\">a-z</tt>).</p><p>The recipe names are unique and the step names are uniqueper recipe.</p>",
+    "text": "The input consists of: One line with an integer n (2<= n<= 500), the number of recipes. Then, for every recipe: One line with the name of the recipe and an integer s (1<= s<= 50), the number of steps in the recipe. s lines, one for every step in the recipe, with the step name, an integer t ($1<= t<= 10^6$), the step duration, an integer d (0<= d<= 49), the number of dependencies, followed by a list of step names that this step depends on. A step only appears once all the steps that it depends on have been listed. The recipe and step names consist of at most 10 English lowercase letters (a-z). The recipe names are unique and the step names are unique per recipe."
+  },
+  "OutputSection": {
+    "html": "<p>Output the names of the recipes in the cookbook, ordered byaccessibility.</p><p>If there are multiple valid solutions, you may output anyone of them.</p><p><br></p>",
+    "text": "Output the names of the recipes in the cookbook, ordered by accessibility. If there are multiple valid solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "2\novendish 5\ntomatoes 2 0\neggplants 2 0\nsauce 5 0\narrange 1 3 tomatoes eggplants sauce\nbake 30 1 arrange\nicecream 4\nmix 5 0\nheat 5 1 mix\nchurn 5 1 heat\nfreeze 240 1 churn",
+      "output": "icecream\novendish"
+    },
+    {
+      "input": "2\nrecipea 4\nstepa 5 0\nstepb 5 1 stepa\nstepc 2 0\nstepd 2 1 stepc\nrecipeb 4\nstepa 1 0\nstepb 2 1 stepa\nstepc 2 1 stepa\nstepd 1 2 stepb stepc",
+      "output": "recipea\nrecipeb"
+    },
+    {
+      "input": "2\nrecipea 2\nstepa 2 0\nstepb 2 1 stepa\nrecipeb 2\nstepa 5 0\nstepb 5 1 stepa",
+      "output": "recipeb\nrecipea"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Timon Knigge"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2022",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "217",
+    "fullSolves": "15",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

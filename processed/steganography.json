@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/steganography",
+  "ProblemTitle": "Steganography",
+  "ProblemSlug": "steganography",
+  "ProblemDescription": "In cryptography, the goal is to encrypt a message so that, even if the the message is intercepted, only the intended recipient can decrypt it. In steganography, which literally means “hidden writing\", the goal is to hide the fact that a message has even been sent. It has been in use since 440 BC. Historical methods of steganography include invisible inks and tatooing messages on messengers where they can’t easily be seen. A modern method is to encode a message using the least-significant bits of the RGB color values of pixels in a digital image. For this problem you will uncover messages hidden in plain text. The spaces within the text encode bits; an odd number of consecutive spaces encodes a 0 and an even number of consecutive spaces encodes a 1. The four texts in the example input below (terminated by asterisks) encode the following bit strings: 11111, 000010001101101, 01, and 000100010100010011111. Each group of five consecutive bits represents a binary number in the range 0-31, which is converted to a character according to the table below. If the last group contains fewer than five bits, it is padded on the right with 0’s. The first message is $11111_2 = 31_{10} = ``?\". The second message is (00001,00011,01101)_2 = (1,3,13)_{10} = ``\\text{ACM}\". The third message is 01\\underline{000}_2 = 8_{10} = ``\\text{H}\"$, where the underlined 0’s are padding bits. The fourth message is $(00010,00101,00010,01111,1\\underline{0000})_2 = (2,5,2,15,16)_{10} = ``\\text{BEBOP}\"$. Input The input consists of one or more texts. Each text contains one or more lines, each of length at most 80 characters, followed by a line containing only \"*\" (an asterisk) that signals the end of the text. A line containing only \"#\" signals the end of the input. In addition to spaces, text lines may contain any ASCII letters, digits, or punctuation, except for \"*\" and \"#\", which are used only as sentinels. Output For each input text, output the hidden message on a line by itself. Hidden messages will be 1-64 characters long. Note: Input text lines and output message lines conform to all of the whitespace rules listed in item 7 of Notes to Teams except that there may be consecutive spaces within a line. There will be no spaces at the beginning or end of a line.",
+  "ProblemDescriptionHtml": "<p>In cryptography, the goal is to encrypt a message so that,even if the the message is intercepted, only the intendedrecipient can decrypt it. In <i class=\"itshape\">steganography</i>, which literally means “hiddenwriting\", the goal is to hide the fact that a message has evenbeen sent. It has been in use since 440 BC. Historical methodsof steganography include invisible inks and tatooing messageson messengers where they can’t easily be seen. A modern methodis to encode a message using the least-significant bits of theRGB color values of pixels in a digital image.</p><p>For this problem you will uncover messages hidden in plaintext. The spaces within the text encode bits; an odd number ofconsecutive spaces encodes a 0 and an even number ofconsecutive spaces encodes a 1. The four texts in the exampleinput below (terminated by asterisks) encode the following bitstrings: 11111, 000010001101101, 01, and 000100010100010011111.Each group of five consecutive bits represents a binary numberin the range 0-31, which is converted to a character accordingto the table below. If the last group contains fewer than fivebits, it is padded on the right with 0’s.</p><div class=\"figure\"><center><img src=\"/problems/steganography/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.27 \\textwidth ]{image.png}\" style=\"width:27.00%\"></center></div><p>The first message is <span class=\"tex2jax_process\">$11111_2= 31_{10} = ``?\"$</span>. The second message is <span class=\"tex2jax_process\">$(00001,00011,01101)_2 = (1,3,13)_{10} =``\\text{ACM}\"$</span>. The third message is <span class=\"tex2jax_process\">$01\\underline{000}_2 = 8_{10} =``\\text{H}\"$</span>, where the underlined 0’s are padding bits.The fourth message is <span class=\"tex2jax_process\">$(00010,00101,00010,01111,1\\underline{0000})_2= (2,5,2,15,16)_{10} = ``\\text{BEBOP}\"$</span>.</p><h2>Input</h2><p>The input consists of one or more texts. Each text containsone or more lines, each of length at most 80 characters,followed by a line containing only \"*\" (an asterisk) thatsignals the end of the text. A line containing only \"#\" signalsthe end of the input. In addition to spaces, text lines maycontain any ASCII letters, digits, or punctuation, except for\"*\" and \"#\", which are used only as sentinels.</p><h2>Output</h2><p>For each input text, output the hidden message on a line byitself. Hidden messages will be 1-64 characters long.</p><p>Note: Input text lines and output message lines conform toall of the whitespace rules listed in item 7 of <i class=\"itshape\">Notes to Teams</i> except that there may beconsecutive spaces <i class=\"itshape\">within</i> a line. Therewill be no spaces at the beginning or end of a line.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of one or more texts. Each text containsone or more lines, each of length at most 80 characters,followed by a line containing only \"*\" (an asterisk) thatsignals the end of the text. A line containing only \"#\" signalsthe end of the input. In addition to spaces, text lines maycontain any ASCII letters, digits, or punctuation, except for\"*\" and \"#\", which are used only as sentinels.</p>",
+    "text": "The input consists of one or more texts. Each text contains one or more lines, each of length at most 80 characters, followed by a line containing only \"*\" (an asterisk) that signals the end of the text. A line containing only \"#\" signals the end of the input. In addition to spaces, text lines may contain any ASCII letters, digits, or punctuation, except for \"*\" and \"#\", which are used only as sentinels."
+  },
+  "OutputSection": {
+    "html": "<p>For each input text, output the hidden message on a line byitself. Hidden messages will be 1-64 characters long.</p><p>Note: Input text lines and output message lines conform toall of the whitespace rules listed in item 7 of <i class=\"itshape\">Notes to Teams</i> except that there may beconsecutive spaces <i class=\"itshape\">within</i> a line. Therewill be no spaces at the beginning or end of a line.</p>",
+    "text": "For each input text, output the hidden message on a line by itself. Hidden messages will be 1-64 characters long. Note: Input text lines and output message lines conform to all of the whitespace rules listed in item 7 of Notes to Teams except that there may be consecutive spaces within a line. There will be no spaces at the beginning or end of a line."
+  },
+  "SampleIO": [
+    {
+      "input": "Programmer,\nI  would  like  to  see\na  question\nmark.\n*\nBehold, there is more to  me than you might\nthink  when  you read  me  the first  time.\n*\nSymbol   for    hydrogen?\n*\nA B C D  E F G H  I J  K L M N  O P Q  R  S  T  U  V\n*\n#",
+      "output": "?\nACM\nH\nBEBOP"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.3",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Eric Shade"
+    ],
+    "source": "2008 ICPC North America Mid-Central Regional",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "362",
+    "fullSolves": "9",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

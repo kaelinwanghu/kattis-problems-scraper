@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/reset",
+  "ProblemTitle": "Reset",
+  "ProblemSlug": "reset",
+  "ProblemDescription": "Image from pngimg.com Li and Xiao are involved in a supernatural event in which a crisis will happen at a fixed time in the future. They must complete a number of tasks to prevent the crisis from happening. Once they start a task, they must finish it before switching to another task. Tasks can be completed in any order. On their first attempt, there may not be enough time for Li and Xiao to complete all the tasks before the crisis hits. The crisis will happen if any task is not completed in time, and Li and Xiao will die. Fortunately, at the moment of their death, the world will be reset: time is rewound to zero and Li and Xiao can have another attempt. All task progress will be lost upon a reset. Li and Xiao can choose to research a task and gain experience in the task. For each full second Li and Xiao spend researching a task (they cannot spend a partial second on research), their completion time for that task will be reduced by some number of seconds. When the time is reduced to zero, Li and Xiao can complete the task instantly. Upon a reset, their experience from task research remains intact, and in their next attempt they will be able to complete the tasks more quickly. However, there is a constraint that each task can be researched at most once in each attempt. Witnessing the crisis repeatedly (and therefore dying repeatedly) is not fun. Li and Xiao therefore want to minimize the number of resets they go through before they eventually prevent the crisis. Input The first line of input contains two integers n ($1 <= n <= 2 * 10^5) and c (1 <= c <= 10^9), where n$ is the number of tasks that Li and Xiao must complete, and c is the number of seconds until the crisis occurs. Each of the next n lines contains two integers t and d ($1 <= d <= t <= 10^9$) which describe a task, where t is the initial time required to complete the given task. If Li and Xiao research the task for one second, the amount of time to complete it is reduced by d; if this would cause the task completion time to become negative, it is reduced to 0. Output Output a single integer, the minimum number of resets required to complete all tasks and prevent the crisis.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/reset/file/statement/en/img-0001.png\" alt=\"/problems/reset/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\">Image from <a href=\"http://pngimg.com/image/41189\">pngimg.com</a></div></div><p>Li and Xiao are involved in a supernatural event in which acrisis will happen at a fixed time in the future. They mustcomplete a number of tasks to prevent the crisis fromhappening. Once they start a task, they must finish it beforeswitching to another task. Tasks can be completed in anyorder.</p><p>On their first attempt, there may not be enough time for Liand Xiao to complete all the tasks before the crisis hits. Thecrisis will happen if any task is not completed in time, and Liand Xiao will die. Fortunately, at the moment of their death,the world will be <i class=\"it\">reset</i>: time is rewound tozero and Li and Xiao can have another attempt. All taskprogress will be lost upon a reset.</p><p>Li and Xiao can choose to research a task and gainexperience in the task. For each full second Li and Xiao spendresearching a task (they cannot spend a partial second onresearch), their completion time for that task will be reducedby some number of seconds. When the time is reduced to zero, Liand Xiao can complete the task instantly. Upon a reset, theirexperience from task research remains intact, and in their nextattempt they will be able to complete the tasks more quickly.However, there is a constraint that each task can be researchedat most once in each attempt.</p><p>Witnessing the crisis repeatedly (and therefore dyingrepeatedly) is not fun. Li and Xiao therefore want to minimizethe number of resets they go through before they eventuallyprevent the crisis.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2 \\cdot 10^5$</span>) and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq c \\leq 10^9$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of tasks that Li andXiao must complete, and <span class=\"tex2jax_process\">$c$</span> is the number of seconds until thecrisis occurs.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains two integers <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq d \\leq t \\leq 10^9$</span>) which describe a task, where<span class=\"tex2jax_process\">$t$</span> is the initial timerequired to complete the given task. If Li and Xiao researchthe task for one second, the amount of time to complete it isreduced by <span class=\"tex2jax_process\">$d$</span>; if thiswould cause the task completion time to become negative, it isreduced to <span class=\"tex2jax_process\">$0$</span>.</p><h2>Output</h2><p>Output a single integer, the minimum number of resetsrequired to complete all tasks and prevent the crisis.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 2 \\cdot 10^5$</span>) and <span class=\"tex2jax_process\">$c$</span> (<span class=\"tex2jax_process\">$1\\leq c \\leq 10^9$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of tasks that Li andXiao must complete, and <span class=\"tex2jax_process\">$c$</span> is the number of seconds until thecrisis occurs.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines contains two integers <span class=\"tex2jax_process\">$t$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq d \\leq t \\leq 10^9$</span>) which describe a task, where<span class=\"tex2jax_process\">$t$</span> is the initial timerequired to complete the given task. If Li and Xiao researchthe task for one second, the amount of time to complete it isreduced by <span class=\"tex2jax_process\">$d$</span>; if thiswould cause the task completion time to become negative, it isreduced to <span class=\"tex2jax_process\">$0$</span>.</p>",
+    "text": "The first line of input contains two integers n ($1 <= n <= 2 * 10^5) and c (1 <= c <= 10^9), where n$ is the number of tasks that Li and Xiao must complete, and c is the number of seconds until the crisis occurs. Each of the next n lines contains two integers t and d ($1 <= d <= t <= 10^9$) which describe a task, where t is the initial time required to complete the given task. If Li and Xiao research the task for one second, the amount of time to complete it is reduced by d; if this would cause the task completion time to become negative, it is reduced to 0."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer, the minimum number of resetsrequired to complete all tasks and prevent the crisis.</p>",
+    "text": "Output a single integer, the minimum number of resets required to complete all tasks and prevent the crisis."
+  },
+  "SampleIO": [
+    {
+      "input": "3 5\n17 5\n5 2\n15 4",
+      "output": "3"
+    },
+    {
+      "input": "2 1345\n1344 1\n10 10",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "7 seconds",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bowen Yu"
+    ],
+    "source": "2022 ICPC North America Championship",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "365",
+    "fullSolves": "61",
+    "ratio": "53%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/circlebounce",
+  "ProblemTitle": "Circle Bounce",
+  "ProblemSlug": "circlebounce",
+  "ProblemDescription": "You are standing by the wall in a large, perfectly circular arena and you throw a tennis ball hard against some other part of the arena. After a given number of bounces, where does the tennis ball next strike the wall? Map the arena as a unit circle centered at the origin, with you standing at the point $(-1, 0)$. You throw the ball with a direction given by a slope in the coordinate plane of a rational fraction a/b. Each bounce is perfect, losing no energy and bouncing from the wall with the same angle of reflection as the angle of incidence to a tangent to the wall at the point of impact. After n bounces, the ball strikes the circle again at some point p which has rational coordinates that can be expressed as $(r/s, t/u). Output the fraction r/s modulo the prime M = 1{,}000{,}000{,}007$. It can be shown that the x coordinate can be expressed as an irreducible fraction r/s, where r and s are integers and s \\not\\equiv 0 \\pmod M. Output the integer equal to $r* s^{-1} \\pmod M. In other words, output an integer k such that 0 \\le k < M and k* s \\equiv r \\pmod M$. For example, if we throw the ball with slope 1/2 and it bounces once, it first strikes the wall at coordinates (3/5, 4/5). After bouncing, it next strikes the wall at coordinates (7/25, -24/25). The modular inverse of 25 with respect to the prime M is 280{,}000{,}002, and the final result is thus $7* 280{,}000{,}002 \\pmod M = 960{,}000{,}007$. Input The single line of input will contain three integers a, b ($1 \\le a,b \\le 10^9, \\gcd (a,b)=1) and n (1 \\le n \\le 10^{12}), where a/b$ is the slope of your throw, and n is the number of bounces. Note that a and b are relatively prime. Output Output a single integer value as described above. Note that Sample 2 corresponds to the example in the problem description.",
+  "ProblemDescriptionHtml": "<p>You are standing by the wall in a large, perfectly circulararena and you throw a tennis ball hard against some other partof the arena. After a given number of bounces, where does thetennis ball next strike the wall?</p><p>Map the arena as a unit circle centered at the origin, withyou standing at the point <span class=\"tex2jax_process\">$(-1,0)$</span>. You throw the ball with a direction given by aslope in the coordinate plane of a rational fraction<span class=\"tex2jax_process\">$a/b$</span>. Each bounce isperfect, losing no energy and bouncing from the wall with thesame angle of reflection as the angle of incidence to a tangentto the wall at the point of impact.</p><center><img src=\"/problems/circlebounce/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.5\\textwidth ]{circle.pdf}\" style=\"width:50.00%\"></center><p>After <span class=\"tex2jax_process\">$n$</span> bounces, theball strikes the circle again at some point <span class=\"tex2jax_process\">$p$</span> which has rational coordinatesthat can be expressed as <span class=\"tex2jax_process\">$(r/s,t/u)$</span>. Output the fraction <span class=\"tex2jax_process\">$r/s$</span> modulo the prime <span class=\"tex2jax_process\">$M = 1{,}000{,}000{,}007$</span>.</p><p>It can be shown that the <span class=\"tex2jax_process\">$x$</span> coordinate can be expressed as anirreducible fraction <span class=\"tex2jax_process\">$r/s$</span>, where <span class=\"tex2jax_process\">$r$</span> and <span class=\"tex2jax_process\">$s$</span> are integers and <span class=\"tex2jax_process\">$s \\not\\equiv 0 \\pmod M$</span>. Output theinteger equal to <span class=\"tex2jax_process\">$r\\cdot s^{-1}\\pmod M$</span>. In other words, output an integer <span class=\"tex2jax_process\">$k$</span> such that <span class=\"tex2jax_process\">$0 \\le k &lt; M$</span> and <span class=\"tex2jax_process\">$k\\cdot s \\equiv r \\pmod M$</span>.</p><p>For example, if we throw the ball with slope <span class=\"tex2jax_process\">$1/2$</span> and it bounces once, it firststrikes the wall at coordinates <span class=\"tex2jax_process\">$(3/5, 4/5)$</span>. After bouncing, it nextstrikes the wall at coordinates <span class=\"tex2jax_process\">$(7/25, -24/25)$</span>. The modular inverseof <span class=\"tex2jax_process\">$25$</span> with respect tothe prime <span class=\"tex2jax_process\">$M$</span> is<span class=\"tex2jax_process\">$280{,}000{,}002$</span>, and thefinal result is thus <span class=\"tex2jax_process\">$7\\cdot280{,}000{,}002 \\pmod M = 960{,}000{,}007$</span>.</p><h2>Input</h2><p>The single line of input will contain three integers<span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a,b \\le 10^9, \\gcd (a,b)=1$</span>) and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^{12}$</span>), where <span class=\"tex2jax_process\">$a/b$</span> is the slope of your throw, and<span class=\"tex2jax_process\">$n$</span> is the number ofbounces. Note that <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are relativelyprime.</p><h2>Output</h2><p>Output a single integer value as described above.</p><p>Note that Sample 2 corresponds to the example in the problemdescription.</p>",
+  "InputSection": {
+    "html": "<p>The single line of input will contain three integers<span class=\"tex2jax_process\">$a$</span>, <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\le a,b \\le 10^9, \\gcd (a,b)=1$</span>) and <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 10^{12}$</span>), where <span class=\"tex2jax_process\">$a/b$</span> is the slope of your throw, and<span class=\"tex2jax_process\">$n$</span> is the number ofbounces. Note that <span class=\"tex2jax_process\">$a$</span> and<span class=\"tex2jax_process\">$b$</span> are relativelyprime.</p>",
+    "text": "The single line of input will contain three integers a, b ($1 \\le a,b \\le 10^9, \\gcd (a,b)=1) and n (1 \\le n \\le 10^{12}), where a/b$ is the slope of your throw, and n is the number of bounces. Note that a and b are relatively prime."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer value as described above.</p><p>Note that Sample 2 corresponds to the example in the problemdescription.</p>",
+    "text": "Output a single integer value as described above. Note that Sample 2 corresponds to the example in the problem description."
+  },
+  "SampleIO": [
+    {
+      "input": "1 1 3",
+      "output": "1000000006"
+    },
+    {
+      "input": "1 2 1",
+      "output": "960000007"
+    },
+    {
+      "input": "11 63 44",
+      "output": "22"
+    },
+    {
+      "input": "163 713 980",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "5.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Tomas Rokicki"
+    ],
+    "source": "2021 ICPC North America Regional Programming Contests (March 5 2022)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "200",
+    "fullSolves": "94",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

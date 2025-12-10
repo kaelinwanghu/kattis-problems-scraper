@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/votingclubselection",
+  "ProblemTitle": "Voting Club's Election",
+  "ProblemSlug": "votingclubselection",
+  "ProblemDescription": "Voting Club wants to elect a new president, and they decide to carry out the vote as follows. Say that n members are candidates for president; then every other member of the club gets n votes to distribute as they wish among the candidates. For example, if there are four candidates (let’s name them A, B, C, D) then the following are all legal ballots: A2 B2 C0 D0 (this voter awarded two votes each to candidates A and B) A0 B1 C1 D2 (this voter gave one vote to B and C, and two to D) A0 B0 C0 D4 (this voter gave all votes to candidate D) The tally (that is, the totals of the votes from all ballots) here is A2 B3 C1 D6. A candidate wins when the tally shows that they have more than half of the votes. In this example, no candidate has won, as there are 12 votes, but no candidate has 7 or more. Should a tally contain no winner, the candidate with the least votes (in this example, C) is eliminated. Every ballot is reconsidered: all votes for the eliminated candidate on each ballot are transferred to that ballot’s leader(s). In our example, the new ballots would read: A2 B2 D0 (C had no votes, so they are simply eliminated) A0 B1 D3 (C’s lone vote is given to the ballot’s leader D) A0 B0 D4 (Again C had no votes, so is simply eliminated) Now the tally is A2 B3 D7, and candidate D has the majority of the votes, so D is the winner. If, at any point, two or more candidates remain and they all have the same number of votes, then the election results are VOID. It may be the case that the losing and/or the winning candidates are tied, so we handle those cases as follows. For example, suppose that four ballots, at some point, read: A2 B0 C2 D3 A4 B2 C0 D1 A3 B2 C1 D1 A1 B1 C2 D3 The tally is A10 B5 C5 D8, so the losing candidates are tied. In this case, we eliminate all losing candidates and give their combined votes to each ballot’s leader. The result in this case would be: A2 D5 A6 D1 A6 D1 A1 D6 for a tally of A15 D13, so A wins the election. If the winning candidates on a ballot are tied, as in A4 B4 C1 D2 E4, and we need to distribute votes from losing candidate(s) to the winners, then each winner gets an equal share of the allotment. For example, if D were the eliminated candidate on this ballot, the new ballot would read A14/3 B14/3 C1 E14/3 and thus your program will need to handle fractions. Notes: Assume all ballots are filled out correctly. When they cast their ballots, voters may not give fractional votes. The election will have at least one candidate. All candidate names will be a single letter from the alphabet (so there will never be more than 26 candidates in a test file). If there are ten or more candidates, then a legal initial ballot might contain a substring like B12 or D22. Input The first line is the number of ballots, the second line is the number of candidates, the third line shows the names of the candidates, and the rest of the lines are the ballots. Output VOID if the election ends with a fully tied tally (as in A8 B8 D8) The WINNER’S NAME if there is a clear winner",
+  "ProblemDescriptionHtml": "<p>Voting Club wants to elect a new president, and they decideto carry out the vote as follows. Say that <span class=\"tex2jax_process\">$n$</span> members are candidates forpresident; then every other member of the club gets<span class=\"tex2jax_process\">$n$</span> votes to distribute asthey wish among the candidates. For example, if there are fourcandidates (let’s name them A, B, C, D) then the following areall legal ballots:</p><p><tt>A2 B2 C0 D0</tt> (this voter awarded two votes each tocandidates A and B)<br><tt>A0 B1 C1 D2</tt> (this voter gave one vote to B and C, andtwo to D)<br><tt>A0 B0 C0 D4</tt> (this voter gave all votes to candidateD)</p><p>The <i class=\"itshape\">tally</i> (that is, the totals of thevotes from all ballots) here is <tt>A2 B3 C1 D6</tt>. Acandidate wins when the tally shows that they have more thanhalf of the votes. In this example, no candidate has won, asthere are <span class=\"tex2jax_process\">$12$</span> votes, butno candidate has <span class=\"tex2jax_process\">$7$</span> ormore.</p><p>Should a tally contain no winner, the candidate with theleast votes (in this example, C) is eliminated. Every ballot isreconsidered: all votes for the eliminated candidate on eachballot are transferred to that ballot’s leader(s). In ourexample, the new ballots would read:</p><p><tt>A2 B2 D0</tt> (C had no votes, so they are simplyeliminated)<br><tt>A0 B1 D3</tt> (C’s lone vote is given to the ballot’sleader D)<br><tt>A0 B0 D4</tt> (Again C had no votes, so is simplyeliminated)</p><p>Now the tally is <tt>A2 B3 D7</tt>, and candidate D has themajority of the votes, so D is the winner.</p><p>If, at any point, two or more candidates remain and they allhave the same number of votes, then the election results are<tt>VOID</tt>.</p><p>It may be the case that the losing and/or the winningcandidates are tied, so we handle those cases as follows. Forexample, suppose that four ballots, at some point, read:</p><p><tt>A2 B0 C2 D3</tt><br><tt>A4 B2 C0 D1</tt><br><tt>A3 B2 C1 D1</tt><br><tt>A1 B1 C2 D3</tt></p><p>The tally is <tt>A10 B5 C5 D8</tt>, so the losing candidatesare tied. In this case, we eliminate all losing candidates andgive their combined votes to each ballot’s leader. The resultin this case would be:</p><p><tt>A2 D5</tt><br><tt>A6 D1</tt><br><tt>A6 D1</tt><br><tt>A1 D6</tt></p><p>for a tally of <tt>A15 D13</tt>, so A wins the election.</p><p>If the winning candidates on a ballot are tied, as in <tt>A4B4 C1 D2 E4</tt>, and we need to distribute votes from losingcandidate(s) to the winners, then each winner gets an equalshare of the allotment. For example, if D were the eliminatedcandidate on this ballot, the new ballot would read</p><p><tt>A14/3 B14/3 C1 E14/3</tt></p><p>and thus your program will need to handle fractions.</p><p>Notes:</p><ul class=\"itemize\"><li><p>Assume all ballots are filled out correctly.</p></li><li><p>When they cast their ballots, voters may not givefractional votes.</p></li><li><p>The election will have at least one candidate.</p></li><li><p>All candidate names will be a single letter from thealphabet (so there will never be more than 26 candidates ina test file).</p></li><li><p>If there are ten or more candidates, then a legalinitial ballot might contain a substring like <tt>B12</tt>or <tt>D22</tt>.</p></li></ul><h2>Input</h2><p>The first line is the number of ballots, the second line isthe number of candidates, the third line shows the names of thecandidates, and the rest of the lines are the ballots.</p><h2>Output</h2><ul class=\"itemize\"><li><p><tt>VOID</tt> if the election ends with a fully tiedtally (as in <tt>A8 B8 D8</tt>)<br></p></li><li><p>The <tt>WINNER’S NAME</tt> if there is a clearwinner</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The first line is the number of ballots, the second line isthe number of candidates, the third line shows the names of thecandidates, and the rest of the lines are the ballots.</p>",
+    "text": "The first line is the number of ballots, the second line is the number of candidates, the third line shows the names of the candidates, and the rest of the lines are the ballots."
+  },
+  "OutputSection": {
+    "html": "<ul class=\"itemize\"><li><p><tt>VOID</tt> if the election ends with a fully tiedtally (as in <tt>A8 B8 D8</tt>)<br></p></li><li><p>The <tt>WINNER’S NAME</tt> if there is a clearwinner</p></li></ul>",
+    "text": "VOID if the election ends with a fully tied tally (as in A8 B8 D8) The WINNER’S NAME if there is a clear winner"
+  },
+  "SampleIO": [
+    {
+      "input": "5\n4\nB C D G\nB0 C2 D2 G0\nB2 C2 D0 G0\nB0 C1 D1 G2\nB1 C1 D1 G1\nB0 C0 D3 G1",
+      "output": "VOID"
+    },
+    {
+      "input": "3\n3\nA B C\nA1 B1 C1\nA2 B1 C0\nA0 B3 C0",
+      "output": "B"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dave Perkins"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "3340",
+    "fullSolves": "2",
+    "ratio": "50%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

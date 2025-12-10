@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/fenwick",
+  "ProblemTitle": "Fenwick Tree",
+  "ProblemSlug": "fenwick",
+  "ProblemDescription": "A Fenwick Tree (also known as a Binary Indexed Tree) is a data structure on an array which enables fast (O(\\log n)) updates and prefix sum queries on the underlying data. For this problem, implement a Fenwick Tree to support operations of two types: (a) increment an element in the array or (b) query the prefix sum of a portion of the array. Input The first line of input contains two integers N, Q, where 1 \\le N \\le 5\\, 000\\, 000 is the length of the array and $0 \\le Q \\le 5\\, 000\\, 000$ is the number of operations. Then follow Q lines giving the operations. There are two types of operations: “+ i \\delta ” indicates that a[i] is incremented by \\delta , where 0 \\le i < N and $-10^9 \\le \\delta \\le 10^9$ (both are integers) “? i” is a query for the value of $a[0] + a[1] + \\ldots + a[i-1], where 0 \\le i \\le N (for i = 0$ this is interpreted as an empty sum) You should assume that every array entry is initially 0. Output For each query in the input, output one line giving the answer to that query.",
+  "ProblemDescriptionHtml": "<p>A Fenwick Tree (also known as a Binary Indexed Tree) is adata structure on an array which enables fast (<span class=\"tex2jax_process\">$O(\\log n)$</span>) updates and prefix sumqueries on the underlying data.</p><p>For this problem, implement a Fenwick Tree to supportoperations of two types: (a) increment an element in the arrayor (b) query the prefix sum of a portion of the array.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$Q$</span>, where <span class=\"tex2jax_process\">$1 \\le N \\le 5\\, 000\\, 000$</span> is thelength of the array and <span class=\"tex2jax_process\">$0 \\le Q\\le 5\\, 000\\, 000$</span> is the number of operations. Thenfollow <span class=\"tex2jax_process\">$Q$</span> lines givingthe operations. There are two types of operations:</p><ul class=\"itemize\"><li><p>“<tt class=\"ttfamily\">+ <span class=\"tex2jax_process\">$i$</span> <span class=\"tex2jax_process\">$\\delta $</span></tt>” indicates that<span class=\"tex2jax_process\">$a[i]$</span> is incrementedby <span class=\"tex2jax_process\">$\\delta $</span>, where<span class=\"tex2jax_process\">$0 \\le i &lt; N$</span> and<span class=\"tex2jax_process\">$-10^9 \\le \\delta \\le10^9$</span> (both are integers)</p></li><li><p>“<tt class=\"ttfamily\">? <span class=\"tex2jax_process\">$i$</span></tt>” is a query for the valueof <span class=\"tex2jax_process\">$a[0] + a[1] + \\ldots +a[i-1]$</span>, where <span class=\"tex2jax_process\">$0 \\lei \\le N$</span> (for <span class=\"tex2jax_process\">$i =0$</span> this is interpreted as an empty sum)</p></li></ul><p>You should assume that every array entry is initially<span class=\"tex2jax_process\">$0$</span>.</p><h2>Output</h2><p>For each query in the input, output one line giving theanswer to that query.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$Q$</span>, where <span class=\"tex2jax_process\">$1 \\le N \\le 5\\, 000\\, 000$</span> is thelength of the array and <span class=\"tex2jax_process\">$0 \\le Q\\le 5\\, 000\\, 000$</span> is the number of operations. Thenfollow <span class=\"tex2jax_process\">$Q$</span> lines givingthe operations. There are two types of operations:</p><ul class=\"itemize\"><li><p>“<tt class=\"ttfamily\">+ <span class=\"tex2jax_process\">$i$</span> <span class=\"tex2jax_process\">$\\delta $</span></tt>” indicates that<span class=\"tex2jax_process\">$a[i]$</span> is incrementedby <span class=\"tex2jax_process\">$\\delta $</span>, where<span class=\"tex2jax_process\">$0 \\le i &lt; N$</span> and<span class=\"tex2jax_process\">$-10^9 \\le \\delta \\le10^9$</span> (both are integers)</p></li><li><p>“<tt class=\"ttfamily\">? <span class=\"tex2jax_process\">$i$</span></tt>” is a query for the valueof <span class=\"tex2jax_process\">$a[0] + a[1] + \\ldots +a[i-1]$</span>, where <span class=\"tex2jax_process\">$0 \\lei \\le N$</span> (for <span class=\"tex2jax_process\">$i =0$</span> this is interpreted as an empty sum)</p></li></ul><p>You should assume that every array entry is initially<span class=\"tex2jax_process\">$0$</span>.</p>",
+    "text": "The first line of input contains two integers N, Q, where 1 \\le N \\le 5\\, 000\\, 000 is the length of the array and $0 \\le Q \\le 5\\, 000\\, 000$ is the number of operations. Then follow Q lines giving the operations. There are two types of operations: “+ i \\delta ” indicates that a[i] is incremented by \\delta , where 0 \\le i < N and $-10^9 \\le \\delta \\le 10^9$ (both are integers) “? i” is a query for the value of $a[0] + a[1] + \\ldots + a[i-1], where 0 \\le i \\le N (for i = 0$ this is interpreted as an empty sum) You should assume that every array entry is initially 0."
+  },
+  "OutputSection": {
+    "html": "<p>For each query in the input, output one line giving theanswer to that query.</p>",
+    "text": "For each query in the input, output one line giving the answer to that query."
+  },
+  "SampleIO": [
+    {
+      "input": "10 4\n+ 7 23\n? 8\n+ 3 17\n? 8",
+      "output": "23\n40"
+    },
+    {
+      "input": "5 4\n+ 0 -43\n+ 4 1\n? 0\n? 5",
+      "output": "0\n-42"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Per Austrin"
+    ],
+    "source": "KTH CSC Popup spring 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "fastest": "0.57",
+    "shortest": "202",
+    "fullSolves": "2108",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

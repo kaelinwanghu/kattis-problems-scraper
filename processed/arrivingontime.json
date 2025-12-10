@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/arrivingontime",
+  "ProblemTitle": "Arriving on Time",
+  "ProblemSlug": "arrivingontime",
+  "ProblemDescription": "We assume that this will never happen again in Zürich. Photographer: Måns Magnusson You are a very busy person, with a lot of important meetings. Today, you have a meeting for which it is insanely important to arrive at the agreed time. Luckily you live in Zürich, which features a large network of extremely punctual trams. Each tram line travels from one place to another at regular intervals, always taking the same time from departure to arrival. It is very easy to change trams, and we assume that it takes no time to change to another tram if both are at a stop at the same time. This means that if a tram arrives at its destination at exactly time t and another tram departs from the same place at time t (or later), you will have enough time to change tram. You are currently working in your hotel room before the meeting. Since you are a very busy person, you would like to leave your hotel at the latest possible time possible while still ariving to the meeting on time. When do you need to leave for your meeting? Input The input consists of: one line with three integers n, m and s (2 \\le n <= 100\\, 000, $1 \\le m <= 200\\, 000, 1 \\le s <= 10^9$), the number of tram stops, the number of tram lines, and the time at which the meeting starts in seconds relative to now. m lines, each with five integers $u, v, t_0, p, d (0 \\le u \\not= v < n, 0 \\le t_0 \\le 10^9, 1 \\le p, d \\le 10^9). The i$’th line describes the i’th tram line, which departs from tram stop u, arrives at tram stop v, starts its first departure t_0 seconds from now, departs every p seconds from the first departure, and takes d seconds from departure to arrival. The stops are numbered between 0 and n - 1. Your hotel is located at stop 0, and the meeting is at stop n - 1. Output Output the latest time at which you can leave the hotel while arriving to your meeting on time, in seconds from now. If you can not make it to your meeting on time, output impossible instead.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/arrivingontime/file/statement/en/img-0001.jpg\" alt=\"/problems/arrivingontime/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">We assume that this will never happen again in Zürich.Photographer: Måns Magnusson</div></div>You are a very busy person, with a lot of importantmeetings. Today, you have a meeting for which it is insanelyimportant to arrive at the agreed time.<p>Luckily you live in Zürich, which features a large networkof extremely punctual trams. Each tram line travels from oneplace to another at regular intervals, always taking the sametime from departure to arrival. It is very easy to changetrams, and we assume that it takes no time to change to anothertram if both are at a stop at the same time. This means that ifa tram arrives at its destination at exactly time <span class=\"tex2jax_process\">$t$</span> and another tram departs from thesame place at time <span class=\"tex2jax_process\">$t$</span> (orlater), you will have enough time to change tram.</p><p>You are currently working in your hotel room before themeeting. Since you are a very busy person, you would like toleave your hotel at the latest possible time possible whilestill ariving to the meeting on time. When do you need to leavefor your meeting?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$2 \\le n \\leq 100\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\le m \\leq 200\\,000$</span>, <span class=\"tex2jax_process\">$1 \\le s \\leq10^9$</span>), the number of tram stops, the number of tramlines, and the time at which the meeting starts in secondsrelative to now.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith five integers <span class=\"tex2jax_process\">$u, v,t_0, p, d$</span> (<span class=\"tex2jax_process\">$0 \\le u\\not= v &lt; n$</span>, <span class=\"tex2jax_process\">$0\\le t_0 \\le 10^9$</span>, <span class=\"tex2jax_process\">$1\\le p, d \\le 10^9$</span>). The <span class=\"tex2jax_process\">$i$</span>’th line describes the<span class=\"tex2jax_process\">$i$</span>’th tram line,which departs from tram stop <span class=\"tex2jax_process\">$u$</span>, arrives at tram stop<span class=\"tex2jax_process\">$v$</span>, starts its firstdeparture <span class=\"tex2jax_process\">$t_0$</span>seconds from now, departs every <span class=\"tex2jax_process\">$p$</span> seconds from the firstdeparture, and takes <span class=\"tex2jax_process\">$d$</span> seconds from departure toarrival.</p></li></ul><p>The stops are numbered between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$n - 1$</span>. Your hotel is located at stop<span class=\"tex2jax_process\">$0$</span>, and the meeting is atstop <span class=\"tex2jax_process\">$n - 1$</span>.</p><h2>Output</h2><p>Output the latest time at which you can leave the hotelwhile arriving to your meeting on time, in seconds from now. Ifyou can not make it to your meeting on time, output <tt class=\"ttfamily\">impossible</tt> instead.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>one line with three integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span> and <span class=\"tex2jax_process\">$s$</span> (<span class=\"tex2jax_process\">$2 \\le n \\leq 100\\, 000$</span>,<span class=\"tex2jax_process\">$1 \\le m \\leq 200\\,000$</span>, <span class=\"tex2jax_process\">$1 \\le s \\leq10^9$</span>), the number of tram stops, the number of tramlines, and the time at which the meeting starts in secondsrelative to now.</p></li><li><p><span class=\"tex2jax_process\">$m$</span> lines, eachwith five integers <span class=\"tex2jax_process\">$u, v,t_0, p, d$</span> (<span class=\"tex2jax_process\">$0 \\le u\\not= v &lt; n$</span>, <span class=\"tex2jax_process\">$0\\le t_0 \\le 10^9$</span>, <span class=\"tex2jax_process\">$1\\le p, d \\le 10^9$</span>). The <span class=\"tex2jax_process\">$i$</span>’th line describes the<span class=\"tex2jax_process\">$i$</span>’th tram line,which departs from tram stop <span class=\"tex2jax_process\">$u$</span>, arrives at tram stop<span class=\"tex2jax_process\">$v$</span>, starts its firstdeparture <span class=\"tex2jax_process\">$t_0$</span>seconds from now, departs every <span class=\"tex2jax_process\">$p$</span> seconds from the firstdeparture, and takes <span class=\"tex2jax_process\">$d$</span> seconds from departure toarrival.</p></li></ul><p>The stops are numbered between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$n - 1$</span>. Your hotel is located at stop<span class=\"tex2jax_process\">$0$</span>, and the meeting is atstop <span class=\"tex2jax_process\">$n - 1$</span>.</p>",
+    "text": "The input consists of: one line with three integers n, m and s (2 \\le n <= 100\\, 000, $1 \\le m <= 200\\, 000, 1 \\le s <= 10^9$), the number of tram stops, the number of tram lines, and the time at which the meeting starts in seconds relative to now. m lines, each with five integers $u, v, t_0, p, d (0 \\le u \\not= v < n, 0 \\le t_0 \\le 10^9, 1 \\le p, d \\le 10^9). The i$’th line describes the i’th tram line, which departs from tram stop u, arrives at tram stop v, starts its first departure t_0 seconds from now, departs every p seconds from the first departure, and takes d seconds from departure to arrival. The stops are numbered between 0 and n - 1. Your hotel is located at stop 0, and the meeting is at stop n - 1."
+  },
+  "OutputSection": {
+    "html": "<p>Output the latest time at which you can leave the hotelwhile arriving to your meeting on time, in seconds from now. Ifyou can not make it to your meeting on time, output <tt class=\"ttfamily\">impossible</tt> instead.</p>",
+    "text": "Output the latest time at which you can leave the hotel while arriving to your meeting on time, in seconds from now. If you can not make it to your meeting on time, output impossible instead."
+  },
+  "SampleIO": [
+    {
+      "input": "2 1 10\n0 1 1 2 6",
+      "output": "3"
+    },
+    {
+      "input": "2 1 5\n0 1 1 1 5",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.7",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Måns Magnusson"
+    ],
+    "source": "LTH Challenge 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "392",
+    "fullSolves": "374",
+    "ratio": "76%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

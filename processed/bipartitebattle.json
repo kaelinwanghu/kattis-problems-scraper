@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/bipartitebattle",
+  "ProblemTitle": "Bipartite Battle",
+  "ProblemSlug": "bipartitebattle",
+  "ProblemDescription": "A Bipartite Graph is an undirected graph whose vertices can be partitioned into 2 sets such that, for each edge (u, v), u and v belong to different sets. Socket has challenged Bash to a Bipartite Battle. In the Bipartite Battle, Bash and Socket play a game with Bipartite Graphs. The Bipartite Battle happens as follows: Socket draws N bipartite graphs. The i-th graph has 2 sets of vertices, one with a_ i vertices, and the other with b_ i vertices. Then the 2 players, Bash and Socket alternatively take turns. In each turn, a player must choose exactly one non-empty graph, then delete exactly one edge or exactly one vertex of the chosen graph. If the player deletes one vertex, all edges adjacent to it are also deleted. The player who cannot move loses. Note that this can only happen when all edges and all vertices of all graphs have been deleted. Bash plays first. Of course, Socket does not want to play fair. Socket plans to draw bipartite graphs such that he always wins. How many ways can Socket draw N bipartite graphs, so that he always wins, assuming both players play optimally? Notes For the i-th bipartite graph, let’s number the vertices in first set from 1 to a_ i, and the vertices in second set from 1 to b_ i. An edge connecting vertex u in first set and vertex v in second set is denoted as (u, v). Two drawings of bipartite graphs are considered different iff there exists an index j and a pair of integers (u, v), such that: (u, v) is an edge of j-th graph in one drawing. (u, v) is NOT an edge of j-th graph in the other drawing. Input The first line of input contains the integer N $(1 \\le N \\le 10^5)$. N lines follow, each line contains exactly 2 space-separated integers $a_ i and b_ i$ $(1 \\le a_ i, b_ i \\le 10^9)$. Output Print exactly one integer — the number of ways Socket can draw N bipartite graphs, modulo 10^9 + 7.",
+  "ProblemDescriptionHtml": "<p>A Bipartite Graph is an undirected graph whose vertices canbe partitioned into <span class=\"tex2jax_process\">$2$</span>sets such that, for each edge <span class=\"tex2jax_process\">$(u, v)$</span>, <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> belong to different sets.</p><p>Socket has challenged Bash to a Bipartite Battle. In theBipartite Battle, Bash and Socket play a game with BipartiteGraphs.</p><p>The Bipartite Battle happens as follows:</p><ul class=\"itemize\"><li><p>Socket draws <span class=\"tex2jax_process\">$N$</span>bipartite graphs. The <span class=\"tex2jax_process\">$i$</span>-th graph has <span class=\"tex2jax_process\">$2$</span> sets of vertices, one with<span class=\"tex2jax_process\">$a_ i$</span> vertices, andthe other with <span class=\"tex2jax_process\">$b_ i$</span>vertices.</p></li><li><p>Then the <span class=\"tex2jax_process\">$2$</span>players, Bash and Socket alternatively take turns. In eachturn, a player must choose exactly one non-empty graph,then delete exactly one edge or exactly one vertex of thechosen graph. If the player deletes one vertex, all edgesadjacent to it are also deleted.</p></li><li><p>The player who cannot move loses. Note that this canonly happen when all edges and all vertices of all graphshave been deleted.</p></li><li><p>Bash plays first.</p></li></ul><p>Of course, Socket does not want to play fair. Socket plansto draw bipartite graphs such that he always wins.</p><p>How many ways can Socket draw <span class=\"tex2jax_process\">$N$</span> bipartite graphs, so that healways wins, assuming both players play optimally?</p><h2>Notes</h2><p>For the <span class=\"tex2jax_process\">$i$</span>-thbipartite graph, let’s number the vertices in first set from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$a_ i$</span>, and the vertices in second setfrom <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$b_ i$</span>.</p><p>An edge connecting vertex <span class=\"tex2jax_process\">$u$</span> in first set and vertex<span class=\"tex2jax_process\">$v$</span> in second set isdenoted as <span class=\"tex2jax_process\">$(u, v)$</span>.</p><p>Two drawings of bipartite graphs are considered differentiff there exists an index <span class=\"tex2jax_process\">$j$</span> and a pair of integers<span class=\"tex2jax_process\">$(u, v)$</span>, such that:</p><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$(u, v)$</span> is an edgeof <span class=\"tex2jax_process\">$j$</span>-th graph in onedrawing.</p></li><li><p><span class=\"tex2jax_process\">$(u, v)$</span> is NOT anedge of <span class=\"tex2jax_process\">$j$</span>-th graphin the other drawing.</p></li></ul><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\le N \\le 10^5)$</span>.</p><p><span class=\"tex2jax_process\">$N$</span> lines follow, eachline contains exactly <span class=\"tex2jax_process\">$2$</span>space-separated integers <span class=\"tex2jax_process\">$a_i$</span> and <span class=\"tex2jax_process\">$b_ i$</span><span class=\"tex2jax_process\">$(1 \\le a_ i, b_ i \\le10^9)$</span>.</p><h2>Output</h2><p>Print exactly one integer — the number of ways Socket candraw <span class=\"tex2jax_process\">$N$</span> bipartite graphs,modulo <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> <span class=\"tex2jax_process\">$(1\\le N \\le 10^5)$</span>.</p><p><span class=\"tex2jax_process\">$N$</span> lines follow, eachline contains exactly <span class=\"tex2jax_process\">$2$</span>space-separated integers <span class=\"tex2jax_process\">$a_i$</span> and <span class=\"tex2jax_process\">$b_ i$</span><span class=\"tex2jax_process\">$(1 \\le a_ i, b_ i \\le10^9)$</span>.</p>",
+    "text": "The first line of input contains the integer N $(1 \\le N \\le 10^5). N$ lines follow, each line contains exactly 2 space-separated integers $a_ i and b_ i$ $(1 \\le a_ i, b_ i \\le 10^9)$."
+  },
+  "OutputSection": {
+    "html": "<p>Print exactly one integer — the number of ways Socket candraw <span class=\"tex2jax_process\">$N$</span> bipartite graphs,modulo <span class=\"tex2jax_process\">$10^9 + 7$</span>.</p>",
+    "text": "Print exactly one integer — the number of ways Socket can draw N bipartite graphs, modulo 10^9 + 7."
+  },
+  "SampleIO": [
+    {
+      "input": "1\n1 1",
+      "output": "1"
+    },
+    {
+      "input": "1\n1 2",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "source": "The 2018 ICPC Asia Hanoi Regional Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "112",
+    "fullSolves": "54",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "66"
+    ]
+  }
+}

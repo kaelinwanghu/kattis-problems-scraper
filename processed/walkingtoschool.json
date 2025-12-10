@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/walkingtoschool",
+  "ProblemTitle": "Walking to School",
+  "ProblemSlug": "walkingtoschool",
+  "ProblemDescription": "A Portraiture of the City of Philadelphia, by Thomas Holme. Public Domain. Billy walks to school every day. He lives in a city with a regular grid of streets, with streets running east-west and north-south. However, some intersections are permanently blocked (for example, because of buildings or construction projects) so Billy cannot walk through them. Billy always takes a path to school that is as short as possible. However, he insists on getting closer to his school with every step; if some portion of a path would require Billy to walk away from his school, he will not take that path (even if it is as short as possible). A path that gets closer to Billy’s school at every step is called monotonic. Billy realizes that there may be many different monotonic paths which are equally short. Since he likes variety, he decides to take a different path to school every day. Help Billy figure out how many times he can walk to school before he has to repeat a path. Two paths are considered different as long as there is at least one segment that they do not share in common. Input Input begins with an integer 1 <= T <= 100, indicating the number of test cases that follow. Each test case begins with a line containing two integers w and h, with 1 <= w, h <= 100. There follow h + 1 lines with w + 1 characters each, describing the grid of streets. Each character corresponds to an intersection. A period (.) indicates an open intersection, and an asterisk (*) indicates a blocked intersection. These are the only two characters which will occur in the grid. Assume that Billy lives at the intersection in the lower-left corner, and his school is at the intersection in the upper-right corner. These two intersections will never be blocked. Output Output should consist of T lines, one per test case. For each test case, print the number of distinct monotonic, shortest paths from Billy’s house to his school.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/walkingtoschool/file/statement/en/img-0001.jpg\" alt=\"/problems/walkingtoschool/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><em>A Portraiture of the City of Philadelphia</em>, byThomas Holme. Public Domain.</div></div><p>Billy walks to school every day. He lives in a city with aregular grid of streets, with streets running east-west andnorth-south. However, some intersections are permanentlyblocked (for example, because of buildings or constructionprojects) so Billy cannot walk through them.</p><p>Billy always takes a path to school that is as short aspossible. However, he insists on getting closer to his schoolwith every step; if some portion of a path would require Billyto walk <em>away</em> from his school, he will not take thatpath (even if it is as short as possible). A path that getscloser to Billy’s school at every step is called<em>monotonic</em>.</p><p>Billy realizes that there may be many different monotonicpaths which are equally short. Since he likes variety, hedecides to take a different path to school every day. HelpBilly figure out how many times he can walk to school before hehas to repeat a path. Two paths are considered different aslong as there is at least one segment that they do not share incommon.</p><h2>Input</h2><p>Input begins with an integer <span class=\"tex2jax_process\">$1 \\leq T \\leq 100$</span>, indicating thenumber of test cases that follow. Each test case begins with aline containing two integers&nbsp;<span class=\"tex2jax_process\">$w$</span> and&nbsp;<span class=\"tex2jax_process\">$h$</span>, with <span class=\"tex2jax_process\">$1 \\leq w, h \\leq 100$</span>. Therefollow&nbsp;<span class=\"tex2jax_process\">$h + 1$</span> lineswith&nbsp;<span class=\"tex2jax_process\">$w + 1$</span>characters each, describing the grid of streets. Each charactercorresponds to an intersection. A period (<tt class=\"ttfamily\">.</tt>) indicates an open intersection, and anasterisk (<tt class=\"ttfamily\">*</tt>) indicates a blockedintersection. These are the only two characters which willoccur in the grid.</p><p>Assume that Billy lives at the intersection in thelower-left corner, and his school is at the intersection in theupper-right corner. These two intersections will never beblocked.</p><h2>Output</h2><p>Output should consist of <span class=\"tex2jax_process\">$T$</span> lines, one per test case. For eachtest case, print the number of distinct monotonic, shortestpaths from Billy’s house to his school.</p>",
+  "InputSection": {
+    "html": "<p>Input begins with an integer <span class=\"tex2jax_process\">$1 \\leq T \\leq 100$</span>, indicating thenumber of test cases that follow. Each test case begins with aline containing two integers&nbsp;<span class=\"tex2jax_process\">$w$</span> and&nbsp;<span class=\"tex2jax_process\">$h$</span>, with <span class=\"tex2jax_process\">$1 \\leq w, h \\leq 100$</span>. Therefollow&nbsp;<span class=\"tex2jax_process\">$h + 1$</span> lineswith&nbsp;<span class=\"tex2jax_process\">$w + 1$</span>characters each, describing the grid of streets. Each charactercorresponds to an intersection. A period (<tt class=\"ttfamily\">.</tt>) indicates an open intersection, and anasterisk (<tt class=\"ttfamily\">*</tt>) indicates a blockedintersection. These are the only two characters which willoccur in the grid.</p><p>Assume that Billy lives at the intersection in thelower-left corner, and his school is at the intersection in theupper-right corner. These two intersections will never beblocked.</p>",
+    "text": "Input begins with an integer 1 <= T <= 100, indicating the number of test cases that follow. Each test case begins with a line containing two integers w and h, with 1 <= w, h <= 100. There follow h + 1 lines with w + 1 characters each, describing the grid of streets. Each character corresponds to an intersection. A period (.) indicates an open intersection, and an asterisk (*) indicates a blocked intersection. These are the only two characters which will occur in the grid. Assume that Billy lives at the intersection in the lower-left corner, and his school is at the intersection in the upper-right corner. These two intersections will never be blocked."
+  },
+  "OutputSection": {
+    "html": "<p>Output should consist of <span class=\"tex2jax_process\">$T$</span> lines, one per test case. For eachtest case, print the number of distinct monotonic, shortestpaths from Billy’s house to his school.</p>",
+    "text": "Output should consist of T lines, one per test case. For each test case, print the number of distinct monotonic, shortest paths from Billy’s house to his school."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 1\n..\n.*\n3 3\n....\n.**.\n....\n...*\n5 4\n.*....\n.*..*.\n.*..*.\n.*..*.\n....*.\n5 4\n....*.\n.*..*.\n.*..*.\n.*..*.\n.*....\n10 10\n.*.*..*....\n...........\n..*.....**.\n..*....***.\n.**..*..*..\n.....*.....\n..****.....\n........*..\n..*....***.\n..**..****.\n...........",
+      "output": "1\n4\n5\n0\n1045"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Brent Yorgey"
+    ],
+    "source": "Consortium for Computing Sciences in Colleges Mid-South Programming Contest 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.06",
+    "shortest": "270",
+    "fullSolves": "9",
+    "ratio": "69%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

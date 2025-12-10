@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/joppiesausjailbreak",
+  "ProblemTitle": "Joppiesaus Jailbreak",
+  "ProblemSlug": "joppiesausjailbreak",
+  "ProblemDescription": "You have recently decided to pick up speedrunning the video game Bario: A Plumber’s Cousin. In this 2D platforming console classic, you play as Bario, an Italian electrician travelling the world to find his long lost cousin. The game consists of a number of side-scrolling levels with a bus at the end that takes Bario to the next level. Unfortunately, years of optimizations have led to a world record that is currently tied between hundreds of speedrunners and you feel like matching the world record at this point is no longer that big of an achievement. Instead, you try to beat the tied world record by any means necessary. At first, this seems impossible: Bario has a maximum right speed of 1000 pixels per second, and the current strategies already hold this speed through the entire level. However, completing a level always takes an integer number of frames. If Bario reaches the bus halfway through a frame, the game still has to wait for the frame to complete before starting the next level. Normally, this does not influence speedrunning, as each console runs the game at the same, constant frame rate f. That is, unless you apply a specific condiment mix to the game disk. You would prefer not to go into detail as to how you know this, but applying a specific mix of mayonnaise and curry spices (more commonly known as the Dutch specialty Joppiesaus) to the game disk allows you to set the frame rate of the game to any positive real number. This new frame rate cannot exceed the original frame rate f and remains constant for the entire game. Using your new strategy, what is the fastest time in which you can finish the game? The timing stops when the final frame ends. As an example, consider the third sample case. By modifying the game to run at \\frac{3000}{1249} frames per second, both levels complete in 15 frames, or 6.245 seconds. The total time of 12.49 seconds beats the current world record of 12.6 seconds at the original 10 frames per second. Input The input consists of: One line with two integers n and f (1 <= n <= 10^5, 1 <= f <= 10^3), the number of levels and the original frame rate of the game in frames per second. One line with n integers \\ell ($1 <= \\ell <= 10^6$), the length of each level in pixels. The total length of all levels does not exceed 10^6 pixels. Output Output the fastest time, in seconds, in which you can finish the game. Your answer should have an absolute or relative error of at most 10^{-6}.",
+  "ProblemDescriptionHtml": "<div style=\"width:30.00%\" class=\"illustration\"><img src=\"/problems/joppiesausjailbreak/file/statement/en/img-0001.png\" alt=\"/problems/joppiesausjailbreak/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>You have recently decided to pick up speedrunning the videogame <em>Bario: A Plumber’s Cousin</em>. In this 2D platformingconsole classic, you play as Bario, an Italian electriciantravelling the world to find his long lost cousin. The gameconsists of a number of side-scrolling levels with a bus at theend that takes Bario to the next level. Unfortunately, years ofoptimizations have led to a world record that is currently tiedbetween hundreds of speedrunners and you feel like matching theworld record at this point is no longer that big of anachievement. Instead, you try to beat the tied world record byany means necessary.</p><p>At first, this seems impossible: Bario has a maximum rightspeed of <span class=\"tex2jax_process\">$1000$</span> pixels persecond, and the current strategies already hold this speedthrough the entire level. However, completing a level alwaystakes an integer number of frames. If Bario reaches the bushalfway through a frame, the game still has to wait for theframe to complete before starting the next level. Normally,this does not influence speedrunning, as each console runs thegame at the same, constant frame rate <span class=\"tex2jax_process\">$f$</span>. That is, unless you apply aspecific condiment mix to the game disk. You would prefer notto go into detail as to how you know this, but applying aspecific mix of mayonnaise and curry spices (more commonlyknown as the Dutch specialty Joppiesaus) to the game diskallows you to set the frame rate of the game to any positivereal number. This new frame rate cannot exceed the originalframe rate <span class=\"tex2jax_process\">$f$</span> and remainsconstant for the entire game. Using your new strategy, what isthe fastest time in which you can finish the game? The timingstops when the final frame ends.</p><p>As an example, consider the third sample case. By modifyingthe game to run at <span class=\"tex2jax_process\">$\\frac{3000}{1249}$</span> frames per second,both levels complete in <span class=\"tex2jax_process\">$15$</span> frames, or <span class=\"tex2jax_process\">$6.245$</span> seconds. The total time of<span class=\"tex2jax_process\">$12.49$</span> seconds beats thecurrent world record of <span class=\"tex2jax_process\">$12.6$</span> seconds at the original<span class=\"tex2jax_process\">$10$</span> frames persecond.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$f$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq f \\leq 10^3$</span>), the numberof levels and the original frame rate of the game in framesper second.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$\\ell $</span>(<span class=\"tex2jax_process\">$1 \\leq \\ell \\leq10^6$</span>), the length of each level in pixels. Thetotal length of all levels does not exceed <span class=\"tex2jax_process\">$10^6$</span> pixels.</p></li></ul><h2>Output</h2><p>Output the fastest time, in seconds, in which you can finishthe game.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with two integers <span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$f$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^5$</span>, <span class=\"tex2jax_process\">$1 \\leq f \\leq 10^3$</span>), the numberof levels and the original frame rate of the game in framesper second.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$\\ell $</span>(<span class=\"tex2jax_process\">$1 \\leq \\ell \\leq10^6$</span>), the length of each level in pixels. Thetotal length of all levels does not exceed <span class=\"tex2jax_process\">$10^6$</span> pixels.</p></li></ul>",
+    "text": "The input consists of: One line with two integers n and f (1 <= n <= 10^5, 1 <= f <= 10^3), the number of levels and the original frame rate of the game in frames per second. One line with n integers \\ell ($1 <= \\ell <= 10^6$), the length of each level in pixels. The total length of all levels does not exceed 10^6 pixels."
+  },
+  "OutputSection": {
+    "html": "<p>Output the fastest time, in seconds, in which you can finishthe game.</p><p>Your answer should have an absolute or relative error of atmost <span class=\"tex2jax_process\">$10^{-6}$</span>.</p>",
+    "text": "Output the fastest time, in seconds, in which you can finish the game. Your answer should have an absolute or relative error of at most 10^{-6}."
+  },
+  "SampleIO": [
+    {
+      "input": "1 10\n1234",
+      "output": "1.234"
+    },
+    {
+      "input": "1 10\n12",
+      "output": "0.1"
+    },
+    {
+      "input": "2 10\n6245 6212",
+      "output": "12.49"
+    },
+    {
+      "input": "2 20\n6245 6212",
+      "output": "12.47409677"
+    },
+    {
+      "input": "3 50\n7146 2657 8164",
+      "output": "17.96910941"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Mike de Vries"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "524",
+    "fullSolves": "5",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

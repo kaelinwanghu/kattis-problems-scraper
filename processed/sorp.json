@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/sorp",
+  "ProblemTitle": "Sorp",
+  "ProblemSlug": "sorp",
+  "ProblemDescription": "As a civil engineer for the city of Reykjavík you have been put in charge of garbage disposal in a particular street. This street is a straight line with houses on one side and nothing on the other. The houses are numbered, the first house is number 1, the second house is number 2, and so on. Each house a single garbage can (yes, only one) and you regularly get updates on how much trash is in the each can. You are interested in finding out how much trash a garbage truck can pick up in one trip. For regulatory reasons the garbage truck is sent to a particular house to pick up trash, it then continues down the road in increasing house numbers taking on more garbage as long as it fits in the truck. Explanation of sample input 2 Initially all house have no trash, so in the first two queries the garbage trucks can drive the entire street. In the first query the car starts at the first house, so it picks up the trash at all ten houses. In the second query the car starts at house 3, so it does not visit houses 1 and 2 (so the total is eight). After the third query there is one piece of trash at house 5. In queries 4 and 5 the trucks have no capacities, so they can only visit up to house 4. Input The first line of the input contains two integers n and q ($1 <= n, q <= 10^5), where n$ is the number of houses on the street and q is the number of queries. The second line of the input contains n integers x ($0 <= x <= 10^9). The k$-th number in this line indicates how much trash is initially at house k. Then follow q lines, each containing three integers, t, x, and y ($t \\in \\{ 1, 2\\} , 1 <= x <= n, 0 <= y <= 10^9). If t$ is 1 this query means that house x now has y pieces of trash in its garbage can. If t is 2 you should find out how many houses a garbage truck visits if it can take y pieces of garbage and starts at house x. Output For each query that starts with 2 print that answer to the query.",
+  "ProblemDescriptionHtml": "<p>As a civil engineer for the city of Reykjavík you have beenput in charge of garbage disposal in a particular street. Thisstreet is a straight line with houses on one side and nothingon the other. The houses are numbered, the first house isnumber <span class=\"tex2jax_process\">$1$</span>, the secondhouse is number <span class=\"tex2jax_process\">$2$</span>, andso on. Each house a single garbage can (yes, only one) and youregularly get updates on how much trash is in the each can. Youare interested in finding out how much trash a garbage truckcan pick up in one trip. For regulatory reasons the garbagetruck is sent to a particular house to pick up trash, it thencontinues down the road in increasing house numbers taking onmore garbage as long as it fits in the truck.</p><h2>Explanation of sample input <span class=\"tex2jax_process\">$2$</span></h2><p>Initially all house have no trash, so in the first twoqueries the garbage trucks can drive the entire street. In thefirst query the car starts at the first house, so it picks upthe trash at all ten houses. In the second query the car startsat house <span class=\"tex2jax_process\">$3$</span>, so it doesnot visit houses <span class=\"tex2jax_process\">$1$</span> and<span class=\"tex2jax_process\">$2$</span> (so the total iseight). After the third query there is one piece of trash athouse <span class=\"tex2jax_process\">$5$</span>. In queries<span class=\"tex2jax_process\">$4$</span> and <span class=\"tex2jax_process\">$5$</span> the trucks have no capacities, sothey can only visit up to house <span class=\"tex2jax_process\">$4$</span>.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq n, q \\leq 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of houses on thestreet and <span class=\"tex2jax_process\">$q$</span> is thenumber of queries. The second line of the input contains<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\leq x \\leq 10^9$</span>). The <span class=\"tex2jax_process\">$k$</span>-th number in this line indicateshow much trash is initially at house <span class=\"tex2jax_process\">$k$</span>. Then follow <span class=\"tex2jax_process\">$q$</span> lines, each containing threeintegers, <span class=\"tex2jax_process\">$t$</span>,<span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$t\\in \\{ 1, 2\\} $</span>, <span class=\"tex2jax_process\">$1 \\leq x\\leq n$</span>, <span class=\"tex2jax_process\">$0 \\leq y \\leq10^9$</span>). If <span class=\"tex2jax_process\">$t$</span> is<span class=\"tex2jax_process\">$1$</span> this query means thathouse <span class=\"tex2jax_process\">$x$</span> now has<span class=\"tex2jax_process\">$y$</span> pieces of trash in itsgarbage can. If <span class=\"tex2jax_process\">$t$</span> is<span class=\"tex2jax_process\">$2$</span> you should find outhow many houses a garbage truck visits if it can take<span class=\"tex2jax_process\">$y$</span> pieces of garbage andstarts at house <span class=\"tex2jax_process\">$x$</span>.</p><h2>Output</h2><p>For each query that starts with <span class=\"tex2jax_process\">$2$</span> print that answer to thequery.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$n$</span> and <span class=\"tex2jax_process\">$q$</span> (<span class=\"tex2jax_process\">$1\\leq n, q \\leq 10^5$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of houses on thestreet and <span class=\"tex2jax_process\">$q$</span> is thenumber of queries. The second line of the input contains<span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$x$</span> (<span class=\"tex2jax_process\">$0\\leq x \\leq 10^9$</span>). The <span class=\"tex2jax_process\">$k$</span>-th number in this line indicateshow much trash is initially at house <span class=\"tex2jax_process\">$k$</span>. Then follow <span class=\"tex2jax_process\">$q$</span> lines, each containing threeintegers, <span class=\"tex2jax_process\">$t$</span>,<span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$t\\in \\{ 1, 2\\} $</span>, <span class=\"tex2jax_process\">$1 \\leq x\\leq n$</span>, <span class=\"tex2jax_process\">$0 \\leq y \\leq10^9$</span>). If <span class=\"tex2jax_process\">$t$</span> is<span class=\"tex2jax_process\">$1$</span> this query means thathouse <span class=\"tex2jax_process\">$x$</span> now has<span class=\"tex2jax_process\">$y$</span> pieces of trash in itsgarbage can. If <span class=\"tex2jax_process\">$t$</span> is<span class=\"tex2jax_process\">$2$</span> you should find outhow many houses a garbage truck visits if it can take<span class=\"tex2jax_process\">$y$</span> pieces of garbage andstarts at house <span class=\"tex2jax_process\">$x$</span>.</p>",
+    "text": "The first line of the input contains two integers n and q ($1 <= n, q <= 10^5), where n$ is the number of houses on the street and q is the number of queries. The second line of the input contains n integers x ($0 <= x <= 10^9). The k$-th number in this line indicates how much trash is initially at house k. Then follow q lines, each containing three integers, t, x, and y ($t \\in \\{ 1, 2\\} , 1 <= x <= n, 0 <= y <= 10^9). If t$ is 1 this query means that house x now has y pieces of trash in its garbage can. If t is 2 you should find out how many houses a garbage truck visits if it can take y pieces of garbage and starts at house x."
+  },
+  "OutputSection": {
+    "html": "<p>For each query that starts with <span class=\"tex2jax_process\">$2$</span> print that answer to thequery.</p>",
+    "text": "For each query that starts with 2 print that answer to the query."
+  },
+  "SampleIO": [
+    {
+      "input": "5 5\n1 1 1 1 1\n2 1 0\n2 1 2\n2 1 4\n2 1 5\n2 1 1000000000",
+      "output": "0\n2\n4\n5\n5"
+    },
+    {
+      "input": "10 5\n0 0 0 0 0 0 0 0 0 0\n2 1 0\n2 3 0\n1 5 1\n2 1 0\n2 3 0",
+      "output": "10\n8\n4\n2"
+    },
+    {
+      "input": "5 5\n1 2 3 4 5\n2 2 13\n2 2 15\n1 5 100\n2 2 13\n2 2 15",
+      "output": "3\n4\n3\n3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.7",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Bergur Snorrason"
+    ],
+    "source": "Lokapróf í TÖL607G 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.19",
+    "shortest": "320",
+    "fullSolves": "6",
+    "ratio": "60%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

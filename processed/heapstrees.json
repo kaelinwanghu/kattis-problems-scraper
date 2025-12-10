@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/heapstrees",
+  "ProblemTitle": "Heaps from Trees",
+  "ProblemSlug": "heapstrees",
+  "ProblemDescription": "You are given a rooted tree with n nodes. The nodes are labeled 1 to n, and node 1 is the root. Each node has a value v_ i. You would like to turn this tree into a heap. That is, you would like to choose the largest possible subset of nodes that satisfy this Heap Property: For every node pair i,j in the subset, if node i is an ancestor of node j in the tree, then v_ i > v_ j. Note that equality is not allowed. Figure out the maximum number of nodes you can choose to form such a subset. The subset does not have to form a subtree. Input Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input will contain a single integer n ($1 \\le n \\le 2 * 10^5$), which is the number of nodes in the tree. The nodes are numbered 1 to n. Each of the next n lines will describe the nodes, in order from i=1 to n. They will each contain two integers v_ i and p_ i, where v_ i (0 \\le v_ i \\le 10^9) is the value in the node, and p_ i (0 \\le p_ i < i) is the index of its parent. Every node’s index will be strictly greater than its parent node’s index. Only node 1, the root, will have p_1=0, since it has no parent. For all other nodes (i=2, 3, \\ldots , n), 1 \\le p_ i < i. Output Output a single integer representing the number of nodes in the largest subset satisfying the Heap Property.",
+  "ProblemDescriptionHtml": "<p>You are given a rooted tree with <span class=\"tex2jax_process\">$n$</span> nodes. The nodes are labeled<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>, and node <span class=\"tex2jax_process\">$1$</span> is the root. Each node has a value<span class=\"tex2jax_process\">$v_ i$</span>.</p><p>You would like to turn this tree into a heap. That is, youwould like to choose the largest possible subset of nodes thatsatisfy this Heap Property: For every node pair <span class=\"tex2jax_process\">$i$</span>,<span class=\"tex2jax_process\">$j$</span> in the subset, if node<span class=\"tex2jax_process\">$i$</span> is an ancestor of node<span class=\"tex2jax_process\">$j$</span> in the tree, then<span class=\"tex2jax_process\">$v_ i &gt; v_ j$</span>. Notethat equality is not allowed.</p><p>Figure out the maximum number of nodes you can choose toform such a subset. The subset does not have to form asubtree.</p><h2>Input</h2><p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input will contain a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 2 \\cdot 10^5$</span>), which is the number of nodesin the tree. The nodes are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines will describe the nodes, in order from <span class=\"tex2jax_process\">$i=1$</span> to <span class=\"tex2jax_process\">$n$</span>. They will each contain twointegers <span class=\"tex2jax_process\">$v_ i$</span> and<span class=\"tex2jax_process\">$p_ i$</span>, where <span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$0 \\le v_ i \\le 10^9$</span>) is the value inthe node, and <span class=\"tex2jax_process\">$p_ i$</span>(<span class=\"tex2jax_process\">$0 \\le p_ i &lt; i$</span>) isthe index of its parent. Every node’s index will be strictlygreater than its parent node’s index. Only node 1, the root,will have <span class=\"tex2jax_process\">$p_1=0$</span>, sinceit has no parent. For all other nodes (<span class=\"tex2jax_process\">$i=2, 3, \\ldots , n$</span>), <span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>.</p><h2>Output</h2><p>Output a single integer representing the number of nodes inthe largest subset satisfying the Heap Property.</p>",
+  "InputSection": {
+    "html": "<p>Each input will consist of a single test case. Note thatyour program may be run multiple times on different inputs. Thefirst line of input will contain a single integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\le n \\le 2 \\cdot 10^5$</span>), which is the number of nodesin the tree. The nodes are numbered <span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$n$</span>lines will describe the nodes, in order from <span class=\"tex2jax_process\">$i=1$</span> to <span class=\"tex2jax_process\">$n$</span>. They will each contain twointegers <span class=\"tex2jax_process\">$v_ i$</span> and<span class=\"tex2jax_process\">$p_ i$</span>, where <span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$0 \\le v_ i \\le 10^9$</span>) is the value inthe node, and <span class=\"tex2jax_process\">$p_ i$</span>(<span class=\"tex2jax_process\">$0 \\le p_ i &lt; i$</span>) isthe index of its parent. Every node’s index will be strictlygreater than its parent node’s index. Only node 1, the root,will have <span class=\"tex2jax_process\">$p_1=0$</span>, sinceit has no parent. For all other nodes (<span class=\"tex2jax_process\">$i=2, 3, \\ldots , n$</span>), <span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>.</p>",
+    "text": "Each input will consist of a single test case. Note that your program may be run multiple times on different inputs. The first line of input will contain a single integer n ($1 \\le n \\le 2 * 10^5$), which is the number of nodes in the tree. The nodes are numbered 1 to n. Each of the next n lines will describe the nodes, in order from i=1 to n. They will each contain two integers v_ i and p_ i, where v_ i (0 \\le v_ i \\le 10^9) is the value in the node, and p_ i (0 \\le p_ i < i) is the index of its parent. Every node’s index will be strictly greater than its parent node’s index. Only node 1, the root, will have p_1=0, since it has no parent. For all other nodes (i=2, 3, \\ldots , n), 1 \\le p_ i < i."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer representing the number of nodes inthe largest subset satisfying the Heap Property.</p>",
+    "text": "Output a single integer representing the number of nodes in the largest subset satisfying the Heap Property."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n3 0\n3 1\n3 2\n3 3\n3 4",
+      "output": "1"
+    },
+    {
+      "input": "5\n4 0\n3 1\n2 2\n1 3\n0 4",
+      "output": "5"
+    },
+    {
+      "input": "6\n3 0\n1 1\n2 1\n3 1\n4 1\n5 1",
+      "output": "5"
+    },
+    {
+      "input": "11\n7 0\n8 1\n5 1\n5 2\n4 2\n3 2\n6 3\n6 3\n10 4\n9 4\n11 4",
+      "output": "7"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.4",
+    "difficultyLabel": "Hard",
+    "source": "North American Invitational Programming Contest (NAIPC) 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.15",
+    "shortest": "310",
+    "fullSolves": "159",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "238"
+    ]
+  }
+}

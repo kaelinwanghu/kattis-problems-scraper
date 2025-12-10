@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/caveexploration",
+  "ProblemTitle": "Cave Exploration",
+  "ProblemSlug": "caveexploration",
+  "ProblemDescription": "Alice is a soccer coach who occasionally bring her soccer team to explore Caveland (that can be modeled as an undirected unweighted connected graph) for special event, e.g. for initiation ceremony, to celebrate birthdays, etc. Caveland has N junctions and M tunnels. Caveland is quite prone to flooding, but that does not stop Alice and her soccer team from doing what they enjoy. You are Bob, Alice’s good friend. You want to ensure Alice and her soccer team are as safe as possible by letting her know which junction(s) is/are safe(r) than the rest. You decide that a junction v is considered to be safe(r) if any one tunnel is flooded, Alice and her soccer team can still go out from junction v to the entrance of Caveland (which is always junction 0) via a non-flooded path. For this example, junctions \\{ 0, 1, 2, 3\\} are considered safe(r). If tunnel 0–2 is flooded for example, Alice and her soccer team can detour via path $2 \\rightarrow 3 \\rightarrow 1 \\rightarrow 0$ to reach Caveland entrance. However junctions $\\{ 4, 5, 6, 7, 8\\} are quite dangerous. If tunnel 2–8 (or tunnel 3–4$) is flooded, Alice and her soccer team will be trapped (cannot reach safety/junction 0). Input The first line of input consists of 2 integers: N and M. ($2 <= N <= 10\\, 000, 1 <= M <= min(N(N-1)/2, 100\\, 000)$). The next M lines contains M pairs of integers u and v that describe 0-based indices of the two junctions that are connected with a tunnel in Caveland (0 <= u, v < N, and u != v). No two junctions are directly connected with more than one tunnel. You are guaranteed that junction 0 can reach all the other N-1 junctions (if there is no flood). Output Print an integer in one line: The total number of junction(s) in Caveland that is/are safe(r) for Alice and her soccer team to explore. The actual junction numbers are not needed.",
+  "ProblemDescriptionHtml": "<p>Alice is a soccer coach who occasionally bring her soccerteam to explore Caveland (that can be modeled as an undirectedunweighted connected graph) for special event, e.g. forinitiation ceremony, to celebrate birthdays, etc. Caveland has<span class=\"tex2jax_process\">$N$</span> junctions and<span class=\"tex2jax_process\">$M$</span> tunnels.</p><p>Caveland is quite prone to flooding, but that does not stopAlice and her soccer team from doing what they enjoy. You areBob, Alice’s good friend. You want to ensure Alice and hersoccer team are as safe as possible by letting her know whichjunction(s) is/are safe(r) than the rest. You decide that ajunction <span class=\"tex2jax_process\">$v$</span> is consideredto be safe(r) if <b class=\"bfseries\">any one tunnel</b> isflooded, Alice and her soccer team can still go out fromjunction <span class=\"tex2jax_process\">$v$</span> to theentrance of Caveland (which is always junction <span class=\"tex2jax_process\">$0$</span>) via a non-flooded path.</p><center><img src=\"/problems/caveexploration/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=8cm]{caveland.png}\" style=\"width:8cm\"></center><p>For this example, junctions <span class=\"tex2jax_process\">$\\{ 0, 1, 2, 3\\} $</span> are consideredsafe(r). If tunnel <span class=\"tex2jax_process\">$0–2$</span>is flooded for example, Alice and her soccer team can detourvia path <span class=\"tex2jax_process\">$2 \\rightarrow 3\\rightarrow 1 \\rightarrow 0$</span> to reach Caveland entrance.However junctions <span class=\"tex2jax_process\">$\\{ 4, 5, 6, 7,8\\} $</span> are quite dangerous. If tunnel <span class=\"tex2jax_process\">$2–8$</span> (or tunnel <span class=\"tex2jax_process\">$3–4$</span>) is flooded, Alice and hersoccer team will be trapped (cannot reach safety/junction<span class=\"tex2jax_process\">$0$</span>).</p><h2>Input</h2><p>The first line of input consists of <span class=\"tex2jax_process\">$2$</span> integers: <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span>. (<span class=\"tex2jax_process\">$2\\leq N \\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq M \\leq min(N(N-1)/2, 100\\, 000)$</span>). The next<span class=\"tex2jax_process\">$M$</span> lines contains<span class=\"tex2jax_process\">$M$</span> pairs of integers<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> that describe <span class=\"tex2jax_process\">$0$</span>-based indices of the two junctionsthat are connected with a tunnel in Caveland (<span class=\"tex2jax_process\">$0 \\leq u, v &lt; N$</span>, and <span class=\"tex2jax_process\">$u \\neq v$</span>). No two junctions aredirectly connected with more than one tunnel. You areguaranteed that junction <span class=\"tex2jax_process\">$0$</span> can reach all the other<span class=\"tex2jax_process\">$N-1$</span> junctions (if thereis no flood).</p><h2>Output</h2><p>Print an integer in one line: The total number ofjunction(s) in Caveland that is/are safe(r) for Alice and hersoccer team to explore. The actual junction numbers are notneeded.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of <span class=\"tex2jax_process\">$2$</span> integers: <span class=\"tex2jax_process\">$N$</span> and <span class=\"tex2jax_process\">$M$</span>. (<span class=\"tex2jax_process\">$2\\leq N \\leq 10\\, 000$</span>, <span class=\"tex2jax_process\">$1\\leq M \\leq min(N(N-1)/2, 100\\, 000)$</span>). The next<span class=\"tex2jax_process\">$M$</span> lines contains<span class=\"tex2jax_process\">$M$</span> pairs of integers<span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> that describe <span class=\"tex2jax_process\">$0$</span>-based indices of the two junctionsthat are connected with a tunnel in Caveland (<span class=\"tex2jax_process\">$0 \\leq u, v &lt; N$</span>, and <span class=\"tex2jax_process\">$u \\neq v$</span>). No two junctions aredirectly connected with more than one tunnel. You areguaranteed that junction <span class=\"tex2jax_process\">$0$</span> can reach all the other<span class=\"tex2jax_process\">$N-1$</span> junctions (if thereis no flood).</p>",
+    "text": "The first line of input consists of 2 integers: N and M. ($2 <= N <= 10\\, 000, 1 <= M <= min(N(N-1)/2, 100\\, 000)$). The next M lines contains M pairs of integers u and v that describe 0-based indices of the two junctions that are connected with a tunnel in Caveland (0 <= u, v < N, and u != v). No two junctions are directly connected with more than one tunnel. You are guaranteed that junction 0 can reach all the other N-1 junctions (if there is no flood)."
+  },
+  "OutputSection": {
+    "html": "<p>Print an integer in one line: The total number ofjunction(s) in Caveland that is/are safe(r) for Alice and hersoccer team to explore. The actual junction numbers are notneeded.</p>",
+    "text": "Print an integer in one line: The total number of junction(s) in Caveland that is/are safe(r) for Alice and her soccer team to explore. The actual junction numbers are not needed."
+  },
+  "SampleIO": [
+    {
+      "input": "9 10\n0 1\n0 2\n1 3\n2 3\n2 8\n3 4\n4 5\n4 6\n5 7\n6 7",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Steven Halim"
+    ],
+    "source": "ICPC SG Preliminary Contest 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "294",
+    "fullSolves": "969",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

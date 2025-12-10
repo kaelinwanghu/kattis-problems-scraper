@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/concentration",
+  "ProblemTitle": "Concentration",
+  "ProblemSlug": "concentration",
+  "ProblemDescription": "Concentration is a not so popular 2 player card game of both skill and luck. The standard Concentration game is played with one or two 52-card decks, however, for the sake of the problem, we will look at a variation of Concentration. The rules are as follows: A card is represented by a single integer. Two cards i, j are considered “similar” if and only if $\\lfloor i/2\\rfloor =\\lfloor j/2\\rfloor $. A deck consisting of 2N cards is used for each game. More specifically, a deck of 2N cards contains exactly one copy of card i for all $0<= i <2N$. All cards are initially facing down on a table in random positions, i.e. neither players know what any cards are. Players take turns making moves. Player 0 goes first, then player 1 goes, then player 0 goes, and so on. During each turn, a player chooses two cards and reveals them. If the two cards are “similar”, then they are removed from the table and the player gets to keep them, the player is then granted another turn; this can happen infinitely as long as the player always finds two “similar” cards. If the cards are different, the player’s turn ends. When there are no more cards on the table, the player with more cards wins the game. Anthony and Matthew like to play this boring game and share an identical play style: whenever they are to choose a card to reveal, if they have knowledge of two “similar” cards, they will pick one of the two “similar” cards; otherwise they will pick a random unknown card to reveal. Anthony and Matthew are both extremely intelligent and have perfect memories, i.e. they remember every card that has been revealed. Before the game starts, both Anthony and Matthew make up their minds about in which order they will choose random cards to reveal, in case when they do not have knowledge of two “similar” cards. Each player’s choices of revelation can be represented by a permutation of numbers $[0,\\ldots , 2N-1]. For example, let \\sigma _0$, a permutation of [0,\\ldots , 2N-1] be the “random” choices of Anthony. When Anthony is to choose an unknown card, he will choose the smallest i such that \\sigma _0(i) is not revealed, and reveal \\sigma _0(i). Similarly, let $\\sigma _1$ be the choices of Matthew. Having knowledge of $\\sigma _0 and \\sigma _1$, we should be able to perfectly determine the winner (and win lots of money by betting on that player), and it is your job to do exactly that! Input The first line of input contains one integer 1<= N<= 10^6. The second line contains 2N integers, with the i-th integer being \\sigma _0(i). This line defines \\sigma _0. The third line contains 2N integers, with the i-th integer being \\sigma _1(i). This line defines \\sigma _1. Output Output a single line with 0 if Anthony wins, 1 if Matthew wins, or -1 if the game ties.",
+  "ProblemDescriptionHtml": "<p>Concentration is a not so popular 2 player card game of bothskill and luck. The standard Concentration game is played withone or two 52-card decks, however, for the sake of the problem,we will look at a variation of Concentration.</p><p>The rules are as follows:</p><ol class=\"enumerate\"><li><p>A card is represented by a single integer. Two cards<span class=\"tex2jax_process\">$i$</span>, <span class=\"tex2jax_process\">$j$</span> are considered “similar” ifand only if <span class=\"tex2jax_process\">$\\lfloori/2\\rfloor =\\lfloor j/2\\rfloor $</span>. A deck consistingof <span class=\"tex2jax_process\">$2N$</span> cards is usedfor each game. More specifically, a deck of <span class=\"tex2jax_process\">$2N$</span> cards contains exactly onecopy of card <span class=\"tex2jax_process\">$i$</span> forall <span class=\"tex2jax_process\">$0\\leq i&lt;2N$</span>.</p></li><li><p>All cards are initially facing down on a table in randompositions, i.e. neither players know what any cards are.Players take turns making moves. Player 0 goes first, thenplayer 1 goes, then player 0 goes, and so on.</p></li><li><p>During each turn, a player chooses two cards and revealsthem. If the two cards are “similar”, then they are removedfrom the table and the player gets to keep them, the playeris then granted another turn; this can happen infinitely aslong as the player always finds two “similar” cards. If thecards are different, the player’s turn ends.</p></li><li><p>When there are no more cards on the table, the playerwith more cards wins the game.</p></li></ol><p>Anthony and Matthew like to play this boring game and sharean identical play style: whenever they are to choose a card toreveal, if they have knowledge of two “similar” cards, theywill pick one of the two “similar” cards; otherwise they willpick a random unknown card to reveal.</p><p>Anthony and Matthew are both extremely intelligent and haveperfect memories, i.e. they remember every card that has beenrevealed.</p><p>Before the game starts, both Anthony and Matthew make uptheir minds about in which order they will choose random cardsto reveal, in case when they do not have knowledge of two“similar” cards.</p><p>Each player’s choices of revelation can be represented by apermutation of numbers <span class=\"tex2jax_process\">$[0,\\ldots, 2N-1]$</span>. For example, let <span class=\"tex2jax_process\">$\\sigma _0$</span>, a permutation of<span class=\"tex2jax_process\">$[0,\\ldots , 2N-1]$</span> be the“random” choices of Anthony. When Anthony is to choose anunknown card, he will choose the smallest <span class=\"tex2jax_process\">$i$</span> such that <span class=\"tex2jax_process\">$\\sigma _0(i)$</span> is not revealed, andreveal <span class=\"tex2jax_process\">$\\sigma _0(i)$</span>.</p><p>Similarly, let <span class=\"tex2jax_process\">$\\sigma_1$</span> be the choices of Matthew.</p><p>Having knowledge of <span class=\"tex2jax_process\">$\\sigma_0$</span> and <span class=\"tex2jax_process\">$\\sigma_1$</span>, we should be able to perfectly determine the winner(and win lots of money by betting on that player), and it isyour job to do exactly that!</p><h2>Input</h2><p>The first line of input contains one integer <span class=\"tex2jax_process\">$1\\leq N\\leq 10^6$</span>.</p><p>The second line contains <span class=\"tex2jax_process\">$2N$</span> integers, with the <span class=\"tex2jax_process\">$i$</span>-th integer being <span class=\"tex2jax_process\">$\\sigma _0(i)$</span>. This line defines<span class=\"tex2jax_process\">$\\sigma _0$</span>.</p><p>The third line contains <span class=\"tex2jax_process\">$2N$</span> integers, with the <span class=\"tex2jax_process\">$i$</span>-th integer being <span class=\"tex2jax_process\">$\\sigma _1(i)$</span>. This line defines<span class=\"tex2jax_process\">$\\sigma _1$</span>.</p><h2>Output</h2><p>Output a single line with <span class=\"tex2jax_process\">$0$</span> if Anthony wins, <span class=\"tex2jax_process\">$1$</span> if Matthew wins, or <span class=\"tex2jax_process\">$-1$</span> if the game ties.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains one integer <span class=\"tex2jax_process\">$1\\leq N\\leq 10^6$</span>.</p><p>The second line contains <span class=\"tex2jax_process\">$2N$</span> integers, with the <span class=\"tex2jax_process\">$i$</span>-th integer being <span class=\"tex2jax_process\">$\\sigma _0(i)$</span>. This line defines<span class=\"tex2jax_process\">$\\sigma _0$</span>.</p><p>The third line contains <span class=\"tex2jax_process\">$2N$</span> integers, with the <span class=\"tex2jax_process\">$i$</span>-th integer being <span class=\"tex2jax_process\">$\\sigma _1(i)$</span>. This line defines<span class=\"tex2jax_process\">$\\sigma _1$</span>.</p>",
+    "text": "The first line of input contains one integer 1<= N<= 10^6. The second line contains 2N integers, with the i-th integer being \\sigma _0(i). This line defines \\sigma _0. The third line contains 2N integers, with the i-th integer being \\sigma _1(i). This line defines \\sigma _1."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single line with <span class=\"tex2jax_process\">$0$</span> if Anthony wins, <span class=\"tex2jax_process\">$1$</span> if Matthew wins, or <span class=\"tex2jax_process\">$-1$</span> if the game ties.</p>",
+    "text": "Output a single line with 0 if Anthony wins, 1 if Matthew wins, or -1 if the game ties."
+  },
+  "SampleIO": [
+    {
+      "input": "2\n0 1 2 3 \n0 1 2 3",
+      "output": "0"
+    },
+    {
+      "input": "2\n0 2 1 3 \n0 2 1 3",
+      "output": "1"
+    },
+    {
+      "input": "4\n0 1 2 3 4 6 5 7 \n0 1 2 3 4 6 5 7",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Modan Han"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2017",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "709",
+    "fullSolves": "153",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

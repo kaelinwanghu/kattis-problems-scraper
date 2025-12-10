@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/canvasline",
+  "ProblemTitle": "Canvas Line",
+  "ProblemSlug": "canvasline",
+  "ProblemDescription": "Your friend Charmion asked you to hang some canvases out to dry on a straight washing line for an art project she has been working on. The canvases are artfully arranged such that none of them overlap, although they may touch along the edges. For stability, each canvas must be held by two pegs, but because the canvases are very rigid, they can be held from anywhere. Each canvas is an integral number of centimetres wide (at least 10 cm). Each peg is slightly less than 1 cm wide. Canvases and pegs are all placed at integral centimetre positions along the line. Unnecessary things touching any canvas is a smudge risk, thus every canvas should be held by exactly two pegs, no more and no less. Given all of the pegs that are already attached to the line, place as few as possible additional pegs as necessary to hold all of the canvases. Figure 1: Illustration of a solution to Sample Input 2. Pre-existing pegs are marked in white. Input The input consists of: One line with an integer n (1 <= n <= 10^3), the number of canvases on the line. n lines, the ith of which contains two integers $\\ell _ i and r_ i$ ($0 <= \\ell _ i < r_ i <= 10^9 and \\ell _ i + 10 \\le r_ i$), the positions of the left and the right end of the ith canvas in centimetres. One line with an integer p (0 <= p <= 2 * 10^3), the number of pegs already used. One line with p integers $x_1, \\ldots , x_ p (0 <= x_ i < x_{i+1} <= 10^9 for each i$), the position of each existing peg in centimetres. Canvases are given from left to right and may touch only at edges, that is $r_ i \\le \\ell _{i+1} for each i$. Output If the canvases can be secured, output the smallest number of extra pegs needed to secure all of the canvases while touching each exactly twice. On the next line output the integer positions of all of the new pegs. Otherwise, output “impossible”. If there are multiple optimal solutions, you may output any one of them.",
+  "ProblemDescriptionHtml": "<p>Your friend Charmion asked you to hang some canvases out todry on a straight washing line for an art project she has beenworking on. The canvases are artfully arranged such that noneof them overlap, although they may touch along the edges. Forstability, each canvas must be held by two pegs, but becausethe canvases are very rigid, they can be held fromanywhere.</p><p>Each canvas is an integral number of centimetres wide (atleast <span class=\"tex2jax_process\">$10$</span> cm). Each pegis slightly less than <span class=\"tex2jax_process\">$1$</span>cm wide. Canvases and pegs are all placed at integralcentimetre positions along the line.</p><p>Unnecessary things touching any canvas is a smudge risk,thus every canvas should be held by exactly two pegs, no moreand no less. Given all of the pegs that are already attached tothe line, place as few as possible additional pegs as necessaryto hold all of the canvases.</p><div id=\"fig:collage\" class=\"figure\"><center><img src=\"/problems/canvasline/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=1.0\\textwidth ]{sample}\" style=\"width:100.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of a solution to SampleInput 2. Pre-existing pegs are marked in white.</div></center></div><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^3$</span>), the numberof canvases on the line.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$\\ell _i$</span> and <span class=\"tex2jax_process\">$r_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq \\ell _ i &lt; r_ i\\leq 10^9$</span> and <span class=\"tex2jax_process\">$\\ell _i + 10 \\le r_ i$</span>), the positions of the left and theright end of the <span class=\"tex2jax_process\">$i$</span>thcanvas in centimetres.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0 \\leq p \\leq 2 \\cdot 10^3$</span>), thenumber of pegs already used.</p></li><li><p>One line with <span class=\"tex2jax_process\">$p$</span>integers <span class=\"tex2jax_process\">$x_1, \\ldots , x_p$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i &lt;x_{i+1} \\leq 10^9$</span> for each <span class=\"tex2jax_process\">$i$</span>), the position of eachexisting peg in centimetres.</p></li></ul><p>Canvases are given from left to right and may touch only atedges, that is <span class=\"tex2jax_process\">$r_ i \\le \\ell_{i+1}$</span> for each <span class=\"tex2jax_process\">$i$</span>.</p><h2>Output</h2><p>If the canvases can be secured, output the smallest numberof extra pegs needed to secure all of the canvases whiletouching each exactly twice. On the next line output theinteger positions of all of the new pegs.</p><p>Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p><p>If there are multiple optimal solutions, you may output anyone of them.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\leq n \\leq 10^3$</span>), the numberof canvases on the line.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines, the<span class=\"tex2jax_process\">$i$</span>th of whichcontains two integers <span class=\"tex2jax_process\">$\\ell _i$</span> and <span class=\"tex2jax_process\">$r_ i$</span>(<span class=\"tex2jax_process\">$0 \\leq \\ell _ i &lt; r_ i\\leq 10^9$</span> and <span class=\"tex2jax_process\">$\\ell _i + 10 \\le r_ i$</span>), the positions of the left and theright end of the <span class=\"tex2jax_process\">$i$</span>thcanvas in centimetres.</p></li><li><p>One line with an integer <span class=\"tex2jax_process\">$p$</span> (<span class=\"tex2jax_process\">$0 \\leq p \\leq 2 \\cdot 10^3$</span>), thenumber of pegs already used.</p></li><li><p>One line with <span class=\"tex2jax_process\">$p$</span>integers <span class=\"tex2jax_process\">$x_1, \\ldots , x_p$</span> (<span class=\"tex2jax_process\">$0 \\leq x_ i &lt;x_{i+1} \\leq 10^9$</span> for each <span class=\"tex2jax_process\">$i$</span>), the position of eachexisting peg in centimetres.</p></li></ul><p>Canvases are given from left to right and may touch only atedges, that is <span class=\"tex2jax_process\">$r_ i \\le \\ell_{i+1}$</span> for each <span class=\"tex2jax_process\">$i$</span>.</p>",
+    "text": "The input consists of: One line with an integer n (1 <= n <= 10^3), the number of canvases on the line. n lines, the ith of which contains two integers $\\ell _ i and r_ i$ ($0 <= \\ell _ i < r_ i <= 10^9 and \\ell _ i + 10 \\le r_ i$), the positions of the left and the right end of the ith canvas in centimetres. One line with an integer p (0 <= p <= 2 * 10^3), the number of pegs already used. One line with p integers $x_1, \\ldots , x_ p (0 <= x_ i < x_{i+1} <= 10^9 for each i$), the position of each existing peg in centimetres. Canvases are given from left to right and may touch only at edges, that is $r_ i \\le \\ell _{i+1} for each i$."
+  },
+  "OutputSection": {
+    "html": "<p>If the canvases can be secured, output the smallest numberof extra pegs needed to secure all of the canvases whiletouching each exactly twice. On the next line output theinteger positions of all of the new pegs.</p><p>Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p><p>If there are multiple optimal solutions, you may output anyone of them.</p>",
+    "text": "If the canvases can be secured, output the smallest number of extra pegs needed to secure all of the canvases while touching each exactly twice. On the next line output the integer positions of all of the new pegs. Otherwise, output “impossible”. If there are multiple optimal solutions, you may output any one of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n0 18\n18 28\n28 40\n49 60\n4\n6 12 35 60",
+      "output": "3\n28 19 49"
+    },
+    {
+      "input": "5\n2 15\n15 25\n25 40\n42 52\n52 62\n3\n5 29 52",
+      "output": "4\n15 25 49 58"
+    },
+    {
+      "input": "3\n0 60\n60 120\n120 140\n4\n20 60 80 120",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.2",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Irina Kostitsyna"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "412",
+    "fullSolves": "315",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

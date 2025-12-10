@@ -1,0 +1,41 @@
+{
+  "URL": "https://open.kattis.com/problems/ranklistsorting",
+  "ProblemTitle": "Ranklist Sorting",
+  "ProblemSlug": "ranklistsorting",
+  "ProblemDescription": "You are given the scores of several players in a competition. Your task is to create a ranklist of the players, sorted in decreasing order by score. Unfortunately, the data structure used for the list of players supports only one operation, which moves a player from position i to position j without changing the relative order of other players. If i > j, the positions of players at positions between j and i - 1 increase by 1, otherwise if i < j the positions of players at positions between i + 1 and j decrease by 1. This operation takes i steps to locate the player to be moved, and j steps to locate the position where he or she is moved to, so the overall cost of moving a player from position i to position j is i + j. Here, positions are numbered starting with 1. Determine a sequence of moves to create the ranklist such that the sum of the costs of the moves is minimized. Input The first line contains n ($2 \\le n \\le 1000$), the number of players. Each of the following n lines contains one non-negative integer s_ i (0 \\le si \\le 1\\, 000\\, 000), the scores of the players in the current order. You may assume that all scores are distinct. Output In the first line of the output print the number of moves used to create the ranklist. The following lines should specify the moves in the order in which they are applied. Each move should be described by a line containing two integers i and j, which means that the player at position i is moved to position j. The numbers i and j must be separated by a single space.",
+  "ProblemDescriptionHtml": "<p>You are given the scores of several players in acompetition. Your task is to create a ranklist of the players,sorted in decreasing order by score.</p><p>Unfortunately, the data structure used for the list ofplayers supports only one operation, which moves a player fromposition <span class=\"tex2jax_process\">$i$</span> to position<span class=\"tex2jax_process\">$j$</span> without changing therelative order of other players. If <span class=\"tex2jax_process\">$i &gt; j$</span>, the positions of playersat positions between <span class=\"tex2jax_process\">$j$</span>and <span class=\"tex2jax_process\">$i - 1$</span> increase by<span class=\"tex2jax_process\">$1$</span>, otherwise if<span class=\"tex2jax_process\">$i &lt; j$</span> the positionsof players at positions between <span class=\"tex2jax_process\">$i + 1$</span> and <span class=\"tex2jax_process\">$j$</span> decrease by <span class=\"tex2jax_process\">$1$</span>.</p><p>This operation takes <span class=\"tex2jax_process\">$i$</span> steps to locate the player to bemoved, and <span class=\"tex2jax_process\">$j$</span> steps tolocate the position where he or she is moved to, so the overallcost of moving a player from position <span class=\"tex2jax_process\">$i$</span> to position <span class=\"tex2jax_process\">$j$</span> is <span class=\"tex2jax_process\">$i + j$</span>. Here, positions are numberedstarting with <span class=\"tex2jax_process\">$1$</span>.</p><p>Determine a sequence of moves to create the ranklist suchthat the sum of the costs of the moves is minimized.</p><h2>Input</h2><p>The first line contains <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 1000$</span>), the number of players. Each of thefollowing <span class=\"tex2jax_process\">$n$</span> linescontains one non-negative integer <span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$0 \\le si \\le 1\\, 000\\, 000$</span>), thescores of the players in the current order. You may assume thatall scores are distinct.</p><h2>Output</h2><p>In the first line of the output print the number of movesused to create the ranklist. The following lines should specifythe moves in the order in which they are applied. Each moveshould be described by a line containing two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span>, which means that the player atposition <span class=\"tex2jax_process\">$i$</span> is moved toposition <span class=\"tex2jax_process\">$j$</span>. The numbers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> must be separated by a singlespace.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\le n \\le 1000$</span>), the number of players. Each of thefollowing <span class=\"tex2jax_process\">$n$</span> linescontains one non-negative integer <span class=\"tex2jax_process\">$s_ i$</span> (<span class=\"tex2jax_process\">$0 \\le si \\le 1\\, 000\\, 000$</span>), thescores of the players in the current order. You may assume thatall scores are distinct.</p>",
+    "text": "The first line contains n ($2 \\le n \\le 1000$), the number of players. Each of the following n lines contains one non-negative integer s_ i (0 \\le si \\le 1\\, 000\\, 000), the scores of the players in the current order. You may assume that all scores are distinct."
+  },
+  "OutputSection": {
+    "html": "<p>In the first line of the output print the number of movesused to create the ranklist. The following lines should specifythe moves in the order in which they are applied. Each moveshould be described by a line containing two integers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span>, which means that the player atposition <span class=\"tex2jax_process\">$i$</span> is moved toposition <span class=\"tex2jax_process\">$j$</span>. The numbers<span class=\"tex2jax_process\">$i$</span> and <span class=\"tex2jax_process\">$j$</span> must be separated by a singlespace.</p>",
+    "text": "In the first line of the output print the number of moves used to create the ranklist. The following lines should specify the moves in the order in which they are applied. Each move should be described by a line containing two integers i and j, which means that the player at position i is moved to position j. The numbers i and j must be separated by a single space."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n20\n30\n5\n15\n10",
+      "output": "2\n2 1\n3 5"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "8.7",
+    "difficultyLabel": "Hard",
+    "source": "Baltic Olympiad in Informatics 2007, Day 1",
+    "fastest": "0.01",
+    "shortest": "1689",
+    "fullSolves": "6",
+    "ratio": "19%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "32"
+    ]
+  }
+}

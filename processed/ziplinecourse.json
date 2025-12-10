@@ -1,0 +1,43 @@
+{
+  "URL": "https://open.kattis.com/problems/ziplinecourse",
+  "ProblemTitle": "Zip Line Course",
+  "ProblemSlug": "ziplinecourse",
+  "ProblemDescription": "A park is being planned for zip line enthusiasts. Coordinates have been suggested for places (such as cliffs, trees, towers, and buildings) where zip lines may be attached. You do not want to have any pair of lines come within 6 feet vertically of each other because of the danger of collisions. Multiple zip lines may be tied to the same support as long as they head off in different directions or are attached at least 6 feet apart vertically. To keep people from crashing into a support, no zipline will pass through a support point on the way to its destination. Your task is to identify the crossing points where the lines would be too close, and to determine the maximum number of proposed zip lines that can be placed. Input The first line contains s, the number of supports 1 \\le s \\le 26 and l, the number of proposed lines $1 \\le l \\le 20$ Supports are represented by consecutive upper-case letters starting with A (not appearing in the data). For each support there is a line giving its x, y coordinates in feet (we are only considering the first quadrant, so 0 \\le x,y \\le 10000 for all x and y). Following the support details are lines detailing each proposed zip line. It begins with a two-letter support identifier followed by the heights of attachment at each support in feet above the ground respectively (so greater than 0, and less than or equal to 1000) In the first sample input (sketch shown in the figure), there are 5 supports (labelled A-E) and 6 zip lines (labelled AB, AC, BE, BC, CE, and BD, according to the supports each spans.) Output Format as demonstrated as “XX XX too close” (X being a support letter) for each forbidden crossing and “n ziplines” for n being the maximum possible lines. List edges of the forbidden crossings in order of input. If two lines cross such that the vertical distance between them is less than 10^{-9} in absolute difference from 6, consider the crossing to be safe.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/ziplinecourse/file/statement/en/img-0001.jpg\" alt=\"/problems/ziplinecourse/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"></div></div>A park is being planned for zip line enthusiasts.Coordinates have been suggested for places (such as cliffs,trees, towers, and buildings) where zip lines may be attached.You do not want to have any pair of lines come within 6 feetvertically of each other because of the danger of collisions.Multiple zip lines may be tied to the same support as long asthey head off in different directions or are attached at least6 feet apart vertically. To keep people from crashing into asupport, no zipline will pass through a support point on theway to its destination. Your task is to identify the crossingpoints where the lines would be too close, and to determine themaximum number of proposed zip lines that can be placed.<h2>Input</h2><p>The first line contains <span class=\"tex2jax_process\">$s$</span>, the number of supports<span class=\"tex2jax_process\">$1 \\le s \\le 26$</span> and<span class=\"tex2jax_process\">$l$</span>, the number ofproposed lines <span class=\"tex2jax_process\">$1 \\le l \\le20$</span> Supports are represented by consecutive upper-caseletters starting with A (not appearing in the data). For eachsupport there is a line giving its x, y coordinates in feet (weare only considering the first quadrant, so <span class=\"tex2jax_process\">$0 \\le x,y \\le 10000$</span> for all x andy). Following the support details are lines detailing eachproposed zip line. It begins with a two-letter supportidentifier followed by the heights of attachment at eachsupport in feet above the ground respectively (so greater than0, and less than or equal to 1000)</p><p>In the first sample input (sketch shown in the figure),there are 5 supports (labelled A-E) and 6 zip lines (labelledAB, AC, BE, BC, CE, and BD, according to the supports eachspans.)</p><h2>Output</h2><p>Format as demonstrated as “XX XX too close” (X being asupport letter) for each forbidden crossing and “n ziplines”for n being the maximum possible lines. List edges of theforbidden crossings in order of input. If two lines cross suchthat the vertical distance between them is less than<span class=\"tex2jax_process\">$10^{-9}$</span> in absolutedifference from 6, consider the crossing to be safe.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains <span class=\"tex2jax_process\">$s$</span>, the number of supports<span class=\"tex2jax_process\">$1 \\le s \\le 26$</span> and<span class=\"tex2jax_process\">$l$</span>, the number ofproposed lines <span class=\"tex2jax_process\">$1 \\le l \\le20$</span> Supports are represented by consecutive upper-caseletters starting with A (not appearing in the data). For eachsupport there is a line giving its x, y coordinates in feet (weare only considering the first quadrant, so <span class=\"tex2jax_process\">$0 \\le x,y \\le 10000$</span> for all x andy). Following the support details are lines detailing eachproposed zip line. It begins with a two-letter supportidentifier followed by the heights of attachment at eachsupport in feet above the ground respectively (so greater than0, and less than or equal to 1000)</p><p>In the first sample input (sketch shown in the figure),there are 5 supports (labelled A-E) and 6 zip lines (labelledAB, AC, BE, BC, CE, and BD, according to the supports eachspans.)</p>",
+    "text": "The first line contains s, the number of supports 1 \\le s \\le 26 and l, the number of proposed lines $1 \\le l \\le 20$ Supports are represented by consecutive upper-case letters starting with A (not appearing in the data). For each support there is a line giving its x, y coordinates in feet (we are only considering the first quadrant, so 0 \\le x,y \\le 10000 for all x and y). Following the support details are lines detailing each proposed zip line. It begins with a two-letter support identifier followed by the heights of attachment at each support in feet above the ground respectively (so greater than 0, and less than or equal to 1000) In the first sample input (sketch shown in the figure), there are 5 supports (labelled A-E) and 6 zip lines (labelled AB, AC, BE, BC, CE, and BD, according to the supports each spans.)"
+  },
+  "OutputSection": {
+    "html": "<p>Format as demonstrated as “XX XX too close” (X being asupport letter) for each forbidden crossing and “n ziplines”for n being the maximum possible lines. List edges of theforbidden crossings in order of input. If two lines cross suchthat the vertical distance between them is less than<span class=\"tex2jax_process\">$10^{-9}$</span> in absolutedifference from 6, consider the crossing to be safe.</p>",
+    "text": "Format as demonstrated as “XX XX too close” (X being a support letter) for each forbidden crossing and “n ziplines” for n being the maximum possible lines. List edges of the forbidden crossings in order of input. If two lines cross such that the vertical distance between them is less than 10^{-9} in absolute difference from 6, consider the crossing to be safe."
+  },
+  "SampleIO": [
+    {
+      "input": "5 6\n170 240\n260 150\n170 40\n60 80\n40 210\nAB 20 30\nAC 20 40\nBE 30 55\nBC 20 40\nCE 30 50\nBD 20 45",
+      "output": "AC BD too close\nCE BD too close\n5 ziplines"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Chuck Riedesel",
+      "Jeff Ifland"
+    ],
+    "source": "ICPC NCNA Regionals 2025 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "2424",
+    "fullSolves": "7",
+    "ratio": "70%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

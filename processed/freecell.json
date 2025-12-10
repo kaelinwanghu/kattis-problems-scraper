@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/freecell",
+  "ProblemTitle": "FreeCell",
+  "ProblemSlug": "freecell",
+  "ProblemDescription": "FreeCell Solitaire is, just as computer science, mostly about sorting. The goal is to sort a deck of cards using a fairly convoluted algorithm. The rules are the following: A shuffled deck is laid out in eight stacks. Only the topmost card of a stack may be moved. A card of value v may be moved to the top of another stack only if the column is empty, or if the topmost card of the destination stack is of the opposite color and of value v+1. For instance the three of hearts may be moved on top of the four of clubs. At your disposal you have four free cells (think of them as the available memory if you like!) that are initially empty. Free cells can hold at most one card each, which can be moved according to the same rules as stack cards. Figure 1 below illustrates a few legal moves. Figure 1: Legal moves for the three of hearts and six of clubs Most FreeCell computer games allow you to move a pile of cards, provided there are enough empty cells and empty stacks to accomplish this by moving cards from the pile one by one. In the image above for instance, the whole pile with 5, 4 and 3 can be moved over 6 of spades by using some of the free cells and the empty stack to temporarily hold 3 and 4. Task You would like to move a sorted pile of K cards from one stack to the top of another stack which is non-empty, but of appropriate color and value. You will ignore all other non-empty stacks, because otherwise you would have to take into account the color and value of the topmost card of those stacks and that would be too complicated. Even though you ignore the other non-empty stacks, you can still use N free cells and M empty stacks. Is it possible to perform this move? Input The input consists of several test cases. Each test case is represented by a line with three numbers N, M and K respectively. N is the number of free cells, M is the number of empty stacks and K is the size of the pile you are moving. We are considering a generalized form of Free Cell in which $0 <= N, M <= 5 and 0 <= K <= 100$. Output The program should print “yes” if it is possible to move a pile of K cards using N free cells and M empty stacks, and “no” otherwise.",
+  "ProblemDescriptionHtml": "<p>FreeCell Solitaire is, just as computer science, mostlyabout sorting. The goal is to sort a deck of cards using afairly convoluted algorithm.</p><p>The rules are the following: A shuffled deck is laid out ineight stacks. Only the topmost card of a stack may be moved. Acard of value <span class=\"tex2jax_process\">$v$</span> may bemoved to the top of another stack only if the column is empty,or if the topmost card of the destination stack is of theopposite color and of value <span class=\"tex2jax_process\">$v+1$</span>. For instance the three ofhearts may be moved on top of the four of clubs. At yourdisposal you have four free cells (think of them as theavailable memory if you like!) that are initially empty. Freecells can hold at most one card each, which can be movedaccording to the same rules as stack cards. Figure&nbsp;1 belowillustrates a few legal moves.</p><div id=\"fig:freecell moves\" class=\"figure\"><center><img src=\"/problems/freecell/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.7\\textwidth ]{freecell}\" style=\"width:70.00%\"><div class=\"caption\"><b>Figure 1</b>: Legal moves for the three of hearts andsix of clubs</div></center></div><p>Most FreeCell computer games allow you to move a pile ofcards, provided there are enough empty cells and empty stacksto accomplish this by moving cards from the pile one by one. Inthe image above for instance, the whole pile with 5, 4 and 3can be moved over 6 of spades by using some of the free cellsand the empty stack to temporarily hold 3 and 4.</p><h2>Task</h2><p>You would like to move a sorted pile of <span class=\"tex2jax_process\">$K$</span> cards from one stack to the top ofanother stack which is non-empty, but of appropriate color andvalue. You will ignore all other non-empty stacks, becauseotherwise you would have to take into account the color andvalue of the topmost card of those stacks and that would be toocomplicated.</p><p>Even though you ignore the other non-empty stacks, you canstill use <span class=\"tex2jax_process\">$N$</span> free cellsand <span class=\"tex2jax_process\">$M$</span> empty stacks. Isit possible to perform this move?</p><h2>Input</h2><p>The input consists of several test cases. Each test case isrepresented by a line with three numbers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> respectively. <span class=\"tex2jax_process\">$N$</span> is the number of free cells,<span class=\"tex2jax_process\">$M$</span> is the number of emptystacks and <span class=\"tex2jax_process\">$K$</span> is the sizeof the pile you are moving. We are considering a generalizedform of Free Cell in which <span class=\"tex2jax_process\">$0\\leq N, M \\leq 5$</span> and <span class=\"tex2jax_process\">$0\\leq K \\leq 100$</span>.</p><h2>Output</h2><p>The program should print “<tt>yes</tt>” if it is possible tomove a pile of <span class=\"tex2jax_process\">$K$</span> cardsusing <span class=\"tex2jax_process\">$N$</span> free cells and<span class=\"tex2jax_process\">$M$</span> empty stacks, and“<tt>no</tt>” otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of several test cases. Each test case isrepresented by a line with three numbers <span class=\"tex2jax_process\">$N$</span>, <span class=\"tex2jax_process\">$M$</span> and <span class=\"tex2jax_process\">$K$</span> respectively. <span class=\"tex2jax_process\">$N$</span> is the number of free cells,<span class=\"tex2jax_process\">$M$</span> is the number of emptystacks and <span class=\"tex2jax_process\">$K$</span> is the sizeof the pile you are moving. We are considering a generalizedform of Free Cell in which <span class=\"tex2jax_process\">$0\\leq N, M \\leq 5$</span> and <span class=\"tex2jax_process\">$0\\leq K \\leq 100$</span>.</p>",
+    "text": "The input consists of several test cases. Each test case is represented by a line with three numbers N, M and K respectively. N is the number of free cells, M is the number of empty stacks and K is the size of the pile you are moving. We are considering a generalized form of Free Cell in which $0 <= N, M <= 5 and 0 <= K <= 100$."
+  },
+  "OutputSection": {
+    "html": "<p>The program should print “<tt>yes</tt>” if it is possible tomove a pile of <span class=\"tex2jax_process\">$K$</span> cardsusing <span class=\"tex2jax_process\">$N$</span> free cells and<span class=\"tex2jax_process\">$M$</span> empty stacks, and“<tt>no</tt>” otherwise.</p>",
+    "text": "The program should print “yes” if it is possible to move a pile of K cards using N free cells and M empty stacks, and “no” otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "3 1 8",
+      "output": "yes"
+    },
+    {
+      "input": "3 1 9",
+      "output": "no"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Andreas Lundblad"
+    ],
+    "source": "KTH Challenge 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "44",
+    "fullSolves": "100",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/slikar2",
+  "ProblemTitle": "Slikar",
+  "ProblemSlug": "slikar2",
+  "ProblemDescription": "Josip is a strange painter. He wants to paint a picture consisting of N * N pixels, where N is a power of two ($1, 2, 4, 8, 16$ etc.). Each pixel will be either black or white. Josip already has an idea of how each pixel will be coloured. This would be no problem if Josip’s painting process wasn’t strange. He uses the following recursive process: If the picture is a single pixel, he colours it the way he intended. Otherwise, split the square into four smaller squares and then: Select one of the four squares and colour it white. Select one of the three remaining squares and colour it black. Consider the two remaining squares as new paintings and use the same three-step process on them. Soon he noticed that it was not possible to convert all his visions to paintings with this process. Your task is to write a program that will paint a picture that differs as little as possible from the desired picture. The difference between two pictures is the number of pairs of pixels in corresponding positions that differ in colour. Input The first line contains an integer N ($1 <= N <= 512$), the size of the picture Josip would like to paint. N will be a power of 2. Each of the following N lines contains N digits 0 or 1, white and black squares in the target picture. Output On the first line, output the smallest possible difference that can be achieved. On the next N lines, output a picture that can be painted with Josip’s process and achieves the smallest difference. The picture should be in the same format as in the input. Note: The second part of the output (the picture) may not be unique. Any correct output will be accepted.",
+  "ProblemDescriptionHtml": "<p>Josip is a strange painter. He wants to paint a pictureconsisting of <span class=\"tex2jax_process\">$N \\times N$</span>pixels, where <span class=\"tex2jax_process\">$N$</span> is apower of two (<span class=\"tex2jax_process\">$1, 2, 4, 8,16$</span> etc.). Each pixel will be either black or white.Josip already has an idea of how each pixel will becoloured.</p><p>This would be no problem if Josip’s painting process wasn’tstrange. He uses the following recursive process:</p><ul class=\"itemize\"><li><p>If the picture is a single pixel, he colours it the wayhe intended.</p></li><li><p>Otherwise, split the square into four smaller squaresand then:</p><ul class=\"itemize\"><li><p>Select one of the four squares and colour itwhite.</p></li><li><p>Select one of the three remaining squares and colourit black.</p></li><li><p>Consider the two remaining squares as new paintingsand use the same three-step process on them.</p></li></ul></li></ul><p>Soon he noticed that it was not possible to convert all hisvisions to paintings with this process. Your task is to write aprogram that will paint a picture that differs as little aspossible from the desired picture. The difference between twopictures is the number of pairs of pixels in correspondingpositions that differ in colour.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 512$</span>), the size of the picture Josip wouldlike to paint. <span class=\"tex2jax_process\">$N$</span> will bea power of <span class=\"tex2jax_process\">$2$</span>. Each ofthe following <span class=\"tex2jax_process\">$N$</span> linescontains <span class=\"tex2jax_process\">$N$</span> digits<span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>, white and black squares in thetarget picture.</p><h2>Output</h2><p>On the first line, output the smallest possible differencethat can be achieved. On the next <span class=\"tex2jax_process\">$N$</span> lines, output a picture that canbe painted with Josip’s process and achieves the smallestdifference. The picture should be in the same format as in theinput.</p><p>Note: The second part of the output (the picture) may not beunique. Any correct output will be accepted.</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 512$</span>), the size of the picture Josip wouldlike to paint. <span class=\"tex2jax_process\">$N$</span> will bea power of <span class=\"tex2jax_process\">$2$</span>. Each ofthe following <span class=\"tex2jax_process\">$N$</span> linescontains <span class=\"tex2jax_process\">$N$</span> digits<span class=\"tex2jax_process\">$0$</span> or <span class=\"tex2jax_process\">$1$</span>, white and black squares in thetarget picture.</p>",
+    "text": "The first line contains an integer N ($1 <= N <= 512$), the size of the picture Josip would like to paint. N will be a power of 2. Each of the following N lines contains N digits 0 or 1, white and black squares in the target picture."
+  },
+  "OutputSection": {
+    "html": "<p>On the first line, output the smallest possible differencethat can be achieved. On the next <span class=\"tex2jax_process\">$N$</span> lines, output a picture that canbe painted with Josip’s process and achieves the smallestdifference. The picture should be in the same format as in theinput.</p><p>Note: The second part of the output (the picture) may not beunique. Any correct output will be accepted.</p>",
+    "text": "On the first line, output the smallest possible difference that can be achieved. On the next N lines, output a picture that can be painted with Josip’s process and achieves the smallest difference. The picture should be in the same format as in the input. Note: The second part of the output (the picture) may not be unique. Any correct output will be accepted."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n0001\n0001\n0011\n1110",
+      "output": "1\n0001\n0001\n0011\n1111"
+    },
+    {
+      "input": "4\n1111\n1111\n1111\n1111",
+      "output": "6\n0011\n0011\n0111\n1101"
+    },
+    {
+      "input": "8\n01010001\n10100011\n01010111\n10101111\n01010111\n10100011\n01010001\n10100000",
+      "output": "16\n00000001\n00000011\n00000111\n00001111\n11110111\n11110011\n11110001\n11110000"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.6",
+    "difficultyLabel": "Medium",
+    "source": "Croatian Open Competition in Informatics 2008/2009, contest #4",
+    "fastest": "0.01",
+    "shortest": "1082",
+    "fullSolves": "50",
+    "ratio": "81%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "authors": [
+      "62"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "URL": "https://open.kattis.com/problems/codecleanups",
+  "ProblemTitle": "Code Cleanups",
+  "ProblemSlug": "codecleanups",
+  "ProblemDescription": "Picture by Thom Holwerda via OSnews The management of the software company JunkCode has recently found, much to their surprise and disappointment, that productivity has gone down since they implemented their enhanced set of coding guidelines. The idea was that all developers should make sure that every code change they push to the master branch of their software repository strictly follows the coding guidelines. After all, one of the developers, Perikles, has been doing this since long before these regulations became effective so how hard could it be? Rather than investing a lot of time figuring out why this degradation in productivity occurred, the line manager suggests that they loosen their requirement: developers can push code that weakly violates the guidelines as long as they run cleanup phases on the code from time to time to make sure the repository is tidy. She suggests a metric where the “dirtiness” of a developer’s code is the sum of the pushes that violate the guidelines – so-called dirty pushes – made by that developer, each weighted by the number of days since it was pushed. The number of days since a dirty push is a step function that increases by one each midnight following the push. Hence, if a developer has made dirty pushes on days 1, 2, and 5, the dirtiness on day 6 is 5+4+1=10. She suggests that a cleanup phase, completely fixing all violations of the coding guidelines, must be completed before the dirtiness reaches 20. One of the developers, Petra, senses that this rule must be obeyed not only because it is a company policy. Breaking it will also result in awkward meetings with a lot of concerned managers who all want to know why she cannot be more like Perikles? Still, she wants to run the cleanup phase as seldomly as possible, and always postpones it until it is absolutely necessary. A cleanup phase is always run at the end of the day and fixes every dirty push done up to and including that day. Since all developers are shuffled to new projects at the start of each year, no dirtiness should be left after midnight at the end of new year’s eve. Input The first line of input contains an integer n ($1 <= n <= 365$), the number of dirty pushes made by Petra during a year. The second line contains n integers d_1, d_2, \\ldots , d_ n (1 <= d_ i <= 365 for each 1 \\le i \\le n) giving the days when Petra made dirty pushes. You can assume that d_ i < d_ j for i < j. Output Output the total number of cleanup phases needed for Petra to keep the dirtiness strictly below 20 at all times.",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/codecleanups/file/statement/en/img-0001.png\" alt=\"/problems/codecleanups/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"><a href=\"http://www.osnews.com/story/19266/WTFs_m\">Picture</a> byThom Holwerda via OSnews</div></div>The management of the software company JunkCode hasrecently found, much to their surprise and disappointment, thatproductivity has gone down since they implemented theirenhanced set of coding guidelines. The idea was that alldevelopers should make sure that every code change they push tothe master branch of their software repository strictly followsthe coding guidelines. After all, one of the developers,Perikles, has been doing this since long before theseregulations became effective so how hard could it be?<p>Rather than investing a lot of time figuring out why thisdegradation in productivity occurred, the line manager suggeststhat they loosen their requirement: developers can push codethat weakly violates the guidelines as long as they run cleanupphases on the code from time to time to make sure therepository is tidy.</p><p>She suggests a metric where the “dirtiness” of a developer’scode is the sum of the pushes that violate the guidelines –so-called <em>dirty</em> pushes – made by that developer, eachweighted by the number of days since it was pushed. The numberof days since a dirty push is a step function that increases byone each midnight following the push. Hence, if a developer hasmade dirty pushes on days <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, and <span class=\"tex2jax_process\">$5$</span>, the dirtiness on day <span class=\"tex2jax_process\">$6$</span> is <span class=\"tex2jax_process\">$5+4+1=10$</span>. She suggests that acleanup phase, completely fixing all violations of the codingguidelines, must be completed before the dirtiness reaches<span class=\"tex2jax_process\">$20$</span>. One of thedevelopers, Petra, senses that this rule must be obeyed notonly because it is a company policy. Breaking it will alsoresult in awkward meetings with a lot of concerned managers whoall want to know why she cannot be more like Perikles? Still,she wants to run the cleanup phase as seldomly as possible, andalways postpones it until it is absolutely necessary. A cleanupphase is always run at the end of the day and fixes every dirtypush done up to and including that day. Since all developersare shuffled to new projects at the start of each year, nodirtiness should be left after midnight at the end of newyear’s eve.</p><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 365$</span>), the number of dirty pushes made byPetra during a year. The second line contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$d_1, d_2, \\ldots , d_ n$</span>(<span class=\"tex2jax_process\">$1 \\leq d_ i \\leq 365$</span>for each <span class=\"tex2jax_process\">$1 \\le i \\le n$</span>)giving the days when Petra made dirty pushes. You can assumethat <span class=\"tex2jax_process\">$d_ i &lt; d_ j$</span> for<span class=\"tex2jax_process\">$i &lt; j$</span>.</p><h2>Output</h2><p>Output the total number of cleanup phases needed for Petrato keep the dirtiness strictly below <span class=\"tex2jax_process\">$20$</span> at all times.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 365$</span>), the number of dirty pushes made byPetra during a year. The second line contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$d_1, d_2, \\ldots , d_ n$</span>(<span class=\"tex2jax_process\">$1 \\leq d_ i \\leq 365$</span>for each <span class=\"tex2jax_process\">$1 \\le i \\le n$</span>)giving the days when Petra made dirty pushes. You can assumethat <span class=\"tex2jax_process\">$d_ i &lt; d_ j$</span> for<span class=\"tex2jax_process\">$i &lt; j$</span>.</p>",
+    "text": "The first line of input contains an integer n ($1 <= n <= 365$), the number of dirty pushes made by Petra during a year. The second line contains n integers d_1, d_2, \\ldots , d_ n (1 <= d_ i <= 365 for each 1 \\le i \\le n) giving the days when Petra made dirty pushes. You can assume that d_ i < d_ j for i < j."
+  },
+  "OutputSection": {
+    "html": "<p>Output the total number of cleanup phases needed for Petrato keep the dirtiness strictly below <span class=\"tex2jax_process\">$20$</span> at all times.</p>",
+    "text": "Output the total number of cleanup phases needed for Petra to keep the dirtiness strictly below 20 at all times."
+  },
+  "SampleIO": [
+    {
+      "input": "5\n1 45 65 84 346",
+      "output": "4"
+    },
+    {
+      "input": "3\n310 330 350",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.4",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Jon Marius Venstad",
+      "Andreas Björklund"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "88",
+    "fullSolves": "1080",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

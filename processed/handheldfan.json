@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/handheldfan",
+  "ProblemTitle": "Handheld Fan",
+  "ProblemSlug": "handheldfan",
+  "ProblemDescription": "You won a small handheld fan at an office party. Unfortunately, the battery is not replaceable – it is fused to the circuitry and is not rechargeable. The company wants you to buy a new fan when the charge is depleted (Canada is really far behind with right-to-repair legislation). The fan’s battery can operate for exactly W hours with its initial charge. You want to attend an outdoor festival taking place over the Summer and will take your fan to stay cool during the festival. The festival does not permit reentry and only allows people to enter or leave at start of each hour, so your time spent there will be in the form of a sequence of consecutive hours. You also know the hourly forecast for the next few days during the Folksy Music Festival. For an hour with a forecasted temperature of T degrees Celsius, you will operate the fan exactly a T/30-fraction of the time during that hour (i.e. $2 * T$ minutes during the hour). You decide that you will only attend the festival during a sequence of consecutive hours if at the start of each hour your fan’s initial charge at that hour guarantees it can operate for a T/30-fraction of the time during that hour. What is the longest period of time you can attend the festival? Input The first line of input contains two integers N ($1 <= N <= 1,000) and W (1 <= W <= 1,000). The next line contains N integers t_1, t_2, \\ldots , t_n (0 <= t_i <= 30$) where t_i is the forecasted temperature for the i’th hour of the festival. Output Output a single integer m indicating the maximum number of consecutive hours you are able to attend the festival if you pick the first hour optimally, assuming the hourly temperature forecast is correct.",
+  "ProblemDescriptionHtml": "<p>You won a small handheld fan at an office party.Unfortunately, the battery is not replaceable – it is fused tothe circuitry and is not rechargeable. The company wants you tobuy a new fan when the charge is depleted (Canada is really farbehind with right-to-repair legislation). The fan’s battery canoperate for exactly <span class=\"tex2jax_process\">$W$</span>hours with its initial charge.</p><p>You want to attend an outdoor festival taking place over theSummer and will take your fan to stay cool during the festival.The festival does not permit reentry and only allows people toenter or leave at start of each hour, so your time spent therewill be in the form of a sequence of consecutive hours. Youalso know the hourly forecast for the next few days during theFolksy Music Festival. For an hour with a forecastedtemperature of <span class=\"tex2jax_process\">$T$</span> degreesCelsius, you will operate the fan exactly a <span class=\"tex2jax_process\">$T/30$</span>-fraction of the time duringthat hour (i.e. <span class=\"tex2jax_process\">$2 \\cdotT$</span> minutes during the hour).</p><p>You decide that you will only attend the festival during asequence of consecutive hours if at the start of each hour yourfan’s initial charge at that hour guarantees it can operate fora <span class=\"tex2jax_process\">$T/30$</span>-fraction of thetime during that hour. What is the longest period of time youcan attend the festival?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 1,000$</span>) and <span class=\"tex2jax_process\">$W$</span> (<span class=\"tex2jax_process\">$1\\leq W \\leq 1,000$</span>). The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$t_1, t_2, \\ldots , t_n$</span> (<span class=\"tex2jax_process\">$0 \\leq t_i \\leq 30$</span>) where<span class=\"tex2jax_process\">$t_i$</span> is the forecastedtemperature for the <span class=\"tex2jax_process\">$i$</span>’thhour of the festival.</p><h2>Output</h2><p>Output a single integer <span class=\"tex2jax_process\">$m$</span> indicating the maximum number ofconsecutive hours you are able to attend the festival if youpick the first hour optimally, assuming the hourly temperatureforecast is correct.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 1,000$</span>) and <span class=\"tex2jax_process\">$W$</span> (<span class=\"tex2jax_process\">$1\\leq W \\leq 1,000$</span>). The next line contains <span class=\"tex2jax_process\">$N$</span> integers <span class=\"tex2jax_process\">$t_1, t_2, \\ldots , t_n$</span> (<span class=\"tex2jax_process\">$0 \\leq t_i \\leq 30$</span>) where<span class=\"tex2jax_process\">$t_i$</span> is the forecastedtemperature for the <span class=\"tex2jax_process\">$i$</span>’thhour of the festival.</p>",
+    "text": "The first line of input contains two integers N ($1 <= N <= 1,000) and W (1 <= W <= 1,000). The next line contains N integers t_1, t_2, \\ldots , t_n (0 <= t_i <= 30$) where t_i is the forecasted temperature for the i’th hour of the festival."
+  },
+  "OutputSection": {
+    "html": "<p>Output a single integer <span class=\"tex2jax_process\">$m$</span> indicating the maximum number ofconsecutive hours you are able to attend the festival if youpick the first hour optimally, assuming the hourly temperatureforecast is correct.</p>",
+    "text": "Output a single integer m indicating the maximum number of consecutive hours you are able to attend the festival if you pick the first hour optimally, assuming the hourly temperature forecast is correct."
+  },
+  "SampleIO": [
+    {
+      "input": "7 2\n29 15 16 18 30 28 17",
+      "output": "3"
+    },
+    {
+      "input": "4 3\n0 30 30 30",
+      "output": "4"
+    },
+    {
+      "input": "4 3\n1 30 30 30",
+      "output": "3"
+    },
+    {
+      "input": "4 3\n30 30 30 0",
+      "output": "4"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Zachary Friggstad"
+    ],
+    "source": "Alberta Collegiate Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "88",
+    "fullSolves": "137",
+    "ratio": "94%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/garagedoorcode",
+  "ProblemTitle": "Garage Door Code",
+  "ProblemSlug": "garagedoorcode",
+  "ProblemDescription": "There have been an increasing number of laptop thefts in your area lately. After yours was recently stolen, too, you decided that you had enough and are going to do something about it! After asking around, you heard some rumors about where the stolen laptops have been hidden and you want to get your laptop back! The rumors led you to a particular garage and you have decided to keep an eye on it to try to figure out how to get in. Over the course of the afternoon, you have seen a handful of people come, enter the garage, and then leave. There’s a security keypad on the door. As you have watched carefully, you have observed different people putting in the code, but they enter different numbers of digits. You figure out that some, maybe all, of them are pretending to intersperse additional key presses just to confuse anyone who might be watching them. You look up the keypad manufacturer’s webpage and find that the keypad was designed to use codes with a predetermined length of K digits. Given the set of observations you’ve made of different individuals “entering” elongated variations of the code (each does contain the correct code), can you determine what the correct code might be? It is guaranteed that there will always be at least one correct code that matches all observations. There may be multiple codes that match; you must find all matching codes. Input The first line of input contains two integers K ($3 <= K <= 6$), the number of digits specified by the manufacturer for a correct code, and N ($2 <= N <= 20$), the number of elongated entry code sequences that you observed. Each of the next N lines contains a string of at least K and at most 12 digits (0-9). These are the elongated entry code sequences that you have observed. Output Determine all K-digit codes that match the full set of elongated observations. On the first line, output M, the number of codes that match the set of elongated observations. Then output M lines, each containing one of these matching codes, having sorted them in increasing lexicographic order.",
+  "ProblemDescriptionHtml": "<p>There have been an increasing number of laptop thefts inyour area lately. After yours was recently stolen, too, youdecided that you had enough and are going to do something aboutit! After asking around, you heard some rumors about where thestolen laptops have been hidden and you want to get your laptopback!</p><p>The rumors led you to a particular garage and you havedecided to keep an eye on it to try to figure out how to getin. Over the course of the afternoon, you have seen a handfulof people come, enter the garage, and then leave.</p><p>There’s a security keypad on the door. As you have watchedcarefully, you have observed different people putting in thecode, but they enter different numbers of digits. You figureout that some, maybe all, of them are pretending to intersperseadditional key presses just to confuse anyone who might bewatching them. You look up the keypad manufacturer’s webpageand find that the keypad was designed to use codes with apredetermined length of <span class=\"tex2jax_process\">$K$</span> digits. Given the set ofobservations you’ve made of different individuals “entering”elongated variations of the code (each does contain the correctcode), can you determine what the correct code might be? It isguaranteed that there will always be at least one correct codethat matches all observations. There may be multiple codes thatmatch; you must find all matching codes.</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$3\\leq K \\leq 6$</span>), the number of digits specified by themanufacturer for a correct code, and <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 20$</span>), the number of elongated entry codesequences that you observed.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains a string of at least <span class=\"tex2jax_process\">$K$</span> and at most 12 digits (0-9). Theseare the elongated entry code sequences that you haveobserved.</p><h2>Output</h2><p>Determine all <span class=\"tex2jax_process\">$K$</span>-digitcodes that match the full set of elongated observations.</p><p>On the first line, output <span class=\"tex2jax_process\">$M$</span>, the number of codes that matchthe set of elongated observations. Then output <span class=\"tex2jax_process\">$M$</span> lines, each containing one ofthese matching codes, having sorted them in increasinglexicographic order.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$K$</span> (<span class=\"tex2jax_process\">$3\\leq K \\leq 6$</span>), the number of digits specified by themanufacturer for a correct code, and <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$2\\leq N \\leq 20$</span>), the number of elongated entry codesequences that you observed.</p><p>Each of the next <span class=\"tex2jax_process\">$N$</span>lines contains a string of at least <span class=\"tex2jax_process\">$K$</span> and at most 12 digits (0-9). Theseare the elongated entry code sequences that you haveobserved.</p>",
+    "text": "The first line of input contains two integers K ($3 <= K <= 6$), the number of digits specified by the manufacturer for a correct code, and N ($2 <= N <= 20$), the number of elongated entry code sequences that you observed. Each of the next N lines contains a string of at least K and at most 12 digits (0-9). These are the elongated entry code sequences that you have observed."
+  },
+  "OutputSection": {
+    "html": "<p>Determine all <span class=\"tex2jax_process\">$K$</span>-digitcodes that match the full set of elongated observations.</p><p>On the first line, output <span class=\"tex2jax_process\">$M$</span>, the number of codes that matchthe set of elongated observations. Then output <span class=\"tex2jax_process\">$M$</span> lines, each containing one ofthese matching codes, having sorted them in increasinglexicographic order.</p>",
+    "text": "Determine all K-digit codes that match the full set of elongated observations. On the first line, output M, the number of codes that match the set of elongated observations. Then output M lines, each containing one of these matching codes, having sorted them in increasing lexicographic order."
+  },
+  "SampleIO": [
+    {
+      "input": "4 3\n21302749\n5230248\n21076724",
+      "output": "1\n2024"
+    },
+    {
+      "input": "5 7\n0812734225\n162334559\n7512334755\n1002394561\n9321423495\n81237425\n47126345119",
+      "output": "1\n12345"
+    },
+    {
+      "input": "3 3\n1234\n012345\n11223344",
+      "output": "4\n123\n124\n134\n234"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Ryan Farrell"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "91",
+    "fullSolves": "155",
+    "ratio": "90%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/enchantedmaze",
+  "ProblemTitle": "Enchanted Maze",
+  "ProblemSlug": "enchantedmaze",
+  "ProblemDescription": "Mila and her twin brother Liam have been trapped by an evil witch. The witch put the twins at different locations in a maze, and they must find their way out of the maze before she releases her pet dragon. The twins have asked you to help them escape the maze in the least amount of time. To make things even more difficult, the witch has placed a curse on the twins. Although the twins can attempt to move in any of the four compass directions (North, South, East, West), they must attempt to move in the same direction at the same time. For example, if Mila attempts to walk North for a step, Liam must also attempt to walk North at the same time. Each attempted move by the twins takes one second to complete, regardless of whether the move was successful or not. The maze is represented by a rectangular grid, where each location can be one of the following types: Start (S): the starting positions of the twins. There are exactly two starting locations, one for each twin. Exit (E): the twins escape if they are both at exit locations at the same time. There are exactly two exit locations. Open (.): the twins may freely move in and out of this location. Fixed Obstacle (#): the twins may not move into this location. Bottomless pit (*): a twin moving into a pit is lost forever. Raised obstacle (A, B, C, D): these obstacles can be lowered by stepping on the corresponding switch. Lowered obstacle (a, b, c, d): these locations are considered open, but they can be raised by stepping on the corresponding switch. Switch (1, 2, 3, 4): switches that control the obstacles. Switch 1 controls obstacles labelled A and a, switch 2 controls obstacles labelled B and b, switch 3 controls obstacles labelled C and c, and switch 4 controls obstacles labelled D and d. There is at most one switch of each label, but each switch may control more than one obstacle. The twins may not be in the same location at the same time. If a twin attempts to move into a fixed or raised obstacle, the twin will instead remain stationary. A twin that moves outside of the boundary of the maze is lost forever. They are also allowed to enter and leave the starting and exit locations throughout their journey. A switch is triggered when a twin moves onto a switch. When a switch is triggered, the corresponding obstacles are raised (if currently lowered) or lowered (if currently raised). The switch is not triggered if a twin is already on the switch and remains stationary after an attempted move. If a twin attempts to move into a raised obstacle at the same time the other twin steps on the corresponding switch, the obstacle is still considered raised and is only lowered at the end of the move. A twin may not move onto a switch if the other twin is moving onto or remaining stationary at a corresponding lowered obstacle at the same time. Input The first line of input contains two integers, 2 <= R <= 10 and 2 <= C <= 10, specifying the number of rows and columns in the maze. The next R lines each contains C characters. All possible characters are specified above. It is always possible for the twins to escape the maze. Output Output the least number of seconds required for the twins to escape.",
+  "ProblemDescriptionHtml": "<p>Mila and her twin brother Liam have been trapped by an evilwitch. The witch put the twins at different locations in amaze, and they must find their way out of the maze before shereleases her pet dragon. The twins have asked you to help themescape the maze in the least amount of time.</p><p>To make things even more difficult, the witch has placed acurse on the twins. Although the twins can attempt to move inany of the four compass directions (North, South, East, West),they must attempt to move in the same direction at the sametime. For example, if Mila attempts to walk North for a step,Liam must also attempt to walk North at the same time. Eachattempted move by the twins takes one second to complete,regardless of whether the move was successful or not.</p><p>The maze is represented by a rectangular grid, where eachlocation can be one of the following types:</p><ul class=\"itemize\"><li><p>Start (<tt>S</tt>): the starting positions of the twins.There are exactly two starting locations, one for eachtwin.</p></li><li><p>Exit (<tt>E</tt>): the twins escape if they are both atexit locations at the same time. There are exactly two exitlocations.</p></li><li><p>Open (<tt>.</tt>): the twins may freely move in and outof this location.</p></li><li><p>Fixed Obstacle (<tt>#</tt>): the twins may not move intothis location.</p></li><li><p>Bottomless pit (<tt>*</tt>): a twin moving into a pit islost forever.</p></li><li><p>Raised obstacle (<tt>A, B, C, D</tt>): these obstaclescan be lowered by stepping on the corresponding switch.</p></li><li><p>Lowered obstacle (<tt>a, b, c, d</tt>): these locationsare considered open, but they can be raised by stepping onthe corresponding switch.</p></li><li><p>Switch (<tt>1, 2, 3, 4</tt>): switches that control theobstacles. Switch 1 controls obstacles labelled <tt>A</tt>and <tt>a</tt>, switch 2 controls obstacles labelled<tt>B</tt> and <tt>b</tt>, switch 3 controls obstacleslabelled <tt>C</tt> and <tt>c</tt>, and switch 4 controlsobstacles labelled <tt>D</tt> and <tt>d</tt>. There is atmost one switch of each label, but each switch may controlmore than one obstacle.</p></li></ul><p>The twins may not be in the same location at the same time.If a twin attempts to move into a fixed or raised obstacle, thetwin will instead remain stationary. A twin that moves outsideof the boundary of the maze is lost forever. They are alsoallowed to enter and leave the starting and exit locationsthroughout their journey.</p><p>A switch is triggered when a twin moves onto a switch. Whena switch is triggered, the corresponding obstacles are raised(if currently lowered) or lowered (if currently raised). Theswitch is not triggered if a twin is already on the switch andremains stationary after an attempted move.</p><p>If a twin attempts to move into a raised obstacle at thesame time the other twin steps on the corresponding switch, theobstacle is still considered raised and is only lowered at theend of the move. A twin may not move onto a switch if the othertwin is moving onto or remaining stationary at a correspondinglowered obstacle at the same time.</p><h2>Input</h2><p>The first line of input contains two integers, <span class=\"tex2jax_process\">$2 \\leq R \\leq 10$</span> and <span class=\"tex2jax_process\">$2 \\leq C \\leq 10$</span>, specifying thenumber of rows and columns in the maze. The next R lines eachcontains C characters. All possible characters are specifiedabove. It is always possible for the twins to escape themaze.</p><h2>Output</h2><p>Output the least number of seconds required for the twins toescape.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers, <span class=\"tex2jax_process\">$2 \\leq R \\leq 10$</span> and <span class=\"tex2jax_process\">$2 \\leq C \\leq 10$</span>, specifying thenumber of rows and columns in the maze. The next R lines eachcontains C characters. All possible characters are specifiedabove. It is always possible for the twins to escape themaze.</p>",
+    "text": "The first line of input contains two integers, 2 <= R <= 10 and 2 <= C <= 10, specifying the number of rows and columns in the maze. The next R lines each contains C characters. All possible characters are specified above. It is always possible for the twins to escape the maze."
+  },
+  "OutputSection": {
+    "html": "<p>Output the least number of seconds required for the twins toescape.</p>",
+    "text": "Output the least number of seconds required for the twins to escape."
+  },
+  "SampleIO": [
+    {
+      "input": "6 4\n...E\nS***\n#***\nS***\n...E\n.***",
+      "output": "6"
+    },
+    {
+      "input": "5 2\ncE\nE.\n..\n3.\nSS",
+      "output": "4"
+    },
+    {
+      "input": "3 10\n..........\n.SS....EE.\n..........",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "3 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.2",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Howard Cheng"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1607",
+    "fullSolves": "67",
+    "ratio": "77%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

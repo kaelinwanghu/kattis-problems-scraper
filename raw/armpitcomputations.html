@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ARMPIT Computations &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    ARMPIT Computations
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">ARMPIT Computations</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">ARMPIT Computations</h1>
+                                                                                    
+  <div class="problembody">
+    <p>The popular ARMPIT processor has a simple architecture that
+    is built around a single register that is <span class=
+    "tex2jax_process">$12$</span> bits long. The most significant
+    bit is viewed as being at the left end, and the least
+    significant bit at the right end. The contents of the register
+    are often represented as an unsigned integer written in
+    base&nbsp;<span class="tex2jax_process">$10$</span>. The
+    processor supports the following operations:</p>
+    <div class="table">
+      <center>
+        <table class="tabular" cellspacing="0">
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-left:1px solid black"
+            colspan="1">
+              <p><b class="bfseries">Instruction</b></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:center; border-right:1px solid black; border-left:1px solid black"
+            colspan="1">
+              <p><b class="bfseries">Result</b></p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">ORWITH</tt>
+              <em>&lt;v&gt;</em></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>modifies the register by performing a bitwise OR
+              with <em>&lt;v&gt;</em></p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">LSL</tt>
+              <em>&lt;amt&gt;</em></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>bitwise left shifts the register by
+              <em>&lt;amt&gt;</em> positions</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">ROR</tt>
+              <em>&lt;amt&gt;</em></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>bitwise right rotates the register by
+              <em>&lt;amt&gt;</em> positions</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">ADDONE</tt></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>increments the register by <span class=
+              "tex2jax_process">$1$</span></p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">NOT</tt></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>inverts (complements) each bit in the register</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black; border-left:1px solid black">
+              <p><tt class="ttfamily">ADDSHIFT</tt>
+              <em>&lt;amt&gt;</em></p>
+            </td>
+            <td style=
+            "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+              <p>adds the register to a copy of itself that has
+              been bitwise</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=
+            "text-align:left; border-right:1px solid black; border-left:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+            &nbsp;</td>
+            <td style=
+            "text-align:left; border-right:1px solid black; border-bottom-style:solid; border-bottom-color:black; border-bottom-width:1px">
+              <p>left shifted by <em>&lt;amt&gt;</em> positions</p>
+            </td>
+          </tr>
+        </table>
+      </center>
+    </div>
+    <p>In the above table:</p>
+    <ul class="itemize">
+      <li>
+        <p><em>&lt;v&gt;</em> is an unsigned integer stored in
+        <span class="tex2jax_process">$4$</span>&nbsp;bits; bitwise
+        OR combines this with the <span class=
+        "tex2jax_process">$4$</span>&nbsp;least significant bits of
+        the register</p>
+      </li>
+      <li>
+        <p><em>&lt;amt&gt;</em> is an unsigned integer stored in
+        <span class="tex2jax_process">$3$</span>&nbsp;bits</p>
+      </li>
+      <li>
+        <p>a left shift by <em>&lt;amt&gt;</em> positions moves
+        <em>&lt;amt&gt;</em> <span class=
+        "tex2jax_process">$0$</span>’s into the right end of the
+        register, and discards the <em>&lt;amt&gt;</em> bits that
+        “fall off” the left end</p>
+      </li>
+      <li>
+        <p>a bitwise rotation by <span class=
+        "tex2jax_process">$1$</span> position puts the least
+        significant bit into the most significant bit position, and
+        all other bits shift right by <span class=
+        "tex2jax_process">$1$</span>&nbsp;position; a bitwise
+        rotation by <em>&lt;amt&gt;</em> positions is equivalent to
+        <em>&lt;amt&gt;</em> successive rotate-by-<span class=
+        "tex2jax_process">$1$</span> operations</p>
+      </li>
+      <li>
+        <p>for operations <tt class="ttfamily">ADDONE</tt> and
+        <tt class="ttfamily">ADDSHIFT</tt>, addition is performed
+        mod&nbsp;<span class="tex2jax_process">$2^{12}$</span>,
+        i.e., with truncation on overflow</p>
+      </li>
+    </ul>
+    <p>Note that with the exception of <tt class=
+    "ttfamily">ADDSHIFT</tt>, similar operations are found in most
+    CPU instruction sets. Here are examples of the supported
+    operations, assuming that the register stores <span class=
+    "tex2jax_process">$6$</span> (<span class=
+    "tex2jax_process">$0000\, 0000\, 0110$</span>) before each
+    operation, <em>&lt;v&gt;</em> is <span class=
+    "tex2jax_process">$12$</span> (<span class=
+    "tex2jax_process">$1100$</span>), and <em>&lt;amt&gt;</em> is
+    <span class="tex2jax_process">$5$</span> (<span class=
+    "tex2jax_process">$101$</span>). For convenience, leading
+    (high-end) zeros in the register are often omitted.</p>
+    <ul class="itemize">
+      <li>
+        <p><tt class="ttfamily">ORWITH</tt> makes the register
+        <span class="tex2jax_process">$14$</span>, since the OR of
+        binary <span class="tex2jax_process">$0110$</span> and
+        <span class="tex2jax_process">$1100$</span> is <span class=
+        "tex2jax_process">$1110$</span>.</p>
+      </li>
+      <li>
+        <p><tt class="ttfamily">LSL</tt> makes the register
+        <span class="tex2jax_process">$192$</span>, since left
+        shifting <span class="tex2jax_process">$0110$</span> by
+        <span class="tex2jax_process">$5$</span> positions gives
+        binary <span class="tex2jax_process">$1100\, 0000$</span>.
+        If, on the other hand, the register initially stored
+        <span class="tex2jax_process">$1111\, 1111\, 1111$</span>,
+        left shifting by <span class="tex2jax_process">$5$</span>
+        positions would yield <span class=
+        "tex2jax_process">$4064$</span> (binary <span class=
+        "tex2jax_process">$1111\, 1110\, 0000$</span>), because the
+        result is truncated to <span class=
+        "tex2jax_process">$12$</span> bits.</p>
+      </li>
+      <li>
+        <p><tt class="ttfamily">ROR</tt> makes the register
+        <span class="tex2jax_process">$768$</span>, since the
+        binary value <span class="tex2jax_process">$0110$</span>
+        becomes <span class="tex2jax_process">$0011\, 0000\,
+        0000$</span> when rotated rightward by <span class=
+        "tex2jax_process">$5$</span>&nbsp;positions.</p>
+      </li>
+      <li>
+        <p><tt class="ttfamily">ADDONE</tt> makes the register
+        store <span class="tex2jax_process">$7$</span>. If the
+        register had initially stored <span class=
+        "tex2jax_process">$4095$</span>, it would contain
+        <span class="tex2jax_process">$0$</span> after the
+        <tt class="ttfamily">ADDONE</tt> operation.</p>
+      </li>
+      <li>
+        <p><tt class="ttfamily">NOT</tt> makes the register store
+        <span class="tex2jax_process">$4089$</span> (binary
+        <span class="tex2jax_process">$1111\, 1111\,
+        1001$</span>).</p>
+      </li>
+      <li>
+        <p><tt class="ttfamily">ADDSHIFT</tt> makes the register
+        store <span class="tex2jax_process">$198$</span>, because
+        <span class="tex2jax_process">$6$</span> is added to
+        <span class="tex2jax_process">$192$</span> (see the example
+        for <tt class="ttfamily">LSL</tt> to explain the
+        <span class="tex2jax_process">$192$</span>).</p>
+      </li>
+    </ul>
+    <p>For each of a given list of <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$12$</span>-bit</span>
+    target values, determine the length of the shortest sequence of
+    ARMPIT instructions that puts that value into the register,
+    under the assumption that the register is initially filled with
+    zeros. For example, for a target value of <span class=
+    "tex2jax_process">$769$</span>, the shortest sequence contains
+    <span class="tex2jax_process">$3$</span> operations (one
+    possiblity is: <tt class=
+    "ttfamily">ORWITH</tt>&nbsp;<span class=
+    "tex2jax_process">$6$</span>, <tt class=
+    "ttfamily">ROR</tt>&nbsp;<span class=
+    "tex2jax_process">$5$</span>, <tt class=
+    "ttfamily">ADDONE</tt>).</p>
+    <h2>Input</h2>
+    <p>The first line of the input contains a positive integer,
+    <span class="tex2jax_process">$T$</span> (<span class=
+    "tex2jax_process">$T \leq 200$</span>), representing the number
+    of test cases. Each of the next <span class=
+    "tex2jax_process">$T$</span> lines contains a single integer
+    between <span class="tex2jax_process">$0$</span> and
+    <span class="tex2jax_process">$4095$</span>, inclusive, the
+    target value for that test case.</p>
+    <h2>Output</h2>
+    <p>For each of the <span class="tex2jax_process">$T$</span>
+    test cases, output a line containing a single integer, the
+    minimum number of ARMPIT instructions that must be executed to
+    put the target value in the register, assuming that the
+    register is initially filled with zeros (for each test
+    case).</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>4
+769
+0
+10
+20
+</pre>
+        </td>
+        <td>
+          <pre>3
+0
+1
+2
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="armpitcomputations"
+                                                                                        data-submit-url="/problems/armpitcomputations/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="3084377111283791833352099497849451080939"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_medium">4.1</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Medium</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/armpitcomputations/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/armpitcomputations/file/statement/samples.zip" class="flex gap-3" download="armpitcomputations.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Owen%20Kaser">Owen Kaser</a></span><span class="flex gap-3"><a href="/problem-sources/2019%20Atlantic%20Canadian%20Preliminary%20Contest">2019 Atlantic Canadian Preliminary Contest</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="be33fc0e32e569dcb9f5e77ff956ebc2cd849f9be65d2560ccfe025f2f288afc" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

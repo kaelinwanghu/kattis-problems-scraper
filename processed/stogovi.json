@@ -1,0 +1,45 @@
+{
+  "URL": "https://open.kattis.com/problems/stogovi",
+  "ProblemTitle": "Stogovi",
+  "ProblemSlug": "stogovi",
+  "ProblemDescription": "Mirko is playing with stacks. In the beginning of the game, he has an empty stack denoted with number 0. In the i-th step of the game he will choose an existing stack denoted with v, copy it and do one of the following actions: place number i on top of the new stack remove the number from the top of the new stack choose another stack denoted with w and count how many different numbers exist that are in the new stack and in the stack denoted with w The newly created stack is denoted with i. Mirko doesn’t like to work with stacks so he wants you to write a program that will do it for him. For each operation of type 2 output the number removed from stack and for each operation of type 3 count the required numbers and output how many of them there are. Input The first line of input contains the integer N ($1 <= N <= 300\\, 000$), the number of steps in Mirko’s game. The steps of the game are chronologically denoted with the first N integers. The i-th of the following N lines contains the description of the i-th step of the game in one of the following three forms: a v for an operation of type 1. b v for an operation of type 2. c v w for an operation of type 3. The first character in the line denotes the type of operation and the following one or two denote the accompanying stack labels that will always be integers from the interval [0, i - 1]. For each operation of type 2, the stack we are removing the element from will not be empty. Output For each operation type 2 or 3 output the required number, each in their own line, in the order the operations were given in the input.",
+  "ProblemDescriptionHtml": "<p>Mirko is playing with stacks. In the beginning of the game,he has an empty stack denoted with number <span class=\"tex2jax_process\">$0$</span>. In the <span class=\"tex2jax_process\">$i$</span>-th step of the game he will choosean existing stack denoted with <span class=\"tex2jax_process\">$v$</span>, copy it and do one of thefollowing actions:</p><ol class=\"enumerate\"><li><p>place number <span class=\"tex2jax_process\">$i$</span> ontop of the new stack</p></li><li><p>remove the number from the top of the new stack</p></li><li><p>choose another stack denoted with <span class=\"tex2jax_process\">$w$</span> and count how many differentnumbers exist that are in the new stack and in the stackdenoted with <span class=\"tex2jax_process\">$w$</span></p></li></ol><p>The newly created stack is denoted with <span class=\"tex2jax_process\">$i$</span>.</p><p>Mirko doesn’t like to work with stacks so he wants you towrite a program that will do it for him. For each operation oftype 2 output the number removed from stack and for eachoperation of type 3 count the required numbers and output howmany of them there are.</p><h2>Input</h2><p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 300\\, 000$</span>), the number of steps in Mirko’sgame.</p><p>The steps of the game are chronologically denoted with thefirst <span class=\"tex2jax_process\">$N$</span> integers.</p><p>The <span class=\"tex2jax_process\">$i$</span>-th of thefollowing <span class=\"tex2jax_process\">$N$</span> linescontains the description of the <span class=\"tex2jax_process\">$i$</span>-th step of the game in one of thefollowing three forms:</p><ul class=\"itemize\"><li><p><tt>a v</tt> for an operation of type 1.</p></li><li><p><tt>b v</tt> for an operation of type 2.</p></li><li><p><tt>c v w</tt> for an operation of type 3.</p></li></ul><p>The first character in the line denotes the type ofoperation and the following one or two denote the accompanyingstack labels that will always be integers from the interval<span class=\"tex2jax_process\">$[0, i - 1]$</span>.</p><p>For each operation of type 2, the stack we are removing theelement from will not be empty.</p><h2>Output</h2><p>For each operation type 2 or 3 output the required number,each in their own line, in the order the operations were givenin the input.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\leq N \\leq 300\\, 000$</span>), the number of steps in Mirko’sgame.</p><p>The steps of the game are chronologically denoted with thefirst <span class=\"tex2jax_process\">$N$</span> integers.</p><p>The <span class=\"tex2jax_process\">$i$</span>-th of thefollowing <span class=\"tex2jax_process\">$N$</span> linescontains the description of the <span class=\"tex2jax_process\">$i$</span>-th step of the game in one of thefollowing three forms:</p><ul class=\"itemize\"><li><p><tt>a v</tt> for an operation of type 1.</p></li><li><p><tt>b v</tt> for an operation of type 2.</p></li><li><p><tt>c v w</tt> for an operation of type 3.</p></li></ul><p>The first character in the line denotes the type ofoperation and the following one or two denote the accompanyingstack labels that will always be integers from the interval<span class=\"tex2jax_process\">$[0, i - 1]$</span>.</p><p>For each operation of type 2, the stack we are removing theelement from will not be empty.</p>",
+    "text": "The first line of input contains the integer N ($1 <= N <= 300\\, 000$), the number of steps in Mirko’s game. The steps of the game are chronologically denoted with the first N integers. The i-th of the following N lines contains the description of the i-th step of the game in one of the following three forms: a v for an operation of type 1. b v for an operation of type 2. c v w for an operation of type 3. The first character in the line denotes the type of operation and the following one or two denote the accompanying stack labels that will always be integers from the interval [0, i - 1]. For each operation of type 2, the stack we are removing the element from will not be empty."
+  },
+  "OutputSection": {
+    "html": "<p>For each operation type 2 or 3 output the required number,each in their own line, in the order the operations were givenin the input.</p>",
+    "text": "For each operation type 2 or 3 output the required number, each in their own line, in the order the operations were given in the input."
+  },
+  "SampleIO": [
+    {
+      "input": "5\na 0\na 1\nb 2\nc 2 3\nb 4",
+      "output": "2\n1\n2"
+    },
+    {
+      "input": "11\na 0\na 1\na 2\na 3\na 2\nc 4 5\na 5\na 6\nc 8 7\nb 8\nb 8",
+      "output": "2\n2\n8\n8"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Ivan Katanić"
+    ],
+    "source": "Croatian Open Competition in Informatics 2014/2015, contest #3",
+    "fastest": "0.06",
+    "shortest": "872",
+    "fullSolves": "195",
+    "ratio": "66%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

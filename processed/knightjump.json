@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/knightjump",
+  "ProblemTitle": "Knight Jump",
+  "ProblemSlug": "knightjump",
+  "ProblemDescription": "You are given a two dimensional chess board of size N * N (1-based indexing). Some of the cells on this board are ‘.’ denoting an empty cell. Some of the cells on this board are ‘#’ denoting a blocked cell, which you are not allowed to visit. Exactly one of the cells on this board is ‘K’ denoting the initial position of the knight. A knight at position $(r, c)$ can move to any of the valid positions in set S = \\{ (r + 2, c + 1), (r + 2, c - 1), (r - 2, c + 1), (r - 2, c - 1), (r + 1, c + 2), (r + 1, c - 2), (r - 1, c + 2), (r - 1, c - 2)\\} . Here valid position means that the resulting (r’, c’) should be within the bounds of the chess grid, i.e. $1 <= r’ <= N and 1 <= c’ <= N$. The question is you have to determine the minimum number of steps required for the Knight to reach cell (1, 1) avoiding cells with ‘#’ in the path. Note - There will be exactly one ‘K’ in the grid and cell $(1, 1)$ will NOT be a ‘#’. Input The first line contains an integer N ($1 \\le N \\le 10^2$) denoting the dimension of the chess board. Each of the next N lines contains a string denoting the i^{th} row. The length of these strings will be N. Output Print the value of minimum number of steps. However, if (1, 1) is not reachable, print ‘-1’ (without the quotes).",
+  "ProblemDescriptionHtml": "<p>You are given a two dimensional chess board of size<span class=\"tex2jax_process\">$N \\times N$</span> (<span class=\"tex2jax_process\">$1$</span>-based indexing). Some of the cellson this board are ‘<b class=\"bfseries\">.</b>’ denoting an emptycell. Some of the cells on this board are ‘<b class=\"bfseries\">#</b>’ denoting a blocked cell, which you are notallowed to visit. Exactly one of the cells on this board is‘<b class=\"bfseries\">K</b>’ denoting the initial position ofthe knight.</p><p>A knight at position <span class=\"tex2jax_process\">$(r,c)$</span> can move to any of the valid positions in set<span class=\"tex2jax_process\">$S$</span> = <span class=\"tex2jax_process\">$\\{ (r + 2, c + 1)$</span>, <span class=\"tex2jax_process\">$(r + 2, c - 1)$</span>, <span class=\"tex2jax_process\">$(r - 2, c + 1)$</span>, <span class=\"tex2jax_process\">$(r - 2, c - 1)$</span>, <span class=\"tex2jax_process\">$(r + 1, c + 2)$</span>, <span class=\"tex2jax_process\">$(r + 1, c - 2)$</span>, <span class=\"tex2jax_process\">$(r - 1, c + 2)$</span>, <span class=\"tex2jax_process\">$(r - 1, c - 2)\\} $</span>. Here validposition means that the resulting <span class=\"tex2jax_process\">$(r’, c’)$</span> should be within the boundsof the chess grid, i.e. <span class=\"tex2jax_process\">$1 \\leqr’ \\leq N$</span> and <span class=\"tex2jax_process\">$1 \\leq c’\\leq N$</span>.</p><p>The question is you have to <b class=\"bfseries\">determinethe minimum number of steps required for the Knight to reachcell <span class=\"tex2jax_process\">$(1, 1)$</span> avoidingcells with ‘#’ in the path.</b></p><p>Note - There will be exactly one ‘<b class=\"bfseries\">K</b>’in the grid and cell <span class=\"tex2jax_process\">$(1,1)$</span> will NOT be a ‘<b class=\"bfseries\">#</b>’.</p><h2>Input</h2><p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 10^2$</span>) denoting the dimension of the chessboard. Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains a string denotingthe <span class=\"tex2jax_process\">$i^{th}$</span> row. Thelength of these strings will be <span class=\"tex2jax_process\">$N$</span>.</p><h2>Output</h2><p>Print the value of minimum number of steps. However, if<span class=\"tex2jax_process\">$(1, 1)$</span> is not reachable,print ‘<b class=\"bfseries\">-<span class=\"tex2jax_process\">$1$</span></b>’ (without the quotes).</p>",
+  "InputSection": {
+    "html": "<p>The first line contains an integer <span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1\\le N \\le 10^2$</span>) denoting the dimension of the chessboard. Each of the next <span class=\"tex2jax_process\">$N$</span> lines contains a string denotingthe <span class=\"tex2jax_process\">$i^{th}$</span> row. Thelength of these strings will be <span class=\"tex2jax_process\">$N$</span>.</p>",
+    "text": "The first line contains an integer N ($1 \\le N \\le 10^2$) denoting the dimension of the chess board. Each of the next N lines contains a string denoting the i^{th} row. The length of these strings will be N."
+  },
+  "OutputSection": {
+    "html": "<p>Print the value of minimum number of steps. However, if<span class=\"tex2jax_process\">$(1, 1)$</span> is not reachable,print ‘<b class=\"bfseries\">-<span class=\"tex2jax_process\">$1$</span></b>’ (without the quotes).</p>",
+    "text": "Print the value of minimum number of steps. However, if (1, 1) is not reachable, print ‘-1’ (without the quotes)."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n....\n....\n....\n...K",
+      "output": "2"
+    },
+    {
+      "input": "3\n..K\n...\n###",
+      "output": "-1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.1",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Sidhant Bansal"
+    ],
+    "source": "NUS Competitive Programming",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "365",
+    "fullSolves": "1315",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/onewayroads",
+  "ProblemTitle": "One-Way Roads",
+  "ProblemSlug": "onewayroads",
+  "ProblemDescription": "In the ACM kingdom, there are N cities connected by M two-way roads. These cities are connected, i.e., one can reach from any city X to any other city Y by going through some of these roads. One day, the government wishes to assign for each road a direction, such that one can still reach from any city to any other. You are asked to determine whether this task is possible. Input The first line of each test case consists of two integers, N (1 <= N <= 50), and M ($1 <= M <= N(N - 1)/2). Each of the next M$ lines describes a road, and consists of two integers, X and Y, ($1 <= X, Y <= N; X != Y$), indicating that there is a road between city X and Y. There is at most one road that directly connects each pair of cities. Output If it is impossible, output a single line NO. Otherwise, output YES on the first line, followed by M lines describing one possible direction assignment to these M roads. Each of these M lines should consist of two integers, X, Y, indicating that there is a one-way road from city X to city Y. These M lines can be output in any order.",
+  "ProblemDescriptionHtml": "<p>In the ACM kingdom, there are <span class=\"tex2jax_process\">$N$</span> cities connected by <span class=\"tex2jax_process\">$M$</span> two-way roads. These cities areconnected, i.e., one can reach from any city <span class=\"tex2jax_process\">$X$</span> to any other city <span class=\"tex2jax_process\">$Y$</span> by going through some of theseroads. One day, the government wishes to assign for each road adirection, such that one can still reach from any city to anyother. You are asked to determine whether this task ispossible.</p><h2>Input</h2><p>The first line of each test case consists of two integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 50$</span>), and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq N(N - 1)/2$</span>). Each of the next <span class=\"tex2jax_process\">$M$</span> lines describes a road, andconsists of two integers, <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>, (<span class=\"tex2jax_process\">$1\\leq X, Y \\leq N$</span>; <span class=\"tex2jax_process\">$X \\neqY$</span>), indicating that there is a road between city<span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>. There is at most one road thatdirectly connects each pair of cities.</p><h2>Output</h2><p>If it is impossible, output a single line <tt class=\"ttfamily\">NO</tt>. Otherwise, output <tt class=\"ttfamily\">YES</tt> on the first line, followed by <span class=\"tex2jax_process\">$M$</span> lines describing one possibledirection assignment to these <span class=\"tex2jax_process\">$M$</span> roads. Each of these <span class=\"tex2jax_process\">$M$</span> lines should consist of twointegers, <span class=\"tex2jax_process\">$X$</span>,<span class=\"tex2jax_process\">$Y$</span>, indicating that thereis a one-way road from city <span class=\"tex2jax_process\">$X$</span> to city <span class=\"tex2jax_process\">$Y$</span>. These <span class=\"tex2jax_process\">$M$</span> lines can be output in anyorder.</p>",
+  "InputSection": {
+    "html": "<p>The first line of each test case consists of two integers,<span class=\"tex2jax_process\">$N$</span> (<span class=\"tex2jax_process\">$1 \\leq N \\leq 50$</span>), and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq N(N - 1)/2$</span>). Each of the next <span class=\"tex2jax_process\">$M$</span> lines describes a road, andconsists of two integers, <span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>, (<span class=\"tex2jax_process\">$1\\leq X, Y \\leq N$</span>; <span class=\"tex2jax_process\">$X \\neqY$</span>), indicating that there is a road between city<span class=\"tex2jax_process\">$X$</span> and <span class=\"tex2jax_process\">$Y$</span>. There is at most one road thatdirectly connects each pair of cities.</p>",
+    "text": "The first line of each test case consists of two integers, N (1 <= N <= 50), and M ($1 <= M <= N(N - 1)/2). Each of the next M$ lines describes a road, and consists of two integers, X and Y, ($1 <= X, Y <= N; X != Y$), indicating that there is a road between city X and Y. There is at most one road that directly connects each pair of cities."
+  },
+  "OutputSection": {
+    "html": "<p>If it is impossible, output a single line <tt class=\"ttfamily\">NO</tt>. Otherwise, output <tt class=\"ttfamily\">YES</tt> on the first line, followed by <span class=\"tex2jax_process\">$M$</span> lines describing one possibledirection assignment to these <span class=\"tex2jax_process\">$M$</span> roads. Each of these <span class=\"tex2jax_process\">$M$</span> lines should consist of twointegers, <span class=\"tex2jax_process\">$X$</span>,<span class=\"tex2jax_process\">$Y$</span>, indicating that thereis a one-way road from city <span class=\"tex2jax_process\">$X$</span> to city <span class=\"tex2jax_process\">$Y$</span>. These <span class=\"tex2jax_process\">$M$</span> lines can be output in anyorder.</p>",
+    "text": "If it is impossible, output a single line NO. Otherwise, output YES on the first line, followed by M lines describing one possible direction assignment to these M roads. Each of these M lines should consist of two integers, X, Y, indicating that there is a one-way road from city X to city Y. These M lines can be output in any order."
+  },
+  "SampleIO": [
+    {
+      "input": "3 3\n1 2\n2 3\n1 3",
+      "output": "YES\n1 3\n2 1\n3 2"
+    },
+    {
+      "input": "4 3\n1 2\n1 3\n1 4",
+      "output": "NO"
+    },
+    {
+      "input": "4 5\n1 2\n2 3\n4 3\n1 4\n2 4",
+      "output": "YES\n1 4\n2 1\n2 4\n3 2\n4 3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Lap Chi Lau"
+    ],
+    "source": "Waterloo Programming Contest 2015-09-27",
+    "fastest": "0.00",
+    "shortest": "536",
+    "fullSolves": "94",
+    "ratio": "71%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

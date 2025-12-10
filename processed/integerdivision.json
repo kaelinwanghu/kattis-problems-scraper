@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/integerdivision",
+  "ProblemTitle": "Integer Division",
+  "ProblemSlug": "integerdivision",
+  "ProblemDescription": "In C++ division with positive integers always rounds down. Because of this, sometimes when two integers are divided by the same divisor they become equal even though they were originally not equal. For example in C++, \\verb|5/4| and \\verb|7/4| are both equal to 1, but $5 != 7$. Given a list of nonnegative integers and a divisor, how many pairs of distinct entries in the list are there that give the same result when both are divided by the divisor in C++? Input The first line of input contains two integers n ($1 <= n <= 200\\, 000$), the number of elements in the list, and d (1 <= d <= 10^9), the divisor. The second line of input contains n integers a_1, \\ldots , a_ n (0 <= a_ i <= 10^9), where a_ i is the i^\\textrm {th} element of the list. Output Display a single integer indicating the number of distinct pairs of indices (i,j) with $1 <= i < j <= n such that a_ i / d = a_ j / d$ when using integer division in C++. Note that the numbers in the list are not necessarily distinct (i.e. it is possible that a_ i = a_ j for some indices i != j).",
+  "ProblemDescriptionHtml": "<p>In <tt class=\"ttfamily\">C++</tt> division with positiveintegers always rounds down. Because of this, sometimes whentwo integers are divided by the same divisor they become equaleven though they were originally not equal. For example in<tt class=\"ttfamily\">C++</tt>, <span class=\"tex2jax_process\">$\\verb|5/4|$</span> and <span class=\"tex2jax_process\">$\\verb|7/4|$</span> are both equal to<tt>1</tt>, but <span class=\"tex2jax_process\">$5 \\neq7$</span>.</p><p>Given a list of nonnegative integers and a divisor, how manypairs of distinct entries in the list are there that give thesame result when both are divided by the divisor in <tt class=\"ttfamily\">C++</tt>?</p><h2>Input</h2><p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 200\\, 000$</span>), the number of elements in thelist, and <span class=\"tex2jax_process\">$d$</span>(<span class=\"tex2jax_process\">$1 \\leq d \\leq 10^9$</span>),the divisor.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$a_ i$</span> is the <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> element of thelist.</p><h2>Output</h2><p>Display a single integer indicating the number of distinctpairs of indices <span class=\"tex2jax_process\">$(i,j)$</span>with <span class=\"tex2jax_process\">$1 \\leq i &lt; j \\leqn$</span> such that <span class=\"tex2jax_process\">$a_ i / d =a_ j / d$</span> when using integer division in <tt class=\"ttfamily\">C++</tt>. Note that the numbers in the list are notnecessarily distinct (i.e. it is possible that <span class=\"tex2jax_process\">$a_ i = a_ j$</span> for some indices<span class=\"tex2jax_process\">$i \\neq j$</span>).</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two integers <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1\\leq n \\leq 200\\, 000$</span>), the number of elements in thelist, and <span class=\"tex2jax_process\">$d$</span>(<span class=\"tex2jax_process\">$1 \\leq d \\leq 10^9$</span>),the divisor.</p><p>The second line of input contains <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_ n$</span> (<span class=\"tex2jax_process\">$0 \\leq a_ i \\leq 10^9$</span>), where<span class=\"tex2jax_process\">$a_ i$</span> is the <span class=\"tex2jax_process\">$i^\\textrm {th}$</span> element of thelist.</p>",
+    "text": "The first line of input contains two integers n ($1 <= n <= 200\\, 000$), the number of elements in the list, and d (1 <= d <= 10^9), the divisor. The second line of input contains n integers a_1, \\ldots , a_ n (0 <= a_ i <= 10^9), where a_ i is the i^\\textrm {th} element of the list."
+  },
+  "OutputSection": {
+    "html": "<p>Display a single integer indicating the number of distinctpairs of indices <span class=\"tex2jax_process\">$(i,j)$</span>with <span class=\"tex2jax_process\">$1 \\leq i &lt; j \\leqn$</span> such that <span class=\"tex2jax_process\">$a_ i / d =a_ j / d$</span> when using integer division in <tt class=\"ttfamily\">C++</tt>. Note that the numbers in the list are notnecessarily distinct (i.e. it is possible that <span class=\"tex2jax_process\">$a_ i = a_ j$</span> for some indices<span class=\"tex2jax_process\">$i \\neq j$</span>).</p>",
+    "text": "Display a single integer indicating the number of distinct pairs of indices (i,j) with $1 <= i < j <= n such that a_ i / d = a_ j / d$ when using integer division in C++. Note that the numbers in the list are not necessarily distinct (i.e. it is possible that a_ i = a_ j for some indices i != j)."
+  },
+  "SampleIO": [
+    {
+      "input": "5 4\n4 5 6 7 8",
+      "output": "6"
+    },
+    {
+      "input": "5 1\n4 5 6 7 8",
+      "output": "0"
+    },
+    {
+      "input": "6 1\n1 2 1 2 1 2",
+      "output": "6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Brandon Fuller"
+    ],
+    "source": "Rocky Mountain Regional Programming Contest 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.01",
+    "shortest": "63",
+    "fullSolves": "1252",
+    "ratio": "85%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

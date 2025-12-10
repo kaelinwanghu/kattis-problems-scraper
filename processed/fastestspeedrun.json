@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/fastestspeedrun",
+  "ProblemTitle": "Fastest Speedrun",
+  "ProblemSlug": "fastestspeedrun",
+  "ProblemDescription": "The classic video game “Prince of Python” comprises n levels, numbered from 1 to n. You are going to speedrun this game by finishing all of the levels as fast as possible, and you can beat them in any order that you want. You enter each level equipped with one of n+1 magical items. In the beginning you only have item 0 in your inventory. Once you beat a level, you get to keep the item numbered the same as that level. For example, on finishing level 5, you obtain a mighty Gauntlet of 5 Fingers you may equip thereafter instead of the less-acclaimed Sword of 0 Damage you always start out with. Beating a level can take different amounts of time depending on which item you take into the level with you. Higher-numbered items are more powerful, so if playing by the rules it is always at least as fast to finish the level with a higher-numbered item as with a lower-numbered item. However, each level also has a shortcut left in by the developers. The shortcut for a level can be accessed by applying a specific item in an unconventional way. By doing so you can finish the level as fast as, or even faster than, if you had used any of the other items. How long will it take you to beat all of the levels of the game? Input The input consists of: One line containing an integer n (1 \\le n \\le 2\\, 500), the number of levels. n lines, describing the levels. The ith such line starts with two integers $x_ i and s_ i$ (0 \\le x_ i \\le n, $1 \\le s_ i \\le 10^9), the shortcut item for level i$ and the completion time for level i when using the shortcut. The remainder of the line has n+1 integers a_{i,0}, \\ldots , a_{i,n} ($10^9 \\ge a_{i,0} \\ge a_{i,1} \\ge \\ldots \\ge a_{i,n} \\ge s_ i$), where a_{i,j} is the completion time for level i when playing by the rules using item j. Output Output the minimum time it takes to beat, in any order, all of the levels in the game.",
+  "ProblemDescriptionHtml": "<p>The classic video game “Prince of Python” comprises<span class=\"tex2jax_process\">$n$</span> levels, numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>. You are going to speedrun thisgame by finishing all of the levels as fast as possible, andyou can beat them in any order that you want.</p><p>You enter each level equipped with one of <span class=\"tex2jax_process\">$n+1$</span> magical items. In the beginningyou only have item <span class=\"tex2jax_process\">$0$</span> inyour inventory. Once you beat a level, you get to keep the itemnumbered the same as that level. For example, on finishinglevel <span class=\"tex2jax_process\">$5$</span>, you obtain amighty <em>Gauntlet of 5 Fingers</em> you may equip thereafterinstead of the less-acclaimed <em>Sword of 0 Damage</em> youalways start out with.</p><p>Beating a level can take different amounts of time dependingon which item you take into the level with you. Higher-numbereditems are more powerful, so if playing by the rules it isalways at least as fast to finish the level with ahigher-numbered item as with a lower-numbered item.</p><p>However, each level also has a shortcut left in by thedevelopers. The shortcut for a level can be accessed byapplying a specific item in an unconventional way. By doing soyou can finish the level as fast as, or even faster than, ifyou had used any of the other items.</p><p>How long will it take you to beat all of the levels of thegame?</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 2\\, 500$</span>), the numberof levels.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines,describing the levels.</p><p>The <span class=\"tex2jax_process\">$i$</span>th such linestarts with two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$s_ i$</span>(<span class=\"tex2jax_process\">$0 \\le x_ i \\le n$</span>,<span class=\"tex2jax_process\">$1 \\le s_ i \\le10^9$</span>), the shortcut item for level <span class=\"tex2jax_process\">$i$</span> and the completion time forlevel <span class=\"tex2jax_process\">$i$</span> when usingthe shortcut.</p><p>The remainder of the line has <span class=\"tex2jax_process\">$n+1$</span> integers <span class=\"tex2jax_process\">$a_{i,0}, \\ldots , a_{i,n}$</span>(<span class=\"tex2jax_process\">$10^9 \\ge a_{i,0} \\gea_{i,1} \\ge \\ldots \\ge a_{i,n} \\ge s_ i$</span>), where<span class=\"tex2jax_process\">$a_{i,j}$</span> is thecompletion time for level <span class=\"tex2jax_process\">$i$</span> when playing by the rulesusing item <span class=\"tex2jax_process\">$j$</span>.</p></li></ul><h2>Output</h2><p>Output the minimum time it takes to beat, in any order, allof the levels in the game.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 2\\, 500$</span>), the numberof levels.</p></li><li><p><span class=\"tex2jax_process\">$n$</span> lines,describing the levels.</p><p>The <span class=\"tex2jax_process\">$i$</span>th such linestarts with two integers <span class=\"tex2jax_process\">$x_i$</span> and <span class=\"tex2jax_process\">$s_ i$</span>(<span class=\"tex2jax_process\">$0 \\le x_ i \\le n$</span>,<span class=\"tex2jax_process\">$1 \\le s_ i \\le10^9$</span>), the shortcut item for level <span class=\"tex2jax_process\">$i$</span> and the completion time forlevel <span class=\"tex2jax_process\">$i$</span> when usingthe shortcut.</p><p>The remainder of the line has <span class=\"tex2jax_process\">$n+1$</span> integers <span class=\"tex2jax_process\">$a_{i,0}, \\ldots , a_{i,n}$</span>(<span class=\"tex2jax_process\">$10^9 \\ge a_{i,0} \\gea_{i,1} \\ge \\ldots \\ge a_{i,n} \\ge s_ i$</span>), where<span class=\"tex2jax_process\">$a_{i,j}$</span> is thecompletion time for level <span class=\"tex2jax_process\">$i$</span> when playing by the rulesusing item <span class=\"tex2jax_process\">$j$</span>.</p></li></ul>",
+    "text": "The input consists of: One line containing an integer n (1 \\le n \\le 2\\, 500), the number of levels. n lines, describing the levels. The ith such line starts with two integers $x_ i and s_ i$ (0 \\le x_ i \\le n, $1 \\le s_ i \\le 10^9), the shortcut item for level i$ and the completion time for level i when using the shortcut. The remainder of the line has n+1 integers a_{i,0}, \\ldots , a_{i,n} ($10^9 \\ge a_{i,0} \\ge a_{i,1} \\ge \\ldots \\ge a_{i,n} \\ge s_ i$), where a_{i,j} is the completion time for level i when playing by the rules using item j."
+  },
+  "OutputSection": {
+    "html": "<p>Output the minimum time it takes to beat, in any order, allof the levels in the game.</p>",
+    "text": "Output the minimum time it takes to beat, in any order, all of the levels in the game."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 1 40 30 20 10\n3 1 95 95 95 10\n2 1 95 50 30 20",
+      "output": "91"
+    },
+    {
+      "input": "4\n4 4 5 5 5 5 5\n4 4 5 5 5 5 5\n4 4 5 5 5 5 5\n4 4 5 5 5 5 5",
+      "output": "17"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.3",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Simon Lindholm"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2018",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.24",
+    "shortest": "1018",
+    "fullSolves": "71",
+    "ratio": "75%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

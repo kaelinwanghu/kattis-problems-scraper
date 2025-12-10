@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/flowfinder",
+  "ProblemTitle": "Flow Finder",
+  "ProblemSlug": "flowfinder",
+  "ProblemDescription": "Last summer, Carla the Cartographer went on an expedition on behalf of the National Center for Positioning and Charting (the NCPC). The goal was to measure water flows of a river system far away in the north. However, the area is quite remote and Carla is not the adventurous type, so she was only able to measure the water flows in some of the locations. Carla is now worried that the NCPC will send her back to this wilderness next summer, so she consulted some algorithm experts (you) to see if it is possible to reconstruct the missing data. The river system is represented by a rooted tree with n vertices numbered from 1 to n. The leaves of this tree are the sources, and the other vertices correspond to confluences (places where multiple rivers join together). Water flows from higher-numbered vertices to lower-numbered vertices. Vertex 1, the root of the tree, is the mouth of the river system, where it flows into the ocean. The water flow of a source can be any positive integer, while the water flow of a confluence is the sum of the water flows of its children. You will be given this tree along with the water flows at some of its vertices, and your task is to find the water flows at all the vertices or determine that this is impossible. Figure 1: Illustration of Sample Input 1 and its solution. Water flows from left to right. The flows shown in red, from vertices 1, 5, 7 and 9, are not given but can be deduced to be 9, 2, 3 and 1 respectively. Input The first line of input contains an integer n ($2 <= n <= 3 * 10^5$), the number of vertices in the tree. Then follows a line containing n-1 integers p_2, \\ldots , p_{n} (1 \\le p_ i < i), where p_ i is the number of the parent of vertex i. Finally there is a line containing n integers a_1, \\ldots , a_ n (0 \\le a_ i \\le 10^9), where a_ i represents the water flow at vertex i. If a_ i is equal to 0, then the water flow at that vertex is unknown. Otherwise, a_ i is equal to the water flow at vertex i. Note that the upper bound 10^9 on a_ i does not apply to the unknown values, they can be any positive integer. Output If all the n water flows can be reconstructed uniquely, then output them in increasing order of vertex number. Otherwise, output “impossible”. Note that it is possible that there is no way of reconstructing the water flows (if the data provided by Carla is inconsistent somehow). In that case you should also output “impossible”.",
+  "ProblemDescriptionHtml": "<p>Last summer, Carla the Cartographer went on an expedition onbehalf of the National Center for Positioning and Charting (theNCPC). The goal was to measure water flows of a river systemfar away in the north. However, the area is quite remote andCarla is not the adventurous type, so she was only able tomeasure the water flows in some of the locations. Carla is nowworried that the NCPC will send her back to this wildernessnext summer, so she consulted some algorithm experts (you) tosee if it is possible to reconstruct the missing data.</p><p>The river system is represented by a rooted tree with<span class=\"tex2jax_process\">$n$</span> vertices numbered from<span class=\"tex2jax_process\">$1$</span> to <span class=\"tex2jax_process\">$n$</span>. The leaves of this tree are thesources, and the other vertices correspond to confluences(places where multiple rivers join together). Water flows fromhigher-numbered vertices to lower-numbered vertices. Vertex<span class=\"tex2jax_process\">$1$</span>, the root of the tree,is the mouth of the river system, where it flows into theocean. The water flow of a source can be any positive integer,while the water flow of a confluence is the sum of the waterflows of its children. You will be given this tree along withthe water flows at some of its vertices, and your task is tofind the water flows at all the vertices or determine that thisis impossible.</p><div id=\"a0000000004\" class=\"figure\"><center><img src=\"/problems/flowfinder/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.43\\textwidth ]{sample1}\" style=\"width:43.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1 and itssolution. Water flows from left to right. The flows shownin red, from vertices <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$5$</span>, <span class=\"tex2jax_process\">$7$</span> and <span class=\"tex2jax_process\">$9$</span>, are not given but can bededuced to be <span class=\"tex2jax_process\">$9$</span>,<span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span> and <span class=\"tex2jax_process\">$1$</span> respectively.</div></center></div><h2>Input</h2><p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 3 \\cdot 10^5$</span>), the number of vertices inthe tree. Then follows a line containing <span class=\"tex2jax_process\">$n-1$</span> integers <span class=\"tex2jax_process\">$p_2, \\ldots , p_{n}$</span> (<span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>), where<span class=\"tex2jax_process\">$p_ i$</span> is the number ofthe parent of vertex <span class=\"tex2jax_process\">$i$</span>.</p><p>Finally there is a line containing <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_ n$</span> (<span class=\"tex2jax_process\">$0 \\le a_ i \\le 10^9$</span>), where<span class=\"tex2jax_process\">$a_ i$</span> represents thewater flow at vertex <span class=\"tex2jax_process\">$i$</span>.If <span class=\"tex2jax_process\">$a_ i$</span> is equal to<span class=\"tex2jax_process\">$0$</span>, then the water flowat that vertex is unknown. Otherwise, <span class=\"tex2jax_process\">$a_ i$</span> is equal to the water flow atvertex <span class=\"tex2jax_process\">$i$</span>. Note that theupper bound <span class=\"tex2jax_process\">$10^9$</span> on<span class=\"tex2jax_process\">$a_ i$</span> does not apply tothe unknown values, they can be any positive integer.</p><h2>Output</h2><p>If all the <span class=\"tex2jax_process\">$n$</span> waterflows can be reconstructed uniquely, then output them inincreasing order of vertex number. Otherwise, output“<tt class=\"ttfamily\">impossible</tt>”. Note that it ispossible that there is no way of reconstructing the water flows(if the data provided by Carla is inconsistent somehow). Inthat case you should also output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$2\\leq n \\leq 3 \\cdot 10^5$</span>), the number of vertices inthe tree. Then follows a line containing <span class=\"tex2jax_process\">$n-1$</span> integers <span class=\"tex2jax_process\">$p_2, \\ldots , p_{n}$</span> (<span class=\"tex2jax_process\">$1 \\le p_ i &lt; i$</span>), where<span class=\"tex2jax_process\">$p_ i$</span> is the number ofthe parent of vertex <span class=\"tex2jax_process\">$i$</span>.</p><p>Finally there is a line containing <span class=\"tex2jax_process\">$n$</span> integers <span class=\"tex2jax_process\">$a_1, \\ldots , a_ n$</span> (<span class=\"tex2jax_process\">$0 \\le a_ i \\le 10^9$</span>), where<span class=\"tex2jax_process\">$a_ i$</span> represents thewater flow at vertex <span class=\"tex2jax_process\">$i$</span>.If <span class=\"tex2jax_process\">$a_ i$</span> is equal to<span class=\"tex2jax_process\">$0$</span>, then the water flowat that vertex is unknown. Otherwise, <span class=\"tex2jax_process\">$a_ i$</span> is equal to the water flow atvertex <span class=\"tex2jax_process\">$i$</span>. Note that theupper bound <span class=\"tex2jax_process\">$10^9$</span> on<span class=\"tex2jax_process\">$a_ i$</span> does not apply tothe unknown values, they can be any positive integer.</p>",
+    "text": "The first line of input contains an integer n ($2 <= n <= 3 * 10^5$), the number of vertices in the tree. Then follows a line containing n-1 integers p_2, \\ldots , p_{n} (1 \\le p_ i < i), where p_ i is the number of the parent of vertex i. Finally there is a line containing n integers a_1, \\ldots , a_ n (0 \\le a_ i \\le 10^9), where a_ i represents the water flow at vertex i. If a_ i is equal to 0, then the water flow at that vertex is unknown. Otherwise, a_ i is equal to the water flow at vertex i. Note that the upper bound 10^9 on a_ i does not apply to the unknown values, they can be any positive integer."
+  },
+  "OutputSection": {
+    "html": "<p>If all the <span class=\"tex2jax_process\">$n$</span> waterflows can be reconstructed uniquely, then output them inincreasing order of vertex number. Otherwise, output“<tt class=\"ttfamily\">impossible</tt>”. Note that it ispossible that there is no way of reconstructing the water flows(if the data provided by Carla is inconsistent somehow). Inthat case you should also output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "If all the n water flows can be reconstructed uniquely, then output them in increasing order of vertex number. Otherwise, output “impossible”. Note that it is possible that there is no way of reconstructing the water flows (if the data provided by Carla is inconsistent somehow). In that case you should also output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "10\n1 2 3 2 1 6 7 7 6\n0 4 2 2 0 5 0 2 0 2",
+      "output": "9\n4\n2\n2\n2\n5\n3\n2\n1\n2"
+    },
+    {
+      "input": "5\n1 2 2 1\n4 0 0 0 1",
+      "output": "impossible"
+    },
+    {
+      "input": "4\n1 1 1\n3 2 1 0",
+      "output": "impossible"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Markus Dregi",
+      "Nils Gustafsson"
+    ],
+    "source": "Nordic Collegiate Programming Contest (NCPC) 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.09",
+    "shortest": "848",
+    "fullSolves": "189",
+    "ratio": "65%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

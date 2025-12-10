@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/ghostleg",
+  "ProblemTitle": "Ghost Leg",
+  "ProblemSlug": "ghostleg",
+  "ProblemDescription": "A Ghost Leg is a method for representing permutations. A Ghost Leg can be represented as a set of vertical lines, each line corresponding to one element of the set being permuted. Horizontal lines (like the rungs of a ladder) connect adjacent vertical lines in such a way that no two rungs share an endpoint. An example is shown in the illustration to the right. To determine the resulting position of any element under a Ghost Leg permutation, begin at the top of the vertical line corresponding to that element. Trace a path down the line until encountering the first rung touching that line. Follow that rung to the adjacent vertical line. It does not matter whether the rung goes to the left or to the right, just follow it. Continue downward, following rungs, until reaching the bottom. This gives the final position of that element under the permutation. In the example, element 2 ends up third in the permutation. The path is shown with red dotted lines. Likewise, element 1 ends up fourth, element 3 ends up first, and element 4 ends up second. Given a description of a Ghost Leg, determine the result of the permutation. In other words, apply the specified permutation, and output the elements in their permuted order. Input The first line of input contains two positive integers n (1 \\le n \\le 100) and m ($0 \\le m \\le 1{,}000), where n$ is the number of elements being permuted, and m is the number of rungs. The vertical lines (elements) are identified from left to right by the integers 1 through n. Each of the next m lines contains a single integer a ($1 \\le a < n$), which indicates that there is a rung between vertical lines a and a+1. The rungs are listed in order from top to bottom of the Ghost Leg. Clearly, no two rungs can be at the same height. Output Output n lines, where each line contains a single integer. This is the resulting permutation. The first line is the element that ends up first in the permutation, the second is the element that ends up second, and so on.",
+  "ProblemDescriptionHtml": "<div style=\"width:20.00%\" class=\"illustration\"><img src=\"/problems/ghostleg/file/statement/en/img-0001.png\" alt=\"/problems/ghostleg/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>A <em>Ghost Leg</em> is a method for representingpermutations.</p><p>A Ghost Leg can be represented as a set of vertical lines,each line corresponding to one element of the set beingpermuted. Horizontal lines (like the rungs of a ladder) connectadjacent vertical lines in such a way that no two rungs sharean endpoint. An example is shown in the illustration to theright.</p><p>To determine the resulting position of any element under aGhost Leg permutation, begin at the top of the vertical linecorresponding to that element. Trace a path down the line untilencountering the first rung touching that line. Follow thatrung to the adjacent vertical line. It does not matter whetherthe rung goes to the left or to the right, just follow it.Continue downward, following rungs, until reaching the bottom.This gives the final position of that element under thepermutation.</p><p>In the example, element <span class=\"tex2jax_process\">$2$</span> ends up third in the permutation.The path is shown with red dotted lines. Likewise, element<span class=\"tex2jax_process\">$1$</span> ends up fourth,element <span class=\"tex2jax_process\">$3$</span> ends up first,and element <span class=\"tex2jax_process\">$4$</span> ends upsecond.</p><p>Given a description of a Ghost Leg, determine the result ofthe permutation. In other words, apply the specifiedpermutation, and output the elements in their permutedorder.</p><h2>Input</h2><p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\le m \\le 1{,}000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of elements beingpermuted, and <span class=\"tex2jax_process\">$m$</span> is thenumber of rungs. The vertical lines (elements) are identifiedfrom left to right by the integers <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; n$</span>), which indicates that there is a rungbetween vertical lines <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$a+1$</span>. The rungs arelisted in order from top to bottom of the Ghost Leg. Clearly,no two rungs can be at the same height.</p><h2>Output</h2><p>Output <span class=\"tex2jax_process\">$n$</span> lines, whereeach line contains a single integer. This is the resultingpermutation. The first line is the element that ends up firstin the permutation, the second is the element that ends upsecond, and so on.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains two positive integers<span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$1 \\le n \\le 100$</span>) and <span class=\"tex2jax_process\">$m$</span> (<span class=\"tex2jax_process\">$0\\le m \\le 1{,}000$</span>), where <span class=\"tex2jax_process\">$n$</span> is the number of elements beingpermuted, and <span class=\"tex2jax_process\">$m$</span> is thenumber of rungs. The vertical lines (elements) are identifiedfrom left to right by the integers <span class=\"tex2jax_process\">$1$</span> through <span class=\"tex2jax_process\">$n$</span>.</p><p>Each of the next <span class=\"tex2jax_process\">$m$</span>lines contains a single integer <span class=\"tex2jax_process\">$a$</span> (<span class=\"tex2jax_process\">$1\\le a &lt; n$</span>), which indicates that there is a rungbetween vertical lines <span class=\"tex2jax_process\">$a$</span>and <span class=\"tex2jax_process\">$a+1$</span>. The rungs arelisted in order from top to bottom of the Ghost Leg. Clearly,no two rungs can be at the same height.</p>",
+    "text": "The first line of input contains two positive integers n (1 \\le n \\le 100) and m ($0 \\le m \\le 1{,}000), where n$ is the number of elements being permuted, and m is the number of rungs. The vertical lines (elements) are identified from left to right by the integers 1 through n. Each of the next m lines contains a single integer a ($1 \\le a < n$), which indicates that there is a rung between vertical lines a and a+1. The rungs are listed in order from top to bottom of the Ghost Leg. Clearly, no two rungs can be at the same height."
+  },
+  "OutputSection": {
+    "html": "<p>Output <span class=\"tex2jax_process\">$n$</span> lines, whereeach line contains a single integer. This is the resultingpermutation. The first line is the element that ends up firstin the permutation, the second is the element that ends upsecond, and so on.</p>",
+    "text": "Output n lines, where each line contains a single integer. This is the resulting permutation. The first line is the element that ends up first in the permutation, the second is the element that ends up second, and so on."
+  },
+  "SampleIO": [
+    {
+      "input": "4 5\n1\n2\n1\n3\n2",
+      "output": "3\n4\n2\n1"
+    },
+    {
+      "input": "7 6\n6\n4\n2\n1\n3\n5",
+      "output": "3\n1\n5\n2\n7\n4\n6"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "2048 MB",
+    "difficultyValue": "1.5",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Bob Roos"
+    ],
+    "source": "2022 ICPC North America Qualifier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "47",
+    "fullSolves": "1704",
+    "ratio": "96%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

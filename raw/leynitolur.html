@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <!-- Load sentry as early as possible -->
+            <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "4c4367669e569ccd04fe3a2fa8ae38ab04075e4e",
+                environment: "production",
+                whitelistUrls: [
+                    /https?:\/\/open\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded',                    'Can\'t find variable: zaloJSV2'                ],
+                denyUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/open\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("problems_view"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leynitölur &ndash; Kattis, Kattis</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery/dist/jquery.min.js"></script>
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, Kattis">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/daaf8d08f7e6fc87777e52bc02e73790/style.css">
+    <style type="text/css">           .logo {
+         background-color: ;
+     }
+          :root {
+                      --branding-border: linear-gradient(rgb(240,176,52), rgb(240,176,52));
+              }
+
+          div.page-content.clearfix.above-everything.alert.alert-danger { color: #31708f; background: #d9edf7; border-color: #bce8f1; }
+div.page-content.clearfix.above-everything.alert.alert-danger div.main-content { padding-bottom: 0; }
+
+         </style>
+
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+    <meta name="robots" content="noindex">
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/js/4b74d06a062e23d30aaff9923efb3934/non-es6/mathjax_conf.js" defer></script>
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/mathjax/es5/tex-mml-chtml.js" defer id="MathJax-script"></script>
+    <script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+
+</head>
+
+<body class=" l-body_grid"  >
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="Kattis">
+                <img class="logo" src="/images/site-logo?v=0a3f6018aacf449381741e45cf0ff6ba" alt="Kattis logo" />
+            </a>
+            <h4 class="logo-container-text">Kattis</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/problems" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Problems">
+                                                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Problems</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  " title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/challenge" class="main_menu-item main_menu-item_link  " title="Challenge">
+                                                                    <i class="fas fa-star main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name beta_label">Challenge</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/ranklist" class="main_menu-item main_menu-item_link  " title="Ranklists">
+                                                                    <i class="fas fa-trophy main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Ranklists</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/jobs" class="main_menu-item main_menu-item_link  " title="Jobs">
+                                                                    <i class="fas fa-suitcase main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Jobs</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/languages" class="main_menu-item main_menu-item_link  " title="Languages">
+                                                                    <i class="fas fa-code main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Languages</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+                            <div class="header_item_margin search-lower">
+                    <label for="search_input" class="search-label search-label-right">Search</label>
+                    <form id="search_form" method="GET" action="/search" class="search">
+                                                    <img src="/images/site/header/logo-empty.png?0bb770=" alt="Kattis Cat" class="search-mascot" />
+                                                <input id="search_input" type="search" name="q" class="search-input" placeholder="Search Kattis" />
+                        <i id="search_submit" class="fas fa-search search-icon"></i>
+                    </form>
+                </div>
+                    </div>
+    </div>
+</header>
+
+<div class="l-main_area">
+    
+
+    
+    <main class="flex flex-col grow content_padding">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top_bar ">
+    <script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/problems" class="breadcrumb-link">Problems</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Leynitölur
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+                
+                
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+
+    </div>
+
+        
+
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" defer src="/assets/781f6b13f8110305b9759e61c0cf0de1/ace-builds/src-min-noconflict/ace.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/highlight.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/mobile_tabs.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/modules/load_select.js"></script>
+<script nonce="512c78c08fab4e95bac9d808091d9d168b352df885b4a576f64786eb38a38f46" type="module" src="/js/4b74d06a062e23d30aaff9923efb3934/pages/problems/view.js"></script>
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" type="application/json" id="javascript-translations">
+    { "copy_msg": "Copied to clipboard!" }
+</script>
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Leynitölur</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <div id="instructions-close" class="book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</div>
+                                        <h1 class="book-page-heading">Leynitölur</h1>
+                                                                <span class="info_label">Languages</span>
+                        <span class="flex gap-3">
+                            <span class="bubble-container">
+                                                                    <a class="bubble" href="/problems/leynitolur/en" title="English">en</a>
+                                                                    <a class="bubble" href="/problems/leynitolur/is" title="Íslenska">is</a>
+                                                            </span>
+                        </span>
+                                                                
+  <div class="problembody">
+    <p>Jón has a list of his 100 favourite numbers, all integers in
+    the interval from <span class="tex2jax_process">$0$</span> to
+    <span class="tex2jax_process">$10^{18}$</span>. He cares deeply
+    about these numbers and doesn’t want anyone finding out about
+    them. He has decided to encrypt the numbers, doing it in the
+    following way:</p>
+    <ol class="enumerate">
+      <li>
+        <p>He takes a value <span class=
+        "tex2jax_process">$x$</span> from his list.</p>
+      </li>
+      <li>
+        <p>He multiplies <span class="tex2jax_process">$x$</span>
+        with the numbers <span class="tex2jax_process">$230\, 309\,
+        227$</span> and then adds the result to <span class=
+        "tex2jax_process">$68\, 431\, 307$</span>. He then divides
+        the result by <span class="tex2jax_process">$2^{64}$</span>
+        and calls the remainder of the division <span class=
+        "tex2jax_process">$y$</span>.</p>
+      </li>
+      <li>
+        <p>He now forgets the number <span class=
+        "tex2jax_process">$x$</span> and instead stores
+        <span class="tex2jax_process">$y$</span> which is the
+        encrypted value.</p>
+      </li>
+    </ol>
+    <p>He did this to all his numbers in the list and now has 100
+    encrypted numbres. But he forgot the most important part: he
+    has no idea how he can decrypt his numbers. Can you help
+    him?</p>
+    <h2>Input</h2>
+    <p>The input contains a hundred integers, each an encrypted
+    number, one on each line.</p>
+    <h2>Output</h2>
+    <p>Print one line for each encrypted number in the input. This
+    line should contain the decrypted number, which is an integer
+    between <span class="tex2jax_process">$0$</span> and
+    <span class="tex2jax_process">$10^{18}$</span>, or <span class=
+    "tex2jax_process">$0$</span> if you do now know what the
+    decrypted number is. You can assume that there is exactly one
+    number between <span class="tex2jax_process">$0$</span> and
+    <span class="tex2jax_process">$10^{18}$</span> which is the
+    decrypted version of the corresponding number in the input.
+    I.e. if it is encrypted again, it becomes the value in the
+    input.</p>
+    <h2>Scoring</h2>
+    <p>The solution will be run on a list of 100 encrypted numbers.
+    The list is always the same and it will be shown here below.
+    The solution gets 1 point for each value it decrypts.</p>
+    <p>Jón also gave the following information about the original
+    list of numbers:</p>
+    <ul class="itemize">
+      <li>
+        <p>10 numbers are very small (<span class=
+        "tex2jax_process">$&lt; 10$</span>)</p>
+      </li>
+      <li>
+        <p>10 numbers are rather small (<span class=
+        "tex2jax_process">$&lt; 1000$</span>)</p>
+      </li>
+      <li>
+        <p>7 numbers are “Perfect numbers”</p>
+      </li>
+      <li>
+        <p>10 numbers are “Factorial values”</p>
+      </li>
+      <li>
+        <p>10 numbers are of the form <span class=
+        "tex2jax_process">$2^n$</span></p>
+      </li>
+      <li>
+        <p>10 numbers are “Fibonacci numbers”</p>
+      </li>
+      <li>
+        <p>10 numbers are “Catalan numbers”</p>
+      </li>
+      <li>
+        <p>10 numbers are “Motzkin numbers”</p>
+      </li>
+      <li>
+        <p>10 numbers are “Triangular numbers”</p>
+      </li>
+      <li>
+        <p>13 numbers are very big (<span class=
+        "tex2jax_process">$&lt; 10^{18}$</span>)</p>
+      </li>
+    </ul>
+    <h2>Explanation of Sample Input</h2>
+    <p>In the sample input a list of 100 encrypted numbers is
+    given, the one your solution will be tested on. The output in
+    the sample gives an example of what your solution could print
+    out. All values there, except three, are <span class=
+    "tex2jax_process">$0$</span>.</p>
+    <p>On line 5 the output returned the number <span class=
+    "tex2jax_process">$6$</span>. Let us try encrypting this
+    number:</p>
+    <ol class="enumerate">
+      <li>
+        <p>Multiply <span class="tex2jax_process">$6$</span> by
+        <span class="tex2jax_process">$230\, 309\, 227$</span> to
+        get <span class="tex2jax_process">$1\, 381\, 855\,
+        362$</span>.</p>
+      </li>
+      <li>
+        <p>We then add <span class="tex2jax_process">$68\, 431\,
+        307$</span> to the result and get <span class=
+        "tex2jax_process">$1\, 450\, 286\, 669$</span>.</p>
+      </li>
+      <li>
+        <p>Then we perform the division <span class=
+        "tex2jax_process">$1\, 450\, 286\, 669 / 2^{64}$</span> and
+        get <span class="tex2jax_process">$0$</span> with the
+        remainder <span class="tex2jax_process">$1\, 450\, 286\,
+        669$</span>.</p>
+      </li>
+      <li>
+        <p>The remainder <span class="tex2jax_process">$1\, 450\,
+        286\, 669$</span> is thus the encrypted version of the
+        number <span class="tex2jax_process">$6$</span>.</p>
+      </li>
+    </ol>
+    <p>If we look at line 5 in the input, then we find exactly the
+    number <span class="tex2jax_process">$1\, 450\, 286\,
+    669$</span> which was the encrypted value Jói wanted to
+    decrypt. The answer <span class="tex2jax_process">$6$</span> is
+    thus correct and the solution gets one point for this value. It
+    just so happens that the number <span class=
+    "tex2jax_process">$6$</span> is also both a “Perect number” and
+    a very small number (<span class="tex2jax_process">$&lt;
+    10$</span>).</p>
+    <p>On line 38 of the input the solution returned the number
+    <span class="tex2jax_process">$42$</span>. Let us try
+    encrypting this number:</p>
+    <ol class="enumerate">
+      <li>
+        <p>Multiply <span class="tex2jax_process">$42$</span> by
+        <span class="tex2jax_process">$230\, 309\, 227$</span> to
+        get <span class="tex2jax_process">$9\, 672\, 987\,
+        534$</span>.</p>
+      </li>
+      <li>
+        <p>We then add <span class="tex2jax_process">$68\, 431\,
+        307$</span> to the result and get <span class=
+        "tex2jax_process">$9\, 741\, 418\, 841$</span>.</p>
+      </li>
+      <li>
+        <p>We then perform the division <span class=
+        "tex2jax_process">$9\, 741\, 418\, 841 / 2^{64}$</span> and
+        get <span class="tex2jax_process">$0$</span> with the
+        remainder <span class="tex2jax_process">$9\, 741\, 418\,
+        841$</span>.</p>
+      </li>
+      <li>
+        <p>The remainder <span class="tex2jax_process">$9\, 741\,
+        418\, 841$</span> is thus the encrypted version of the
+        number <span class="tex2jax_process">$42$</span>.</p>
+      </li>
+    </ol>
+    <p>If we look at line 38 of the input, it was the number
+    <span class="tex2jax_process">$68\, 431\, 307$</span> that Jói
+    wanted to decrypt. The answer <span class=
+    "tex2jax_process">$42$</span> is thus <b class=
+    "bfseries">not</b> correct, so the solution gets no points for
+    this number.</p>
+    <p>On line 40 of the output the solution output the number
+    <span class="tex2jax_process">$806\, 515\, 533\, 049\,
+    393$</span>. Let us try to encrypt this number:</p>
+    <ol class="enumerate">
+      <li>
+        <p>Multiply <span class="tex2jax_process">$806\, 515\,
+        533\, 049\, 393$</span> by <span class=
+        "tex2jax_process">$230\, 309\, 227$</span> to get
+        <span class="tex2jax_process">$185\, 747\, 968\, 980\,
+        098\, 654\, 649\, 211$</span>.</p>
+      </li>
+      <li>
+        <p>Then add <span class="tex2jax_process">$68\, 431\,
+        307$</span> to the result to get <span class=
+        "tex2jax_process">$185\, 747\, 968\, 980\, 098\, 723\,
+        080\, 518$</span>.</p>
+      </li>
+      <li>
+        <p>Then perform the division <span class=
+        "tex2jax_process">$185\, 747\, 968\, 980\, 098\, 723\,
+        080\, 518 / 2^{64}$</span> to get <span class=
+        "tex2jax_process">$10\, 069$</span> with the remainder
+        <span class="tex2jax_process">$7\, 702\, 901\, 917\, 247\,
+        859\, 014$</span>.</p>
+      </li>
+      <li>
+        <p>The remainder <span class="tex2jax_process">$7\, 702\,
+        901\, 917\, 247\, 859\, 014$</span> is thus the encrypted
+        version of <span class="tex2jax_process">$806\, 515\, 533\,
+        049\, 393$</span>.</p>
+      </li>
+    </ol>
+    <p>If we look at line 40 of the input, it was the number
+    <span class="tex2jax_process">$7\, 702\, 901\, 917\, 247\,
+    859\, 014$</span> that Jói wanted to decrypt. The answer
+    <span class="tex2jax_process">$806\, 515\, 533\, 049\,
+    393$</span> is thus correct and the solution gets one point for
+    this number. It just so happens that <span class=
+    "tex2jax_process">$806\, 515\, 533\, 049\, 393$</span> is a
+    “Fibonacci number”.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>18223710894738859083
+13206715060184165835
+10185240380512959299
+1931973892517323
+1450286669
+6021567682509141451
+138714585961
+422919574979260288
+9635054942852
+14552931137501048267
+835746191368907
+8770042884959775595
+6164323997686895178
+16905399806933083155
+1311420849701858561
+14908754392032399994
+12890726524107255501
+1180101699970319594
+15800253748647522238
+1680595896
+11695533784197154595
+88507174475
+57876047284
+3783748257302582136
+2545702210039907996
+83574680725067
+6341068275406089675
+3713883211570731520
+16300997420262959118
+214025703190
+3698343441921813963
+16814363719088675361
+12393906174592036299
+298740534
+6517089663
+14808221835
+2622534442265585971
+68431307
+3863947716603339
+7702901917247859014
+47742441296
+214256012417
+2809041190924859584
+615948277489187
+759358988
+5222818139880373393
+1910905123
+7910173006526044074
+1160826935387
+7726952018181579
+529049761
+218171269276
+47051513615
+92299468167589928
+17357274356146956201
+7414039778265390868
+989668215
+989170598000471499
+13206654686002163147
+14928293174154046923
+18303861531118430445
+17742860839300167228
+1872021828363
+11308186127620784250
+36457289173
+5883968300900284717
+15319152107597547134
+9473861667483854665
+3981937021227917058
+17960730271744214948
+9741418841
+1434140347029352907
+5718061173776289753
+9221431121542298880
+7710162562126720459
+12843829917114508059
+13700707387741159706
+71694600904
+12137560070380009487
+15469864720086085067
+2426027911978121844
+140557059777
+15930479467699770909
+16819631862868750397
+11399132061084986557
+4008544522317321026
+3457167503216882366
+29858391437908637
+114301807899
+9593390538144192759
+407017019262885437
+15420325124185009611
+1219977442
+1631220783811782091
+27705538547
+1450286669
+1978326102387011019
+1594237062672645103
+11887301847946087637
+2141214350
+</pre>
+        </td>
+        <td>
+          <pre>875611033061344128
+137438953472
+8944394323791464
+8388608
+6
+1307674368000
+602
+1836311903
+41835
+355687428096000
+3628800
+451909860726587616
+743301543085819453
+263747951750360
+679891637638612258
+724066394573497037
+55534064877048198
+14544636039226909
+192137918101841817
+7
+264118168634493448
+384
+251
+61305790721611591
+832721640469329331
+362880
+576460752303423488
+2750016719520991
+420196140727489673
+929
+6402373705728000
+73007772802
+288230376151711744
+1
+28
+64
+91482563640
+0
+16777216
+806515533049393
+207
+930
+885703806313795871
+2674440
+3
+343059613650
+8
+848821429864631901
+5040
+33550336
+2
+947
+204
+400763223
+108500229861914394
+65346306570478875
+4
+4294967296
+137438691328
+121645100408832000
+603441230355458022
+13933569346707
+8128
+738009091801197773
+158
+212336130412243110
+66368199913921497
+179224005103730170
+22944749046030949
+205043723361104587
+42
+6227020800
+822173150480239530
+11130037491592671
+72057594037927936
+160500643816367088
+139583862445
+311
+556704809728838604
+4503599627370496
+953467954114363
+610
+897145272235330422
+182829778442895830
+38756443662964566
+426548945951821605
+259695496911122585
+129644790
+496
+150145796978065540
+1767263190
+144115188075855872
+5
+87178291200
+120
+6
+8589869056
+498522796180270956
+541595904581297566
+9
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                                                        </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="leynitolur"
+                                                                                        data-submit-url="/problems/leynitolur/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                                                                                                                data-csrf-token="3939637902235617734413998796210599166468"
+                                                                                                                                                                                data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+                    <div class="strip-item-plain problem-view-tab-nav-container"><nav class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab"><a id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js active" title="Edit &amp; Submit" data-tab-id-to-open="edit-and-submit-tab">Edit &amp; Submit</a><a id="metadata-tab-link" class="tab-nav-item tab-nav-js " title="Metadata" data-tab-id-to-open="metadata-tab">Metadata</a><a id="submissions-tab-link" class="tab-nav-item tab-nav-js " title="My Submissions" data-tab-id-to-open="submissions-tab">My Submissions</a></nav><div class="tabs-close book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></div></div>
+                    <div id="edit-and-submit-tab" class="overflow-y-auto grow " data-tabs-container="#editor-container">
+                                                    <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                                                                    Please log in to submit a solution to this problem                                                                                            </p>
+                                                                                            <a href="/login" class="button button-primary button-medium editor-container-intro-button">Log in</a>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                                            </div>
+                    <div id="metadata-tab" class="is-hidden scrollable-container" data-tabs-container="#editor-container" data-bookmark-label="Metadata">
+                                                                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                <div class="card my-0 gap-3 metadata-cpu-card"><i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">CPU Time limit</span><span class="text-lg font-bold text-blue-200">1 second</span></div></div> <div class="card my-0 gap-3 metadata-memmory-card"><i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i><div class="flex flex-col gap-2 self-center"><span class="info_label">Memory limit</span><span class="text-lg font-bold text-blue-200">1024 MB</span></div></div> <div class="card my-0 gap-3 metadata-difficulty-card"><span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_medium">1.9 - 3.5</span><div class="flex flex-col gap-2 self-center"><span class="info_label">Difficulty</span><span class="text-lg font-bold text-blue-200">Medium</span></div></div>
+                                <div class="card my-0 metadata-links-card"><div class="flex flex-col gap-3"><span class="info_label">Links</span><a href="/problems/leynitolur/statistics" class="flex gap-3"><i class="fas fa-chart-column text-blue-100 self-center"></i>Statistics</a></div></div>     <div class="card my-0 metadata-downloads-card"><div class="flex flex-col gap-3"><span class="info_label">Downloads</span><a href="/problems/leynitolur/file/statement/samples.zip" class="flex gap-3" download="leynitolur.zip"}><i class="fas fa-file-arrow-down text-blue-100 self-center"></i>Sample data files</a></div></div>    <div class="card my-0 metadata-license-card"><div class="flex flex-col gap-3"><span class="info_label">Source &amp; License</span><span class="flex flex-wrap gap-3"><i class="fas fa-feather-pointed text-gray-200 self-center" title="Author"></i><a href="/problem-authors/Bjarki%20%C3%81g%C3%BAst%20Gu%C3%B0mundsson">Bjarki Ágúst Guðmundsson</a></span><span class="flex gap-3"><a href="/problem-sources/Forritunarkeppni%20Framhaldssk%C3%B3lanna%202017">Forritunarkeppni Framhaldsskólanna 2017</a></span><span class="flex gap-3"><a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;"><img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" /></a></span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                                            <div id="submissions-tab" class="book-page static-fixed-content-no-expand is-hidden" data-tabs-container="#editor-container" data-bookmark-label="Submissions">
+                            <p align="center">
+                                You haven&#039;t made any submissions on this problem yet.                            </P>
+                        </div>
+                                                            
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor: <span id="editor-bookmark-label" class="book-bookmark-text-subtext" data-intro-text="Intro"></span><i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer ">
+        <span class="text-center text-sm divider-separated-list">
+            <a href="/info/contact">Contact</a>
+            <a href="https://status.kattis.com">System Status</a>
+            <a rel="terms-of-service" href="/contracts/current/tos">Terms of Service</a>
+            <a rel=""privacy-policy" href="/contracts/current/privacy_policy">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/moment/min/moment.min.js"></script>
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="/assets/781f6b13f8110305b9759e61c0cf0de1/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" nonce="94f4f47df625f2361df87fc8ccce6a94097acc09ce276d55125d12e215e4af62" data-cf-beacon='{"version":"2024.11.0","token":"6651308a007d4d459b12876077322bfb","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

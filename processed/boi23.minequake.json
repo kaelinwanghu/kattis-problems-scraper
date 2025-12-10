@@ -1,0 +1,82 @@
+{
+  "URL": "https://open.kattis.com/problems/boi23.minequake",
+  "ProblemTitle": "Minequake",
+  "ProblemSlug": "boi23.minequake",
+  "ProblemDescription": "Goodluck Mine, Passage by Ashley Dace. License CC BY-SA 2.0. The fully autonomous microbreweries installed in the abandoned Dwarven mines of Moravia are truly a testament to the ingenuity and craftsmanship of Dwarven engineering! Alas, sometimes earthquakes rattle the mines, leading to misaligned pipes and funnels spilling precious liquid on the floor. As the Exalted Warden of Brewery Safety it is your responsibility to turn off the machines in every hall in case of an earthquake. Walking through tunnels takes time, so you will inevitably arrive late at many of the machines. This cannot be avoided, but you want to minimise the total amount of spilled liquid. The Dwarven mines consist of n halls connected by n-1 tunnels. The entire system is connected, so it is possible to get from any hall to any of the others. It takes 1 unit of time to traverse a tunnel. Switching off a machine and traversing a hall takes no time. In each hall, turning off the machines at time t after the earthquake spills t liters of liquid. There is exactly one earthquake, the earthquake affects all halls at the same time, and you may not switch off any machines before the earthquake. You can start in any of the halls. Example In sample input 1, the mines look like this: If you start in hall 2 and visit the rest of the halls in the order 2, 1, 2, 3, then you can switch off their machines at time 0 (in hall 2), time 1 (in hall 1), and time 3 (in hall 3). This wastes 0+1+3=4 liters of liquid in total. If instead you start in hall 1 and visit the halls in the order 1, 2, 3, the total amount of liquid wasted is 0+1+2=3 liters, which is better. Input The first line of input consists of the integer n, denoting the number of halls. We assume that the halls are numbered 1, \\ldots , n. The next n-1 lines each contain two space-separated integers u and v with 1<= u < v <= n, meaning that there is a tunnel between hall u and hall v. Output Print a single integer: the minimum amount of spilled liquid, in liters. Constraints and Scoring We always have $1<= n<= 10^5$. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 18 no hall has more than two tunnels 2 19 at most one hall has more than two tunnels 3 20 n<= 10 4 21 n<= 1000 5 22 No additional constraints",
+  "ProblemDescriptionHtml": "<div style=\"width:40.00%\" class=\"illustration\"><img src=\"/problems/boi23.minequake/file/statement/en/img-0001.jpg\" alt=\"/problems/boi23.minequake/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\"><em>Goodluck Mine, Passage</em> by Ashley Dace. License CCBY-SA 2.0.</div></div><p>The fully autonomous microbreweries installed in theabandoned Dwarven mines of Moravia are truly a testament to theingenuity and craftsmanship of Dwarven engineering! Alas,sometimes earthquakes rattle the mines, leading to misalignedpipes and funnels spilling precious liquid on the floor. As theExalted Warden of Brewery Safety it is your responsibility toturn off the machines in every hall in case of anearthquake.</p><p>Walking through tunnels takes time, so you will inevitablyarrive late at many of the machines. This cannot be avoided,but you want to minimise the total amount of spilledliquid.</p><p>The Dwarven mines consist of <span class=\"tex2jax_process\">$n$</span>&nbsp;halls connected by<span class=\"tex2jax_process\">$n-1$</span>&nbsp;tunnels. Theentire system is connected, so it is possible to get from anyhall to any of the others. It takes <span class=\"tex2jax_process\">$1$</span>&nbsp;unit of time to traverse atunnel. Switching off a machine and traversing a hall takes notime. In each hall, turning off the machines attime&nbsp;<span class=\"tex2jax_process\">$t$</span> after theearthquake spills <span class=\"tex2jax_process\">$t$</span>&nbsp;liters of liquid. There isexactly one earthquake, the earthquake affects all halls at thesame time, and you may not switch off any machines before theearthquake. You can start in any of the halls.</p><h2>Example</h2><p>In sample input&nbsp;<span class=\"tex2jax_process\">$1$</span>, the mines look like this:</p><p><img src=\"/problems/boi23.minequake/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=.2\\textwidth ]{img/sample-1.pdf}\" style=\"width:20.00%\"></p><p>If you start in hall&nbsp;<span class=\"tex2jax_process\">$2$</span> and visit the rest of the halls inthe order <span class=\"tex2jax_process\">$2$</span>,<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, then you can switch off theirmachines at time&nbsp;<span class=\"tex2jax_process\">$0$</span>(in hall <span class=\"tex2jax_process\">$2$</span>),time&nbsp;<span class=\"tex2jax_process\">$1$</span> (in hall<span class=\"tex2jax_process\">$1$</span>), andtime&nbsp;<span class=\"tex2jax_process\">$3$</span> (in hall<span class=\"tex2jax_process\">$3$</span>). This wastes<span class=\"tex2jax_process\">$0+1+3=4$</span>&nbsp;liters ofliquid in total. If instead you start in hall&nbsp;<span class=\"tex2jax_process\">$1$</span> and visit the halls in the order<span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$2$</span>, <span class=\"tex2jax_process\">$3$</span>, the total amount of liquid wastedis <span class=\"tex2jax_process\">$0+1+2=3$</span>&nbsp;liters,which is better.</p><p><img src=\"/problems/boi23.minequake/file/statement/en/img-0003.png\" alt=\"\\includegraphics[width=.4\\textwidth ]{img/sample-1-ans.pdf}\" style=\"width:40.00%\"></p><h2>Input</h2><p>The first line of input consists of the integer <span class=\"tex2jax_process\">$n$</span>, denoting the number of halls. Weassume that the halls are numbered <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$\\ldots $</span>, <span class=\"tex2jax_process\">$n$</span>. The next <span class=\"tex2jax_process\">$n-1$</span> lines each contain twospace-separated integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> with <span class=\"tex2jax_process\">$1\\leq u &lt; v \\leq n$</span>, meaning thatthere is a tunnel between hall&nbsp;<span class=\"tex2jax_process\">$u$</span> and hall&nbsp;<span class=\"tex2jax_process\">$v$</span>.</p><h2>Output</h2><p>Print a single integer: the minimum amount of spilledliquid, in liters.</p><h2>Constraints and Scoring</h2><p>We always have <span class=\"tex2jax_process\">$1\\leq n\\leq10^5$</span>.</p><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$18$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p>no hall has more than two tunnels</p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$19$</span></p></td><td style=\"text-align:left\"><p>at most one hall has more than two tunnels</p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$20$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$21$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 1000$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$22$</span></p></td><td style=\"text-align:left\"><p><em>No additional constraints</em></p></td></tr></tbody></table>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of the integer <span class=\"tex2jax_process\">$n$</span>, denoting the number of halls. Weassume that the halls are numbered <span class=\"tex2jax_process\">$1$</span>, <span class=\"tex2jax_process\">$\\ldots $</span>, <span class=\"tex2jax_process\">$n$</span>. The next <span class=\"tex2jax_process\">$n-1$</span> lines each contain twospace-separated integers <span class=\"tex2jax_process\">$u$</span> and <span class=\"tex2jax_process\">$v$</span> with <span class=\"tex2jax_process\">$1\\leq u &lt; v \\leq n$</span>, meaning thatthere is a tunnel between hall&nbsp;<span class=\"tex2jax_process\">$u$</span> and hall&nbsp;<span class=\"tex2jax_process\">$v$</span>.</p>",
+    "text": "The first line of input consists of the integer n, denoting the number of halls. We assume that the halls are numbered 1, \\ldots , n. The next n-1 lines each contain two space-separated integers u and v with 1<= u < v <= n, meaning that there is a tunnel between hall u and hall v."
+  },
+  "OutputSection": {
+    "html": "<p>Print a single integer: the minimum amount of spilledliquid, in liters.</p><h2>Constraints and Scoring</h2><p>We always have <span class=\"tex2jax_process\">$1\\leq n\\leq10^5$</span>.</p><p>Your solution will be tested on a set of test groups, eachworth a number of points. Each test group contains a set oftest cases. To get the points for a test group you need tosolve all test cases in the test group. Your final score willbe the maximum score of a single submission.</p><table class=\"tabular\" cellspacing=\"0\"><tbody><tr><td style=\"text-align:left\"><p>Group</p></td><td style=\"text-align:left\"><p>Points</p></td><td style=\"text-align:left\"><p>Constraints</p></td></tr><tr><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$1$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p><span class=\"tex2jax_process\">$18$</span></p></td><td style=\"border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left\"><p>no hall has more than two tunnels</p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$2$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$19$</span></p></td><td style=\"text-align:left\"><p>at most one hall has more than two tunnels</p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$3$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$20$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 10$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$4$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$21$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$n\\leq 1000$</span></p></td></tr><tr><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$5$</span></p></td><td style=\"text-align:left\"><p><span class=\"tex2jax_process\">$22$</span></p></td><td style=\"text-align:left\"><p><em>No additional constraints</em></p></td></tr></tbody></table>",
+    "text": "Print a single integer: the minimum amount of spilled liquid, in liters. Constraints and Scoring We always have $1<= n<= 10^5$. Your solution will be tested on a set of test groups, each worth a number of points. Each test group contains a set of test cases. To get the points for a test group you need to solve all test cases in the test group. Your final score will be the maximum score of a single submission. Group Points Constraints 1 18 no hall has more than two tunnels 2 19 at most one hall has more than two tunnels 3 20 n<= 10 4 21 n<= 1000 5 22 No additional constraints"
+  },
+  "SampleIO": [
+    {
+      "input": "3\n1 2\n2 3",
+      "output": "3"
+    },
+    {
+      "input": "4\n1 2\n1 3\n1 4",
+      "output": "7"
+    },
+    {
+      "input": "1",
+      "output": "0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "2 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "1.5 - 6.4",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Vytautas Gruslys"
+    ],
+    "source": "BOI 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "823",
+    "fullSolves": "123",
+    "ratio": "46%",
+    "languages": [
+      {
+        "code": "da",
+        "name": "Dansk"
+      },
+      {
+        "code": "de",
+        "name": "Deutsch"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "et",
+        "name": "Eesti"
+      },
+      {
+        "code": "fi",
+        "name": "Suomalainen"
+      },
+      {
+        "code": "lt",
+        "name": "Lietuvių kalba"
+      },
+      {
+        "code": "lv",
+        "name": "Latviešu valoda"
+      },
+      {
+        "code": "pl",
+        "name": "Polszczyzna"
+      },
+      {
+        "code": "uk",
+        "name": "Українська"
+      }
+    ]
+  }
+}

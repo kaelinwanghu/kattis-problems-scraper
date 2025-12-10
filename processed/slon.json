@@ -1,0 +1,49 @@
+{
+  "URL": "https://open.kattis.com/problems/slon",
+  "ProblemTitle": "Slon",
+  "ProblemSlug": "slon",
+  "ProblemDescription": "A student called Slon is very mischievous in school. He is always bored in class and he is always making a mess. The teacher wanted to calm him down and “tame” him, so he has given him a difficult mathematical problem. The teacher gives Slon an arithmetic expression A, the integer P and M. Slon has to answer the following question: “What is the minimal non-negative value of variable x in expression A so that the remainder of dividing A with M is equal to P?”. The solution will always exist. Additionally, it will hold that, if we apply the laws of distribution on expression A, variable x will not multiply variable x (formally, the expression is a polynomial of the first degree in variable x). Examples of valid expressions: 5 + x * (3 + 2), $x + 3 * x + 4 * (5 + 3 * (2 + x - 2 * x))$. Examples of invalid expressions: 5 * (3 + x * (3 + x)), $x * (x + x * (1 + x))$. Input The first line of input contains the expression A ($1 <= \\lvert A\\rvert <= 100\\, 000$). The second line of input contains two integers P ($0 <= P <= M - 1) and M (1 <= M <= 1\\, 000\\, 000$). The arithmetic expression A will only consists of characters +, -, *, (, ), x and digits from 0 to 9. The brackets will always be paired, the operators +, - and * will always be applied to exactly two values (there will not be an expression (-5) or (4+-5)) and all multiplications will be explicit (there will not be an expression 4(5) or 2(x)). Output The first and only line of output must contain the minimal non-negative value of variable x.",
+  "ProblemDescriptionHtml": "<p>A student called Slon is very mischievous in school. He isalways bored in class and he is always making a mess. Theteacher wanted to calm him down and “tame” him, so he has givenhim a difficult mathematical problem.</p><p>The teacher gives Slon an arithmetic expression <span class=\"tex2jax_process\">$A$</span>, the integer <span class=\"tex2jax_process\">$P$</span> and <span class=\"tex2jax_process\">$M$</span>. Slon has to answer the followingquestion: “What is the minimal non-negative value of variable xin expression <span class=\"tex2jax_process\">$A$</span> so thatthe remainder of dividing <span class=\"tex2jax_process\">$A$</span> with <span class=\"tex2jax_process\">$M$</span> is equal to <span class=\"tex2jax_process\">$P$</span>?”. The solution will alwaysexist.</p><p>Additionally, it will hold that, if we apply the laws ofdistribution on expression <span class=\"tex2jax_process\">$A$</span>, variable <span class=\"tex2jax_process\">$x$</span> will not multiply variable<span class=\"tex2jax_process\">$x$</span> (formally, theexpression is a polynomial of the first degree in variable<span class=\"tex2jax_process\">$x$</span>).</p><p>Examples of valid expressions: <span class=\"tex2jax_process\">$5 + x \\cdot (3 + 2)$</span>, <span class=\"tex2jax_process\">$x + 3 \\cdot x + 4 \\cdot (5 + 3 \\cdot (2 + x- 2 \\cdot x))$</span>.</p><p>Examples of invalid expressions: <span class=\"tex2jax_process\">$5 \\cdot (3 + x \\cdot (3 + x))$</span>,<span class=\"tex2jax_process\">$x \\cdot (x + x \\cdot (1 +x))$</span>.</p><h2>Input</h2><p>The first line of input contains the expression <span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1\\leq \\lvert A\\rvert \\leq 100\\, 000$</span>). The second line ofinput contains two integers <span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$0\\leq P \\leq M - 1$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 1\\, 000\\, 000$</span>). The arithmetic expression<span class=\"tex2jax_process\">$A$</span> will only consists ofcharacters <tt class=\"ttfamily\">+</tt>, <tt class=\"ttfamily\">-</tt>, <tt class=\"ttfamily\">*</tt>, <tt class=\"ttfamily\">(</tt>, <tt class=\"ttfamily\">)</tt>, <tt class=\"ttfamily\">x</tt> and digits from <tt class=\"ttfamily\">0</tt>to <tt class=\"ttfamily\">9</tt>. The brackets will always bepaired, the operators <tt class=\"ttfamily\">+</tt>, <tt class=\"ttfamily\">-</tt> and <tt class=\"ttfamily\">*</tt> will alwaysbe applied to exactly two values (there will not be anexpression <span class=\"tex2jax_process\">$(-5)$</span> or<span class=\"tex2jax_process\">$(4+-5)$</span>) and allmultiplications will be explicit (there will not be anexpression <span class=\"tex2jax_process\">$4(5)$</span> or<span class=\"tex2jax_process\">$2(x)$</span>).</p><h2>Output</h2><p>The first and only line of output must contain the minimalnon-negative value of variable <span class=\"tex2jax_process\">$x$</span>.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the expression <span class=\"tex2jax_process\">$A$</span> (<span class=\"tex2jax_process\">$1\\leq \\lvert A\\rvert \\leq 100\\, 000$</span>). The second line ofinput contains two integers <span class=\"tex2jax_process\">$P$</span> (<span class=\"tex2jax_process\">$0\\leq P \\leq M - 1$</span>) and <span class=\"tex2jax_process\">$M$</span> (<span class=\"tex2jax_process\">$1\\leq M \\leq 1\\, 000\\, 000$</span>). The arithmetic expression<span class=\"tex2jax_process\">$A$</span> will only consists ofcharacters <tt class=\"ttfamily\">+</tt>, <tt class=\"ttfamily\">-</tt>, <tt class=\"ttfamily\">*</tt>, <tt class=\"ttfamily\">(</tt>, <tt class=\"ttfamily\">)</tt>, <tt class=\"ttfamily\">x</tt> and digits from <tt class=\"ttfamily\">0</tt>to <tt class=\"ttfamily\">9</tt>. The brackets will always bepaired, the operators <tt class=\"ttfamily\">+</tt>, <tt class=\"ttfamily\">-</tt> and <tt class=\"ttfamily\">*</tt> will alwaysbe applied to exactly two values (there will not be anexpression <span class=\"tex2jax_process\">$(-5)$</span> or<span class=\"tex2jax_process\">$(4+-5)$</span>) and allmultiplications will be explicit (there will not be anexpression <span class=\"tex2jax_process\">$4(5)$</span> or<span class=\"tex2jax_process\">$2(x)$</span>).</p>",
+    "text": "The first line of input contains the expression A ($1 <= \\lvert A\\rvert <= 100\\, 000$). The second line of input contains two integers P ($0 <= P <= M - 1) and M (1 <= M <= 1\\, 000\\, 000$). The arithmetic expression A will only consists of characters +, -, *, (, ), x and digits from 0 to 9. The brackets will always be paired, the operators +, - and * will always be applied to exactly two values (there will not be an expression (-5) or (4+-5)) and all multiplications will be explicit (there will not be an expression 4(5) or 2(x))."
+  },
+  "OutputSection": {
+    "html": "<p>The first and only line of output must contain the minimalnon-negative value of variable <span class=\"tex2jax_process\">$x$</span>.</p>",
+    "text": "The first and only line of output must contain the minimal non-negative value of variable x."
+  },
+  "SampleIO": [
+    {
+      "input": "5+3+x\n9 10",
+      "output": "1"
+    },
+    {
+      "input": "20+3+x\n0 5",
+      "output": "2"
+    },
+    {
+      "input": "3*(x+(x+4)*5)\n1 7",
+      "output": "1"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "5.9",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Dominik Gleich"
+    ],
+    "source": "Croatian Open Competition in Informatics 2015/2016, contest #3",
+    "fastest": "0.00",
+    "shortest": "77",
+    "fullSolves": "59",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/peapattern",
+  "ProblemTitle": "Pea Pattern",
+  "ProblemSlug": "peapattern",
+  "ProblemDescription": "Do you see the pattern in the following sequence of numbers? $1, 11, 21, 1112, 3112, 211213, 312213, \\ldots $ Each term describes the makeup of the previous term in the list. For example, the term 3112 indicates that the previous term consisted of three 1’s (that’s the 31 in 3112) and one 2 (that’s the 12 in 3112). The next term after 3112 indicates that it contains two 1’s, one 2 and one 3. This is an example of a pea pattern. A pea pattern can start with any number. For example, if we start with the number 20902 the sequence would proceed 202219, 10113219, 1041121319, and so on. Note that digits with no occurrences in the previous number are skipped in the next element of the sequence. We know what you’re thinking. You’re wondering if 101011213141516171829 appears in the sequence starting with 20902. Well, this is your lucky day because you’re about to find out. Input Input consists of a single line containing two positive integers n and m, where n is the starting value for the sequence and m is a target value. Both values will lie between 0 and 10^{100}-1. Output If m appears in the pea pattern that starts with n, display its position in the list, where the initial value is in position 1. If m does not appear in the sequence, display Does not appear. We believe that all of these patterns converge on a repeating sequence within 100 numbers, but if you find a sequence with more than 100 numbers in it, display I’m bored.",
+  "ProblemDescriptionHtml": "<p>Do you see the pattern in the following sequence ofnumbers?</p><blockquote class=\"quote\"><span class=\"tex2jax_process\">$1, 11, 21, 1112, 3112, 211213,312213, \\ldots $</span></blockquote><p>Each term describes the makeup of the previous term in thelist. For example, the term <span class=\"tex2jax_process\">$3112$</span> indicates that the previousterm consisted of three <span class=\"tex2jax_process\">$1$</span>’s (that’s the <span class=\"tex2jax_process\">$31$</span> in <span class=\"tex2jax_process\">$3112$</span>) and one <span class=\"tex2jax_process\">$2$</span> (that’s the <span class=\"tex2jax_process\">$12$</span> in <span class=\"tex2jax_process\">$3112$</span>). The next term after<span class=\"tex2jax_process\">$3112$</span> indicates that itcontains two <span class=\"tex2jax_process\">$1$</span>’s, one<span class=\"tex2jax_process\">$2$</span> and one <span class=\"tex2jax_process\">$3$</span>. This is an example of a <em>peapattern</em>.</p><p>A pea pattern can start with any number. For example, if westart with the number <span class=\"tex2jax_process\">$20902$</span> the sequence would proceed<span class=\"tex2jax_process\">$202219$</span>, <span class=\"tex2jax_process\">$10113219$</span>, <span class=\"tex2jax_process\">$1041121319$</span>, and so on. Note thatdigits with no occurrences in the previous number are skippedin the next element of the sequence.</p><p>We know what you’re thinking. You’re wondering if<span class=\"tex2jax_process\">$101011213141516171829$</span>appears in the sequence starting with <span class=\"tex2jax_process\">$20902$</span>. Well, this is your lucky daybecause you’re about to find out.</p><h2>Input</h2><p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$n$</span> is the starting value for thesequence and <span class=\"tex2jax_process\">$m$</span> is atarget value. Both values will lie between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$10^{100}-1$</span>.</p><h2>Output</h2><p>If <span class=\"tex2jax_process\">$m$</span> appears in thepea pattern that starts with <span class=\"tex2jax_process\">$n$</span>, display its position in the list,where the initial value is in position <span class=\"tex2jax_process\">$1$</span>. If <span class=\"tex2jax_process\">$m$</span> does not appear in the sequence,display <tt class=\"tt\">Does not appear</tt>. We believe thatall of these patterns converge on a repeating sequence within<span class=\"tex2jax_process\">$100$</span> numbers, but if youfind a sequence with more than <span class=\"tex2jax_process\">$100$</span> numbers in it, display<tt class=\"tt\">I’m bored</tt>.</p>",
+  "InputSection": {
+    "html": "<p>Input consists of a single line containing two positiveintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span>, where <span class=\"tex2jax_process\">$n$</span> is the starting value for thesequence and <span class=\"tex2jax_process\">$m$</span> is atarget value. Both values will lie between <span class=\"tex2jax_process\">$0$</span> and <span class=\"tex2jax_process\">$10^{100}-1$</span>.</p>",
+    "text": "Input consists of a single line containing two positive integers n and m, where n is the starting value for the sequence and m is a target value. Both values will lie between 0 and 10^{100}-1."
+  },
+  "OutputSection": {
+    "html": "<p>If <span class=\"tex2jax_process\">$m$</span> appears in thepea pattern that starts with <span class=\"tex2jax_process\">$n$</span>, display its position in the list,where the initial value is in position <span class=\"tex2jax_process\">$1$</span>. If <span class=\"tex2jax_process\">$m$</span> does not appear in the sequence,display <tt class=\"tt\">Does not appear</tt>. We believe thatall of these patterns converge on a repeating sequence within<span class=\"tex2jax_process\">$100$</span> numbers, but if youfind a sequence with more than <span class=\"tex2jax_process\">$100$</span> numbers in it, display<tt class=\"tt\">I’m bored</tt>.</p>",
+    "text": "If m appears in the pea pattern that starts with n, display its position in the list, where the initial value is in position 1. If m does not appear in the sequence, display Does not appear. We believe that all of these patterns converge on a repeating sequence within 100 numbers, but if you find a sequence with more than 100 numbers in it, display I’m bored."
+  },
+  "SampleIO": [
+    {
+      "input": "1 3112",
+      "output": "5"
+    },
+    {
+      "input": "1 3113",
+      "output": "Does not appear"
+    },
+    {
+      "input": "20902 101011213141516171829",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.1",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "ECNA Judging Team"
+    ],
+    "source": "2022 ICPC North America Regional Contests (February 25, 2023)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "96",
+    "fullSolves": "193",
+    "ratio": "83%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

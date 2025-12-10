@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/paintbuckets",
+  "ProblemTitle": "Paint Buckets",
+  "ProblemSlug": "paintbuckets",
+  "ProblemDescription": "Gladys runs a paint shop with a huge stock of paint buckets of various volumes and hues. One of the special features of her shop is that she takes orders of any of the 10^9 colors there are. On the surface of things, this cannot be possible – of course, there is not space enough for at lesat 10^9 paint buckets! To solve this problem, Gladys invented a special device capable of changing the hue of a particular color by 1\\, 000 color units. This means that if she gets an order for a particular color x, she may instead deliver any of the $2\\, 001 colors [x - 1\\, 000, x + 1\\, 000]$. A slight problem remains though – Gladys old inventory system does not support this particular way of fulfilling orders. Your task is to write her a new system, that determines for a given order of v litres of a particular hue h, if the volume of all paint buckets she can transform to hue h is at least v litres. Input The first line of input contains the two integers 1 \\le N \\le 200\\, 000 and $1 \\le Q \\le 200\\, 000$, the number of paint buckets and the number of orders the system will get. This is followed by N lines describing the paint buckets. The i’th of these lines contains the positive integers h_ i (1 \\le h_1 \\le 10^9) and v_ i (1 \\le v_ i \\le 10^4), the hue and volume of the i’th bucket. Finally, Q lines follow containing the paint orders. The i’th of these lines contains the positive integers h_ i (1 \\le h_1 \\le 10^9) and v_ i (1 \\le v_ i \\le 10^4), the hue and volume of the i’th order. Output For each order h, v, output yes if Gladys can fullfill the order, and no otherwise.",
+  "ProblemDescriptionHtml": "<p>Gladys runs a paint shop with a huge stock of paint bucketsof various volumes and hues. One of the special features of hershop is that she takes orders of <em>any</em> of the<span class=\"tex2jax_process\">$10^9$</span> colors there are.On the surface of things, this cannot be possible – of course,there is not space enough for at lesat <span class=\"tex2jax_process\">$10^9$</span> paint buckets!</p><p>To solve this problem, Gladys invented a special devicecapable of changing the hue of a particular color by<span class=\"tex2jax_process\">$1\\, 000$</span> color units.This means that if she gets an order for a particular color<span class=\"tex2jax_process\">$x$</span>, she may insteaddeliver any of the <span class=\"tex2jax_process\">$2\\,001$</span> colors <span class=\"tex2jax_process\">$[x - 1\\, 000,x + 1\\, 000]$</span>.</p><p>A slight problem remains though – Gladys old inventorysystem does not support this particular way of fulfillingorders. Your task is to write her a new system, that determinesfor a given order of <span class=\"tex2jax_process\">$v$</span>litres of a particular hue <span class=\"tex2jax_process\">$h$</span>, if the volume of all paintbuckets she can transform to hue <span class=\"tex2jax_process\">$h$</span> is at least <span class=\"tex2jax_process\">$v$</span> litres.</p><h2>Input</h2><p>The first line of input contains the two integers<span class=\"tex2jax_process\">$1 \\le N \\le 200\\, 000$</span>and <span class=\"tex2jax_process\">$1 \\le Q \\le 200\\,000$</span>, the number of paint buckets and the number oforders the system will get. This is followed by <span class=\"tex2jax_process\">$N$</span> lines describing the paintbuckets. The <span class=\"tex2jax_process\">$i$</span>’th ofthese lines contains the positive integers <span class=\"tex2jax_process\">$h_ i$</span> (<span class=\"tex2jax_process\">$1 \\le h_1 \\le 10^9$</span>) and <span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$1 \\le v_ i \\le 10^4$</span>), the hue andvolume of the <span class=\"tex2jax_process\">$i$</span>’thbucket.</p><p>Finally, <span class=\"tex2jax_process\">$Q$</span> linesfollow containing the paint orders. The <span class=\"tex2jax_process\">$i$</span>’th of these lines contains thepositive integers <span class=\"tex2jax_process\">$h_ i$</span>(<span class=\"tex2jax_process\">$1 \\le h_1 \\le 10^9$</span>) and<span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$1 \\le v_ i \\le 10^4$</span>), the hue andvolume of the <span class=\"tex2jax_process\">$i$</span>’thorder.</p><h2>Output</h2><p>For each order <span class=\"tex2jax_process\">$h$</span>,<span class=\"tex2jax_process\">$v$</span>, output <tt class=\"ttfamily\">yes</tt> if Gladys can fullfill the order, and<tt class=\"ttfamily\">no</tt> otherwise.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input contains the two integers<span class=\"tex2jax_process\">$1 \\le N \\le 200\\, 000$</span>and <span class=\"tex2jax_process\">$1 \\le Q \\le 200\\,000$</span>, the number of paint buckets and the number oforders the system will get. This is followed by <span class=\"tex2jax_process\">$N$</span> lines describing the paintbuckets. The <span class=\"tex2jax_process\">$i$</span>’th ofthese lines contains the positive integers <span class=\"tex2jax_process\">$h_ i$</span> (<span class=\"tex2jax_process\">$1 \\le h_1 \\le 10^9$</span>) and <span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$1 \\le v_ i \\le 10^4$</span>), the hue andvolume of the <span class=\"tex2jax_process\">$i$</span>’thbucket.</p><p>Finally, <span class=\"tex2jax_process\">$Q$</span> linesfollow containing the paint orders. The <span class=\"tex2jax_process\">$i$</span>’th of these lines contains thepositive integers <span class=\"tex2jax_process\">$h_ i$</span>(<span class=\"tex2jax_process\">$1 \\le h_1 \\le 10^9$</span>) and<span class=\"tex2jax_process\">$v_ i$</span> (<span class=\"tex2jax_process\">$1 \\le v_ i \\le 10^4$</span>), the hue andvolume of the <span class=\"tex2jax_process\">$i$</span>’thorder.</p>",
+    "text": "The first line of input contains the two integers 1 \\le N \\le 200\\, 000 and $1 \\le Q \\le 200\\, 000$, the number of paint buckets and the number of orders the system will get. This is followed by N lines describing the paint buckets. The i’th of these lines contains the positive integers h_ i (1 \\le h_1 \\le 10^9) and v_ i (1 \\le v_ i \\le 10^4), the hue and volume of the i’th bucket. Finally, Q lines follow containing the paint orders. The i’th of these lines contains the positive integers h_ i (1 \\le h_1 \\le 10^9) and v_ i (1 \\le v_ i \\le 10^4), the hue and volume of the i’th order."
+  },
+  "OutputSection": {
+    "html": "<p>For each order <span class=\"tex2jax_process\">$h$</span>,<span class=\"tex2jax_process\">$v$</span>, output <tt class=\"ttfamily\">yes</tt> if Gladys can fullfill the order, and<tt class=\"ttfamily\">no</tt> otherwise.</p>",
+    "text": "For each order h, v, output yes if Gladys can fullfill the order, and no otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "9 6\n5000000 100\n5001000 100\n5002000 100\n6000000 100\n6001000 100\n6002001 100\n7000000 100\n7001001 100\n7002001 100\n5001000 301\n5001000 300\n6001000 201\n6001000 200\n7001001 201\n7001001 200",
+      "output": "no\nyes\nno\nyes\nno\nyes"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "4.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Johan Sannemo"
+    ],
+    "source": "KTH Training",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "414",
+    "fullSolves": "77",
+    "ratio": "79%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

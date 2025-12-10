@@ -1,0 +1,58 @@
+{
+  "URL": "https://open.kattis.com/problems/klompendans",
+  "ProblemTitle": "Klompendans",
+  "ProblemSlug": "klompendans",
+  "ProblemDescription": "In traditional Dutch clog dancing, you as the dancer need to follow a very specific sequence of movements. The dance takes place on a square grid of square tiles, and at the start of the dance you stand on the top left corner tile of the grid. You then alternate between two types of dance move, moving from tile to tile in the grid for as long as you want. Your first move may be of either kind, but after that you need to strictly alternate between the two kinds of moves. Both moves are similar to knight moves in chess: in the first type of move, you go from your current square to a square that is a tiles away along one axis of the grid and b tiles away along the other axis. Similarly, in the second type of move, you need to move c and d tiles along the respective axes. As you can freely swap the two axes and choose the movement direction along each axis, there can be up to 8 ways of performing a given type of move. Figure 1 shows an example dance routine with (a,b) = (1,2) and (c,d) = (2,3). Figure 1: Illustration of Sample Input 3, showing a dance that begins in the top left corner of a 4* 4 grid and ends in the bottom left corner, visiting the blue squares along the way. There are 13 reachable squares in total. The three squares highlighted in red cannot be part of any dance performance. Starting on the top left corner tile, how many different tiles could you reach while doing a clog dance? It is not allowed to step outside of the grid and you do not count tiles that you are simply stepping over while doing a move. Note that you need to count all tiles that can be reached during some performance of the dance, but not necessarily during the same one. Input The input consists of: One line with an integer n (3<= n<= 500), the side length of the square. One line with two integers a and b (1<= a, b < n), describing the first dance move. One line with two integers c and d (1<= c, d < n), describing the second dance move. Output Output the number of tiles you can reach using these dance moves.",
+  "ProblemDescriptionHtml": "<p>In traditional Dutch clog dancing, you as the dancer need tofollow a very specific sequence of movements. The dance takesplace on a square grid of square tiles, and at the start of thedance you stand on the top left corner tile of the grid. Youthen alternate between two types of dance move, moving fromtile to tile in the grid for as long as you want. Your firstmove may be of either kind, but after that you need to strictlyalternate between the two kinds of moves.</p><p>Both moves are similar to knight moves in chess: in thefirst type of move, you go from your current square to a squarethat is <span class=\"tex2jax_process\">$a$</span> tiles awayalong one axis of the grid and <span class=\"tex2jax_process\">$b$</span> tiles away along the other axis.Similarly, in the second type of move, you need to move<span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$d$</span> tiles along the respective axes.As you can freely swap the two axes and choose the movementdirection along each axis, there can be up to <span class=\"tex2jax_process\">$8$</span> ways of performing a given type ofmove. Figure&nbsp;1 shows an example dance routine with<span class=\"tex2jax_process\">$(a,b) = (1,2)$</span> and<span class=\"tex2jax_process\">$(c,d) = (2,3)$</span>.</p><div id=\"fig:clogdance\" class=\"figure\"><center><img src=\"/problems/klompendans/file/statement/en/img-0001.png\" alt=\"\\includegraphics[width=0.4\\textwidth ]{figure}\" style=\"width:40.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 3, showinga dance that begins in the top left corner of a<span class=\"tex2jax_process\">$4\\times 4$</span> grid andends in the bottom left corner, visiting the blue squaresalong the way. There are <span class=\"tex2jax_process\">$13$</span> reachable squares in total.The three squares highlighted in red cannot be part ofany dance performance.</div></center></div><p>Starting on the top left corner tile, how many differenttiles could you reach while doing a clog dance? It is notallowed to step outside of the grid and you do not count tilesthat you are simply stepping over while doing a move. Note thatyou need to count all tiles that can be reached during<em>some</em> performance of the dance, but not necessarilyduring the same one.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n\\leq 500$</span>), the sidelength of the square.</p></li><li><p>One line with two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a, b &lt; n$</span>), describingthe first dance move.</p></li><li><p>One line with two integers <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq c, d &lt; n$</span>), describingthe second dance move.</p></li></ul><h2>Output</h2><p>Output the number of tiles you can reach using these dancemoves.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with an integer <span class=\"tex2jax_process\">$n$</span> (<span class=\"tex2jax_process\">$3\\leq n\\leq 500$</span>), the sidelength of the square.</p></li><li><p>One line with two integers <span class=\"tex2jax_process\">$a$</span> and <span class=\"tex2jax_process\">$b$</span> (<span class=\"tex2jax_process\">$1\\leq a, b &lt; n$</span>), describingthe first dance move.</p></li><li><p>One line with two integers <span class=\"tex2jax_process\">$c$</span> and <span class=\"tex2jax_process\">$d$</span> (<span class=\"tex2jax_process\">$1\\leq c, d &lt; n$</span>), describingthe second dance move.</p></li></ul>",
+    "text": "The input consists of: One line with an integer n (3<= n<= 500), the side length of the square. One line with two integers a and b (1<= a, b < n), describing the first dance move. One line with two integers c and d (1<= c, d < n), describing the second dance move."
+  },
+  "OutputSection": {
+    "html": "<p>Output the number of tiles you can reach using these dancemoves.</p>",
+    "text": "Output the number of tiles you can reach using these dance moves."
+  },
+  "SampleIO": [
+    {
+      "input": "3\n2 1\n2 2",
+      "output": "6"
+    },
+    {
+      "input": "8\n1 2\n1 2",
+      "output": "64"
+    },
+    {
+      "input": "4\n1 2\n2 3",
+      "output": "13"
+    },
+    {
+      "input": "5\n1 2\n2 3",
+      "output": "25"
+    },
+    {
+      "input": "10\n3 3\n4 4",
+      "output": "50"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "4 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.8",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Maarten Sijm"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2023",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "320",
+    "fullSolves": "51",
+    "ratio": "82%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

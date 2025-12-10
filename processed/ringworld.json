@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/ringworld",
+  "ProblemTitle": "Ringworld",
+  "ProblemSlug": "ringworld",
+  "ProblemDescription": "The world is actually neither a disc or a sphere. It is a ring! There are m cities there, conveniently called 0,1,2,\\ldots ,m-1, and arranged on the ring in the natural order: first 0, then 1, then 2, ..., then m-1, and then again 0 (as the world is a ring, remember?). You are given a collection of contiguous ranges of cities. Each of them starts at some city x, and contains also cities x+1, x+2, ..., y-1,y, for some city y. Note that the range can wrap around, for instance if m=5, then [3,4,0] is a valid range, and so are [1], [2,3,4], or even [3,4,0,1,2]. Your task is to choose a single city inside each range so that no city is chosen twice for two different ranges. Input The input consists of several lines. The first line contains 1\\le T\\le 20, the number of test cases. Each test case consists of a number of lines. The first line contains two integers 1\\le m\\le 10^9 and 1<= n \\le 10^5 denoting the number of cities and the number of requests, respectively. The next n lines define the ranges: the i-th row contains two integers $0<= x_ i, y_ i < m describing the i-th range [x_ i,x_ i+1 \\mod m,\\ldots ,y_ i]$. Output For each test case, output one line containing YES if it is possible to assign a unique city to each request, and NO otherwise.",
+  "ProblemDescriptionHtml": "<p>The world is actually neither a disc or a sphere. It is aring! There are <span class=\"tex2jax_process\">$m$</span> citiesthere, conveniently called <span class=\"tex2jax_process\">$0,1,2,\\ldots ,m-1$</span>, and arranged onthe ring in the natural order: first <span class=\"tex2jax_process\">$0$</span>, then <span class=\"tex2jax_process\">$1$</span>, then <span class=\"tex2jax_process\">$2$</span>, ..., then <span class=\"tex2jax_process\">$m-1$</span>, and then again <span class=\"tex2jax_process\">$0$</span> (as the world is a ring,remember?). You are given a collection of contiguous ranges ofcities. Each of them starts at some city <span class=\"tex2jax_process\">$x$</span>, and contains also cities<span class=\"tex2jax_process\">$x+1$</span>, <span class=\"tex2jax_process\">$x+2$</span>, ..., <span class=\"tex2jax_process\">$y-1,y$</span>, for some city <span class=\"tex2jax_process\">$y$</span>. Note that the range can wraparound, for instance if <span class=\"tex2jax_process\">$m=5$</span>, then <span class=\"tex2jax_process\">$[3,4,0]$</span> is a valid range, and so are<span class=\"tex2jax_process\">$[1]$</span>, <span class=\"tex2jax_process\">$[2,3,4]$</span>, or even <span class=\"tex2jax_process\">$[3,4,0,1,2]$</span>. Your task is to choosea single city inside each range so that no city is chosen twicefor two different ranges.</p><h2>Input</h2><p>The input consists of several lines. The first line contains<span class=\"tex2jax_process\">$1\\le T\\le 20$</span>, the numberof test cases. Each test case consists of a number of lines.The first line contains two integers <span class=\"tex2jax_process\">$1\\le m\\le 10^9$</span> and <span class=\"tex2jax_process\">$1\\leq n \\le 10^5$</span> denoting the numberof cities and the number of requests, respectively. The next<span class=\"tex2jax_process\">$n$</span> lines define theranges: the <span class=\"tex2jax_process\">$i$</span>-th rowcontains two integers <span class=\"tex2jax_process\">$0\\leq x_i, y_ i &lt; m$</span> describing the <span class=\"tex2jax_process\">$i$</span>-th range <span class=\"tex2jax_process\">$[x_ i,x_ i+1 \\mod m,\\ldots ,y_i]$</span>.</p><h2>Output</h2><p>For each test case, output one line containing YES if it ispossible to assign a unique city to each request, and NOotherwise.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of several lines. The first line contains<span class=\"tex2jax_process\">$1\\le T\\le 20$</span>, the numberof test cases. Each test case consists of a number of lines.The first line contains two integers <span class=\"tex2jax_process\">$1\\le m\\le 10^9$</span> and <span class=\"tex2jax_process\">$1\\leq n \\le 10^5$</span> denoting the numberof cities and the number of requests, respectively. The next<span class=\"tex2jax_process\">$n$</span> lines define theranges: the <span class=\"tex2jax_process\">$i$</span>-th rowcontains two integers <span class=\"tex2jax_process\">$0\\leq x_i, y_ i &lt; m$</span> describing the <span class=\"tex2jax_process\">$i$</span>-th range <span class=\"tex2jax_process\">$[x_ i,x_ i+1 \\mod m,\\ldots ,y_i]$</span>.</p>",
+    "text": "The input consists of several lines. The first line contains 1\\le T\\le 20, the number of test cases. Each test case consists of a number of lines. The first line contains two integers 1\\le m\\le 10^9 and 1<= n \\le 10^5 denoting the number of cities and the number of requests, respectively. The next n lines define the ranges: the i-th row contains two integers $0<= x_ i, y_ i < m describing the i-th range [x_ i,x_ i+1 \\mod m,\\ldots ,y_ i]$."
+  },
+  "OutputSection": {
+    "html": "<p>For each test case, output one line containing YES if it ispossible to assign a unique city to each request, and NOotherwise.</p>",
+    "text": "For each test case, output one line containing YES if it is possible to assign a unique city to each request, and NO otherwise."
+  },
+  "SampleIO": [
+    {
+      "input": "4\n3 3\n0 1\n1 2\n2 0\n200000 3\n100000 100000\n100001 100001\n100000 100001\n6 6\n0 1\n1 2\n2 3\n3 4\n4 5\n5 0\n6 6\n0 0\n1 2\n2 3\n4 4\n4 5\n5 0",
+      "output": "YES\nNO\nYES\nNO"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "5 seconds",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.5",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Pawel Gawrychowski"
+    ],
+    "source": "German Collegiate Programming Contest (GCPC) 2013",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.32",
+    "shortest": "769",
+    "fullSolves": "49",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

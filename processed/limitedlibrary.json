@@ -1,0 +1,54 @@
+{
+  "URL": "https://open.kattis.com/problems/limitedlibrary",
+  "ProblemTitle": "Limited Library",
+  "ProblemSlug": "limitedlibrary",
+  "ProblemDescription": "The many bookshelves in the TU Delft library. During the summer break, fewer students are dwelling on campus, so this is the perfect time to add new books to the TU Delft library. These new books all have the same width, but they have varying heights. Because all existing bookcases are already full, the management board of the library has decided that they will add a new bookcase to display these new books. The new bookcase has a number of shelves with varying heights. Each shelf in the bookcase can fit x books. Since there may be some leftover space, the management board would also like to display some art pieces in this bookcase, at most one per shelf. An art piece will only fit on a shelf if there are at most y books next to it, because the art pieces take up the same amount of space as x-y books. As an example, Figure 1 shows a bookcase where three of the shelves have enough space for an art piece. Figure 1: Illustration of Sample Input 1. Three shelves can have art pieces in the hatched areas, while still fitting all new books. The management board wants you to find the largest number of shelves on which you can place an art piece, whilst also being able to fit all the new books on the shelves. Input The input consists of: One line with four integers n, m, x, and y (1 <= n, m <= 10^5, $1 <= y < x <= 1000$), the number of shelves, the number of books, the number of books that fit on a full shelf, and the number of books that fit on a shelf next to an art piece. One line with n integers a ($1 <= a <= 10^9$), the heights of the shelves. One line with m integers b ($1 <= b <= 10^9$), the heights of the books. Output If it is possible to fit all the m books into the n shelves, output the largest number of art pieces you can place. Otherwise, output “impossible”.",
+  "ProblemDescriptionHtml": "<div style=\"width:29.00%\" class=\"illustration\"><img src=\"/problems/limitedlibrary/file/statement/en/img-0001.jpg\" alt=\"/problems/limitedlibrary/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">The many bookshelves in the TU Delft library.</div></div><p>During the summer break, fewer students are dwelling oncampus, so this is the perfect time to add new books to the TUDelft library. These new books all have the same width, butthey have varying heights. Because all existing bookcases arealready full, the management board of the library has decidedthat they will add a new bookcase to display these newbooks.</p><p>The new bookcase has a number of shelves with varyingheights. Each shelf in the bookcase can fit <span class=\"tex2jax_process\">$x$</span> books. Since there may be someleftover space, the management board would also like to displaysome art pieces in this bookcase, at most one per shelf. An artpiece will only fit on a shelf if there are at most<span class=\"tex2jax_process\">$y$</span> books next to it,because the art pieces take up the same amount of space as<span class=\"tex2jax_process\">$x-y$</span> books. As anexample, Figure&nbsp;1 shows a bookcase where three of theshelves have enough space for an art&nbsp;piece.</p><div id=\"fig:books\" class=\"figure\"><center><img src=\"/problems/limitedlibrary/file/statement/en/img-0002.png\" alt=\"\\includegraphics[width=0.22\\textwidth ]{sample.pdf}\" style=\"width:22.00%\"><div class=\"caption\"><b>Figure 1</b>: Illustration of Sample Input 1. Threeshelves can have art pieces in the hatched areas, whilestill fitting all new books.</div></center></div><p>The management board wants you to find the largest number ofshelves on which you can place an art piece, whilst also beingable to fit all the new books on the shelves.</p><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span>,<span class=\"tex2jax_process\">$1 \\leq y &lt; x \\leq1000$</span>), the number of shelves, the number of books,the number of books that fit on a full shelf, and thenumber of books that fit on a shelf next to an artpiece.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a$</span>(<span class=\"tex2jax_process\">$1 \\leq a \\leq10^9$</span>), the heights of the shelves.</p></li><li><p>One line with <span class=\"tex2jax_process\">$m$</span>integers <span class=\"tex2jax_process\">$b$</span>(<span class=\"tex2jax_process\">$1 \\leq b \\leq10^9$</span>), the heights of the books.</p></li></ul><h2>Output</h2><p>If it is possible to fit all the <span class=\"tex2jax_process\">$m$</span> books into the <span class=\"tex2jax_process\">$n$</span> shelves, output the largest numberof art pieces you can place. Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line with four integers <span class=\"tex2jax_process\">$n$</span>, <span class=\"tex2jax_process\">$m$</span>, <span class=\"tex2jax_process\">$x$</span>, and <span class=\"tex2jax_process\">$y$</span> (<span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span>,<span class=\"tex2jax_process\">$1 \\leq y &lt; x \\leq1000$</span>), the number of shelves, the number of books,the number of books that fit on a full shelf, and thenumber of books that fit on a shelf next to an artpiece.</p></li><li><p>One line with <span class=\"tex2jax_process\">$n$</span>integers <span class=\"tex2jax_process\">$a$</span>(<span class=\"tex2jax_process\">$1 \\leq a \\leq10^9$</span>), the heights of the shelves.</p></li><li><p>One line with <span class=\"tex2jax_process\">$m$</span>integers <span class=\"tex2jax_process\">$b$</span>(<span class=\"tex2jax_process\">$1 \\leq b \\leq10^9$</span>), the heights of the books.</p></li></ul>",
+    "text": "The input consists of: One line with four integers n, m, x, and y (1 <= n, m <= 10^5, $1 <= y < x <= 1000$), the number of shelves, the number of books, the number of books that fit on a full shelf, and the number of books that fit on a shelf next to an art piece. One line with n integers a ($1 <= a <= 10^9$), the heights of the shelves. One line with m integers b ($1 <= b <= 10^9$), the heights of the books."
+  },
+  "OutputSection": {
+    "html": "<p>If it is possible to fit all the <span class=\"tex2jax_process\">$m$</span> books into the <span class=\"tex2jax_process\">$n$</span> shelves, output the largest numberof art pieces you can place. Otherwise, output “<tt class=\"ttfamily\">impossible</tt>”.</p>",
+    "text": "If it is possible to fit all the m books into the n shelves, output the largest number of art pieces you can place. Otherwise, output “impossible”."
+  },
+  "SampleIO": [
+    {
+      "input": "4 8 4 2\n4 8 6 2\n1 2 3 5 7 7 8 8",
+      "output": "3"
+    },
+    {
+      "input": "4 11 3 2\n2 2 2 2\n1 1 1 1 1 1 1 1 1 1 1",
+      "output": "1"
+    },
+    {
+      "input": "2 10 3 2\n8 6\n4 2 1 3 6 2 1 3 4 5",
+      "output": "impossible"
+    },
+    {
+      "input": "3 8 8 3\n7 9 4\n2 3 4 5 6 7 8 9",
+      "output": "3"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.9",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Vitaly Aksenov"
+    ],
+    "source": "Northwestern Europe Regional Contest (NWERC) 2024",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.03",
+    "shortest": "297",
+    "fullSolves": "86",
+    "ratio": "86%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "URL": "https://open.kattis.com/problems/geezerscripts",
+  "ProblemTitle": "Geezer Scripts",
+  "ProblemSlug": "geezerscripts",
+  "ProblemDescription": "The other day Unnar was playing the video game Geezer Scripts, Geezer Scripts V to be precise. He opened a door (in the game) and before he knew he was in a large and complicated cave-system, full of enemies who will attack as soon as Unnar gets to close to them. What’s worse is that the game doesn’t remember which enemies the player has already defeated so if the player leaves and comes back again the enemy will have respawned. Since Unnar is quite prone to getting lost he needs your help to find a way through the cave which incurs minimal damage to him. Unnar’s character has some A attack points and H health points. The same is true for his enemies. When Unnar fights an enemy Unnar goes first. He subtracts his attack points from the enemies health points and the enemy then does the same. This process is repeated until either Unnar or the enemy has fewer than 1 health points. The loser is the one who ran out of health points. If Unnar loses it’s Game Over, but if Unnar wins he can continue traversing the cave-system but his lost health points do not regenerate. The cave-system is not evenly elevated so its passages are one-way. The cave-system can be modelled using n areas connected with m one-way passages. Unnar starts in area 1 and wants to get to area n. Every passage contains an enemy but the areas are safe. Input The first line of the input contains two integers 1 <= A, H <= 10^9 where A denotes Unnar’s attack points and H his health points. The second line contains 1 <= n, m <= 10^5 where n is the number of ares in the cave and m the number of passages. The next m lines contain four integers 1 <= e_ i, b_ i <= n and $1 <= a_ i, h_ i <= 10^9, indicating a passage from area e_ i to b_ i whose enemy has a_ i attack points and h_ i$ health points. Output If Unnar can’t get through the cave-system output ‘Oh no’, without the quotes. Otherwise output the maximum health Unnar can have after getting through the cave-system.",
+  "ProblemDescriptionHtml": "<p>The other day Unnar was playing the video game <em>GeezerScripts</em>, <em>Geezer Scripts V</em> to be precise. Heopened a door (in the game) and before he knew he was in alarge and complicated cave-system, full of enemies who willattack as soon as Unnar gets to close to them. What’s worse isthat the game doesn’t remember which enemies the player hasalready defeated so if the player leaves and comes back againthe enemy will have respawned. Since Unnar is quite prone togetting lost he needs your help to find a way through the cavewhich incurs minimal damage to him.</p><p>Unnar’s character has some <span class=\"tex2jax_process\">$A$</span> attack points and <span class=\"tex2jax_process\">$H$</span> health points. The same is truefor his enemies. When Unnar fights an enemy Unnar goes first.He subtracts his attack points from the enemies health pointsand the enemy then does the same. This process is repeateduntil either Unnar or the enemy has fewer than <span class=\"tex2jax_process\">$1$</span> health points. The loser is theone who ran out of health points. If Unnar loses it’s <em>GameOver</em>, but if Unnar wins he can continue traversing thecave-system but his lost health points do not regenerate.</p><p>The cave-system is not evenly elevated so its passages areone-way. The cave-system can be modelled using <span class=\"tex2jax_process\">$n$</span> areas connected with <span class=\"tex2jax_process\">$m$</span> one-way passages. Unnar starts inarea <span class=\"tex2jax_process\">$1$</span> and wants to getto area <span class=\"tex2jax_process\">$n$</span>. Every passagecontains an enemy but the areas are safe.</p><h2>Input</h2><p>The first line of the input contains two integers<span class=\"tex2jax_process\">$1 \\leq A, H \\leq 10^9$</span>where <span class=\"tex2jax_process\">$A$</span> denotes Unnar’sattack points and <span class=\"tex2jax_process\">$H$</span> hishealth points. The second line contains <span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span> where<span class=\"tex2jax_process\">$n$</span> is the number of aresin the cave and <span class=\"tex2jax_process\">$m$</span> thenumber of passages. The next <span class=\"tex2jax_process\">$m$</span> lines contain four integers<span class=\"tex2jax_process\">$1 \\leq e_ i, b_ i \\leq n$</span>and <span class=\"tex2jax_process\">$1 \\leq a_ i, h_ i \\leq10^9$</span>, indicating a passage from area <span class=\"tex2jax_process\">$e_ i$</span> to <span class=\"tex2jax_process\">$b_ i$</span> whose enemy has <span class=\"tex2jax_process\">$a_ i$</span> attack points and <span class=\"tex2jax_process\">$h_ i$</span> health points.</p><h2>Output</h2><p>If Unnar can’t get through the cave-system output ‘Oh no’,without the quotes. Otherwise output the maximum health Unnarcan have after getting through the cave-system.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input contains two integers<span class=\"tex2jax_process\">$1 \\leq A, H \\leq 10^9$</span>where <span class=\"tex2jax_process\">$A$</span> denotes Unnar’sattack points and <span class=\"tex2jax_process\">$H$</span> hishealth points. The second line contains <span class=\"tex2jax_process\">$1 \\leq n, m \\leq 10^5$</span> where<span class=\"tex2jax_process\">$n$</span> is the number of aresin the cave and <span class=\"tex2jax_process\">$m$</span> thenumber of passages. The next <span class=\"tex2jax_process\">$m$</span> lines contain four integers<span class=\"tex2jax_process\">$1 \\leq e_ i, b_ i \\leq n$</span>and <span class=\"tex2jax_process\">$1 \\leq a_ i, h_ i \\leq10^9$</span>, indicating a passage from area <span class=\"tex2jax_process\">$e_ i$</span> to <span class=\"tex2jax_process\">$b_ i$</span> whose enemy has <span class=\"tex2jax_process\">$a_ i$</span> attack points and <span class=\"tex2jax_process\">$h_ i$</span> health points.</p>",
+    "text": "The first line of the input contains two integers 1 <= A, H <= 10^9 where A denotes Unnar’s attack points and H his health points. The second line contains 1 <= n, m <= 10^5 where n is the number of ares in the cave and m the number of passages. The next m lines contain four integers 1 <= e_ i, b_ i <= n and $1 <= a_ i, h_ i <= 10^9, indicating a passage from area e_ i to b_ i whose enemy has a_ i attack points and h_ i$ health points."
+  },
+  "OutputSection": {
+    "html": "<p>If Unnar can’t get through the cave-system output ‘Oh no’,without the quotes. Otherwise output the maximum health Unnarcan have after getting through the cave-system.</p>",
+    "text": "If Unnar can’t get through the cave-system output ‘Oh no’, without the quotes. Otherwise output the maximum health Unnar can have after getting through the cave-system."
+  },
+  "SampleIO": [
+    {
+      "input": "1 2\n3 2\n1 2 1 2\n2 3 1 2",
+      "output": "Oh no"
+    },
+    {
+      "input": "1 3\n3 2\n1 2 1 2\n2 3 1 2",
+      "output": "1"
+    },
+    {
+      "input": "5 20\n5 6\n1 2 10 6\n1 3 2 15\n1 4 1 33\n2 5 1 7\n3 4 1000 5\n4 2 5 9",
+      "output": "10"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "2.7",
+    "difficultyLabel": "Easy",
+    "authors": [
+      "Bergur Snorrason",
+      "Atli Fannar Franklín"
+    ],
+    "source": "Lokakeppni TÖL607G HÍ 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.02",
+    "shortest": "392",
+    "fullSolves": "313",
+    "ratio": "88%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      },
+      {
+        "code": "is",
+        "name": "Íslenska"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "URL": "https://open.kattis.com/problems/sightseeing",
+  "ProblemTitle": "Cyclic Sightseeing",
+  "ProblemSlug": "sightseeing",
+  "ProblemDescription": "Picture by chadmagiera Emil loves his electric moped. He loves it so much that he rides it through rain, snow, wind and ice. Some day, he will be able to fly with it. This weekend, Emil is on a vacation in New York. He has compiled a list of cool places to visit, as well as a list of all one-way streets between these places, and now it is time for some sightseeing! One sightseeing trip consists of S places and exactly S streets which connect them. He starts by travelling to one of these places by subway, with his moped on his back. Then he starts riding his moped to each place of the trip in turn, finally returning to where he started in the current trip. Then he goes back to the subway, with his moped on his back, and goes for the next trip. He does this until he has enjoyed all of the trips. Since it’s very hard to determine if Emil can visit all of the places he wants to see in a single trip of this kind, he has instead asked you to help him split all of the N places in town into a number of trips, such that each place in town is included in exactly one trip. Given all the places Emil wants to see and the streets of the city connecting these, construct a list of trips fulfilling these conditions, or determine that it is impossible. Each trip must use at least one street, and there may be loops, i.e. streets with a start and end point in the same place. Input The first line of input consists of two integers 1\\le N \\le 100 and 0 \\le M \\le 10\\, 000, the number of places Emil wants to visit and the number of roads respectively. The places are numbered 0 to N-1. The next M lines consists of two integers $0 \\le f, t \\le N-1$, denoting that there is a one-way street from place f to place t. Output Output begins with an integer N on its own line, the number of trips made. Then, for every trip, output a line with the number of places included in the trip K, followed by K lines, containing the numbers of said places in order of visit (the last place which Emil returns to should not be output twice). If the places can’t be split into trips, Emil instead goes bowling. Then just output the string \"Yeah!\". If there are several solutions, output any of them.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/sightseeing/file/statement/en/img-0001.jpg\" alt=\"/problems/sightseeing/file/statement/en/img-0001.jpg\" class=\"illustration\"><div class=\"description\">Picture by <a href=\"http://www.flickr.com/photos/chadmagiera/4653600886/\">chadmagiera</a></div></div>Emil loves his electric moped. He loves it so much thathe rides it through rain, snow, wind and ice. Some day, he willbe able to fly with it. This weekend, Emil is on a vacation inNew York. He has compiled a list of cool places to visit, aswell as a list of all one-way streets between these places, andnow it is time for some sightseeing!<p>One sightseeing trip consists of <span class=\"tex2jax_process\">$S$</span> places and exactly <span class=\"tex2jax_process\">$S$</span> streets which connect them. Hestarts by travelling to one of these places by subway, with hismoped on his back. Then he starts riding his moped to eachplace of the trip in turn, finally returning to where hestarted in the current trip. Then he goes back to the subway,with his moped on his back, and goes for the next trip. He doesthis until he has enjoyed all of the trips.</p><p>Since it’s very hard to determine if Emil can visit all ofthe places he wants to see in a single trip of this kind, hehas instead asked you to help him split all of the <span class=\"tex2jax_process\">$N$</span> places in town into a number oftrips, such that each place in town is included in exactly onetrip.</p><p>Given all the places Emil wants to see and the streets ofthe city connecting these, construct a list of trips fulfillingthese conditions, or determine that it is impossible. Each tripmust use at least one street, and there may be loops, i.e.streets with a start and end point in the same place.</p><h2>Input</h2><p>The first line of input consists of two integers<span class=\"tex2jax_process\">$1\\le N \\le 100$</span> and<span class=\"tex2jax_process\">$0 \\le M \\le 10\\, 000$</span>,the number of places Emil wants to visit and the number ofroads respectively. The places are numbered <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N-1$</span>.</p><p>The next <span class=\"tex2jax_process\">$M$</span> linesconsists of two integers <span class=\"tex2jax_process\">$0 \\lef, t \\le N-1$</span>, denoting that there is a one-way streetfrom place <span class=\"tex2jax_process\">$f$</span> to place<span class=\"tex2jax_process\">$t$</span>.</p><h2>Output</h2><p>Output begins with an integer <span class=\"tex2jax_process\">$N$</span> on its own line, the number oftrips made. Then, for every trip, output a line with the numberof places included in the trip <span class=\"tex2jax_process\">$K$</span>, followed by <span class=\"tex2jax_process\">$K$</span> lines, containing the numbers ofsaid places <em>in order of visit</em> (the last place whichEmil returns to should not be output twice).</p><p>If the places can’t be split into trips, Emil instead goesbowling. Then just output the string <tt class=\"ttfamily\">\"Yeah!\"</tt>. If there are several solutions, outputany of them.</p>",
+  "InputSection": {
+    "html": "<p>The first line of input consists of two integers<span class=\"tex2jax_process\">$1\\le N \\le 100$</span> and<span class=\"tex2jax_process\">$0 \\le M \\le 10\\, 000$</span>,the number of places Emil wants to visit and the number ofroads respectively. The places are numbered <span class=\"tex2jax_process\">$0$</span> to <span class=\"tex2jax_process\">$N-1$</span>.</p><p>The next <span class=\"tex2jax_process\">$M$</span> linesconsists of two integers <span class=\"tex2jax_process\">$0 \\lef, t \\le N-1$</span>, denoting that there is a one-way streetfrom place <span class=\"tex2jax_process\">$f$</span> to place<span class=\"tex2jax_process\">$t$</span>.</p>",
+    "text": "The first line of input consists of two integers 1\\le N \\le 100 and 0 \\le M \\le 10\\, 000, the number of places Emil wants to visit and the number of roads respectively. The places are numbered 0 to N-1. The next M lines consists of two integers $0 \\le f, t \\le N-1$, denoting that there is a one-way street from place f to place t."
+  },
+  "OutputSection": {
+    "html": "<p>Output begins with an integer <span class=\"tex2jax_process\">$N$</span> on its own line, the number oftrips made. Then, for every trip, output a line with the numberof places included in the trip <span class=\"tex2jax_process\">$K$</span>, followed by <span class=\"tex2jax_process\">$K$</span> lines, containing the numbers ofsaid places <em>in order of visit</em> (the last place whichEmil returns to should not be output twice).</p><p>If the places can’t be split into trips, Emil instead goesbowling. Then just output the string <tt class=\"ttfamily\">\"Yeah!\"</tt>. If there are several solutions, outputany of them.</p>",
+    "text": "Output begins with an integer N on its own line, the number of trips made. Then, for every trip, output a line with the number of places included in the trip K, followed by K lines, containing the numbers of said places in order of visit (the last place which Emil returns to should not be output twice). If the places can’t be split into trips, Emil instead goes bowling. Then just output the string \"Yeah!\". If there are several solutions, output any of them."
+  },
+  "SampleIO": [
+    {
+      "input": "4 4\n0 1\n1 0\n2 3\n3 2",
+      "output": "2\n2\n0\n1\n2\n2\n3"
+    },
+    {
+      "input": "4 4\n0 1\n1 0\n2 3\n3 3",
+      "output": "Yeah!"
+    },
+    {
+      "input": "1 1\n0 0",
+      "output": "1\n1\n0"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "7.8",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Johan Sannemo",
+      "Oskar Werkelin Ahlin"
+    ],
+    "source": "KTH Training",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "733",
+    "fullSolves": "20",
+    "ratio": "67%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

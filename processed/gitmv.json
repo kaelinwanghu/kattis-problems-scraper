@@ -1,0 +1,46 @@
+{
+  "URL": "https://open.kattis.com/problems/gitmv",
+  "ProblemTitle": "\\texttt{git mv}",
+  "ProblemSlug": "gitmv",
+  "ProblemDescription": "During development, you recently moved a file from one location to another. To keep your development team up to date with the change you made, you want to send them a short description of the change, without making use of any versioning software. Both the source location and destination are valid Unix path names, that is, a nonempty string consisting of lowercase letters and “/” such that no “/” occurs at the begin or the end, nor does it contain two consecutive forward slashes. You need to find the shortest string of the form “A{B => C}D” such that: The source location is “ABD” and the destination is “ACD”, where double forward slashes should be read as one forward slash. For example, if a file is moved from “a/c” to “a/b/c”, we can describe this movement by “a/{ => b}/c”, meaning the source location was “a/c” and not “a//c”. The string A is empty or ends with a forward slash, and similarly D is empty or starts with a forward slash. Both B and C do not start or end with a forward slash. Input The input consists of: One line containing the source location. One line containing the destination location. Both lines will contain at most 10^6 characters, will not begin or end with a forward slash and will not contain any directory name twice. The two strings are guaranteed to be different. Output Output the shortest replacement string that transforms the source location to the destination, satisfying the above constraints.",
+  "ProblemDescriptionHtml": "<div style=\"width:50.00%\" class=\"illustration\"><img src=\"/problems/gitmv/file/statement/en/img-0001.png\" alt=\"/problems/gitmv/file/statement/en/img-0001.png\" class=\"illustration\"><div class=\"description\"></div></div><p>During development, you recently moved a file from onelocation to another. To keep your development team up to datewith the change you made, you want to send them a shortdescription of the change, without making use of any versioningsoftware.</p><p>Both the source location and destination are valid Unix pathnames, that is, a nonempty string consisting of lowercaseletters and “<tt class=\"ttfamily\">/</tt>” such that no“<tt class=\"ttfamily\">/</tt>” occurs at the begin or the end,nor does it contain two consecutive forward slashes.</p><p>You need to find the shortest string of the form “<tt class=\"ttfamily\">A{B =&gt; C}D</tt>” such that:</p><ul class=\"itemize\"><li><p>The source location is “<tt class=\"ttfamily\">ABD</tt>”and the destination is “<tt class=\"ttfamily\">ACD</tt>”,where double forward slashes should be read as one forwardslash. For example, if a file is moved from “<tt class=\"ttfamily\">a/c</tt>” to “<tt class=\"ttfamily\">a/b/c</tt>”,we can describe this movement by “<tt class=\"ttfamily\">a/{=&gt; b}/c</tt>”, meaning the source location was“<tt class=\"ttfamily\">a/c</tt>” and not “<tt class=\"ttfamily\">a//c</tt>”.</p></li><li><p>The string <span class=\"tex2jax_process\">$A$</span> isempty or ends with a forward slash, and similarly<span class=\"tex2jax_process\">$D$</span> is empty or startswith a forward slash.</p></li><li><p>Both <span class=\"tex2jax_process\">$B$</span> and<span class=\"tex2jax_process\">$C$</span> do not start orend with a forward slash.</p></li></ul><h2>Input</h2><p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing the source location.</p></li><li><p>One line containing the destination location.</p></li></ul><p>Both lines will contain at most <span class=\"tex2jax_process\">$10^6$</span> characters, will not begin orend with a forward slash and will not contain any directoryname twice. The two strings are guaranteed to be different.</p><h2>Output</h2><p>Output the shortest replacement string that transforms thesource location to the destination, satisfying the aboveconstraints.</p>",
+  "InputSection": {
+    "html": "<p>The input consists of:</p><ul class=\"itemize\"><li><p>One line containing the source location.</p></li><li><p>One line containing the destination location.</p></li></ul><p>Both lines will contain at most <span class=\"tex2jax_process\">$10^6$</span> characters, will not begin orend with a forward slash and will not contain any directoryname twice. The two strings are guaranteed to be different.</p>",
+    "text": "The input consists of: One line containing the source location. One line containing the destination location. Both lines will contain at most 10^6 characters, will not begin or end with a forward slash and will not contain any directory name twice. The two strings are guaranteed to be different."
+  },
+  "OutputSection": {
+    "html": "<p>Output the shortest replacement string that transforms thesource location to the destination, satisfying the aboveconstraints.</p>",
+    "text": "Output the shortest replacement string that transforms the source location to the destination, satisfying the above constraints."
+  },
+  "SampleIO": [
+    {
+      "input": "www/public/passwords\nprivate/passwords",
+      "output": "{www/public => private}/passwords"
+    },
+    {
+      "input": "home/linus/downloads/image\nhome/linus/pictures/recent/image",
+      "output": "home/linus/{downloads => pictures/recent}/image"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "3.0",
+    "difficultyLabel": "Medium",
+    "authors": [
+      "Ragnar Groot Koerkamp"
+    ],
+    "source": "Benelux Algorithm Programming Contest (BAPC) preliminaries 2021",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "182",
+    "fullSolves": "19",
+    "ratio": "95%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

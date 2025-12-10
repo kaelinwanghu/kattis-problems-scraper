@@ -1,0 +1,42 @@
+{
+  "URL": "https://open.kattis.com/problems/ifthenelse",
+  "ProblemTitle": "if-then-else",
+  "ProblemSlug": "ifthenelse",
+  "ProblemDescription": "Saladin loves to make computers and languages. This time, he has made a CPU that works on 12-bit words, and created his own language called Salang on top of it. The language itself works well, except for one weird bug. To fix the problem, he has designed a decompiler: A program that takes the machine code and creates an intermediate representation of the program. The intermediate representation is in a small language that can only do assignments, integer addition and multiplication, if statements and printing. The integer operations silently overflow and wrap around, and the representation has no scoping (a variable @var has the same memory address everywhere). It uses the following EBNF syntax: <letter> := 'a' | 'b' ... 'y' | 'z' <var> := '@' letter { letter } <uint> := ? base 10 of an unsigned int lower than 2^12 ? <val> := <var> | <uint> <op> := '+' | '*' <cmp> := '==' | '<=' | '<' <assign> := <var> '=' <val> [ <op> <val> ] '\\n' <if> := 'if' <val> <cmp> <val> 'then' '\\n' { <statement> } [ 'else' '\\n' { <statement> } ] 'endif' '\\n' <print> := 'print' <val> <statement> := <assign> | <if> | <print> <program> := { <statement> } where all values are separated by exactly one space, unless if they begin on a new line. But the decompiler has forgotten to output the first line! Although all variables are initialised to 0 before the program starts, the program always begins by assigning the magic variable @a to a fixed number. Before Saladin can start with the debugging, he needs to know the initial value of @a. Input The input begins with a single line with two integers: I and O. Then comes I lines, the program itself. Finally comes O lines, the numbers this program printed when it ran. Output Output the value @a has at the start of the program. If there are multiple valid answers, output the lowest one. If there are no valid answers, output “no solution”. Limits $0 <= O < I <= 100$ The program matches the EBNF above The length of a line will always be less than 80 characters",
+  "ProblemDescriptionHtml": "<p>Saladin loves to make computers and languages. This time, hehas made a CPU that works on <span class=\"tex2jax_process\">$12$</span>-bit words, and created his ownlanguage called Salang on top of it. The language itself workswell, except for one weird bug. To fix the problem, he hasdesigned a decompiler: A program that takes the machine codeand creates an intermediate representation of the program.</p><p>The intermediate representation is in a small language thatcan only do assignments, integer addition and multiplication,if statements and printing. The integer operations silentlyoverflow and wrap around, and the representation has no scoping(a variable <tt class=\"ttfamily\">@var</tt> has the same memoryaddress everywhere). It uses the following EBNF syntax:</p><pre>&lt;letter&gt; := 'a' | 'b' ... 'y' | 'z'&lt;var&gt; := '@' letter { letter }&lt;uint&gt; := ? base 10 of an unsigned int lower than 2^12 ?&lt;val&gt; := &lt;var&gt; | &lt;uint&gt;&lt;op&gt; := '+' | '*'&lt;cmp&gt; := '==' | '&lt;=' | '&lt;'&lt;assign&gt; := &lt;var&gt; '=' &lt;val&gt; [ &lt;op&gt; &lt;val&gt; ] '\\n'&lt;if&gt; := 'if' &lt;val&gt; &lt;cmp&gt; &lt;val&gt; 'then' '\\n' { &lt;statement&gt; }[ 'else' '\\n' { &lt;statement&gt; } ]'endif' '\\n'&lt;print&gt; := 'print' &lt;val&gt;&lt;statement&gt; := &lt;assign&gt; | &lt;if&gt; | &lt;print&gt;&lt;program&gt; := { &lt;statement&gt; }</pre><p>where all values are separated by exactly one space, unlessif they begin on a new line.</p><p>But the decompiler has forgotten to output the first line!Although all variables are initialised to <span class=\"tex2jax_process\">$0$</span> before the program starts, theprogram always begins by assigning the magic variable<tt class=\"ttfamily\">@a</tt> to a fixed number. Before Saladincan start with the debugging, he needs to know the initialvalue of <tt class=\"ttfamily\">@a</tt>.</p><h2>Input</h2><p>The input begins with a single line with two integers:<span class=\"tex2jax_process\">$I$</span> and <span class=\"tex2jax_process\">$O$</span>. Then comes <span class=\"tex2jax_process\">$I$</span> lines, the program itself. Finallycomes <span class=\"tex2jax_process\">$O$</span> lines, thenumbers this program printed when it ran.</p><h2>Output</h2><p>Output the value <tt class=\"ttfamily\">@a</tt> has at thestart of the program. If there are multiple valid answers,output the lowest one. If there are no valid answers, output“<tt class=\"ttfamily\">no solution</tt>”.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\leq O &lt; I \\leq100$</span></p></li><li><p>The program matches the EBNF above</p></li><li><p>The length of a line will always be less than<span class=\"tex2jax_process\">$80$</span> characters</p></li></ul>",
+  "InputSection": {
+    "html": "<p>The input begins with a single line with two integers:<span class=\"tex2jax_process\">$I$</span> and <span class=\"tex2jax_process\">$O$</span>. Then comes <span class=\"tex2jax_process\">$I$</span> lines, the program itself. Finallycomes <span class=\"tex2jax_process\">$O$</span> lines, thenumbers this program printed when it ran.</p>",
+    "text": "The input begins with a single line with two integers: I and O. Then comes I lines, the program itself. Finally comes O lines, the numbers this program printed when it ran."
+  },
+  "OutputSection": {
+    "html": "<p>Output the value <tt class=\"ttfamily\">@a</tt> has at thestart of the program. If there are multiple valid answers,output the lowest one. If there are no valid answers, output“<tt class=\"ttfamily\">no solution</tt>”.</p><h2>Limits</h2><ul class=\"itemize\"><li><p><span class=\"tex2jax_process\">$0 \\leq O &lt; I \\leq100$</span></p></li><li><p>The program matches the EBNF above</p></li><li><p>The length of a line will always be less than<span class=\"tex2jax_process\">$80$</span> characters</p></li></ul>",
+    "text": "Output the value @a has at the start of the program. If there are multiple valid answers, output the lowest one. If there are no valid answers, output “no solution”. Limits $0 <= O < I <= 100$ The program matches the EBNF above The length of a line will always be less than 80 characters"
+  },
+  "SampleIO": [
+    {
+      "input": "12 2\n@b = @a + @a\n@c = @a * @a\nif @c <= @b then\n@dx = @b + 3996\nif @dx < @a then\nprint @c\nelse\nendif\nendif\n@a = @b * @dx\n@a = @a + @c\nprint @a\n129\n4029",
+      "output": "65"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.6",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Jean Niklas L'orange"
+    ],
+    "source": "IDI Open 2019",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.00",
+    "shortest": "1201",
+    "fullSolves": "21",
+    "ratio": "52%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}

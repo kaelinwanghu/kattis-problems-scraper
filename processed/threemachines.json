@@ -1,0 +1,50 @@
+{
+  "URL": "https://open.kattis.com/problems/threemachines",
+  "ProblemTitle": "Three Machines",
+  "ProblemSlug": "threemachines",
+  "ProblemDescription": "In Spaceman Spoof’s Functions, Abhilash, Brian, and you, Spaceman Spoof, were able to escape from the evil Zargons. However, there wasn’t room for Aditya, the fourth member of their team, leaving him in a precarious situation. He is locked in a Zargon jail cell with three strange machines and a single unmarked card. To get out of the room, he needs to pass through a series of n locked doors, each of which require a card with a specific pair of numbers written on it to unlock. Now, Aditya is allowed to write a pair of integers (a,b) on his card such that 1 <= a < b <= m for some positive integer m. After he does this, he can make use of three different machines in his cell, each of which take in one or two cards and print out a new card, in addition to returning all of the original cards put in: The first machine takes in a card with (x,y) on it and prints a card with (x + 1, y + 1) on it. The second takes in a card with (x,y) and, if both x and y are even, prints a card with (x/2, y/2) on it. Otherwise, the machine refuses to print a new card. The last takes in two cards with (x,y) and (y,z) on them and prints a card with (x, z) on it. Aditya has unlimited time so he can use each of these machines as many times as he needs to. The Zargons are very talkative so Aditya was able to learn from his captors that the ith locked door can be unlocked by a card with $(1, a_ i)$ printed on it. Given the array of integers $[a_1, a_2, \\dots , a_ n], for how many of the pairs of integers (a,b)$ that Aditya writes on his original card would Aditya eventually manage to escape his cell? Input The first line of the input consist of two space-separated integers n and m $(1 <= n <= 10^5, 2 <= m <= 10^{15}$), the number of locked doors guarding Aditya’s cell, and the maximum value Aditya can write on his original card, respectively. The next line contains n space-separated integers a_1 through a_ n with 2 <= a_ i <= 10^{15}. Aditya must manufacture a card with (1,a_ i) written on it in order to unlock the ith door. (The a_ i are not necessarily unique.) Output Print the number of starting cards (a,b), with 1<= a < b <= m, for which Aditya would be able to manufacture all of the cards needed to escape.",
+  "ProblemDescriptionHtml": "<p>In Spaceman Spoof’s Functions, Abhilash, Brian, and you,Spaceman Spoof, were able to escape from the evil Zargons.However, there wasn’t room for Aditya, the fourth member oftheir team, leaving him in a precarious situation. He is lockedin a Zargon jail cell with three strange machines and a singleunmarked card. To get out of the room, he needs to pass througha series of <span class=\"tex2jax_process\">$n$</span> lockeddoors, each of which require a card with a specific pair ofnumbers written on it to unlock. Now, Aditya is allowed towrite a pair of integers <span class=\"tex2jax_process\">$(a,b)$</span> on his card such that<span class=\"tex2jax_process\">$1 \\leq a &lt; b \\leq m$</span>for some positive integer <span class=\"tex2jax_process\">$m$</span>. After he does this, he can makeuse of three different machines in his cell, each of which takein one or two cards and print out a new card, <b class=\"bfseries\">in addition to returning all of the original cardsput in</b>:</p><ol class=\"enumerate\"><li><p>The first machine takes in a card with <span class=\"tex2jax_process\">$(x,y)$</span> on it and prints a cardwith <span class=\"tex2jax_process\">$(x + 1, y + 1)$</span>on it.</p></li><li><p>The second takes in a card with <span class=\"tex2jax_process\">$(x,y)$</span> and, if both <span class=\"tex2jax_process\">$x$</span> and <span class=\"tex2jax_process\">$y$</span> are even, prints a card with<span class=\"tex2jax_process\">$(x/2, y/2)$</span> on it.Otherwise, the machine refuses to print a new card.</p></li><li><p>The last takes in two cards with <span class=\"tex2jax_process\">$(x,y)$</span> and <span class=\"tex2jax_process\">$(y,z)$</span> on them and prints a cardwith <span class=\"tex2jax_process\">$(x, z)$</span> onit.</p></li></ol><p>Aditya has unlimited time so he can use each of thesemachines as many times as he needs to. The Zargons are verytalkative so Aditya was able to learn from his captors that the<span class=\"tex2jax_process\">$i$</span>th locked door can beunlocked by a card with <span class=\"tex2jax_process\">$(1, a_i)$</span> printed on it. Given the array of integers<span class=\"tex2jax_process\">$[a_1, a_2, \\dots , a_n]$</span>, for how many of the pairs of integers <span class=\"tex2jax_process\">$(a,b)$</span> that Aditya writes on hisoriginal card would Aditya eventually manage to escape hiscell?</p><h2>Input</h2><p>The first line of the input consist of two space-separatedintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(1 \\leq n \\leq 10^5, 2 \\leq m \\leq10^{15}$</span>), the number of locked doors guarding Aditya’scell, and the maximum value Aditya can write on his originalcard, respectively.</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$a_1$</span> through <span class=\"tex2jax_process\">$a_ n$</span> with <span class=\"tex2jax_process\">$2 \\leq a_ i \\leq 10^{15}$</span>. Adityamust manufacture a card with <span class=\"tex2jax_process\">$(1,a_ i)$</span> written on it in order tounlock the <span class=\"tex2jax_process\">$i$</span>th door.(The <span class=\"tex2jax_process\">$a_ i$</span> are notnecessarily unique.)</p><h2>Output</h2><p>Print the number of starting cards <span class=\"tex2jax_process\">$(a,b)$</span>, with <span class=\"tex2jax_process\">$1\\leq a &lt; b \\leq m$</span>, for whichAditya would be able to manufacture all of the cards needed toescape.</p>",
+  "InputSection": {
+    "html": "<p>The first line of the input consist of two space-separatedintegers <span class=\"tex2jax_process\">$n$</span> and<span class=\"tex2jax_process\">$m$</span> <span class=\"tex2jax_process\">$(1 \\leq n \\leq 10^5, 2 \\leq m \\leq10^{15}$</span>), the number of locked doors guarding Aditya’scell, and the maximum value Aditya can write on his originalcard, respectively.</p><p>The next line contains <span class=\"tex2jax_process\">$n$</span> space-separated integers<span class=\"tex2jax_process\">$a_1$</span> through <span class=\"tex2jax_process\">$a_ n$</span> with <span class=\"tex2jax_process\">$2 \\leq a_ i \\leq 10^{15}$</span>. Adityamust manufacture a card with <span class=\"tex2jax_process\">$(1,a_ i)$</span> written on it in order tounlock the <span class=\"tex2jax_process\">$i$</span>th door.(The <span class=\"tex2jax_process\">$a_ i$</span> are notnecessarily unique.)</p>",
+    "text": "The first line of the input consist of two space-separated integers n and m $(1 <= n <= 10^5, 2 <= m <= 10^{15}$), the number of locked doors guarding Aditya’s cell, and the maximum value Aditya can write on his original card, respectively. The next line contains n space-separated integers a_1 through a_ n with 2 <= a_ i <= 10^{15}. Aditya must manufacture a card with (1,a_ i) written on it in order to unlock the ith door. (The a_ i are not necessarily unique.)"
+  },
+  "OutputSection": {
+    "html": "<p>Print the number of starting cards <span class=\"tex2jax_process\">$(a,b)$</span>, with <span class=\"tex2jax_process\">$1\\leq a &lt; b \\leq m$</span>, for whichAditya would be able to manufacture all of the cards needed toescape.</p>",
+    "text": "Print the number of starting cards (a,b), with 1<= a < b <= m, for which Aditya would be able to manufacture all of the cards needed to escape."
+  },
+  "SampleIO": [
+    {
+      "input": "1 6\n2",
+      "output": "11"
+    },
+    {
+      "input": "1 6\n7",
+      "output": "14"
+    },
+    {
+      "input": "2 10\n13 7",
+      "output": "36"
+    }
+  ],
+  "MetaData": {
+    "cpuTimeLimit": "1 second",
+    "memoryLimit": "1024 MB",
+    "difficultyValue": "6.0",
+    "difficultyLabel": "Hard",
+    "authors": [
+      "Abhilash Potluri"
+    ],
+    "source": "Spring 2020 UT Invitational Programming Contest",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fastest": "0.12",
+    "shortest": "624",
+    "fullSolves": "26",
+    "ratio": "84%",
+    "languages": [
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ]
+  }
+}
